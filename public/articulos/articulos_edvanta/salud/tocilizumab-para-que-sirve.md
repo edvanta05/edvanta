@@ -67,7 +67,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No hay datos suficientes en embarazadas y no se debe usar durante el embarazo salvo que sea claramente necesario. Se desconoce si pasa a la leche; la decisión entre lactar o seguir el tratamiento se toma con el médico [1].
+No hay datos suficientes en embarazadas y no se debe usar durante el embarazo salvo que sea claramente necesario. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. Se desconoce si pasa a la leche; la decisión entre lactar o seguir el tratamiento se toma con el médico [1].
 
 ## Cómo se guarda
 

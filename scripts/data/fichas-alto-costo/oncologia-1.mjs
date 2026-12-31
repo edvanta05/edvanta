@@ -182,7 +182,7 @@ export const ONCOLOGIA_1 = [
     frecuentes: 'Los más frecuentes son la retención de líquidos (hinchazón alrededor de los ojos y en las piernas), las náuseas, los calambres musculares, la diarrea, la erupción, el cansancio y la disminución de glóbulos y plaquetas.',
     alarma: ['Aumento rápido de peso, falta de aire o hinchazón importante', 'Heces negras, vómito con sangre o sangrado fácil', 'Piel u ojos amarillos u orina oscura', FIEBRE],
     cuidados: ['No tomes la hierba de San Juan ni otros productos que bajan su efecto, como algunos anticonvulsivantes, sin consultar [1].', 'Pésate con regularidad y avisa si subes de peso rápido [1].', 'Antes de empezar te harán pruebas de hepatitis B [1].', 'Usa protector solar: puede dar reacciones con el sol [1].'],
-    embarazo: 'No debe usarse en el embarazo salvo que sea claramente necesario: hay reportes de abortos y malformaciones. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 15 días después. Pasa a la leche, por lo que no se debe amamantar durante el tratamiento [1].',
+    embarazo: 'No debe usarse en el embarazo salvo que sea claramente necesario: hay reportes de abortos y malformaciones. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 15 días después. Pasa a la leche, por lo que no se debe amamantar durante el tratamiento ni hasta 15 días después [1].',
     conserva: 'No conservar por encima de 30 °C y guardar en el empaque original para protegerlo de la humedad [1].',
     faq: [
       ['¿El imatinib se toma de por vida?', 'En la leucemia mieloide crónica suele tomarse por mucho tiempo. En algunas personas con respuesta profunda y sostenida se evalúa suspenderlo con controles estrictos; esa decisión es del hematólogo.'],
@@ -224,7 +224,7 @@ export const ONCOLOGIA_1 = [
     frecuentes: 'Los más frecuentes son la acumulación de líquido (incluido el derrame alrededor de los pulmones), la diarrea, el dolor de cabeza, la erupción, el dolor muscular, el cansancio, las náuseas y la disminución de glóbulos y plaquetas.',
     alarma: ['Falta de aire, tos seca o dolor en el pecho: puede haber líquido alrededor de los pulmones', 'Sangrados, moretones o heces negras', 'Cansancio extremo y falta de aire al hacer esfuerzo', FIEBRE],
     cuidados: ['Evita la toronja (pomelo) y su jugo, y la hierba de San Juan [1].', 'Los antiácidos se toman separados del dasatinib (al menos 2 horas antes o después), y conviene evitar otros protectores del estómago que bajan su absorción [1].', 'Antes de empezar te harán pruebas de hepatitis B [1].', OTROS_MEDICAMENTOS],
-    embarazo: 'Se sospecha que causa malformaciones, incluidos defectos del tubo neural; no debe usarse en el embarazo salvo que sea claramente necesario. Las mujeres en edad fértil deben usar anticoncepción eficaz. No se debe amamantar durante el tratamiento [1].',
+    embarazo: 'Se sospecha que causa malformaciones, incluidos defectos del tubo neural; no debe usarse en el embarazo salvo que sea claramente necesario. Las mujeres en edad fértil y los hombres sexualmente activos deben usar anticoncepción eficaz durante el tratamiento. No se debe amamantar durante el tratamiento [1].',
     conserva: 'No requiere condiciones especiales de conservación [1].',
     faq: [
       ['¿El dasatinib produce líquido en los pulmones?', 'El derrame pleural es uno de sus efectos frecuentes. Si te falta el aire o tienes tos seca, consulta para revisarlo a tiempo.'],
@@ -245,7 +245,7 @@ export const ONCOLOGIA_1 = [
     frecuentes: 'Los más frecuentes son la disminución de los neutrófilos (un tipo de glóbulo blanco), las infecciones, la anemia, el cansancio, las náuseas, las llagas en la boca, la caída leve del cabello y la diarrea.',
     alarma: [FIEBRE, 'Tos, falta de aire o dolor en el pecho, que pueden indicar inflamación del pulmón', 'Sangrado o moretones sin causa'],
     cuidados: ['No tomes toronja (pomelo) ni su jugo [1].', 'No uses productos con hierba de San Juan [1].', OTROS_MEDICAMENTOS, REGISTRO],
-    embarazo: 'No se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unas semanas después, y los hombres con pareja en edad fértil también deben usarla. No se debe amamantar durante el tratamiento [1].',
+    embarazo: 'No se recomienda en el embarazo. Se debe usar anticoncepción eficaz durante el tratamiento y después: al menos 3 semanas las mujeres y al menos 14 semanas los hombres. No se debe amamantar durante el tratamiento [1].',
     conserva: 'No requiere condiciones especiales de conservación [1].',
     faq: [
       ['¿Por qué el palbociclib se toma 21 días y se descansa 7?', 'El descanso permite que se recuperen los glóbulos blancos, que el medicamento baja.'],
@@ -266,7 +266,7 @@ export const ONCOLOGIA_1 = [
     frecuentes: 'Los más frecuentes son la neutropenia, las infecciones, las náuseas, el dolor de cabeza, el cansancio, la disminución de glóbulos blancos y las alteraciones de las pruebas del hígado.',
     alarma: [FIEBRE, 'Palpitaciones, mareo o desmayo: puede alterar el ritmo del corazón', 'Piel u ojos amarillos, orina oscura o dolor en el lado derecho del abdomen', 'Erupción extensa, ampollas o llagas', 'Tos o falta de aire nuevas'],
     cuidados: ['Evita la toronja (pomelo) y su jugo [1].', OTROS_MEDICAMENTOS, 'Asiste a los electrocardiogramas y controles programados [1].'],
-    embarazo: 'Puede causar daño al feto y no se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unas semanas después. No se debe amamantar durante el tratamiento ni poco después, según indique el médico [1].',
+    embarazo: 'Puede causar daño al feto y no se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 21 días después. No se debe amamantar durante el tratamiento ni en los 21 días siguientes a la última dosis [1].',
     conserva: 'Se guarda en el envase original para protegerlo de la humedad [1].',
     faq: [
       ['¿Por qué el ribociclib necesita electrocardiogramas?', 'Porque puede prolongar el intervalo QT, una medida del ritmo del corazón. Los controles permiten detectarlo a tiempo.'],
@@ -287,7 +287,7 @@ export const ONCOLOGIA_1 = [
     frecuentes: 'Los más frecuentes son la diarrea, las infecciones, la neutropenia, la disminución de glóbulos blancos, la anemia, el cansancio, las náuseas, el vómito, la caída del cabello y la falta de apetito.',
     alarma: ['Diarrea que no mejora en 24 horas con el antidiarreico indicado, o con mareo o sed intensa', FIEBRE, 'Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire', 'Tos o falta de aire nuevas', 'Piel u ojos amarillos'],
     cuidados: ['Ten a mano el antidiarreico que te indique tu oncólogo y empieza a tomarlo ante la primera deposición blanda; bebe líquidos [1].', 'No tomes toronja (pomelo) ni su jugo [1].', OTROS_MEDICAMENTOS],
-    embarazo: 'No se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unas semanas después. No se debe amamantar durante el tratamiento [1].',
+    embarazo: 'No se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y al menos 3 semanas después. No se debe amamantar durante el tratamiento [1].',
     conserva: 'No requiere condiciones especiales de conservación [1].',
     faq: [
       ['¿Qué hago si me da diarrea con abemaciclib?', 'Empieza el antidiarreico indicado ante la primera deposición blanda, bebe líquidos y avisa a tu equipo. Si no mejora en 24 horas, consulta.'],

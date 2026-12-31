@@ -5,7 +5,7 @@ El durvalumab es una inmunoterapia: un anticuerpo monoclonal que bloquea el PD-L
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la tos, las infecciones respiratorias y la diarrea, entre otros.
-> - Puede afectar el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - Puede dañar al feto y no se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 3 meses después.
 
 ## Para qué sirve el durvalumab
 
@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede afectar el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y unos meses después. La decisión sobre la lactancia se toma con el médico [1].
+Puede dañar al feto y no se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 3 meses después. La decisión sobre la lactancia se toma con el médico [1].
 
 ## Durvalumab en Colombia
 

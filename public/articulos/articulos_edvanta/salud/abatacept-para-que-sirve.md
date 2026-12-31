@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No hay datos suficientes en embarazadas; su uso se decide con el especialista. Debe suspenderse la lactancia durante el tratamiento y hasta 14 semanas después de la última dosis [1].
+No hay datos suficientes en embarazadas; su uso se decide con el especialista. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 14 semanas después de la última dosis. En ese mismo plazo debe suspenderse la lactancia [1].
 
 ## Cómo se guarda
 

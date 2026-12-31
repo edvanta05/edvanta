@@ -68,7 +68,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No debe usarse en el embarazo salvo que sea claramente necesario: hay reportes de abortos y malformaciones. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 15 días después. Pasa a la leche, por lo que no se debe amamantar durante el tratamiento [1].
+No debe usarse en el embarazo salvo que sea claramente necesario: hay reportes de abortos y malformaciones. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 15 días después. Pasa a la leche, por lo que no se debe amamantar durante el tratamiento ni hasta 15 días después [1].
 
 ## Cómo se guarda
 

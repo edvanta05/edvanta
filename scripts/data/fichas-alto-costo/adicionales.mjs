@@ -53,7 +53,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son las infecciones respiratorias (nasofaringitis, bronquitis, gripe y sinusitis), el dolor de cabeza, las náuseas, la fiebre, el cansancio, la tos y el dolor articular.',
     alarma: ['Fiebre o signos de infección', 'Confusión, debilidad nueva o cambios en la visión que empeoran', 'Ronchas, picor o dificultad para respirar durante la infusión'],
     cuidados: ['Revisa tus vacunas antes de empezar; las de virus vivos requieren consultar [1].', 'Antes de empezar se descarta tuberculosis [1].', REGISTRO],
-    embarazo: 'Hay pocos datos en el embarazo; como precaución, es preferible evitarlo salvo que el beneficio supere el riesgo. Se ha detectado en la leche; la decisión sobre la lactancia se toma con el especialista [1].',
+    embarazo: 'Hay pocos datos en el embarazo; como precaución, es preferible evitarlo salvo que el beneficio supere el riesgo. Las mujeres en edad fértil deben usar anticoncepción durante el tratamiento y al menos 18 semanas después de la última dosis. Se ha detectado en la leche; la decisión sobre la lactancia se toma con el especialista [1].',
     conserva: null,
     faq: [
       ['¿El vedolizumab baja las defensas?', 'Actúa sobre todo en el intestino, pero puede favorecer infecciones. Avisa ante fiebre o síntomas de infección.'],
@@ -74,7 +74,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son las infecciones (bronquitis, infecciones urinarias y respiratorias), la diarrea, las náuseas y las reacciones a la infusión o a la inyección.',
     alarma: ['Tristeza profunda, cambios de ánimo o pensamientos de hacerte daño', 'Erupción extensa con ampollas o descamación', 'Fiebre o signos de infección', 'Confusión, pérdida de memoria o cambios en la visión que empeoran'],
     cuidados: ['Pregunta antes de vacunarte: las vacunas de virus vivos no se recomiendan durante el tratamiento [1].', 'Mantén los medicamentos de base que te indique el reumatólogo.', REGISTRO],
-    embarazo: 'Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y un tiempo después, según indique el especialista. La decisión sobre la lactancia se toma con el médico [1].',
+    embarazo: 'Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después. La decisión sobre la lactancia se toma con el médico [1].',
     conserva: null,
     faq: [
       ['¿El belimumab reemplaza a la hidroxicloroquina o los corticoides?', 'No. Es un tratamiento añadido al de base, que define el reumatólogo.'],
@@ -95,7 +95,7 @@ export const ADICIONALES = [
     frecuentes: 'El más frecuente es el dolor de cabeza. También pueden aparecer infecciones, náuseas, fiebre y reacciones a la infusión.',
     alarma: ['Fiebre, dolor de cabeza con náuseas, rigidez del cuello, molestia con la luz, manchas en la piel o confusión: pueden ser signos de infección por meningococo. Es una emergencia', 'Orina oscura, cansancio o dolor abdominal si se suspende el tratamiento', 'Ronchas o dificultad para respirar durante la infusión'],
     cuidados: ['Lleva siempre la tarjeta de seguridad del paciente y muéstrala en urgencias [1].', 'No suspendas el tratamiento sin indicación: la enfermedad puede reactivarse con fuerza [1].', 'Mantén al día las vacunas que indique tu especialista [1].'],
-    embarazo: 'Datos de menos de 300 embarazos no muestran más malformaciones; se usa en el embarazo si el beneficio lo justifica. Los datos sugieren que no pasa a la leche, pero son limitados [1].',
+    embarazo: 'Datos de menos de 300 embarazos no muestran más malformaciones; se usa en el embarazo si el beneficio lo justifica. Las mujeres en edad fértil deben considerar un anticonceptivo eficaz hasta al menos 5 meses después de la última dosis. Los datos sugieren que no pasa a la leche, pero son limitados [1].',
     conserva: null,
     faq: [
       ['¿Por qué debo vacunarme contra el meningococo?', 'Porque el eculizumab bloquea una defensa clave contra esa bacteria. La vacuna y la vigilancia reducen el riesgo, pero no lo eliminan.'],
@@ -137,7 +137,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son la disminución de plaquetas, defensas y glóbulos rojos, las náuseas, el vómito, las reacciones en el sitio de la inyección, el estreñimiento, la fiebre, el cansancio y la diarrea.',
     alarma: [FIEBRE, 'Sangrados o moretones sin causa', 'Enrojecimiento, dolor intenso o piel oscura en una zona que empeora rápido'],
     cuidados: [HEMOGRAMA, 'Toma los medicamentos contra las náuseas como te indiquen.', 'Rota el sitio de la inyección.'],
-    embarazo: 'No hay datos suficientes en el embarazo y en animales fue tóxica para la reproducción. Las mujeres deben usar anticoncepción eficaz, y los hombres no deben buscar un embarazo durante el tratamiento y unos meses después. Está contraindicada en la lactancia [1].',
+    embarazo: 'No hay datos suficientes en el embarazo y en animales fue tóxica para la reproducción. Las mujeres deben usar anticoncepción eficaz durante el tratamiento y al menos 6 meses después; los hombres no deben buscar un embarazo durante el tratamiento ni al menos 3 meses después. Está contraindicada en la lactancia [1].',
     conserva: null,
     faq: [
       ['¿Cuánto tarda en funcionar la azacitidina?', 'La respuesta suele evaluarse después de varios ciclos: la ficha técnica recomienda al menos seis.'],
@@ -158,7 +158,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son las náuseas con o sin vómito, el aumento de las enzimas del hígado, la proteína y la sangre en la orina, la falta de aire, la erupción, los síntomas parecidos a la gripe, la hinchazón y la disminución de glóbulos y plaquetas.',
     alarma: [FIEBRE, 'Falta de aire que empeora o tos nueva', 'Hinchazón, orina escasa o con sangre', 'Erupción extensa con ampollas', 'Dolor de cabeza intenso, confusión o cambios de visión'],
     cuidados: [HEMOGRAMA, 'No te apliques vacunas vivas durante el tratamiento [1].', 'Si recibes radioterapia, avisa: la combinación puede aumentar la toxicidad [1].'],
-    embarazo: 'Puede dañar al feto; se deben usar métodos anticonceptivos eficaces durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicada en la lactancia [1].',
+    embarazo: 'Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y después: 7 meses las mujeres y 4 meses los hombres. Está contraindicada en la lactancia: no se debe amamantar durante el tratamiento ni en las 3 semanas siguientes a la última dosis [1].',
     conserva: null,
     faq: [
       ['¿La gemcitabina hace caer el cabello?', 'La caída del cabello suele ser leve con la gemcitabina sola; depende del esquema.'],
@@ -175,11 +175,11 @@ export const ADICIONALES = [
     indicaciones: ['Cáncer colorrectal avanzado sin quimioterapia previa, con fluorouracilo y ácido folínico', 'Cáncer colorrectal avanzado después de fracasar un esquema con fluorouracilo', 'En combinación con cetuximab o bevacizumab, según la ficha técnica'],
     actua: 'Bloquea la topoisomerasa I, una enzima que desenrolla el ADN para copiarlo. Sin ella, el ADN se rompe y la célula tumoral muere [1].',
     aplica: ['Se administra por la vena en un centro de oncología', 'Te enseñan qué hacer ante la diarrea antes de la primera aplicación [1]'],
-    noUsar: ['Enfermedad inflamatoria crónica del intestino u obstrucción intestinal', 'Alergia al irinotecán', 'Lactancia', 'Bilirrubina más de tres veces por encima de lo normal', 'Uso de hierba de San Juan'],
+    noUsar: ['Enfermedad inflamatoria crónica del intestino u obstrucción intestinal', 'Alergia al irinotecán', 'Lactancia', 'Bilirrubina más de tres veces por encima de lo normal', 'Uso de hierba de San Juan', 'Médula ósea muy deprimida o estado general muy deteriorado', 'Vacunas de virus vivos, como la de la fiebre amarilla, durante el tratamiento y los 6 meses siguientes'],
     frecuentes: 'Los más frecuentes son la diarrea (temprana o tardía), las náuseas, el vómito, la disminución de las defensas, la anemia, la caída del cabello y el cansancio.',
     alarma: ['Diarrea que empieza más de 24 horas después de la infusión: inicia el tratamiento indicado y avisa', 'Diarrea con fiebre o vómito', 'Durante la infusión: sudoración, cólicos, lagrimeo o salivación excesiva (síndrome colinérgico)', FIEBRE],
     cuidados: ['Ten en casa el antidiarreico indicado y sigue al pie de la letra el plan ante la diarrea tardía [1].', 'Bebe abundantes líquidos si tienes diarrea.', 'Algunas personas tienen una variante del gen UGT1A1 que aumenta la toxicidad; el oncólogo puede estudiarla [1].', 'No uses hierba de San Juan [1].'],
-    embarazo: 'Fue embriotóxico y teratógeno en animales: no se usa en el embarazo y se debe usar anticoncepción eficaz durante el tratamiento y unos meses después. Pasa a la leche, por lo que la lactancia debe interrumpirse [1].',
+    embarazo: 'Fue embriotóxico y teratógeno en animales: no se usa en el embarazo, y se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis, 6 meses las mujeres y 3 meses los hombres. Pasa a la leche, por lo que la lactancia está contraindicada [1].',
     conserva: null,
     faq: [
       ['¿Qué es la diarrea tardía del irinotecán?', 'Es la que aparece después de las primeras 24 horas. Requiere empezar de inmediato el antidiarreico indicado y avisar al equipo.'],
@@ -196,11 +196,11 @@ export const ADICIONALES = [
     indicaciones: ['Cáncer colorrectal metastásico y tratamiento después de la cirugía del cáncer de colon y recto', 'Cáncer gástrico, de páncreas y de esófago avanzados', 'Cáncer de mama avanzado o metastásico, y tratamiento después de la cirugía del cáncer de mama operable', 'Carcinoma escamoso de cabeza y cuello localmente avanzado, entre otras indicaciones de la ficha técnica'],
     actua: 'Bloquea la timidilato sintasa, una enzima necesaria para fabricar ADN, y se incorpora al material genético. La célula tumoral no puede dividirse [1].',
     aplica: ['Se administra por la vena, en bolo o en infusión continua de varios días con una bomba portátil', 'Se combina a menudo con ácido folínico y con oxaliplatino o irinotecán'],
-    noUsar: ['Alergia al fluorouracilo', 'Deficiencia completa de la enzima DPD', 'Tratamiento con brivudina o sustancias similares', 'Mielosupresión grave o infecciones graves'],
+    noUsar: ['Alergia al fluorouracilo', 'Deficiencia completa de la enzima DPD', 'Tratamiento con brivudina o sustancias similares, ahora o en las últimas 4 semanas', 'Médula ósea muy deprimida por tratamientos previos, o debilidad extrema', 'Infecciones graves, como herpes zóster o varicela', 'Enfermedad grave del hígado', 'Lactancia'],
     frecuentes: 'Los más frecuentes son la disminución de las defensas, las llagas en la boca, la diarrea, las náuseas, el síndrome mano-pie y la caída del cabello.',
     alarma: ['Diarrea intensa o llagas que no te dejan comer ni beber', 'Dolor en el pecho durante o después de la infusión', 'Palmas o plantas dolorosas, hinchadas o con ampollas', FIEBRE],
     cuidados: ['Antes de empezar se puede estudiar la enzima DPD: si falta, la toxicidad es muy grave [1].', 'Si tomas warfarina, avisa: el fluorouracilo aumenta su efecto [1].', 'Si llevas una bomba en casa, aprende qué hacer si se desconecta o se derrama, y cómo desechar los residuos.'],
-    embarazo: 'Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después. No se debe amamantar durante el tratamiento [1].',
+    embarazo: 'Puede dañar al feto; mujeres y hombres deben evitar un embarazo y usar anticoncepción eficaz durante el tratamiento y hasta al menos 6 meses después. Está contraindicado durante la lactancia [1].',
     conserva: null,
     faq: [
       ['¿Qué es la bomba de infusión del 5-FU?', 'Es un dispositivo pequeño que pasa el medicamento de forma continua durante uno o varios días mientras estás en casa.'],
@@ -221,7 +221,7 @@ export const ADICIONALES = [
     frecuentes: 'Lo más frecuente es la disminución de glóbulos y plaquetas. También son frecuentes el cansancio, las náuseas, el vómito, las llagas en la boca, la erupción y la pérdida del apetito.',
     alarma: [FIEBRE, 'Erupción con ampollas o descamación', 'Orina escasa o hinchazón', 'Tos o falta de aire nuevas'],
     cuidados: ['No dejes de tomar el ácido fólico ni de aplicarte la vitamina B12: reducen la toxicidad [1].', 'Pregunta antes de usar antiinflamatorios como el ibuprofeno en los días cercanos a la aplicación [1].', HEMOGRAMA],
-    embarazo: 'Se sospecha que causa defectos congénitos graves; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después. La lactancia debe interrumpirse [1].',
+    embarazo: 'Se sospecha que causa defectos congénitos graves; se debe usar anticoncepción eficaz durante el tratamiento y después, 6 meses las mujeres y 3 meses los hombres. La lactancia está contraindicada [1].',
     conserva: null,
     faq: [
       ['¿Por qué tomo ácido fólico con pemetrexed?', 'Porque el ácido fólico y la vitamina B12 reducen la toxicidad sobre la sangre y la boca sin quitarle eficacia.'],
@@ -242,7 +242,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son las náuseas, el vómito, el estreñimiento, la pérdida del apetito, el dolor de cabeza, el cansancio, las convulsiones y la erupción.',
     alarma: [FIEBRE, 'Tos, fiebre y falta de aire: durante la radioterapia combinada se previene una neumonía específica', 'Sangrados o moretones sin causa', 'Piel u ojos amarillos'],
     cuidados: ['Durante la fase con radioterapia se suele indicar un antibiótico para prevenir la neumonía por Pneumocystis [1].', 'Toma el antiemético que te indiquen antes de la cápsula [1].', 'Lávate las manos después de manipular las cápsulas.'],
-    embarazo: 'No debe usarse en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unos meses después; los hombres también deben evitar engendrar un hijo. La lactancia debe interrumpirse [1].',
+    embarazo: 'No debe usarse en el embarazo. Se debe usar anticoncepción eficaz durante el tratamiento y después: al menos 6 meses las mujeres y al menos 3 meses los hombres. La lactancia debe interrumpirse [1].',
     conserva: null,
     faq: [
       ['¿La temozolomida es quimioterapia?', 'Sí, es una quimioterapia oral que actúa en el cerebro.'],
@@ -263,7 +263,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son las llagas en la boca, la erupción, el cansancio, la diarrea, las infecciones, las náuseas, la pérdida del apetito, la anemia, las alteraciones del gusto, la hinchazón y el aumento de la glucosa.',
     alarma: ['Tos, falta de aire o dolor en el pecho: puede haber inflamación del pulmón no infecciosa', FIEBRE, 'Llagas en la boca que no te dejan comer o beber', 'Sed y orina excesivas'],
     cuidados: ['Pregunta por un enjuague bucal sin alcohol para prevenir las llagas desde el inicio [1].', 'No tomes toronja (pomelo) ni su jugo [1].', 'Te harán controles de glucosa, lípidos, riñón y hemograma [1].', 'No te apliques vacunas vivas [1].'],
-    embarazo: 'Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y unas semanas después. Las mujeres no deben amamantar durante el tratamiento ni poco después [1].',
+    embarazo: 'Puede dañar al feto; las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y hasta 8 semanas después. Las mujeres no deben amamantar durante el tratamiento ni en las 2 semanas siguientes a la última dosis [1].',
     conserva: null,
     faq: [
       ['¿Cómo prevengo las llagas con everolimus?', 'Con buena higiene bucal y, si el oncólogo lo indica, un enjuague con corticoide sin alcohol desde el inicio.'],
@@ -326,7 +326,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son la presión alta, la diarrea, la disminución del apetito, la pérdida de peso, el cansancio, las náuseas y la proteína en la orina.',
     alarma: ['Dolor de cabeza muy fuerte, confusión o cambios en la visión', 'Sangrado o heces negras', 'Dolor abdominal intenso', 'Falta de aire o hinchazón de piernas', 'Orina espumosa'],
     cuidados: [PRESION, 'Te harán controles de proteína en la orina, de hígado y de tiroides [1].', 'Avisa antes de una cirugía: puede afectar la cicatrización [1].'],
-    embarazo: 'Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción eficaz durante el tratamiento y un tiempo después. Está contraindicado en la lactancia [1].',
+    embarazo: 'Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción muy eficaz durante el tratamiento y al menos 1 mes después. Si usas pastillas anticonceptivas, suma un método de barrera. Está contraindicado en la lactancia [1].',
     conserva: null,
     faq: [
       ['¿El lenvatinib sube la presión?', 'Sí, es su efecto más frecuente. Se mide desde antes de empezar y se trata si sube.'],
@@ -347,7 +347,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son la diarrea, el cansancio, las náuseas, la disminución del apetito, el síndrome mano-pie, la presión alta, el vómito, la pérdida de peso y el estreñimiento.',
     alarma: ['Sangrado, heces negras o vómito con sangre', 'Dolor abdominal intenso', TROMBOSIS, 'Dolor de cabeza intenso o confusión', 'Dolor en la mandíbula o heridas en la boca que no cierran'],
     cuidados: [PRESION, 'Evita la toronja (pomelo) y su jugo [1].', 'Avisa antes de una cirugía o un procedimiento dental [1].', TOMA_ORAL],
-    embarazo: 'Mostró efectos teratogénicos en animales: no se usa en el embarazo y se debe usar anticoncepción eficaz durante el tratamiento y unos meses después. La lactancia debe interrumpirse durante el tratamiento [1].',
+    embarazo: 'Mostró efectos teratogénicos en animales: no se usa en el embarazo, y mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después. Las pastillas anticonceptivas pueden no bastar: se suma un método de barrera. No se debe amamantar durante el tratamiento ni hasta al menos 4 meses después [1].',
     conserva: null,
     faq: [
       ['¿Cómo tomo el cabozantinib?', 'Una vez al día, sin comer 2 horas antes ni 1 hora después.'],
@@ -368,7 +368,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son la tos, las infecciones respiratorias, la diarrea, la erupción, el dolor articular, la fiebre, el dolor abdominal, el picor y las alteraciones de la tiroides.',
     alarma: INMUNO_ALARMA,
     cuidados: INMUNO_CUIDADOS,
-    embarazo: 'Puede afectar el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y unos meses después. La decisión sobre la lactancia se toma con el médico [1].',
+    embarazo: 'Puede dañar al feto y no se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 3 meses después. La decisión sobre la lactancia se toma con el médico [1].',
     conserva: null,
     faq: [
       ['¿Qué es la consolidación con durvalumab?', 'Es un tratamiento de hasta un año después de la quimiorradioterapia en cáncer de pulmón estadio III, para reducir el riesgo de recaída.'],
@@ -410,7 +410,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son las reacciones a la infusión, el cansancio, las náuseas, la diarrea, el estreñimiento, la fiebre, la falta de aire, la tos, la disminución de glóbulos y plaquetas, la hinchazón y las infecciones respiratorias.',
     alarma: ['Durante o después de la infusión: congestión nasal, tos, garganta irritada, escalofríos, vómito o dificultad para respirar', FIEBRE, 'Sangrados o moretones sin causa'],
     cuidados: ['Antes de empezar te harán la tipificación de la sangre; si necesitas una transfusión, avisa que recibes daratumumab [1].', 'Antes de empezar te harán pruebas de hepatitis B [1].', 'Lleva la tarjeta de información para el paciente.'],
-    embarazo: 'No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unos meses después. La decisión sobre la lactancia se toma con el médico [1].',
+    embarazo: 'No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. La decisión sobre la lactancia se toma con el médico [1].',
     conserva: null,
     faq: [
       ['¿Por qué el daratumumab afecta las transfusiones?', 'Porque se une a los glóbulos rojos y altera la prueba de Coombs indirecta. El banco de sangre puede manejarlo si sabe que lo recibes.'],
@@ -431,7 +431,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son la disminución de neutrófilos, plaquetas y glóbulos rojos, las infecciones, el cansancio, el estreñimiento, la diarrea y el hormigueo en manos y pies.',
     alarma: [TROMBOSIS, FIEBRE, 'Sangrados o moretones sin causa', 'Erupción extensa con ampollas'],
     cuidados: ['Aumenta el riesgo de trombosis: el médico decide si necesitas prevención [1].', 'No dones sangre, semen ni esperma durante el tratamiento ni un tiempo después [1].', 'Devuelve las cápsulas sobrantes a la farmacia [1].'],
-    embarazo: 'Se espera que cause malformaciones: está contraindicada en el embarazo. Las mujeres que pueden quedar embarazadas deben seguir el programa de prevención con anticoncepción y pruebas; los hombres deben usar preservativo. No se recomienda la lactancia [1].',
+    embarazo: 'Se espera que cause malformaciones: está contraindicada en el embarazo. Las mujeres que pueden quedar embarazadas deben seguir el programa de prevención, con pruebas de embarazo y anticoncepción eficaz desde al menos 4 semanas antes del tratamiento hasta al menos 4 semanas después; los hombres deben usar preservativo durante el tratamiento y 7 días más. La decisión sobre la lactancia se toma con el médico, porque puede dañar al bebé [1].',
     conserva: null,
     faq: [
       ['¿La pomalidomida es igual a la lenalidomida?', 'Son de la misma familia, pero la pomalidomida se usa cuando el mieloma ya no responde a la lenalidomida.'],
@@ -452,7 +452,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son la anemia, el cansancio, la disminución de plaquetas, las náuseas, la diarrea, la fiebre, la falta de aire, las infecciones respiratorias, la tos y la hinchazón.',
     alarma: ['Falta de aire, dolor en el pecho, hinchazón de piernas o palpitaciones', 'Dolor de cabeza intenso o presión muy alta', 'Orina escasa', FIEBRE],
     cuidados: [PRESION, 'Bebe los líquidos que te indiquen, salvo que tengas una restricción por el corazón [1].', HEMOGRAMA],
-    embarazo: 'Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y un tiempo después. Está contraindicado en la lactancia [1].',
+    embarazo: 'Puede dañar al feto; las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 1 mes después, y los hombres hasta 3 meses después. Como este medicamento aumenta el riesgo de coágulos, pregunta al médico qué anticonceptivo te conviene: algunos hormonales deben evitarse. La lactancia está contraindicada durante el tratamiento y al menos 2 días después [1].',
     conserva: null,
     faq: [
       ['¿El carfilzomib afecta el corazón?', 'Puede causar insuficiencia cardíaca u otros problemas del corazón. Por eso se vigila la presión y se pregunta por la falta de aire.'],
@@ -473,7 +473,7 @@ export const ADICIONALES = [
     frecuentes: 'Los más frecuentes son las náuseas, el cansancio, la caída del cabello, el vómito, el estreñimiento, la disminución de neutrófilos y glóbulos rojos, la pérdida del apetito y la diarrea.',
     alarma: ['Tos, falta de aire, fiebre u otros síntomas respiratorios nuevos: puede haber enfermedad pulmonar intersticial, que requiere atención urgente', FIEBRE, 'Falta de aire, hinchazón de tobillos o palpitaciones'],
     cuidados: ['Avisa de inmediato cualquier síntoma respiratorio nuevo [1].', 'Te harán controles del corazón y hemogramas [1].', 'Toma los antieméticos como te los indiquen [1].'],
-    embarazo: 'Puede dañar al feto. Mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y varios meses después, según la ficha técnica. No se debe amamantar durante el tratamiento ni un tiempo después [1].',
+    embarazo: 'Puede dañar al feto. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. No se debe amamantar durante el tratamiento ni en los 7 meses siguientes a la última dosis [1].',
     conserva: null,
     faq: [
       ['¿Qué significa HER2 bajo?', 'Es un tumor con poca cantidad de HER2. Antes no se consideraba candidato a tratamientos anti-HER2; el trastuzumab deruxtecán sí está aprobado en algunos de esos casos.'],
@@ -490,11 +490,11 @@ export const ADICIONALES = [
     indicaciones: ['Mielofibrosis (esplenomegalia mieloide)', 'Trombocitemia esencial', 'Policitemia vera cuando la flebotomía sola no la controla', 'Leucemia mieloide crónica, para bajar con rapidez los glóbulos blancos o como tratamiento paliativo', 'Otras indicaciones de la ficha técnica'],
     actua: 'Bloquea una enzima que la célula necesita para fabricar ADN y frena la producción excesiva de células en la médula ósea [1].',
     aplica: ['Se toma por boca, con la dosis que ajusta el hematólogo según los hemogramas', 'Las cápsulas no se abren; lávate las manos después de manipularlas'],
-    noUsar: ['Alergia a la hidroxicarbamida', 'Embarazo y lactancia', 'Úlceras de la piel previas causadas por hidroxicarbamida o interferón, entre otras situaciones de la ficha técnica'],
+    noUsar: ['Alergia a la hidroxicarbamida', 'Embarazo y lactancia', 'Úlceras de la piel previas causadas por hidroxicarbamida o interferón, entre otras situaciones de la ficha técnica', 'Médula ósea deprimida: glóbulos blancos o plaquetas muy bajos, o anemia grave'],
     frecuentes: 'Lo más frecuente es la disminución de glóbulos, plaquetas y defensas. En tratamientos largos pueden aparecer cambios en la piel y las uñas, llagas en la boca, molestias digestivas y úlceras en las piernas.',
     alarma: [FIEBRE, 'Úlceras o heridas en las piernas que no cierran', 'Sangrados o moretones sin causa', 'Lesiones nuevas en la piel'],
     cuidados: [HEMOGRAMA, 'Protégete del sol y revisa tu piel: en tratamientos largos aumenta el riesgo de cáncer de piel [1].', 'Mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento [1].'],
-    embarazo: 'Puede dañar al feto: está contraindicada en el embarazo y la lactancia, porque pasa a la leche [1].',
+    embarazo: 'Puede dañar al feto: está contraindicada en el embarazo y la lactancia, porque pasa a la leche. Se debe usar anticoncepción eficaz durante el tratamiento y después: al menos 6 meses las mujeres y al menos 3 meses los hombres [1].',
     conserva: null,
     faq: [
       ['¿Hidroxiurea e hidroxicarbamida son lo mismo?', 'Sí, son dos nombres del mismo medicamento.'],

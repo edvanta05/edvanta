@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto. Mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y varios meses después, según la ficha técnica. No se debe amamantar durante el tratamiento ni un tiempo después [1].
+Puede dañar al feto. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. No se debe amamantar durante el tratamiento ni en los 7 meses siguientes a la última dosis [1].
 
 ## Trastuzumab deruxtecán en Colombia
 

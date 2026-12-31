@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto. Las mujeres deben evitar el embarazo y usar anticoncepción muy eficaz durante el tratamiento y un tiempo después. Debe suspenderse la lactancia durante el tratamiento [1].
+Puede dañar al feto. Las mujeres deben evitar el embarazo y usar anticoncepción muy eficaz durante el tratamiento y hasta 30 días después; si usan anticonceptivos hormonales, deben sumar un método de barrera. Debe suspenderse la lactancia durante el tratamiento [1].
 
 ## Cómo se guarda
 

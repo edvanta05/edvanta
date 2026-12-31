@@ -5,7 +5,7 @@ El fluorouracilo es una quimioterapia del grupo de las fluoropirimidinas, conoci
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la disminución de las defensas, las llagas en la boca y la diarrea, entre otros.
-> - Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - Puede dañar al feto; mujeres y hombres deben evitar un embarazo y usar anticoncepción eficaz durante el tratamiento y hasta al menos 6 meses después.
 
 ## Para qué sirve el fluorouracilo
 
@@ -37,8 +37,11 @@ No se usa en caso de [1]:
 
 - Alergia al fluorouracilo
 - Deficiencia completa de la enzima DPD
-- Tratamiento con brivudina o sustancias similares
-- Mielosupresión grave o infecciones graves
+- Tratamiento con brivudina o sustancias similares, ahora o en las últimas 4 semanas
+- Médula ósea muy deprimida por tratamientos previos, o debilidad extrema
+- Infecciones graves, como herpes zóster o varicela
+- Enfermedad grave del hígado
+- Lactancia
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
@@ -67,7 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después. No se debe amamantar durante el tratamiento [1].
+Puede dañar al feto; mujeres y hombres deben evitar un embarazo y usar anticoncepción eficaz durante el tratamiento y hasta al menos 6 meses después. Está contraindicado durante la lactancia [1].
 
 ## Fluorouracilo en Colombia
 

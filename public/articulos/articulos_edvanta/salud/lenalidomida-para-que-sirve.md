@@ -67,7 +67,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Está contraindicada en el embarazo: se espera que cause malformaciones graves, como la talidomida. Las mujeres que pueden quedar embarazadas deben usar anticoncepción eficaz y hacerse pruebas de embarazo según el programa; los hombres deben usar preservativo. Debe suspenderse la lactancia durante el tratamiento [1].
+Está contraindicada en el embarazo: se espera que cause malformaciones graves, como la talidomida. Las mujeres que pueden quedar embarazadas deben usar anticoncepción eficaz desde al menos 4 semanas antes del tratamiento hasta al menos 4 semanas después, y hacerse pruebas de embarazo según el programa; los hombres deben usar preservativo durante el tratamiento y al menos 7 días después. Debe suspenderse la lactancia durante el tratamiento [1].
 
 ## Cómo se guarda
 

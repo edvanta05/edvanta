@@ -61,7 +61,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No se recomienda en el embarazo. Las personas en edad fértil deben usar métodos anticonceptivos muy eficaces durante el tratamiento y un tiempo después, según la ficha técnica. No se recomienda la lactancia durante el tratamiento [1].
+No se recomienda en el embarazo. Las personas en edad fértil deben usar métodos anticonceptivos muy eficaces durante el tratamiento y después de la última dosis: al menos 1 mes las mujeres y al menos 4 meses los hombres. No se recomienda la lactancia durante el tratamiento [1].
 
 ## Cómo se guarda
 

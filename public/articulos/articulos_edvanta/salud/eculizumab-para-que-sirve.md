@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Datos de menos de 300 embarazos no muestran más malformaciones; se usa en el embarazo si el beneficio lo justifica. Los datos sugieren que no pasa a la leche, pero son limitados [1].
+Datos de menos de 300 embarazos no muestran más malformaciones; se usa en el embarazo si el beneficio lo justifica. Las mujeres en edad fértil deben considerar un anticonceptivo eficaz hasta al menos 5 meses después de la última dosis. Los datos sugieren que no pasa a la leche, pero son limitados [1].
 
 ## Eculizumab en Colombia
 

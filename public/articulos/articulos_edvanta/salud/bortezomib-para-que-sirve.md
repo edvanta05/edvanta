@@ -5,7 +5,7 @@ El bortezomib es un inhibidor del proteasoma, la «planta de reciclaje» de prot
 > - Se aplica con una inyección en un centro de salud.
 > - Lo formula y lo vigila un especialista en hematología.
 > - Los más frecuentes son las náuseas, la diarrea y el estreñimiento, entre otros.
-> - Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el médico.
+> - Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después.
 
 ## Para qué sirve el bortezomib
 
@@ -66,7 +66,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el médico. La lactancia debe suspenderse durante el tratamiento [1].
+Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. La lactancia debe suspenderse durante el tratamiento [1].
 
 ## Bortezomib en Colombia
 

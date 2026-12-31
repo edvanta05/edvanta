@@ -22,7 +22,7 @@ export const QUIMIOTERAPIA = [
     frecuentes: 'Los más frecuentes son la disminución de las defensas (neutropenia) y la anemia, la caída del cabello, las náuseas, el vómito, la diarrea, las llagas en la boca, el cansancio, la retención de líquidos, los cambios en las uñas, el hormigueo en manos y pies y las reacciones de la piel.',
     alarma: [FIEBRE, 'Hinchazón de piernas, aumento rápido de peso o falta de aire', 'Ronchas, enrojecimiento, dolor en el pecho o dificultad para respirar durante la infusión', 'Diarrea intensa con dolor abdominal o fiebre', VENA],
     cuidados: [HEMOGRAMA, 'Toma el corticoide de premedicación tal como te lo indiquen, aunque te sientas bien [1].', HIGIENE, 'Algunas presentaciones contienen alcohol: pregunta si debes evitar conducir después de la infusión [1].'],
-    embarazo: 'Puede dañar al feto. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 2 meses después; los hombres también deben usar anticoncepción durante el tratamiento y unos meses después. La lactancia debe interrumpirse durante el tratamiento [1].',
+    embarazo: 'Puede dañar al feto. Se debe usar anticoncepción eficaz durante el tratamiento y después: 2 meses las mujeres y 4 meses los hombres. La lactancia debe interrumpirse durante el tratamiento [1].',
     conserva: null,
     faq: [
       ['¿El docetaxel hace caer el cabello?', 'Sí, la caída del cabello es muy frecuente. Suele volver a crecer después de terminar el tratamiento.'],
@@ -43,7 +43,7 @@ export const QUIMIOTERAPIA = [
     frecuentes: 'Los más frecuentes son la disminución de las defensas, la caída del cabello, el hormigueo o adormecimiento en manos y pies, el dolor muscular y articular, las náuseas, el vómito, la diarrea, las llagas en la boca y reacciones alérgicas leves.',
     alarma: ['Enrojecimiento, ronchas, dolor en el pecho o dificultad para respirar durante la infusión', FIEBRE, 'Hormigueo o dolor en manos o pies que te impide abotonarte o caminar', VENA],
     cuidados: [HEMOGRAMA, 'Avisa de cualquier hormigueo: si la neuropatía avanza, el oncólogo puede ajustar la dosis [1].', HIGIENE, NAUSEAS],
-    embarazo: 'Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicado durante la lactancia [1].',
+    embarazo: 'Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 6 meses después. Está contraindicado durante la lactancia [1].',
     conserva: null,
     faq: [
       ['¿Por qué me dan medicamentos antes del paclitaxel?', 'Para prevenir reacciones alérgicas, que pueden ser graves. La premedicación las hace mucho menos frecuentes.'],
@@ -64,7 +64,7 @@ export const QUIMIOTERAPIA = [
     frecuentes: 'Lo más frecuente es la disminución de plaquetas, defensas y glóbulos rojos. También son frecuentes las náuseas, el vómito, las alteraciones de electrolitos como el magnesio, los cambios en la función del riñón y el hormigueo en manos y pies.',
     alarma: [FIEBRE, 'Sangrados, moretones o puntos rojos en la piel', 'Ronchas, picor o dificultad para respirar durante la infusión, sobre todo después de varios ciclos', 'Zumbido en los oídos o pérdida de audición', 'Orina escasa u oscura'],
     cuidados: [HEMOGRAMA, 'No te apliques la vacuna de la fiebre amarilla durante el tratamiento [1].', NAUSEAS, 'Bebe suficientes líquidos, salvo que te indiquen lo contrario.'],
-    embarazo: 'Puede dañar al feto; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Pasa a la leche, por lo que la lactancia debe suspenderse durante el tratamiento [1].',
+    embarazo: 'Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. Pasa a la leche, por lo que la lactancia debe suspenderse durante el tratamiento y hasta 1 mes después [1].',
     conserva: null,
     faq: [
       ['¿Por qué la dosis de carboplatino depende de los riñones?', 'Porque se elimina por la orina. La dosis se calcula para lograr la exposición deseada sin acumular toxicidad.'],
@@ -85,7 +85,7 @@ export const QUIMIOTERAPIA = [
     frecuentes: 'Los más frecuentes son la disminución de glóbulos y plaquetas, la pérdida del apetito, las náuseas, el vómito, la diarrea, la pérdida de audición y el daño del riñón. Estos efectos dependen de la dosis y pueden acumularse.',
     alarma: ['Orina escasa, hinchazón o sed extrema', 'Zumbido en los oídos o dificultad para oír', 'Hormigueo o adormecimiento en manos y pies', 'Vómito que no te deja tomar líquidos', FIEBRE],
     cuidados: ['Bebe los líquidos que te indiquen en los días siguientes a la aplicación [1].', 'Te harán controles del riñón, de los electrolitos y, si es necesario, de la audición [1].', HEMOGRAMA, 'No te apliques la vacuna de la fiebre amarilla [1].'],
-    embarazo: 'Solo se usa en el embarazo si no hay alternativa más segura y el tratamiento no puede esperar. Pasa a la leche: no se debe amamantar durante el tratamiento [1].',
+    embarazo: 'Solo se usa en el embarazo si no hay alternativa más segura y el tratamiento no puede esperar. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. Pasa a la leche: no se debe amamantar durante el tratamiento [1].',
     conserva: null,
     faq: [
       ['¿Por qué me hidratan tanto con cisplatino?', 'Porque el cisplatino puede dañar los riñones. La hidratación ayuda a eliminarlo y los protege.'],
@@ -106,7 +106,7 @@ export const QUIMIOTERAPIA = [
     frecuentes: 'Los más frecuentes son la disminución de defensas, plaquetas y glóbulos rojos, la caída del cabello, las náuseas, el vómito, las llagas en la boca y el cansancio. La orina puede verse roja uno o dos días después de la aplicación.',
     alarma: [FIEBRE, 'Falta de aire, hinchazón de piernas, palpitaciones o cansancio que empeora', VENA, 'Sangrados o moretones sin causa'],
     cuidados: ['La orina rojiza en los días siguientes es esperada y no es sangre; si dura más, avisa [1].', 'Asiste a los controles del corazón aunque no tengas síntomas [1].', HEMOGRAMA, NAUSEAS],
-    embarazo: 'Se sospecha que causa malformaciones; no debe usarse en el embarazo salvo que sea claramente necesario. Las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicada durante la lactancia [1].',
+    embarazo: 'Se sospecha que causa malformaciones; no debe usarse en el embarazo salvo que sea claramente necesario. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. La lactancia está contraindicada durante el tratamiento y al menos dos semanas después de la última dosis [1].',
     conserva: null,
     faq: [
       ['¿Por qué la orina sale roja con doxorrubicina?', 'Porque el medicamento es de color rojo y se elimina por la orina. Es esperado en los días siguientes a la aplicación.'],
@@ -127,7 +127,7 @@ export const QUIMIOTERAPIA = [
     frecuentes: 'Los más frecuentes son la disminución de las defensas, la caída del cabello, las náuseas, el vómito, la fiebre y las infecciones. También puede irritar la vejiga y causar sangre en la orina.',
     alarma: ['Sangre en la orina, dolor o ardor al orinar', FIEBRE, 'Tos o falta de aire nuevas', 'Piel u ojos amarillos o hinchazón del abdomen'],
     cuidados: ['Bebe abundantes líquidos y orina con frecuencia durante y después de la aplicación [1].', HEMOGRAMA, HIGIENE, 'Puede afectar la fertilidad de forma permanente: pregunta por opciones para preservarla antes de empezar [1].'],
-    embarazo: 'Está contraindicada en el embarazo y la lactancia: puede causar malformaciones y pasa a la leche, donde puede afectar al bebé. Las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el médico [1].',
+    embarazo: 'Está contraindicada en el embarazo y la lactancia: puede causar malformaciones y pasa a la leche, donde puede afectar al bebé. Se debe usar anticoncepción eficaz durante el tratamiento y después: 12 meses las mujeres y 6 meses los hombres [1].',
     conserva: null,
     faq: [
       ['¿Por qué debo tomar tanta agua con ciclofosfamida?', 'Porque sus productos se eliminan por la orina e irritan la vejiga. Los líquidos los diluyen y previenen la cistitis con sangre.'],
@@ -148,7 +148,7 @@ export const QUIMIOTERAPIA = [
     frecuentes: 'Los más frecuentes son la diarrea, las náuseas, el vómito, las llagas en la boca, la disminución de defensas y plaquetas, y la neuropatía: hormigueo y sensibilidad al frío en manos, pies, boca y garganta.',
     alarma: ['Sensación de no poder respirar o tragar al tomar algo frío', 'Hormigueo o dolor en manos y pies que dificulta abotonarte o escribir', 'Diarrea o vómito que no te dejan tomar líquidos', 'Ronchas, enrojecimiento o dificultad para respirar durante la infusión', FIEBRE],
     cuidados: ['En los días siguientes evita bebidas y comidas frías, y protege manos y cara del frío [1].', 'Avisa de cualquier hormigueo: el oncólogo puede ajustar la dosis [1].', HEMOGRAMA, NAUSEAS],
-    embarazo: 'No se recomienda en el embarazo; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicado durante la lactancia [1].',
+    embarazo: 'No se recomienda en el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y después: 15 meses las mujeres y 12 meses los hombres. Está contraindicado durante la lactancia [1].',
     conserva: null,
     faq: [
       ['¿Por qué no puedo tomar cosas frías con oxaliplatino?', 'Porque puede producir una neuropatía aguda que se desencadena con el frío, con sensación de ahogo o dificultad para tragar. Dura unos días después de la aplicación.'],
@@ -169,7 +169,7 @@ export const QUIMIOTERAPIA = [
     frecuentes: 'El más frecuente es el dolor en los huesos y los músculos, por lo general leve a moderado, que se controla con analgésicos comunes. También pueden aparecer dolor de cabeza, cansancio y reacciones en el sitio de la inyección.',
     alarma: ['Dolor en la parte alta izquierda del abdomen o en el hombro izquierdo: puede indicar agrandamiento o ruptura del bazo', 'Tos, fiebre y falta de aire', 'Hinchazón generalizada, orina escasa o mareo', 'Ronchas o dificultad para respirar'],
     cuidados: ['Pregunta qué analgésico puedes usar para el dolor de huesos.', 'Si tienes anemia de células falciformes, avísalo [1].', 'Si te cambian de producto (original o biosimilar), anota el nombre y el lote [1].'],
-    embarazo: 'Hay pocos datos en el embarazo; su uso se decide con el médico. Se desconoce si pasa a la leche; la decisión entre lactar o recibir el tratamiento se toma con el médico [1].',
+    embarazo: 'No se recomienda en el embarazo: hay pocos datos y atraviesa la placenta. Se desconoce si pasa a la leche; la decisión entre lactar o recibir el tratamiento se toma con el médico [1].',
     conserva: 'En nevera, entre 2 y 8 °C, sin congelar [1].',
     faq: [
       ['¿Por qué duelen los huesos con filgrastim?', 'Porque la médula ósea, que está dentro de los huesos, trabaja más para producir defensas. Es esperado y suele ceder con analgésicos comunes.'],

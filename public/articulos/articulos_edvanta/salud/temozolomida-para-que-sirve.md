@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No debe usarse en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unos meses después; los hombres también deben evitar engendrar un hijo. La lactancia debe interrumpirse [1].
+No debe usarse en el embarazo. Se debe usar anticoncepción eficaz durante el tratamiento y después: al menos 6 meses las mujeres y al menos 3 meses los hombres. La lactancia debe interrumpirse [1].
 
 ## Temozolomida en Colombia
 

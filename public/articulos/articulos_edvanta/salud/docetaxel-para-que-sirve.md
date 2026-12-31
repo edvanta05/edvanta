@@ -70,7 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 2 meses después; los hombres también deben usar anticoncepción durante el tratamiento y unos meses después. La lactancia debe interrumpirse durante el tratamiento [1].
+Puede dañar al feto. Se debe usar anticoncepción eficaz durante el tratamiento y después: 2 meses las mujeres y 4 meses los hombres. La lactancia debe interrumpirse durante el tratamiento [1].
 
 ## Docetaxel en Colombia
 

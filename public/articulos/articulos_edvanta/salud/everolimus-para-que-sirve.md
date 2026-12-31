@@ -5,7 +5,7 @@ El everolimus es una terapia dirigida oral: un inhibidor de la proteína mTOR. S
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son las llagas en la boca, la erupción y el cansancio, entre otros.
-> - Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y unas semanas después.
+> - Puede dañar al feto; las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y hasta 8 semanas después.
 
 ## Para qué sirve el everolimus
 
@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y unas semanas después. Las mujeres no deben amamantar durante el tratamiento ni poco después [1].
+Puede dañar al feto; las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y hasta 8 semanas después. Las mujeres no deben amamantar durante el tratamiento ni en las 2 semanas siguientes a la última dosis [1].
 
 ## Everolimus en Colombia
 

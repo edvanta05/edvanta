@@ -66,7 +66,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Se espera que cause malformaciones: está contraindicada en el embarazo. Las mujeres que pueden quedar embarazadas deben seguir el programa de prevención con anticoncepción y pruebas; los hombres deben usar preservativo. No se recomienda la lactancia [1].
+Se espera que cause malformaciones: está contraindicada en el embarazo. Las mujeres que pueden quedar embarazadas deben seguir el programa de prevención, con pruebas de embarazo y anticoncepción eficaz desde al menos 4 semanas antes del tratamiento hasta al menos 4 semanas después; los hombres deben usar preservativo durante el tratamiento y 7 días más. La decisión sobre la lactancia se toma con el médico, porque puede dañar al bebé [1].
 
 ## Pomalidomida en Colombia
 

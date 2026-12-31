@@ -34,7 +34,7 @@ No se usa en caso de [1]:
 
 - Alergia a sus componentes
 - Enfermedad grave del hígado (Child-Pugh C)
-- Tratamiento con atazanavir, atorvastatina, simvastatina, dabigatrán, productos con etinilestradiol (como algunos anticonceptivos) o inductores potentes como la rifampicina
+- Tratamiento con atazanavir, atorvastatina, simvastatina, dabigatrán, productos con etinilestradiol (como algunos anticonceptivos) o inductores potentes como la rifampicina, la carbamazepina, la fenitoína o la hierba de San Juan
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 

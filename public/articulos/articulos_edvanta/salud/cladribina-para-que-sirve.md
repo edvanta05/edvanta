@@ -69,7 +69,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Podría causar malformaciones: está contraindicada en el embarazo y la lactancia. Mujeres y hombres deben usar anticoncepción eficaz durante cada curso y al menos 6 meses después de la última dosis del curso [1].
+Podría causar malformaciones: está contraindicada en el embarazo y la lactancia. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 6 meses las mujeres y al menos 3 meses los hombres. No se debe amamantar durante el tratamiento ni hasta una semana después de la última dosis [1].
 
 ## Cómo se guarda
 

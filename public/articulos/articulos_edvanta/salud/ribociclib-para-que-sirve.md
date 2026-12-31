@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede causar daño al feto y no se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unas semanas después. No se debe amamantar durante el tratamiento ni poco después, según indique el médico [1].
+Puede causar daño al feto y no se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 21 días después. No se debe amamantar durante el tratamiento ni en los 21 días siguientes a la última dosis [1].
 
 ## Cómo se guarda
 

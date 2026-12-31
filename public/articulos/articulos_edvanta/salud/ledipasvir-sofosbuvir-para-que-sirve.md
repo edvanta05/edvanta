@@ -5,7 +5,7 @@ La combinación de ledipasvir y sofosbuvir es un tratamiento oral contra la hepa
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en hepatología o infectología.
 > - Los más frecuentes son el cansancio y el dolor de cabeza.
-> - Hay pocos datos en el embarazo; planea el tratamiento con tu médico.
+> - Hay pocos datos en el embarazo; como precaución, es preferible evitarlo y planear el tratamiento con tu médico.
 
 ## Para qué sirve la combinación de ledipasvir y sofosbuvir
 
@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay pocos datos en el embarazo; planea el tratamiento con tu médico. Si se combina con ribavirina, el embarazo debe evitarse con métodos eficaces. La decisión sobre la lactancia se toma con el médico [1].
+Hay pocos datos en el embarazo; como precaución, es preferible evitarlo y planear el tratamiento con tu médico. Si se combina con ribavirina, el embarazo debe evitarse con métodos eficaces. No se debe usar durante la lactancia [1].
 
 ## Cómo se guarda
 

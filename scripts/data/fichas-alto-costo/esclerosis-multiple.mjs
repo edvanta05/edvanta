@@ -62,7 +62,7 @@ export const ESCLEROSIS_MULTIPLE = [
     frecuentes: 'Los más frecuentes son las infecciones respiratorias altas, las reacciones generales a la inyección (fiebre, dolor de cabeza, dolor muscular, escalofríos, cansancio), las reacciones en el sitio de la inyección y las infecciones urinarias.',
     alarma: [INFECCION, LMP, 'Ronchas o dificultad para respirar después de una inyección'],
     cuidados: [HB, VACUNAS, 'Las reacciones a la inyección son más frecuentes con la primera dosis y suelen disminuir.'],
-    embarazo: 'Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y un tiempo después, según indique el neurólogo. Los datos de unos 400 embarazos expuestos no muestran más malformaciones. La lactancia se decide con el médico [1].',
+    embarazo: 'Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 2 meses después de la última dosis. Los datos de unos 400 embarazos expuestos no muestran más malformaciones, pero se evita en el embarazo salvo que el beneficio supere el riesgo. La lactancia se decide con el médico [1].',
     conserva: 'En nevera, entre 2 y 8 °C, sin congelar [1].',
     faq: [
       ['¿El ofatumumab se aplica en casa?', 'Sí. Después de la primera inyección supervisada, se aplica en casa con una pluma, una vez al mes.'],
@@ -100,11 +100,11 @@ export const ESCLEROSIS_MULTIPLE = [
     indicaciones: ['Esclerosis múltiple remitente-recurrente en adultos y en niños de 10 años o más'],
     actua: 'Bloquea una enzima que los linfocitos activados necesitan para multiplicarse. Así baja la inflamación que daña la mielina [1].',
     aplica: ['Se toma por boca una vez al día, con o sin comida', 'Antes y durante el tratamiento se controlan el hígado, la presión y el hemograma [1]'],
-    noUsar: ['Alergia a la teriflunomida', 'Enfermedad grave del hígado', 'Embarazo, o mujeres en edad fértil sin anticoncepción fiable', 'Lactancia', 'Inmunodeficiencia grave, infecciones graves o alteraciones importantes de la médula ósea', 'Enfermedad grave del riñón en diálisis'],
+    noUsar: ['Alergia a la teriflunomida', 'Enfermedad grave del hígado', 'Embarazo, o mujeres en edad fértil sin anticoncepción fiable', 'Lactancia', 'Inmunodeficiencia grave, infecciones graves o alteraciones importantes de la médula ósea', 'Enfermedad grave del riñón en diálisis', 'Proteínas muy bajas en la sangre'],
     frecuentes: 'Los más frecuentes son el dolor de cabeza, la diarrea, el aumento de las enzimas del hígado, las náuseas y el adelgazamiento del cabello.',
     alarma: ['Piel u ojos amarillos, orina oscura o náuseas con dolor abdominal', INFECCION, 'Hormigueo o adormecimiento en manos o pies', 'Ampollas, descamación o llagas en la boca', 'Tos o falta de aire nuevas'],
     cuidados: ['Te harán controles de enzimas del hígado y presión arterial [1].', 'Si buscas un embarazo o hay toxicidad, existe un procedimiento de eliminación acelerada con colestiramina o carbón activado [1].', VACUNAS],
-    embarazo: 'Puede causar defectos graves de nacimiento: está contraindicada en el embarazo y la lactancia. Las mujeres en edad fértil deben usar anticoncepción fiable y planear un embarazo con el neurólogo, que puede indicar el procedimiento de eliminación acelerada [1].',
+    embarazo: 'Puede causar defectos graves de nacimiento: está contraindicada en el embarazo y la lactancia. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y también después, mientras quede medicamento en la sangre: suele tardar unos 8 meses y a veces hasta 2 años. Si planeas un embarazo, el neurólogo puede indicar un procedimiento de eliminación acelerada [1].',
     conserva: 'No requiere condiciones especiales de conservación [1].',
     faq: [
       ['¿La teriflunomida hace caer el cabello?', 'Puede adelgazarlo, sobre todo en los primeros meses. Suele mejorar con el tiempo.'],
@@ -125,7 +125,7 @@ export const ESCLEROSIS_MULTIPLE = [
     frecuentes: 'Los más frecuentes son el enrojecimiento de la piel con calor (rubefacción, en el 35 %), la diarrea, las náuseas y el dolor abdominal. Suelen ser mayores en el primer mes.',
     alarma: [LMP, INFECCION, 'Ronchas, hinchazón de la cara o dificultad para respirar'],
     cuidados: ['Tomarlo con comida reduce el enrojecimiento y las molestias digestivas [1].', 'Te harán hemogramas para vigilar los linfocitos, y controles de riñón e hígado [1].', 'Avisa si aparecen ampollas dolorosas en una franja de la piel (herpes zóster) [1].'],
-    embarazo: 'Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, se usa en el embarazo solo si es claramente necesario. Se desconoce si pasa a la leche; la decisión se toma con el neurólogo [1].',
+    embarazo: 'Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, es preferible evitarlo en el embarazo y se usa solo si es claramente necesario. Se desconoce si pasa a la leche; la decisión se toma con el neurólogo [1].',
     conserva: 'No conservar por encima de 30 °C y guardar en su caja para protegerlo de la luz [1].',
     faq: [
       ['¿Por qué me pongo rojo con el fumarato de dimetilo?', 'La rubefacción es su efecto más frecuente, sobre todo al inicio. Tomarlo con comida ayuda; si es intensa, consulta.'],
@@ -146,7 +146,7 @@ export const ESCLEROSIS_MULTIPLE = [
     frecuentes: 'Los más relevantes son la disminución de linfocitos (linfopenia), que es esperada, y el herpes zóster. También pueden aparecer erupción y caída del cabello.',
     alarma: ['Ampollas dolorosas en una franja de la piel', INFECCION, 'Piel u ojos amarillos', LMP],
     cuidados: ['Te harán hemogramas antes de cada curso y después [1].', 'Antes de empezar se descartan tuberculosis, hepatitis y VIH, y se revisan las defensas contra la varicela [1].', 'Si necesitas una transfusión, avisa: la sangre debe irradiarse [1].', 'Mantén al día los controles de cáncer que te correspondan [1].'],
-    embarazo: 'Podría causar malformaciones: está contraindicada en el embarazo y la lactancia. Mujeres y hombres deben usar anticoncepción eficaz durante cada curso y al menos 6 meses después de la última dosis del curso [1].',
+    embarazo: 'Podría causar malformaciones: está contraindicada en el embarazo y la lactancia. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 6 meses las mujeres y al menos 3 meses los hombres. No se debe amamantar durante el tratamiento ni hasta una semana después de la última dosis [1].',
     conserva: 'En el empaque original, para protegerla de la humedad [1].',
     faq: [
       ['¿La cladribina se toma todos los días?', 'No. Se toma en dos cursos cortos, uno por año, y luego no requiere tratamiento continuo durante dos años.'],

@@ -43,7 +43,7 @@ export const HUERFANAS = [
     frecuentes: 'En la atrofia muscular espinal de inicio temprano, los más frecuentes son la fiebre, la erupción y la diarrea. En la de inicio tardío también son frecuentes el dolor de cabeza y las infecciones respiratorias.',
     alarma: ['Fiebre alta o signos de infección respiratoria', 'Erupción extensa', 'Diarrea con signos de deshidratación'],
     cuidados: ['Guarda la solución preparada en nevera; se usa durante el tiempo que indica la etiqueta (64 días según la ficha técnica) [1].', 'Evita el contacto del producto con la piel y los ojos; si ocurre, lava con agua [1].', 'En hombres puede afectar la fertilidad: consulta antes de empezar si planeas tener hijos [1].'],
-    embarazo: 'No se recomienda en el embarazo. Las personas en edad fértil deben usar métodos anticonceptivos muy eficaces durante el tratamiento y un tiempo después, según la ficha técnica. No se recomienda la lactancia durante el tratamiento [1].',
+    embarazo: 'No se recomienda en el embarazo. Las personas en edad fértil deben usar métodos anticonceptivos muy eficaces durante el tratamiento y después de la última dosis: al menos 1 mes las mujeres y al menos 4 meses los hombres. No se recomienda la lactancia durante el tratamiento [1].',
     conserva: 'El polvo se conserva por debajo de 25 °C; la solución preparada, en nevera entre 2 y 8 °C [1].',
     faq: [
       ['¿El risdiplam se puede mezclar con la leche del bebé?', 'No. No se mezcla con leche ni con fórmula infantil. Se da con la jeringa oral y después se ofrece agua.'],
@@ -64,7 +64,7 @@ export const HUERFANAS = [
     frecuentes: 'Los más frecuentes son el dolor de cabeza, la diarrea, las infecciones respiratorias altas y el aumento de las enzimas del hígado. También puede aparecer erupción.',
     alarma: ['Piel u ojos amarillos, orina oscura, dolor abdominal o pérdida del apetito', 'Tristeza profunda, ansiedad o pensamientos de hacerte daño', 'Erupción extensa'],
     cuidados: ['Evita la toronja (pomelo) y sus jugos [1].', 'Te harán controles de las enzimas del hígado y, en niños, exámenes de los ojos por el riesgo de cataratas [1].', 'Consulta antes de tomar otros medicamentos: algunos antibióticos y antimicóticos cambian su dosis [1].'],
-    embarazo: 'Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, se valora con el especialista. Pasa a la leche y se ha detectado en bebés amamantados: la decisión se toma con el médico [1].',
+    embarazo: 'Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, es preferible evitarlo en el embarazo y se valora con el especialista. Pasa a la leche y se ha detectado en bebés amamantados: la decisión se toma con el médico [1].',
     conserva: 'No requiere condiciones especiales de conservación [1].',
     faq: [
       ['¿Por qué se toma con comida grasa?', 'Porque la grasa aumenta mucho su absorción. Sin ella, el medicamento funciona menos.'],

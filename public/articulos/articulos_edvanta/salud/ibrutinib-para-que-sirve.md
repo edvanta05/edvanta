@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No debe usarse en el embarazo. Las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y unos meses después. Debe suspenderse la lactancia durante el tratamiento [1].
+No debe usarse en el embarazo. Las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y hasta 3 meses después. Debe suspenderse la lactancia durante el tratamiento [1].
 
 ## Cómo se guarda
 

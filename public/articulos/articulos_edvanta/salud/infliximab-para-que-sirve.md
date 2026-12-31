@@ -69,7 +69,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Antes de empezar te harán pruebas para descartar tuberculosis y hepatitis B, porque el tratamiento puede reactivarlas [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
-- Si recibiste infliximab durante el embarazo, avisa al pediatra: el bebé no debe recibir vacunas vivas durante un tiempo después del nacimiento [1].
+- Si recibiste infliximab durante el embarazo, avisa al pediatra: el bebé no debe recibir vacunas vivas en los 12 meses después del nacimiento, salvo que el pediatra indique otra cosa [1].
 - Lleva contigo la tarjeta de información para el paciente y muéstrala en urgencias o en cualquier consulta [1].
 
 ## Embarazo y lactancia

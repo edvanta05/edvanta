@@ -5,7 +5,7 @@ El carboplatino es una quimioterapia derivada del platino que se aplica por la v
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Lo más frecuente es la disminución de plaquetas, defensas y glóbulos rojos.
-> - Puede dañar al feto; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo.
+> - Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres.
 
 ## Para qué sirve el carboplatino
 
@@ -70,7 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Pasa a la leche, por lo que la lactancia debe suspenderse durante el tratamiento [1].
+Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. Pasa a la leche, por lo que la lactancia debe suspenderse durante el tratamiento y hasta 1 mes después [1].
 
 ## Carboplatino en Colombia
 

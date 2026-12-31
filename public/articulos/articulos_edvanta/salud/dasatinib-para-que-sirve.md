@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Se sospecha que causa malformaciones, incluidos defectos del tubo neural; no debe usarse en el embarazo salvo que sea claramente necesario. Las mujeres en edad fértil deben usar anticoncepción eficaz. No se debe amamantar durante el tratamiento [1].
+Se sospecha que causa malformaciones, incluidos defectos del tubo neural; no debe usarse en el embarazo salvo que sea claramente necesario. Las mujeres en edad fértil y los hombres sexualmente activos deben usar anticoncepción eficaz durante el tratamiento. No se debe amamantar durante el tratamiento [1].
 
 ## Cómo se guarda
 

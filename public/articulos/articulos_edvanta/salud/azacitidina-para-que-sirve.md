@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No hay datos suficientes en el embarazo y en animales fue tóxica para la reproducción. Las mujeres deben usar anticoncepción eficaz, y los hombres no deben buscar un embarazo durante el tratamiento y unos meses después. Está contraindicada en la lactancia [1].
+No hay datos suficientes en el embarazo y en animales fue tóxica para la reproducción. Las mujeres deben usar anticoncepción eficaz durante el tratamiento y al menos 6 meses después; los hombres no deben buscar un embarazo durante el tratamiento ni al menos 3 meses después. Está contraindicada en la lactancia [1].
 
 ## Azacitidina en Colombia
 

@@ -5,7 +5,7 @@ El fumarato de dimetilo es un inmunomodulador oral para la esclerosis múltiple.
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en neurología.
 > - Los más frecuentes son el enrojecimiento de la piel con calor (rubefacción, en el 35 %), la diarrea, las náuseas y el dolor abdominal.
-> - Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, se usa en el embarazo solo si es claramente necesario.
+> - Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, es preferible evitarlo en el embarazo y se usa solo si es claramente necesario.
 
 ## Para qué sirve el fumarato de dimetilo
 
@@ -62,7 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, se usa en el embarazo solo si es claramente necesario. Se desconoce si pasa a la leche; la decisión se toma con el neurólogo [1].
+Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, es preferible evitarlo en el embarazo y se usa solo si es claramente necesario. Se desconoce si pasa a la leche; la decisión se toma con el neurólogo [1].
 
 ## Cómo se guarda
 

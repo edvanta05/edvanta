@@ -5,7 +5,7 @@ La combinación de elexacaftor, tezacaftor e ivacaftor es un tratamiento modulad
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en neumología.
 > - Los más frecuentes son el dolor de cabeza, la diarrea, las infecciones respiratorias altas y el aumento de las enzimas del hígado.
-> - Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, se valora con el especialista.
+> - Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, es preferible evitarlo en el embarazo y se valora con el especialista.
 
 ## Para qué sirve la combinación de elexacaftor, tezacaftor e ivacaftor
 
@@ -60,7 +60,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, se valora con el especialista. Pasa a la leche y se ha detectado en bebés amamantados: la decisión se toma con el médico [1].
+Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, es preferible evitarlo en el embarazo y se valora con el especialista. Pasa a la leche y se ha detectado en bebés amamantados: la decisión se toma con el médico [1].
 
 ## Cómo se guarda
 

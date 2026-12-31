@@ -38,6 +38,7 @@ No se usa en caso de [1]:
 - Lactancia
 - Inmunodeficiencia grave, infecciones graves o alteraciones importantes de la médula ósea
 - Enfermedad grave del riñón en diálisis
+- Proteínas muy bajas en la sangre
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
@@ -67,7 +68,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede causar defectos graves de nacimiento: está contraindicada en el embarazo y la lactancia. Las mujeres en edad fértil deben usar anticoncepción fiable y planear un embarazo con el neurólogo, que puede indicar el procedimiento de eliminación acelerada [1].
+Puede causar defectos graves de nacimiento: está contraindicada en el embarazo y la lactancia. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y también después, mientras quede medicamento en la sangre: suele tardar unos 8 meses y a veces hasta 2 años. Si planeas un embarazo, el neurólogo puede indicar un procedimiento de eliminación acelerada [1].
 
 ## Cómo se guarda
 

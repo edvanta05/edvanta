@@ -72,7 +72,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Los registros de más de 2.000 embarazos expuestos no mostraron más malformaciones, pero la decisión de seguir o suspender se toma con el especialista. Las mujeres en edad fértil deben usar un método anticonceptivo y mantenerlo al menos cinco meses después de la última dosis. Pasa a la leche en cantidades muy bajas; consulta antes de lactar [1].
+Los registros de más de 2.000 embarazos expuestos no mostraron más malformaciones, pero la decisión de seguir o suspender se toma con el especialista. Las mujeres en edad fértil deben usar un método anticonceptivo y mantenerlo al menos cinco meses después de la última dosis. Pasa a la leche en cantidades muy bajas y la ficha técnica permite usarlo durante la lactancia; coméntalo antes con tu médico [1].
 
 ## Cómo se guarda
 

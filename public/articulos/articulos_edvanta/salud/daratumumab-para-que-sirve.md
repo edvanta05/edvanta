@@ -5,7 +5,7 @@ El daratumumab es un medicamento biológico: un anticuerpo monoclonal contra la 
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en hematología.
 > - Los más frecuentes son las reacciones a la infusión, el cansancio y las náuseas, entre otros.
-> - No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después.
 
 ## Para qué sirve el daratumumab
 
@@ -62,7 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unos meses después. La decisión sobre la lactancia se toma con el médico [1].
+No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. La decisión sobre la lactancia se toma con el médico [1].
 
 ## Daratumumab en Colombia
 

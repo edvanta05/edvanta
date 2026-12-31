@@ -38,7 +38,8 @@ No se usa en caso de [1]:
 - Enfermedad del hígado
 - Inmunodeficiencia grave o infecciones graves
 - Disminución importante de glóbulos o plaquetas no causada por la artritis
-- Enfermedad grave del riñón
+- Enfermedad moderada o grave del riñón
+- Proteínas muy bajas en la sangre, como en el síndrome nefrótico
 - Embarazo, posibilidad de embarazo sin anticoncepción eficaz y lactancia
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
@@ -69,7 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Está contraindicada en el embarazo porque puede causar malformaciones graves. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta que los niveles en sangre bajen lo suficiente, lo que puede tomar mucho tiempo o requerir el procedimiento de lavado. Los hombres también deben consultar si planean tener hijos. No se usa en la lactancia [1].
+Está contraindicada en el embarazo porque puede causar malformaciones graves. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 2 años después, o hasta 11 días después si se hace el procedimiento de lavado que indica el médico. Los hombres también deben consultar si planean tener hijos. No se usa en la lactancia [1].
 
 ## Leflunomida en Colombia
 

@@ -5,7 +5,7 @@ El paclitaxel es una quimioterapia del grupo de los taxanos que se aplica por la
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la disminución de las defensas, la caída del cabello y el hormigueo o adormecimiento en manos y pies, entre otros.
-> - Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo.
+> - Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 6 meses después.
 
 ## Para qué sirve el paclitaxel
 
@@ -68,7 +68,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicado durante la lactancia [1].
+Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 6 meses después. Está contraindicado durante la lactancia [1].
 
 ## Paclitaxel en Colombia
 

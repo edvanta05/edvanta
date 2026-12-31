@@ -101,7 +101,7 @@ export const ONCOLOGIA_2 = [
     indicaciones: ['Cáncer de próstata hormonosensible metastásico de nuevo diagnóstico de alto riesgo, con deprivación de andrógenos', 'Cáncer de próstata metastásico resistente a la castración, en distintas situaciones según la ficha técnica'],
     actua: 'Bloquea la enzima CYP17, necesaria para fabricar andrógenos en los testículos, las suprarrenales y el tumor. Como también altera otras hormonas suprarrenales, se combina con prednisona o prednisolona [1].',
     aplica: ['Se toma por boca una vez al día, sin alimentos: la comida aumenta mucho su absorción [1]', 'Se toma con el estómago vacío: al menos dos horas después de comer, y sin comer nada durante al menos una hora después [1]', 'Se acompaña siempre de prednisona o prednisolona'],
-    noUsar: ['Alergia a la abiraterona', 'Mujeres embarazadas o que puedan estarlo', 'Enfermedad grave del hígado (clase C de Child-Pugh)'],
+    noUsar: ['Alergia a la abiraterona', 'Mujeres embarazadas o que puedan estarlo', 'Enfermedad grave del hígado (clase C de Child-Pugh)', 'Tratamiento con radio-223, otro medicamento para el cáncer de próstata'],
     frecuentes: 'Los más frecuentes son la hinchazón de las piernas, el potasio bajo, la presión alta, la infección urinaria y la elevación de las enzimas del hígado.',
     alarma: ['Debilidad muscular, calambres o palpitaciones: pueden indicar potasio bajo', 'Piel u ojos amarillos, orina oscura o dolor en el lado derecho del abdomen', 'Falta de aire o hinchazón que aumenta'],
     cuidados: ['Te harán controles de presión, potasio y enzimas del hígado, más seguidos al inicio [1].', 'No suspendas la prednisona por tu cuenta [1].', 'Si tienes diabetes, vigila la glucosa con más frecuencia [1].'],
@@ -126,7 +126,7 @@ export const ONCOLOGIA_2 = [
     frecuentes: 'Los más frecuentes son la diarrea, las náuseas, el vómito, las llagas en la boca, el cansancio y el síndrome mano-pie (enrojecimiento, dolor y descamación de palmas y plantas).',
     alarma: ['Diarrea de más de 4 deposiciones al día por encima de lo habitual, o diarrea en la noche', 'Vómito que no permite tomar líquidos', 'Palmas o plantas dolorosas, hinchadas o con ampollas', 'Dolor en el pecho', FIEBRE],
     cuidados: ['Antes de empezar se puede estudiar la enzima DPD: si falta, la quimioterapia es muy tóxica [1].', 'Si tomas warfarina, avisa: la capecitabina aumenta su efecto y el riesgo de sangrado [1].', 'Hidrata manos y pies, evita el calor y la fricción, y usa zapatos cómodos.'],
-    embarazo: 'Puede dañar al feto. Las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 6 meses después; los hombres con pareja que pueda quedar embarazada, hasta 3 meses después. No se debe amamantar durante el tratamiento [1].',
+    embarazo: 'Está contraindicada en el embarazo porque puede dañar al feto. Las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 6 meses después; los hombres con pareja que pueda quedar embarazada, hasta 3 meses después. No se debe amamantar durante el tratamiento ni hasta 2 semanas después de la última dosis [1].',
     conserva: 'Conservar por debajo de 25 °C [1].',
     faq: [
       ['¿La capecitabina es quimioterapia?', 'Sí. Es quimioterapia oral: el cuerpo la convierte en fluorouracilo. Requiere los mismos controles que la quimioterapia por la vena.'],
@@ -168,7 +168,7 @@ export const ONCOLOGIA_2 = [
     frecuentes: 'Los más frecuentes son la disminución de neutrófilos, plaquetas y glóbulos rojos, las infecciones, la diarrea, el estreñimiento, el cansancio, los calambres y la erupción.',
     alarma: [TROMBOSIS, FIEBRE, 'Sangrados o moretones sin causa', 'Erupción extensa con ampollas'],
     cuidados: ['Aumenta el riesgo de trombosis: el médico decide si necesitas un anticoagulante preventivo [1].', 'No dones sangre, semen ni esperma durante el tratamiento ni al menos 7 días después de suspenderlo [1].', 'No compartas las cápsulas y devuelve las que sobren a la farmacia [1].'],
-    embarazo: 'Está contraindicada en el embarazo: se espera que cause malformaciones graves, como la talidomida. Las mujeres que pueden quedar embarazadas deben usar anticoncepción eficaz y hacerse pruebas de embarazo según el programa; los hombres deben usar preservativo. Debe suspenderse la lactancia durante el tratamiento [1].',
+    embarazo: 'Está contraindicada en el embarazo: se espera que cause malformaciones graves, como la talidomida. Las mujeres que pueden quedar embarazadas deben usar anticoncepción eficaz desde al menos 4 semanas antes del tratamiento hasta al menos 4 semanas después, y hacerse pruebas de embarazo según el programa; los hombres deben usar preservativo durante el tratamiento y al menos 7 días después. Debe suspenderse la lactancia durante el tratamiento [1].',
     conserva: 'No requiere condiciones especiales de conservación [1].',
     faq: [
       ['¿Por qué me piden pruebas de embarazo con lenalidomida?', 'Porque es pariente de la talidomida y puede causar malformaciones graves. El programa de prevención lo exige antes y durante el tratamiento.'],
@@ -189,7 +189,7 @@ export const ONCOLOGIA_2 = [
     frecuentes: 'Los más frecuentes son las náuseas, la diarrea, el estreñimiento, el cansancio, la neuropatía periférica (hormigueo o dolor en manos y pies), la disminución de plaquetas y glóbulos, la fiebre y el herpes zóster.',
     alarma: ['Hormigueo, ardor, dolor o adormecimiento en manos o pies que empeora', 'Mareo o desmayo al ponerte de pie', 'Falta de aire o hinchazón de piernas', 'Ampollas dolorosas en una franja de la piel', FIEBRE],
     cuidados: ['Te pueden indicar un antiviral para prevenir el herpes zóster [1].', 'Bebe suficientes líquidos y levántate despacio para evitar mareos [1].', 'Avisa pronto de cualquier hormigueo: ajustar la dosis a tiempo evita que la neuropatía avance [1].'],
-    embarazo: 'Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el médico. La lactancia debe suspenderse durante el tratamiento [1].',
+    embarazo: 'Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. La lactancia debe suspenderse durante el tratamiento [1].',
     conserva: null,
     faq: [
       ['¿El bortezomib es quimioterapia?', 'Es una terapia dirigida contra el proteasoma. Suele combinarse con otros medicamentos del mieloma.'],
@@ -210,7 +210,7 @@ export const ONCOLOGIA_2 = [
     frecuentes: 'Los más frecuentes son la diarrea, la neutropenia, el dolor muscular y óseo, los moretones y otros sangrados, la erupción, las náuseas, la disminución de plaquetas, el dolor articular y las infecciones respiratorias.',
     alarma: ['Sangrado que no para, heces negras, orina con sangre o dolor de cabeza intenso', 'Palpitaciones, mareo o falta de aire: puede causar fibrilación auricular', 'Debilidad de un lado del cuerpo o dificultad para hablar', FIEBRE],
     cuidados: ['Avisa antes de cualquier cirugía o procedimiento: suele suspenderse unos días antes y después por el riesgo de sangrado [1].', 'No tomes toronja (pomelo) ni su jugo, ni naranja amarga, ni hierba de San Juan [1].', 'Si tomas anticoagulantes, antiagregantes o suplementos como aceite de pescado o vitamina E, avisa [1].', 'Mide tu presión arterial: puede subir [1].'],
-    embarazo: 'No debe usarse en el embarazo. Las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y unos meses después. Debe suspenderse la lactancia durante el tratamiento [1].',
+    embarazo: 'No debe usarse en el embarazo. Las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y hasta 3 meses después. Debe suspenderse la lactancia durante el tratamiento [1].',
     conserva: 'No requiere condiciones especiales de conservación [1].',
     faq: [
       ['¿El ibrutinib aumenta los sangrados?', 'Sí, aumenta el riesgo de moretones y sangrados. Avisa si tomas anticoagulantes o suplementos y antes de cualquier procedimiento.'],
@@ -231,7 +231,7 @@ export const ONCOLOGIA_2 = [
     frecuentes: 'Los más frecuentes son la neutropenia, la diarrea, las náuseas, la anemia, las infecciones respiratorias, el cansancio y alteraciones de electrolitos.',
     alarma: ['Fiebre, escalofríos, náuseas, vómito, confusión, falta de aire, convulsiones, latidos irregulares, orina oscura o turbia, cansancio inusual o dolor muscular en los primeros días: pueden ser signos de lisis tumoral', FIEBRE],
     cuidados: ['Bebe la cantidad de agua que te indiquen, sobre todo dos días antes y durante los días de aumento de dosis [1].', 'Evita la toronja (pomelo), la naranja amarga y la carambola [1].', 'No te apliques vacunas vivas sin consultar [1].', OTROS_MEDICAMENTOS],
-    embarazo: 'Puede dañar al feto. Las mujeres deben evitar el embarazo y usar anticoncepción muy eficaz durante el tratamiento y un tiempo después. Debe suspenderse la lactancia durante el tratamiento [1].',
+    embarazo: 'Puede dañar al feto. Las mujeres deben evitar el embarazo y usar anticoncepción muy eficaz durante el tratamiento y hasta 30 días después; si usan anticonceptivos hormonales, deben sumar un método de barrera. Debe suspenderse la lactancia durante el tratamiento [1].',
     conserva: 'No requiere condiciones especiales de conservación [1].',
     faq: [
       ['¿Qué es el síndrome de lisis tumoral?', 'Es la liberación brusca del contenido de muchas células malignas que mueren a la vez. Puede afectar el riñón y el corazón; por eso la dosis se sube despacio y se vigila con exámenes.'],

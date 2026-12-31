@@ -5,7 +5,7 @@ La combinación de sofosbuvir y velpatasvir es un tratamiento oral contra la hep
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en hepatología o infectología.
 > - En los estudios clínicos no se identificaron reacciones adversas propias del medicamento.
-> - Hay pocos datos en el embarazo; planea el tratamiento con tu médico.
+> - Hay pocos datos y, como precaución, no se recomienda en el embarazo; planea el tratamiento con tu médico.
 
 ## Para qué sirve la combinación de sofosbuvir y velpatasvir
 
@@ -62,7 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay pocos datos en el embarazo; planea el tratamiento con tu médico. Se desconoce si pasa a la leche humana; en animales sí pasa, y la decisión se toma con el médico. Si se combina con ribavirina, el embarazo debe evitarse con métodos eficaces [1].
+Hay pocos datos y, como precaución, no se recomienda en el embarazo; planea el tratamiento con tu médico. No se debe usar durante la lactancia. Si se combina con ribavirina, el embarazo debe evitarse con métodos eficaces [1].
 
 ## Cómo se guarda
 

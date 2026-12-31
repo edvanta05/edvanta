@@ -5,7 +5,7 @@ El belimumab es un medicamento biológico: un anticuerpo monoclonal que bloquea 
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en reumatología o nefrología.
 > - Los más frecuentes son las infecciones (bronquitis, infecciones urinarias y respiratorias), la diarrea, las náuseas y las reacciones a la infusión o a la inyección.
-> - Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y un tiempo después, según indique el especialista.
+> - Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después.
 
 ## Para qué sirve el belimumab
 
@@ -62,7 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y un tiempo después, según indique el especialista. La decisión sobre la lactancia se toma con el médico [1].
+Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después. La decisión sobre la lactancia se toma con el médico [1].
 
 ## Belimumab en Colombia
 

@@ -5,7 +5,7 @@ La capecitabina es una quimioterapia oral: un profármaco que el cuerpo conviert
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la diarrea, las náuseas y el vómito, entre otros.
-> - Puede dañar al feto.
+> - Está contraindicada en el embarazo porque puede dañar al feto.
 
 ## Para qué sirve la capecitabina
 
@@ -70,7 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto. Las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 6 meses después; los hombres con pareja que pueda quedar embarazada, hasta 3 meses después. No se debe amamantar durante el tratamiento [1].
+Está contraindicada en el embarazo porque puede dañar al feto. Las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 6 meses después; los hombres con pareja que pueda quedar embarazada, hasta 3 meses después. No se debe amamantar durante el tratamiento ni hasta 2 semanas después de la última dosis [1].
 
 ## Cómo se guarda
 

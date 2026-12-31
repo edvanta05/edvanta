@@ -39,6 +39,7 @@ No se usa en caso de [1]:
 - Alergia a la hidroxicarbamida
 - Embarazo y lactancia
 - Úlceras de la piel previas causadas por hidroxicarbamida o interferón, entre otras situaciones de la ficha técnica
+- Médula ósea deprimida: glóbulos blancos o plaquetas muy bajos, o anemia grave
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
@@ -67,7 +68,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto: está contraindicada en el embarazo y la lactancia, porque pasa a la leche [1].
+Puede dañar al feto: está contraindicada en el embarazo y la lactancia, porque pasa a la leche. Se debe usar anticoncepción eficaz durante el tratamiento y después: al menos 6 meses las mujeres y al menos 3 meses los hombres [1].
 
 ## Hidroxicarbamida (hidroxiurea) en Colombia
 

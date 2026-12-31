@@ -5,7 +5,7 @@ El pemetrexed es una quimioterapia antifolato que se aplica por la vena. Sirve p
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Lo más frecuente es la disminución de glóbulos y plaquetas.
-> - Se sospecha que causa defectos congénitos graves; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - Se sospecha que causa defectos congénitos graves; se debe usar anticoncepción eficaz durante el tratamiento y después, 6 meses las mujeres y 3 meses los hombres.
 
 ## Para qué sirve el pemetrexed
 
@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Se sospecha que causa defectos congénitos graves; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después. La lactancia debe interrumpirse [1].
+Se sospecha que causa defectos congénitos graves; se debe usar anticoncepción eficaz durante el tratamiento y después, 6 meses las mujeres y 3 meses los hombres. La lactancia está contraindicada [1].
 
 ## Pemetrexed en Colombia
 

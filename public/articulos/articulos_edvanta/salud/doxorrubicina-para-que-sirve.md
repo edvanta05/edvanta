@@ -72,7 +72,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Se sospecha que causa malformaciones; no debe usarse en el embarazo salvo que sea claramente necesario. Las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicada durante la lactancia [1].
+Se sospecha que causa malformaciones; no debe usarse en el embarazo salvo que sea claramente necesario. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. La lactancia está contraindicada durante el tratamiento y al menos dos semanas después de la última dosis [1].
 
 ## Doxorrubicina en Colombia
 

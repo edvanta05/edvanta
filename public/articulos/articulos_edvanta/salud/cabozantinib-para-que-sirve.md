@@ -5,7 +5,7 @@ El cabozantinib es una terapia dirigida oral: un inhibidor de varias tirosina ci
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la diarrea, el cansancio y las náuseas, entre otros.
-> - Mostró efectos teratogénicos en animales: no se usa en el embarazo y se debe usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - Mostró efectos teratogénicos en animales: no se usa en el embarazo, y mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después.
 
 ## Para qué sirve el cabozantinib
 
@@ -67,7 +67,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Mostró efectos teratogénicos en animales: no se usa en el embarazo y se debe usar anticoncepción eficaz durante el tratamiento y unos meses después. La lactancia debe interrumpirse durante el tratamiento [1].
+Mostró efectos teratogénicos en animales: no se usa en el embarazo, y mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después. Las pastillas anticonceptivas pueden no bastar: se suma un método de barrera. No se debe amamantar durante el tratamiento ni hasta al menos 4 meses después [1].
 
 ## Cabozantinib en Colombia
 

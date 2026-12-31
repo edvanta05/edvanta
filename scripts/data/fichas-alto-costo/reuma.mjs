@@ -40,7 +40,7 @@ export const REUMA = [
     frecuentes: 'Entre los más frecuentes están las infecciones respiratorias (como resfriados y sinusitis), las reacciones en el sitio de la inyección (enrojecimiento, picor o dolor), el dolor de cabeza, el dolor abdominal, las náuseas, el dolor muscular, la erupción en la piel y alteraciones en exámenes de sangre como anemia o aumento de los lípidos.',
     alarma: ALARMA_TNF,
     cuidados: [TB_HB, VACUNAS_VIVAS, TARJETA, CIRUGIA],
-    embarazo: 'Los registros de más de 2.000 embarazos expuestos no mostraron más malformaciones, pero la decisión de seguir o suspender se toma con el especialista. Las mujeres en edad fértil deben usar un método anticonceptivo y mantenerlo al menos cinco meses después de la última dosis. Pasa a la leche en cantidades muy bajas; consulta antes de lactar [1].',
+    embarazo: 'Los registros de más de 2.000 embarazos expuestos no mostraron más malformaciones, pero la decisión de seguir o suspender se toma con el especialista. Las mujeres en edad fértil deben usar un método anticonceptivo y mantenerlo al menos cinco meses después de la última dosis. Pasa a la leche en cantidades muy bajas y la ficha técnica permite usarlo durante la lactancia; coméntalo antes con tu médico [1].',
     conserva: 'En nevera, entre 2 y 8 °C, sin congelar y en su caja para protegerlo de la luz. Si viajas, pregunta cuánto tiempo puede estar fuera de la nevera la presentación que usas [1].',
     faq: [
       ['¿El adalimumab baja las defensas?', 'Sí, reduce una parte de la respuesta inmune. Por eso se descartan la tuberculosis y la hepatitis B antes de empezar y se vigilan las infecciones durante el tratamiento.'],
@@ -102,7 +102,7 @@ export const REUMA = [
     noUsar: ['Alergia al infliximab, a proteínas de ratón o a los componentes del producto', 'Tuberculosis u otras infecciones graves, como sepsis, abscesos o infecciones oportunistas', 'Insuficiencia cardíaca moderada o grave'],
     frecuentes: 'Los más frecuentes son las infecciones respiratorias altas, las infecciones por virus (como la gripe o el herpes) y el dolor de cabeza. Durante la infusión pueden aparecer reacciones como fiebre, escalofríos, picor o ronchas.',
     alarma: [...ALARMA_TNF.slice(0, 4), 'Fiebre, dolor de articulaciones, erupción o hinchazón días después de una infusión'],
-    cuidados: [TB_HB, VACUNAS_VIVAS, 'Si recibiste infliximab durante el embarazo, avisa al pediatra: el bebé no debe recibir vacunas vivas durante un tiempo después del nacimiento [1].', TARJETA],
+    cuidados: [TB_HB, VACUNAS_VIVAS, 'Si recibiste infliximab durante el embarazo, avisa al pediatra: el bebé no debe recibir vacunas vivas en los 12 meses después del nacimiento, salvo que el pediatra indique otra cosa [1].', TARJETA],
     embarazo: 'Los datos de cerca de 1.100 embarazos expuestos en el primer trimestre no mostraron más malformaciones, pero el medicamento atraviesa la placenta. Las mujeres en edad fértil deben usar anticonceptivos hasta al menos 6 meses después de la última dosis. Se detecta en la leche en niveles bajos; consulta antes de lactar [1].',
     conserva: null,
     faq: [
@@ -145,7 +145,7 @@ export const REUMA = [
     frecuentes: 'El más frecuente es la infección respiratoria alta (resfriado, faringitis, rinitis). También son frecuentes otras infecciones, la elevación de enzimas del hígado, el mareo, el dolor de cabeza y las reacciones en el sitio de la inyección.',
     alarma: ALARMA_TNF,
     cuidados: [TB_HB, VACUNAS_VIVAS, TARJETA, CIRUGIA],
-    embarazo: 'Hay datos de unos 400 embarazos expuestos; la decisión de usarlo se toma con el especialista. Las mujeres no deben amamantar durante el tratamiento ni hasta al menos 6 meses después de la última dosis [1].',
+    embarazo: 'Hay datos de unos 400 embarazos expuestos; la decisión de usarlo se toma con el especialista. Las mujeres en edad fértil deben usar anticoncepción durante el tratamiento y al menos 6 meses después, y no deben amamantar en ese mismo plazo [1].',
     conserva: 'En nevera, entre 2 y 8 °C, sin congelar y en su caja para protegerlo de la luz [1].',
     faq: [
       ['¿Qué hago si olvido la dosis mensual de golimumab?', 'Aplícala apenas lo recuerdes y pregunta a tu equipo cómo ajustar las siguientes fechas. No te apliques dos dosis juntas.'],
@@ -171,7 +171,7 @@ export const REUMA = [
       'Ronchas, hinchazón de la cara o dificultad para respirar',
     ],
     cuidados: ['Antes de empezar te harán pruebas para descartar tuberculosis [1].', 'Te harán controles de enzimas del hígado, glóbulos blancos, plaquetas y colesterol [1].', VACUNAS_VIVAS, 'Como puede ocultar la fiebre, consulta ante cualquier malestar aunque no tengas temperatura alta.'],
-    embarazo: 'No hay datos suficientes en embarazadas y no se debe usar durante el embarazo salvo que sea claramente necesario. Se desconoce si pasa a la leche; la decisión entre lactar o seguir el tratamiento se toma con el médico [1].',
+    embarazo: 'No hay datos suficientes en embarazadas y no se debe usar durante el embarazo salvo que sea claramente necesario. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. Se desconoce si pasa a la leche; la decisión entre lactar o seguir el tratamiento se toma con el médico [1].',
     conserva: 'En nevera, entre 2 y 8 °C, sin congelar. Fuera de la nevera, la jeringa precargada puede conservarse hasta 2 semanas a temperatura ambiente controlada, según su ficha técnica [1].',
     faq: [
       ['¿Por qué el tocilizumab puede ocultar una infección?', 'Porque bloquea la IL-6, que produce la fiebre y eleva marcadores como la PCR. Una infección puede avanzar sin esos signos de alarma.'],
@@ -192,7 +192,7 @@ export const REUMA = [
     frecuentes: 'Los más frecuentes son las infecciones respiratorias altas, el dolor de cabeza, el mareo, las náuseas, la tos, la presión alta y el cansancio.',
     alarma: ['Fiebre, tos persistente o cualquier signo de infección', 'Confusión, problemas de memoria, dificultad para caminar o cambios en la visión, aunque sean raros', 'Ronchas, hinchazón de la cara o dificultad para respirar'],
     cuidados: ['Antes de empezar te harán pruebas de tuberculosis y hepatitis [1].', 'No se combina con anti-TNF como adalimumab o etanercept [1].', VACUNAS_VIVAS, 'Si tienes diabetes y usas glucómetro, pregunta: la presentación para infusión puede alterar algunas mediciones de glucosa [1].'],
-    embarazo: 'No hay datos suficientes en embarazadas; su uso se decide con el especialista. Debe suspenderse la lactancia durante el tratamiento y hasta 14 semanas después de la última dosis [1].',
+    embarazo: 'No hay datos suficientes en embarazadas; su uso se decide con el especialista. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 14 semanas después de la última dosis. En ese mismo plazo debe suspenderse la lactancia [1].',
     conserva: 'En nevera, entre 2 y 8 °C, sin congelar y en su caja para protegerlo de la luz [1].',
     faq: [
       ['¿El abatacept es un anti-TNF?', 'No. Actúa sobre los linfocitos T. Por eso puede servir cuando los anti-TNF no funcionaron, y no se combina con ellos.'],
@@ -213,7 +213,7 @@ export const REUMA = [
     frecuentes: 'Los más frecuentes son las infecciones respiratorias altas, la neumonía, el herpes zóster, el dolor de cabeza, la presión alta, las náuseas, la diarrea y alteraciones en exámenes de sangre.',
     alarma: ['Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina: pueden ser signos de trombosis', 'Dolor en el pecho que se extiende al brazo o la mandíbula', 'Fiebre, tos o signos de infección', 'Ampollas dolorosas en una franja de la piel (herpes zóster)', 'Dolor abdominal intenso o fiebre con cambios en las deposiciones'],
     cuidados: ['Si tienes 65 años o más, fumas o tienes factores de riesgo cardiovascular, el especialista valora con más cuidado si es la mejor opción [1].', TB_HB, VACUNAS_VIVAS, 'Te harán controles de glóbulos blancos, hemoglobina, enzimas del hígado y lípidos [1].'],
-    embarazo: 'Está contraindicado durante el embarazo y la lactancia. Las mujeres en edad fértil deben usar un anticonceptivo eficaz durante el tratamiento y unas semanas después, según indique el médico [1].',
+    embarazo: 'Está contraindicado durante el embarazo y la lactancia. Las mujeres en edad fértil deben usar un anticonceptivo eficaz durante el tratamiento y al menos 4 semanas después [1].',
     conserva: 'No requiere nevera. Se guarda en su empaque original para protegerlo de la humedad [1].',
     faq: [
       ['¿El tofacitinib es un biológico?', 'No. Es una molécula pequeña que se toma por boca. Actúa dentro de la célula, a diferencia de los biológicos inyectables.'],
@@ -272,11 +272,11 @@ export const REUMA = [
     indicaciones: ['Artritis reumatoide activa del adulto', 'Artritis psoriásica activa'],
     actua: 'Su metabolito activo frena la multiplicación de los linfocitos, unas células de defensa que mantienen la inflamación de las articulaciones [1].',
     aplica: ['Se toma por boca, una vez al día', 'Al inicio se puede usar una dosis de carga durante pocos días, según el especialista', 'Antes y durante el tratamiento se controlan las enzimas del hígado y el hemograma [1]'],
-    noUsar: ['Alergia a la leflunomida o a la teriflunomida', 'Enfermedad del hígado', 'Inmunodeficiencia grave o infecciones graves', 'Disminución importante de glóbulos o plaquetas no causada por la artritis', 'Enfermedad grave del riñón', 'Embarazo, posibilidad de embarazo sin anticoncepción eficaz y lactancia'],
+    noUsar: ['Alergia a la leflunomida o a la teriflunomida', 'Enfermedad del hígado', 'Inmunodeficiencia grave o infecciones graves', 'Disminución importante de glóbulos o plaquetas no causada por la artritis', 'Enfermedad moderada o grave del riñón', 'Proteínas muy bajas en la sangre, como en el síndrome nefrótico', 'Embarazo, posibilidad de embarazo sin anticoncepción eficaz y lactancia'],
     frecuentes: 'Los más frecuentes son la diarrea, las náuseas, el dolor abdominal, la presión alta, el dolor de cabeza, el mareo, la caída leve del cabello, la erupción y la elevación de las enzimas del hígado.',
     alarma: ['Coloración amarilla de la piel o los ojos, orina oscura o dolor en el lado derecho del abdomen', 'Fiebre, dolor de garganta o infecciones repetidas', 'Ampollas, descamación o llagas en la boca', 'Tos o falta de aire nuevas', 'Hormigueo o adormecimiento en manos o pies'],
     cuidados: ['Te harán controles de enzimas del hígado, hemograma y presión arterial [1].', 'Evita el alcohol o redúcelo al mínimo, por el riesgo para el hígado.', VACUNAS_VIVAS],
-    embarazo: 'Está contraindicada en el embarazo porque puede causar malformaciones graves. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta que los niveles en sangre bajen lo suficiente, lo que puede tomar mucho tiempo o requerir el procedimiento de lavado. Los hombres también deben consultar si planean tener hijos. No se usa en la lactancia [1].',
+    embarazo: 'Está contraindicada en el embarazo porque puede causar malformaciones graves. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 2 años después, o hasta 11 días después si se hace el procedimiento de lavado que indica el médico. Los hombres también deben consultar si planean tener hijos. No se usa en la lactancia [1].',
     conserva: null,
     faq: [
       ['¿Qué es el «lavado» de la leflunomida?', 'Es un tratamiento corto con colestiramina o carbón activado que acelera la eliminación del medicamento. Se usa si hay toxicidad o si se busca un embarazo.'],
@@ -297,7 +297,7 @@ export const REUMA = [
     frecuentes: 'Los más frecuentes son las reacciones durante la infusión (fiebre, escalofríos, temblor, picor), las infecciones bacterianas y virales, la disminución de glóbulos blancos y el dolor de cabeza.',
     alarma: ['Durante o después de la infusión: dificultad para respirar, hinchazón de la cara, mareo o dolor en el pecho', 'Fiebre o signos de infección', 'Confusión, pérdida de memoria, problemas para caminar o cambios en la visión', 'Ampollas o descamación de la piel', 'Coloración amarilla de la piel o los ojos'],
     cuidados: ['Antes de empezar te harán pruebas de hepatitis B, porque puede reactivarla [1].', 'Las vacunas de virus vivos no se recomiendan durante el tratamiento ni mientras los linfocitos B estén bajos [1].', 'Si tomas medicamentos para la presión, pregunta si debes suspenderlos el día de la infusión: puede bajar la presión [1].'],
-    embarazo: 'Atraviesa la placenta y puede bajar los linfocitos B del bebé. Las mujeres en edad fértil deben usar anticonceptivos eficaces durante el tratamiento y hasta 12 meses después. En la lactancia pasa en cantidades muy bajas; la decisión se toma con el médico [1].',
+    embarazo: 'Atraviesa la placenta y puede bajar los linfocitos B del bebé: no debe usarse en el embarazo salvo que el beneficio supere el riesgo. Las mujeres en edad fértil deben usar anticonceptivos eficaces durante el tratamiento y hasta 12 meses después. No se recomienda amamantar durante el tratamiento ni, idealmente, en los 6 meses siguientes [1].',
     conserva: null,
     faq: [
       ['¿El rituximab es quimioterapia?', 'No. Es un anticuerpo monoclonal, una terapia dirigida. En linfomas suele combinarse con quimioterapia.'],

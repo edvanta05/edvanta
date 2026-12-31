@@ -5,7 +5,7 @@ El lenvatinib es una terapia dirigida oral: un inhibidor de varias cinasas de re
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la presión alta, la diarrea y la disminución del apetito, entre otros.
-> - Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción eficaz durante el tratamiento y un tiempo después.
+> - Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción muy eficaz durante el tratamiento y al menos 1 mes después.
 
 ## Para qué sirve el lenvatinib
 
@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción eficaz durante el tratamiento y un tiempo después. Está contraindicado en la lactancia [1].
+Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción muy eficaz durante el tratamiento y al menos 1 mes después. Si usas pastillas anticonceptivas, suma un método de barrera. Está contraindicado en la lactancia [1].
 
 ## Lenvatinib en Colombia
 

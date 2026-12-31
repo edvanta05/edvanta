@@ -5,7 +5,7 @@ El carfilzomib es un inhibidor del proteasoma de segunda generación que se apli
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en hematología.
 > - Los más frecuentes son la anemia, el cansancio y la disminución de plaquetas, entre otros.
-> - Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y un tiempo después.
+> - Puede dañar al feto; las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 1 mes después, y los hombres hasta 3 meses después.
 
 ## Para qué sirve el carfilzomib
 
@@ -62,7 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y un tiempo después. Está contraindicado en la lactancia [1].
+Puede dañar al feto; las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 1 mes después, y los hombres hasta 3 meses después. Como este medicamento aumenta el riesgo de coágulos, pregunta al médico qué anticonceptivo te conviene: algunos hormonales deben evitarse. La lactancia está contraindicada durante el tratamiento y al menos 2 días después [1].
 
 ## Carfilzomib en Colombia
 

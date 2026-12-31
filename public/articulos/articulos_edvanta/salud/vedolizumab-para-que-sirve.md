@@ -69,7 +69,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay pocos datos en el embarazo; como precaución, es preferible evitarlo salvo que el beneficio supere el riesgo. Se ha detectado en la leche; la decisión sobre la lactancia se toma con el especialista [1].
+Hay pocos datos en el embarazo; como precaución, es preferible evitarlo salvo que el beneficio supere el riesgo. Las mujeres en edad fértil deben usar anticoncepción durante el tratamiento y al menos 18 semanas después de la última dosis. Se ha detectado en la leche; la decisión sobre la lactancia se toma con el especialista [1].
 
 ## Vedolizumab en Colombia
 

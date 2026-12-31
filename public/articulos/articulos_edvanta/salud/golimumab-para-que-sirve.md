@@ -69,7 +69,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay datos de unos 400 embarazos expuestos; la decisión de usarlo se toma con el especialista. Las mujeres no deben amamantar durante el tratamiento ni hasta al menos 6 meses después de la última dosis [1].
+Hay datos de unos 400 embarazos expuestos; la decisión de usarlo se toma con el especialista. Las mujeres en edad fértil deben usar anticoncepción durante el tratamiento y al menos 6 meses después, y no deben amamantar en ese mismo plazo [1].
 
 ## Cómo se guarda
 

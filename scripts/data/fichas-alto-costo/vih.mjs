@@ -64,7 +64,7 @@ export const VIH = [
     frecuentes: 'Los más frecuentes son la erupción, el mareo, los sueños anormales, el insomnio, la somnolencia, la dificultad para concentrarse, las náuseas y el dolor de cabeza. Los síntomas del sistema nervioso suelen aparecer en los primeros días y mejorar en unas semanas.',
     alarma: ['Tristeza profunda, ansiedad intensa, ideas extrañas o pensamientos de hacerte daño', 'Convulsiones', 'Erupción con ampollas, fiebre o llagas', 'Piel u ojos amarillos'],
     cuidados: [ADHERENCIA, INTERACCIONES, 'Evita conducir o manejar máquinas si te sientes mareado o somnoliento.'],
-    embarazo: 'Se han reportado defectos del tubo neural con esquemas que contienen efavirenz. Se deben usar siempre métodos de barrera junto con otro anticonceptivo, durante el tratamiento y unas semanas después por su larga vida media. Para evitar la transmisión del VIH, se recomienda no amamantar [1].',
+    embarazo: 'Se han reportado defectos del tubo neural con esquemas que contienen efavirenz: no debe usarse en el embarazo salvo que la situación clínica lo requiera. Se deben usar siempre métodos de barrera junto con otro anticonceptivo, durante el tratamiento y 12 semanas después, por su larga vida media. Pasa a la leche: la lactancia debe interrumpirse y, para evitar la transmisión del VIH, se recomienda no amamantar [1].',
     conserva: null,
     faq: [
       ['¿Por qué el efavirenz se toma al acostarse?', 'Para que los mareos y los sueños vívidos, frecuentes al inicio, ocurran mientras duermes.'],

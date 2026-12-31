@@ -5,7 +5,7 @@ El efavirenz es un antirretroviral del grupo de los inhibidores no nucleósidos 
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en infectología.
 > - Los más frecuentes son la erupción, el mareo y los sueños anormales, entre otros.
-> - Se han reportado defectos del tubo neural con esquemas que contienen efavirenz.
+> - Se han reportado defectos del tubo neural con esquemas que contienen efavirenz: no debe usarse en el embarazo salvo que la situación clínica lo requiera.
 
 ## Para qué sirve el efavirenz
 
@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Se han reportado defectos del tubo neural con esquemas que contienen efavirenz. Se deben usar siempre métodos de barrera junto con otro anticonceptivo, durante el tratamiento y unas semanas después por su larga vida media. Para evitar la transmisión del VIH, se recomienda no amamantar [1].
+Se han reportado defectos del tubo neural con esquemas que contienen efavirenz: no debe usarse en el embarazo salvo que la situación clínica lo requiera. Se deben usar siempre métodos de barrera junto con otro anticonceptivo, durante el tratamiento y 12 semanas después, por su larga vida media. Pasa a la leche: la lactancia debe interrumpirse y, para evitar la transmisión del VIH, se recomienda no amamantar [1].
 
 ## Efavirenz en Colombia
 

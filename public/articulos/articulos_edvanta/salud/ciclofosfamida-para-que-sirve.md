@@ -70,7 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Está contraindicada en el embarazo y la lactancia: puede causar malformaciones y pasa a la leche, donde puede afectar al bebé. Las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el médico [1].
+Está contraindicada en el embarazo y la lactancia: puede causar malformaciones y pasa a la leche, donde puede afectar al bebé. Se debe usar anticoncepción eficaz durante el tratamiento y después: 12 meses las mujeres y 6 meses los hombres [1].
 
 ## Ciclofosfamida en Colombia
 

@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unas semanas después, y los hombres con pareja en edad fértil también deben usarla. No se debe amamantar durante el tratamiento [1].
+No se recomienda en el embarazo. Se debe usar anticoncepción eficaz durante el tratamiento y después: al menos 3 semanas las mujeres y al menos 14 semanas los hombres. No se debe amamantar durante el tratamiento [1].
 
 ## Cómo se guarda
 

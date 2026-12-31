@@ -71,7 +71,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Está contraindicado durante el embarazo y la lactancia. Las mujeres en edad fértil deben usar un anticonceptivo eficaz durante el tratamiento y unas semanas después, según indique el médico [1].
+Está contraindicado durante el embarazo y la lactancia. Las mujeres en edad fértil deben usar un anticonceptivo eficaz durante el tratamiento y al menos 4 semanas después [1].
 
 ## Cómo se guarda
 

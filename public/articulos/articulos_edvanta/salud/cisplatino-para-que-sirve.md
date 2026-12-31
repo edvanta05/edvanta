@@ -74,7 +74,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Solo se usa en el embarazo si no hay alternativa más segura y el tratamiento no puede esperar. Pasa a la leche: no se debe amamantar durante el tratamiento [1].
+Solo se usa en el embarazo si no hay alternativa más segura y el tratamiento no puede esperar. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. Pasa a la leche: no se debe amamantar durante el tratamiento [1].
 
 ## Cisplatino en Colombia
 

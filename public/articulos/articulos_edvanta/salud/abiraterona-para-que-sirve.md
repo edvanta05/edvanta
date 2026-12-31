@@ -37,6 +37,7 @@ No se usa en caso de [1]:
 - Alergia a la abiraterona
 - Mujeres embarazadas o que puedan estarlo
 - Enfermedad grave del hígado (clase C de Child-Pugh)
+- Tratamiento con radio-223, otro medicamento para el cáncer de próstata
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 

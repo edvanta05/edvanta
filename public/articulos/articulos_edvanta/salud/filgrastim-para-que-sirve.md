@@ -5,7 +5,7 @@ El filgrastim es un factor estimulante de colonias de granulocitos (G-CSF): un m
 > - Se aplica con una inyección bajo la piel; con entrenamiento, muchas personas se la ponen en casa.
 > - Lo formula y lo vigila un especialista en oncología o hematología.
 > - El más frecuente es el dolor en los huesos y los músculos, por lo general leve a moderado, que se controla con analgésicos comunes.
-> - Hay pocos datos en el embarazo; su uso se decide con el médico.
+> - No se recomienda en el embarazo: hay pocos datos y atraviesa la placenta.
 
 ## Para qué sirve el filgrastim
 
@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay pocos datos en el embarazo; su uso se decide con el médico. Se desconoce si pasa a la leche; la decisión entre lactar o recibir el tratamiento se toma con el médico [1].
+No se recomienda en el embarazo: hay pocos datos y atraviesa la placenta. Se desconoce si pasa a la leche; la decisión entre lactar o recibir el tratamiento se toma con el médico [1].
 
 ## Cómo se guarda
 

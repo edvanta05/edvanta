@@ -5,7 +5,7 @@ El rituximab es un medicamento biológico: un anticuerpo monoclonal que elimina 
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en hematología, oncología o reumatología.
 > - Los más frecuentes son las reacciones durante la infusión (fiebre, escalofríos, temblor, picor), las infecciones bacterianas y virales, la disminución de glóbulos blancos y el dolor de cabeza.
-> - Atraviesa la placenta y puede bajar los linfocitos B del bebé.
+> - Atraviesa la placenta y puede bajar los linfocitos B del bebé: no debe usarse en el embarazo salvo que el beneficio supere el riesgo.
 
 ## Para qué sirve el rituximab
 
@@ -70,7 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Atraviesa la placenta y puede bajar los linfocitos B del bebé. Las mujeres en edad fértil deben usar anticonceptivos eficaces durante el tratamiento y hasta 12 meses después. En la lactancia pasa en cantidades muy bajas; la decisión se toma con el médico [1].
+Atraviesa la placenta y puede bajar los linfocitos B del bebé: no debe usarse en el embarazo salvo que el beneficio supere el riesgo. Las mujeres en edad fértil deben usar anticonceptivos eficaces durante el tratamiento y hasta 12 meses después. No se recomienda amamantar durante el tratamiento ni, idealmente, en los 6 meses siguientes [1].
 
 ## Rituximab en Colombia
 

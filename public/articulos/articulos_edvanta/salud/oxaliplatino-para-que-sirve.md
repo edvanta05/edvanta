@@ -5,7 +5,7 @@ El oxaliplatino es una quimioterapia derivada del platino que se aplica por la v
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la diarrea, las náuseas y el vómito, entre otros.
-> - No se recomienda en el embarazo; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo.
+> - No se recomienda en el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y después: 15 meses las mujeres y 12 meses los hombres.
 
 ## Para qué sirve el oxaliplatino
 
@@ -69,7 +69,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No se recomienda en el embarazo; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicado durante la lactancia [1].
+No se recomienda en el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y después: 15 meses las mujeres y 12 meses los hombres. Está contraindicado durante la lactancia [1].
 
 ## Oxaliplatino en Colombia
 
