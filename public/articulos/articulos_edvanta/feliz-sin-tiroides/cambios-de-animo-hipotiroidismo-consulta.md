@@ -8,7 +8,7 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-11-06"
-date_modified: "2026-11-06"
+date_modified: "2026-12-31"
 reading_time: "7 minutos"
 image: "/img/port-hipotiroidismo.jpg"
 image_alt: "Persona conversando con su equipo de salud sobre cambios de ánimo"
@@ -24,83 +24,161 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** Karla Hernández — Química Farmacéutica  
 **Publicación:** 6 de noviembre de 2026  
-**Última actualización:** 6 de noviembre de 2026  
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 7 minutos
 
 ![Persona conversando con su equipo de salud sobre cambios de ánimo](/img/port-hipotiroidismo.jpg)
 
 # Cómo contar en consulta los cambios de ánimo que has notado
 
-**No necesitas tener un diagnóstico psicológico para hablar de tu ánimo en la consulta.** Puedes describir qué cambió, desde cuándo, cómo afecta tu día y qué necesitas. La tiroides puede influir, pero también el sueño, el estrés, el dolor, los medicamentos y otras condiciones.
+**Di tres cosas al empezar la cita: qué cambió, desde cuándo y qué dejaste de hacer.** Por ejemplo: «Hace un mes lloro casi todos los días y dejé de salir con mis amigas». Con eso, quien te atiende puede revisar la tiroides, el sueño y también una posible depresión. No necesitas llegar con un diagnóstico.
 
-> **Aviso editorial:** Este contenido es educativo. No sustituye la valoración de salud mental. Si tienes pensamientos de hacerte daño, busca ayuda urgente.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la atención médica ni psicológica. Si has pensado en hacerte daño, no esperes la cita: llama ya a la **línea 106** o a la **línea 123**.
 
-## Qué registrar
+## En resumen
 
-| Área | Pregunta |
+- Tu médico general o de la tiroides es un buen lugar para empezar, aunque no sea psiquiatra [1].
+- Dilo en los primeros dos minutos. Si lo dejas para la puerta, casi nunca alcanza el tiempo.
+- El hipotiroidismo se asocia con depresión, pero la relación es modesta [2]: hay que mirar la tiroides y algo más.
+- Llorar mucho, estar irritable o no sentir nada cuentan igual que un dolor.
+- No cambies la dosis ni dejes un antidepresivo por tu cuenta.
+
+## La frase para abrir la conversación
+
+Escoge una y llévala escrita. Puedes leerla tal cual.
+
+- **Si te cuesta hablar:** «Traje esto anotado porque me da pena decirlo».
+- **Si te sientes triste:** «Desde que cambió mi dosis en agosto estoy sin ganas, y ya no disfruto cocinar».
+- **Si estás irritable:** «Le grito a mis hijos por cosas pequeñas. Yo no era así».
+- **Si estás acelerada:** «Me siento nerviosa todo el día, me tiemblan las manos y no duermo».
+- **Si no sientes nada:** «No estoy triste. Es como si todo me diera igual».
+- **Si solo tienes un minuto:** «Antes de los exámenes, necesito hablar de mi ánimo».
+
+*Son ejemplos inventados. Cambia los datos por los tuyos.*
+
+## Las 5 preguntas que quizá te hagan
+
+Llegar con la respuesta pensada ahorra tiempo:
+
+| Pregunta | Cómo responder para que sirva |
 |---|---|
-| Ánimo | ¿Triste, irritable, ansioso, desmotivado? |
-| Duración | ¿Desde cuándo? ¿Todo el día o por momentos? |
-| Sueño | ¿Duermes y descansas? |
-| Energía | ¿Cómo está tu energía? |
-| Estrés | ¿Qué situaciones coinciden? |
-| Impacto | ¿Afecta trabajo, relaciones o autocuidado? |
-| Síntomas físicos | Palpitaciones, temblor, fatiga, cambios de peso |
+| ¿Desde cuándo? | Con una fecha o un hecho: «desde Semana Santa», «desde la cirugía» |
+| ¿Qué tan seguido? | «Casi todos los días», «tres veces por semana», «antes de la regla» |
+| ¿Qué dejaste de hacer? | Trabajo, casa, amigos, bañarte, comer |
+| ¿Qué más cambió? | Sueño, peso, dolor, una pérdida, un medicamento nuevo |
+| ¿Has pensado que sería mejor no estar? | Con la verdad. Preguntarlo es parte de cuidarte |
 
-## Frases que pueden ayudar
+También pueden hacerte dos preguntas cortas sobre las **últimas dos semanas**: con qué frecuencia te sentiste desanimada y con qué frecuencia perdiste el interés por lo que te gustaba. Es un filtro muy usado, probado con 6.000 pacientes [3]. No da un diagnóstico, avisa si hay que mirar con más calma.
 
-- “Desde hace tres semanas me siento más irritable y no sé si es la tiroides o el estrés”.
-- “Duermo mal y eso empeora mi ánimo”.
-- “Me cuesta concentrarme y antes no me pasaba”.
-- “No quiero cambiar la dosis por mi cuenta; necesito orientación”.
-- “¿Podemos revisar si hay otra causa?”
+## ¿Puede ser la tiroides?
 
-## Qué preguntar
+Puede, y en los dos sentidos:
 
-1. ¿Mis síntomas pueden relacionarse con la tiroides?
-2. ¿Necesito ajustar la dosis o revisar otros exámenes?
-3. ¿Puede ser sueño, anemia, ansiedad o depresión?
-4. ¿A quién puedo consultar por salud mental?
-5. ¿Qué señales deben preocuparme?
+- **Si falta hormona,** suele haber cansancio, frío, estreñimiento y ánimo bajo. Los problemas de tiroides pueden causar los mismos síntomas que una depresión, por eso conviene hacer el examen de sangre [4].
+- **Si sobra hormona,** aparecen nervios, irritabilidad, insomnio, temblor y corazón rápido [5]. A una persona con hipotiroidismo le puede pasar cuando la dosis le queda alta.
 
-## Cuándo buscar ayuda urgente
+Pero no todo es tiroides. Al reunir 25 estudios con 348.014 personas, la depresión fue algo más frecuente en quienes tenían hipotiroidismo. Se vio más cuando la falta de hormona era clara y en mujeres [2]. En el hipotiroidismo subclínico la relación fue muy pequeña.
 
-- pensamientos de hacerte daño;
-- sentir que no puedes cuidar de ti;
-- ansiedad intensa con falta de aire o dolor torácico;
-- confusión;
-- aislamiento extremo.
+¿Qué significa para tu cita? Que «revisemos la TSH» y «hablemos de tu ánimo» van juntas. Una no reemplaza a la otra.
+
+## Lleva esta hoja
+
+Copia y llena. Cabe en media página:
+
+> **Lo que más me molesta es:** ______  
+> **Empezó:** ______ (fecha o hecho)  
+> **Me pasa:** ___ días a la semana  
+> **Por esto dejé de:** ______  
+> **Duermo:** ___ horas · **Tableta olvidada:** ___ veces este mes  
+> **Última TSH:** ______ (fecha) · **Cambio de dosis:** ______  
+> **Todo lo que tomo,** con vitaminas y productos naturales: ______  
+> **En mi familia hubo depresión, bipolaridad o suicidio:** sí / no / no sé  
+> **Hoy necesito que:** ______
+
+La línea de la familia importa, porque algunas enfermedades mentales se repiten entre parientes [1]. Si quieres juntar datos antes de la cita, mira [qué diario te conviene](/articulos/diario-de-sintomas-o-emocional).
+
+## Antes de salir del consultorio
+
+Asegúrate de tener respuesta a esto:
+
+1. ¿Qué cree que me está pasando y qué más vamos a descartar?
+2. ¿Hay que repetir la TSH, y cuándo?
+3. ¿Me puede remitir a psicología o psiquiatría? ¿Dónde pido la cita?
+4. Si me formula algo para el ánimo, ¿afecta mi levotiroxina? Con algunos antidepresivos, como la sertralina, puede hacer falta controlar la tiroides de nuevo [6].
+5. ¿Qué hago si empeoro antes del próximo control?
+
+Si te explican un tratamiento y no te sientes cómoda, dilo y pregunta qué otras opciones hay [1]. Estás en tu derecho.
+
+## Si te responden «eso es estrés»
+
+A veces es verdad y a veces es prisa. Puedes insistir sin pelear:
+
+- «Puede ser. ¿Cómo lo confirmamos?»
+- «Me está impidiendo trabajar. Quisiera una remisión a psicología.»
+- «¿Lo puede dejar escrito en la historia, por favor?»
+
+Si no te escuchan, pide otra cita u otra opinión. Ir con alguien de confianza ayuda a recordar y a sostener lo que querías decir. Y si prefieres unos minutos a solas con el médico, pídelos.
+
+## Qué te toca contar y qué no
+
+Cuenta lo que cambie tu cuidado: síntomas, medicamentos, alcohol u otras sustancias, embarazo y pensamientos de hacerte daño. Los detalles de una pelea o de tu infancia pueden esperar a psicología, si algún día los quieres contar.
+
+Lo que hablas allí es privado. Si te preocupa quién puede leer tu historia clínica, pregúntalo al comienzo.
+
+## Cuándo consultar y cuándo no esperar la cita
+
+**Ahora mismo, línea 106 o 123:**
+
+- piensas en hacerte daño o en no estar;
+- sientes que no puedes cuidar de ti o de tus hijos;
+- ves o escuchas cosas que otros no, o llevas días casi sin dormir y con demasiada energía.
+
+La línea 106 es gratuita, confidencial y atiende las 24 horas. Contesta un profesional [7].
+
+**Urgencias:** dolor en el pecho, falta de aire, corazón muy rápido o irregular [8], o confusión repentina.
+
+**Pide cita esta semana** si llevas dos semanas o más sintiéndote mal casi todo el día y casi todos los días. Es el tiempo que se usa para sospechar una depresión, y la depresión tiene tratamiento [4].
 
 > **Guía relacionada — Guía digital de pago**  
-> **Diario de las Emociones para el Hipotiroidismo** incluye preguntas guiadas para reconocer patrones y preparar la conversación.  
+> **Diario de las Emociones para el Hipotiroidismo** incluye ejercicios y preguntas guiadas para ponerle nombre a lo que sientes. No reemplaza la terapia.  
 > [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/diario-de-la-emociones-para-el-hipotiroidismo/B103582518G) · [Comprar en Hotmart](https://pay.hotmart.com/B103582518G)
 
 ## Preguntas frecuentes
 
-### ¿La tiroides causa depresión?
+### ¿A quién le cuento primero, al endocrinólogo o al médico general?
 
-Puede contribuir a síntomas de ánimo, pero la depresión tiene causas múltiples. La evaluación es necesaria.
+A quien veas primero. El médico general puede examinarte, pedir los exámenes y remitirte a salud mental [1]. No esperes meses una cita con el especialista para decirlo.
 
-### ¿Debo contar todo en la consulta?
+### Mi TSH está normal y sigo mal de ánimo. ¿Qué digo?
 
-Comparte lo que te ayude a recibir atención. No estás obligada a contar detalles que no quieras.
+«Mi TSH está bien y yo no». Es una frase completa. Con la hormona en la meta, lo que sigue es mirar el sueño, la depresión, la ansiedad y lo que estás viviendo.
 
-### ¿El diario emocional ayuda?
+### ¿Me van a mandar pastillas para los nervios?
 
-Puede ayudar a reconocer patrones y a preparar la conversación. No reemplaza la terapia.
+No necesariamente. Hay psicoterapia, medicamentos o las dos cosas [4], y la decisión se toma contigo.
 
-### ¿Cuándo es urgente?
+### ¿Y si me pongo a llorar en la consulta?
 
-Si tienes pensamientos de hacerte daño o no puedes cuidar de ti, busca ayuda urgente.
+No pasa nada. Llorar también le muestra a quien te atiende cómo estás. Toma aire, entrégale la hoja y sigan desde ahí.
+
+### ¿Puedo pedir la cita por teleconsulta?
+
+Puedes preguntarlo en tu EPS. Para hablar puede ser más fácil desde tu casa. Busca un lugar donde nadie te interrumpa y ten la hoja a la mano.
 
 ## Artículos relacionados
 
 - [Cómo usar un diario emocional si tienes hipotiroidismo](/articulos/diario-emocional-hipotiroidismo)
-- [Niebla mental e hipotiroidismo: qué observaciones pueden ayudar](/articulos/niebla-mental-e-hipotiroidismo)
-- [Cómo pedir apoyo cuando te cuesta explicar el cansancio emocional](/articulos/cansancio-emocional-hipotiroidismo)
+- [Cómo pedir apoyo cuando te cuesta explicar el cansancio](/articulos/cansancio-emocional-hipotiroidismo)
+- [Niebla mental e hipotiroidismo](/articulos/niebla-mental-e-hipotiroidismo)
+- [Preguntas para el control de hipotiroidismo](/articulos/preguntas-control-hipotiroidismo)
 
 ## Referencias
 
-1. National Institute of Mental Health. Depression. https://www.nimh.nih.gov/health/topics/depression
-2. National Institute of Mental Health. Anxiety Disorders. https://www.nimh.nih.gov/health/topics/anxiety-disorders
-3. American Thyroid Association. Hypothyroidism. https://www.thyroid.org/hypothyroidism/
+1. National Institute of Mental Health. Tips for talking with a health care provider about your mental health [Internet]. NIH Publication No. 22-MH-8094. Bethesda (MD): NIMH; [citado 31 dic 2026]. Disponible en: [nimh.nih.gov](https://www.nimh.nih.gov/health/publications/tips-for-talking-with-your-health-care-provider)
+2. Bode H, Ivens B, Bschor T, Schwarzer G, Henssler J, Baethge C. Association of Hypothyroidism and Clinical Depression: A Systematic Review and Meta-analysis. JAMA Psychiatry. 2021;78(12):1375-1383. doi: [10.1001/jamapsychiatry.2021.2506](https://doi.org/10.1001/jamapsychiatry.2021.2506). PMID: [34524390](https://pubmed.ncbi.nlm.nih.gov/34524390/).
+3. Kroenke K, Spitzer RL, Williams JB. The Patient Health Questionnaire-2: validity of a two-item depression screener. Med Care. 2003;41(11):1284-92. doi: [10.1097/01.MLR.0000093487.78664.3C](https://doi.org/10.1097/01.MLR.0000093487.78664.3C). PMID: [14583691](https://pubmed.ncbi.nlm.nih.gov/14583691/).
+4. National Institute of Mental Health (NIMH). Depresión [Internet]. Bethesda (MD): NIMH; revisado en 2024 [citado 31 dic 2026]. Disponible en: [nimh.nih.gov](https://www.nimh.nih.gov/health/publications/espanol/depresion-sp)
+5. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Hyperthyroidism (overactive thyroid) [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism)
+6. Synthroid (levothyroxine sodium) tablets: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc)
+7. Ministerio de Salud y Protección Social (Colombia). Línea 106 [Internet]. Bogotá: Minsalud; [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx)
+8. MedlinePlus Drug Information [Internet]. Bethesda (MD): National Library of Medicine (US). Levothyroxine; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/druginfo/meds/a682461.html)
