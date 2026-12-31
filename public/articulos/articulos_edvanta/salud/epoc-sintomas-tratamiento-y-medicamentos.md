@@ -1,200 +1,153 @@
-La EPOC, o enfermedad pulmonar obstructiva crónica, es una enfermedad pulmonar común que causa dificultad para respirar. Tiene dos formas principales, la bronquitis crónica, que es una tos prolongada con moco, y el enfisema, que es el daño del pulmón con el tiempo; la mayoría de las personas tienen una combinación de las dos. No se cura, pero hay mucho por hacer para aliviar los síntomas e impedir que empeore, y lo que más cambia el curso de la enfermedad sigue siendo dejar de fumar. Esta guía explica cómo se diagnostica con espirometría, en qué consiste el tratamiento, qué es una reagudización y cómo es el día a día con la enfermedad.
+La EPOC, enfermedad pulmonar obstructiva crónica, estrecha los bronquios y daña el pulmón, por lo que cuesta sacar el aire. No tiene cura, pero el ahogo y las crisis se pueden reducir mucho [1]. Los tres pasos que más ayudan son dejar de fumar, usar bien el inhalador correcto y hacer rehabilitación pulmonar.
 
 > **En resumen**
-> - La EPOC es una enfermedad pulmonar común que causa dificultad para respirar; incluye la bronquitis crónica y el enfisema, y casi siempre se mezclan las dos [1].
-> - La causa principal es el cigarrillo; también influyen cocinar con fuego sin buena ventilación, el humo de segunda mano, la contaminación y los gases del sitio de trabajo [1].
-> - Se diagnostica con una espirometría: soplas con toda la fuerza que puedas dentro de un aparato pequeño que mide la capacidad del pulmón [1].
-> - Dejar de fumar es la mejor manera de reducir el daño del pulmón, y la enfermedad empeora más rápido si no se deja [1].
-> - Una reagudización es un empeoramiento de los síntomas que dura dos días o más y es más intenso que lo habitual; puede necesitar hospital [2].
+> - Se confirma con una espirometría hecha después de un broncodilatador. Sin ella no hay diagnóstico firme [2].
+> - Dejar el cigarrillo es lo que más cambia el curso de la enfermedad [2].
+> - Los inhaladores que abren los bronquios son la base. El corticoide se agrega solo en algunas personas [2].
+> - Más ahogo, más tos o más flema de lo habitual es una crisis: avisa pronto.
+> - Labios morados, confusión o no poder hablar: llama al 123.
 
-## Qué es la EPOC
+## Qué significa tener EPOC
 
-La EPOC es una enfermedad pulmonar común que causa dificultad para respirar. Hay dos formas principales: la bronquitis crónica, que implica una tos prolongada con moco, y el enfisema, que implica un daño del pulmón con el tiempo. La mayoría de las personas con EPOC tienen una combinación de las dos [1].
+Es una sola enfermedad con dos caras que suelen ir juntas: la bronquitis crónica, con tos y flema, y el enfisema, que destruye parte del pulmón [1].
 
-Como los síntomas aparecen lentamente, muchas personas no saben que tienen EPOC. Suele empezar con tos, cansancio y falta de aire que al principio se nota solo con el esfuerzo [1].
+El cigarrillo es la causa más conocida, no la única. El humo de leña o carbón al cocinar, los polvos y gases del trabajo y la contaminación también la producen [3]. Si cocinaste con leña durante años y nunca fumaste, dilo: a veces el diagnóstico se demora por eso.
 
-Es una enfermedad crónica y no tiene cura, pero hay muchas medidas que alivian los síntomas e impiden que empeore. Si fumas, dejarlo es la mejor manera de reducir el daño pulmonar [1].
+Hay además una causa heredada, la falta de alfa-1 antitripsina. La guía GOLD 2027 recomienda buscarla en toda persona con EPOC [2]. Es un examen de sangre; pregunta si te lo hicieron.
 
 ## Síntomas de la EPOC
 
-Los síntomas se presentan lentamente, por eso muchas personas no saben que tienen EPOC [1]. Pueden incluir:
+Falta de aire con el esfuerzo, tos, flema, silbidos y cansancio, que aparecen tan despacio que muchos los atribuyen a la edad [1]. En [qué es la EPOC](/articulos/epoc-que-es-sintomas-y-tratamiento) está cómo reconocerlos.
 
-- Tos, con o sin flema [1]
-- Falta de aire que empeora con una actividad leve [1]
-- Dificultad para tomar aire [1]
-- Silbidos en el pecho al respirar (sibilancias) [1]
-- Cansancio [1]
-- Infecciones respiratorias frecuentes [1]
+## Entiende tu espirometría
 
-## Señales de alarma: cuándo consultar
+Pide copia y busca dos datos:
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+- **Relación VEF1/CVF después del broncodilatador.** Si es menor de 0,7, hay obstrucción y se confirma la EPOC [2].
+- **VEF1 en porcentaje.** Indica qué tan marcada es la obstrucción.
 
-- Un aumento rápido de la dificultad para respirar: ve a urgencias sin esperar [1]
-- Labios, yemas de los dedos o la piel alrededor de las uñas de color morado [2]
-- No poder hablar en frases completas, tener que inclinarte hacia adelante para respirar o usar los músculos de las costillas para hacerlo [2]
-- Somnolencia o confusión, dolores de cabeza más frecuentes, fiebre, o moco oscuro o con sangre [2]
-- Síntomas de reagudización que no mejoran en 48 horas o que siguen empeorando, aunque hayas seguido tu plan [2]
+Tu tratamiento, sin embargo, no depende solo de esos números. También cuentan qué tanto te ahogas en el día a día y cuántas crisis has tenido. Un hemograma con eosinófilos ayuda a decidir si te serviría un corticoide inhalado [2].
 
-Si es una emergencia, llama a la línea 123.
+## Tratamiento de la EPOC sin inhaladores
 
-## Causas y factores de riesgo
+**Dejar de fumar.** Funciona mejor con ayuda: consejería más parches o chicles de nicotina, vareniclina o bupropión, que también aumentan las posibilidades en personas con EPOC [2]. Pídelo en tu EPS. Los cigarrillos electrónicos no se recomiendan para dejarlo: faltan pruebas de que sirvan y sean seguros [2].
 
-- El cigarrillo es la causa principal: cuanto más fuma una persona, mayor probabilidad tiene de desarrollar EPOC [1]
-- Usar fuego para cocinar con frecuencia, como la leña, sin la ventilación apropiada [1]
-- Exposición a cantidades considerables de contaminación o al humo de cigarrillo de otras personas [1]
-- Exposición a ciertos gases o emanaciones en el sitio de trabajo [1]
-- La falta de una proteína llamada alfa-1 antitripsina, poco frecuente, puede producir enfisema incluso sin fumar [1]
+**Rehabilitación pulmonar.** Es un programa de ejercicio y educación. Mejora el ahogo, la resistencia y la calidad de vida, aunque el pulmón no cambie en los exámenes [2]. Se recomienda si estás estable y también después de una hospitalización. Es de lo menos ofrecido, así que pregunta por ella.
 
-## Cómo se diagnostica
+**Vacunas.** Reducen las infecciones que desatan crisis. Las recomendadas son influenza, neumococo, covid-19, virus sincitial respiratorio, tosferina y herpes zóster, según edad y antecedentes [2]. En Colombia, la EPOC está entre las enfermedades cubiertas por la jornada de vacunación contra la influenza de 2026 [4].
 
-- La espirometría es el examen típico: una prueba de función pulmonar en la que soplas con tanta fuerza como puedas dentro de una máquina pequeña, y el resultado se analiza de inmediato [1]
-- Auscultación de los pulmones, que puede mostrar una espiración prolongada o silbidos; a veces los pulmones suenan normales aunque haya EPOC [1]
-- Radiografía o tomografía de tórax: la radiografía puede salir normal, mientras que la tomografía casi siempre muestra las señales de la EPOC si está presente [1]
-- Gasometría arterial, un examen de sangre que mide el oxígeno y el dióxido de carbono [1]
-- Examen de sangre para la deficiencia de alfa-1 antitripsina, si el médico la sospecha [1]
-
-## Tratamiento de la EPOC
-
-No hay cura para la EPOC, pero sí muchas medidas para aliviar los síntomas e impedir que la enfermedad empeore. Si fumas, este es el momento de dejarlo: es la mejor manera de reducir el daño pulmonar [1]. Estos son sus pilares:
-
-**Dejar de fumar.** Es lo que más cambia el curso de la enfermedad: la EPOC empeora más rápido si no se deja. Pregúntale a tu médico por los programas para dejar de fumar y por los medicamentos que ayudan, como la terapia de reemplazo de nicotina [1][2].
-
-**Inhaladores de control y de alivio rápido.** Los de control se usan todos los días para relajar los músculos de las vías respiratorias y reducir la inflamación; los de alivio rápido o rescate se usan cuando hay tos, silbidos o dificultad para respirar [1].
-
-**Rehabilitación pulmonar.** No cura la EPOC, pero enseña sobre la enfermedad, entrena a respirar de otra manera para que puedas permanecer activo y sentirte mejor, y mantiene tu funcionamiento en el nivel más alto posible [1].
-
-**Vacunas.** Habla con tu médico sobre las vacunas recomendadas, entre ellas la de la influenza, la neumocócica, la del virus respiratorio sincitial y la del COVID-19 [1][2].
-
-**Oxígeno y apoyo en los casos graves.** La oxigenoterapia en casa puede ser necesaria si el oxígeno en la sangre está bajo. En casos graves o durante una reagudización pueden necesitarse esteroides, broncodilatadores por nebulizador, oxígeno o apoyo con un ventilador [1].
+**Aire limpio en casa.** Si cocinas con leña, busca otra fuente o saca el humo de la vivienda.
 
 ## Medicamentos para la EPOC
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+### Cómo se escoge el primero
 
-### Inhalador de control: broncodilatador anticolinérgico de acción prolongada
+| Tu situación | Con qué se suele empezar |
+|---|---|
+| Pocos síntomas y pocas crisis | Un broncodilatador de acción larga, por lo general un anticolinérgico (LAMA) |
+| Más ahogo | Dos broncodilatadores de acción larga juntos (LABA + LAMA) |
+| Crisis frecuentes o graves | LABA + LAMA, y a veces un corticoide inhalado si los eosinófilos están altos |
 
-Se usan todos los días, también cuando no hay síntomas. Controlan la EPOC, pero no la curan.
+Es lo que propone la guía GOLD 2027 [2]. A todos se les formula además un inhalador de alivio rápido.
 
-- Tiotropio
-- Aclidinio
-- Glicopirronio
-- Umeclidinio
+### Qué vigilar con cada uno
 
-### Inhalador de control: broncodilatador de acción prolongada
+- **Anticolinérgicos** (tiotropio, umeclidinio): boca seca. Avisa si tienes glaucoma, próstata grande o dificultad para orinar [5].
+- **LABA + LAMA** (por ejemplo, umeclidinio con vilanterol): es tratamiento de mantenimiento, no sirve para una crisis [6].
+- **Triple inhalado** (LABA, LAMA y corticoide): enjuágate la boca después. El corticoide puede aumentar el riesgo de neumonía, así que fiebre y flema nueva se consultan [7].
+- **[Salbutamol](/articulos/salbutamol-para-que-sirve):** alivia rápido. Puede dar temblor y palpitaciones [8].
 
-Relajan los músculos de las vías respiratorias durante horas. Muchas veces vienen combinados con otro medicamento en un mismo inhalador.
+Más sobre los [corticoides inhalados y sus efectos](/articulos/corticoides-inhalados-efectos-secundarios).
 
-- Salmeterol
-- Formoterol
-- Olodaterol
-- Vilanterol
+Si solo usas un inhalador de corticoide con LABA, pregunta si sigue siendo lo mejor. La guía actual no promueve esa combinación en la EPOC, salvo que también tengas asma [2].
 
-### Inhalador de control: corticoide inhalado
+### Cuando las crisis siguen
 
-Reducen la inflamación de las vías respiratorias. Después de usarlos, enjuágate la boca con agua, haz gárgaras y escupe.
+El especialista puede valorar azitromicina, en quienes ya no fuman, o roflumilast [2]. Con roflumilast se controla el peso, porque puede bajar [9]. Para algunas personas con eosinófilos altos existen biológicos: dupilumab o mepolizumab [2].
 
-- Budesonida
-- Beclometasona
-- Fluticasona
-- Mometasona
+La [prednisona](/articulos/prednisona-para-que-sirve) se usa por pocos días en una crisis. Tomarla todos los días es un último recurso por sus efectos [10]. No guardes la que sobró para usarla por tu cuenta.
 
-### Inhalador de rescate: broncodilatador de acción corta
+## Que te vean usar el inhalador
 
-Alivian los síntomas rápido, por ejemplo durante una reagudización. En las fuentes en inglés el salbutamol aparece como albuterol. Si necesitas el de rescate más de tres veces por semana, o más de una caja al mes, pide cita: la EPOC puede no estar controlada.
+Más de dos de cada tres personas cometen al menos un error con su aparato [2]. Los más comunes: no botar el aire antes, inhalar muy rápido o muy suave para ese equipo y no aguantar la respiración.
 
-- [Salbutamol: para qué sirve y cómo usarlo](/articulos/salbutamol-para-que-sirve)
-- Bromuro de ipratropio
+Pide que te lo enseñen en la farmacia y repítelo tú frente a ellos. Si no tienes fuerza para inhalar un polvo seco, existen otros aparatos.
 
-### Medicamentos por vía oral en una reagudización
+## Crisis: qué hacer y cuándo consultar
 
-El médico puede formular esteroides por unos días y, cuando sospecha una infección, un antibiótico. No se inician por cuenta propia [2].
+Una crisis, o reagudización, es un empeoramiento del ahogo, la tos o la flema a lo largo de días [2].
 
-- [Prednisona: para qué sirve y efectos secundarios](/articulos/prednisona-para-que-sirve)
-- Prednisolona
-- Metilprednisolona
+**Primeras horas.** Sigue tu plan escrito: inhalador de alivio, respiración con labios fruncidos y reposo. Usa oxígeno solo si ya te lo formularon, al flujo indicado [11].
 
-## EPOC: el tratamiento en Colombia
+**Llama a tu médico** si tienes fiebre, flema oscura, más dolores de cabeza o si no mejoras en 48 horas [11].
 
-En Colombia, la EPOC se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+**Llama al 123 o ve a urgencias** si:
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+- No puedes terminar una frase por el ahogo.
+- Los labios o las uñas están morados.
+- Hay somnolencia o confusión.
+- Tienes dolor en el pecho o toses sangre.
 
-## Vivir con la EPOC
+Después de una crisis se revisan el tratamiento y el corazón, porque en las semanas siguientes sube el riesgo de infarto y otros problemas cardíacos [2].
 
-- Lleva tus inhaladores a la cita y pide que te revisen la técnica: si usas mal el inhalador, llega menos medicamento a los pulmones y la mayor parte se queda en la boca; con un inhalador de dosis medida, la inhalocámara ayuda a que llegue más [3].
-- Camina para ganar fuerza: pregúntale a tu equipo cuánto puedes caminar, aumenta la distancia poco a poco, trata de no hablar mientras caminas si te falta el aire y usa la respiración con los labios fruncidos al botar el aire [1].
-- Come bien y en comidas pequeñas y frecuentes: pescado, pollo o carne magra, frutas y verduras. Si te cuesta mantener el peso, pide orientación de nutrición [1].
-- Que nadie fume en la casa, mantén fuera el humo de la chimenea o del fogón de leña y el polvo, y evita el aire muy frío o el calor y la humedad extremos [1][2].
-- Usa el oxígeno si te lo formularon, toma descansos durante el día entre una actividad y otra, y asiste a control al menos una o dos veces al año, o según te lo indiquen [1][2].
+## Oxígeno en casa
 
-## Si cuidas a alguien con EPOC
+Mejora la supervivencia en quienes tienen el oxígeno muy bajo en reposo, y no se usa de rutina si la baja es moderada [2]. Se decide con gases arteriales. A los dos o tres meses se vuelve a medir para saber si aún lo necesitas [2].
 
-- Aprende las señales de una reagudización y lo que dice el plan de acción: qué medicamento usar, cuándo llamar al médico y cuándo ir al hospital [2].
-- Revisa con la persona la técnica del inhalador y, si usa uno de dosis medida, el uso de la inhalocámara: si no se usa bien, el medicamento no llega al pulmón [3].
-- No fumes en la casa y ayuda a mantener fuera el humo de leña, de la chimenea y el polvo: evitar el humo es la mejor manera de frenar el daño del pulmón [2].
-- Acompaña los controles, el calendario de vacunas y la rehabilitación pulmonar, y cuida también tu descanso: el agotamiento del cuidador es frecuente [1].
+Cerca del oxígeno no se fuma. Mantén el equipo a unos dos metros de estufas, velas y chimeneas [12].
 
-## Prevención y detección temprana
+## Tus derechos con la fórmula
 
-- No fumar previene la mayoría de los casos de EPOC [1]
-- Pregúntale a tu médico por los programas para dejar de fumar y por los medicamentos que ayudan a lograrlo [1]
-- Habla con tu médico sobre las vacunas recomendadas, entre ellas la de la influenza, la neumocócica, la del virus respiratorio sincitial y la del COVID-19 [1][2]
-- Lávate las manos con frecuencia y aléjate de las personas con resfriado: las infecciones disparan las reagudizaciones [2]
-- Mantén fuera de la casa los contaminantes del aire, como el humo de la chimenea o del fogón de leña y el polvo [2]
+Reclama a tiempo el inhalador de mantenimiento: quedarse sin él unos días puede terminar en crisis. Si la entrega es incompleta, el gestor farmacéutico tiene máximo 48 horas para llevarte lo pendiente donde vivas o trabajes, con tu autorización [13]. Sin respuesta de la EPS, la Supersalud recibe quejas en el 01 8000 513 700 [14].
 
-## Lista para tu próxima cita
+## Para llevar a la próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
+- [ ] Copia de la espirometría después de broncodilatador.
+- [ ] Número de crisis en el último año, con o sin hospitalización.
+- [ ] Mis inhaladores, para mostrar cómo los uso.
+- [ ] ¿Me pueden remitir a rehabilitación pulmonar y a un programa para dejar de fumar?
+- [ ] ¿Qué vacunas me faltan?
+- [ ] ¿Qué hago exactamente si empeoro un sábado por la noche?
 
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Anoté cuántas veces usé el inhalador de rescate en la última semana y cuántas cajas me duran al mes.
-- [ ] Llevo mis inhaladores y la inhalocámara para que me revisen la técnica.
-- [ ] Voy a preguntar por la rehabilitación pulmonar y por las vacunas que me faltan.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+En la [comunidad de EPOC](/comunidades/epoc) otras personas cuentan cómo organizan el día para cansarse menos. Si el ánimo está bajo, visita la de [salud mental](/comunidades/salud-mental): la tristeza y la ansiedad son frecuentes en esta enfermedad y tienen tratamiento.
 
-## Acompañamiento de Edvanta Contigo
-
-No tienes que entender todo esto en soledad.
-
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de EPOC](/comunidades/epoc).** Para los inhaladores, las reagudizaciones, el ejercicio, las vacunas y el día a día con la enfermedad, con moderación profesional y reglas claras.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con EPOC? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿La EPOC se cura?
+### ¿Vale la pena dejar de fumar si ya tengo EPOC?
 
-No. Es una enfermedad crónica y no tiene cura, pero hay muchas medidas que alivian los síntomas e impiden que empeore. La enfermedad empeora más rápido si no se deja de fumar [1].
+Sí, a cualquier edad. Alivia los síntomas del día a día, reduce las crisis y frena el daño [2]. El pulmón perdido no se recupera, pero se protege el que queda.
 
-### ¿Sirve dejar de fumar si ya tengo EPOC?
+### ¿La EPOC es lo mismo que el asma?
 
-Sí. Dejar de fumar es la mejor manera de reducir el daño pulmonar, y conviene evitar también el humo de otras personas. Tu médico te puede orientar sobre los programas y sobre opciones como la terapia de reemplazo de nicotina [1][2].
+No. En el asma la obstrucción varía mucho; en la EPOC permanece. Hay personas con las dos, y ellas sí necesitan siempre un corticoide inhalado [2].
 
-### ¿Qué es una reagudización o exacerbación?
+### ¿Los betabloqueadores están prohibidos si tengo EPOC?
 
-Es un empeoramiento de los síntomas que dura dos días o más y es más intenso que lo habitual: más dificultad para respirar, más tos o más moco, a veces de otro color. Suele dispararla un resfriado o una infección. Si no mejora en 48 horas o sigue empeorando, comunícate con tu médico o ve al hospital [2].
+No todos. Los cardioselectivos se recomiendan en la insuficiencia cardíaca y se consideran seguros en la EPOC [2]. No dejes el tuyo; avisa que tienes las dos enfermedades.
 
-### ¿Puedo hacer ejercicio con EPOC?
+### ¿Caminar me hace daño si me ahogo?
 
-Sí, y conviene. La rehabilitación pulmonar incluye ejercicio, respiración y consejos sobre nutrición. Pregúntale a tu equipo cuánto puedes caminar y aumenta la distancia poco a poco; prueba con caminatas cortas y entrenamiento ligero con pesas [1][2].
+Sentir algo de ahogo al caminar no daña el pulmón. Empieza con distancias cortas y descansos. Lo ideal es aprender el ritmo en rehabilitación.
 
-## Fuentes
+### ¿Puedo viajar en avión?
 
-1. MedlinePlus en español. Enfermedad pulmonar obstructiva crónica (EPOC) (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000091.htm)
-2. MedlinePlus en español. Reagudizaciones de la EPOC (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000698.htm)
-3. MedlinePlus en español. Cómo usar un inhalador con espaciador (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000042.htm)
-4. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Muchas personas con EPOC pueden. Si usas oxígeno o te ahogas en reposo, consulta antes: puede hacer falta oxígeno durante el vuelo.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Enfermedad pulmonar obstructiva crónica (EPOC); [revisado el 10 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000091.htm)
+2. Global Initiative for Chronic Obstructive Lung Disease. Pocket guide to COPD diagnosis, management, and prevention: 2027 report [Internet]. GOLD; 2026 [citado 31 dic 2026]. Disponible en: [goldcopd.org](https://goldcopd.org/2027-gold-report-and-pocket-guide/)
+3. Organización Mundial de la Salud. Enfermedad pulmonar obstructiva crónica (EPOC) [Internet]. Ginebra: OMS; 10 jun 2026 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd))
+4. Ministerio de Salud y Protección Social (Colombia). Lineamiento nacional de vacunación contra la influenza estacional, cepa sur 2026 [Internet]. Bogotá: MinSalud; 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/lineamiento-nal-vacunacion-influenza-estacional-cepa-sur-2026.pdf)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Spiriva 18 microgramos polvo para inhalación (tiotropio) [Internet]. Madrid: AEMPS; actualizada en abril de 2023 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64796/FT_64796.html)
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Anoro Ellipta 55 microgramos/22 microgramos polvo para inhalación (umeclidinio y vilanterol) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/113898002/FT_113898002.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Trelegy Ellipta 92 microgramos/55 microgramos/22 microgramos polvo para inhalación (fluticasona furoato, umeclidinio y vilanterol) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/117123602/FT_117123602.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ventolin 100 microgramos/inhalación suspensión para inhalación en envase a presión (salbutamol) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/53010/FT_53010.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Daxas 500 microgramos comprimidos recubiertos con película (roflumilast) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/10636002/FT_10636002.html)
+10. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Fármacos de control para la enfermedad pulmonar obstructiva crónica; [revisado el 4 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000025.htm)
+11. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Reagudizaciones de la EPOC; [revisado el 19 oct 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000698.htm)
+12. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Seguridad con el oxígeno; [revisado el 14 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000049.htm)
+13. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+14. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)

@@ -1,189 +1,161 @@
-Un accidente cerebrovascular sucede cuando el flujo de sangre a una parte del cerebro se detiene; también se le dice «ataque cerebral». Si la sangre deja de llegar por más de unos segundos, las células del cerebro pueden morir y el daño es permanente. Es una emergencia médica en la que el tiempo manda: los tratamientos que disuelven el coágulo solo sirven dentro de las primeras horas. Esta guía explica los dos tipos, cómo reconocerlo en segundos, qué pasa en el hospital, cómo es la rehabilitación y qué protege de un segundo evento.
+Un accidente cerebrovascular, o ACV, ocurre cuando una parte del cerebro se queda sin sangre porque una arteria se tapa o se rompe [1]. Es una urgencia que se trata mejor en las primeras horas. Después, la recuperación se apoya en dos cosas: rehabilitación pronta y un tratamiento diario para que no se repita.
+
+**¿Está pasando ahora? Cara torcida, un brazo sin fuerza o habla enredada: llama al 123 y mira qué hora es.**
 
 > **En resumen**
-> - Ocurre cuando el flujo de sangre a una parte del cerebro se detiene; si pasa más de unos segundos, las células cerebrales pueden morir y el daño es permanente [1].
-> - Hay dos tipos principales: el isquémico, por un coágulo que bloquea un vaso, y el hemorrágico, por un vaso que se rompe y sangra dentro del cerebro [1].
-> - Se reconoce rápido mirando la cara, los brazos y el habla; el cuarto paso es el tiempo: llamar a emergencias de inmediato [1].
-> - El medicamento que disuelve el coágulo debe iniciarse dentro de las cuatro horas y media del inicio de los síntomas, y cuanto antes, mejor el resultado [1].
-> - El riesgo de un segundo accidente cerebrovascular es mayor en las semanas o meses siguientes al primero, y por eso quedan medicamentos que no se suspenden [1][2].
+> - Aunque los síntomas desaparezcan en minutos, hay que ir a urgencias: puede ser el aviso de un ACV mayor [2].
+> - El medicamento que disuelve el coágulo se aplica por lo general en las primeras 4 horas y media [3].
+> - A algunas personas se les puede sacar el coágulo con un catéter hasta 24 horas después [3].
+> - No des aspirina en casa: sin una tomografía no se sabe si hay sangrado.
+> - La presión alta es el principal factor de riesgo que se puede cambiar [4]: controlarla ayuda a evitar otro ACV.
 
-## Qué es el accidente cerebrovascular
+## Síntomas de un accidente cerebrovascular
 
-Un accidente cerebrovascular sucede cuando el flujo de sangre a una parte del cerebro se detiene. Si se detiene por más de unos pocos segundos, el cerebro no puede recibir nutrientes ni oxígeno, y las células cerebrales pueden morir, lo que causa daño permanente [1].
+Aparecen de repente. Revisa tres cosas y actúa con la cuarta:
 
-El accidente cerebrovascular isquémico ocurre cuando un coágulo bloquea un vaso que lleva sangre al cerebro. El coágulo puede formarse en una arteria que ya está muy estrecha (trombótico) o desprenderse de otra parte del cuerpo y viajar hasta el cerebro (embólico); también puede ser la placa la que tapona la arteria [1].
+1. **Cara.** Pídele que sonría. ¿Un lado se cae?
+2. **Brazos.** Pídele que levante los dos. ¿Uno se baja?
+3. **Habla.** Pídele que repita una frase. ¿Se enreda o no entiende?
+4. **Tiempo.** Con una sola señal, llama al 123 [1].
 
-El accidente cerebrovascular hemorrágico ocurre cuando un vaso del cerebro se debilita y se rompe, y la sangre se escapa hacia el cerebro. Puede deberse a un aneurisma, a una malformación arteriovenosa o a la angiopatía cerebral amiloide, y la presión arterial muy alta puede hacer que un vaso se reviente. También puede ocurrir en personas que toman anticoagulantes o tienen un trastorno hemorrágico [1].
+También pueden aparecer pérdida de visión, visión doble, falta de equilibrio, confusión o un dolor de cabeza intenso y súbito [1]. Pasa a cualquier edad: un hospital de Medellín describió 237 casos isquémicos en personas de 18 a 49 años, entre 2009 y 2019 [5].
 
-## Síntomas del accidente cerebrovascular
+### Mientras llega la ambulancia
 
-Los síntomas dependen de qué parte del cerebro se dañó, y la mayoría de las veces aparecen de manera súbita y sin aviso [1]. Pueden incluir:
+- Anota **la última hora en que se vio bien** a la persona. De ese dato dependen los tratamientos.
+- Acuéstala de lado si está somnolienta o vomita.
+- No le des comida, agua ni pastillas: puede atorarse.
+- No le bajes la presión con medicamentos de la casa.
+- Reúne sus medicamentos. Di si toma anticoagulantes.
 
-- Debilidad muscular en la cara, el brazo o la pierna, por lo regular solo en un lado, o entumecimiento y hormigueo en un lado del cuerpo [1]
-- Problemas para hablar o para entender a otros que están hablando, y dificultad para leer o escribir [1]
-- Problemas con la vista: disminución de la visión, visión doble o ceguera total [1]
-- Pérdida del equilibrio o de la coordinación, problemas para caminar, mareo o sensación anormal de movimiento [1]
-- Cambio en la lucidez mental, confusión o pérdida de memoria, y dificultad para deglutir [1]
-- Si el accidente cerebrovascular es por sangrado, un dolor de cabeza que comienza repentinamente y puede ser intenso, empeora al acostarse bocarriba y puede despertarte si estás dormido [1]
+## Los dos tipos, y por qué importa saber cuál fue
 
-En algunos casos la persona no se da cuenta de que tuvo un accidente cerebrovascular. Los síntomas son por lo general más graves cuando acaba de suceder, pero pueden ir y venir durante el primer o segundo día [1].
+| | Isquémico | Hemorrágico |
+|---|---|---|
+| Qué pasa | Un coágulo tapa la arteria | La arteria se rompe y sangra |
+| Frecuencia | La mayoría: cerca de 85 % en Estados Unidos [3] | Menos común |
+| Tratamiento urgente | Disolver o sacar el coágulo | Controlar el sangrado y la presión; a veces, cirugía |
+| Después | Suele incluir un antiagregante o un anticoagulante | Por lo general se evitan, salvo decisión del especialista |
 
-## Señales de alarma: cuándo consultar
+Un **ataque isquémico transitorio** es un episodio parecido que se quita solo, casi siempre en una o dos horas [2]. No es «un susto»: entre 7 y 17 de cada 100 personas tienen un ACV en los tres meses siguientes [6]. Con evaluación rápida ese riesgo baja.
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+## Tratamiento del accidente cerebrovascular en el hospital
 
-- CARA: pídele a la persona que sonría y mira si un lado de la cara se cuelga [1]
-- BRAZOS: pídele que levante los dos brazos y mira si uno se desplaza hacia abajo [1]
-- HABLA: pídele que repita una oración simple y revisa si arrastra las palabras o no logra repetirla bien [1]
-- TIEMPO: si hay alguno de estos signos, el tiempo es esencial. Llama al número local de emergencias de inmediato y actúa rápido; lo más importante es llegar al hospital lo antes posible [1]
-- Después de un evento, llama también a emergencias si de forma repentina aparecen entumecimiento o debilidad de la cara, el brazo o la pierna, visión borrosa, incapacidad para hablar o entender, vértigo o pérdida del equilibrio, o un dolor de cabeza intenso [2]
+Primero se hace una tomografía para saber si hay sangre. Si es isquémico y está en tiempo, hay dos opciones que se pueden combinar:
 
-Si es una emergencia, llama a la línea 123.
+- **Trombólisis:** alteplasa o tenecteplasa por la vena. La ficha técnica fija un límite de 4 horas y media desde la última vez que la persona se vio bien [7]. En casos seleccionados con imágenes especiales, la ventana puede ampliarse [3].
+- **Trombectomía:** un catéter saca el coágulo de una arteria grande. Se recomienda en las primeras 6 horas y, en personas elegidas con imágenes, hasta 24 [3]. No todos los hospitales la hacen; puede requerir traslado.
 
-## Causas y factores de riesgo
+Antes de que vuelva a comer se revisa si traga bien. Si nadie lo ha hecho, pídelo.
 
-- La presión arterial alta es el principal factor de riesgo [1]
-- La frecuencia cardíaca irregular llamada fibrilación auricular [1]
-- La diabetes, el colesterol alto, el tabaquismo y la obesidad [1]
-- La edad, sobre todo después de los 55 años, los antecedentes familiares y haber tenido antes un accidente cerebrovascular o un ataque isquémico transitorio [1]
-- Tener enfermedad cardíaca o mala circulación en las piernas, consumir alcohol en exceso, tener trastornos del sueño como la apnea obstructiva, y en las mujeres, tomar anticonceptivos (en especial si fuman y tienen más de 35 años) o terapia de reemplazo hormonal [1]
+## ¿Cuál fue la causa? Los exámenes que la buscan
 
-## Cómo se diagnostica
+Evitar otro ACV depende de esta respuesta. Suelen pedirse:
 
-- El examen físico revisa la visión, el movimiento, la sensibilidad, los reflejos, la comprensión y el habla, y se repite a lo largo del tiempo para ver si el cuadro mejora o empeora [1]
-- Tu proveedor también ausculta las arterias del cuello buscando un soplo y revisa si hay presión arterial alta o un latido cardíaco irregular [1]
-- Tomografía computarizada o resonancia magnética del cerebro para ver dónde ocurrió y si hay sangrado, y angiografía para buscar un vaso bloqueado o que sangra [1]
-- Dúplex carotídeo para ver si las arterias del cuello se estrecharon, y ecocardiografía para saber si el coágulo vino del corazón [1]
-- Exámenes de sangre, electrocardiograma con monitoreo del ritmo cardíaco y, si se sospechan convulsiones, electroencefalograma [1]
+- Electrocardiograma y monitoreo del ritmo, para buscar fibrilación auricular.
+- Ecografía o angiografía de las arterias del cuello.
+- Ecocardiograma.
+- Colesterol, glucosa y otros exámenes de sangre.
 
-## Tratamiento del accidente cerebrovascular
+Si te dan de alta sin saber la causa, pregunta qué falta por estudiar y quién lo ordena.
 
-Es una emergencia y el tratamiento inmediato cambia el resultado. Después, el objetivo es recuperar la mayor funcionalidad posible y prevenir otro evento [1]:
+## Medicamentos para prevenir otro ACV
 
-**Llegar al hospital lo antes posible.** Llama al número local de emergencias de inmediato o busca atención de emergencia ante los primeros signos. Las personas con síntomas de accidente cerebrovascular deben llegar al hospital lo más rápido posible [1].
+### Si fue isquémico y no hay arritmia: antiagregantes
 
-**Disolver o retirar el coágulo.** Si fue causado por un coágulo, se puede administrar un medicamento trombolítico para disolverlo. Para que sea efectivo debe iniciarse dentro de las 4 horas y media del inicio de los síntomas, y cuanto más rápido se inicie, mejores las probabilidades de un buen resultado. También puede hacerse una trombectomía endovascular, en la que el coágulo se retira a través de un catéter [1].
+Se usa ácido acetilsalicílico o clopidogrel. Después de un ACV leve o de un ataque transitorio de alto riesgo, es común combinarlos unas tres semanas y luego seguir con uno solo [6]. Pregunta la fecha en que termina la combinación: prolongarla suma riesgo de sangrado.
 
-**Tratamiento en el hospital según la causa.** Puede incluir anticoagulantes o antiplaquetarios, medicamentos para controlar la presión arterial alta, la diabetes y el colesterol, procedimientos o cirugía para aliviar los síntomas o prevenir otro evento, y nutrientes y líquidos [1].
+El omeprazol y el esomeprazol pueden restarle efecto al clopidogrel [8].
 
-**Rehabilitación.** La fisioterapia, la terapia ocupacional, la logopedia y la terapia de deglución empiezan en el hospital y continúan al salir. La recuperación varía de una persona a otra: algunos síntomas mejoran en semanas y otros tardan meses o más, y muchas personas siguen mejorando durante meses o años [1][2].
+### Si hay fibrilación auricular: anticoagulantes
 
-**Prevenir el segundo evento.** El riesgo de un segundo accidente cerebrovascular es mayor durante las semanas o meses después del primero, y luego empieza a disminuir [1]. Por eso quedan medicamentos para la presión, el colesterol y los coágulos, que no se dejan de tomar sin hablar con el proveedor [2].
+En ese caso se necesita un anticoagulante [6], como [apixabán](/articulos/apixaban-para-que-sirve), rivaroxabán, dabigatrán, edoxabán o warfarina. No se deja de un día para otro: al suspender el apixabán puede aumentar el riesgo de coágulos [9]. Lee [anticoagulantes: cuidados y riesgos](/articulos/anticoagulantes-cuidados-y-riesgos).
 
-## Medicamentos para el accidente cerebrovascular
+### Para casi todas las personas
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+| Meta | Con qué | Qué vigilar |
+|---|---|---|
+| Presión, por lo general menos de 130/80 [4] | [Enalapril](/articulos/enalapril-para-que-sirve), [losartán](/articulos/losartan-para-que-sirve), [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve), [amlodipino](/articulos/amlodipino-para-que-sirve) | Mareo al pararte, potasio y creatinina |
+| Colesterol LDL | [Atorvastatina](/articulos/atorvastatina-para-que-sirve) o [rosuvastatina](/articulos/rosuvastatina-para-que-sirve), más otros si hace falta | Dolor o debilidad muscular [10] |
+| Azúcar | Según tu caso, si hay diabetes | Hipoglucemia |
 
-### Antiplaquetarios
+Si tomas anticonceptivos con estrógenos o terapia hormonal, dilo pronto, sobre todo si fumas [1]. Y si piensas en un embarazo, avisa: varios de estos medicamentos deben cambiarse antes.
 
-Ayudan a evitar que la sangre se coagule y pueden ayudar a prevenir otro accidente cerebrovascular [2].
+## Rehabilitación: empieza en el hospital
 
-- Ácido acetilsalicílico
-- Clopidogrel
+Fisioterapia, terapia ocupacional y fonoaudiología ayudan a caminar, usar la mano, hablar y tragar. Algunas funciones mejoran en semanas y otras tardan meses o más [11]. Sal del hospital con las órdenes de terapia en la mano.
 
-### Anticoagulantes
+**Para quien cuida:**
 
-Se usan según la causa del evento: la fuente nombra la warfarina y los anticoagulantes orales directos [1][2]. Si tomas warfarina necesitarás exámenes de sangre adicionales para constatar que la dosis sea correcta [2].
+- Si tose o se atora al comer, para y consulta. Puede necesitar otra consistencia en los alimentos [11].
+- Cambia de posición a quien pasa mucho tiempo en cama y revisa la piel.
+- Quita tapetes sueltos y pon barras en el baño.
+- Habla despacio, con frases cortas, y espera la respuesta. No poder hablar no es no entender.
+- Pide relevos. Cuidar también cansa.
 
-- Warfarina
-- [Apixabán: para qué sirve, riesgos y cuidados](/articulos/apixaban-para-que-sirve)
-- Rivaroxabán
+**El ánimo.** La depresión y la ansiedad son comunes y pueden aparecer hasta dos años después. Se pueden tratar [11]. Hay una [comunidad de salud mental](/comunidades/salud-mental) para pacientes y familias.
 
-### Medicamentos para controlar la presión arterial
+**Manejar.** No conduzcas hasta que tu médico lo autorice [11].
 
-La fuente nombra los grupos: inhibidores de la ECA, bloqueadores de los receptores de angiotensina, bloqueadores de los canales de calcio, betabloqueadores y diuréticos. Regulan la presión y protegen el corazón y el cerebro [2]; cuál te corresponde lo define tu equipo.
+## Cuándo consultar y cuándo ir a urgencias
 
-- [Enalapril: para qué sirve y por qué produce tos](/articulos/enalapril-para-que-sirve)
-- [Losartán para qué sirve, cómo se toma y efectos secundarios](/articulos/losartan-para-que-sirve)
-- [Amlodipino: para qué sirve, cómo se toma y efectos secundarios](/articulos/amlodipino-para-que-sirve)
+**Llama al 123** si vuelve cualquiera de las señales de cara, brazo o habla, si aparece un dolor de cabeza súbito e intenso, una convulsión o un golpe en la cabeza tomando anticoagulantes.
 
-### Estatinas
+**Llama a tu médico** si hay caídas, tos al comer, fiebre, ardor al orinar, úlceras en la piel, dolor que aumenta o tristeza persistente [11].
 
-Bajan el colesterol y hacen parte del tratamiento para prevenir otro accidente cerebrovascular [2].
+## Conseguir terapias y medicamentos
 
-- [Atorvastatina: para qué sirve, efectos secundarios y dolor muscular](/articulos/atorvastatina-para-que-sirve)
-- [Rosuvastatina: para qué sirve y efectos secundarios](/articulos/rosuvastatina-para-que-sirve)
+Las terapias suelen fallar por citas espaciadas. Pide a la EPS que programe todas las sesiones de la orden, y anota fecha y nombre de quien responde. Si te cuesta moverte, pregunta por atención en casa.
 
-## Accidente cerebrovascular: el tratamiento en Colombia
+Los medicamentos que falten en una entrega deben llegarte en máximo 48 horas a casa o al trabajo, con tu autorización [12]. Si no hay solución, reclama ante la Supersalud en el 01 8000 513 700 [13].
 
-En Colombia, el accidente cerebrovascular se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+### Preguntas para neurología
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+- [ ] ¿Fue isquémico o hemorrágico? ¿Cuál fue la causa?
+- [ ] ¿Qué antiagregante o anticoagulante tomo y hasta cuándo?
+- [ ] ¿Cuál es mi meta de presión y de LDL?
+- [ ] ¿Cuántas sesiones de cada terapia necesito?
+- [ ] ¿Cuándo puedo volver a manejar y trabajar?
 
-## Vivir con el accidente cerebrovascular
+Como la presión es el factor que más pesa, la [comunidad de hipertensión arterial](/comunidades/hipertension-arterial) es un buen lugar para aprender a medirla en casa.
 
-- No dejes de tomar ninguno de estos medicamentos. Si tienes preguntas o inquietudes, habla con tu proveedor antes de dejar cualquiera, y no tomes medicamentos, suplementos, vitaminas o hierbas nuevos sin preguntarle primero [2].
-- No manejes tu vehículo sin autorización de tu proveedor [2].
-- Si tienes problemas para tragar (te atoras o toses al comer), aprende la dieta especial que hace más seguro el proceso de comer y pide la valoración que te indiquen [2].
-- Si tu proveedor sospecha apnea del sueño, hazte la evaluación y usa el tratamiento indicado: la recurrencia del accidente cerebrovascular está fuertemente relacionada con la apnea del sueño sin tratar [2].
-- La depresión y la ansiedad después de un accidente cerebrovascular son bastante comunes y pueden aparecer poco después o hasta 2 años más tarde. Son muy tratables: cuéntale a tu proveedor si tienes tristeza persistente, pérdida del interés, ansiedad o dificultad para dormir [1][2].
-
-## Si cuidas a alguien con accidente cerebrovascular
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Para comunicarte mejor: reduce el ruido, habla despacio y en voz baja (no grites), usa frases simples, divide las instrucciones en pasos pequeños y dale tiempo suficiente para responder [2].
-- Si usa silla de ruedas, revisa todos los días talones, tobillos, rodillas, caderas, cóccix y codos, y cambia de posición varias veces por hora para prevenir úlceras de decúbito [2].
-
-## Prevención y detección temprana
-
-- Reducir los factores de riesgo disminuye la probabilidad de sufrir un accidente cerebrovascular [1].
-- Seguir un patrón de alimentación saludable para el corazón, como la dieta mediterránea o la DASH, con verduras, frutas, cereales integrales, proteínas magras y grasas saludables [2].
-- No fumar ni permitir que fumen en casa, limitar el alcohol a lo que tu proveedor indique y mantener las vacunas al día, incluida la antigripal cada año [2].
-
-## Lista para tu próxima cita
-
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevo la lista de todos los medicamentos, con los que son para la presión, el colesterol y los coágulos señalados.
-- [ ] Anoté qué terapias tengo activas (física, ocupacional, del habla o de deglución) y cuáles faltan por activar.
-- [ ] Pregunté si debo estudiarme la apnea del sueño y si ya puedo volver a manejar.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
-
-## Acompañamiento de Edvanta Contigo
-
-No tienes que entender todo esto en soledad.
-
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de hipertensión arterial](/comunidades/hipertension-arterial).** Para sostener el control de la presión, que es el principal factor de riesgo, con acompañamiento de un químico farmacéutico.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con accidente cerebrovascular? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) y el [vademécum de Edvanta](/vademecum/medicamentos-anticoagulantes) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿Por qué dicen que cada minuto cuenta?
+### ¿ACV, derrame, trombosis e ictus son lo mismo?
 
-Porque si el flujo de sangre se detiene más de unos segundos las células del cerebro empiezan a morir, y el daño es permanente [1]. Además, el medicamento que disuelve el coágulo debe iniciarse dentro de las 4 horas y media del inicio de los síntomas, y cuanto más rápido se inicie, mejores son las probabilidades de un buen resultado [1].
+«Ictus» y «ACV» abarcan los dos tipos. «Derrame» se usa para el hemorrágico y «trombosis» para el isquémico, aunque en la calle se mezclen. Pide el nombre exacto que quedó en la historia clínica.
 
-### ¿Cómo reconozco un accidente cerebrovascular en casa?
+### ¿Me va a volver a dar?
 
-Mira tres cosas y actúa por la cuarta. Cara: pídele que sonría y mira si un lado se cuelga. Brazos: pídele que levante los dos y mira si uno se cae. Habla: pídele que repita una frase simple y revisa si arrastra las palabras. Tiempo: si hay cualquiera de estas señales, llama al número local de emergencias de inmediato [1].
+El riesgo existe, es mayor en las primeras semanas o meses y luego empieza a bajar [1]. Tomar los medicamentos, controlar la presión y no fumar lo reducen.
 
-### ¿Cuánto se recupera una persona después de un accidente cerebrovascular?
+### ¿Cuánto tarda la recuperación?
 
-Depende del tipo, de cuánto tejido cerebral se dañó, de qué funciones quedaron afectadas y de qué tan rápido se dio el tratamiento [1]. Los problemas para moverse, pensar y hablar con frecuencia empiezan a mejorar en los días o semanas siguientes, y muchas personas siguen mejorando durante meses o años. Más de la mitad de quienes tienen un accidente cerebrovascular pueden desenvolverse y vivir en el hogar [1].
+No hay un plazo único. Depende de la zona y el tamaño de la lesión y de qué tan pronto empieza la terapia. Hay avances que llegan meses después.
 
-### ¿Me puede dar otro?
+### ¿El estrés puede causar un ACV?
 
-El riesgo de un segundo accidente cerebrovascular es mayor durante las semanas o meses después del primero y luego empieza a disminuir [1]. Por eso quedan medicamentos para la presión, el colesterol y los coágulos, que no se suspenden sin hablar con el proveedor, y por eso importan el control de la diabetes, dejar de fumar y tratar la apnea del sueño [2].
+Rara vez es la explicación completa. Los factores que más pesan son la presión alta, la contaminación del aire, el tabaco, el colesterol LDL, la dieta con mucha sal y la glucosa alta [14].
 
-## Fuentes
+### ¿Puedo tomar ginkgo u otros productos para la memoria?
 
-1. MedlinePlus en español. Accidente cerebrovascular (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000726.htm)
-2. MedlinePlus en español. Alta tras accidente cerebrovascular (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000132.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Consulta antes. Algunos productos naturales aumentan el riesgo de sangrado junto con antiagregantes o anticoagulantes.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Accidente cerebrovascular; [revisado el 16 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000726.htm)
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Accidente isquémico transitorio; [revisado el 16 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000730.htm)
+3. Albers GW, Heit JJ. Treatment of Acute Ischemic Stroke: A Review. JAMA. 2026;336(22):2086-2097. doi: [10.1001/jama.2026.19482](https://doi.org/10.1001/jama.2026.19482). PMID: [43018963](https://pubmed.ncbi.nlm.nih.gov/43018963/).
+4. Koga M. Blood pressure management in stroke: comparative review of the 2025 AHA/ACC/AANP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM, 2024 ESC, 2023 ESH, and 2025 JSH guidelines. Hypertens Res. 2026;49(3):984-987. doi: [10.1038/s41440-025-02517-0](https://doi.org/10.1038/s41440-025-02517-0). PMID: [41514030](https://pubmed.ncbi.nlm.nih.gov/41514030/).
+5. Vargas-Murcia JD, Isaza-Jaramillo SP, Vallejo-Mesa DM, Carvajal-Muñoz D. Ischemic stroke in young patients in Medellín, Colombia. BMC Neurol. 2022;22(1):363. doi: [10.1186/s12883-022-02895-9](https://doi.org/10.1186/s12883-022-02895-9). PMID: [36138366](https://pubmed.ncbi.nlm.nih.gov/36138366/).
+6. Mendelson SJ, Prabhakaran S. Diagnosis and Management of Transient Ischemic Attack and Acute Ischemic Stroke: A Review. JAMA. 2021;325(11):1088-1098. doi: [10.1001/jama.2020.26867](https://doi.org/10.1001/jama.2020.26867). PMID: [33724327](https://pubmed.ncbi.nlm.nih.gov/33724327/).
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metalyse 5.000 unidades (25 mg) polvo para solución inyectable (tenecteplasa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1000169007/FT_1000169007.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Clopidogrel Cinfamed 75 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en septiembre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/71622/FT_71622.html)
+9. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Apixaban; actualizado el 15 nov 2025 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a613032-es.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cardyl 20 mg comprimidos recubiertos con película (atorvastatina) [Internet]. Madrid: AEMPS; actualizada en octubre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/61717/FT_61717.html)
+11. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Alta tras accidente cerebrovascular; [revisado el 24 jul 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000132.htm)
+12. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+13. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)
+14. Organización Mundial de la Salud. Accidente cerebrovascular [Internet]. Ginebra: OMS; 19 dic 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/stroke)
