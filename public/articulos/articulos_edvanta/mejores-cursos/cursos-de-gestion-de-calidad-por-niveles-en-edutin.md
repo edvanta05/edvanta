@@ -1,97 +1,130 @@
 # Cursos de gestión de calidad en Edutin: qué cubre cada nivel y cómo elegir
 
-En el catálogo de Edutin Academy hay seis cursos que se llaman "Gestión de calidad" y se distinguen solo por un número romano. Para quien busca formarse, la pregunta inevitable es qué cambia entre uno y otro, si hay que hacerlos en orden y cuándo conviene pasar a un curso específico de la industria farmacéutica. Esta guía responde esas preguntas y propone una ruta para quienes trabajan en farmacia, servicios de salud o industria.
+Los cursos de gestión de calidad numerados del I al VI no son seis niveles. Cuando abrimos cada enlace el 31 de diciembre de 2026, los cuatro primeros llevaban al mismo curso básico de ISO 9001:2015, el quinto a uno de logística y el sexto a la versión en portugués. Toma uno solo y sigue con auditoría o con calidad farmacéutica.
 
 > **En resumen**
 >
-> - Los cursos I y II son la base: conceptos, procesos y primeras mediciones.
-> - Los cursos III y IV pasan a mejora, indicadores y revisión por la dirección.
-> - Los cursos V y VI son de sistemas integrados y liderazgo.
-> - Para el sector farmacéutico, el complemento indispensable son los cursos gratuitos de calidad, BPM y CAPA de Edvanta.
+> - Hay un curso útil: Gestión de calidad, seis semanas, en español, basado en ISO 9001:2015.
+> - En septiembre de 2026 salió la nueva ISO 9001. Estudia los cambios aparte.
+> - Los certificados ISO 9001:2015 de las empresas dejarán de ser válidos después del 30 de septiembre de 2029.
+> - Para trabajar en una planta farmacéutica necesitas además Buenas Prácticas de Manufactura.
 
-## Los seis niveles y su foco
+## ¿A dónde lleva cada curso de gestión de calidad?
 
-| Nivel | Curso | Enfoque habitual | Para quién |
-|---|---|---|---|
-| I | [Gestión de calidad](/curso-de-gestion-de-calidad) | Conceptos, enfoque por procesos, sistema de gestión | Quien empieza |
-| II | [Gestión de calidad II](/curso-de-gestion-de-calidad-ii) | Aplicar lo aprendido, medir procesos y documentar | Quien ya conoce lo básico |
-| III | [Gestión de calidad III](/curso-de-gestion-de-calidad-iii) | Análisis de causas, acciones correctivas y mejora | Analistas y coordinadores |
-| IV | [Gestión de calidad IV](/curso-de-gestion-de-calidad-iv) | Indicadores, auditorías y revisión por la dirección | Coordinadores de calidad |
-| V | [Gestión de calidad V](/curso-de-gestion-de-calidad-v) | Sistemas integrados: calidad, SST y ambiente | Coordinadores avanzados |
-| VI | [Gestión de calidad VI](/curso-de-gestion-de-calidad-vi) | Liderazgo, cultura y objetivos de calidad | Jefes y líderes |
+| Ficha en el catálogo | Lo que abre en Edutin | ¿La necesitas? |
+|---|---|---|
+| [Gestión de calidad](/curso-de-gestion-de-calidad) | Gestión de Calidad ISO 9001:2015, 6 semanas | Sí, empieza aquí |
+| [Gestión de calidad II](/curso-de-gestion-de-calidad-ii) | El mismo curso | No, es repetido |
+| [Gestión de calidad III](/curso-de-gestion-de-calidad-iii) | El mismo curso | No, es repetido |
+| [Gestión de calidad IV](/curso-de-gestion-de-calidad-iv) | El mismo curso | No, es repetido |
+| [Gestión de calidad V](/curso-de-gestion-de-calidad-v) | Curso de logística, 4 semanas | Solo si buscas logística |
+| [Gestión de calidad VI](/curso-de-gestion-de-calidad-vi) | El curso básico, en portugués | Solo si prefieres ese idioma |
 
-Los cursos de Edutin se toman sin costo y el certificado es de pago. El contenido exacto puede cambiar con las actualizaciones de la plataforma; revisa el temario antes de inscribirte.
+La plataforma reorganiza sus cursos con frecuencia. Antes de inscribirte, compara el temario que ves en pantalla con el de la siguiente sección.
 
-## Qué se aprende en cada etapa
+## Qué enseña el curso de Gestión de calidad de Edutin
 
-**Nivel I: el mapa.** Un sistema de gestión de calidad no es un manual, es la forma en que una organización asegura que sus procesos cumplen lo que prometen. El primer nivel suele explicar el enfoque por procesos, la documentación, los roles y la mejora continua.
+El temario que publica la plataforma tenía seis unidades el 31 de diciembre de 2026:
 
-**Nivel II: la aplicación.** Aquí el foco pasa de la teoría a la práctica: elegir un proceso, definir cómo se mide, revisar si los procedimientos describen lo que de verdad se hace y registrar los problemas recurrentes.
+1. Fundamentos de calidad e ISO 9001, con el ciclo planear, hacer, verificar y actuar.
+2. Planificación: contexto, partes interesadas y caracterización de procesos.
+3. Liderazgo, riesgos y oportunidades.
+4. Recursos, comunicación y gestión documental.
+5. Operación, proveedores y control de errores.
+6. Desempeño, no conformidades y mejora continua.
 
-**Nivel III: la causa.** Cuando ya se mide, aparece la pregunta de por qué falla. Este nivel trabaja herramientas como el diagrama de causa y efecto, los cinco porqués y la diferencia entre corregir un síntoma y eliminar una causa.
+Estudias sin pagar y el certificado tiene costo. Puedes [inscribirte en Edutin](https://edutin.com/sh-9060). Cuando termines, el paso natural es [Auditoría](/curso-de-auditoria), de cuatro semanas ([ver en Edutin](https://edutin.com/sh-9215)).
 
-**Nivel IV: el sistema.** Con indicadores y acciones en marcha, el reto es que el sistema funcione sin depender de una persona. Aparecen la revisión por la dirección, las auditorías internas y el seguimiento de acciones abiertas.
+## ¿Sirve un curso de ISO 9001:2015 si ya existe la versión 2026?
 
-**Nivel V: la integración.** Muchas organizaciones de salud tienen sistemas separados para calidad, seguridad y salud en el trabajo y ambiente. Este nivel muestra cómo unificar requisitos y evitar procedimientos duplicados.
+Sí, como base. La nueva edición se publicó el 16 de septiembre de 2026 y DNV, un organismo de certificación, califica los cambios como moderados [1]. Estos son los que debes estudiar por tu cuenta:
 
-**Nivel VI: el liderazgo.** La calidad no se sostiene solo con documentos. El último nivel aborda la cultura de reporte, la formación del personal y los objetivos de calidad que la dirección asume.
+- La dirección debe promover una cultura de calidad y un comportamiento ético.
+- Riesgos y oportunidades quedan separados con más claridad.
+- Se refuerza la planificación de los cambios del sistema.
+- El cambio climático, que se había agregado en 2024, queda dentro del texto.
+- El anexo de orientación es más amplio.
 
-## Lo que un curso genérico no cubre
+Las empresas certificadas tienen tres años de transición, hasta el 30 de septiembre de 2029 [1]. Saber explicar esos cambios en una entrevista te da ventaja: muchos cursos todavía no los incluyen. Para repasar la base, lee [ISO 9001 explicada](/articulos/iso-9001-explicada).
 
-Un curso de gestión de calidad de una plataforma general no puede entrar en los requisitos específicos de la industria farmacéutica. No reemplaza la formación en:
+## Lo que ISO 9001 no cubre en salud y farmacia
 
-- **Buenas Prácticas de Manufactura (BPM):** cómo se opera una planta, cómo se libera un lote y qué exige el INVIMA.
-- **Buenas Prácticas de Documentación:** cómo se escribe, revisa y controla un registro.
-- **Desviaciones y CAPA:** cómo se investiga un evento y se verifica la efectividad de la acción.
-- **Validaciones:** cómo se demuestra que un proceso, un método o un sistema cumple su propósito.
-- **Gestión de riesgos de calidad:** cómo se prioriza con criterios como ICH Q9.
+ISO 9001 es general: sirve para una clínica, una imprenta o un laboratorio. Para fabricar medicamentos en Colombia rige la guía de Buenas Prácticas de Manufactura de la Resolución 1160 de 2016. Incluye validación, quejas, retiro de productos, autoinspecciones y responsabilidades del personal clave [2].
 
-Para eso están los cursos de Edvanta (primera unidad gratis), que aplican los conceptos al contexto regulatorio colombiano. La combinación es potente: Edutin da el marco general; Edvanta lo aterriza en la farmacia y en la industria.
+| Si tu trabajo es… | Después del curso básico estudia |
+|---|---|
+| Revisar registros de lote | [Buenas Prácticas de Documentación](/curso-de-buenas-practicas-de-documentacion-farmaceutica) |
+| Investigar fallas | [Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) |
+| Coordinar el sistema de calidad | [Gestión de Calidad Farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) |
+| Priorizar problemas | [Gestión de Riesgos en la Calidad](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) |
+| Entrar a una planta | [Buenas Prácticas de Manufactura](/curso-de-buenas-practicas-de-manufactura-bpm) |
 
-## Cómo elegir según tu rol
+Los cinco son de Edvanta y son pagos: la primera unidad es gratis y el certificado está incluido.
 
-**Regente de farmacia o auxiliar:** empieza por el nivel I y complementa con el curso de Buenas Prácticas de Documentación de Edvanta. Con eso puedes ordenar procedimientos y registros de tu servicio.
+### ¿Un sistema de calidad mejora de verdad la atención?
 
-**Analista de calidad:** niveles II y III, más CAPA y desviaciones. El objetivo es que puedas investigar un problema y proponer una acción con evidencia.
+La evidencia es favorable, pero no perfecta. Una revisión de 23 estudios en hospitales asoció ISO 9001 con mejor calidad, seguridad y eficiencia. Entre las barreras encontró poco presupuesto y resistencia del personal; entre lo que ayuda, el compromiso de la dirección [3]. Otra revisión, más antigua, advirtió que faltaban estudios sólidos [4].
 
-**Coordinador de calidad:** niveles III y IV, más gestión de riesgos y auditoría. Aquí importa manejar indicadores y preparar la revisión por la dirección.
+Traducción: el certificado en la pared no arregla nada por sí solo. Lo que cambia las cosas es lo que hace la gente todos los días.
 
-**Jefe o director técnico:** niveles V y VI, más un curso de sistemas integrados y otro de liderazgo. El foco deja de ser técnico y pasa a ser organizacional.
+## Un proyecto de seis semanas para practicar
 
-## Un plan de doce semanas
+Elige un proceso pequeño de tu trabajo y avanza junto con las unidades del curso.
 
-1. **Semanas 1 a 3:** Gestión de calidad I. Toma un proceso de tu trabajo y dibújalo como un flujo con entradas, salidas y responsables.
-2. **Semanas 4 a 6:** Gestión de calidad II. Define dos indicadores para ese proceso y registra los datos durante tres semanas.
-3. **Semanas 7 a 9:** Gestión de calidad III. Analiza una desviación real con los cinco porqués y propone una acción.
-4. **Semanas 10 a 12:** Gestión de calidad IV. Prepara un resumen para la revisión por la dirección con los indicadores y las acciones abiertas.
+| Semana | Haz esto |
+|---|---|
+| 1 | Dibuja el proceso: entradas, pasos, salidas y responsable |
+| 2 | Escribe quién lo recibe y qué espera |
+| 3 | Anota tres cosas que pueden salir mal |
+| 4 | Revisa si el procedimiento describe lo que en realidad se hace |
+| 5 | Mide un solo dato durante cinco días |
+| 6 | Presenta un cambio y explica cómo sabrás si funcionó |
 
-Al terminar, tendrás algo más valioso que un certificado: un proyecto aplicado a tu propio trabajo.
+### Caso ficticio: de «capacitar» a corregir
+
+En un servicio farmacéutico, tres fórmulas al día se entregan incompletas. La primera propuesta fue capacitar al equipo. Camila midió una semana y vio que casi todas ocurrían entre 12 y 1 de la tarde, cuando quedaba una sola persona. Movió los turnos de almuerzo y puso una revisión doble en esa hora. A la segunda semana midió de nuevo.
+
+Ese orden importa. En una revisión de 21 estudios, el análisis de causa raíz servía para hallar causas, pero no garantizaba medidas que evitaran la repetición [5]. Encontrar la causa es la mitad del trabajo. La otra mitad es cambiar algo y volver a medir.
+
+## ¿Qué ruta de cursos de calidad te conviene?
+
+- **Regente o auxiliar:** Gestión de calidad y Buenas Prácticas de Documentación.
+- **Analista de calidad:** Gestión de calidad, luego Desviaciones y CAPA.
+- **Coordinación:** Auditoría, gestión de riesgos y el estudio de los cambios de la ISO 9001:2026.
+- **Dirección técnica:** Gestión de Calidad Farmacéutica y liderazgo de equipos.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Edutin. Confirma precio y certificado en la plataforma.
 
 ## Preguntas frecuentes
 
-### ¿Hay que hacer los seis niveles en orden?
+### ¿Hay que hacer los seis cursos de gestión de calidad de Edutin?
 
-No es obligatorio, pero el orden ayuda. Los niveles III y IV suponen que ya entiendes los conceptos y has medido algún proceso. Si tienes experiencia, puedes empezar por el nivel que corresponda a tu rol.
+No. Cuatro fichas abren el mismo curso, una abre logística y otra es la versión en portugués. Con uno basta.
 
-### ¿Los cursos de Edutin son gratis?
+### ¿El curso de gestión de calidad de Edutin es gratis?
 
-El contenido se toma sin costo y el certificado es de pago. Confirma el precio vigente en la plataforma antes de inscribirte.
+El contenido sí. El certificado se paga. Confirma el valor en la plataforma antes de comenzar si lo necesitas para una vacante.
 
-### ¿Estos cursos sirven para la industria farmacéutica?
+### ¿El certificado me convierte en auditor ISO 9001?
 
-Sirven como base. Para trabajar en una planta o en asuntos regulatorios necesitas además BPM, documentación, CAPA y validaciones, que son específicos del sector.
+No. Muestra que tomaste un curso. Para auditar te pedirán formación específica en auditoría y experiencia, según la empresa o el organismo de certificación.
 
-### ¿Cuál es la diferencia entre gestión y aseguramiento de calidad?
+### ¿Sirve para la industria farmacéutica?
 
-La gestión de calidad es el sistema completo de la organización; el aseguramiento es la parte que garantiza que los procesos y los productos cumplan. Los cursos de Edutin cubren la mirada general; los de Edvanta profundizan en el aseguramiento farmacéutico.
+Sirve para entender procesos, indicadores y mejora. No reemplaza las Buenas Prácticas de Manufactura, que son las que rigen la fabricación de medicamentos.
 
-### ¿Qué curso sigue después del nivel VI?
+### ¿Cuál es la diferencia entre gestión, aseguramiento y control de calidad?
 
-Aplicar lo aprendido en un proyecto real. Después, según tu sector, formación específica en BPM, auditoría, validaciones o sistemas integrados.
+La gestión es el sistema completo. El aseguramiento da confianza en que los procesos están bien diseñados y se cumplen. El control comprueba el producto con análisis y criterios de aceptación. Lo ampliamos en [qué es un sistema de gestión de calidad](/articulos/que-es-un-sistema-de-gestion-de-calidad).
 
-## Fuentes y lecturas
+## Siguiente paso
 
-- [Artículo: qué es un sistema de gestión de calidad](/articulos/que-es-un-sistema-de-gestion-de-calidad)
-- [Artículo: cómo empezar en gestión de calidad](/articulos/como-empezar-en-gestion-de-calidad)
-- [Artículo: cursos de aseguramiento de calidad](/articulos/cursos-de-aseguramiento-de-calidad)
-- [Artículo: formación gratuita en calidad farmacéutica FDA, OMS, ICH y EMA](/articulos/formacion-gratuita-calidad-farmaceutica-fda-oms-ich-ema)
+Escribe el nombre de un proceso de tu trabajo que te moleste. Ese será tu proyecto. Si no se te ocurre ninguno, revisa [cómo empezar en gestión de calidad](/articulos/como-empezar-en-gestion-de-calidad) los [cursos de aseguramiento de calidad](/articulos/cursos-de-aseguramiento-de-calidad) y la [formación gratuita de FDA, OMS, ICH y EMA](/articulos/formacion-gratuita-calidad-farmaceutica-fda-oms-ich-ema).
+
+## Referencias
+
+1. DNV. ISO 9001 revision [Internet]. Høvik: DNV; 2026 [citado 31 dic 2026]. Disponible en: [dnv.com](https://www.dnv.com/assurance/Management-Systems/new-iso/transition/iso-9001-revision/)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)
+3. Boukhaldi J, Kechkar H, Errami A, Benhsaien I, Kamal N, Bousfiha AA, et al. ISO 9001 in hospitals: a systematic review and implementation framework for clinical services in emerging countries. Int J Qual Health Care. 2026;38(1). doi: [10.1093/intqhc/mzag006](https://doi.org/10.1093/intqhc/mzag006). PMID: [41609422](https://pubmed.ncbi.nlm.nih.gov/41609422/).
+4. Yousefinezhadi T, Mohamadi E, Safari Palangi H, Akbari Sari A. The Effect of ISO 9001 and the EFQM Model on Improving Hospital Performance: A Systematic Review. Iran Red Crescent Med J. 2015;17(12):e23010. doi: [10.5812/ircmj.23010](https://doi.org/10.5812/ircmj.23010). PMID: [26756012](https://pubmed.ncbi.nlm.nih.gov/26756012/).
+5. Martin-Delgado J, Martínez-García A, Aranaz JM, Valencia-Martín JL, Mira JJ. How Much of Root Cause Analysis Translates into Improved Patient Safety: A Systematic Review. Med Princ Pract. 2020;29(6):524-531. doi: [10.1159/000508677](https://doi.org/10.1159/000508677). PMID: [32417837](https://pubmed.ncbi.nlm.nih.gov/32417837/).

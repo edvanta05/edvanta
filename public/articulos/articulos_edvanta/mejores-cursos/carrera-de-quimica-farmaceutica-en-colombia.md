@@ -1,112 +1,161 @@
 # Carrera de Química Farmacéutica en Colombia: qué se estudia, dónde y en qué se trabaja
 
-La Química Farmacéutica es la profesión que se ocupa del medicamento en todo su recorrido: desde que se diseña y se fabrica hasta que llega al paciente y se usa de forma segura. En Colombia es una profesión regulada por ley, con campos de trabajo muy distintos entre sí: una química farmacéutica puede pasar su vida laboral en un laboratorio de control de calidad, en una oficina de asuntos regulatorios o junto a la cama de un paciente hospitalizado. Esta guía te ayuda a entender la carrera antes de elegirla o, si ya la estudias, a decidir hacia dónde orientarte.
+La carrera de Química Farmacéutica forma al profesional de la salud experto en medicamentos: cómo se desarrollan, fabrican, controlan y usan bien [1]. En Colombia dura entre ocho y diez semestres en los programas que consultamos. En algunas universidades se llama Farmacia, aunque el título sea el mismo.
 
 > **En resumen**
 >
-> - La profesión está regulada por la Ley 212 de 1995: para ejercer se necesita el título registrado y la inscripción en el Colegio Nacional de Químicos Farmacéuticos.
-> - En algunas universidades el programa se llama Farmacia; en otras, Química Farmacéutica.
-> - Los campos de trabajo van de la industria y el laboratorio a la farmacia hospitalaria, los asuntos regulatorios y la farmacovigilancia.
+> - La profesión está regulada por la Ley 212 de 1995. Para ejercer necesitas título e inscripción.
+> - El 31 de diciembre de 2026 el SNIES mostraba 13 registros activos llamados Química Farmacéutica y otros con el nombre de Farmacia o Química y Farmacia.
+> - El químico farmacéutico dirige los servicios farmacéuticos de mediana y alta complejidad.
+> - Antes de matricularte, revisa el código SNIES, la acreditación y dónde se hacen las prácticas.
 
-## Qué hace un químico farmacéutico
+## ¿Qué hace un químico farmacéutico?
 
-- **Fabrica y controla medicamentos:** dirige procesos de producción y analiza que cada lote cumpla sus especificaciones.
-- **Asegura la calidad:** diseña y vigila los sistemas que garantizan que el medicamento sea seguro y eficaz.
-- **Gestiona el registro sanitario:** prepara los expedientes que se presentan al INVIMA y responde sus requerimientos.
-- **Cuida al paciente:** revisa tratamientos, detecta problemas relacionados con medicamentos y educa sobre su uso.
-- **Vigila la seguridad:** analiza reacciones adversas y señales en farmacovigilancia.
-- **Investiga y desarrolla:** formula productos nuevos y diseña sus estudios.
+La Ley 212 de 1995 menciona estos campos de ejercicio [1]:
 
-## Lo que dice la ley
+- Farmacias hospitalarias y de instituciones de salud.
+- Producción, aseguramiento y control de calidad en la industria.
+- Laboratorios oficiales y programas de vigilancia y control.
+- Suministro de medicamentos: selección, compra, recepción, almacenamiento y distribución.
+- Investigación, biotecnología, docencia y promoción del uso racional de medicamentos.
 
-La Ley 212 de 1995 reglamenta la profesión de químico farmacéutico en Colombia. Su artículo 5 establece dos requisitos para ejercer:
+Dicho en días de trabajo: una persona libera un lote de tabletas, otra responde un requerimiento del INVIMA y otra le explica a una paciente por qué no debe suspender el anticoagulante. Las tres estudiaron lo mismo.
 
-1. **Título profesional** de químico farmacéutico, debidamente registrado por las autoridades competentes.
-2. **Inscripción en el Colegio Nacional de Químicos Farmacéuticos**, que la misma ley crea en su artículo 7 con sus unidades regionales.
+## Qué se estudia en Química Farmacéutica
 
-El Decreto 1945 de 1996 reglamenta parcialmente la ley y define el ejercicio profesional. Si estás por graduarte, el Colegio es quien te orienta sobre el trámite de inscripción.
+Los planes cambian de una universidad a otra, pero los bloques se repiten:
 
-## Qué se estudia
+| Bloque | Materias habituales | Para qué te sirve |
+|---|---|---|
+| Ciencias básicas | Química, biología, física, matemáticas | Entender moléculas y medir bien |
+| Ciencias farmacéuticas | Farmacotecnia, análisis, biofarmacia, productos naturales | Formular, fabricar y controlar |
+| Ciencias de la salud | Fisiología, bioquímica, farmacología, toxicología | Comprender qué le hace el medicamento al cuerpo |
+| Gestión y norma | Legislación, sistemas de calidad, administración | Cumplir reglas y dirigir servicios |
 
-Los planes de estudio varían entre universidades, pero suelen combinar cuatro bloques:
+La parte que más sorprende a los nuevos estudiantes es la cantidad de química y matemáticas de los primeros semestres. Si te gusta la salud pero la química te aburre, asiste a una clase antes de decidir.
 
-| Bloque | Ejemplos de asignaturas |
-|---|---|
-| Ciencias básicas | Química general, orgánica y analítica, biología, física, matemáticas |
-| Ciencias farmacéuticas | Farmacognosia, tecnología farmacéutica, biofarmacia, control de calidad |
-| Ciencias biomédicas y clínicas | Fisiología, bioquímica, farmacología, toxicología, farmacoterapia |
-| Gestión y regulación | Legislación farmacéutica, gestión de calidad, administración de servicios farmacéuticos |
+## Dónde estudiar: programas activos en el SNIES
 
-La carrera termina, por lo general, con prácticas en la industria, en un hospital o en un servicio farmacéutico. Revisa en la página de cada programa la duración, el plan de estudios vigente y su registro calificado, que puedes consultar en el SNIES del Ministerio de Educación.
+Buscamos los programas en la consulta pública del Ministerio de Educación el 31 de diciembre de 2026 [2]. Todos los de la tabla son presenciales.
 
-## Dónde estudiar
+| Universidad | Nombre del programa | Código SNIES | Reconocimiento registrado |
+|---|---|---|---|
+| Nacional de Colombia, Bogotá | Farmacia | 37 | Acreditación de alta calidad |
+| Del Atlántico | Farmacia | 91329 | Acreditación de alta calidad |
+| De Cartagena | Química Farmacéutica | 748 | Acreditación de alta calidad |
+| Icesi | Química Farmacéutica | 53511 | Acreditación de alta calidad |
+| CES | Química Farmacéutica | 102162 | Acreditación de alta calidad |
+| De Antioquia | Química Farmacéutica | 456 | Registro calificado |
+| Pontificia Javeriana | Química Farmacéutica | 108657 | Registro calificado |
+| El Bosque | Química Farmacéutica | 106469 | Registro calificado |
+| De La Salle | Química Farmacéutica | 111696 | Registro calificado |
+| UDCA | Química Farmacéutica | 105291 | Registro calificado |
+| Santiago de Cali | Química Farmacéutica | 106482 | Registro calificado |
+| Salesiana | Química Farmacéutica | 108196 | Registro calificado |
+| Autónoma de Bucaramanga | Química Farmacéutica | 118933 | Registro calificado |
+| Remington | Química Farmacéutica | 119869 | Registro calificado |
+| Sanitas | Química Farmacéutica | 119329 | Registro calificado |
+| Simón Bolívar | Química y Farmacia | 108781 | Registro calificado |
 
-Algunos programas que puedes revisar, con su página oficial:
+La Universidad Nacional tiene otros dos registros activos de Farmacia, 118318 y 118575. El orden de la tabla no es una clasificación. La acreditación tiene fecha de vencimiento, así que vuelve a consultarla antes de inscribirte.
 
-- **Universidad del Atlántico:** programa de Farmacia, en Barranquilla.
-- **Universidad Nacional de Colombia, sede Bogotá:** Departamento de Farmacia, Facultad de Ciencias.
-- **Universidad de Antioquia:** Facultad de Ciencias Farmacéuticas y Alimentarias, con Química Farmacéutica y Regencia de Farmacia.
-- **Universidad de Cartagena:** programa de Química Farmacéutica.
-- **Universidad Icesi:** programa de Química Farmacéutica, en Cali.
-- **Universidad CES:** programa de Química Farmacéutica, en Medellín.
+### ¿Cuántos semestres dura?
 
-Hay otros programas en el país. Antes de elegir, compara el plan de estudios, los convenios de práctica y la acreditación.
+Diez en la Universidad del Atlántico, con 180 créditos [3], diez en la Nacional de Bogotá, con 185 [4], y diez en la de Antioquia [5]. La Javeriana declara ocho semestres y 148 créditos [6]. Menos semestres no significa menos exigencia: pregunta por la carga de cada periodo y por el valor total.
+
+### Cinco preguntas para la universidad
+
+1. ¿En qué hospitales e industrias hacen la práctica y cuántos cupos hay?
+2. ¿Cuántas horas de laboratorio tiene la carrera?
+3. ¿Quién tramita la inscripción profesional de los egresados?
+4. ¿Qué nivel de inglés piden para graduarse?
+5. ¿Cuál es el costo completo, con laboratorios y derechos de grado?
+
+## ¿Qué se necesita para ejercer?
+
+La ley pide dos cosas: el título de Químico Farmacéutico registrado y la inscripción en el Colegio Nacional de Químicos Farmacéuticos [1]. Además, el personal de salud debe inscribirse en el Registro Único Nacional del Talento Humano en Salud, ReTHUS [7].
+
+Hay una duda frecuente sobre el «rural». La norma de plazas del Servicio Social Obligatorio habla de medicina, enfermería, bacteriología y odontología, u otra profesión que determine el Ministerio [8]. Química Farmacéutica no está en esa lista. Durante 2026 se discutían cambios a la regla; confirma con el Colegio cuando te gradúes.
+
+### ¿Qué hace el Colegio Nacional de Químicos Farmacéuticos de Colombia?
+
+Lo creó la Ley 212 de 1995. Lleva el registro de los profesionales inscritos, propone normas y asesora al Gobierno [1]. En su página atiende trámites de ReTHUS, tarjeta profesional y colegiatura, que es la afiliación al gremio [9]. Pregunta allí los requisitos y tarifas del momento.
 
 ## Química Farmacéutica y Regencia de Farmacia: no son lo mismo
 
-La Regencia de Farmacia es un programa tecnológico, más corto, centrado en la gestión del servicio farmacéutico, la dispensación y el manejo de inventarios de medicamentos. La Química Farmacéutica es un programa profesional con un alcance más amplio, que incluye la industria, el laboratorio, la investigación y la farmacia clínica. Ambas profesiones trabajan juntas en droguerías, hospitales y operadores logísticos.
+| | Química Farmacéutica | Regencia de Farmacia |
+|---|---|---|
+| Nivel | Profesional universitario | Tecnológico |
+| Duración de ejemplo | 10 semestres, Universidad de Antioquia | 6 semestres, Universidad de Antioquia |
+| Puede dirigir servicios farmacéuticos de baja complejidad | Sí | Sí |
+| Puede dirigir los de mediana y alta complejidad | Sí | No |
 
-## En qué se trabaja: las áreas de la carrera
+Las duraciones son las que publica la universidad [5] y las reglas de dirección están en el Decreto 780 de 2016 [10]. La regencia puede ser un buen punto de partida si necesitas trabajar pronto. Pregunta si la universidad profesional reconoce materias.
 
-Cada área tiene su guía en Edvanta, con funciones reales, normas que se piden y cursos para empezar con la primera unidad gratis:
+## En qué se trabaja: áreas y cursos para conocerlas
 
-| Área | Guía |
-|---|---|
-| Aseguramiento de calidad | [Cursos de aseguramiento de calidad](/articulos/cursos-de-aseguramiento-de-calidad) |
-| Control de calidad | [Cursos de control de calidad farmacéutico](/articulos/cursos-de-control-de-calidad-farmaceutico) |
-| Producción | [Cursos de producción farmacéutica](/articulos/cursos-de-produccion-farmaceutica) |
-| Validaciones | [Cursos de validaciones y calificaciones](/articulos/cursos-de-validaciones-y-calificaciones) |
-| Asuntos regulatorios | [Cursos de asuntos regulatorios](/articulos/cursos-de-asuntos-regulatorios) |
-| Farmacovigilancia | [Cursos de farmacovigilancia](/articulos/cursos-de-farmacovigilancia) |
-| Investigación y desarrollo | [Cursos de I+D farmacéutico](/articulos/cursos-de-investigacion-y-desarrollo-farmaceutico) |
-| Datos e inteligencia artificial | [Cursos de datos e IA](/articulos/cursos-de-datos-e-inteligencia-artificial) |
+| Área | Trabajo típico | Guía de cursos y capacitaciones |
+|---|---|---|
+| Aseguramiento de calidad | Revisar lotes, desviaciones y cambios | [Aseguramiento de calidad](/articulos/cursos-de-aseguramiento-de-calidad) |
+| Control de calidad | Analizar materias primas y productos | [Control de calidad](/articulos/cursos-de-control-de-calidad-farmaceutico) |
+| Producción | Planear y supervisar la fabricación | [Producción farmacéutica](/articulos/cursos-de-produccion-farmaceutica) |
+| Validaciones | Demostrar que un proceso funciona | [Validaciones y calificaciones](/articulos/cursos-de-validaciones-y-calificaciones) |
+| Asuntos regulatorios | Preparar registros y responder al INVIMA | [Asuntos regulatorios](/articulos/cursos-de-asuntos-regulatorios) |
+| Farmacovigilancia | Analizar reacciones adversas | [Farmacovigilancia](/articulos/cursos-de-farmacovigilancia) |
+| Investigación y desarrollo | Diseñar formulaciones y métodos | [Investigación y desarrollo](/articulos/cursos-de-investigacion-y-desarrollo-farmaceutico) |
+| Datos | Automatizar informes e indicadores | [Datos e inteligencia artificial](/articulos/cursos-de-datos-e-inteligencia-artificial) |
 
-A eso se suma la farmacia hospitalaria y clínica, el servicio farmacéutico de las IPS y las droguerías, la farmacia magistral y la docencia. Si no sabes qué área va contigo, prueba la [orientación vocacional](/orientacion-vocacional) de Edvanta.
+También están la farmacia clínica, los servicios farmacéuticos de IPS, las droguerías, las preparaciones magistrales y la docencia. ¿No sabes cuál va contigo? Prueba la [orientación vocacional](/orientacion-vocacional).
+
+### Cómo elegir un área sin adivinar
+
+Caso ficticio. Mateo creía que quería laboratorio. En quinto semestre pidió acompañar dos días a un analista y descubrió que lo que disfrutaba era redactar y buscar normas. Hizo la práctica en asuntos regulatorios y allí encontró su primer empleo. Dos días de observación le ahorraron años de duda.
 
 ## Cómo prepararte desde la universidad
 
-1. **Aprovecha las prácticas** para conocer al menos dos áreas distintas.
-2. **Estudia la normativa colombiana:** BPM, registro sanitario y servicio farmacéutico aparecen en casi todas las entrevistas.
-3. **Aprende Excel y, si puedes, Power BI:** casi todos los cargos manejan indicadores.
-4. **Mejora tu inglés:** la industria multinacional y la documentación técnica lo exigen.
-5. **Arma tu hoja de vida y tu LinkedIn** antes de graduarte, con ayuda de las herramientas de [hoja de vida](/hoja-de-vida) y [LinkedIn farmacéutico](/linkedin-farmaceutico).
+1. **Conoce dos áreas distintas** antes de escoger la práctica.
+2. **Aprende Excel.** Lo usarás en calidad, inventarios e investigación.
+3. **Lee inglés técnico** todas las semanas, aunque sea una página.
+4. **Aprende a buscar la norma** en su fuente oficial y anota si sigue vigente.
+5. **Arma tu perfil antes del grado** con las herramientas de [hoja de vida](/hoja-de-vida) y [LinkedIn farmacéutico](/linkedin-farmaceutico).
 
-Todos los cursos de Edvanta (primera unidad gratis) para estudiantes están reunidos en [recursos para estudiantes de Química Farmacéutica](/recursos-para-estudiantes-de-quimica-farmaceutica).
+Para reforzar materias sin gastar, empieza por los [recursos para estudiantes de Química Farmacéutica](/recursos-para-estudiantes-de-quimica-farmaceutica) y los [cursos gratis con certificado](/articulos/cursos-gratis-con-certificado-para-quimicos-farmaceuticos). Los cursos de Edvanta son pagos, con la primera unidad gratis; para asomarte a la industria sirve la de [Buenas Prácticas de Manufactura](/curso-de-buenas-practicas-de-manufactura-bpm).
 
 ## Preguntas frecuentes
 
-### ¿Qué se necesita para ejercer como químico farmacéutico en Colombia?
-
-Según el artículo 5 de la Ley 212 de 1995, el título profesional debidamente registrado y la inscripción en el Colegio Nacional de Químicos Farmacéuticos.
-
 ### ¿Farmacia y Química Farmacéutica son la misma carrera?
 
-En Colombia, varias universidades llaman Farmacia al programa que forma químicos farmacéuticos. Revisa en la página del programa el título que otorga.
+En Colombia pueden llevar al mismo título. El programa de Farmacia de la Universidad del Atlántico, por ejemplo, otorga el de Químico Farmacéutico [3]. Confirma siempre qué título aparece en la página del programa.
 
-### ¿Cuál es la diferencia entre un químico farmacéutico y un regente de farmacia?
+### ¿Cuántos años dura la carrera de Química Farmacéutica?
 
-El regente de farmacia se forma en un programa tecnológico centrado en el servicio farmacéutico y la dispensación. El químico farmacéutico es profesional universitario y puede trabajar además en la industria, el laboratorio, la investigación y la farmacia clínica.
+Cinco años en la mayoría de programas que revisamos y cuatro en la Javeriana [6]. El tiempo real depende de aprobar materias, prácticas y requisitos de grado.
 
-### ¿En qué trabaja un químico farmacéutico recién graduado?
+### ¿Se puede estudiar Química Farmacéutica virtual en Colombia?
 
-Los primeros empleos más comunes están en control de calidad, aseguramiento de la calidad, producción, servicios farmacéuticos hospitalarios y asuntos regulatorios.
+Los programas activos que encontramos en el SNIES son presenciales [2]. La carrera necesita laboratorio. En cambio, sí hay regencias de farmacia a distancia y virtuales.
 
-### ¿Dónde puedo verificar que un programa tiene registro calificado?
+### ¿Cómo sé si un programa es legal?
 
-En el Sistema Nacional de Información de la Educación Superior (SNIES), del Ministerio de Educación Nacional.
+Búscalo por nombre o código en la consulta de programas del SNIES y revisa que esté activo [2]. Si no aparece, pide explicación antes de pagar.
 
-## Fuentes
+### ¿En qué trabaja un recién graduado?
 
-- [Normograma del INVIMA — Ley 212 de 1995](https://normograma.invima.gov.co/normograma/compilacion/docs/ley_0212_1995.htm)
-- [Normograma del INVIMA — Decreto 1945 de 1996](https://normograma.invima.gov.co/compilacion/docs/decreto_1945_1996.htm)
-- [Ministerio de Educación Nacional — SNIES](https://snies.mineducacion.gov.co)
+Son puertas de entrada habituales el control y el aseguramiento de calidad, la producción, los servicios farmacéuticos y el apoyo regulatorio. La práctica suele pesar mucho en ese primer empleo, así que escógela con cuidado.
+
+## Siguiente paso
+
+Elige tres universidades de la tabla, abre sus planes de estudio y compara las materias de sexto a décimo semestre. Ahí se nota si el programa tira hacia la industria, hacia el hospital o reparte por igual. Luego escribe a un egresado y pregúntale qué cambiaría.
+
+## Referencias
+
+1. Colombia. Congreso de la República. Ley 212 de 1995, por la cual se reglamenta la profesión de Químico Farmacéutico y se dictan otras disposiciones [Internet]. Diario Oficial 42.064; 26 oct 1995 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_0212_1995.html)
+2. Colombia. Ministerio de Educación Nacional. Sistema Nacional de Información de la Educación Superior (SNIES): consulta de programas [Internet]. Bogotá: Ministerio de Educación Nacional; 2026 [citado 31 dic 2026]. Disponible en: [hecaa.mineducacion.gov.co](https://hecaa.mineducacion.gov.co/consultaspublicas/programas)
+3. Universidad del Atlántico. Farmacia: información general del programa [Internet]. Puerto Colombia: Universidad del Atlántico; 2026 [citado 31 dic 2026]. Disponible en: [uniatlantico.edu.co](https://www.uniatlantico.edu.co/farmacia/)
+4. Universidad Nacional de Colombia, Facultad de Ciencias. Malla curricular del programa de Farmacia, sede Bogotá [Internet]. Bogotá: Universidad Nacional de Colombia; 2023 [citado 31 dic 2026]. Disponible en: [ciencias.bogota.unal.edu.co](https://ciencias.bogota.unal.edu.co/wp-content/uploads/Malla_curricular_farmacia_91025-1.pdf)
+5. Universidad de Antioquia, Facultad de Ciencias Farmacéuticas y Alimentarias. Pregrado: oferta académica [Internet]. Medellín: Universidad de Antioquia; 2026 [citado 31 dic 2026]. Disponible en: [udea.edu.co](https://www.udea.edu.co/wps/portal/udea/web/inicio/unidades-academicas/ciencias-farmaceuticas-alimentarias/estudiar-facultad/pregrados)
+6. Pontificia Universidad Javeriana. Carrera de Química Farmacéutica [Internet]. Bogotá: Pontificia Universidad Javeriana; 2026 [citado 31 dic 2026]. Disponible en: [javeriana.edu.co](https://www.javeriana.edu.co/carrera-quimica-farmaceutica)
+7. Colombia. Congreso de la República. Ley 1164 de 2007, por la cual se dictan disposiciones en materia del Talento Humano en Salud [Internet]. Diario Oficial 46.771; 4 oct 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/ley_1164_2007.htm)
+8. Colombia. Ministerio de Salud y Protección Social. Resolución 774 de 2022, por la cual se reglamenta el Servicio Social Obligatorio [Internet]. Bogotá: Ministerio de Salud y Protección Social; 2022 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No.%20774%20de%202022.pdf)
+9. Colegio Nacional de Químicos Farmacéuticos de Colombia. Inicio: colegiatura, ReTHUS y tarjeta profesional [Internet]. Bogotá: CNQFC; 2026 [citado 31 dic 2026]. Disponible en: [cnqfcolombia.org](https://www.cnqfcolombia.org/)
+10. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)

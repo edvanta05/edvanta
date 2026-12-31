@@ -195,7 +195,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-nutricion-online-con-certificado',
     title: 'Cursos de nutrición online con certificado: cuáles tomar según tu objetivo',
-    seoTitle: 'Cursos de nutrición online con certificado',
+    seoTitle: 'Cursos de nutrición online con certificado en español',
     description: 'Cursos de nutrición online en español con certificado: Nutrición, Nutrición avanzada e infantil en Edutin, y la nutrición aplicada a los medicamentos.',
     readingTime: '7 min',
     image: '/img/nutricion.jpg',
@@ -215,7 +215,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-excel-para-profesionales-de-la-salud',
     title: 'Cursos de Excel para profesionales de la salud y la farmacia: de lo básico a los tableros',
-    seoTitle: 'Cursos de Excel para profesionales de la salud',
+    seoTitle: 'Cursos de Excel para salud y farmacia: cuál elegir',
     description: 'Cursos de Excel en Edutin, Coursera y Udemy, las funciones más usadas en farmacia y calidad, y ejercicios con vencimientos, temperatura e indicadores.',
     readingTime: '8 min',
     image: '/img/herramienta-datos.jpg',
@@ -225,7 +225,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-marketing-farmaceutico-y-digital',
     title: 'Cursos de marketing farmacéutico y digital para el sector salud',
-    seoTitle: 'Cursos de marketing farmacéutico y digital en salud',
+    seoTitle: 'Cursos de marketing farmacéutico y digital en español',
     description: 'Cursos de marketing digital de Google y Edutin, ventas B2B y comunicación, y lo que exige la Resolución 1896 de 2023 sobre publicidad de medicamentos.',
     readingTime: '8 min',
     image: '/img/escuelas/marketing.webp',
@@ -310,7 +310,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-primera-infancia-y-estimulacion-temprana',
     title: 'Cursos de primera infancia y estimulación temprana online: para docentes, cuidadores y personal de salud',
-    seoTitle: 'Cursos de primera infancia y estimulación temprana',
+    seoTitle: 'Cursos de primera infancia y estimulación temprana online',
     description: 'Cursos de primera infancia, estimulación temprana y pedagogía infantil en Edutin, la política De Cero a Siempre y la salud del niño pequeño.',
     readingTime: '8 min',
     image: '/img/publicos/pacientes.webp',
@@ -332,7 +332,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-microbiota-y-salud-digestiva',
     title: 'Cursos de microbiota y salud digestiva: cuáles sirven y qué no prometen',
-    seoTitle: 'Cursos de microbiota y salud digestiva: cuáles elegir',
+    seoTitle: 'Cursos de microbiota y salud digestiva: cuál elegir',
     description: 'Qué cursos de microbiota y nutrición sirven a profesionales de salud y farmacia, qué cubren y qué no puede prometer un curso corto.',
     readingTime: '8 min',
     image: '/img/nutricion.jpg',

@@ -1,115 +1,137 @@
 # Cursos de marketing farmacéutico y digital para el sector salud (2026)
 
-El marketing en salud no se parece al de cualquier otro producto. Un medicamento no se vende como una camiseta: quién puede recibir la publicidad, qué se puede decir y cómo se presenta la evidencia está regulado. Por eso un buen profesional de marketing farmacéutico necesita dos cosas a la vez: herramientas de marketing digital y criterio sanitario. Esta guía reúne cursos de Coursera y Edutin Academy para lo primero, cursos de Edvanta (primera unidad gratis) para la comunicación, y una explicación de la norma colombiana para lo segundo.
+Si empiezas de cero, toma Marketing digital de Edutin: cuatro semanas, en español y sin pagar por estudiar. Si buscas un certificado más robusto, el de Google en Coursera dura unos seis meses. Ninguno de los dos enseña la regla colombiana de medicamentos, así que necesitas sumar un curso de marketing farmacéutico.
 
 > **En resumen**
 >
-> - Para una base completa: el Certificado Profesional de Google Digital Marketing & E-commerce, en Coursera.
-> - Para empezar en español sin costo: Marketing digital y Marketing digital II en Edutin Academy.
-> - Para vender a instituciones: Ventas B2B, en Edutin.
-> - Para comunicar mejor: los cursos de comunicación de Edvanta, con la primera unidad gratis.
-> - En Colombia, la Resolución 1896 de 2023 regula la publicidad y la promoción de medicamentos.
+> - Herramientas digitales y norma sanitaria se estudian por separado. Necesitas las dos.
+> - Marketing digital II abre el mismo curso que Marketing digital.
+> - El certificado de Google se dicta en inglés, con traducción automática al español.
+> - Los medicamentos con fórmula solo se anuncian a quienes prescriben.
 
-## Los cursos de marketing recomendados
+## Cursos de marketing digital y ventas
 
-| Curso | Plataforma | Idioma | Para qué | Inscribirte |
-|---|---|---|---|---|
-| [Certificado Profesional de Google Digital Marketing & E-commerce](/curso-de-certificado-profesional-de-google-digital-marketing) | Coursera | Español | Base completa de marketing digital | [Ver en Coursera](https://imp.i384100.net/X4Z9PX) |
-| [Marketing digital](/curso-de-marketing-digital) | Edutin Academy | Español | Primeros pasos | [Ver en Edutin](https://edutin.com/sh-14836) |
-| [Marketing digital II](/curso-de-marketing-digital-ii) | Edutin Academy | Español | Continuar después del primero | [Ver en Edutin](https://edutin.com/sh-15351) |
-| [IA para marketing](/curso-de-ia-para-marketing) | Edutin Academy | Español | Contenidos y análisis con IA | [Ver en Edutin](https://edutin.com/sh-15497) |
-| [Ventas B2B](/curso-de-ventas-b2b) | Edutin Academy | Español | Vender a clínicas, droguerías e instituciones | [Ver en Edutin](https://edutin.com/sh-22605) |
+| Curso | Plataforma e idioma | Duración anunciada | Inscribirte |
+|---|---|---|---|
+| [Marketing digital](/curso-de-marketing-digital) | Edutin, español | 4 semanas | [Ver en Edutin](https://edutin.com/sh-14836) |
+| [Marketing digital II](/curso-de-marketing-digital-ii) | Edutin, español. Abre el mismo curso anterior | 4 semanas | [Ver en Edutin](https://edutin.com/sh-15351) |
+| [IA para marketing](/curso-de-ia-para-marketing) | Edutin, español | 4 semanas | [Ver en Edutin](https://edutin.com/sh-15497) |
+| [Ventas B2B](/curso-de-ventas-b2b) | Edutin, español | 5 semanas | [Ver en Edutin](https://edutin.com/sh-22605) |
+| [Google Digital Marketing & E-commerce](/curso-de-certificado-profesional-de-google-digital-marketing) | Coursera, inglés con traducción automática | 8 cursos, 6 meses a 10 horas | [Ver en Coursera](https://imp.i384100.net/X4Z9PX) |
 
-En Edutin el curso se toma sin costo y el certificado es de pago. En Coursera el acceso depende de las condiciones de la plataforma y el certificado tiene costo.
+Consultamos las páginas el 31 de diciembre de 2026. En Edutin el certificado se paga aparte. En Coursera puedes probar gratis el primer módulo de casi todos los cursos [1].
 
-## La norma que todo profesional de marketing en salud debe conocer
+## Cursos de marketing farmacéutico en español
 
-En Colombia, la **Resolución 1896 de 2023** del Ministerio de Salud regula la información no publicitaria, la promoción, la publicidad y la comercialización de medicamentos y productos fitoterapéuticos. Reemplazó a la Resolución 4320 de 2004. Algunos puntos clave:
+Estos son de Edvanta. Son pagos, con la primera unidad gratis y el certificado incluido.
 
-- **A quién aplica:** a quienes producen información, promocionan o comercializan medicamentos, y a los medios que la difunden.
-- **Principios:** las actividades deben ser legales, veraces, claras, completas, transparentes y socialmente responsables.
-- **Medicamentos con fórmula médica:** su publicidad solo puede dirigirse a los profesionales autorizados para prescribir, con acceso restringido.
-- **Control:** el INVIMA vigila con un enfoque basado en el riesgo, y la publicidad que incumple puede ser sancionada.
+| Curso | Horas | Precio, primeros 7 días |
+|---|---|---|
+| [Fundamentos del Marketing Farmacéutico](/curso-de-fundamentos-del-marketing-farmaceutico) | 6 | COP 60.000 |
+| [Marketing Digital Farmacéutico](/curso-de-marketing-digital-farmaceutico) | 6 | COP 80.000 |
+| [Marketing en Droguerías y Farmacias](/curso-de-marketing-en-droguerias-y-farmacias) | 6 | COP 60.000 |
+| [Publicidad y Promoción Ética de Medicamentos](/curso-de-publicidad-y-promocion-etica-de-medicamentos) | 6 | COP 80.000 |
+| [Visita Médica y Comunicación Basada en Evidencia](/curso-de-visita-medica-y-comunicacion-basada-en-evidencia) | 6 | COP 80.000 |
 
-Antes de lanzar una campaña de un medicamento, un suplemento o un producto fitoterapéutico, revisa la norma completa y, si hay duda, consulta con el área regulatoria. El curso de [Etiquetado e Insertos de Medicamentos](/curso-de-etiquetado-e-insertos-de-medicamentos) de Edvanta (primera unidad gratis) ayuda a entender qué información ya está aprobada en el registro sanitario.
+Después de los siete días, los de COP 60.000 pasan a COP 86.000 y los de COP 80.000 a COP 114.000. Puedes ver todo el grupo en la [Escuela de Marketing y Comunicación Farmacéutica](/escuelas/marketing-y-comunicacion-farmaceutica).
 
-## Qué se aprende en un curso de marketing digital
+## ¿Qué hace diferente al marketing farmacéutico?
 
-Un curso completo de marketing digital debería cubrir:
+La persona que decide, la que usa y la que paga suelen ser tres distintas. Y la publicidad tiene límites que no existen para otros productos. La Resolución 1896 de 2023 los fija para medicamentos y fitoterapéuticos [2]:
 
-1. **Estrategia:** público objetivo, propuesta de valor y embudo (cómo una persona pasa de conocerte a comprarte).
-2. **Contenidos:** artículos, videos y publicaciones que resuelven dudas reales.
-3. **Posicionamiento en buscadores (SEO):** cómo hacer que te encuentren en Google sin pagar por cada clic.
-4. **Publicidad pagada:** campañas en buscadores y redes, segmentación y presupuesto.
-5. **Correo electrónico:** listas, bases de datos con consentimiento y automatizaciones.
-6. **Analítica:** medir qué funciona y dejar de invertir en lo que no.
-7. **Comercio electrónico:** tiendas en línea, medios de pago y experiencia de compra.
+- **Con fórmula médica:** la publicidad va en medios de acceso restringido a quienes prescriben, con indicaciones, contraindicaciones, riesgos y bibliografía.
+- **Venta libre:** se informa a INVIMA antes de difundirla, lleva leyendas obligatorias y no necesita aprobación.
+- **Preparaciones magistrales y vitales no disponibles:** no se anuncian.
+- **Influenciadores:** responden por lo que publican.
+- **Campañas educativas:** no mencionan productos ni crean la necesidad de consumirlos.
 
-En salud, a cada punto se le suma una pregunta: ¿esto es verdadero, está respaldado por evidencia y puede recibirlo legalmente este público?
+Con los suplementos dietarios la regla es otra: su publicidad requiere aprobación previa de INVIMA [3].
 
-## Comunicar ciencia sin perder a la audiencia
+### Regalos, invitaciones y transparencia
 
-El marketing farmacéutico es, en gran parte, comunicación científica: explicar un mecanismo, un estudio o un beneficio a un médico, a un químico farmacéutico o a un paciente, en el lenguaje de cada uno. Estos cursos de Edvanta (primera unidad gratis) trabajan esas habilidades:
+La ley prohíbe dar prebendas o dádivas, en dinero o en especie, a los trabajadores de la salud. La multa a la empresa va de 100 a 500 salarios mínimos y se duplica si reincide [4]. Además, existe un registro en el que se reportan las transferencias de valor de la industria al sector salud [5]. Antes de invitar a un congreso, consulta a cumplimiento.
 
-- [Presentaciones Efectivas y Storytelling](/curso-de-presentaciones-efectivas-y-storytelling)
-- [Comunicación Asertiva](/curso-de-comunicacion-asertiva)
-- [Negociación y Persuasión](/curso-de-negociacion-y-persuasion)
-- [Curso para Hablar frente a la Cámara](/curso-para-hablar-frente-a-la-camara)
-- [Servicio al Cliente](/curso-de-servicio-al-cliente)
+## ¿Por qué el marketing en salud necesita más cuidado?
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). La [Escuela de Marketing y Comunicación Farmacéutica](/escuelas/marketing-y-comunicacion-farmaceutica) de Edvanta reúne estos temas y los programas que tenemos en desarrollo.
+Porque sí cambia decisiones clínicas. Una revisión Cochrane de 2026 concluyó que las actividades de promoción de la industria con quienes prescriben probablemente se asocian con recetas menos adecuadas, más cantidad y mayor costo [6].
 
-## Roles de marketing en el sector farmacéutico
+La visita médica tampoco sale bien librada. En un estudio con visitas en Canadá, Estados Unidos y Francia, los eventos adversos graves se mencionaron en apenas 5 a 6 % de las promociones [7].
 
-- **Representante o visitador médico:** comunica el valor de un producto a profesionales de la salud. Necesita farmacología, ventas y comunicación.
-- **Gerente de producto:** define la estrategia de una marca o línea. Necesita marketing, análisis de mercado y conocimiento regulatorio.
-- **Especialista en marketing digital en salud:** maneja la web, el SEO, las campañas y los contenidos.
-- **Ejecutivo de ventas institucionales:** negocia con clínicas, hospitales, gestores farmacéuticos y cadenas.
-- **Comunicador científico o de asuntos médicos:** prepara materiales con evidencia y los revisa con criterio técnico.
+Hay una oportunidad ahí para el profesional que hace las cosas bien: hablar de riesgos con la misma claridad que de beneficios. Un médico recuerda a quien le dice «este paciente no es candidato».
 
-Para quien viene de la Química Farmacéutica, la ventaja es el conocimiento técnico: un curso de marketing digital le da las herramientas que le faltan.
+## Lo que deberías saber hacer al terminar
 
-## Errores frecuentes en el marketing de salud
+| Habilidad | Cómo la demuestras |
+|---|---|
+| Definir un público | Una ficha de una página: quién es, qué pregunta, dónde la busca |
+| Escribir con evidencia | Un texto donde cada afirmación tiene su fuente |
+| Revisar la norma | Una lista de verificación aplicada a una pieza real |
+| Medir | Un tablero con tres datos y una decisión |
+| Usar IA con criterio | Un borrador corregido, con los errores que encontraste señalados |
 
-- **Prometer resultados:** «elimina», «cura» o «garantiza» son palabras que no deben aparecer sin respaldo, y en muchos casos están prohibidas.
-- **Usar testimonios como prueba:** la experiencia de una persona no demuestra que un producto funcione.
-- **Dirigir publicidad de medicamentos de prescripción al público general:** la norma lo restringe a los profesionales que prescriben.
-- **Copiar tácticas de otros sectores sin filtro:** urgencia falsa, descuentos engañosos o datos inventados dañan la confianza.
-- **Recoger datos sin consentimiento:** las bases de datos de clientes y pacientes están protegidas por la ley de datos personales.
+Ese portafolio pesa más en una entrevista que cuatro certificados. Usa productos ficticios si no tienes autorización para mostrar trabajo de tu empresa.
 
-Nuestras propias reglas están en [Marketing con criterio farmacéutico](/articulos/marketing-farmaceutico-con-criterio).
+## Rutas de formación según tu perfil
 
-## Para quién es cada ruta
+- **Químico farmacéutico que quiere entrar a marketing:** Fundamentos del Marketing Farmacéutico, Marketing digital y Publicidad y Promoción Ética.
+- **Visitador médico:** Visita Médica, [Negociación y Persuasión](/curso-de-negociacion-y-persuasion) y una farmacología de tu línea.
+- **Dueño de droguería:** Marketing en Droguerías y la guía de [Facebook Ads y Canva](/articulos/cursos-de-facebook-ads-y-canva-para-droguerias).
+- **Publicista que llega a salud:** primero la norma. [Etiquetado e Insertos de Medicamentos](/curso-de-etiquetado-e-insertos-de-medicamentos) te enseña qué información está aprobada.
+- **Vendedor institucional:** Ventas B2B y [Presentaciones Efectivas](/curso-de-presentaciones-efectivas-y-storytelling).
+- **Quien atiende o crea contenido:** [Servicio al Cliente](/curso-de-servicio-al-cliente), [Comunicación Asertiva](/curso-de-comunicacion-asertiva) o [Hablar Frente a la Cámara](/curso-para-hablar-frente-a-la-camara).
 
-- **Químico farmacéutico que quiere pasar a marketing:** el certificado de Google en Coursera y Presentaciones Efectivas y Storytelling.
-- **Visitador o representante médico:** Ventas B2B, Negociación y Persuasión y los cursos de farmacología de Edvanta.
-- **Dueño de una droguería o emprendimiento de salud:** Marketing digital I y II en Edutin e IA para marketing.
-- **Comunicador que llega al sector salud:** el certificado de Google y el curso de Etiquetado e Insertos, para entender la regulación.
+### Un plan de ocho semanas
 
-> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado de Edvanta; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Edutin Academy ni Coursera; confirma el precio y el certificado en cada plataforma.
+1. **Semanas 1 a 4:** Marketing digital. Escribe el plan de un servicio, no de un medicamento.
+2. **Semana 5:** Fundamentos del Marketing Farmacéutico.
+3. **Semana 6:** Publicidad y Promoción Ética. Revisa tu plan con la norma.
+4. **Semanas 7 y 8:** IA para marketing. Corrige a mano todo lo que genere.
+
+**Caso ficticio.** Andrés pasó de una agencia de moda a un laboratorio. En su primera semana propuso una campaña con la frase «recupera tu energía» para un producto de fórmula y tres médicos influenciadores. Asuntos regulatorios la devolvió completa. Rehízo la idea: un material para prescriptores, con riesgos y bibliografía, y una campaña educativa para el público sin nombrar el producto. Tardó dos días más. Se aprobó.
+
+## Datos de clientes y pacientes
+
+Recoger correos o teléfonos exige autorización previa, expresa e informada. Los datos de salud son sensibles y tienen protección reforzada [8]. No subas una base de pacientes a una herramienta de correo o de inteligencia artificial sin revisar esto.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Edutin ni de Coursera. Confirma precio y certificado en cada plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Cuál es el mejor curso de marketing digital con certificado?
 
-Para una base completa, el Certificado Profesional de Google Digital Marketing & E-commerce en Coursera, que está en español. Para empezar sin costo, Marketing digital en Edutin Academy.
-
-### ¿Qué norma regula la publicidad de medicamentos en Colombia?
-
-La Resolución 1896 de 2023 del Ministerio de Salud, que reemplazó a la Resolución 4320 de 2004.
-
-### ¿Se puede hacer publicidad de medicamentos con fórmula médica en redes sociales?
-
-La publicidad de medicamentos con fórmula médica solo puede dirigirse a los profesionales autorizados para prescribir, con acceso restringido. Revisa la norma completa antes de cualquier campaña.
-
-### ¿Qué necesita un químico farmacéutico para trabajar en marketing?
-
-Su conocimiento técnico, más herramientas de marketing digital, comunicación y ventas, que puede aprender con los cursos de esta guía.
+Para empezar rápido, Marketing digital de Edutin. Para un programa largo, el certificado de Google. Si vas a trabajar con medicamentos, agrega uno de marketing farmacéutico.
 
 ### ¿Hay cursos de marketing farmacéutico gratis?
 
-Edutin Academy ofrece Marketing digital, Marketing digital II, IA para marketing y Ventas B2B sin costo, con certificado de pago. Edvanta ofrece cursos gratuitos de comunicación.
+Puedes estudiar gratis la primera unidad de los cursos de Edvanta y todo el contenido de los de Edutin, que son de marketing general. El certificado se paga.
 
-## Fuentes
+### ¿El certificado de Google está en español?
 
-- **Resolución 1896 de 2023, por la cual se regula la información no publicitaria, promoción, publicidad y comercialización de medicamentos y productos fitoterapéuticos.** Ministerio de Salud y Protección Social, en el normograma del INVIMA. https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1896_2023.htm (consultado el 12 de noviembre de 2026).
+La página anuncia que se enseña en inglés y ofrece español con traducción automática. Prueba el primer módulo antes de pagar.
+
+### ¿Se puede anunciar un medicamento con fórmula en Instagram?
+
+No al público general. Solo en espacios de acceso restringido a los profesionales que prescriben.
+
+### ¿Qué norma regula la publicidad de medicamentos en Colombia?
+
+La Resolución 1896 de 2023, que derogó la 4320 de 2004. Para suplementos dietarios aplica el Decreto 3249 de 2006 y sus modificaciones.
+
+### ¿Necesito ser químico farmacéutico para trabajar en marketing farmacéutico?
+
+No siempre; depende del cargo. Lo que sí necesitas es entender la evidencia y saber cuándo preguntar al área regulatoria.
+
+## Siguiente paso
+
+Toma un anuncio de salud que te haya salido hoy en el celular y pásalo por la lista de la norma. ¿Qué le falta? Escríbelo en cinco líneas: ya tienes la primera pieza de tu portafolio. Si quieres ver cómo aplicamos esto en casa, lee [marketing con criterio farmacéutico](/articulos/marketing-farmaceutico-con-criterio).
+
+## Referencias
+
+1. Hannan T. Introducing Coursera's new course preview experience: a more meaningful way to start learning [Internet]. Mountain View: Coursera; 2025 [citado 31 dic 2026]. Disponible en: [blog.coursera.org](https://blog.coursera.org/introducing-courseras-new-course-preview-experience/)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 1896 de 2023, por la cual se regula la publicidad, información no publicitaria, promoción y comercialización de medicamentos y productos fitoterapéuticos [Internet]. Diario Oficial 52.588; 23 nov 2023 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1896_2023.htm)
+3. Colombia. Ministerio de la Protección Social. Decreto 3249 de 2006, por el cual se reglamenta la fabricación, comercialización, envase, rotulado o etiquetado, régimen de registro sanitario, de control de calidad, de vigilancia sanitaria y control sanitario de los suplementos dietarios; modificado por los Decretos 3863 de 2008 y 272 de 2009 [Internet]. Bogotá: normograma del INVIMA [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)
+4. Colombia. Congreso de la República. Ley 1438 de 2011, por medio de la cual se reforma el Sistema General de Seguridad Social en Salud; artículo 106, modificado por el artículo 133 de la Ley 1474 de 2011 [Internet]. Bogotá: Congreso de la República; 2011 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1438_2011_pr002.html)
+5. Colombia. Ministerio de Salud y Protección Social. Resolución 2881 de 2018, por la cual se crea el Registro de Transferencias de Valor entre actores del sector salud y la industria farmacéutica y de tecnologías en salud [Internet]. Bogotá: normograma del INVIMA [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_2881_2018.htm)
+6. Mintzes B, Lexchin J, Grundy Q, Fabbri A, Spurling GK, Qureshi R, et al. Pharmaceutical industry information and promotional strategies aimed at prescribers. Cochrane Database Syst Rev. 2026;10(10):CD013423. doi: [10.1002/14651858.CD013423.pub3](https://doi.org/10.1002/14651858.CD013423.pub3). PMID: [42849912](https://pubmed.ncbi.nlm.nih.gov/42849912/).
+7. Mintzes B, Lexchin J, Sutherland JM, Beaulieu MD, Wilkes MS, Durrieu G, et al. Pharmaceutical sales representatives and patient safety: a comparative prospective study of information quality in Canada, France and the United States. J Gen Intern Med. 2013;28(10):1368-75. doi: [10.1007/s11606-013-2411-7](https://doi.org/10.1007/s11606-013-2411-7). PMID: [23558775](https://pubmed.ncbi.nlm.nih.gov/23558775/).
+8. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)

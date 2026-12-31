@@ -1,98 +1,122 @@
 # Cursos de contabilidad y administración para droguerías: qué estudiar y en qué orden
 
-Una droguería no falla solo por falta de clientes. Muchas cierran por problemas que no se ven en el mostrador: margen mal calculado, inventario inmovilizado, compras que no rotan, precios que no cubren los costos o una caja que se confunde con el bolsillo del dueño. La formación administrativa no reemplaza al contador, pero cambia la calidad de las decisiones.
-
-Esta guía reúne los cursos de contabilidad, administración, inventarios y planeación que están en el catálogo, explica qué puede aprender un dueño o administrador de droguería y propone un orden para estudiar sin perderse.
+El primer curso de administración que conviene a una droguería es Contabilidad financiera, y el segundo es Excel. Con el primero entiendes si ganas o pierdes; con el segundo lo controlas cada semana. Ambos se estudian sin pagar en Edutin. Después siguen inventarios, procesos y planeación, según el problema que tengas hoy.
 
 > **En resumen**
 >
-> - Para entender los números: Contabilidad financiera, de Edutin Academy, en español.
-> - Para ordenar la operación: Asistente administrativo y Planeación estratégica, también de Edutin.
-> - Para el inventario y la compra: IA para control de inventarios y almacén, y Excel.
-> - Para el criterio farmacéutico: los cursos de Edvanta sobre servicio farmacéutico y calidad, con la primera unidad gratis.
+> - Todo comerciante debe llevar contabilidad. El curso te ayuda a entenderla, no reemplaza al contador.
+> - Los tres números que más cambian decisiones son margen, punto de equilibrio y rotación.
+> - Un producto con descuento que se vence en el estante sale carísimo.
+> - Algunos medicamentos tienen precio máximo fijado por la autoridad.
 
-## Los cursos recomendados
+## Cursos de contabilidad, administración e inventarios
 
-| Curso | Plataforma | Para qué sirve | Inscribirte |
+| Curso | Duración | Qué trae | Inscribirte |
 |---|---|---|---|
-| [Contabilidad financiera](/curso-de-contabilidad-financiera) | Edutin Academy | Leer estados financieros, costos, márgenes y flujo de caja | [Ver en Edutin](https://edutin.com/sh-22588) |
-| [Asistente administrativo](/curso-de-asistente-administrativo) | Edutin Academy | Organización administrativa, archivo y procesos de oficina | [Ver en Edutin](https://edutin.com/sh-21034) |
-| [Planeación estratégica](/curso-de-planeacion-estrategica) | Edutin Academy | Definir objetivos, prioridades y metas medibles | [Ver en Edutin](https://edutin.com/sh-9984) |
-| [IA para control de inventarios y almacén](/curso-de-ia-para-control-de-inventarios-y-almacen) | Edutin Academy | Uso de herramientas digitales en inventarios y almacenamiento | [Ver en Edutin](https://edutin.com/sh-15648) |
-| [Excel](/curso-de-excel) | Edutin Academy | Hojas de cálculo para control y análisis | [Ver en Edutin](https://edutin.com/sh-10219) |
-| [Gestión de proyectos](/curso-de-gestion-de-proyectos) | Edutin Academy | Planear y seguir proyectos pequeños | [Ver en Edutin](https://edutin.com/sh-12549) |
+| [Contabilidad financiera](/curso-de-contabilidad-financiera) | 4 semanas | Principios, estados financieros, razones y flujo de efectivo | [Ver en Edutin](https://edutin.com/sh-22588) |
+| [Excel](/curso-de-excel) | 5 semanas | Hojas de cálculo desde lo básico | [Ver en Edutin](https://edutin.com/sh-10219) |
+| [Asistente administrativo](/curso-de-asistente-administrativo) | 5 semanas | Documentos, personal, cobros, pagos, caja e inventario de bodega | [Ver en Edutin](https://edutin.com/sh-21034) |
+| [IA para control de inventarios y almacén](/curso-de-ia-para-control-de-inventarios-y-almacen) | 5 semanas | Registro, trazabilidad, inventarios críticos y auditoría | [Ver en Edutin](https://edutin.com/sh-15648) |
+| [Planeación estratégica](/curso-de-planeacion-estrategica) | 5 semanas | DOFA, objetivos y cuadro de mando | [Ver en Edutin](https://edutin.com/sh-9984) |
+| [Gestión de proyectos](/curso-de-gestion-de-proyectos) | 4 semanas | Planear y seguir un proyecto | [Ver en Edutin](https://edutin.com/sh-10262) |
 
-En Edutin el curso se toma sin costo y el certificado es de pago. Revisa el temario y el precio vigente antes de inscribirte.
+Consultamos cada página el 31 de diciembre de 2026. Están en español y el certificado se paga aparte. Ninguno es específico para farmacias: los ejemplos los pones tú.
 
-## Qué necesita saber un dueño de droguería
+## Tres cuentas que todo dueño de droguería debe saber hacer
 
-No hace falta un pregrado en contabilidad, pero sí entender cinco conceptos:
+Las cifras de esta sección son inventadas para practicar.
 
-1. **Margen bruto y margen neto:** cuánto queda después de pagar el costo del producto y, luego, después de todos los gastos.
-2. **Rotación de inventario:** cuántas veces se vende y se repone el inventario en un periodo. Un producto que no rota ocupa espacio, inmoviliza dinero y caduca.
-3. **Flujo de caja:** el dinero que entra y sale, separado de la utilidad contable. Una droguería puede ser rentable en el papel y quedarse sin efectivo para pagar proveedores.
-4. **Precio de venta:** debe cubrir el costo, los gastos de operación, los impuestos y un margen razonable. Los descuentos que no se calculan terminan financiados por el dueño.
-5. **Separación entre la caja del negocio y la personal:** mezclar ambas impide saber si la droguería gana o pierde.
+### 1. Margen no es lo mismo que recargo
 
-El curso de Contabilidad financiera ayuda a leer los estados financieros y a conversar con el contador con mejores preguntas. El de Excel ayuda a construir el control diario sin depender de sistemas costosos.
+Compras una crema en $10.000 y la vendes en $13.000. Le sumaste 30 % al costo, pero tu margen sobre la venta es 23 %: $3.000 dividido entre $13.000.
 
-## La operación diaria: inventario, compras y mostrador
+Si de verdad necesitas un margen de 30 %, el precio debe ser $14.286. La cuenta es costo dividido entre 0,70. Confundir estos dos porcentajes hace que un negocio crea ganar más de lo que gana.
 
-En una droguería, el inventario es el activo más grande y el más fácil de perder. Tres prácticas cambian la operación:
+### 2. ¿Cuánto debo vender para no perder?
 
-- **Clasificar por rotación:** no todos los productos merecen el mismo espacio ni la misma frecuencia de compra.
-- **Definir puntos de pedido:** comprar cuando el inventario llega a un mínimo, no cuando ya no hay.
-- **Revisar vencimientos:** un producto vencido es una pérdida completa; una alerta temprana permite devolverlo o rotarlo.
+Suma arriendo, nómina, servicios y demás gastos fijos. Supón que dan $6.000.000 al mes y que tu margen promedio es 25 %. Divide 6.000.000 entre 0,25: necesitas vender $24.000.000 solo para quedar en cero. Todo lo que hagas por debajo de esa cifra es pérdida, aunque la caja se vea llena el sábado.
 
-El curso de IA para control de inventarios y almacén muestra cómo las herramientas digitales pueden apoyar esas tareas, siempre con datos confiables y revisión humana. La IA no decide qué comprar ni cuánto: ordena información para que la decisión sea mejor.
+### 3. ¿Cada cuánto rota mi inventario?
 
-## El componente regulatorio que no se puede ignorar
+Divide el costo de lo que vendiste en el año entre el valor promedio del inventario. Si vendiste a costo $180.000.000 y mantienes $30.000.000 en estantes, rotas seis veces al año. Es decir, cada producto espera unos dos meses en promedio. Haz la cuenta por grupos: los promedios esconden lo que no se mueve.
 
-Una droguería no es un negocio cualquiera. En Colombia, el servicio farmacéutico se rige por la Resolución 1403 de 2007 y por las normas de medicamentos, y el establecimiento debe cumplir condiciones de almacenamiento, dispensación y vigilancia. Un administrador que solo mira la contabilidad puede tomar decisiones que comprometen la calidad del medicamento y la habilitación del servicio.
+## Inventario y compras: qué dice la norma y qué funciona
 
-Por eso conviene combinar la formación administrativa con la farmacéutica. Los cursos de Edvanta (primera unidad gratis) sobre operación segura del servicio farmacéutico, calidad y BPM dan el contexto que un curso de contabilidad no cubre.
+La Resolución 1403 de 2007 pide criterios y procedimientos para controlar el inventario, evaluar su rotación, comparar conteo físico con registro y vigilar vencimientos. También pide dispensar primero lo que vence antes [1]. O sea, un buen control de inventario es requisito sanitario, además de buen negocio.
 
-## En qué orden estudiar
+No hace falta tratar igual a todos los productos. En la farmacia de un hospital público clasificaron los medicamentos por importancia, criticidad y patrón de consumo, y asignaron a cada grupo una forma de reponer. Mejoraron los indicadores que habían elegido y gastaron menos en inventario [2]. Era un hospital, no una droguería, pero la idea se puede copiar:
 
-**Si estás empezando:** Excel, para tener una herramienta de control; después Contabilidad financiera, para entender los números; y después Asistente administrativo, para ordenar los procesos.
+| Grupo | Ejemplo | Cómo comprar |
+|---|---|---|
+| Se vende todos los días | Productos de alta demanda | Pedidos frecuentes y cantidad mínima definida |
+| Se vende poco, pero no puede faltar | Tratamientos de clientes fijos | Pedido programado según cada cliente |
+| Se vende poco y se consigue rápido | Referencias ocasionales | Bajo pedido |
+| No se mueve hace seis meses | Compras por promoción | No reponer y revisar vencimiento |
 
-**Si ya administras y quieres mejorar:** Contabilidad financiera, para revisar márgenes y flujo de caja; Planeación estratégica, para definir metas; e IA para control de inventarios, para ordenar compras y almacenamiento.
+## Lo que un curso general no te va a enseñar
 
-**Si quieres abrir una segunda sede:** añade Gestión de proyectos. Abrir una sede es un proyecto con presupuesto, plazos, responsables y riesgos, no solo una mudanza.
+- **Quién puede dirigir.** Una droguería debe estar a cargo de un químico farmacéutico, un regente, un director de droguería, un farmacéutico licenciado o un expendedor de drogas [3].
+- **Dónde puedes abrir.** La Resolución 1403 fija una distancia mínima de 75 metros entre establecimientos minoristas [1]. Consulta a la secretaría de salud antes de firmar un arriendo.
+- **Precios regulados.** La Circular 22 de 2026 fija precios máximos para ciertos medicamentos, algunos también en el canal comercial, y la Superintendencia de Industria y Comercio sanciona los incumplimientos [4]. Compara la factura del proveedor con el listado vigente.
+- **Libros.** El Código de Comercio obliga a matricularse en el registro mercantil, llevar contabilidad y conservar los documentos [5].
 
-## Errores frecuentes en la administración de droguerías
+Para la parte técnica, en Edvanta tienes [Gestión de Calidad Farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) y [Servicio al Cliente y Comunicación con el Paciente](/curso-de-servicio-al-cliente). Son cursos pagos, con la primera unidad gratis.
 
-- **Calcular el margen solo con el precio de compra:** faltan arriendo, nómina, servicios, impuestos y mermas.
-- **Comprar por descuento y no por rotación:** un descuento del 20 % en un producto que no se vende es una pérdida del 100 %.
-- **No medir la merma:** vencimientos, robos, roturas y errores de inventario deben registrarse y analizarse.
-- **Mezclar las finanzas personales y las del negocio:** sin separación no hay indicadores confiables.
-- **No documentar los procesos:** si el dueño se enferma, la operación no debería detenerse.
+## ¿En qué orden estudiar?
+
+**Voy a abrir mi primera droguería.** Contabilidad financiera, Excel y luego los requisitos sanitarios. No compres inventario hasta tener el punto de equilibrio calculado.
+
+**Ya tengo una y no sé a dónde se va la plata.** Contabilidad financiera y, durante el curso, separa la cuenta del negocio de la tuya. Después, inventarios.
+
+**Tengo equipo y todo pasa por mí.** Asistente administrativo para quien te apoya. Tú, Planeación estratégica.
+
+**Quiero abrir otra sede.** Gestión de proyectos: una sede nueva tiene presupuesto, fechas, permisos y riesgos. Compara opciones en [cursos de gestión de proyectos con certificado](/articulos/cursos-de-gestion-de-proyectos-con-certificado).
+
+Un detalle que suele olvidarse: en una revisión sobre farmacias comunitarias, dueños, administradores y farmacéuticos mencionaron con más frecuencia comunicación, liderazgo y trabajo en equipo entre las habilidades de gestión [6]. Los números no lo son todo.
+
+### Caso ficticio: la promoción que salió cara
+
+Doña Lucía aceptó 60 frascos de un multivitamínico con 20 % de descuento. Pagó $20.000 por cada uno y pensaba venderlos a $30.000. En ocho meses vendió 25 y los otros 35 se vencieron.
+
+- Pagó $1.200.000 y recibió $750.000.
+- Perdió $450.000, sin contar el espacio que ocuparon.
+- Si hubiera comprado 25 sin descuento, a $25.000, habría ganado $125.000.
+
+Desde entonces hace una pregunta antes de cada oferta: ¿cuántos vendí en los últimos tres meses?
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Edutin. Confirma precio y certificado en la plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Un curso de contabilidad reemplaza al contador?
 
-No. Te ayuda a entender los estados financieros y a hacer mejores preguntas, pero la contabilidad oficial y los impuestos requieren un profesional habilitado.
+No. Te sirve para entender los informes y preguntar mejor. Las declaraciones de impuestos y los estados financieros certificados necesitan a un profesional.
 
-### ¿Qué curso necesito si nunca he manejado un negocio?
+### ¿Una droguería pequeña está obligada a llevar contabilidad?
 
-Empieza por Excel y por Contabilidad financiera. Son la base para controlar el dinero y entender los números antes de invertir en un curso más avanzado.
+El Código de Comercio lo exige a todo comerciante [5]. Qué tan detallada debe ser y qué impuestos te corresponden depende de tu tamaño y régimen: pregúntalo a tu contador.
 
-### ¿La IA puede administrar el inventario de una droguería?
+### ¿Cuánto debe ganar una droguería por producto?
 
-Puede apoyar el análisis y las alertas, pero no reemplaza la revisión de un responsable. Los datos deben ser confiables y las decisiones de compra y dispensación siguen siendo humanas.
+No hay un porcentaje que sirva para todas. Parte de tus gastos fijos y tu punto de equilibrio, revisa si el producto tiene precio regulado y compara con tu zona.
 
-### ¿Los cursos de Edutin sirven para Colombia?
+### ¿La inteligencia artificial puede manejar mi inventario?
 
-Los principios contables y administrativos son generales. Para los requisitos específicos de una droguería colombiana, complementa con las normas del servicio farmacéutico y con los cursos de Edvanta.
+Puede ayudarte a ordenar datos y a crear alertas. No sabe que el médico del barrio se fue de vacaciones ni ve la caja dañada. La decisión de compra sigue siendo tuya.
 
-### ¿Cuánto tiempo toma aprender lo básico?
+### ¿Qué curso le pago a mi auxiliar?
 
-Con dos o tres horas por semana, un curso introductorio de contabilidad puede completarse en unas seis a ocho semanas. La práctica con tu propio negocio es lo que consolida el aprendizaje.
+Si maneja caja y facturas, Asistente administrativo. Si atiende el mostrador, uno de servicio y comunicación con el paciente.
 
-## Fuentes y lecturas
+## Siguiente paso
 
-- [Artículo: cursos de Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud)
-- [Artículo: cursos de gestión de proyectos con certificado](/articulos/cursos-de-gestion-de-proyectos-con-certificado)
-- [Artículo: cursos de logística farmacéutica y cadena de suministro](/articulos/cursos-de-logistica-farmaceutica-y-cadena-de-suministro)
-- [Artículo: cursos de Facebook Ads y Canva para droguerías](/articulos/cursos-de-facebook-ads-y-canva-para-droguerias)
+Antes de inscribirte, haz las tres cuentas con los datos del mes pasado. Si alguna no te sale porque falta un dato, ya sabes qué debes empezar a registrar mañana. Para seguir, lee [Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud), [logística farmacéutica](/articulos/cursos-de-logistica-farmaceutica-y-cadena-de-suministro) o [Facebook Ads y Canva para droguerías](/articulos/cursos-de-facebook-ads-y-canva-para-droguerias).
+
+## Referencias
+
+1. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)
+2. Bialas C, Revanoglou A, Manthou V. Improving hospital pharmacy inventory management using data segmentation. Am J Health Syst Pharm. 2020;77(5):371-377. doi: [10.1093/ajhp/zxz264](https://doi.org/10.1093/ajhp/zxz264). PMID: [31754716](https://pubmed.ncbi.nlm.nih.gov/31754716/).
+3. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+4. Colombia. Comisión Nacional de Precios de Medicamentos y Dispositivos Médicos. Circular 22 de 2026, por la cual se incorpora, modifica y se actualiza el precio máximo de venta de los medicamentos sujetos al régimen de control directo de precios [Internet]. Bogotá: Comisión Nacional de Precios de Medicamentos y Dispositivos Médicos; 19 jun 2026 [citado 31 dic 2026]. Disponible en: [consultorsalud.com](https://consultorsalud.com/wp-content/uploads/2026/06/022-DE-2026-Por-la-cual-se-incorpora-modifica-y-se-actualiza-el-precio-maximo-de-venta-de-los-medicamentos-sujetos-al-regimen-de-control-directo-de-precios-2.pdf)
+5. Colombia. Presidencia de la República. Decreto 410 de 1971, por el cual se expide el Código de Comercio [Internet]. Bogotá: Secretaría del Senado; 1971 [actualizado 2026] [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio.html)
+6. Davey BJ, Lindsay D, Cousins J, Glass BD. Scoping the required business management skills for community pharmacy: Perspectives of pharmacy stakeholders and pharmacy students. Curr Pharm Teach Learn. 2022;14(7):909-928. doi: [10.1016/j.cptl.2022.07.002](https://doi.org/10.1016/j.cptl.2022.07.002). PMID: [35914854](https://pubmed.ncbi.nlm.nih.gov/35914854/).

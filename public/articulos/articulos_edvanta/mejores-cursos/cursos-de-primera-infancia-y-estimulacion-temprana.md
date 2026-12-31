@@ -1,113 +1,134 @@
 # Cursos de primera infancia y estimulación temprana online: para docentes, cuidadores y personal de salud
 
-Los primeros años de vida son los de mayor desarrollo del cerebro, y lo que pasa en ellos (alimentación, juego, afecto, salud y protección) marca el resto de la vida. Por eso los cursos de primera infancia y estimulación temprana los buscan madres y padres, docentes de preescolar, agentes educativos de hogares comunitarios y profesionales de la salud. Esta guía reúne los cursos de Edutin Academy sobre primera infancia, estimulación y desarrollo infantil, y los complementa con salud, nutrición y uso seguro de medicamentos en niños.
+Si cuidas un bebé en casa, empieza por el curso de Estimulación temprana. Si trabajas en un aula o un hogar comunitario, por Primera infancia. Los dos están en Edutin, en español, duran cuatro semanas y se estudian sin pagar. El certificado tiene costo y no reemplaza un título en educación.
 
 > **En resumen**
 >
-> - Para entender el desarrollo: Primera infancia y Pedagogía infantil y desarrollo psicosocial, en Edutin Academy.
-> - Para acompañar el desarrollo con juego y actividades: Estimulación temprana, en Edutin.
-> - Para la salud del niño: Nutrición infantil y Primeros auxilios pediátricos, también en Edutin.
-> - En Colombia, la Ley 1804 de 2016 establece la política De Cero a Siempre para el desarrollo integral de la primera infancia.
+> - Estimular bien es responder, jugar, hablar y leer. No hacen falta juguetes caros.
+> - Los programas que apoyan a los padres mejoran el desarrollo de los niños en los primeros tres años.
+> - Si un niño pierde algo que ya sabía hacer, consulta pronto.
+> - Edutin llama «diplomado» a varios de estos cursos: es educación continua, no un título.
 
-## Los cursos recomendados
+## Cursos de primera infancia y estimulación temprana
 
-| Curso | Plataforma | Idioma | Para quién | Inscribirte |
-|---|---|---|---|---|
-| [Primera infancia](/curso-de-primera-infancia) | Edutin Academy | Español | Docentes, agentes educativos y familias | [Ver en Edutin](https://edutin.com/sh-22462) |
-| [Estimulación temprana](/curso-de-estimulacion-temprana) | Edutin Academy | Español | Familias, docentes y cuidadores | [Ver en Edutin](https://edutin.com/sh-22464) |
-| [Pedagogía infantil y desarrollo psicosocial](/curso-de-pedagogia-infantil-y-desarrollo-psicosocial) | Edutin Academy | Español | Docentes y estudiantes de educación | [Ver en Edutin](https://edutin.com/sh-22459) |
-| [Nutrición infantil](/curso-de-nutricion-infantil) | Edutin Academy | Español | Familias y personal de salud | [Ver en Edutin](https://edutin.com/sh-9768) |
-| [Primeros auxilios pediátricos](/curso-de-primeros-auxilios-pediatricos) | Edutin Academy | Español | Todo quien cuida niños | [Ver en Edutin](https://edutin.com/sh-22858) |
+| Curso | Duración | Temas | Inscribirte |
+|---|---|---|---|
+| [Primera infancia](/curso-de-primera-infancia) | 4 semanas | Desarrollo físico, cognitivo, emocional y social, con actividades y observación en el aula | [Ver en Edutin](https://edutin.com/sh-22462) |
+| [Estimulación temprana](/curso-de-estimulacion-temprana) | 4 semanas | Áreas del desarrollo, juego, movimiento, narración y lectura | [Ver en Edutin](https://edutin.com/sh-22464) |
+| [Pedagogía infantil y desarrollo psicosocial](/curso-de-pedagogia-infantil-y-desarrollo-psicosocial) | 4 semanas | Estrategias de 0 a 3 y de 3 a 6 años | [Ver en Edutin](https://edutin.com/sh-22459) |
+| [Nutrición infantil](/curso-de-nutricion-infantil) | 8 semanas | Alimentación y sistema digestivo, con videos de YouTube | [Ver en Edutin](https://edutin.com/sh-9768) |
+| [Primeros auxilios pediátricos](/curso-de-primeros-auxilios-pediatricos) | 5 semanas | Atragantamiento, reanimación básica, quemaduras, convulsiones e intoxicaciones | [Ver en Edutin](https://edutin.com/sh-22858) |
 
-En Edutin el curso se toma sin costo y el certificado es de pago. Revisa el temario y el precio vigente en la plataforma.
+Consultamos las páginas el 31 de diciembre de 2026. Los tres primeros los dicta la misma docente, una psicóloga, y comparten temas. Con uno basta para empezar.
 
-## Qué es la primera infancia y por qué importa
+## ¿Qué curso elegir según tu trabajo?
 
-En Colombia, la primera infancia es la etapa de los cero a los seis años. La **Ley 1804 de 2016** estableció la política de Estado para el desarrollo integral de la primera infancia, conocida como De Cero a Siempre. Protege a las mujeres gestantes y a niñas y niños de cero a seis años, los reconoce como sujetos de derechos y organiza la atención de las distintas entidades del Estado alrededor de su desarrollo integral.
+- **Mamá, papá o cuidador:** Estimulación temprana y Primeros auxilios pediátricos.
+- **Docente o agente educativo:** Primera infancia y luego Pedagogía infantil.
+- **Auxiliar de enfermería o personal de salud:** Primera infancia, para orientar mejor a las familias.
+- **Auxiliar o regente de farmacia:** Primeros auxilios pediátricos y la sección de medicamentos de esta página.
 
-En esa etapa, el desarrollo no depende de una sola cosa. Se apoya en varias a la vez:
+Primeros auxilios necesita práctica con maniquí. El curso en línea te da el orden de los pasos; el entrenamiento presencial te da las manos.
 
-- **Salud:** controles de crecimiento y desarrollo, vacunación y atención oportuna.
-- **Nutrición:** lactancia materna y alimentación adecuada para la edad.
-- **Afecto y vínculos seguros** con los cuidadores.
-- **Juego y exploración:** la forma natural en que los niños aprenden.
-- **Protección:** entornos seguros, sin violencia ni accidentes evitables.
+## Qué dice la evidencia sobre estimular a un bebé
 
-## Qué es la estimulación temprana (y qué no)
+La Organización Mundial de la Salud recomienda que todos los niños reciban cuidado receptivo y oportunidades de aprendizaje durante los primeros tres años [1]. Cuidado receptivo quiere decir notar lo que el bebé expresa y contestarle a tiempo.
 
-La estimulación temprana es el conjunto de actividades que acompañan el desarrollo del niño en sus distintas áreas: movimiento, lenguaje, cognición y relación con los demás. No se trata de acelerar al niño ni de llenarlo de aparatos, sino de ofrecer oportunidades adecuadas para su edad:
+Una revisión mundial de programas de apoyo a padres encontró mejoras en el desarrollo de los niños y en las prácticas de crianza, en países ricos y pobres. El efecto fue mayor cuando el programa trabajaba ese cuidado receptivo [2].
 
-- **Hablarle y leerle** desde bebé, aunque todavía no responda con palabras.
-- **Darle tiempo en el piso,** boca abajo y bajo supervisión, para fortalecer el cuello y la espalda.
-- **Juegos de imitar, esconder y encontrar,** cantar y nombrar objetos.
-- **Explorar texturas, sonidos y colores** de forma segura.
-- **Rutinas predecibles** de sueño, comida y juego.
+Colombia aporta dos datos propios. En 1.277 familias de bajos ingresos, los conocimientos de la mamá sobre desarrollo predijeron mejores habilidades de su hijo más adelante, en parte porque jugaba y conversaba más con él [3]. Y un programa de visitas a casa que había funcionado al comienzo ya no mostraba diferencias dos años después de terminar [4]. La lección es clara: lo que cuenta es lo que se mantiene en casa.
 
-Un buen curso de estimulación temprana explica qué esperar en cada edad y cuáles señales de alerta del desarrollo justifican consultar con el pediatra.
+## Actividades de estimulación temprana para hacer en casa
 
-## Señales de alerta del desarrollo
+| Momento | Qué puedes hacer | Qué observar |
+|---|---|---|
+| Cambio de pañal | Nombra cada parte del cuerpo y espera su respuesta | Mira, balbucea o se mueve |
+| Despierto, en el piso | Boca abajo unos minutos, siempre a tu lado | Levanta la cabeza, busca objetos |
+| Comida | Deja que toque y nombre los alimentos | Señala o pide |
+| Antes de dormir | El mismo libro varias noches | Anticipa la página que sigue |
 
-Cada niño tiene su ritmo, pero hay señales que merecen una consulta: no sostener la cabeza a los pocos meses, no sonreír ni responder a las voces, no balbucear, perder habilidades que ya tenía, o no caminar ni decir palabras en las edades esperadas. Los controles de crecimiento y desarrollo existen para detectar estas situaciones a tiempo.
+El tiempo boca abajo se asocia con mejor desarrollo motor grueso, aunque la mayoría de los estudios son observacionales [5]. Hazlo con el bebé despierto y vigilado. Para dormir, siempre boca arriba durante los primeros meses [6].
 
-## Salud y medicamentos en la primera infancia
+### ¿Se puede acelerar el desarrollo?
 
-Quien cuida niños pequeños también debe saber de salud. Algunos puntos que suelen generar dudas:
+No es la meta. Desconfía de cualquier curso que prometa «niños más inteligentes» o que un bebé leerá al año. El objetivo es ofrecer oportunidades para la edad que tiene, y disfrutarlas.
 
-- **La dosis de los medicamentos se calcula por peso,** y debe medirse con el dosificador del producto, no con cucharas de cocina.
-- **Los medicamentos y productos de limpieza** se guardan fuera del alcance de los niños.
-- **No se dan medicamentos de adultos partidos** sin indicación médica.
-- **La fiebre en un bebé de pocos meses** es motivo de consulta.
+## ¿Cuándo preocuparse por el desarrollo de un niño?
 
-El artículo de Edvanta sobre [fármacos pediátricos y dosificación segura](/articulos/farmacos-pediatricos-dosificacion-segura) y la guía de [cursos de primeros auxilios y pediatría](/articulos/cursos-de-primeros-auxilios-y-pediatria) amplían estos temas. Para la alimentación, revisa la guía de [cursos de nutrición online](/articulos/cursos-de-nutricion-online-con-certificado).
+Los niños sanos avanzan a ritmos distintos. Estas referencias ayudan a conversar con el pediatra; no son un examen.
 
-## Habilidades para quienes trabajan con familias
+| Edad | Suele poder |
+|---|---|
+| 12 meses | Responder a su nombre, señalar con el dedo, decir adiós con la mano, decir una o dos palabras además de mamá y papá [7] |
+| 2 años | Correr con mejor coordinación, unir dos o tres palabras y seguir una orden de dos pasos [8] |
 
-Docentes y agentes educativos hablan todos los días con madres, padres y cuidadores, a veces sobre temas delicados. Estos cursos de Edvanta (primera unidad gratis) ayudan en esa parte:
+**Consulta pronto si pierde habilidades que ya tenía.** Un ejemplo: a los 9 meses se impulsaba para pararse y a los 12 ya no puede sentarse solo [6]. Consulta también si algo te preocupa, aunque no sepas explicarlo.
 
-- [Comunicación Asertiva](/curso-de-comunicacion-asertiva)
-- [Inteligencia Emocional](/curso-de-inteligencia-emocional)
-- [Servicio al Cliente](/curso-de-servicio-al-cliente): atención respetuosa y clara a las familias.
+## Medicamentos y fiebre en niños pequeños
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+En un estudio con 287 padres atendidos en hospitales públicos, el 41 % se equivocó al medir un medicamento líquido. Cuando el personal explicó bien y además entregó el dosificador, los errores bajaron de forma importante [9].
 
-## Cómo elegir un curso de primera infancia
+Si atiendes en una droguería, ahí tienes una intervención de un minuto:
 
-- **Revisa que hable de desarrollo integral:** salud, nutrición, afecto, juego y protección, no solo actividades.
-- **Busca coherencia con la evidencia** y con las políticas públicas de infancia.
-- **Desconfía de promesas** de «niños más inteligentes» con métodos milagrosos.
-- **Piensa en tu objetivo:** si necesitas un certificado para un empleo, confirma con la entidad cuál acepta.
+1. Entrega el dosificador correcto, no una cuchara.
+2. Marca la línea con la cantidad que ordenó el médico.
+3. Pide a la persona que te muestre cómo lo va a medir.
 
-## Para quién es cada ruta
+Un bebé de 3 meses o menos con 38 °C o más necesita atención médica de inmediato, y no se le dan medicamentos por cuenta propia [10]. Lo explicamos paso a paso en [medicamentos en niños: dosificación segura](/articulos/farmacos-pediatricos-dosificacion-segura).
 
-- **Madre, padre o cuidador:** Estimulación temprana, Nutrición infantil y Primeros auxilios pediátricos.
-- **Docente de preescolar o agente educativo:** Primera infancia, Pedagogía infantil y desarrollo psicosocial, y Comunicación Asertiva.
-- **Estudiante de licenciatura en educación infantil:** Pedagogía infantil y desarrollo psicosocial, y Primera infancia.
-- **Personal de salud que atiende niños:** Estimulación temprana y Nutrición infantil, para orientar mejor a las familias.
+## La primera infancia en Colombia
 
-> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado de Edvanta; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Edutin Academy; confirma el precio y el certificado en la plataforma. Esta guía es educativa y no reemplaza la consulta pediátrica.
+La Ley 1804 de 2016 estableció la política de Cero a Siempre. Protege a las mujeres gestantes y a los niños desde los cero hasta los seis años, y encarga al Estado, la familia y la sociedad asegurar su desarrollo integral [11].
+
+Para trabajar en un programa público no basta un certificado en línea. Revisa el perfil que pide cada convocatoria: suele combinar estudio formal y experiencia. Un curso corto suma como educación continua, pero la educación informal no conduce a título [12].
+
+## Un caso ficticio
+
+Yeimi es madre comunitaria y atiende a doce niños. Nota que Tomás, de dos años, no une palabras. Antes de hablar con la familia anota tres situaciones concretas durante una semana. Luego dice: «He visto esto. ¿En casa pasa igual?». No nombra ningún diagnóstico. La mamá pide una cita de control y lleva las notas. Observar, describir y remitir: eso es lo que un buen curso debería dejarte.
+
+## Formación para hablar con las familias
+
+Decirle a alguien que su hijo necesita una valoración es difícil. Edvanta tiene [Comunicación Asertiva](/curso-de-comunicacion-asertiva), [Inteligencia Emocional](/curso-de-inteligencia-emocional) y [Servicio al Cliente y Comunicación con el Paciente](/curso-de-servicio-al-cliente). Son pagos: COP 60.000 cada uno en los primeros siete días y COP 86.000 después, con la primera unidad gratis y el certificado incluido.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Edutin. Esta guía es educativa y no reemplaza la consulta pediátrica.
 
 ## Preguntas frecuentes
 
-### ¿Dónde estudiar estimulación temprana online gratis?
+### ¿Dónde estudiar estimulación temprana gratis?
 
-En Edutin Academy, el curso Estimulación temprana se toma sin costo y el certificado es de pago. Está en español.
+En Edutin puedes hacer todo el curso sin pagar. Si necesitas el certificado, tiene costo; confírmalo en la plataforma.
 
-### ¿Qué es la primera infancia en Colombia?
+### ¿El diplomado de Edutin sirve para trabajar en un jardín infantil?
 
-Es la etapa de los cero a los seis años. La Ley 1804 de 2016 estableció la política De Cero a Siempre para su desarrollo integral.
+Puede sumar en la hoja de vida. No es un título técnico ni profesional. Pregunta al jardín o a la entidad qué formación exige antes de pagar.
 
-### ¿Qué curso sirve a un docente de preescolar?
+### ¿Qué edades cubre la primera infancia?
 
-Primera infancia y Pedagogía infantil y desarrollo psicosocial, en Edutin Academy, complementados con Comunicación Asertiva de Edvanta.
+En Colombia, de los cero a los seis años.
 
-### ¿La estimulación temprana acelera el desarrollo?
+### ¿Cuál es la diferencia entre primera infancia y estimulación temprana?
 
-Su objetivo no es acelerar, sino acompañar el desarrollo con oportunidades adecuadas para cada edad y detectar a tiempo las señales de alerta.
+La primera infancia es una etapa de la vida. La estimulación temprana es una forma de acompañarla con juego, palabra y movimiento.
 
-### ¿Cuándo debo consultar por el desarrollo de un niño?
+### ¿Qué curso complementa la alimentación?
 
-Si pierde habilidades que ya tenía o no alcanza los logros esperados para su edad. Los controles de crecimiento y desarrollo sirven para detectarlo a tiempo.
+Nutrición infantil da una base general. Compara también los [cursos de nutrición en línea](/articulos/cursos-de-nutricion-online-con-certificado) y los de [primeros auxilios y pediatría](/articulos/cursos-de-primeros-auxilios-y-pediatria).
 
-## Fuentes
+## Siguiente paso
 
-- **Ley 1804 de 2016, por la cual se establece la política de Estado para el desarrollo integral de la primera infancia de Cero a Siempre.** Normograma de la Procuraduría General de la Nación. https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1804_2016.htm (consultado el 12 de noviembre de 2026).
+Hoy, en el próximo cambio de pañal o en la próxima merienda, di una frase y espera cinco segundos. Mira qué hace el niño y contéstale. Esa es la primera clase.
+
+## Referencias
+
+1. World Health Organization. Improving early childhood development: WHO guideline [Internet]. Ginebra: WHO; 2020 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/publications/i/item/97892400020986)
+2. Jeong J, Franchett EE, Ramos de Oliveira CV, Rehmani K, Yousafzai AK. Parenting interventions to promote early child development in the first three years of life: A global systematic review and meta-analysis. PLoS Med. 2021;18(5):e1003602. doi: [10.1371/journal.pmed.1003602](https://doi.org/10.1371/journal.pmed.1003602). PMID: [33970913](https://pubmed.ncbi.nlm.nih.gov/33970913/).
+3. Cuartas J, Rey-Guerra C, McCoy DC, Hanno E. Maternal knowledge, stimulation, and early childhood development in low-income families in Colombia. Infancy. 2020;25(5):526-534. doi: [10.1111/infa.12335](https://doi.org/10.1111/infa.12335). PMID: [32857442](https://pubmed.ncbi.nlm.nih.gov/32857442/).
+4. Andrew A, Attanasio O, Fitzsimons E, Grantham-McGregor S, Meghir C, Rubio-Codina M. Impacts 2 years after a scalable early childhood development intervention to increase psychosocial stimulation in the home: A follow-up of a cluster randomised controlled trial in Colombia. PLoS Med. 2018;15(4):e1002556. doi: [10.1371/journal.pmed.1002556](https://doi.org/10.1371/journal.pmed.1002556). PMID: [29689057](https://pubmed.ncbi.nlm.nih.gov/29689057/).
+5. Hewitt L, Kerr E, Stanley RM, Okely AD. Tummy Time and Infant Health Outcomes: A Systematic Review. Pediatrics. 2020;145(6):e20192168. doi: [10.1542/peds.2019-2168](https://doi.org/10.1542/peds.2019-2168). PMID: [32371428](https://pubmed.ncbi.nlm.nih.gov/32371428/).
+6. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Desarrollo del bebé recién nacido; [revisado el 1 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/002004.htm)
+7. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Registro de los hitos del desarrollo a los 12 meses de edad; [revisado el 20 oct 2024; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/002005.htm)
+8. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Registro de los hitos del desarrollo a los 2 años de edad; [revisado el 1 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/002012.htm)
+9. Yin HS, Dreyer BP, Moreira HA, van Schaick L, Rodriguez L, Boettger S, et al. Liquid medication dosing errors in children: role of provider counseling strategies. Acad Pediatr. 2014;14(3):262-70. doi: [10.1016/j.acap.2014.01.003](https://doi.org/10.1016/j.acap.2014.01.003). PMID: [24767779](https://pubmed.ncbi.nlm.nih.gov/24767779/).
+10. Biblioteca Nacional de Medicina (EE. UU.). Fiebre [Internet]. Bethesda (MD): MedlinePlus; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003090.htm)
+11. Colombia. Congreso de la República. Ley 1804 de 2016, por la cual se establece la política de Estado para el Desarrollo Integral de la Primera Infancia de Cero a Siempre y se dictan otras disposiciones [Internet]. Bogotá: Congreso de la República; 2 ago 2016 [citado 31 dic 2026]. Disponible en: [apps.procuraduria.gov.co](https://apps.procuraduria.gov.co/normograma/compilacion/docs/ley_1804_2016.htm)
+12. Colombia. Presidencia de la República. Decreto 1075 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Educación [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [normas.cra.gov.co](https://normas.cra.gov.co/gestor/docs/decreto_1075_2015.htm)

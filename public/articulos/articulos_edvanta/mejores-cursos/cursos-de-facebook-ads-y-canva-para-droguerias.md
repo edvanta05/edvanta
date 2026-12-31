@@ -1,118 +1,147 @@
 # Cursos de Facebook Ads, Canva y publicidad en redes para droguerías y negocios de salud
 
-Una droguería de barrio, una farmacia independiente o un emprendimiento de productos naturales compite hoy también en el celular de sus clientes. Publicar con regularidad, diseñar piezas claras y pautar con un presupuesto pequeño puede atraer más clientes que un volante. Pero en salud hay reglas: no todo se puede anunciar ni de cualquier manera. Esta guía reúne cursos de Edutin Academy para aprender Facebook Ads, Canva y publicidad en redes, y explica qué cuidar al anunciar medicamentos y productos de salud en Colombia.
+Para una droguería que empieza bastan dos cursos: Canva para diseñar y Facebook Ads para pautar, los dos en español. Pero estudia primero la regla: en Colombia, anunciar un medicamento de venta libre obliga a informar antes a INVIMA, y los de fórmula no se anuncian al público.
 
 > **En resumen**
 >
-> - Para diseñar piezas sin ser diseñador: Canva, en Edutin Academy.
-> - Para pautar en Facebook e Instagram: Facebook Ads I y II, en Edutin.
-> - Para planear y programar publicaciones: Publicidad en redes sociales y Buffer.
-> - Para contar mejor la historia de tu negocio: Storytelling.
-> - Antes de anunciar un medicamento, revisa la Resolución 1896 de 2023.
+> - Canva y Facebook Ads cubren lo básico. Facebook Ads II abre el mismo curso que el primero.
+> - Tus servicios, tu horario y tu equipo se pueden anunciar sin mencionar medicamentos.
+> - Venta libre: comunicación previa a INVIMA, leyendas obligatorias y nada de exageraciones.
+> - Fórmula médica: cero publicidad al público, cero promociones.
 
-## Los cursos recomendados
+## Cursos de Facebook Ads, Canva y redes en Edutin
 
-| Curso | Plataforma | Idioma | Para qué | Inscribirte |
-|---|---|---|---|---|
-| [Canva](/curso-de-canva) | Edutin Academy | Español | Diseñar publicaciones, historias y afiches | [Ver en Edutin](https://edutin.com/sh-15817) |
-| [Facebook Ads](/curso-de-facebook-ads) | Edutin Academy | Español | Crear tus primeras campañas pagadas | [Ver en Edutin](https://edutin.com/sh-16669) |
-| [Facebook Ads II](/curso-de-facebook-ads-ii) | Edutin Academy | Español | Segmentar y optimizar campañas | [Ver en Edutin](https://edutin.com/sh-16675) |
-| [Publicidad en redes sociales](/curso-de-publicidad-en-redes-sociales) | Edutin Academy | Español | Estrategia de contenidos y pauta | [Ver en Edutin](https://edutin.com/sh-16671) |
-| [Publicidad](/curso-de-publicidad) | Edutin Academy | Español | Fundamentos de la comunicación publicitaria | [Ver en Edutin](https://edutin.com/sh-16674) |
-| [Buffer](/curso-de-buffer) | Edutin Academy | Español | Programar publicaciones en varias redes | [Ver en Edutin](https://edutin.com/sh-15821) |
-| [Storytelling](/curso-de-storytelling) | Edutin Academy | Español | Contar historias que conecten | [Ver en Edutin](https://edutin.com/sh-16672) |
+| Curso | Duración | Para qué te sirve | Inscribirte |
+|---|---|---|---|
+| [Canva](/curso-de-canva) | 4 semanas | Publicaciones, historias, videos cortos y material impreso | [Ver en Edutin](https://edutin.com/sh-15817) |
+| [Facebook Ads](/curso-de-facebook-ads) | 3 semanas | Segmentar, crear anuncios en Facebook e Instagram | [Ver en Edutin](https://edutin.com/sh-16669) |
+| [Facebook Ads II](/curso-de-facebook-ads-ii) | 3 semanas | Abre el mismo curso de Facebook Ads: no lo repitas | [Ver en Edutin](https://edutin.com/sh-16675) |
+| [Publicidad en redes sociales](/curso-de-publicidad-en-redes-sociales) | 3 semanas | Estrategia, analítica y escritura de anuncios | [Ver en Edutin](https://edutin.com/sh-16671) |
+| [Buffer](/curso-de-buffer) | 3 semanas | Programar publicaciones y ver resultados | [Ver en Edutin](https://edutin.com/sh-15821) |
+| [Storytelling](/curso-de-storytelling) | 2 semanas | Estructurar una historia | [Ver en Edutin](https://edutin.com/sh-16672) |
+| [Publicidad](/curso-de-publicidad) | 6 semanas | Teoría general y medios digitales, con videos de YouTube | [Ver en Edutin](https://edutin.com/sh-16674) |
 
-En Edutin el curso se toma sin costo y el certificado es de pago. Revisa el temario y el precio vigente en la plataforma.
+Consultamos las páginas el 31 de diciembre de 2026. Todos están en español; estudias sin pagar y el certificado tiene costo. Ninguno menciona en su temario las reglas de la publicidad de medicamentos, y ahí es donde una droguería se mete en problemas.
 
-## Lo que sí se puede comunicar con libertad
+## ¿Qué puede publicar una droguería sin pedir permiso?
 
-Una droguería tiene mucho que decir sin anunciar ningún medicamento:
+La Resolución 1896 de 2023 regula lo que habla de medicamentos y productos fitoterapéuticos. La información de salud que no se refiere a un medicamento, ni siquiera de forma indirecta, queda por fuera [1]. Eso te deja mucho espacio:
 
-- **Servicios:** domicilios, horario extendido, toma de presión arterial o glucometría, si están habilitados.
-- **Educación en salud:** cómo guardar los medicamentos, cómo usar un inhalador, qué hacer con los medicamentos vencidos.
-- **Campañas de prevención:** vacunación, control de la presión, protección solar.
-- **El equipo humano:** presentar a quienes atienden genera confianza.
-- **Productos que no son medicamentos:** cuidado personal, bebé o dermocosmética, siempre con información veraz.
+- Horario, dirección, domicilios y formas de pago.
+- Quién atiende y qué preguntas resuelve.
+- Los servicios que tienes autorizados.
+- Hábitos: lavado de manos, protección solar, importancia de la vacunación.
+- Productos de aseo y cuidado personal, con información verdadera.
 
-Este tipo de contenido construye confianza y, además, tiene menos riesgo regulatorio.
+Hay también campañas educativas sobre buen uso de medicamentos. No pueden mencionar un producto ni crear la necesidad de comprarlo [1].
 
-## Lo que exige la norma al anunciar medicamentos
+## Reglas para anunciar medicamentos en redes sociales
 
-En Colombia, la **Resolución 1896 de 2023** del Ministerio de Salud regula la información, la promoción, la publicidad y la comercialización de medicamentos y productos fitoterapéuticos. Para una droguería, los puntos clave son:
+| Producto | ¿Se puede anunciar al público? | Condición principal |
+|---|---|---|
+| Medicamento con fórmula | No | Solo publicaciones restringidas a profesionales que prescriben |
+| Medicamento de venta libre | Sí | Informar antes a INVIMA y respetar el registro sanitario |
+| Suplemento dietario | Sí | Aprobación previa de INVIMA |
 
-- **Medicamentos con fórmula médica:** su publicidad solo puede dirigirse a los profesionales autorizados para prescribir. No se deben anunciar al público general en redes.
-- **Medicamentos de venta libre:** pueden anunciarse, pero con información veraz, clara y completa, sin exagerar beneficios.
-- **Principios:** legalidad, veracidad, claridad, transparencia y responsabilidad social.
-- **Vigilancia:** el INVIMA hace el control con enfoque de riesgo.
+Las dos primeras filas salen de la Resolución 1896 de 2023 [1]. La tercera, del Decreto 3249 de 2006 y sus modificaciones, que además prohíben atribuir a un suplemento usos preventivos o terapéuticos [2].
 
-Lee la norma completa antes de tu primera campaña. La guía de [cursos de marketing farmacéutico y digital](/articulos/cursos-de-marketing-farmaceutico-y-digital) explica el contexto con más detalle.
+### Medicamentos de venta libre: lo que debe llevar tu pieza
 
-## Ideas de contenido para una droguería (que no rompen reglas)
+La norma pide, entre otras cosas [1]:
 
-1. **«¿Sabías que…?»** sobre cómo guardar bien los medicamentos en casa.
-2. **Un video corto** mostrando la técnica correcta del inhalador.
-3. **Recordatorio mensual** de revisar el botiquín y los vencimientos.
-4. **Preguntas frecuentes del mostrador,** respondidas por el químico farmacéutico o el regente.
-5. **Campañas de temporada:** protección solar en vacaciones, prevención respiratoria en temporada de lluvias.
-6. **Detrás de cámara:** la cadena de frío de tus refrigeradores, explicada.
+1. El número de identificación del material informado a INVIMA.
+2. «Es un medicamento».
+3. «No exceder su consumo».
+4. El número de registro sanitario.
+5. «Leer indicaciones y contraindicaciones en la etiqueta».
+6. «Si los síntomas persisten, consultar al médico».
 
-Para grabar con más seguridad, el curso [para Hablar frente a la Cámara](/curso-para-hablar-frente-a-la-camara) de Edvanta (primera unidad gratis) es un buen complemento. Y para escribir textos que convenzan sin exagerar, [Presentaciones Efectivas y Storytelling](/curso-de-presentaciones-efectivas-y-storytelling). Ambos se estudian gratis, con certificado opcional: COP 60.000 y COP 80.000, respectivamente, en tus primeros 7 días.
+No puedes usar testimonios ni recomendaciones de profesionales de la salud. Tampoco mensajes de miedo ni elementos que atraigan a menores de edad. Un truco frecuente que ya no sirve: pedirle al influenciador del barrio que lo diga. Él también responde.
 
-## Cómo empezar con Facebook Ads con poco presupuesto
+### ¿Hay algo más sencillo?
 
-- **Define un objetivo por campaña:** mensajes por WhatsApp, visitas al local o seguidores. No todos a la vez.
-- **Segmenta por cercanía:** una droguería vive de su zona; pautar para toda la ciudad desperdicia dinero.
-- **Prueba dos piezas distintas** con el mismo presupuesto y quédate con la que funcione mejor.
-- **Mide el costo por resultado,** no solo los «me gusta».
-- **Revisa las políticas de la plataforma:** las redes también tienen reglas propias para anuncios de salud, y pueden rechazar anuncios que la ley sí permite.
+Sí. La norma exime de esa comunicación previa a los catálogos de venta que muestran solo la cara principal del producto, sus datos, el registro sanitario y el precio en pesos, sin mencionar para qué sirve [1]. También puedes replicar publicidad que el titular ya informó a INVIMA.
 
-## Canva: diseño claro, no recargado
+### ¿Y las promociones?
 
-- **Usa una plantilla de marca** con tus colores y tu logo, y repítela.
-- **Una idea por pieza:** si hay que leer mucho, nadie la lee.
-- **Letra grande y contraste alto:** buena parte de tu público ve la pantalla con lentes o con el brillo bajo.
-- **Fotos reales** de tu local y tu equipo funcionan mejor que las de banco de imágenes.
-- **Revisa la ortografía** y los datos antes de publicar: en salud, un error resta credibilidad.
+Están prohibidas para medicamentos con fórmula. En venta libre tampoco se permiten incentivos en dinero o en especie para el comprador o para quien vende, y toda promoción se comunica antes a INVIMA [1]. Un «compra dos y participa en la rifa» no pasa.
 
-## Errores frecuentes al anunciar en salud
+### Vender por WhatsApp o Instagram
 
-- **Publicar el antes y el después** de un tratamiento como si fuera una promesa.
-- **Usar palabras como «cura», «milagroso» o «garantizado».**
-- **Hacer promociones de medicamentos de prescripción** dirigidas al público.
-- **Copiar imágenes de otras marcas** sin permiso.
-- **Responder consultas médicas por mensaje** como si fueran una consulta: lo correcto es orientar y remitir.
+La venta en redes y mensajería solo está permitida por los canales oficiales del establecimiento. La dispensación la hace el personal facultado y el transporte es responsabilidad de la droguería [1]. Si guardas teléfonos de clientes para escribirles, necesitas su autorización previa, expresa e informada [3].
 
-## Para quién es cada ruta
+## ¿Por qué vale la pena que una droguería publique?
 
-- **Dueño o administradora de droguería:** Canva, Facebook Ads y Publicidad en redes sociales.
-- **Regente o químico farmacéutico que crea contenido:** Storytelling y el curso para Hablar frente a la Cámara.
-- **Emprendimiento de productos naturales o cosméticos:** Facebook Ads I y II, y la lectura de la Resolución 1896 de 2023 si vendes productos fitoterapéuticos.
-- **Quien maneja las redes de una IPS o un consultorio:** Buffer, Publicidad y Comunicación Asertiva.
+Porque el espacio lo está llenando otra gente. Una revisión sistemática encontró que la desinformación en salud es frecuente en redes, sobre todo en temas como medicamentos y vacunas [4]. En Indonesia, farmacéuticos contaron en grupos focales que sus conocidos los buscan en redes para confirmar lo que leen, aunque también les preocupan el tiempo y el riesgo legal [5].
 
-> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado de Edvanta; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Edutin Academy; confirma el precio y el certificado en la plataforma.
+La pieza que mejor cumple ese papel suele ser la menos vistosa: una duda real del mostrador respondida en 30 segundos.
+
+## Un primer mes con poco presupuesto
+
+| Semana | Aprende | Haz |
+|---|---|---|
+| 1 | Canva, unidades 1 y 2 | Una plantilla con tus colores y tres piezas de servicio |
+| 2 | Canva, unidad 3 | Tres respuestas cortas a preguntas del mostrador |
+| 3 | Facebook Ads, unidades 1 y 2 | Escribe un solo objetivo: mensajes, visitas o domicilios |
+| 4 | Facebook Ads, unidades 3 y 4 | Un anuncio de servicio en un radio pequeño, con tope de gasto |
+
+Al final divide lo que gastaste entre los domicilios o visitas que llegaron por ahí. Ese es tu costo por resultado. Los «me gusta» no pagan el arriendo.
+
+**Caso ficticio.** Droguería La Esquina quería pautar un antigripal. Al leer la norma vio que tendría que informar la pieza y ponerle todas las leyendas. Cambió la idea: anunció «domicilio en 40 minutos en Laureles hasta las 10 p. m.». Gastó $60.000, recibió 24 pedidos nuevos y no tuvo que nombrar un solo producto.
+
+## Errores que salen caros
+
+- Publicar «antes y después» o la palabra «garantizado».
+- Subir la foto de un antibiótico con precio y para qué sirve.
+- Decir que un suplemento cura o previene una enfermedad.
+- Recomendar un medicamento en los comentarios. Invita a llamar o a pasar por el local.
+- Mostrar una fórmula médica con el nombre del paciente.
+
+## Capacitación en publicidad de medicamentos
+
+Si vas a anunciar productos y no solo servicios, los cursos de redes se quedan cortos. En Edvanta hay cuatro que cubren esa parte. Son pagos, con la primera unidad gratis y el certificado incluido:
+
+- [Marketing en Droguerías y Farmacias](/curso-de-marketing-en-droguerias-y-farmacias), 6 horas.
+- [Publicidad y Promoción Ética de Medicamentos](/curso-de-publicidad-y-promocion-etica-de-medicamentos), 6 horas.
+- [Presentaciones Efectivas y Storytelling](/curso-de-presentaciones-efectivas-y-storytelling), 16 horas.
+- [Hablar frente a la Cámara](/curso-para-hablar-frente-a-la-camara), 12 horas.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Edutin. Confirma precio y certificado en la plataforma.
 
 ## Preguntas frecuentes
 
-### ¿Dónde aprender Facebook Ads gratis?
+### ¿Dónde aprender Facebook Ads gratis y en español?
 
-En Edutin Academy, Facebook Ads I y II se toman sin costo, con certificado de pago, y están en español.
+El curso de Edutin permite estudiar todo el contenido sin pagar. El certificado sí tiene costo.
+
+### ¿Vale la pena Facebook Ads II?
+
+Hoy no. El enlace abre el mismo curso que Facebook Ads. Si quieres avanzar, sigue con Publicidad en redes sociales, que incluye analítica.
 
 ### ¿Una droguería puede anunciar medicamentos en redes sociales?
 
-Los de venta libre, sí, con información veraz y completa. La publicidad de medicamentos con fórmula médica solo puede dirigirse a los profesionales que prescriben, según la Resolución 1896 de 2023.
+Solo los de venta libre, desde sus canales oficiales, con las leyendas obligatorias e informando antes a INVIMA. Los de fórmula médica no.
 
-### ¿Hay un curso de Canva gratis?
+### ¿Puedo publicar el precio de un medicamento?
 
-Sí. El curso Canva de Edutin Academy se toma sin costo y el certificado es de pago.
+En un catálogo de venta sí, con la foto de la cara principal, los datos del registro sanitario y sin mencionar indicaciones. En los de fórmula, el producto solo debe aparecer cuando la persona lo busca en tu sitio.
 
-### ¿Qué publicar en las redes de una droguería?
+### ¿Qué pasa si INVIMA encuentra una publicidad que incumple?
 
-Servicios, horarios, educación en salud, campañas de prevención y el equipo humano. Ese contenido genera confianza y tiene menos riesgo regulatorio.
+Puede ordenar el retiro inmediato, aplicar medidas de seguridad e iniciar un proceso sancionatorio.
 
-### ¿Qué norma regula la publicidad de medicamentos en Colombia?
+### ¿Qué hago si Facebook rechaza un anuncio permitido por la ley?
 
-La Resolución 1896 de 2023 del Ministerio de Salud, que reemplazó a la Resolución 4320 de 2004.
+La plataforma tiene sus propias políticas para productos de salud y puede ser más estricta que la norma. Revísalas antes de diseñar la pieza.
 
-## Fuentes
+## Siguiente paso
 
-- **Resolución 1896 de 2023.** Ministerio de Salud y Protección Social, en el normograma del INVIMA. https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1896_2023.htm (consultado el 12 de noviembre de 2026).
+Revisa hoy las últimas diez publicaciones de tu droguería. Marca las que nombran un medicamento y compáralas con la lista de esta página. Para ampliar la estrategia, sigue con los [cursos de marketing farmacéutico y digital](/articulos/cursos-de-marketing-farmaceutico-y-digital).
+
+## Referencias
+
+1. Colombia. Ministerio de Salud y Protección Social. Resolución 1896 de 2023, por la cual se regula la publicidad, información no publicitaria, promoción y comercialización de medicamentos y productos fitoterapéuticos [Internet]. Diario Oficial 52.588; 23 nov 2023 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1896_2023.htm)
+2. Colombia. Ministerio de la Protección Social. Decreto 3249 de 2006, por el cual se reglamenta la fabricación, comercialización, envase, rotulado o etiquetado, régimen de registro sanitario, de control de calidad, de vigilancia sanitaria y control sanitario de los suplementos dietarios; modificado por los Decretos 3863 de 2008 y 272 de 2009 [Internet]. Bogotá: normograma del INVIMA [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)
+3. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
+4. Suarez-Lledo V, Alvarez-Galvez J. Prevalence of Health Misinformation on Social Media: Systematic Review. J Med Internet Res. 2021;23(1):e17187. doi: [10.2196/17187](https://doi.org/10.2196/17187). PMID: [33470931](https://pubmed.ncbi.nlm.nih.gov/33470931/).
+5. Hermansyah A, Sukorini AI, Asmani F, Suwito KA, Rahayu TP. The contemporary role and potential of pharmacist contribution for community health using social media. J Basic Clin Physiol Pharmacol. 2019;30(6). doi: [10.1515/jbcpp-2019-0329](https://doi.org/10.1515/jbcpp-2019-0329). PMID: [31800395](https://pubmed.ncbi.nlm.nih.gov/31800395/).
