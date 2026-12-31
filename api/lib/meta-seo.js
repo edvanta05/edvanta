@@ -257,8 +257,8 @@ export function descripcionDeCurso(ficha, nombre) {
 
 /** /cursos: lo usan la aplicación (CursosCatalog) y la página que escribe la API. */
 export const META_CURSOS = {
-  titulo: 'Cursos online de farmacia, calidad y regulatorios | Edvanta',
-  descripcion: 'Cursos online para químicos farmacéuticos, regentes y equipos de salud: calidad, BPM, asuntos regulatorios, farmacología y más. Propios y seleccionados.',
+  titulo: 'Cursos de farmacia y capacitaciones online | Edvanta',
+  descripcion: 'Cursos y capacitaciones online para químicos farmacéuticos, regentes y auxiliares: BPM, calidad, asuntos regulatorios, farmacología y visita médica.',
 };
 
 /** /cursos/<plataforma>: los cursos de Coursera, Udemy o Edutin. */

@@ -84,8 +84,8 @@ export default function Escuela() {
   useEffect(() => {
     if (!escuela) return;
     updatePageSeo({
-      title: `${escuela.nombre} | Edvanta`,
-      description: escuela.resumen,
+      title: escuela.seo?.titulo || `${escuela.nombre} | Edvanta`,
+      description: escuela.seo?.descripcion || escuela.resumen,
       canonical: `https://edvanta.co/escuelas/${escuela.slug}`,
     });
   }, [escuela]);
@@ -121,7 +121,7 @@ export default function Escuela() {
             <section className="s2" id="cursos">
               <div className="wrap">
                 <div className="s2h">
-                  <h2>Cursos virtuales</h2>
+                  <h2>{escuela.tituloCursos || 'Cursos virtuales'}</h2>
                   <Boton to="/cursos" tono="s">Ver todo el catálogo</Boton>
                 </div>
                 <div style={{ marginTop: 40 }}>

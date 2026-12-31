@@ -142,19 +142,21 @@ describe('cursos', () => {
     }
   });
 
-  it('las tres fichas prioritarias de calidad usan el título y la descripción revisados', () => {
+  it('las fichas revisadas a mano usan su título y su descripción, completos', () => {
     for (const [url, meta] of Object.entries(META_DE_PROPIOS)) {
       const f = propio({ url });
-      expect(tituloDeCurso(f, 'Curso de un nombre largo para la prueba')).toBe(meta.titulo);
+      if (meta.titulo) expect(tituloDeCurso(f, 'Curso de un nombre largo para la prueba')).toBe(meta.titulo);
       expect(descripcionDeCurso(f, 'Curso de un nombre largo para la prueba')).toBe(meta.descripcion);
-      expect(meta.titulo.length, url).toBeLessThanOrEqual(60);
+      expect((meta.titulo || '').length, url).toBeLessThanOrEqual(60);
       expect(meta.descripcion.length, url).toBeLessThanOrEqual(155);
+      expect(meta.descripcion, url).toMatch(/\b(curso|capacitación)\b/i);
+      expect(meta.descripcion, url).toMatch(/[.]$/);
     }
   });
 
   it('la descripción de un propio empieza por su búsqueda principal sin repetir «Curso»', () => {
-    const f = propio({ url: '/curso-de-oratoria', resumen: 'Curso práctico para aprender a hablar en público con claridad, estructura y seguridad.' });
-    expect(descripcionDeCurso(f, 'Curso de Oratoria')).toMatch(/^Curso de oratoria online para aprender a hablar en público/);
+    const f = propio({ url: '/curso-de-manipulacion-de-alimentos', resumen: 'Curso práctico para aprender a preparar comida segura con higiene, orden y buenas temperaturas.' });
+    expect(descripcionDeCurso(f, 'Curso de Manipulación de Alimentos')).toMatch(/^Curso de manipulación de alimentos online para aprender a preparar comida segura/);
   });
 
   it('curado con guía: el título y la descripción escritos a mano mandan', () => {

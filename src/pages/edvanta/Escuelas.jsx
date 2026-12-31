@@ -16,7 +16,7 @@ import SiteFooter from '../../components/edvanta/SiteFooter';
 import FilaDeCursos from '../../components/edvanta/FilasDeCursos';
 import { Boton, Flecha } from '../../components/edvanta/instituciones';
 import { Estado, HeroeFondo, cuantos, useCursos } from '../../components/edvanta/piezasCatalogo';
-import { ESCUELAS, cursoEnEscuela, escuelaEnDesarrollo } from '../../data/edvanta/escuelas';
+import { ESCUELAS, META_ESCUELAS, cursoEnEscuela, escuelaEnDesarrollo } from '../../data/edvanta/escuelas';
 import { cursoPropio } from '../../data/edvanta/catalogoInicio';
 import { filasDeCursos } from '../../data/edvanta/filasDeCursos';
 import { updatePageSeo } from '../../utils/seo';
@@ -30,8 +30,8 @@ export default function Escuelas() {
   const filas = useMemo(() => filasDeCursos(cursos.map(cursoPropio), { edutin: [] }), [cursos]);
 
   useEffect(() => updatePageSeo({
-    title: 'Escuelas de Edvanta | Formación farmacéutica y habilidades',
-    description: 'Cinco escuelas: Calidad y Producción, Salud y Farmacia Clínica, Asuntos Regulatorios, Habilidades Blandas, y Marketing y Comunicación.',
+    title: META_ESCUELAS.titulo,
+    description: META_ESCUELAS.descripcion,
     canonical: 'https://edvanta.co/escuelas',
   }), []);
 
@@ -45,7 +45,7 @@ export default function Escuelas() {
           alto={768}
           alt="Tres profesionales de la salud, dos con uniforme y bata y uno de traje"
           titulo={<>Cinco escuelas, <em>una sola Edvanta</em></>}
-          lead="Cada escuela reúne los cursos, guías y servicios de un campo del trabajo farmacéutico. Elige la tuya."
+          lead="Cursos y capacitaciones para químicos farmacéuticos, regentes, auxiliares y equipos de salud. Cada escuela reúne los de un campo del trabajo farmacéutico."
           acciones={(
             <>
               <Boton href="#escuelas">Ver las escuelas</Boton>

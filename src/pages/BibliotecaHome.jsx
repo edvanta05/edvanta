@@ -388,8 +388,8 @@ export default function BibliotecaHome() {
   const [kit, setKit] = useState(null);
 
   useEffect(() => updatePageSeo({
-    title: 'Edvanta | Cursos de farmacia online con certificado',
-    description: 'Cursos online de farmacia clínica, farmacología, calidad y regulación con certificado. Primera unidad gratis, guías, vademécum y grupos de apoyo.',
+    title: 'Edvanta | Escuela de cursos y capacitaciones en farmacia',
+    description: 'Cursos y capacitaciones online en calidad, farmacología y asuntos regulatorios para químicos farmacéuticos y regentes. Primera unidad gratis y certificado.',
     canonical: 'https://edvanta.co/',
   }), []);
 

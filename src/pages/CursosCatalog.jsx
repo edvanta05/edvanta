@@ -346,8 +346,8 @@ export default function CursosCatalog({ defaultProvider = '' }) {
           <HeroeInicio
             foto="aprende-a-tu-ritmo"
             alt="Química farmacéutica con bata estudia en su portátil junto a una biblioteca"
-            titulo={<>Cursos de Edvanta <em>y recomendados</em></>}
-            lead="Encuentra tu próximo curso de farmacia: primero los de Edvanta, por escuela; después, los de otras plataformas que recomendamos."
+            titulo={<>Cursos de farmacia <em>y capacitaciones online</em></>}
+            lead="Para químicos farmacéuticos, regentes, auxiliares y equipos de salud: primero los cursos de Edvanta, por escuela; después, los de otras plataformas que recomendamos."
             buscador={{ ...buscador, etiqueta: 'Buscar cursos', ejemplo: 'Busca por tema: diabetes, BPM, INVIMA', destino: 'cursos-edvanta', sugerencias: ['Farmacovigilancia', 'Validación', 'Oratoria'] }}
             puntos={[{ icono: PlayCircle, texto: 'Primera unidad gratis' }, { icono: Award, texto: 'Certificado verificable' }]}
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Cursos' }]}

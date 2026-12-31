@@ -18,9 +18,20 @@
  * ============================================================
  */
 
+/** Lo que se lee en Google de /escuelas (la usan la página y el prerender). */
+export const META_ESCUELAS = {
+  titulo: 'Escuelas farmacéuticas: cursos y capacitaciones | Edvanta',
+  descripcion: 'Escuelas de Edvanta para químicos farmacéuticos y equipos de salud: cursos y capacitaciones en calidad, farmacología, regulación, marketing y habilidades.',
+};
+
 export const ESCUELAS = [
   {
     slug: 'calidad-y-produccion-farmaceutica',
+    seo: {
+      titulo: 'Cursos de gestión de calidad y BPM farmacéuticas | Edvanta',
+      descripcion: 'Cursos y capacitaciones de calidad farmacéutica: gestión de calidad, BPM, BPL, documentación, auditoría, riesgos, CAPA y validación. Con certificado.',
+    },
+    tituloCursos: 'Cursos y capacitaciones de calidad farmacéutica',
     nombre: 'Escuela de Calidad y Producción Farmacéutica',
     corto: 'Calidad y Producción',
     menu: 'BPM, documentación, riesgos y validación',
@@ -50,6 +61,11 @@ export const ESCUELAS = [
   },
   {
     slug: 'salud-y-farmacia-clinica',
+    seo: {
+      titulo: 'Cursos de farmacología y farmacia clínica | Edvanta',
+      descripcion: 'Cursos y capacitaciones de farmacología, farmacoterapia y atención farmacéutica para químicos farmacéuticos, regentes y auxiliares. Con certificado.',
+    },
+    tituloCursos: 'Cursos y capacitaciones de farmacología y farmacia clínica',
     nombre: 'Escuela de Salud y Farmacia Clínica',
     corto: 'Salud y Farmacia Clínica',
     menu: 'Farmacia clínica, farmacoterapia y pacientes',
@@ -92,6 +108,11 @@ export const ESCUELAS = [
   },
   {
     slug: 'asuntos-regulatorios',
+    seo: {
+      titulo: 'Cursos de asuntos regulatorios farmacéuticos | Edvanta',
+      descripcion: 'Cursos y capacitaciones de asuntos regulatorios: registro sanitario INVIMA, dossier CTD, etiquetado, estabilidad y biológicos. Con certificado.',
+    },
+    tituloCursos: 'Cursos y capacitaciones de asuntos regulatorios',
     nombre: 'Escuela de Asuntos Regulatorios',
     corto: 'Asuntos Regulatorios',
     menu: 'Registros, expedientes y etiquetado ante el INVIMA',
@@ -121,6 +142,11 @@ export const ESCUELAS = [
   },
   {
     slug: 'habilidades-blandas',
+    seo: {
+      titulo: 'Cursos de habilidades blandas en salud y farmacia | Edvanta',
+      descripcion: 'Cursos y capacitaciones de oratoria, comunicación, negociación, liderazgo y servicio al paciente para equipos de farmacia y salud. Con certificado.',
+    },
+    tituloCursos: 'Cursos y capacitaciones de habilidades blandas',
     nombre: 'Escuela de Habilidades Blandas',
     corto: 'Habilidades Blandas',
     menu: 'Oratoria, comunicación, liderazgo y servicio',
