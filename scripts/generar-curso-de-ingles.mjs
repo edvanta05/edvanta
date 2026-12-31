@@ -31,7 +31,7 @@ const MIGRACION = '344_curso_de_ingles_a1.sql';
 const TEMARIO = 'ingles-a1-para-quimicos-farmaceuticos.md';
 const PRECIO = 60000; // Nivel Esencial (docs/PRECIOS.md): curso básico de habilidades.
 const MINUTOS = 45;
-const PORTADA = '/img/cursos/ingles-a1-farmaceuticos.webp';
+const PORTADA = '/img/temas/ingles-e-idiomas.webp';
 const T = 'ing';
 const txt = (s) => { if (String(s).includes(`$${T}`)) throw new Error('El texto contiene la etiqueta de cadena'); return `$${T}t$${s}$${T}t$`; };
 const json = (o) => `${txt(JSON.stringify(o))}::jsonb`;
@@ -118,10 +118,22 @@ const DIBUJOS = [
 const DIBUJO_DE_UNIDAD = [null, null, 'Laura mira la hora en su escritorio.', 'Laura y Andrés trabajan con los equipos del laboratorio.', 'Laura le entrega guantes y gafas a Daniel antes de entrar.',
   'Laura revisa con una lupa la etiqueta de un medicamento.', 'Laura atiende a una persona en la farmacia.', 'Laura explica la etiqueta de un medicamento.', 'Laura y Andrés revisan una línea de producción.',
   'Laura avisa por teléfono que una caja llegó dañada.', 'Laura escribe correos en su computador.', 'Laura acuerda por teléfono la fecha de una reunión.', 'Laura muestra documentos a una auditora junto a Andrés.'];
-/** La escena propia de la clase; desde la unidad 2 hay una por unidad. */
-const escena = (u, c) => ({
-  url: `/img/clases/laminas/ingles-${u === 1 ? `1-${c}` : u}.webp`, alt: u === 1 ? DIBUJOS[c - 1] : DIBUJO_DE_UNIDAD[u], decorative: false, caption: '', size: 'normal',
-});
+const dibujoDe = (u, c) => (u === 1 ? DIBUJOS[c - 1] : DIBUJO_DE_UNIDAD[u]);
+/**
+ * Las 34 láminas de cada unidad (scripts/laminas-de-ingles.mjs --png, pasadas a webp) y
+ * el bloque de la clase después del que va cada una: -1 es el inicio. Las que traen
+ * respuestas van después de su ejercicio.
+ */
+const TRAS_CLASE = [[-1, 'portada'], [2, 'la conversación'], [3, 'cinco frases'], [4, 'gramática y sonidos'], [6, 'práctica con Megan'], [9, 'tres vueltas, otra escena y repaso']];
+const TRAS_CIERRE = [[-1, 'portada del repaso'], [2, 'la conversación nueva'], [3, 'cómo saber si lo lograste']];
+const laminas = (u, c) => {
+  const de = (n, [tras, que]) => ({ tras, data: {
+    url: `/img/clases/laminas/ingles/u${String(u).padStart(2, '0')}-${String(n).padStart(2, '0')}.webp`,
+    alt: tras < 0 ? `Lámina, ${que}. ${dibujoDe(u, c)}` : `Lámina de la unidad ${u}, clase ${c}: ${que}. Su contenido está escrito en esta clase.`,
+    decorative: false, caption: '', size: 'normal' } });
+  const base = 2 + (c - 1) * 6;
+  return [...(c === 1 ? [de(1, [-2, `portada de la unidad ${u}`])] : []), ...(c === 6 ? TRAS_CIERRE : TRAS_CLASE).map((x, i) => de(base + i, x))];
+};
 
 const iCorreccion = process.argv.indexOf('--correccion');
 if (iCorreccion > 0) {
@@ -137,9 +149,10 @@ if (iCorreccion > 0) {
     const viejos = antes[ui * 6 + ci];
     if (viejos.length !== c.bloques.length) throw new Error(`Cambió el número de bloques: ${c.titulo}`);
     c.bloques.forEach(([, data], bi) => { if (JSON.stringify(data) !== viejos[bi]) filas.push(`(${txt(c.titulo)}, ${txt(viejos[bi])}, ${txt(JSON.stringify(data))})`); });
-    const e = escena(ui + 1, ci + 1);
-    if (!e.alt || !existsSync(path.join(raiz, 'public', e.url))) throw new Error(`Falta el dibujo de ${c.titulo}`);
-    imagenes.push(`(${txt(c.titulo)}, ${txt(JSON.stringify(e))})`);
+    for (const { tras, data } of laminas(ui + 1, ci + 1)) {
+      if (!existsSync(path.join(raiz, 'public', data.url))) throw new Error(`Falta ${data.url}`);
+      imagenes.push(`(${txt(c.titulo)}, ${tras}, ${txt(JSON.stringify(data))})`);
+    }
   }));
   writeFileSync(path.join(raiz, 'api', 'migrations', salida), `-- ============================================================
 --  ${salida} — Corrige el ${curso.title}
@@ -147,7 +160,7 @@ if (iCorreccion > 0) {
 --  Generado por scripts/generar-curso-de-ingles.mjs --correccion. No editar a mano.
 --
 --  · La tutora es Megan Collins, la de las láminas y los diálogos.
---  · Cada clase lleva su escena ilustrada, y el curso su portada.
+--  · Cada clase lleva sus láminas, y el curso la imagen de su tema.
 --  · El repaso trae escritas las diez frases que pide.
 --  · Se quitan las referencias a dibujos, audios y docentes que no existen.
 --
@@ -173,19 +186,19 @@ BEGIN
     ) AS v(clase, antes, ahora)
    WHERE l.course_id = v_curso AND l.title = v.clase AND b.lesson_id = l.id AND b.data = v.antes::jsonb;
 
-  CREATE TEMP TABLE escenas_ingles ON COMMIT DROP AS
-    SELECT l.id AS lesson_id, v.escena::jsonb AS data
+  CREATE TEMP TABLE laminas_ingles ON COMMIT DROP AS
+    SELECT l.id AS lesson_id, v.tras, v.lamina::jsonb AS data
       FROM aula_lessons l JOIN (VALUES
       ${imagenes.join(',\n      ')}
-      ) AS v(clase, escena) ON v.clase = l.title
+      ) AS v(clase, tras, lamina) ON v.clase = l.title
      WHERE l.course_id = v_curso AND l.deleted_at IS NULL
        AND NOT EXISTS (SELECT 1 FROM aula_lesson_blocks b WHERE b.lesson_id = l.id AND b.type = 'imagen' AND b.deleted_at IS NULL);
-  UPDATE aula_lesson_blocks SET sort_order = sort_order + 1 WHERE lesson_id IN (SELECT lesson_id FROM escenas_ingles);
-  INSERT INTO aula_lesson_blocks (lesson_id, type, sort_order, data) SELECT lesson_id, 'imagen', 0, data FROM escenas_ingles;
-  DROP TABLE escenas_ingles;
+  UPDATE aula_lesson_blocks SET sort_order = (sort_order + 2) * 10 WHERE lesson_id IN (SELECT lesson_id FROM laminas_ingles);
+  INSERT INTO aula_lesson_blocks (lesson_id, type, sort_order, data) SELECT lesson_id, 'imagen', (tras + 2) * 10 + 5, data FROM laminas_ingles;
+  DROP TABLE laminas_ingles;
 END $${T}$;
 `, 'utf8');
-  console.log(`Escrita api/migrations/${salida}: ${filas.length} bloques corregidos y ${imagenes.length} escenas.`);
+  console.log(`Escrita api/migrations/${salida}: ${filas.length} bloques corregidos y ${imagenes.length} láminas.`);
   process.exit(0);
 }
 

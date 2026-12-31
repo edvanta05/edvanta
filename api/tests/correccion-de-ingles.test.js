@@ -12,11 +12,12 @@ describe('corrección del curso de inglés', () => {
     expect(sql).toContain('Abre a Megan, tu tutora virtual');
   });
 
-  it('cada clase lleva una escena que existe, con texto alternativo', () => {
-    const escenas = [...sql.matchAll(/\{"url":"([^"]+)","alt":"([^"]+)"/g)];
-    expect(escenas).toHaveLength(72);
-    for (const [, url, alt] of escenas) { expect(publico(url), url).toBe(true); expect(alt.length).toBeGreaterThan(15); }
-    expect(publico(sql.match(/THEN '(\/img\/cursos[^']+)'/)[1])).toBe(true);
+  it('las 408 láminas existen, sin repetir y con texto alternativo', () => {
+    const laminas = [...sql.matchAll(/\{"url":"([^"]+)","alt":"([^"]+)"/g)];
+    expect(laminas).toHaveLength(408);
+    expect(new Set(laminas.map((x) => x[1])).size).toBe(408);
+    for (const [, url, alt] of laminas) { expect(publico(url), url).toBe(true); expect(alt.length).toBeGreaterThan(15); }
+    expect(publico(sql.match(/THEN '(\/img\/temas[^']+)'/)[1])).toBe(true);
   });
 
   it('solo toca el curso en borrador', () => expect(sql).toContain("status = 'borrador'"));

@@ -144,12 +144,12 @@ export const CURSOS_POR_AVATAR = {
     'curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica',
     'curso-de-liraglutida-para-visitadores-medicos', 'curso-de-lidocaina-en-parche-para-visitadores-medicos',
     'curso-de-metoprolol-para-visitadores-medicos', 'curso-de-dapoxetina-para-visitadores-medicos',
+    'curso-de-cosmeticos-para-visitadores-medicos',
   ],
   'megan-collins': [
     'curso-de-gestion-de-desviaciones-y-capa',
     'curso-de-vitamina-d-para-visitadores-medicos', 'curso-de-bexaroteno-para-visitadores-medicos',
     'curso-de-pidotimod-para-visitadores-medicos', 'curso-de-interferon-alfa-2b-en-colirio-para-visitadores-medicos',
-    'curso-de-cosmeticos-para-visitadores-medicos',
     'curso-de-ingles-a1-para-quimicos-farmaceuticos',
   ],
   'sarah-whitaker': [
