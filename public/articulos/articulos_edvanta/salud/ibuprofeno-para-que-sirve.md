@@ -1,161 +1,168 @@
-El ibuprofeno es un antiinflamatorio no esteroideo (AINE) que sirve para aliviar el dolor leve a moderado, bajar la fiebre y reducir la inflamación: dolor de cabeza, dolor muscular, dolor menstrual, dolor dental y dolor articular. Es eficaz, pero no es para todos: no debe usarse si se sospecha dengue, si hay úlcera o sangrado digestivo, enfermedad renal o en el último trimestre del embarazo.
+El ibuprofeno es un antiinflamatorio no esteroideo (AINE) que sirve para aliviar el dolor leve a moderado, bajar la fiebre y reducir la inflamación [1]. No es para todos: evítalo si puedes tener dengue, si has tenido úlcera o sangrado del estómago, si tu riñón funciona mal o si tienes 20 semanas o más de embarazo.
 
 > **En resumen**
-> - Sirve para dolor, fiebre e inflamación.
-> - Tómalo con comida o leche para proteger el estómago.
-> - En adultos, la dosis habitual de venta libre es de 200 a 400 mg cada 6 a 8 horas, sin pasar de 1.200 mg al día sin indicación médica.
-> - No lo uses si hay sospecha de dengue: usa acetaminofén.
+> - Sirve para el dolor, la fiebre y la inflamación.
+> - Sin fórmula, en adultos se usan de 200 a 400 mg por toma, con 6 horas o más entre tomas y sin pasar de 1.200 mg al día [2].
+> - No lo tomes si hay sospecha de dengue: aumenta el riesgo de hemorragia [3].
+> - No lo combines con otro antiinflamatorio, como naproxeno o diclofenaco [1].
+> - Heces negras, vómito con sangre o dificultad para respirar son una urgencia.
 
 ## ¿Qué es el ibuprofeno?
 
-El ibuprofeno es un AINE indicado para el dolor leve a moderado, la fiebre, la dismenorrea y la inflamación articular. Con 400 mg cada 6 a 8 horas cubre la mayoría de los usos; la dosis máxima es de 2.400 mg al día en adultos. Comparte los riesgos digestivos y renales de los AINE, y a dosis altas se asocia con un pequeño aumento del riesgo trombótico. Puede interferir con el efecto antiagregante del ácido acetilsalicílico a dosis bajas. La atención farmacéutica se centra en la dosis, la duplicidad con productos combinados y las interacciones.
+Es un AINE. Frena la producción de prostaglandinas, unas sustancias que participan en la fiebre, el dolor y la inflamación [1]. Esas mismas sustancias ayudan a proteger el estómago y a mantener el flujo de sangre en el riñón. Por eso sus daños más conocidos aparecen ahí.
+
+En Colombia se consigue en tabletas, cápsulas, suspensión oral, gel e inyección [4].
 
 ## ¿Para qué sirve el ibuprofeno?
 
-- Dolor de cabeza y migraña leve.
-- Dolor menstrual (es uno de los más eficaces).
-- Dolor muscular, de espalda y por golpes o torceduras.
-- Dolor de muela y después de procedimientos dentales.
-- Fiebre.
-- Dolor e inflamación de las articulaciones, con indicación médica cuando es prolongado.
+Según su ficha técnica y MedlinePlus, se usa para:
 
-## Cómo funciona
+- dolor de cabeza y migraña [1,5];
+- dolor menstrual [1];
+- dolor muscular, de espalda y de muela [5];
+- fiebre [1];
+- dolor e inflamación de las articulaciones, como en la artrosis y la artritis reumatoide, con control médico [1].
 
-Su mecanismo se basa en la inhibición de la síntesis de prostaglandinas, que tienen un papel esencial en la fiebre, el dolor y la inflamación.
+En el dolor menstrual hay buena base para usarlo. Una revisión Cochrane de 80 ensayos encontró que los AINE alivian más que el placebo y, al parecer, más que el acetaminofén. No encontró que un AINE fuera claramente mejor que otro [6].
 
-Puede inhibir de forma competitiva el efecto del ácido acetilsalicílico a dosis bajas sobre la agregación plaquetaria, lo que podría reducir su efecto cardioprotector con el uso habitual.
+## Ibuprofeno: dosis en adultos y cómo se toma
+
+Hay dos situaciones distintas:
+
+| Uso | Lo que dice la ficha técnica en adultos |
+| --- | --- |
+| Por tu cuenta, para un dolor o una fiebre ocasional | 200 a 400 mg por toma, con al menos 6 horas entre tomas; máximo 1.200 mg al día [2] |
+| Con fórmula médica | 400 mg cada 6 a 8 horas; el médico puede subir la dosis, sin pasar de 2.400 mg al día [1] |
+
+- Usa la dosis más baja que te funcione y durante el menor tiempo posible [1].
+- Si lo necesitas más de 3 días para la fiebre o más de 4 días para el dolor, consulta [2].
+- Con el estómago vacío actúa más rápido. Si tienes el estómago sensible, tómalo con comida [1].
+- Traga la tableta entera, con suficiente agua [1].
+- En los niños la dosis depende del peso y la edad. Pídele al pediatra o al farmacéutico que la calcule, y mide con el dosificador del frasco.
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Cerca del 80 % por vía digestiva; los alimentos retrasan la absorción  |
-| Concentración máxima | 1 a 2 horas  |
-| Unión a proteínas | Cerca del 99 %  |
-| Metabolismo | Hepático por hidroxilación y carboxilación, a través del CYP2C9 y el CYP2C8  |
-| Eliminación | Renal, completa a las 24 horas; 10 % inalterado y 90 % como metabolitos inactivos  |
+Llega a su nivel más alto en la sangre entre 1 y 2 horas después de tomarlo. La comida retrasa ese momento, pero no cambia la cantidad que se absorbe [1]. Si no te alivia, no adelantes la siguiente toma.
 
-## Cómo se toma
+## Efectos secundarios del ibuprofeno
 
-- Con comida, leche o justo después de comer.
-- Con un vaso de agua y sin acostarte inmediatamente.
-- La dosis más baja que funcione, por el menor tiempo posible.
-- Sin indicación médica, no lo uses más de 3 días para la fiebre ni más de 10 días para el dolor.
-- Respeta las dosis del prospecto; en niños, la dosis depende del peso y debe indicarla un profesional.
-
-## Efectos secundarios
-
-- **Frecuentes:** ardor, dolor de estómago, náuseas, diarrea o estreñimiento.
-- **Importantes:** heces negras o vómito con sangre, hinchazón, orinar poco, reacción alérgica (ronchas, hinchazón de cara o labios, dificultad para respirar). Suspéndelo y consulta de inmediato.
+- **Frecuentes:** indigestión, diarrea, náuseas, vómito, dolor abdominal, gases, estreñimiento, dolor de cabeza, mareo y cansancio [1].
+- **Sangrado digestivo:** la ficha técnica también lo cuenta entre los efectos frecuentes. Puede ocurrir en cualquier momento, sin avisar y sin antecedentes [1].
+- **Menos frecuentes:** úlcera, asma, erupción en la piel, problemas del hígado y del riñón [1].
+- **Muy raros y graves:** reacciones de la piel con ampollas, infarto e insuficiencia cardiaca [1].
 
 ![Dos imágenes del interior del estómago vistas con una cámara. Unas flechas negras señalan dos heridas en la pared.](/img/clases/ulceras-de-estomago-por-antiinflamatorio.webp)
 
 *Dos úlceras, señaladas con flechas, en el estómago de una mujer de 85 años que vomitó sangre después de cinco días de ibuprofeno comprado sin fórmula. Imagen: [Vemulakonda SHP, Dutta S, Jain A, et al. Cureus. 2022;14(7):e27490, figura 1](https://doi.org/10.7759/cureus.27490). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es).*
 
-Frecuentes: cefalea, mareo, dispepsia, diarrea, náuseas, vómito, dolor abdominal, flatulencia, estreñimiento, fatiga y hemorragia digestiva.
+**Deja de tomarlo y ve a urgencias** si tienes heces negras, vómito con sangre, ampollas en la piel, hinchazón de la cara, dolor en el pecho, dificultad para respirar o debilidad en un lado del cuerpo.
 
-- Graves: úlcera y perforación digestiva, reacciones cutáneas graves (síndrome de Stevens-Johnson, DRESS), anafilaxia, meningitis aséptica, alteraciones hematológicas, insuficiencia cardiaca, infarto, insuficiencia renal y lesión hepática.
+## ¿Es malo para el corazón?
+
+Depende de la dosis. Con 2.400 mg al día puede haber un pequeño aumento del riesgo de infarto o derrame. Con 1.200 mg al día o menos, los estudios no han mostrado ese aumento [1].
+
+Un análisis de cientos de ensayos encontró que los AINE en dosis altas también aumentan las complicaciones graves del estómago; con ibuprofeno fueron casi 4 veces más que con placebo [7].
+
+Si ya tuviste un infarto, un derrame o insuficiencia cardiaca, o si tu presión no está controlada, no lo tomes sin hablar antes con tu médico [1].
 
 ## Interacciones
 
-- **Anticoagulantes y antiagregantes** (warfarina, rivaroxabán, clopidogrel, aspirina): más riesgo de sangrado.
-- **Otros antiinflamatorios** (naproxeno, diclofenaco): no los combines.
-- **Medicamentos para la presión** como [losartán](/articulos/losartan-para-que-sirve) o [enalapril](/articulos/enalapril-para-que-sirve), y diuréticos: el ibuprofeno disminuye su efecto y, combinados, pueden dañar el riñón.
-- **Corticoides y algunos antidepresivos** (como la sertralina): más riesgo de sangrado digestivo.
-- **Alcohol:** aumenta el riesgo de irritación y sangrado del estómago.
-
-| Medicamento | Efecto | Qué hacer |
+| Si tomas | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Ácido acetilsalicílico a dosis bajas | Puede reducir su efecto antiagregante | Evitar el uso habitual conjunto  |
-| Warfarina, antiagregantes, ISRS, corticoides | Más hemorragia o úlcera | Evitar o vigilar  |
-| Otros AINE, incluidos coxibs | Más úlcera y hemorragia | No combinar  |
-| IECA, betabloqueadores, diuréticos | Menos efecto antihipertensivo y riesgo renal | Vigilar presión y función renal  |
-| Litio, metotrexato, digoxina, fenitoína | Aumentan sus niveles | Vigilar  |
-| Quinolonas | Más riesgo de convulsiones | Precaución  |
+| Warfarina u otro anticoagulante | Más sangrado [1] | No lo tomes sin consultar |
+| Aspirina en dosis baja para el corazón | El uso habitual de ibuprofeno puede restarle efecto protector [1] | Pregúntale a tu médico qué analgésico usar |
+| Otro antiinflamatorio, como [naproxeno](/articulos/naproxeno-para-que-sirve) o [diclofenaco](/articulos/diclofenaco-para-que-sirve) | Más úlceras y sangrado [1] | No los combines |
+| Corticoides o antidepresivos como la [sertralina](/articulos/sertralina-para-que-sirve) | Más úlceras y sangrado [1] | Consulta antes |
+| Medicamentos para la presión, como [losartán](/articulos/losartan-para-que-sirve) o [enalapril](/articulos/enalapril-para-que-sirve), y diuréticos | Controlan menos la presión y el riñón puede fallar [1] | Consulta antes y no te deshidrates |
+| Litio, metotrexato, digoxina o fenitoína | Pueden subir en la sangre [1] | Solo con control médico |
+
+El alcohol aumenta las molestias y los daños en el estómago [1].
 
 ## Quién no debe tomarlo
 
-- **Sospecha de dengue** o fiebre en zona de dengue: [lee por qué](/articulos/dengue-sintomas-de-alarma).
-- Úlcera, [gastritis](/articulos/gastritis-sintomas-causas-tratamiento) activa o antecedente de sangrado digestivo.
-- Enfermedad renal o del hígado.
-- Insuficiencia cardiaca, infarto o accidente cerebrovascular previo.
-- Hipertensión no controlada.
-- Asma que empeora con aspirina u otros antiinflamatorios.
-- Embarazo, especialmente a partir de la semana 20, salvo indicación médica.
-- Mayores de 65 años, que tienen más riesgo de efectos adversos.
+La ficha técnica lo contraindica si [1]:
 
-Está contraindicado en:
+- te dio asma, ronchas o hinchazón con ibuprofeno, aspirina u otro AINE;
+- tienes una úlcera o un sangrado digestivo, o los has tenido varias veces;
+- tuviste sangrado o perforación por un AINE;
+- tienes insuficiencia grave del riñón, del hígado o del corazón;
+- tienes una enfermedad que te hace sangrar con facilidad;
+- estás muy deshidratado por vómito o diarrea;
+- estás en el tercer trimestre del embarazo.
 
-- Asma, rinitis, urticaria o angioedema tras ácido acetilsalicílico u otros AINE.
-- Úlcera o hemorragia digestiva activa o recidivante, o previa por AINE.
-- Insuficiencia renal grave (filtración menor de 30 ml/min) o hepática grave.
-- Insuficiencia cardiaca grave (NYHA IV) y tendencia aumentada al sangrado.
-- Deshidratación grave por vómito, diarrea o poca ingesta de líquidos.
-- Tercer trimestre del embarazo.
+Tampoco lo uses con **sospecha de dengue** [3] ni con **varicela** [1]. Si vives o estuviste en una zona de dengue y tienes fiebre, mira las [señales de alarma del dengue](/articulos/dengue-sintomas-de-alarma).
 
-Advertencias: puede enmascarar los síntomas de una infección; más hemorragia digestiva en personas mayores; pequeño aumento del riesgo trombótico arterial con 2.400 mg al día; reacciones cutáneas graves; y precaución en asma, enfermedad cardiaca, hepática o renal y con diuréticos.
+Las personas mayores tienen más riesgo de sangrado y de daño del riñón [1]. Lo prudente es que consulten antes de tomarlo por su cuenta.
 
 ## Embarazo, lactancia y niños
 
-- Primer y segundo trimestre: solo si es estrictamente necesario; desde la semana 20 puede causar oligohidramnios y constricción del ductus arterioso.
-- Tercer trimestre: contraindicado.
-- Lactancia: no se recomienda por el riesgo de inhibir la síntesis de prostaglandinas en el neonato.
+- **Antes de la semana 20:** solo si el médico lo considera estrictamente necesario [1].
+- **Desde la semana 20:** evítalo, salvo que el médico lo indique. Puede afectar el riñón del bebé y reducir el líquido amniótico [8].
+- **Tercer trimestre:** está contraindicado [1].
+- **Si buscas un embarazo:** puede dificultarlo mientras lo tomas [1].
+- **Lactancia:** la cantidad que pasa a la leche es muy pequeña y no se esperan daños en el bebé. Aun así, la ficha técnica no lo recomienda [1]. Pregúntale a tu médico qué opción te conviene.
+- **Niños:** no se lo des si están deshidratados por diarrea o vómito, porque puede dañar el riñón [1].
 
 ## Ibuprofeno o acetaminofén
 
-El ibuprofeno tiene efecto antiinflamatorio; el [acetaminofén](/articulos/acetaminofen-para-que-sirve) no, pero es más suave con el estómago y es el indicado en el dengue. Para dolor con inflamación (golpe, dolor menstrual) el ibuprofeno suele ser más útil.
+| | Ibuprofeno | [Acetaminofén](/articulos/acetaminofen-para-que-sirve) |
+| --- | --- | --- |
+| Baja la fiebre y calma el dolor | Sí | Sí |
+| Desinflama | Sí | No |
+| Sospecha de dengue | No se debe usar [3] | Es el que recomienda la OMS [3] |
+| Riesgo principal | Estómago, riñón y corazón | Hígado, si te pasas de la dosis |
 
-## Evidencia y situación en Colombia
-
-En el metaanálisis CNT, el ibuprofeno en dosis altas aumentó los eventos coronarios mayores (razón de tasas 2,22) y las complicaciones digestivas altas (3,97) frente a placebo.
-
-En PRECISION, con una dosis media de 2.045 mg al día, el desenlace cardiovascular ocurrió en el 2,7 % de los pacientes con ibuprofeno; tuvo más eventos digestivos y renales que el celecoxib.
-
-A dosis analgésicas bajas y por pocos días, el riesgo es menor; el problema aparece con dosis plenas y uso prolongado.
-
-- Colombia: el CUM del INVIMA registra 169 registros sanitarios vigentes que contienen ibuprofeno, solo o en combinación (código ATC M01AE01 para el ibuprofeno solo). Hay tabletas, suspensión oral, cápsulas blandas y solución inyectable. Consulta del 16-nov-2026.
-- España: autorizado en adultos y adolescentes para las indicaciones descritas.
+Después de sacar una muela del juicio, 400 mg de ibuprofeno aliviaron más que 1.000 mg de acetaminofén en una revisión Cochrane [9]. Eso no lo convierte en la mejor opción para todas las personas: tus enfermedades y tus otros medicamentos pesan más que esa diferencia.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si la fiebre pasa de 3 días, si el dolor pasa de 4 o si necesitas ibuprofeno muchos días al mes. También si tienes enfermedad del riñón, del corazón o del hígado, o si tomas anticoagulantes.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Llama a la línea 123 si vomitas sangre, te desmayas, te falta el aire o tienes dolor en el pecho.
 
 ## Para profesionales
 
-Si eres profesional de la salud, consulta la [monografía de ibuprofeno](/vademecum/ibuprofeno) del vademécum de Edvanta, con farmacocinética, interacciones, evidencia y atención farmacéutica, y el grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion). El [curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) incluye la clase «AINE y paracetamol en el manejo del dolor: visión desde el SNC».
+La [monografía de ibuprofeno](/vademecum/ibuprofeno) del vademécum trata la farmacocinética, las interacciones y la atención farmacéutica.
 
 ## Preguntas frecuentes
 
 ### ¿Cada cuánto se puede tomar ibuprofeno?
 
-Cada 6 a 8 horas, según la dosis y el prospecto, sin superar el máximo diario indicado.
+Si lo tomas por tu cuenta, deja al menos 6 horas entre una toma y otra, y no pases de 1.200 mg al día [2].
 
 ### ¿Puedo tomar ibuprofeno con el estómago vacío?
 
-Es mejor no hacerlo: aumenta el riesgo de irritación gástrica.
+Puedes, y hace efecto un poco más rápido. Si te da ardor o tienes el estómago sensible, tómalo con comida [1]. La comida reduce la molestia, pero no evita las úlceras: el riesgo depende también de la dosis, los días de uso y tus antecedentes.
 
 ### ¿El ibuprofeno sube la presión?
 
-Puede elevarla y reducir el efecto de los medicamentos para la hipertensión, sobre todo en uso frecuente.
+Puede hacer que retengas líquido y restarles efecto a los medicamentos para la presión [1]. Si eres hipertenso, consulta antes de usarlo varios días.
+
+### ¿El ibuprofeno sirve para la gripa?
+
+Alivia la fiebre y los dolores del resfriado [5], pero no combate el virus. Revisa la caja del antigripal: si ya trae ibuprofeno u otro antiinflamatorio, no lo sumes.
+
+### ¿El ibuprofeno da sueño?
+
+No es lo habitual: la somnolencia es poco frecuente [1]. Si te produce mareo o visión borrosa, no conduzcas.
 
 ## Artículos relacionados
 
-- [Monografía de Ibuprofeno en el vademécum](/vademecum/ibuprofeno)
-- [Naproxeno: farmacología](/vademecum/naproxeno)
+- [Acetaminofén: para qué sirve](/articulos/acetaminofen-para-que-sirve)
+- [Naproxeno: para qué sirve](/articulos/naproxeno-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
-- [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)
 
-## Fuentes
+## Referencias
 
-- MedlinePlus en español. [Ibuprofeno](https://medlineplus.gov/spanish/druginfo/meds/a682159-es.html).
-- U.S. Food and Drug Administration. [NSAIDs: may cause rare kidney problems in unborn babies](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic).
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ibuprofeno Cinfamed 400 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
-- Nissen SE, Yeomans ND, Solomon DH, Lüscher TF, Libby P, Husni ME, et al. Cardiovascular Safety of Celecoxib, Naproxen, or Ibuprofen for Arthritis. N Engl J Med. 2016;375(26):2519-29. doi: [10.1056/NEJMoa1611593](https://doi.org/10.1056/NEJMoa1611593). PMID: [27959716](https://pubmed.ncbi.nlm.nih.gov/27959716/).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ibuprofeno Cinfamed 400 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en noviembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ibuprofeno Farmalider 200 mg comprimidos recubiertos con película (sin receta) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/82897/FT_82897.html)
+3. Organización Mundial de la Salud. Dengue y dengue grave [Internet]. Ginebra: OMS; [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/dengue-and-severe-dengue)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+5. MedlinePlus. Ibuprofeno [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); revisado el 15 de septiembre de 2023 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682159-es.html)
+6. Marjoribanks J, Ayeleke RO, Farquhar C, Proctor M. Nonsteroidal anti-inflammatory drugs for dysmenorrhoea. Cochrane Database Syst Rev. 2015;2015(7):CD001751. doi: [10.1002/14651858.CD001751.pub3](https://doi.org/10.1002/14651858.CD001751.pub3). PMID: [26224322](https://pubmed.ncbi.nlm.nih.gov/26224322/).
+7. Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+8. U.S. Food and Drug Administration. FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid [Internet]. Silver Spring (MD): FDA; 2020 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic)
+9. Bailey E, Worthington HV, van Wijk A, Yates JM, Coulthard P, Afzal Z. Ibuprofen and/or paracetamol (acetaminophen) for pain relief after surgical removal of lower wisdom teeth. Cochrane Database Syst Rev. 2013;2013(12):CD004624. doi: [10.1002/14651858.CD004624.pub2](https://doi.org/10.1002/14651858.CD004624.pub2). PMID: [24338830](https://pubmed.ncbi.nlm.nih.gov/24338830/).
 
 ## Sobre este artículo
 

@@ -1,118 +1,152 @@
 # Cursos de talento humano, planeación estratégica y liderazgo para quienes dirigen en salud
 
-En salud, muchas personas llegan a dirigir un equipo porque eran buenas en lo técnico: el químico farmacéutico que pasa a director técnico, la regente que queda a cargo de una droguería, el profesional de calidad que asume la jefatura del área. Y de pronto el trabajo ya no es solo técnico: hay que contratar, organizar turnos, planear, manejar conflictos y conducir cambios. Esta guía reúne cursos de Edutin Academy de talento humano, planeación y gestión, más los cursos gratuitos de habilidades blandas de Edvanta, para dar ese salto con método.
+Si acabas de asumir un cargo de dirección en salud, combina un curso de gestión con uno de habilidades. Para contratar y desarrollar al equipo, Gestión del talento humano de Edutin se estudia sin pagar. Para liderar personas, Liderazgo y Trabajo en Equipo de Edvanta tiene la primera unidad gratis.
 
 > **En resumen**
 >
-> - Para contratar y desarrollar a tu equipo: Gestión del talento humano y Técnicas de reclutamiento, en Edutin Academy.
-> - Para pensar a mediano plazo: Planeación estratégica I y II, en Edutin.
-> - Para conducir cambios sin perder al equipo: Gestión del cambio organizacional y Comunicación interna.
-> - Para liderar personas: los cursos de Liderazgo y Trabajo en Equipo e Inteligencia Emocional de Edvanta, con la primera unidad gratis.
+> - Los programas de liderazgo que incluyen proyectos reales, mentoría y acompañamiento se asocian con mejores resultados para la organización que los que solo dan teoría.
+> - La forma de dirigir se relaciona con que el personal quiera quedarse o irse.
+> - Más de la mitad de los farmacéuticos estudiados en ocho países tenía desgaste laboral.
+> - Empieza por el problema que hoy te quita el sueño, no por el curso más largo.
 
-## Los cursos recomendados
+## Cursos de talento humano y planeación en Edutin
 
-| Curso | Plataforma | Idioma | Para qué | Inscribirte |
-|---|---|---|---|---|
-| [Gestión del talento humano](/curso-de-gestion-del-talento-humano) | Edutin Academy | Español | Selección, desarrollo y evaluación del equipo | [Ver en Edutin](https://edutin.com/sh-22969) |
-| [Técnicas de reclutamiento](/curso-de-tecnicas-de-reclutamiento) | Edutin Academy | Español | Atraer y elegir a las personas correctas | [Ver en Edutin](https://edutin.com/sh-23107) |
-| [Planeación estratégica](/curso-de-planeacion-estrategica) | Edutin Academy | Español | Objetivos, estrategias y planes de acción | [Ver en Edutin](https://edutin.com/sh-9984) |
-| [Planeación estratégica II](/curso-de-planeacion-estrategica-ii) | Edutin Academy | Español | Continuar después del primer nivel | [Ver en Edutin](https://edutin.com/sh-9216) |
-| [Gestión del cambio organizacional](/curso-de-gestion-del-cambio-organizacional) | Edutin Academy | Español | Implementar cambios con menos resistencia | [Ver en Edutin](https://edutin.com/sh-22970) |
-| [Comunicación interna en organizaciones](/curso-de-comunicacion-interna-en-organizaciones) | Edutin Academy | Español | Que la información llegue a todo el equipo | [Ver en Edutin](https://edutin.com/sh-16665) |
-| [Gestión de operaciones](/curso-de-gestion-de-operaciones) | Edutin Academy | Español | Procesos, capacidad y productividad | [Ver en Edutin](https://edutin.com/sh-10220) |
+| Curso | Contenido | Para qué te sirve | Inscribirte |
+|---|---|---|---|
+| [Gestión del talento humano](/curso-de-gestion-del-talento-humano) | 4 unidades, 17 clases | Selección, inducción, capacitación y retención | [Ver en Edutin](https://edutin.com/sh-22969) |
+| [Técnicas de reclutamiento](/curso-de-tecnicas-de-reclutamiento) | 7 unidades, 23 clases | Publicar la oferta, reclutar dentro y fuera | [Ver en Edutin](https://edutin.com/sh-23107) |
+| [Planeación estratégica](/curso-de-planeacion-estrategica) | 5 unidades, 18 clases | Análisis DOFA y PESTAL, mapa estratégico | [Ver en Edutin](https://edutin.com/sh-9984) |
+| [Gestión del cambio organizacional](/curso-de-gestion-del-cambio-organizacional) | 4 unidades, 13 clases | Planear un cambio y manejar la resistencia | [Ver en Edutin](https://edutin.com/sh-22970) |
+| [Comunicación interna en organizaciones](/curso-de-comunicacion-interna-en-organizaciones) | 3 unidades, 12 clases | Que la información llegue a todos los turnos | [Ver en Edutin](https://edutin.com/sh-16665) |
+| [Gestión de operaciones](/curso-de-gestion-de-operaciones) | 5 unidades, 21 clases | Procesos y capacidad | [Ver en Edutin](https://edutin.com/sh-10220) |
 
-En Edutin el curso se toma sin costo y el certificado es de pago. Revisa el temario y el precio vigente en la plataforma.
+Están en español, se estudian sin pagar y el certificado cuesta aparte. Revisamos cada página el 31 de diciembre de 2026.
 
-## Los cursos de Edvanta (primera unidad gratis) para liderar personas
+Edutin también tuvo una segunda parte de [Planeación estratégica](/curso-de-planeacion-estrategica-ii). Hoy [ese enlace](https://edutin.com/sh-9216) abre el curso básico, así que no la busques como un nivel distinto.
 
-Las herramientas de gestión funcionan solo si el líder sabe relacionarse con su equipo. Estos cursos de Edvanta (primera unidad gratis) trabajan esa parte:
+## Cursos de Edvanta para liderar personas
 
-- [Liderazgo y Trabajo en Equipo](/curso-de-liderazgo-y-trabajo-en-equipo)
-- [Inteligencia Emocional](/curso-de-inteligencia-emocional)
-- [Comunicación Asertiva](/curso-de-comunicacion-asertiva)
-- [Negociación y Persuasión](/curso-de-negociacion-y-persuasion)
-- [Oratoria](/curso-de-oratoria)
+| Curso | Intensidad | Precio los primeros siete días | Precio de lista |
+|---|---|---|---|
+| [Liderazgo y Trabajo en Equipo](/curso-de-liderazgo-y-trabajo-en-equipo) | 8 clases, 18 horas | COP 80.000 | COP 114.000 |
+| [Negociación y Persuasión](/curso-de-negociacion-y-persuasion) | 8 clases, 16 horas | COP 80.000 | COP 114.000 |
+| [Inteligencia Emocional](/curso-de-inteligencia-emocional) | 8 clases, 14 horas | COP 60.000 | COP 86.000 |
+| [Comunicación Asertiva](/curso-de-comunicacion-asertiva) | 8 clases, 14 horas | COP 60.000 | COP 86.000 |
+| [Oratoria](/curso-de-oratoria) | 8 clases, 16 horas | COP 60.000 | COP 86.000 |
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+La primera unidad de cada uno es gratis. El certificado viene con el curso pago, es de educación informal y se comprueba con un código. ¿Necesitas capacitar a todo el equipo? Mira las [opciones para instituciones](/instituciones).
+
+## ¿Sirve de algo un curso de liderazgo?
+
+Sirve más si obliga a practicar. Una revisión de programas de liderazgo para investigadores en salud encontró que el método pesó más que el temario: el acompañamiento individual, los proyectos reales y la mentoría se asociaron con más resultados para la organización. También advirtió que casi todo se midió con la opinión de los propios participantes [1]. Son investigadores, no jefes de farmacia, pero la lección se puede aprovechar.
+
+Por eso, antes de inscribirte, define qué vas a cambiar en tu servicio mientras estudias. Un curso sin proyecto se olvida.
 
 ## Lo que cambia cuando pasas de lo técnico a dirigir
 
+Muchos llegan a la jefatura porque eran los mejores resolviendo. El primer choque es que ya no se trata de resolver.
+
 | Antes | Ahora |
 |---|---|
-| Resolvías tú los problemas | Te aseguras de que el equipo los resuelva |
-| Te medían por tu trabajo | Te miden por los resultados del equipo |
-| Seguías el procedimiento | Decides cómo mejorarlo y lo comunicas |
-| Hablabas con tus compañeros | Das retroalimentación, incluso la difícil |
-| Planeabas tu día | Planeas turnos, presupuestos y metas del año |
+| Resolvías tú los problemas | Logras que el equipo los resuelva |
+| Te medían por tu trabajo | Te miden por el resultado de todos |
+| Seguías el procedimiento | Decides cómo mejorarlo y lo explicas |
+| Conversabas con compañeros | Das retroalimentación, también la incómoda |
+| Planeabas tu día | Planeas turnos, presupuesto y metas |
 
-Nadie nace sabiendo hacer esa transición. Por eso conviene formarse en ella de manera deliberada, en lugar de aprender solo a punta de errores.
+## Cuatro frentes de talento humano en un servicio farmacéutico
 
-## Talento humano en un servicio farmacéutico
+### Contratar a quien puede ejercer
 
-Algunas tareas de gestión de personas son particularmente sensibles en salud:
+La Resolución 3100 de 2019 define qué talento humano necesita cada servicio de salud habilitado y qué formación continua debe demostrar [2]. Verifica el título, la inscripción y las constancias antes del primer turno, no durante la visita.
 
-- **Perfiles y competencias:** cada cargo tiene requisitos de formación definidos por la normativa y por la institución. Contratar a alguien sin el perfil adecuado es un riesgo para los pacientes y un hallazgo en una visita de inspección.
-- **Inducción y entrenamiento documentados:** en un servicio regulado no basta con enseñar; hay que demostrar que se enseñó y evaluar que se aprendió.
-- **Turnos y cargas de trabajo:** el cansancio aumenta los errores de medicación.
-- **Cultura de reporte:** un equipo que teme reportar un error lo esconde, y el error se repite.
-- **Retención:** perder a una persona entrenada cuesta tiempo, dinero y continuidad.
+### Capacitar y dejar constancia
 
-El curso de [Buenas Prácticas de Documentación Farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica) de Edvanta (primera unidad gratis) ayuda con la parte de registros de entrenamiento.
+El empleador debe tener un programa de capacitación en seguridad y salud en el trabajo documentado, impartido por personal idóneo y dirigido a todos los niveles, incluidos los contratistas [3]. Guarda la evaluación, no solo la lista de asistencia. El curso [Buenas Prácticas de Documentación Farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica) te ayuda con los registros.
 
-## Planeación estratégica para un servicio de salud
+### Cuidar la carga de trabajo
 
-Un plan estratégico no es un documento para la pared. En un servicio farmacéutico, una droguería o un laboratorio responde preguntas concretas:
+Una revisión de 19 estudios en enfermería señala el estrés, la fatiga, la sobrecarga, los turnos nocturnos y las interrupciones entre las causas principales de los errores de medicación [4]. En farmacia, el desgaste afectaba al 51 % de 11.306 profesionales de ocho países, y se asoció con jornadas largas y exceso de fórmulas por atender [5].
 
-1. **¿Dónde estamos?** Diagnóstico con datos: indicadores, quejas, hallazgos de auditoría, rotación del personal.
-2. **¿A dónde queremos llegar?** Pocos objetivos, medibles y con fecha.
-3. **¿Cómo vamos a llegar?** Proyectos y responsables. La guía de [cursos de gestión de proyectos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) complementa esta parte.
-4. **¿Cómo sabremos si vamos bien?** Indicadores y una revisión periódica. Para medir, ayuda la guía de [cursos de Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud).
+El desgaste no es solo un asunto personal. En enfermería se relaciona con más incidentes de seguridad y menor satisfacción de los pacientes [6].
 
-## Gestionar el cambio sin perder al equipo
+### Retener a quien ya entrenaste
 
-Implementar un sistema nuevo, cambiar un procedimiento o reorganizar turnos genera resistencia. Algunas prácticas que ayudan:
+Un metaanálisis con enfermeras de hospital encontró que los estilos de dirección positivos, como el ético y el transformacional, se asocian con menos intención de renunciar. El jefe ausente, que evita decidir, se asocia con más [7]. Los estudios son observacionales: muestran una relación, no una garantía.
 
-- **Explica el porqué** antes del qué.
-- **Involucra a quienes hacen el trabajo** en el diseño del cambio.
-- **Empieza con una prueba piloto** y ajusta.
-- **Comunica seguido,** por los canales que el equipo sí lee.
-- **Reconoce el esfuerzo** de quienes se adaptan primero.
+## Haz que se pueda hablar de los errores
 
-## Errores frecuentes de los nuevos líderes
+Un equipo que teme reportar esconde el error, y nadie aprende de él. A la confianza para preguntar, dudar o admitir una falla sin ser humillado se le llama seguridad psicológica, y una revisión de 30 estudios la reconoce como parte de los equipos de salud que funcionan [8].
 
-- **Seguir haciendo todo uno mismo:** el equipo no crece y el líder se agota.
-- **Evitar las conversaciones difíciles:** los problemas pequeños se vuelven grandes.
-- **Cambiar todo el primer mes:** sin entender por qué las cosas se hacen como se hacen.
-- **Comunicar solo por correo:** lo importante se dice en persona y se deja por escrito.
-- **No medir:** sin indicadores, todo es opinión.
+Tres conductas del jefe la construyen:
 
-## Para quién es cada ruta
+1. Agradecer el reporte antes de analizarlo.
+2. Preguntar «¿qué parte del proceso falló?» en lugar de «¿quién fue?».
+3. Contar en la reunión siguiente qué cambió gracias a ese reporte.
 
-- **Químico farmacéutico que asume una dirección técnica:** Gestión del talento humano, Planeación estratégica y Liderazgo y Trabajo en Equipo.
-- **Regente a cargo de una droguería:** Técnicas de reclutamiento, Comunicación Asertiva y Gestión de operaciones.
-- **Jefe de un área de calidad:** Gestión del cambio organizacional y Comunicación interna.
-- **Profesional que aspira a su primer cargo de jefatura:** Inteligencia Emocional, Liderazgo y Trabajo en Equipo y Planeación estratégica.
+## Planeación estratégica que cabe en una página
 
-> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado de Edvanta; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Edutin Academy; confirma el precio y el certificado en la plataforma.
+- **¿Dónde estamos?** Tres datos: un indicador, una queja repetida y un hallazgo de auditoría.
+- **¿A dónde queremos llegar?** Máximo tres objetivos, con número y fecha.
+- **¿Cómo?** Un proyecto y un responsable por objetivo. La guía de [cursos de gestión de proyectos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) complementa esta parte.
+- **¿Cómo sabremos si avanza?** Una revisión mensual de treinta minutos. Para el tablero, empieza por los [cursos de Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud).
+
+### Ejemplo ficticio
+
+Natalia, regente recién nombrada en una droguería de Pereira, recibe el servicio con tres renuncias en seis meses. Sus tres datos: rotación, vencidos de alto costo y quejas por espera. No cambia todo. Escoge la rotación, conversa veinte minutos con cada persona y descubre que los turnos se publican con dos días de anticipación. Pasa a publicarlos con quince. En su plan anota cómo medirá el resultado a los tres meses.
+
+## Cómo conducir un cambio sin perder al equipo
+
+No hay una receta única. Una revisión de 38 estudios en salud encontró 12 metodologías de gestión del cambio; las más usadas fueron las de Kotter y Lewin, casi siempre como guía general y no paso a paso [9]. Lo práctico:
+
+- Explica por qué antes de explicar qué.
+- Pide que quien hace la tarea ayude a diseñar la nueva versión.
+- Prueba en un turno o una sede y corrige.
+- Repite el mensaje en persona y déjalo escrito.
+
+## ¿Qué curso elegir según tu cargo?
+
+- **Químico farmacéutico que asume una dirección técnica:** Gestión del talento humano, y luego Liderazgo y Trabajo en Equipo.
+- **Regente a cargo de una droguería:** Comunicación Asertiva y Técnicas de reclutamiento.
+- **Jefe de calidad:** Gestión del cambio organizacional.
+- **Quien aspira a su primera jefatura:** Inteligencia Emocional y Planeación estratégica.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Edutin Academy; confirma el precio y el certificado en la plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Dónde estudiar gestión del talento humano gratis?
 
-En Edutin Academy, el curso Gestión del talento humano se toma sin costo y el certificado es de pago. Está en español.
+En Edutin, en español y con certificado opcional de pago. Propone cuatro semanas a una o dos horas por semana.
 
-### ¿Qué curso sirve para un nuevo jefe en el sector salud?
+### ¿El «Diplomado en Gestión del Talento Humano» de Edutin es un título?
 
-Una combinación de un curso de gestión, como Gestión del talento humano o Planeación estratégica, y uno de habilidades, como Liderazgo y Trabajo en Equipo de Edvanta.
+No. Es el nombre del certificado. Acredita que estudiaste, no te da una profesión ni un posgrado.
 
-### ¿Hay cursos gratis de planeación estratégica?
+### ¿Qué curso le sirve a un jefe nuevo en salud?
 
-Sí. En Edutin Academy, Planeación estratégica I y II se toman sin costo, con certificado de pago.
-
-### ¿Qué es la gestión del cambio organizacional?
-
-Es el conjunto de prácticas para implementar cambios en una organización con menos resistencia y mejores resultados: explicar, involucrar, probar, comunicar y medir.
+Uno de gestión y uno de habilidades, en ese orden si tu problema es contratar u organizar, y al revés si tu problema es una relación difícil con el equipo.
 
 ### ¿Los cursos de liderazgo de Edvanta tienen certificado?
 
-Sí. La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+Sí, incluido en el curso pago. La primera unidad se estudia gratis para que decidas.
+
+### ¿Qué es la gestión del cambio organizacional?
+
+Es preparar a las personas para trabajar de otra manera: explicar el motivo, incluirlas en el diseño, probar en pequeño y medir si el cambio se sostuvo.
+
+## Siguiente paso
+
+Antes del viernes, conversa quince minutos con dos personas de tu equipo y pregúntales qué quitarían de su jornada si pudieran. Lo que se repita es tu primer proyecto. Escoge el curso que te ayude con eso.
+
+## Referencias
+
+1. Kingsley-Smith H, Farrier CE, Foran D, Kotze K, Mahtani K, Short S, et al. Leadership development programmes in healthcare research: a systematic review, meta-analysis and meta-aggregation. BMJ Lead. 2024;8(4):283-292. doi: [10.1136/leader-2024-000976](https://doi.org/10.1136/leader-2024-000976). PMID: [38991736](https://pubmed.ncbi.nlm.nih.gov/38991736/).
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 3100 de 2019, por la cual se definen los procedimientos y condiciones de inscripción de los prestadores de servicios de salud y de habilitación de los servicios de salud [Internet]. Diario Oficial 51.149; 26 nov 2019 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_3100_2019.htm)
+3. Colombia. Presidencia de la República. Decreto 1072 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Trabajo [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1072_2015.htm)
+4. Di Muzio M, Dionisi S, Di Simone E, Cianfrocca C, Di Muzio F, Fabbian F, et al. Can nurses' shift work jeopardize the patient safety? A systematic review. Eur Rev Med Pharmacol Sci. 2019;23(10):4507-4519. doi: [10.26355/eurrev_201905_17963](https://doi.org/10.26355/eurrev_201905_17963). PMID: [31173328](https://pubmed.ncbi.nlm.nih.gov/31173328/).
+5. Dee J, Dhuhaibawi N, Hayden JC. A systematic review and pooled prevalence of burnout in pharmacists. Int J Clin Pharm. 2023;45(5):1027-1036. doi: [10.1007/s11096-022-01520-6](https://doi.org/10.1007/s11096-022-01520-6). PMID: [36446993](https://pubmed.ncbi.nlm.nih.gov/36446993/).
+6. Li LZ, Yang P, Singer SJ, Pfeffer J, Mathur MB, Shanafelt T. Nurse Burnout and Patient Safety, Satisfaction, and Quality of Care: A Systematic Review and Meta-Analysis. JAMA Netw Open. 2024;7(11):e2443059. doi: [10.1001/jamanetworkopen.2024.43059](https://doi.org/10.1001/jamanetworkopen.2024.43059). PMID: [39499515](https://pubmed.ncbi.nlm.nih.gov/39499515/).
+7. Cho Y, Jeong SH, Kim HS, Kim YM. \[Effects of Leadership Styles of Nursing Managers on Turnover Intention of Hospital Nurses: A Systematic Review and Meta-Analysis\]. J Korean Acad Nurs. 2022;52(5):479-498. doi: [10.4040/jkan.22039](https://doi.org/10.4040/jkan.22039). PMID: [36373465](https://pubmed.ncbi.nlm.nih.gov/36373465/).
+8. LaPlante RD, Ponte PR, Magny-Normilus C. Essential elements and outcomes of psychological safety in the healthcare practice setting: A systematic review. Appl Nurs Res. 2025;83:151946. doi: [10.1016/j.apnr.2025.151946](https://doi.org/10.1016/j.apnr.2025.151946). PMID: [40473348](https://pubmed.ncbi.nlm.nih.gov/40473348/).
+9. Harrison R, Fischer S, Walpola RL, Chauhan A, Babalola T, Mears S, et al. Where Do Models for Change Management, Improvement and Implementation Meet? A Systematic Review of the Applications of Change Management Models in Healthcare. J Healthc Leadersh. 2021;13:85-108. doi: [10.2147/JHL.S289176](https://doi.org/10.2147/JHL.S289176). PMID: [33737854](https://pubmed.ncbi.nlm.nih.gov/33737854/).

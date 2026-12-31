@@ -1,15 +1,15 @@
 ---
 title: "Estrategias farmacéuticas para mejorar el control de la hipertensión arterial"
 meta_title: "Intervención farmacéutica en hipertensión arterial: guía práctica"
-meta_description: "Descubre las estrategias farmacéuticas más efectivas para mejorar el control de la hipertensión arterial: monitorización, adherencia y educación al paciente."
+meta_description: "Estrategias farmacéuticas para controlar la hipertensión: programa de seguimiento, telemonitoreo, tableta única, indicadores y mensajes al médico."
 slug: "/articulos/estrategias-farmaceuticas-hipertension-arterial"
 canonical: "https://edvanta.co/articulos/estrategias-farmaceuticas-hipertension-arterial"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-08-05"
-date_modified: "2026-10-28"
-reading_time: "11 minutos"
+date_modified: "2026-12-31"
+reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico midiendo la presión arterial y revisando medicación antihipertensiva"
 og_title: "Estrategias farmacéuticas en hipertensión arterial"
@@ -19,145 +19,210 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Estrategias farmacéuticas en hipertensión arterial
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 5 de agosto de 2026  
-**Última actualización:** 5 de agosto de 2026  
-**Tiempo de lectura:** 11 minutos
-
-![Farmacéutico midiendo la presión arterial y revisando medicación antihipertensiva](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Estrategias farmacéuticas para mejorar el control de la hipertensión arterial
 
-La hipertensión arterial (HTA) es el principal factor de riesgo modificable para enfermedad cardiovascular y la primera causa de muerte prevenible a nivel mundial. A pesar de la disponibilidad de tratamientos efectivos, menos del 50% de los pacientes hipertensos logran un control adecuado de su presión arterial. El farmacéutico clínico puede marcar una diferencia significativa en estos resultados.
+Las estrategias que más bajan la presión no dependen solo del fármaco. Funcionan mejor un programa dirigido por el farmacéutico, la medición en casa con respuesta rápida, las combinaciones en una sola tableta y un seguimiento con fechas. Esta guía muestra cómo montarlas y medirlas en una droguería, una IPS o un consultorio de farmacia clínica.
 
-**Cómo se relaciona:** este artículo se centra en estrategias de seguimiento y adherencia. Para el proceso de intervención y ajuste, consulta [Hipertensión: intervención farmacéutica paso a paso](/articulos/hipertension-arterial-intervencion-farmaceutica).
+El proceso clínico con un paciente (cifras, metas, técnica de medición, elección de fármacos) está en [intervención farmacéutica en hipertensión](/articulos/hipertension-arterial-intervencion-farmaceutica). Aquí nos ocupamos del programa.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Elegir estrategias por el tamaño de su efecto, no por costumbre.
+- Diseñar un circuito de seguimiento con responsables y fechas.
+- Escribir una recomendación al médico que se pueda responder en un minuto.
+- Medir el programa con pocos indicadores bien definidos.
 
-1. [Magnitud del problema](#magnitud-del-problema)
-2. [Rol del farmacéutico en HTA](#rol-del-farmacéutico-en-hta)
-3. [Monitorización y metas](#monitorización-y-metas-terapéuticas)
-4. [Farmacoterapia antihipertensiva](#farmacoterapia-antihipertensiva)
-5. [Adherencia y educación](#adherencia-y-educación-al-paciente)
-6. [Detección de PRM](#detección-de-problemas-farmacoterapéuticos)
-7. [Caso clínico](#ejemplo-clínico-aplicado)
-8. [Formación recomendada](#formación-especializada)
+> **En resumen**
+>
+> - En el mundo, solo el 23 % de los adultos con hipertensión la tiene controlada [1].
+> - Las intervenciones dirigidas por farmacéuticos bajaron la sistólica 7,3 mm Hg en promedio, más que las dirigidas por médicos o enfermería [2].
+> - El efecto se pierde si el acompañamiento termina: a los 54 meses ya no había diferencia clara [3].
+> - En Colombia el farmacéutico propone y el médico decide: el dispensador no puede cambiar principio activo ni dosis [4].
 
-## Magnitud del problema
+## ¿Por qué hay tanta hipertensión sin controlar?
 
-Según la Organización Mundial de la Salud, aproximadamente 1280 millones de adultos en el mundo padecen hipertensión. Se estima que el 46% de los hipertensos desconocen su condición, y solo el 21% tiene la presión arterial controlada. Las consecuencias incluyen infarto de miocardio, accidente cerebrovascular, insuficiencia renal y muerte prematura.
+La OMS calcula 1.400 millones de adultos de 30 a 79 años con hipertensión en 2024. El 44 % no lo sabe y solo 320 millones la tienen controlada [1]. En Colombia, entre las personas con diagnóstico reportado (6.703.467 casos en 2025), el indicador nacional de control fue de 64,9 % [5]. No son cifras comparables: la OMS cuenta también a quienes no saben que son hipertensos.
 
-Las barreras para el control incluyen:
+Hay tres huecos distintos, y cada uno pide una estrategia diferente:
 
-- Baja adherencia al tratamiento (30-50% de abandono al año).
-- Inercia terapéutica por parte del prescriptor.
-- Falta de monitorización regular.
-- Efectos adversos no manejados adecuadamente.
-- Acceso limitado a servicios de salud.
+1. **No se sabe.** Falta medir. Aquí ayudan el tamizaje y la remisión.
+2. **Se sabe, pero no se toma el tratamiento.** Faltan acceso, sencillez y acuerdo con el paciente.
+3. **Se toma, pero nadie ajusta.** Es la inercia terapéutica: la cifra sigue alta y el esquema no cambia. En un servicio ambulatorio de Etiopía ocurrió en el 72 % de los pacientes sin control [6]. En una cohorte de Malasia con diabetes e hipertensión fue el 38,6 % [7].
 
-## Rol del farmacéutico en HTA
+Un programa que solo «educa» atiende un hueco de tres.
 
-El farmacéutico clínico puede intervenir en múltiples niveles:
+## ¿Qué estrategias tienen mejor respaldo?
 
-1. **Detección y cribado:** medición de presión arterial, identificación de pacientes en riesgo.
-2. **Revisión de la farmacoterapia:** evaluar indicación, efectividad, seguridad y adherencia de cada antihipertensivo.
-3. **Educación al paciente:** explicar la enfermedad, la importancia del tratamiento continuo, metas de presión arterial y medidas no farmacológicas.
-4. **Monitorización:** seguimiento de cifras de presión arterial, efectos adversos y parámetros de laboratorio.
-5. **Coordinación con el médico:** proponer ajustes de dosis, cambios de fármaco o adición de nuevos agentes según guías clínicas.
+**Tabla 1.** Estrategias y resultados en estudios comparativos
 
-Estudios han demostrado que la intervención farmacéutica en HTA reduce la presión arterial sistólica en 7-10 mmHg en promedio, un impacto comparable al de añadir un nuevo fármaco antihipertensivo.
+| Estrategia | Qué se encontró | Qué tener en cuenta |
+|---|---|---|
+| Intervención dirigida por farmacéutico | Sistólica −7,3 mm Hg y diastólica −3,9 mm Hg en un metaanálisis de 100 artículos [2] | Los programas incluidos son muy distintos entre sí |
+| Telemonitoreo en casa con manejo por farmacéutico | Sistólica 10,7 mm Hg menor que la atención usual a los 6 meses y 6,6 a los 18 [3] | A los 54 meses la diferencia fue de 2,5 y no significativa |
+| Farmacéutico que formula por convenio, en barberías de Estados Unidos | 63,6 % llegó a menos de 130/80 mm Hg frente a 11,7 % del control [8] | La norma colombiana no deja que el dispensador cambie la prescripción [4] |
+| Telefarmacia en enfermedades crónicas | Podría bajar la sistólica 6,8 mm Hg y mejorar la adherencia [9] | Certeza baja y seguimientos cortos |
+| Combinación en una sola tableta | Mejor adherencia en 18 de 23 estudios y sistólica 4 mm Hg menor a las 12 semanas [10] | Requiere que el médico la formule y que esté disponible |
 
-## Monitorización y metas terapéuticas
+La lectura práctica es sencilla. El resultado depende de que alguien mire la cifra y haga algo con ella pronto. Medir sin responder no baja la presión.
 
-Las guías internacionales (ACC/AHA, ESC/ESH) establecen metas diferenciadas:
+## ¿Cómo se organiza un programa de seguimiento?
 
-| Población | Meta de PA (mmHg) | Guía |
-|-----------|-------------------|------|
-| Adultos general | < 130/80 | ACC/AHA 2017 |
-| Adultos > 65 años | < 140/90 (130/80 si tolera) | ACC/AHA 2017 |
-| Diabetes | < 130/80 | ADA 2023 |
-| ERC | < 130/80 | KDIGO 2021 |
+La ruta HEARTS 2.0, pensada para la atención primaria de las Américas, sirve de esqueleto. Propone intensificar cada dos semanas hasta llegar a la meta. Después pide control cada tres meses si el riesgo es alto y cada seis si es bajo [11].
 
-El farmacéutico debe educar al paciente sobre la técnica correcta de medición de la presión arterial, incluyendo:
+**Tabla 2.** Circuito sugerido. Elaboración de Edvanta; ajústelo a su institución
 
-- Reposo de 5 minutos antes de la medición.
-- Espalda apoyada, pies en el suelo, brazo a la altura del corazón.
-- Vejiga vacía, sin haber fumado o consumido cafeína en los 30 minutos previos.
-- Dos mediciones separadas por 1-2 minutos, promediando los valores.
+| Momento | Qué hace la farmacia | Qué queda escrito |
+|---|---|---|
+| Ingreso | Confirma diagnóstico, meta fijada por el médico, medicamentos y tensiómetro | Ficha del paciente y consentimiento de datos |
+| Semana 1 | Llama: ¿reclamó, empezó, le cayó mal algo? | Barrera principal, en una frase |
+| Semanas 2 a 4 | Revisa el registro de casa, la adherencia y las interacciones | Promedio, no cifras sueltas |
+| Cifra sobre la meta | Envía propuesta al médico el mismo día | Mensaje y respuesta |
+| Meta alcanzada | Programa el siguiente control antes de despedirse | Fecha concreta |
+| Dos ausencias | Busca al paciente | Motivo de abandono |
 
-## Farmacoterapia antihipertensiva
+### ¿Quién puede hacer cada cosa en Colombia?
 
-### Clases principales
+La atención farmacéutica es la asistencia del químico farmacéutico en el seguimiento del tratamiento [4]. Una droguería puede ofrecerla si la dirige un químico farmacéutico; el tecnólogo en regencia de farmacia puede apoyarla [12]. El dispensador no puede cambiar principio activo, concentración, dosis ni frecuencia, ni recomendar medicamentos al usuario [4].
 
-1. **IECA (inhibidores de la enzima convertidora de angiotensina):** enalapril, lisinopril, ramipril. Primera línea en la mayoría de guías. Monitorizar potasio y creatinina. Efecto adverso característico: tos seca.
+Por eso los estudios en que el farmacéutico ajusta la dosis no se copian tal cual. Lo que sí se puede copiar es la velocidad del contacto con quien formula.
 
-2. **ARA-II (antagonistas de receptores de angiotensina II):** losartán, valsartán, candesartán. Alternativa cuando hay intolerancia a IECA por tos. Perfil similar de eficacia y seguridad.
+## ¿Cómo lograr que la medición en casa sirva?
 
-3. **Calcioantagonistas (BCC):** amlodipino, nifedipino. Efectivos en todas las poblaciones. Efecto adverso: edema maleolar.
+Un cuaderno lleno que nadie revisa no es una estrategia. Acuerde cuatro cosas desde el principio:
 
-4. **Diuréticos tiazídicos:** hidroclorotiazida, clortalidona, indapamida. Monitorizar sodio, potasio, ácido úrico y función renal.
+- **Aparato.** De brazo, validado y con brazalete del tamaño correcto.
+- **Cuándo.** Días y horas fijos, antes del control.
+- **Quién lo ve.** Nombre de la persona que recibe los datos y en cuánto tiempo responde.
+- **Qué dispara una llamada.** Un umbral escrito, definido con el médico.
 
-5. **Betabloqueantes:** atenolol, bisoprolol, carvedilol. Indicados especialmente en cardiopatía isquémica e insuficiencia cardíaca.
+La técnica paso a paso está en la [guía de intervención en hipertensión](/articulos/hipertension-arterial-intervencion-farmaceutica).
 
-### Estrategia de tratamiento
+## ¿Cómo mejorar la adherencia sin regañar?
 
-Las guías actuales recomiendan iniciar con combinaciones a dosis fijas en pacientes con PA > 140/90 mmHg, preferiblemente IECA/ARA-II + BCC o IECA/ARA-II + tiazida. Esto mejora la adherencia y logra un control más rápido.
+Primero averigüe cuál es la barrera. La respuesta cambia según lo que encuentre.
 
-## Adherencia y educación al paciente
+**Tabla 3.** De la barrera a la acción
 
-La falta de adherencia es la principal causa de HTA no controlada. El farmacéutico debe:
+| Lo que dice el paciente | Barrera probable | Acción posible |
+|---|---|---|
+| «Si no me duele nada, no la tomo» | Creencia | Mostrar sus propias cifras de casa |
+| «Los fines de semana se me pasa» | Rutina | Ligar la toma a un hábito diario y usar alarma |
+| «Me hincha los pies» | Efecto adverso | Informar al médico; no pedirle que aguante |
+| «No me la entregaron» | Acceso | Gestionar el pendiente y registrar la fecha |
+| «Son muchas pastillas» | Complejidad | Proponer combinación en una sola tableta |
 
-- **Identificar barreras:** olvidos, creencias erróneas, efectos adversos, costo, complejidad del régimen.
-- **Simplificar el tratamiento:** preferir combinaciones a dosis fijas, una sola toma diaria.
-- **Educación personalizada:** explicar que la HTA es silenciosa pero peligrosa, que el tratamiento es crónico y que los efectos adversos pueden manejarse.
-- **Seguimiento proactivo:** llamadas, mensajes o consultas programadas para reforzar la adherencia.
-- **Involucrar a la familia:** especialmente en adultos mayores.
+Las intervenciones con mejor evidencia y las escalas para medir están en [adherencia terapéutica](/articulos/adherencia-terapeutica-intervenciones-efectivas).
 
-## Detección de problemas farmacoterapéuticos
+## ¿Qué revisar en los medicamentos antes de pedir un cambio?
 
-El farmacéutico debe revisar sistemáticamente:
+Antes de proponer otro fármaco, descarte esto:
 
-- **Duplicidades:** IECA + ARA-II (contraindicado por aumento de riesgo renal).
-- **Interacciones:** AINEs que reducen el efecto antihipertensivo y aumentan el riesgo renal.
-- **Contraindicaciones:** IECA/ARA-II en embarazo, betabloqueantes no selectivos en asma.
-- **Efectos adversos no reconocidos:** tos por IECA atribuida a otras causas, edema por BCC mal manejado.
-- **Dosis inadecuadas:** dosis subterapéuticas por inercia o dosis excesivas en ancianos.
+- **Antiinflamatorios.** Combinados con un diurético y un IECA o ARA-II se asocian con más lesión renal aguda [13]. Pregunte también por los que compra sin fórmula.
+- **IECA y ARA-II juntos.** Avise al médico el mismo día.
+- **Embarazo o deseo de embarazo** con un IECA o un ARA-II: requiere contacto inmediato con el médico. Vea [medicamentos en embarazo y lactancia](/articulos/farmacos-embarazo-lactancia-seguridad).
+- **Función renal y potasio** sin control reciente en quien usa estos medicamentos.
 
-## Ejemplo clínico aplicado
+## ¿Cómo escribir al médico para que responda?
 
-**Caso:** Paciente masculino de 58 años con HTA diagnosticada hace 5 años. Tratamiento actual: losartán 50 mg/día. PA en consulta: 152/94 mmHg. Refiere que "a veces se le olvida" tomar el medicamento los fines de semana.
+Un mensaje útil cabe en una pantalla y termina en pregunta:
 
-**Intervención farmacéutica:**
+> «Paciente J. R., 58 años. Meta fijada por usted: menos de 130/80. Promedio de casa, siete días: 148/92. Toma el losartán todos los días desde hace un mes. Dejó el ibuprofeno. Potasio y creatinina normales el 3 de marzo. ¿Prefiere aumentar la dosis o asociar otro antihipertensivo en la misma tableta? Quedo pendiente hoy».
 
-1. Se verifica la técnica de medición de PA y se confirma HTA no controlada.
-2. Se explora la adherencia: el paciente cree que "si no se siente mal, no necesita la pastilla".
-3. Se detecta consumo frecuente de ibuprofeno para dolores articulares.
-4. Se revisa función renal y potasio: dentro de rangos normales.
+Incluye cinco datos: meta, promedio, adherencia comprobada, interferencias descartadas y laboratorio. Sin ellos, el médico tiene que volver a empezar.
 
-**Plan de cuidado:**
+## ¿Cómo saber si el programa funciona?
 
-- Educación sobre la naturaleza asintomática de la HTA y el daño silencioso.
-- Cambio de ibuprofeno a paracetamol para el dolor articular.
-- Propuesta al médico de intensificar tratamiento a losartán 100 mg/día o añadir amlodipino 5 mg.
-- Acuerdo de automonitoreo de PA dos veces por semana con registro escrito.
-- Consulta de seguimiento en 4 semanas.
+**Tabla 4.** Indicadores mínimos. Propuesta de Edvanta
 
-## Formación especializada
+| Indicador | Cómo se calcula | Para qué sirve |
+|---|---|---|
+| Control | Pacientes en meta ÷ pacientes inscritos | Resultado principal |
+| Tiempo de respuesta | Días entre la cifra alta y la decisión médica | Mide la inercia |
+| Permanencia | Activos a 6 meses ÷ inscritos | Detecta abandono |
+| Aceptación | Propuestas aceptadas ÷ enviadas | Calidad de la comunicación |
 
-El manejo farmacéutico de la HTA requiere conocimientos actualizados y habilidades clínicas específicas. Si deseas profundizar en este campo, te recomendamos:
+Cuente a todos los inscritos, también a los que se fueron. Si solo se cuenta a quienes siguen, el control parece mejor de lo que es. Y no cierre el programa al llegar a la meta: el ensayo con telemonitoreo mostró que la ventaja se diluye cuando termina el apoyo [3].
 
-**[Atención Farmacéutica en Hipertensión Arterial](https://go.hotmart.com/C107041198W?dp=1)** — Un programa especializado que aborda la intervención farmacéutica en HTA desde la monitorización hasta la optimización del tratamiento, con casos prácticos y herramientas aplicables en tu práctica diaria.
+## Caso docente: del recordatorio al circuito
 
----
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
+
+**Situación.** Un hombre de 58 años toma losartán. Trae 152/94 mm Hg. Dice: «los fines de semana se me olvida» y «si no me siento mal, no la necesito». Compra ibuprofeno para la rodilla.
+
+**Paso 1. Separar los huecos.** Hay adherencia parcial y una interferencia. Todavía no se sabe si el esquema falla.
+
+**Paso 2. Actuar sobre lo que toca a la farmacia.** Se liga la toma al café de la mañana. Se le explica por qué debe hablar con su médico sobre el ibuprofeno. Se pacta medir en casa durante siete días.
+
+**Paso 3. Llamar en la fecha acordada.** Tomó todas las dosis. El promedio es 146/90 mm Hg.
+
+**Paso 4. Escribir al médico ese día** con los cinco datos. Ahora sí es una pregunta sobre el esquema.
+
+**Qué enseña el caso.** Si el informe se hubiera enviado el primer día, el médico habría intensificado un tratamiento que el paciente no estaba tomando.
+
+## ¿Cuándo consultar con el médico?
+
+- **Urgencias, de inmediato:** presión muy alta con dolor en el pecho, falta de aire, debilidad de un lado del cuerpo, dificultad para hablar, confusión o pérdida de visión.
+- **El mismo día:** desmayo, mareo intenso al ponerse de pie, hinchazón de labios o lengua, o embarazo en una persona que toma IECA o ARA-II.
+- **Cita pronta:** promedio sobre la meta en dos controles seguidos.
+
+## Preguntas frecuentes
+
+### ¿Cuánto baja la presión con un programa dirigido por farmacéuticos?
+
+En promedio, 7,3 mm Hg de sistólica y 3,9 de diastólica frente a la atención usual [2]. Es un promedio de muchos programas. El suyo puede dar más o menos.
+
+### ¿Cada cuánto se debe hacer seguimiento?
+
+HEARTS 2.0 propone ajustes cada dos semanas hasta llegar a la meta, y luego cada tres o seis meses según el riesgo [11]. El médico tratante define el plan de cada paciente.
+
+### ¿Sirve hacer el seguimiento por teléfono o WhatsApp?
+
+Puede servir. La revisión Cochrane de 2026 encontró que la telefarmacia podría reducir la presión, con certeza baja [9]. Pida autorización para usar los datos y no envíe historias clínicas por canales abiertos.
+
+### ¿El farmacéutico puede cambiar el antihipertensivo?
+
+No en Colombia. Puede detectar, documentar, educar y proponer. El cambio lo ordena el médico [4].
+
+### ¿Qué curso o capacitación ayuda a montar este servicio?
+
+El [curso de farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) de Edvanta trabaja selección de fármacos y casos. Si necesita la base completa, siga con el [curso de farmacología cardiovascular](/curso-de-farmacologia-cardiovascular). Ambas capacitaciones están pensadas para químicos farmacéuticos y también le sirven al regente de farmacia que apoya el seguimiento.
+
+## Lista de verificación para empezar
+
+- [ ] Hay un responsable con nombre y horas asignadas.
+- [ ] Hay un canal acordado con los médicos y un tiempo de respuesta.
+- [ ] Cada paciente tiene meta escrita por su médico.
+- [ ] Se revisa la adherencia antes de hablar del esquema.
+- [ ] Hay umbrales de remisión visibles.
+- [ ] Los indicadores incluyen a quienes abandonaron.
+
+## Límites de esta guía
+
+Casi todos los ensayos se hicieron fuera de Colombia y en sistemas donde el farmacéutico tiene otras atribuciones. Las tablas 2 y 4 son propuestas de trabajo, no normas. La meta de presión la define el médico según edad, riesgo y tolerancia.
+
+## Para seguir aprendiendo
+
+- [Intervención farmacéutica en hipertensión arterial](/articulos/hipertension-arterial-intervencion-farmaceutica)
+- [Adherencia terapéutica: intervenciones efectivas](/articulos/adherencia-terapeutica-intervenciones-efectivas)
+- [Insuficiencia renal y ajuste de fármacos](/articulos/insuficiencia-renal-ajuste-farmacos)
+- [Entrevista farmacéutica: claves de comunicación clínica](/articulos/entrevista-farmaceutica-claves-comunicacion-clinica)
+
+## Aviso médico
+
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un antihipertensivo a partir de esta lectura.
 
 ## Referencias
 
-1. Whelton PK, Carey RM, Aronow WS, Casey DE Jr, Collins KJ, Dennison Himmelfarb C, et al. 2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Hypertension. 2018;71(6):e13-e115. doi: [10.1161/HYP.0000000000000065](https://doi.org/10.1161/HYP.0000000000000065). PMID: [29133356](https://pubmed.ncbi.nlm.nih.gov/29133356/).
-2. Williams B, Mancia G, Spiering W, Agabiti Rosei E, Azizi M, Burnier M, et al. 2018 ESC/ESH Guidelines for the management of arterial hypertension. Eur Heart J. 2018;39(33):3021-3104. doi: [10.1093/eurheartj/ehy339](https://doi.org/10.1093/eurheartj/ehy339). PMID: [30165516](https://pubmed.ncbi.nlm.nih.gov/30165516/).
-3. Santschi V, Chiolero A, Burnand B, Colosimo AL, Paradis G. Impact of pharmacist care in the management of cardiovascular disease risk factors: a systematic review and meta-analysis of randomized trials. Arch Intern Med. 2011;171(16):1441-53. doi: [10.1001/archinternmed.2011.399](https://doi.org/10.1001/archinternmed.2011.399). PMID: [21911628](https://pubmed.ncbi.nlm.nih.gov/21911628/).
-4. World Health Organization. Guideline for the pharmacological treatment of hypertension in adults. Geneva: WHO; 2021.
+1. Organización Mundial de la Salud. Hipertensión [Internet]. Ginebra: OMS; 25 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/hypertension)
+2. Mills KT, O'Connell SS, Pan M, Obst KM, He H, He J. Role of Health Care Professionals in the Success of Blood Pressure Control Interventions in Patients With Hypertension: A Meta-Analysis. Circ Cardiovasc Qual Outcomes. 2024;17(8):e010396. doi: [10.1161/CIRCOUTCOMES.123.010396](https://doi.org/10.1161/CIRCOUTCOMES.123.010396). PMID: [39027934](https://pubmed.ncbi.nlm.nih.gov/39027934/).
+3. Margolis KL, Asche SE, Dehmer SP, Bergdall AR, Green BB, Sperl-Hillen JM, et al. Long-term Outcomes of the Effects of Home Blood Pressure Telemonitoring and Pharmacist Management on Blood Pressure Among Adults With Uncontrolled Hypertension: Follow-up of a Cluster Randomized Clinical Trial. JAMA Netw Open. 2018;1(5):e181617. doi: [10.1001/jamanetworkopen.2018.1617](https://doi.org/10.1001/jamanetworkopen.2018.1617). PMID: [30646139](https://pubmed.ncbi.nlm.nih.gov/30646139/).
+4. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+5. Cuenta de Alto Costo. Día mundial de la hipertensión 2026 [Internet]. Bogotá: CAC; 17 may 2026 [citado 31 dic 2026]. Disponible en: [cuentadealtocosto.org](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-hipertension-2026/)
+6. Niriayo YL, Girmay S, Tesfay N, Gidey K, Asgedom SW. Therapeutic inertia and contributing factors among ambulatory patients with hypertension. BMC Cardiovasc Disord. 2024;24(1):523. doi: [10.1186/s12872-024-04109-1](https://doi.org/10.1186/s12872-024-04109-1). PMID: [39333861](https://pubmed.ncbi.nlm.nih.gov/39333861/).
+7. Wan KS, Moy FM, Mohd Yusoff MF, Mustapha F, Ismail M, Mat Rifin H, et al. Treatment intensification and therapeutic inertia of antihypertensive therapy among patients with type 2 diabetes and hypertension with uncontrolled blood pressure. Sci Rep. 2024;14(1):12625. doi: [10.1038/s41598-024-63617-4](https://doi.org/10.1038/s41598-024-63617-4). PMID: [38824234](https://pubmed.ncbi.nlm.nih.gov/38824234/).
+8. Victor RG, Lynch K, Li N, Blyler C, Muhammad E, Handler J, et al. A Cluster-Randomized Trial of Blood-Pressure Reduction in Black Barbershops. N Engl J Med. 2018;378(14):1291-1301. doi: [10.1056/NEJMoa1717250](https://doi.org/10.1056/NEJMoa1717250). PMID: [29527973](https://pubmed.ncbi.nlm.nih.gov/29527973/).
+9. Sugita H, Sato MT, Yamaji N, Maeda M, Ichimura T, Sunaga T, et al. Clinical effectiveness of telepharmacy services in patients with non-communicable diseases in ambulatory care settings. Cochrane Database Syst Rev. 2026;6(6):CD015136. doi: [10.1002/14651858.CD015136.pub2](https://doi.org/10.1002/14651858.CD015136.pub2). PMID: [42283624](https://pubmed.ncbi.nlm.nih.gov/42283624/).
+10. Parati G, Kjeldsen S, Coca A, Cushman WC, Wang J. Adherence to Single-Pill Versus Free-Equivalent Combination Therapy in Hypertension: A Systematic Review and Meta-Analysis. Hypertension. 2021;77(2):692-705. doi: [10.1161/HYPERTENSIONAHA.120.15781](https://doi.org/10.1161/HYPERTENSIONAHA.120.15781). PMID: [33390044](https://pubmed.ncbi.nlm.nih.gov/33390044/).
+11. DiPette DJ, Battle SJ, Rosende A, Brettler J, Jaffe MG, Whelton PK, et al. 2025 AHA/ACC blood pressure guideline and HEARTS 2.0: implications for the future evolution of integrated cardiovascular-kidney-metabolic care in the Americas. Rev Panam Salud Publica. 2026;50:e85. doi: [10.26633/RPSP.2026.85](https://doi.org/10.26633/RPSP.2026.85). PMID: [42756877](https://pubmed.ncbi.nlm.nih.gov/42756877/).
+12. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)
+13. Calvo DM, Saiz LC, Leache L, Celaya MC, Gutiérrez-Valencia M. Acute kidney injury and morbi-mortality associated with "triple whammy" combination: Systematic review and meta-analysis. Br J Clin Pharmacol. 2025;91(11):3031-3041. doi: [10.1002/bcp.70263](https://doi.org/10.1002/bcp.70263). PMID: [40876867](https://pubmed.ncbi.nlm.nih.gov/40876867/).

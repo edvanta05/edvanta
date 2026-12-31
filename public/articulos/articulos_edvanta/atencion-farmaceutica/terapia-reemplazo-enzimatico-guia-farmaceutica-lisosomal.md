@@ -1,15 +1,15 @@
 ---
 title: "Terapia de reemplazo enzimático: guía farmacéutica para enfermedades lisosomales"
 meta_title: "Terapia de reemplazo enzimático: guía farmacéutica completa"
-meta_description: "Guía farmacéutica sobre terapia de reemplazo enzimático en enfermedades de depósito lisosomal: indicaciones, monitorización, adherencia y seguimiento."
+meta_description: "Terapia de reemplazo enzimático en Gaucher, Fabry, Pompe y mucopolisacaridosis: dosis de ficha, preparación, reacciones de infusión y seguimiento."
 slug: "/articulos/terapia-reemplazo-enzimatico-guia-farmaceutica-lisosomal"
 canonical: "https://edvanta.co/articulos/terapia-reemplazo-enzimatico-guia-farmaceutica-lisosomal"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-08-05"
-date_modified: "2026-08-05"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "11 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico preparando terapia de reemplazo enzimático"
 og_title: "Terapia de reemplazo enzimático: guía farmacéutica"
@@ -19,206 +19,218 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Terapia de reemplazo enzimático
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 5 de agosto de 2026  
-**Última actualización:** 5 de agosto de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico preparando terapia de reemplazo enzimático](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Terapia de reemplazo enzimático: guía farmacéutica para enfermedades de depósito lisosomal
 
-Las enfermedades de depósito lisosomal (EDL) son un grupo de trastornos genéticos caracterizados por la deficiencia de enzimas lisosomales específicas, lo que conduce a la acumulación progresiva de sustratos no degradados en los lisosomas. La terapia de reemplazo enzimático (TRE) ha transformado el pronóstico de muchas de estas enfermedades, y el farmacéutico clínico desempeña un papel crucial en la optimización de estos tratamientos.
+La terapia de reemplazo enzimático (TRE) aporta por infusión la enzima que falta en algunas enfermedades de depósito lisosomal. El farmacéutico cuida cuatro puntos: dosis según el peso actual, preparación sin agitar, plan ante reacciones de infusión y seguimiento con indicadores propios de cada enfermedad.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Relacionar cada enfermedad con su enzima y su tratamiento.
+- Explicar por qué la TRE casi nunca trata los síntomas neurológicos.
+- Revisar una orden y una preparación con una lista corta.
+- Actuar por pasos ante una reacción durante la infusión.
+- Reconocer los errores de sustitución entre enzimas parecidas.
 
-1. [Qué son las EDL](#qué-son-las-enfermedades-de-depósito-lisosomal)
-2. [Fundamentos de la TRE](#fundamentos-de-la-terapia-de-reemplazo-enzimático)
-3. [TRE disponibles](#terapias-de-reemplazo-enzimático-disponibles)
-4. [Rol del farmacéutico](#rol-del-farmacéutico-en-la-tre)
-5. [Monitorización y seguimiento](#monitorización-y-seguimiento)
-6. [Manejo de reacciones adversas](#manejo-de-reacciones-adversas)
-7. [Adherencia y aspectos psicosociales](#adherencia-y-aspectos-psicosociales)
-8. [Caso clínico](#ejemplo-clínico-aplicado)
-9. [Formación recomendada](#formación-especializada)
+> **En resumen**
+>
+> - Las enfermedades lisosomales son raras una por una, pero juntas afectan a uno de cada 2.315 a 7.700 nacidos vivos [1].
+> - La TRE no sustituye al diagnóstico confirmado ni al médico experto: así lo piden las fichas técnicas.
+> - Las reacciones a la infusión son frecuentes. Con agalsidasa beta, el 67 % de los pacientes tuvo al menos una en los ensayos [2].
+> - Dos enzimas para la misma enfermedad no son intercambiables en dosis: en Fabry, una se usa a 1 mg/kg y otra a 0,2 mg/kg [2,3].
 
-## Qué son las enfermedades de depósito lisosomal
+## ¿Qué son las enfermedades de depósito lisosomal?
 
-Las EDL son un grupo de más de 50 trastornos metabólicos hereditarios causados por mutaciones en genes que codifican enzimas lisosomales, proteínas activadoras o transportadores. La deficiencia enzimática provoca la acumulación de macromoléculas no degradadas (glucoesfingolípidos, glucógeno, mucopolisacáridos, etc.) dentro de los lisosomas, lo que conduce a disfunción celular, daño tisular y fallo orgánico progresivo.
+Son trastornos hereditarios en los que una molécula sin degradar se acumula dentro de los lisosomas [1]. El daño depende de qué se acumula y dónde. Por eso una afecta sobre todo el bazo y los huesos, y otra el corazón o el músculo.
 
-### Principales EDL tratables con TRE
+En Colombia, una enfermedad huérfana es la crónicamente debilitante, grave, que amenaza la vida y tiene una prevalencia menor de 1 por cada 5.000 personas [4]. La misma ley prevé una red de centros de diagnóstico, centros de tratamiento y farmacias para el suministro y el seguimiento. Ahí hay un papel propio para el químico farmacéutico.
 
-| Enfermedad | Enzima deficiente | Sustrato acumulado |
-|------------|-------------------|-------------------|
-| Enfermedad de Gaucher tipo 1 | Glucocerebrosidasa | Glucosilceramida |
-| Enfermedad de Fabry | Alfa-galactosidasa A | Globotriaosilceramida (Gb3) |
-| Enfermedad de Pompe | Alfa-glucosidasa ácida | Glucógeno |
-| MPS I (Hurler/Scheie) | Alfa-L-iduronidasa | GAGs (dermatán, heparán sulfato) |
-| MPS II (Hunter) | Iduronato-2-sulfatasa | GAGs |
-| MPS IVA (Morquio A) | N-acetilgalactosamina-6-sulfatasa | GAGs |
-| MPS VI (Maroteaux-Lamy) | Arilsulfatasa B | GAGs |
+## ¿Cómo funciona la terapia de reemplazo enzimático?
 
-## Fundamentos de la terapia de reemplazo enzimático
+La enzima se da por vena, entra a la célula por receptores y llega al lisosoma, donde degrada lo acumulado. La idursulfasa, por ejemplo, usa receptores de manosa-6-fosfato [5].
 
-La TRE consiste en la administración intravenosa periódica de la enzima recombinante deficiente. La enzima es captada por las células a través de receptores de manosa-6-fosfato (u otros receptores específicos) y dirigida a los lisosomas, donde degrada el sustrato acumulado.
+Tres rasgos explican casi todo el manejo:
 
-### Características farmacocinéticas
+- **Dura poco en la sangre.** La semivida de la imiglucerasa es de 3,6 a 10,4 minutos [6]. La de la agalsidasa beta, de 80 a 120 minutos con la dosis habitual [2]. El efecto ocurre dentro de la célula, así que el intervalo es de semanas.
+- **Es una proteína extraña para algunos pacientes.** Puede generar anticuerpos y reacciones.
+- **No cruza bien la barrera hematoencefálica** [1]. La laronidasa se aprobó para las manifestaciones no neurológicas [7]. La excepción es la cerliponasa alfa, que se administra directo en los ventrículos cerebrales [8].
 
-- **Vida media corta:** la mayoría de las enzimas tienen vidas medias de 30 minutos a 2 horas.
-- **Distribución limitada:** no atraviesan la barrera hematoencefálica en cantidades significativas, por lo que no tratan las manifestaciones neurológicas.
-- **Administración IV:** generalmente en infusión de 1-4 horas, cada 1-2 semanas.
-- **Inmunogenicidad:** pueden generar anticuerpos que reducen la eficacia o causan reacciones.
+## ¿Qué enzima corresponde a cada enfermedad?
 
-## Terapias de reemplazo enzimático disponibles
+**Tabla 1.** Pautas de la ficha técnica europea. Sirven para detectar errores en una orden, no para formular
 
-| TRE (nombre comercial) | Enfermedad | Dosis habitual | Frecuencia |
-|------------------------|------------|----------------|------------|
-| Imiglucerasa | Gaucher tipo 1 | 15-60 U/kg | Cada 2 semanas |
-| Velaglucerasa alfa | Gaucher tipo 1 | 60 U/kg | Cada 2 semanas |
-| Taliglucerasa alfa | Gaucher tipo 1 | 60 U/kg | Cada 2 semanas |
-| Agalsidasa beta | Fabry | 1 mg/kg | Cada 2 semanas |
-| Agalsidasa alfa | Fabry | 0.2 mg/kg | Cada 2 semanas |
-| Alglucosidasa alfa | Pompe | 20 mg/kg | Cada 2 semanas |
-| Avalglucosidasa alfa | Pompe | 20 mg/kg | Cada 2 semanas |
-| Laronidasa | MPS I | 0.58 mg/kg | Semanal |
-| Idursulfasa | MPS II | 0.5 mg/kg | Semanal |
-| Elosulfasa alfa | MPS IVA | 2 mg/kg | Semanal |
-| Galsulfasa | MPS VI | 1 mg/kg | Semanal |
+| Enfermedad | Principio activo | Pauta de la ficha | Detalle que evita errores |
+|---|---|---|---|
+| Gaucher | Imiglucerasa | Individualizada; se han usado de 15 a 60 U/kg cada 2 semanas [6] | Se expresa en unidades, no en mg |
+| Gaucher tipo 1 | Velaglucerasa alfa | 60 U/kg cada 2 semanas, ajustable [9] | El cambio desde imiglucerasa conserva dosis y frecuencia |
+| Fabry | Agalsidasa beta | 1 mg/kg cada 2 semanas [2] | Cinco veces la dosis de la alfa |
+| Fabry | Agalsidasa alfa | 0,2 mg/kg cada 2 semanas, en 40 minutos [3] | No comparte pauta con la beta |
+| Fabry | Pegunigalsidasa alfa | 1 mg/kg cada 2 semanas; opción de 2 mg/kg cada 4 semanas en pacientes estables [10] | Verifique cuál de las dos pautas se ordenó |
+| Pompe | Alglucosidasa alfa | 20 mg/kg cada 2 semanas [11] | Velocidad progresiva desde 1 mg/kg/hora |
+| Pompe | Avalglucosidasa alfa | 20 mg/kg cada 2 semanas [12] | En la forma infantil con respuesta insuficiente se considera 40 mg/kg |
+| Pompe | Cipaglucosidasa alfa | 20 mg/kg cada 2 semanas, siempre con miglustat oral [13] | La infusión empieza 1 hora después del miglustat, y no más de 3 |
+| Mucopolisacaridosis I | Laronidasa | 100 U/kg cada semana [7] | También en unidades |
+| Mucopolisacaridosis II | Idursulfasa | 0,5 mg/kg cada semana [5] | De 3 horas a 1 hora si hay buena tolerancia |
+| Mucopolisacaridosis IVA | Elosulfasa alfa | 2 mg/kg cada semana [14] | Antihistamínico 30 a 60 minutos antes |
+| Mucopolisacaridosis VI | Galsulfasa | 1 mg/kg cada semana [15] | Infusión de 4 horas |
+| Mucopolisacaridosis VII | Vestronidasa alfa | 4 mg/kg cada 2 semanas [16] | Aplazar si hay fiebre o cuadro respiratorio agudo |
+| Déficit de esfingomielinasa ácida | Olipudasa alfa | Escalada obligatoria [17] | Una sobredosis en la escalada ha causado muertes |
+| Alfa-manosidosis | Velmanasa alfa | 1 mg/kg cada semana [18] | Suspender si no hay beneficio claro es una opción prevista |
 
-## Rol del farmacéutico en la TRE
+Estas pautas vienen de Europa. En Colombia mande el registro sanitario vigente del producto que tenga en la mano.
 
-El farmacéutico clínico especializado en EDL asume múltiples responsabilidades:
+## ¿Qué revisa el farmacéutico antes de cada infusión?
 
-### 1. Preparación y administración
+1. **Peso de hoy.** En un niño que crece, una dosis de hace seis meses ya no es la correcta.
+2. **Principio activo completo.** «Agalsidasa» a secas no basta. Tiene que decir alfa o beta.
+3. **Unidad.** Unidades, miligramos o mg/kg, escrita sin abreviaturas ambiguas.
+4. **Estado del paciente.** La enfermedad aguda, como una neumonía, aumenta el riesgo de reacción con alglucosidasa alfa y laronidasa [7,11].
+5. **Premedicación ordenada.** Algunas fichas la incluyen de rutina, otras solo al inicio o tras una reacción.
+6. **Interacciones.** La agalsidasa beta no se debe dar con cloroquina, amiodarona ni gentamicina, por el riesgo teórico de inhibir la enzima dentro de la célula [2].
+7. **Equipo de reanimación** disponible y revisado.
 
-- Verificar la dosis según peso corporal actualizado.
-- Reconstitución y dilución según especificaciones del fabricante.
-- Cálculo de velocidad de infusión y programación de escalado.
-- Compatibilidad con soluciones IV y dispositivos.
+## ¿Cómo se prepara sin dañar la enzima?
 
-### 2. Prevención y manejo de reacciones infusionales
+La regla general es técnica aséptica, movimientos suaves y nada de atajos con el diluyente.
 
-- Evaluar necesidad de premedicación (antihistamínicos, antipiréticos, corticoides).
-- Protocolo de actuación ante reacciones leves, moderadas y graves.
-- Educación al paciente sobre signos de alarma.
+- **Deje caer el agua por la pared del vial,** no sobre el polvo, y gire con suavidad. La agalsidasa beta no se invierte ni se agita [2].
+- **Use el diluyente de la ficha.** Para alglucosidasa alfa, agua para inyección y luego cloruro de sodio al 0,9 % [11].
+- **Ponga el filtro en línea** cuando la ficha lo pide. La alglucosidasa alfa y la idursulfasa usan uno de 0,2 micras [5,11].
+- **No comparta la línea.** La idursulfasa no se pasa con otros medicamentos [5].
+- **Anote nombre y lote.** Las fichas lo exigen para poder rastrear un producto biológico [11].
 
-### 3. Monitorización de efectividad y seguridad
+La planeación de la jornada y la técnica en cabina se estudian en el [curso de central de mezclas](/curso-de-central-de-mezclas).
 
-- Parámetros clínicos y biomarcadores específicos de cada enfermedad.
-- Desarrollo de anticuerpos anti-enzima.
-- Efectos adversos a largo plazo.
+## ¿Qué hacer ante una reacción durante la infusión?
 
-### 4. Gestión de la adherencia
+En los ensayos hubo reacciones en cerca de la mitad de los lactantes con enfermedad de Pompe tratados con alglucosidasa alfa y en el 28 % de los casos de inicio tardío [11]. Pueden aparecer también horas después.
 
-- La TRE requiere infusiones periódicas de por vida.
-- Identificar barreras logísticas, económicas y psicosociales.
-- Coordinar con el equipo multidisciplinario.
+**Tabla 2.** Conducta general. El protocolo de la institución y la orden médica mandan
 
-### 5. Farmacovigilancia
+| Gravedad | Cómo se ve | Qué se hace |
+|---|---|---|
+| Leve o moderada | Enrojecimiento, dolor de cabeza, fiebre, ronchas localizadas | Avisar al médico; bajar la velocidad o detener por un tiempo; medicación según la orden [5,7] |
+| Grave o anafilaxia | Dificultad para respirar, hinchazón de la vía aérea, presión baja | Detener de inmediato e iniciar el protocolo de anafilaxia [7,11] |
 
-- Notificación de reacciones adversas.
-- Participación en registros internacionales de EDL.
+Dos advertencias que conviene tener a la vista:
 
-## Monitorización y seguimiento
+- En la mucopolisacaridosis I, la ficha pide precaución con la epinefrina por la mayor frecuencia de enfermedad coronaria [7]. Es un punto para acordar antes con el médico, no durante la urgencia.
+- Con idursulfasa se han descrito signos tardíos hasta 24 horas después de la reacción inicial [5]. El paciente debe irse con instrucciones escritas.
 
-### Enfermedad de Gaucher
+### ¿Qué papel tienen los anticuerpos?
 
-- **Efectividad:** hemoglobina, plaquetas, volumen hepático y esplénico (por RM/TC), biomarcadores (quitotriosidasa, CCL18/PARC, glucosilceramida).
-- **Seguridad:** reacciones infusionales, desarrollo de anticuerpos.
-- **Metas:** normalización de citopenias en 12-24 meses, reducción de organomegalia.
+La mayoría de los pacientes con Fabry formó anticuerpos contra la agalsidasa beta, casi siempre en los primeros tres meses [2]. En la enfermedad de Pompe infantil, el estado CRIM negativo (no hay nada de enzima propia) es un factor de riesgo de anticuerpos altos y sostenidos [11]. Si la respuesta se pierde, pregunte al médico si se midieron.
 
-### Enfermedad de Fabry
+## ¿Cómo se sabe si el tratamiento funciona?
 
-- **Efectividad:** función renal (TFG, proteinuria), masa ventricular izquierda, dolor neuropático, biomarcadores (Gb3, liso-Gb3).
-- **Seguridad:** reacciones infusionales, anticuerpos.
-- **Metas:** estabilización o enlentecimiento de la progresión.
+**Tabla 3.** Qué seguir en tres enfermedades
 
-### Enfermedad de Pompe
+| Enfermedad | Qué se vigila | Cómo leerlo |
+|---|---|---|
+| Gaucher tipo 1 | Sangre, tamaño de bazo e hígado, hueso, y también fatiga, calidad de vida y participación social [19] | Las metas son individuales |
+| Fabry | Riñón, corazón y sistema nervioso, con evaluación completa antes de empezar [20] | Conviene empezar temprano; con daño renal extenso la respuesta puede ser menor [3] |
+| Pompe de inicio tardío | Función muscular y respiratoria cada seis meses [21] | Sin estabilidad tras dos años, y con reacciones que no se logran controlar, los expertos plantean suspender |
 
-- **Efectividad:** función motora (prueba de 6 minutos de marcha, FVC), función cardíaca, biomarcadores (CK, tetrasacárido de glucosa en orina).
-- **Seguridad:** reacciones infusionales, anticuerpos (especialmente en formas infantiles con CRIM negativo).
-- **Metas:** mejoría o estabilización de la función motora y respiratoria.
+En estas enfermedades, **estar estable puede ser un buen resultado.** Dígaselo al paciente con sus propias cifras. Muchos abandonan porque esperaban sentirse mejor.
 
-## Manejo de reacciones adversas
+## ¿Se puede aplicar la infusión en casa?
 
-### Reacciones infusionales
+En algunos países sí, con selección cuidadosa. En un estudio holandés de Pompe, 116 pacientes respondieron 423 cuestionarios y hubo cuatro reacciones a la infusión; ninguna necesitó atención de urgencias [22]. Un estudio italiano de dos años también encontró pocos eventos y alta preferencia por la casa [23].
 
-Las reacciones relacionadas con la infusión son el efecto adverso más frecuente de la TRE. Pueden ser:
+Las fichas ponen condiciones: buena tolerancia previa, evaluación del médico y misma dosis y velocidad que en la clínica [2]. En Colombia depende además de la habilitación del prestador y de la cobertura.
 
-- **Leves:** rubor, cefalea, náuseas, fiebre, escalofríos.
-- **Moderadas:** urticaria, broncoespasmo leve, taquicardia.
-- **Graves:** anafilaxia, angioedema, hipotensión grave.
+## Caso docente: «no siento que me haga nada»
 
-### Protocolo de manejo
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-1. **Prevención:** premedicación en pacientes con antecedentes de reacciones.
-2. **Durante la infusión:** vigilancia de constantes, velocidad de infusión escalonada.
-3. **Reacción leve:** reducir velocidad de infusión, administrar antihistamínico.
-4. **Reacción moderada:** detener infusión, administrar antihistamínico + corticoide, reiniciar a velocidad más baja.
-5. **Reacción grave:** detener infusión, administrar adrenalina, antihistamínicos, corticoides, oxígeno, activar protocolo de emergencia.
+**Situación.** Hombre de 34 años con enfermedad de Fabry, seis años con agalsidasa beta. En las últimas tres infusiones tuvo escalofríos y ronchas leves. Quiere dejar el tratamiento.
 
-### Desarrollo de anticuerpos
+**Paso 1. Seguridad primero.** El farmacéutico revisa velocidad, lote, premedicación y si tuvo infecciones esos días. Las reacciones repetidas se informan al médico y a farmacovigilancia.
 
-Los anticuerpos IgG anti-enzima pueden:
+**Paso 2. Preguntar por los anticuerpos.** Es una decisión médica, pero el farmacéutico la pone sobre la mesa.
 
-- Reducir la eficacia de la TRE (neutralizantes).
-- Aumentar el riesgo de reacciones infusionales.
-- En casos graves (Pompe infantil CRIM negativo), causar fallo terapéutico.
+**Paso 3. Preguntar qué esperaba.** «Pensé que se me iba a quitar el dolor». Nadie le había dicho que el objetivo era frenar el daño.
 
-La monitorización periódica de anticuerpos y la inmunomodulación en casos seleccionados son parte del manejo.
+**Paso 4. Mostrar sus datos.** La filtración glomerular fue de 82 hace un año y es de 78 hoy, con proteínas en orina y masa cardíaca sin cambios. Se le explica que el médico interpretará esa tendencia.
 
-## Adherencia y aspectos psicosociales
+**Paso 5. Acordar.** El equipo ajusta el plan de infusión, trata el dolor aparte y fija una fecha para revisar juntos si vale la pena seguir.
 
-La TRE es un tratamiento crónico que requiere infusiones IV periódicas de por vida. Las barreras para la adherencia incluyen:
+**Qué enseña el caso.** Había dos problemas, uno de seguridad y otro de expectativas. Resolver solo el primero habría terminado igual en abandono.
 
-- **Logísticas:** desplazamiento al centro de infusión, tiempo requerido (2-6 horas por sesión).
-- **Económicas:** costo elevado, cobertura de seguro.
-- **Psicosociales:** fatiga del tratamiento, percepción de falta de beneficio en enfermedades de progresión lenta.
-- **Físicas:** acceso venoso difícil, reacciones infusionales recurrentes.
+## ¿Cuándo consultar con el médico?
 
-### Estrategias del farmacéutico
+- **De inmediato:** dificultad para respirar, hinchazón de labios o lengua, desmayo, ronchas extendidas o dolor en el pecho, durante la infusión o en las horas siguientes.
+- **El mismo día:** fiebre o escalofríos que siguen al llegar a casa, o cualquier signo que reaparece.
+- **Antes de la próxima infusión:** infección activa, embarazo o deseo de embarazo, cambio importante de peso, dosis perdidas.
 
-- Educación continua sobre los beneficios a largo plazo (la TRE enlentece la progresión, no revierte el daño establecido).
-- Coordinación con trabajo social para facilitar el acceso.
-- Programación flexible de infusiones.
-- Apoyo emocional y derivación a psicología si es necesario.
-- Programas de infusión domiciliaria cuando estén disponibles.
+## Preguntas frecuentes
 
-## Ejemplo clínico aplicado
+### ¿La terapia de reemplazo enzimático cura la enfermedad?
 
-**Caso:** Paciente masculino de 34 años con enfermedad de Fabry diagnosticada hace 6 años. En tratamiento con agalsidasa beta 1 mg/kg cada 2 semanas. En las últimas 3 infusiones ha presentado escalofríos y urticaria leve durante la infusión. Refiere que está considerando suspender el tratamiento porque "no siente que le haga nada".
+No. Aporta la enzima mientras se administra. Por eso es un tratamiento de largo plazo y su suspensión se decide con el especialista.
 
-**Evaluación del farmacéutico:**
+### ¿Qué pasa si se pierde una infusión?
 
-1. Reacciones infusionales leves-moderadas recurrentes: posible desarrollo de anticuerpos IgG.
-2. Percepción de falta de eficacia: la TRE en Fabry enlentece la progresión, no produce mejoría sintomática inmediata.
-3. Últimos parámetros: TFG 78 mL/min (estable respecto al año anterior, 82), proteinuria 350 mg/24h (estable), masa VI 128 g/m² (estable).
+Avise al equipo y reprograme pronto. No se duplica la siguiente. Después de una interrupción, algunas fichas aconsejan premedicar como al inicio [7]. Con olipudasa alfa la pauta tras dosis perdidas es específica y se debe consultar.
 
-**Intervención:**
+### ¿Agalsidasa alfa y beta se pueden cambiar una por otra?
 
-- Solicitar niveles de anticuerpos anti-agalsidasa.
-- Implementar premedicación: paracetamol 1g + difenhidramina 25 mg 30 min antes de la infusión.
-- Reducir velocidad de infusión inicial y escalar más lentamente.
-- Educación: revisar con el paciente los parámetros objetivos que demuestran estabilización (la enfermedad sin tratamiento progresa; la estabilidad es un éxito terapéutico).
-- Acordar continuar 6 meses más y reevaluar.
+No de forma automática. Son productos distintos con pautas distintas [2,3]. Un cambio exige orden médica nueva y plan de vigilancia.
 
-## Formación especializada
+### ¿Todos los pacientes necesitan premedicación?
 
-El manejo farmacéutico de la TRE requiere conocimientos especializados en enfermedades lisosomales, farmacocinética de proteínas recombinantes y manejo de reacciones infusionales. Si deseas profundizar en este campo, te recomendamos:
+No. Depende de la enzima y del historial. La elosulfasa alfa y la vestronidasa alfa la piden siempre [14,16]. En otras se decide según el paciente.
 
-**[Terapia de Reemplazo Enzimático (TRE): Guía Farmacéutica para Enfermedades de Depósito Lisosomal](https://go.hotmart.com/J107041157J?dp=1)** — Un programa especializado que aborda el manejo integral de la TRE desde la perspectiva farmacéutica, con énfasis en monitorización, seguridad y adherencia.
+### ¿Qué curso o capacitación ayuda a trabajar en este campo?
 
----
+Busque formación en tres frentes: preparación estéril, productos biológicos y farmacovigilancia. En Edvanta están el [curso de central de mezclas](/curso-de-central-de-mezclas) y el [curso de registro sanitario de medicamentos biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos). Sirven como capacitación para químicos farmacéuticos y como educación continua para regentes de farmacia que apoyan estos servicios.
+
+## Lista de verificación por infusión
+
+- [ ] Nombre completo de la enzima y diagnóstico confirmado.
+- [ ] Peso del día y dosis calculada por dos personas.
+- [ ] Diluyente, filtro y velocidad según la ficha del producto.
+- [ ] Sin infección aguda, o el médico ya decidió.
+- [ ] Premedicación administrada a tiempo, si está ordenada.
+- [ ] Equipo de reanimación verificado.
+- [ ] Lote y hora registrados.
+- [ ] Instrucciones escritas para las 24 horas siguientes.
+
+## Límites de esta guía
+
+Las pautas se tomaron de fichas técnicas publicadas por la agencia española. No se comprobó qué productos tienen registro INVIMA vigente ni su cobertura. No se incluyen todas las enfermedades lisosomales ni los tratamientos orales de reducción de sustrato o chaperonas.
+
+## Para seguir aprendiendo
+
+- [Medicamentos de alto riesgo: estrategias de seguridad](/articulos/medicamentos-alto-riesgo-estrategias-seguridad)
+- [Adherencia terapéutica: intervenciones efectivas](/articulos/adherencia-terapeutica-intervenciones-efectivas)
+- [Errores de medicación: prevención y sistemas](/articulos/errores-medicacion-prevencion-sistemas)
+
+## Aviso médico
+
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
 
 ## Referencias
 
-1. Desnick RJ, Schuchman EH. Enzyme replacement therapy for lysosomal diseases: lessons from 20 years of experience and remaining challenges. Annu Rev Genomics Hum Genet. 2012;13:307-35. doi: [10.1146/annurev-genom-090711-163739](https://doi.org/10.1146/annurev-genom-090711-163739). PMID: [22970722](https://pubmed.ncbi.nlm.nih.gov/22970722/).
-2. Ortiz A, Germain DP, Desnick RJ, Politei J, Mauer M, Burlina A, et al. Fabry disease revisited: Management and treatment recommendations for adult patients. Mol Genet Metab. 2018;123(4):416-427. doi: [10.1016/j.ymgme.2018.02.014](https://doi.org/10.1016/j.ymgme.2018.02.014). PMID: [29530533](https://pubmed.ncbi.nlm.nih.gov/29530533/).
-3. Kishnani PS, Steiner RD, Bali D, Berger K, Byrne BJ, Case LE, et al. Pompe disease diagnosis and management guideline. Genet Med. 2006;8(5):267-88. doi: [10.1097/01.gim.0000218152.87434.f3](https://doi.org/10.1097/01.gim.0000218152.87434.f3). PMID: [16702877](https://pubmed.ncbi.nlm.nih.gov/16702877/).
-4. Muenzer J, Beck M, Eng CM, Escolar ML, Giugliani R, Guffon NH, et al. Multidisciplinary management of Hunter syndrome. Pediatrics. 2009;124(6):e1228-39. doi: [10.1542/peds.2008-0999](https://doi.org/10.1542/peds.2008-0999). PMID: [19901005](https://pubmed.ncbi.nlm.nih.gov/19901005/).
-5. Biegstraaten M, Cox TM, Belmatoug N, Berger MG, Collin-Histed T, Vom Dahl S, et al. Management goals for type 1 Gaucher disease: An expert consensus document from the European working group on Gaucher disease. Blood Cells Mol Dis. 2018;68:203-208. doi: [10.1016/j.bcmd.2016.10.008](https://doi.org/10.1016/j.bcmd.2016.10.008). PMID: [28274788](https://pubmed.ncbi.nlm.nih.gov/28274788/).
+1. Edelmann MJ, Maegawa GHB. CNS-Targeting Therapies for Lysosomal Storage Diseases: Current Advances and Challenges. Front Mol Biosci. 2020;7:559804. doi: [10.3389/fmolb.2020.559804](https://doi.org/10.3389/fmolb.2020.559804). PMID: [33304924](https://pubmed.ncbi.nlm.nih.gov/33304924/).
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Fabrazyme 35 mg polvo para concentrado para solución para perfusión (agalsidasa beta) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/01188001/FT_01188001.html)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Replagal 1 mg/ml concentrado para solución para perfusión (agalsidasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/01189001/FT_01189001.html)
+4. Colombia. Congreso de la República. Ley 1392 de 2010, por medio de la cual se reconocen las enfermedades huérfanas como de especial interés [Internet]. Diario Oficial 47.758; 2 jul 2010 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1392_2010.html)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Elaprase 2 mg/ml concentrado para solución para perfusión (idursulfasa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/06365001/FT_06365001.html)
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cerezyme 400 unidades polvo para concentrado para solución para perfusión (imiglucerasa) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/97053003/FT_97053003.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aldurazyme 100 U/ml concentrado para solución para perfusión (laronidasa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/03253001/FT_03253001.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Brineura 150 mg solución para perfusión (cerliponasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171192001/FT_1171192001.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: VPRIV 400 unidades polvo para solución para perfusión (velaglucerasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/10646002/FT_10646002.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Elfabrio 2 mg/ml concentrado para solución para perfusión (pegunigalsidasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1231724002/FT_1231724002.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Myozyme 50 mg polvo para concentrado para solución para perfusión (alglucosidasa alfa) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/06333001/FT_06333001.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Nexviadyme 100 mg polvo para concentrado para solución para perfusión (avalglucosidasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1211579001/FT_1211579001.html)
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Pombiliti 105 mg polvo para concentrado para solución para perfusión (cipaglucosidasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1221714001/FT_1221714001.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Vimizim 1 mg/ml concentrado para solución para perfusión (elosulfasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114914001/FT_114914001.html)
+15. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Naglazyme 1 mg/ml concentrado para solución para perfusión (galsulfasa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/05324001/FT_05324001.html)
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Mepsevii 2 mg/ml concentrado para solución para perfusión (vestronidasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1181301001/FT_1181301001.html)
+17. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Xenpozyme 20 mg polvo para concentrado para solución para perfusión (olipudasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1221659001/FT_1221659001.html)
+18. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Lamzede 10 mg polvo para solución para perfusión (velmanasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171258002/FT_1171258002.html)
+19. Biegstraaten M, Cox TM, Belmatoug N, Berger MG, Collin-Histed T, Vom Dahl S, et al. Management goals for type 1 Gaucher disease: An expert consensus document from the European working group on Gaucher disease. Blood Cells Mol Dis. 2018;68:203-208. doi: [10.1016/j.bcmd.2016.10.008](https://doi.org/10.1016/j.bcmd.2016.10.008). PMID: [28274788](https://pubmed.ncbi.nlm.nih.gov/28274788/).
+20. Ortiz A, Germain DP, Desnick RJ, Politei J, Mauer M, Burlina A, et al. Fabry disease revisited: Management and treatment recommendations for adult patients. Mol Genet Metab. 2018;123(4):416-427. doi: [10.1016/j.ymgme.2018.02.014](https://doi.org/10.1016/j.ymgme.2018.02.014). PMID: [29530533](https://pubmed.ncbi.nlm.nih.gov/29530533/).
+21. Schoser B, van der Beek NAME, Broomfield A, Brusse E, Diaz-Manera J, Hahn A, et al. Start, switch and stop (triple-S) criteria for enzyme replacement therapy of late-onset Pompe disease: European Pompe Consortium recommendation update 2024. Eur J Neurol. 2024;31(9):e16383. doi: [10.1111/ene.16383](https://doi.org/10.1111/ene.16383). PMID: [38873957](https://pubmed.ncbi.nlm.nih.gov/38873957/).
+22. Ditters IAM, van der Beek NAME, Brusse E, van der Ploeg AT, van den Hout JMP, Huidekoper HH. Home-based enzyme replacement therapy in children and adults with Pompe disease; a prospective study. Orphanet J Rare Dis. 2023;18(1):108. doi: [10.1186/s13023-023-02715-4](https://doi.org/10.1186/s13023-023-02715-4). PMID: [37158969](https://pubmed.ncbi.nlm.nih.gov/37158969/).
+23. Toscano A, Musumeci O, Sacchini M, Ravaglia S, Siciliano G, Fiumara A, et al. Long-term safety outcomes and patient preferences for home-based intravenous enzyme replacement therapy (ERT) in Pompe disease and Mucopolysaccharidosis Type I (MPS-I): final results of two-year observation. Orphanet J Rare Dis. 2025;20(1):639. doi: [10.1186/s13023-025-04108-1](https://doi.org/10.1186/s13023-025-04108-1). PMID: [41272769](https://pubmed.ncbi.nlm.nih.gov/41272769/).

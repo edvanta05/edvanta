@@ -8,7 +8,7 @@ category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-08-05"
-date_modified: "2026-08-05"
+date_modified: "2026-12-31"
 reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico revisando la seguridad de la medicación"
@@ -19,221 +19,204 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Seguridad del medicamento
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 5 de agosto de 2026  
-**Última actualización:** 5 de agosto de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico revisando la seguridad de la medicación](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Seguridad del medicamento: prevención de errores y gestión de riesgos en farmacia
 
-La seguridad del medicamento es un componente esencial de la calidad asistencial y una responsabilidad central del farmacéutico. Los errores de medicación representan una de las principales causas de eventos adversos prevenibles en los sistemas de salud, con un costo humano y económico significativo. Este artículo aborda las estrategias para construir una cultura de seguridad, prevenir errores y gestionar los riesgos asociados a la farmacoterapia.
+La seguridad del medicamento es el trabajo de evitar que un tratamiento cause un daño que se podía prevenir. En farmacia se gestiona como cualquier riesgo: se identifica dónde puede fallar el proceso, se prioriza, se ponen barreras que no dependan de la memoria y se mide si funcionaron.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- dimensionar el problema con cifras actuales, también de Colombia;
+- escoger barreras fuertes antes que carteles;
+- hacer un análisis de modos de falla de un proceso de tu servicio;
+- cumplir los plazos de reporte al INVIMA.
 
-1. [Magnitud del problema](#magnitud-del-problema)
-2. [Tipos de errores de medicación](#tipos-de-errores-de-medicación)
-3. [Causas y factores contribuyentes](#causas-y-factores-contribuyentes)
-4. [Estrategias de prevención](#estrategias-de-prevención)
-5. [Medicamentos de alto riesgo](#medicamentos-de-alto-riesgo)
-6. [Farmacovigilancia](#farmacovigilancia)
-7. [Cultura de seguridad](#cultura-de-seguridad)
-8. [Caso clínico](#ejemplo-clínico-aplicado)
-9. [Formación recomendada](#formación-especializada)
+> **En resumen**
+>
+> - Cerca de 1 de cada 30 pacientes sufre un daño prevenible por medicamentos; la mayor parte nace en la prescripción y el seguimiento [1].
+> - En un ensayo en Medellín, un modelo de farmacia clínica bajó los errores de 22,8 % a 13,3 % de los pacientes [2].
+> - La doble verificación, sola, no tiene pruebas suficientes de que reduzca el daño [3].
+> - En Colombia, un evento adverso serio se reporta en las 72 horas siguientes a su aparición [4].
 
-## Magnitud del problema
+## ¿De qué tamaño es el problema?
 
-La Organización Mundial de la Salud estima que los errores de medicación causan al menos una muerte diaria y dañan a aproximadamente 1.3 millones de personas cada año solo en Estados Unidos. El costo global asociado a los errores de medicación se ha estimado en 42 mil millones de dólares anuales.
+**Tabla 1.** Cifras con su fuente y su contexto.
 
-En el entorno hospitalario, los errores de medicación ocurren en aproximadamente el 5-10% de las administraciones de medicamentos. En atención primaria, la prevalencia de eventos adversos por medicamentos prevenibles oscila entre el 1% y el 5% de las consultas.
+| Dato | Dónde se midió |
+|---|---|
+| 3 % de los pacientes con daño prevenible; 11 % en atención de personas mayores | 81 estudios, 285.687 pacientes [1] |
+| Cerca de 1,3 millones de personas lesionadas al año | Solo Estados Unidos, citado por la OMS en 2017 [5] |
+| US$ 42.000 millones al año | Costo mundial estimado por la OMS [5] |
+| 9,7 % de error al administrar, sin contar los de horario | Mediana de 10 estudios en 22 hospitales de América Latina [6] |
+| 14.873 reportes: 15,5 % llegó al paciente y 0,7 % causó daño | Atención ambulatoria en Colombia, 2005 a 2013 [7] |
 
-El farmacéutico, como profesional experto en medicamentos, tiene un papel protagónico en la detección, prevención y mitigación de estos errores.
+El último dato se lee con cuidado. Son errores *reportados*. Lo que nadie reporta no aparece.
 
-## Tipos de errores de medicación
+La OMS pide actuar primero en tres frentes: medicamentos de alto riesgo, personas con muchos medicamentos y traslados entre servicios [5].
 
-Los errores de medicación pueden ocurrir en cualquier etapa del proceso de utilización:
+## ¿Por qué fallan los procesos?
 
-### Errores de prescripción
+James Reason propuso mirar los errores de dos maneras: culpar a la persona o examinar las condiciones en que trabaja [8]. La segunda es la que permite prevenir. En su modelo del queso suizo, el daño ocurre cuando los huecos de varias barreras se alinean.
 
-- Medicamento inapropiado para la condición.
-- Dosis, frecuencia o vía incorrecta.
-- Duración inadecuada.
-- Omisión de alergias conocidas.
-- Letra ilegible o uso de abreviaturas peligrosas.
+Un ejemplo medido: en dos hospitales, cada interrupción durante la administración se asoció con 12,7 % más errores clínicos. La experiencia de la enfermera no la protegió [9]. Pedir «más concentración» no arregla un puesto de trabajo donde interrumpen todo el tiempo.
 
-### Errores de dispensación
+## ¿Qué barreras funcionan mejor?
 
-- Medicamento equivocado (nombre similar, presentación similar).
-- Dosis o forma farmacéutica incorrecta.
-- Etiquetado inadecuado.
-- Paciente equivocado.
+La jerarquía de efectividad de ISMP pone arriba los sistemas a prueba de fallos y abajo las intervenciones educativas [10]. La educación hace falta, pero no sostiene sola la seguridad.
 
-### Errores de administración
+**Tabla 2.** De la barrera más fuerte a la más débil, con ejemplos de farmacia.
 
-- Hora u omisión de dosis.
-- Vía de administración incorrecta.
-- Velocidad de infusión inadecuada.
-- Técnica incorrecta (fragmentación de comprimidos no diseñados para ello).
-- Mezclas incompatibles.
+| Fuerza | Tipo de barrera | Ejemplo |
+|---|---|---|
+| Alta | Hacer imposible el error | Retirar el potasio concentrado de los servicios de hospitalización [11] |
+| Alta | Automatizar | Código de barras en la administración: 41,4 % menos errores no relacionados con el horario [12] |
+| Media | Estandarizar y simplificar | Una sola concentración por infusión; listas de verificación |
+| Media | Redundancia | Doble verificación independiente en pasos escogidos |
+| Baja | Normas | Protocolo escrito |
+| Baja | Educación y avisos | Charla, cartel, correo |
 
-### Errores de monitorización
+**Dos advertencias con evidencia:**
 
-- No solicitar pruebas de laboratorio necesarias.
-- No ajustar dosis según resultados.
-- No detectar efectos adversos a tiempo.
+- **La tecnología ayuda y también crea errores nuevos.** Los sistemas electrónicos redujeron errores de administración, pero no se demostró menos daño real, y varios estudios describieron errores causados por el propio sistema [13].
+- **La doble verificación se gasta si se usa para todo.** De tres estudios de buena calidad, uno encontró beneficio y otro no [3]. Resérvala para pocos pasos críticos y haz que la segunda persona calcule sin ver el resultado de la primera.
 
-## Causas y factores contribuyentes
+## ¿Qué es un medicamento de alto riesgo?
 
-El modelo del queso suizo de Reason explica que los errores rara vez tienen una única causa. Son el resultado de múltiples fallos en las barreras de seguridad:
+Es el que tiene más probabilidad de causar un daño grave *cuando hay un error*. No significa que el error sea más frecuente [14]. ISMP propone estandarizar su prescripción, almacenamiento y preparación, limitar el acceso y usar etiquetas y alertas.
 
-### Factores humanos
+Cada institución debe tener su propia lista, corta y con una barrera concreta para cada producto. El desarrollo completo está en [medicamentos de alto riesgo](/articulos/medicamentos-alto-riesgo-estrategias-seguridad).
 
-- Fatiga y carga de trabajo excesiva.
-- Falta de conocimiento o formación.
-- Distracciones e interrupciones.
-- Estrés y presión asistencial.
+## ¿Cómo se hace un análisis de modos de falla?
 
-### Factores del sistema
+El análisis de modos de falla y efectos (AMFE) busca el error *antes* de que ocurra. Una revisión de 33 artículos lo encontró útil para detectar fallas en grupo, aunque toma tiempo y tiene un componente subjetivo [15].
 
-- Procesos mal diseñados.
-- Falta de estandarización.
-- Sistemas de información deficientes.
-- Almacenamiento inadecuado (medicamentos con nombres similares juntos).
+1. **Escoge un proceso corto.** Por ejemplo, dispensar metotrexato oral.
+2. **Dibuja los pasos** con quienes lo hacen, no desde el escritorio.
+3. **Pregunta en cada paso:** ¿qué puede salir mal?, ¿por qué?, ¿qué pasaría?
+4. **Puntúa** de 1 a 10 la gravedad, la frecuencia y la dificultad para detectarlo. Multiplica.
+5. **Actúa** sobre lo grave, aunque el puntaje total no sea el más alto.
+6. **Repite** la puntuación después del cambio.
 
-### Factores del medicamento
+**Tabla 3.** Ejemplo ficticio: dispensación de metotrexato semanal.
 
-- Nombres similares (LASA: Look-Alike, Sound-Alike).
-- Presentaciones similares.
-- Etiquetado confuso.
-- Ampollas con apariencia idéntica.
+| Falla posible | Gravedad | Frecuencia | Detección | Total | Barrera |
+|---|---|---|---|---|---|
+| Se entrega con indicación diaria | 10 | 3 | 7 | 210 | El sistema no deja guardar sin día de la semana y motivo |
+| Se entrega presentación equivocada | 8 | 2 | 4 | 64 | Lectura de código de barras |
+| No se pregunta por función renal | 7 | 5 | 6 | 210 | Campo obligatorio en la primera entrega |
 
-## Estrategias de prevención
+Dos fallas empatan en 210. Primero va la que puede causar la muerte.
 
-### Estrategias de alta efectividad (barreras fuertes)
+## ¿Qué exige Colombia en farmacovigilancia?
 
-- **Estandarización de procesos:** protocolos, listas de verificación, órdenes preestablecidas.
-- **Automatización:** sistemas de dispensación automatizada, prescripción electrónica con alertas.
-- **Simplificación:** reducir el número de presentaciones, concentraciones y opciones disponibles.
-- **Doble verificación independiente:** para medicamentos de alto riesgo.
+La Resolución 1403 de 2007 obliga a las IPS y a las administradoras de planes de beneficios a tener un programa institucional. Debe incluir procedimiento, formato de reporte, capacitación continua y un grupo que evalúe los casos [4].
 
-### Estrategias de efectividad media
+**Tabla 4.** Plazos de reporte [4].
 
-- **Educación y formación:** capacitación continua del personal.
-- **Alertas y recordatorios:** en el sistema de prescripción o en el área de almacenamiento.
-- **Identificación inequívoca:** código de barras, pulseras de identificación.
+| Qué | Cuándo |
+|---|---|
+| Evento adverso serio | Dentro de las 72 horas siguientes a su aparición |
+| Los demás, desde una IPS | Dentro de los 5 días siguientes al cierre del mes |
+| Desde una droguería o farmacia minorista | Dentro de los primeros 5 días de cada mes |
 
-### Estrategias de baja efectividad (barreras débiles)
+El programa nacional está a cargo del INVIMA, que recibe los reportes en línea [16]. La habilitación de servicios de salud también pide tener documentado el programa [17]. El trámite, campo por campo, está en [cómo reportar una reacción adversa](/articulos/farmacovigilancia-reporte-ram-paso-a-paso).
 
-- **Apelar a la atención:** carteles, avisos.
-- **Confiar en la memoria:** "tener cuidado" sin sistemas de respaldo.
+### ¿Para qué sirve la escala de Naranjo?
 
-La regla de oro: siempre que sea posible, implementar barreras fuertes que no dependan de la atención o memoria humana.
+Son diez preguntas que estiman qué tan probable es que el medicamento haya causado la reacción. El resultado clasifica el caso como dudoso, posible, probable o definitivo [18]. No sirve para una sobredosis ni para juzgar un error: se diseñó para reacciones a dosis habituales [19].
 
-## Medicamentos de alto riesgo
+No hace falta tener certeza para reportar. La norma habla de *toda sospecha* [4].
 
-El Institute for Safe Medication Practices (ISMP) define los medicamentos de alto riesgo como aquellos que tienen un riesgo elevado de causar daño grave o muerte cuando se produce un error en su utilización.
+## Caso docente: la digoxina que nadie ajustó
 
-### Lista de medicamentos de alto riesgo
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-| Clase | Ejemplos | Riesgo principal |
-|-------|----------|-----------------|
-| Anticoagulantes | Warfarina, heparina, NACOs | Hemorragia |
-| Insulinas | Todas las insulinas | Hipoglucemia grave |
-| Opiáceos | Morfina, fentanilo, metadona | Depresión respiratoria |
-| Quimioterapia | Agentes orales y parenterales | Toxicidad sistémica |
-| Inotrópicos IV | Adrenalina, dopamina, dobutamina | Arritmias, isquemia |
-| Sedantes IV | Midazolam, propofol | Depresión respiratoria |
-| Electrolitos concentrados | KCl, NaCl hipertónico, MgSO4 | Paro cardíaco |
-| Bloqueantes neuromusculares | Rocuronio, succinilcolina | Parálisis respiratoria |
+**Situación.** Hombre de 78 años hospitalizado por insuficiencia cardíaca, con aclaramiento de 32 mL/min. Le formulan digoxina, 0,25 mg al día. Al quinto día tiene náuseas, confusión y 44 latidos por minuto. El nivel, tomado antes de la dosis, es de 3,2 ng/mL.
 
-### Estrategias específicas para medicamentos de alto riesgo
+**Paso 1. Proteger al paciente.** El farmacéutico avisa de inmediato al médico, con el nivel y la hora de la muestra. Una concentración mayor de 2 ng/mL se asocia con toxicidad [20]. El equipo suspende la siguiente dosis, monitoriza el corazón y corrige los electrolitos.
 
-- Almacenamiento diferenciado y señalizado.
-- Doble verificación en prescripción, dispensación y administración.
-- Protocolos de uso estandarizados.
-- Límites de dosis en el sistema de prescripción electrónica.
-- Educación específica al personal que los maneja.
+**Paso 2. Reportar.** Es un evento serio: hay 72 horas. También se registra como incidente interno, porque era prevenible.
 
-## Farmacovigilancia
+**Paso 3. Buscar los huecos.**
 
-La farmacovigilancia es la ciencia y las actividades relacionadas con la detección, evaluación, comprensión y prevención de efectos adversos de los medicamentos.
+| Barrera | Qué pasó |
+|---|---|
+| Prescripción | La pantalla no mostraba la función renal |
+| Validación farmacéutica | Se revisó interacción, no dosis |
+| Administración | Se registró el pulso bajo, sin regla para detenerse |
+| Seguimiento | Nadie tenía a cargo pedir el nivel |
 
-### Rol del farmacéutico en farmacovigilancia
+**Paso 4. Elegir la barrera.** La primera propuesta fue «capacitar al personal». El comité la conservó, pero agregó dos más fuertes: la orden de digoxina muestra el aclaramiento y exige confirmarlo, y enfermería tiene un pulso mínimo por debajo del cual no administra sin llamar.
 
-1. **Detección:** identificar sospechas de reacciones adversas en la práctica diaria.
-2. **Notificación:** reportar al sistema nacional de farmacovigilancia.
-3. **Evaluación de causalidad:** aplicar algoritmos como Naranjo o Karch-Lasagna.
-4. **Prevención:** identificar pacientes en riesgo y proponer medidas preventivas.
-5. **Educación:** formar a otros profesionales y pacientes sobre la importancia de notificar.
+**Qué enseña el caso.** Hubo cuatro oportunidades de evitarlo. Culpar a una persona habría dejado abiertas las otras tres.
 
-### Algoritmo de Naranjo
+## Autoevaluación
 
-El algoritmo de Naranjo evalúa 10 preguntas para establecer la probabilidad de que un efecto adverso sea causado por un medicamento:
+**1.** Tras un error con insulina, el servicio pone un cartel. ¿Qué nivel de barrera es?
 
-- Puntuación ≥ 9: reacción definitiva.
-- Puntuación 5-8: reacción probable.
-- Puntuación 1-4: reacción posible.
-- Puntuación ≤ 0: reacción dudosa.
+**2.** ¿En cuánto tiempo reportas una reacción que obligó a hospitalizar?
 
-## Cultura de seguridad
+**3.** ¿Por qué la lista de alto riesgo debe ser corta?
 
-La cultura de seguridad es el conjunto de valores, actitudes y comportamientos compartidos que determinan el compromiso con la seguridad del paciente en una organización.
+**Respuestas.** 1: Baja. Hay que sumar una barrera que no dependa de leerlo. 2: En las 72 horas siguientes a su aparición. 3: Porque si todo es de alto riesgo, las barreras especiales se vuelven rutina y dejan de cumplirse.
 
-### Características de una cultura de seguridad positiva
+## Preguntas frecuentes
 
-- **Cultura justa:** diferenciar entre errores humanos (consolar), conductas de riesgo (educar) y conductas temerarias (sancionar).
-- **Cultura de reporte:** fomentar la notificación de incidentes sin miedo a represalias.
-- **Cultura de aprendizaje:** analizar los incidentes para identificar causas raíz y mejorar el sistema.
-- **Cultura flexible:** capacidad de adaptarse a situaciones cambiantes.
+### ¿Es lo mismo un error de medicación que una reacción adversa?
 
-### Herramientas para construir cultura de seguridad
+No. El error es un hecho prevenible del proceso; puede causar daño o no. La reacción adversa es un efecto dañino del medicamento y puede ocurrir aunque todo se haya hecho bien. Un mismo caso puede ser ambas cosas, como en la digoxina sin ajustar. Las definiciones y la clasificación están en [errores de medicación](/articulos/errores-medicacion-prevencion-sistemas).
 
-- **Análisis causa raíz (ACR):** investigación estructurada de eventos adversos graves.
-- **Análisis modal de fallos y efectos (AMFE):** identificación proactiva de riesgos en procesos.
-- **Rondas de seguridad:** recorridos periódicos para identificar riesgos.
-- **Briefings de seguridad:** reuniones breves al inicio del turno para compartir información de seguridad.
+### ¿Qué es una cultura justa?
 
-## Ejemplo clínico aplicado
+Es la que distingue el descuido humano, la conducta de riesgo y la imprudencia deliberada, y responde distinto a cada una. Quien se equivocó siguiendo un proceso mal diseñado recibe apoyo, y se corrige el proceso. Así la gente se atreve a contar lo que pasó.
 
-**Caso:** Paciente de 78 años con fibrilación auricular, insuficiencia cardíaca e IRC etapa 3. Ingresa por descompensación de IC. Durante el ingreso, se prescribe digoxina 0.25 mg/día. A los 5 días, el paciente presenta náuseas, confusión y bradicardia (FC 44 lpm).
+### ¿Una droguería también debe tener farmacovigilancia?
 
-**Evaluación del farmacéutico:**
+Sí. La resolución pide al director del establecimiento minorista reportar al INVIMA y a la secretaría de salud los eventos adversos que sospeche [4]. El regente puede organizar un formato sencillo, a la mano, y revisar los casos cada mes.
 
-1. Se revisa la prescripción: digoxina 0.25 mg/día en paciente de 78 años con IRC (TFG 38 mL/min).
-2. Se solicita nivel sérico de digoxina: 3.2 ng/mL (rango terapéutico: 0.5-0.9 ng/mL en IC).
-3. **Error identificado:** dosis excesiva de digoxina no ajustada a función renal y edad.
+### ¿Qué capacitación necesita el equipo?
 
-**Intervención:**
+La norma exige un programa continuo de capacitación en farmacovigilancia [4]. En una revisión, la capacitación con simulación redujo los errores al administrar más que otras formas de enseñar [21]. Los casos propios del servicio son un buen punto de partida. Para químicos farmacéuticos y regentes, un curso de gestión de riesgos ayuda a pasar del reporte al cambio del proceso.
 
-- Suspender digoxina inmediatamente.
-- Monitorizar ECG y electrolitos (K+ y Mg2+).
-- Una vez resuelta la toxicidad, reiniciar a dosis ajustada: 0.0625 mg/día (según TFG).
-- Proponer inclusión de digoxina en el protocolo de ajuste renal del hospital.
+## Lista de verificación para el servicio
 
-**Lecciones aprendidas:**
+- [ ] Lista propia de medicamentos de alto riesgo, revisada este año
+- [ ] Una barrera fuerte por cada uno
+- [ ] Reporte interno sin castigo, con respuesta a quien reporta
+- [ ] Plazos del INVIMA visibles y con responsable
+- [ ] Un AMFE al año sobre un proceso crítico
+- [ ] Interrupciones medidas y reducidas en preparación y dispensación
+- [ ] Indicadores presentados al comité de farmacia
 
-- La digoxina es un medicamento de alto riesgo que requiere ajuste renal sistemático.
-- La falta de un sistema de alerta automática para ajuste renal contribuyó al error.
-- Se propone implementar una alerta en el sistema de prescripción electrónica.
+## Para seguir aprendiendo
 
-## Formación especializada
+- El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) y el de [operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico) de Edvanta trabajan estos temas.
+- Lecturas que siguen: [conciliación medicamentosa](/articulos/conciliacion-medicamentosa-guia-practica) e [indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico).
+- Curso externo: [Seguridad del Medicamento y Problemas Farmacoterapéuticos, en Hotmart](https://go.hotmart.com/P107032755V?dp=1).
 
-La seguridad del medicamento es un campo en constante evolución que requiere formación específica. Si deseas profundizar en la prevención de errores, farmacovigilancia y gestión de riesgos, te recomendamos:
+## Aviso médico
 
-**[Seguridad del Medicamento y Problemas Farmacoterapéuticos](https://go.hotmart.com/P107032755V?dp=1)** — Un programa integral que aborda la cultura de seguridad, la prevención de errores de medicación, la farmacovigilancia y la gestión de riesgos en la práctica farmacéutica.
-
----
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza los protocolos de cada institución ni la decisión del equipo tratante. Ante una sospecha de intoxicación, la persona necesita atención de urgencias.
 
 ## Referencias
 
-1. World Health Organization. Medication Without Harm: WHO Global Patient Safety Challenge. Geneva: WHO; 2017.
-2. Institute for Safe Medication Practices. ISMP List of High-Alert Medications in Acute Care Settings. 2018.
-3. Naranjo CA, Busto U, Sellers EM, Sandor P, Ruiz I, Roberts EA, et al. A method for estimating the probability of adverse drug reactions. Clin Pharmacol Ther. 1981;30(2):239-45. doi: [10.1038/clpt.1981.154](https://doi.org/10.1038/clpt.1981.154). PMID: [7249508](https://pubmed.ncbi.nlm.nih.gov/7249508/).
-4. Reason J. Human error: models and management. BMJ. 2000;320(7237):768-70. doi: [10.1136/bmj.320.7237.768](https://doi.org/10.1136/bmj.320.7237.768). PMID: [10720363](https://pubmed.ncbi.nlm.nih.gov/10720363/).
-5. National Coordinating Council for Medication Error Reporting and Prevention. Taxonomy of Medication Errors. 2001.
+1. Hodkinson A, Tyler N, Ashcroft DM, Keers RN, Khan K, Phipps D, et al. Preventable medication harm across health care settings: a systematic review and meta-analysis. BMC Med. 2020;18(1):313. doi: [10.1186/s12916-020-01774-9](https://doi.org/10.1186/s12916-020-01774-9). PMID: [33153451](https://pubmed.ncbi.nlm.nih.gov/33153451/).
+2. Granados J, Amariles P, Botero-Aguirre JP, Ortiz-Cano NA, Valencia-Quintero AF, Salazar-Ospina A. Effect and associated factors of a clinical pharmacy model in the incidence of medication errors in the hospital Pablo Tobón Uribe eacpharmodel study: stepped wedge randomized controlled Trial (NCT03338725). Int J Clin Pharm. 2022;44(2):439-447. doi: [10.1007/s11096-021-01361-9](https://doi.org/10.1007/s11096-021-01361-9). PMID: [34977994](https://pubmed.ncbi.nlm.nih.gov/34977994/).
+3. Koyama AK, Maddox CS, Li L, Bucknall T, Westbrook JI. Effectiveness of double checking to reduce medication administration errors: a systematic review. BMJ Qual Saf. 2020;29(7):595-603. doi: [10.1136/bmjqs-2019-009552](https://doi.org/10.1136/bmjqs-2019-009552). PMID: [31391315](https://pubmed.ncbi.nlm.nih.gov/31391315/).
+4. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)
+5. Organización Mundial de la Salud. La OMS lanza una iniciativa mundial para reducir a la mitad los errores relacionados con la medicación en cinco años [Internet]. Ginebra: OMS; 29 mar 2017 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news/item/29-03-2017-who-launches-global-effort-to-halve-medication-related-errors-in-5-years)
+6. Assunção-Costa L, Costa de Sousa I, Alves de Oliveira MR, Ribeiro Pinto C, Machado JFF, Valli CG, et al. Drug administration errors in Latin America: A systematic review. PLoS One. 2022;17(8):e0272123. doi: [10.1371/journal.pone.0272123](https://doi.org/10.1371/journal.pone.0272123). PMID: [35925985](https://pubmed.ncbi.nlm.nih.gov/35925985/).
+7. Machado-Alba JE, Moncada JC, Moreno-Gutiérrez PA. Medication errors in outpatient care in Colombia, 2005-2013. Biomedica. 2016;36(2):251-7. doi: [10.7705/biomedica.v36i2.2693](https://doi.org/10.7705/biomedica.v36i2.2693). PMID: [27622486](https://pubmed.ncbi.nlm.nih.gov/27622486/).
+8. Reason J. Human error: models and management. BMJ. 2000;320(7237):768-70. doi: [10.1136/bmj.320.7237.768](https://doi.org/10.1136/bmj.320.7237.768). PMID: [10720363](https://pubmed.ncbi.nlm.nih.gov/10720363/).
+9. Westbrook JI, Woods A, Rob MI, Dunsmuir WT, Day RO. Association of interruptions with an increased risk and severity of medication administration errors. Arch Intern Med. 2010;170(8):683-90. doi: [10.1001/archinternmed.2010.65](https://doi.org/10.1001/archinternmed.2010.65). PMID: [20421552](https://pubmed.ncbi.nlm.nih.gov/20421552/).
+10. Crozier N, Robinson E, Murtagh NC, Coyne BD. Analysis of Intervention Employability in Pharmacy-Related Medication Safety Reports at a Tertiary Medical Center. Hosp Pharm. 2024;59(2):210-216. doi: [10.1177/00185787231207995](https://doi.org/10.1177/00185787231207995). PMID: [38450356](https://pubmed.ncbi.nlm.nih.gov/38450356/).
+11. Agency for Healthcare Research and Quality, PSNet. Human factors engineering [Internet]. Rockville (MD): AHRQ; [citado 31 dic 2026]. Disponible en: [psnet.ahrq.gov](https://psnet.ahrq.gov/primer/human-factors-engineering)
+12. Poon EG, Keohane CA, Yoon CS, Ditmore M, Bane A, Levtzion-Korach O, et al. Effect of bar-code technology on the safety of medication administration. N Engl J Med. 2010;362(18):1698-707. doi: [10.1056/NEJMsa0907115](https://doi.org/10.1056/NEJMsa0907115). PMID: [20445181](https://pubmed.ncbi.nlm.nih.gov/20445181/).
+13. Gates PJ, Hardie RA, Raban MZ, Li L, Westbrook JI. How effective are electronic medication systems in reducing medication error rates and associated harm among hospital inpatients? A systematic review and meta-analysis. J Am Med Inform Assoc. 2021;28(1):167-176. doi: [10.1093/jamia/ocaa230](https://doi.org/10.1093/jamia/ocaa230). PMID: [33164058](https://pubmed.ncbi.nlm.nih.gov/33164058/).
+14. Institute for Safe Medication Practices (ISMP). High-alert medications in acute care settings [Internet]. Plymouth Meeting (PA): ECRI; 2024 [citado 31 dic 2026]. Disponible en: [home.ecri.org](https://home.ecri.org/blogs/ismp-resources/high-alert-medications-in-acute-care-settings)
+15. Anjalee JAL, Rutter V, Samaranayake NR. Application of Failure Mode and Effect Analysis (FMEA) to improve medication safety: a systematic review. Postgrad Med J. 2021;97(1145):168-174. doi: [10.1136/postgradmedj-2019-137484](https://doi.org/10.1136/postgradmedj-2019-137484). PMID: [32843483](https://pubmed.ncbi.nlm.nih.gov/32843483/).
+16. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Farmacovigilancia: servicios en línea [Internet]. Bogotá: INVIMA; [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/farmacovigilancia)
+17. Colombia. Ministerio de Salud y Protección Social. Resolución 3100 de 2019, por la cual se definen los procedimientos y condiciones de inscripción de los prestadores de servicios de salud y de habilitación de los servicios de salud [Internet]. Diario Oficial 51.149; 26 nov 2019 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_3100_2019.htm)
+18. Murali M, Suppes SL, Feldman K, Goldman JL. Utilization of the Naranjo scale to evaluate adverse drug reactions at a free-standing children's hospital. PLoS One. 2021;16(1):e0245368. doi: [10.1371/journal.pone.0245368](https://doi.org/10.1371/journal.pone.0245368). PMID: [33439905](https://pubmed.ncbi.nlm.nih.gov/33439905/).
+19. Seger D, Barker K, McNaughton C. Misuse of the Naranjo Adverse Drug Reaction Probability Scale in toxicology. Clin Toxicol (Phila). 2013;51(6):461-6. doi: [10.3109/15563650.2013.811588](https://doi.org/10.3109/15563650.2013.811588). PMID: [23777343](https://pubmed.ncbi.nlm.nih.gov/23777343/).
+20. Lanoxin (digoxin) tablets and injection: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; versión de octubre de 2025 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707)
+21. Keers RN, Williams SD, Cooke J, Walsh T, Ashcroft DM. Impact of interventions designed to reduce medication administration errors in hospitals: a systematic review. Drug Saf. 2014;37(5):317-32. doi: [10.1007/s40264-014-0152-0](https://doi.org/10.1007/s40264-014-0152-0). PMID: [24760475](https://pubmed.ncbi.nlm.nih.gov/24760475/).

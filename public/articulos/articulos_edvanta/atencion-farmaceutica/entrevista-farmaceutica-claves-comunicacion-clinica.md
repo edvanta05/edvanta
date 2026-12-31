@@ -1,15 +1,15 @@
 ---
 title: "Entrevista farmacéutica: claves para una comunicación clínica efectiva"
 meta_title: "Técnicas de entrevista farmacéutica: guía de comunicación clínica"
-meta_description: "Aprende las claves de la entrevista farmacéutica: técnicas de comunicación, entrevista motivacional y obtención de información para mejorar los resultados clínicos."
+meta_description: "Entrevista farmacéutica paso a paso: fases, preguntas para una lista de medicamentos completa, situaciones difíciles, registro y caso docente."
 slug: "/articulos/entrevista-farmaceutica-claves-comunicacion-clinica"
 canonical: "https://edvanta.co/articulos/entrevista-farmaceutica-claves-comunicacion-clinica"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-08-05"
-date_modified: "2026-08-05"
-reading_time: "11 minutos"
+date_modified: "2026-12-31"
+reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico realizando una entrevista clínica a un paciente"
 og_title: "Entrevista farmacéutica: claves de comunicación clínica"
@@ -19,180 +19,217 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Entrevista farmacéutica: claves de comunicación clínica
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 5 de agosto de 2026  
-**Última actualización:** 5 de agosto de 2026  
-**Tiempo de lectura:** 11 minutos
-
-![Farmacéutico realizando una entrevista clínica a un paciente](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Entrevista farmacéutica: claves para una comunicación clínica efectiva
 
-La entrevista farmacéutica es mucho más que una recopilación de datos: es el instrumento principal para establecer una relación terapéutica, obtener información clínica relevante, identificar problemas relacionados con medicamentos y negociar un plan de cuidado con el paciente. Una entrevista bien conducida puede ser la diferencia entre un tratamiento que funciona y uno que fracasa.
+La entrevista farmacéutica es una conversación planeada para saber qué toma de verdad una persona, qué le preocupa y qué problema se puede resolver hoy. Funciona mejor con un orden fijo: abrir, dejar hablar, revisar cada medicamento, acordar y comprobar que se entendió.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Conducir una primera entrevista de principio a fin.
+- Obtener una lista de medicamentos completa, con dos fuentes.
+- Usar las frases que ayudan a que el paciente diga lo que calla.
+- Manejar cuatro situaciones difíciles.
+- Dejar un registro que otro colega pueda usar.
 
-1. [Fundamentos](#fundamentos-de-la-entrevista-farmacéutica)
-2. [Estructura de la entrevista](#estructura-de-la-entrevista)
-3. [Técnicas de comunicación](#técnicas-de-comunicación-clínica)
-4. [Entrevista motivacional](#entrevista-motivacional-en-farmacia)
-5. [Manejo de situaciones difíciles](#manejo-de-situaciones-difíciles)
-6. [Documentación](#documentación-de-la-entrevista)
-7. [Errores frecuentes](#errores-frecuentes-en-la-entrevista)
-8. [Formación recomendada](#formación-especializada)
+> **En resumen**
+>
+> - En una muestra de 112 consultas médicas grabadas, solo en el 36 % se le preguntó al paciente qué quería tratar. Cuando se le preguntó, en dos de cada tres casos lo interrumpieron, a los 11 segundos de mediana [1].
+> - Una lista de medicamentos confiable necesita al menos dos fuentes, y una es la entrevista [2].
+> - Preguntar «¿hay algo más?» funciona distinto según la palabra. Más abajo está cuál usar.
+> - En Colombia, la entrevista con el paciente es una de las herramientas de la atención farmacéutica [3].
 
-## Fundamentos de la entrevista farmacéutica
+Esta guía trata la primera entrevista completa. Si ya conoce al paciente y el problema es que no toma el tratamiento, siga con [técnicas de entrevista para mejorar la adherencia](/articulos/entrevista-farmaceutica-tecnicas-comunicacion).
 
-La entrevista farmacéutica se distingue de una conversación informal o de un interrogatorio clínico tradicional. Sus pilares son:
+## ¿Qué es la entrevista farmacéutica y quién la hace?
 
-- **Centrada en el paciente:** el foco está en la experiencia, preocupaciones y metas de la persona, no solo en la enfermedad.
-- **Estructurada pero flexible:** sigue una secuencia lógica pero se adapta a las respuestas y necesidades del paciente.
-- **Orientada a la acción:** busca identificar problemas y acordar soluciones, no solo recopilar datos.
-- **Basada en la confianza:** requiere un ambiente de respeto, confidencialidad y ausencia de juicio.
+Es el punto de partida del seguimiento. La Resolución 1403 de 2007 nombra cuatro herramientas de la atención farmacéutica: la entrevista, el perfil farmacoterapéutico, el trabajo sobre los problemas con los medicamentos y las intervenciones [3].
 
-## Estructura de la entrevista
+La atención farmacéutica está a cargo del químico farmacéutico. En droguerías solo se ofrece si las dirige uno, y el regente de farmacia puede apoyar. En servicios de baja complejidad, el regente y el auxiliar ayudan a recoger información, cada uno según su competencia [3].
 
-### Fase 1: Apertura y encuadre (2-3 minutos)
+La norma también pide comodidad para el usuario y privacidad de la información. Una entrevista en el mostrador, con fila detrás, no cumple ninguna de las dos.
 
-- Presentación del farmacéutico y su rol.
-- Explicación del propósito de la entrevista.
-- Confirmación de confidencialidad.
-- Estimación del tiempo requerido.
-- Pregunta abierta inicial: "Cuénteme, ¿cómo va con sus medicamentos?"
+## ¿Cómo se prepara antes de llamar al paciente?
 
-### Fase 2: Recopilación de información (10-15 minutos)
+Cinco minutos de preparación ahorran quince de preguntas.
 
-Utilizando el esquema de la historia farmacoterapéutica:
+1. Lea el diagnóstico, los últimos laboratorios y lo dispensado en seis meses.
+2. Marque lo que no cuadra: un medicamento sin diagnóstico, un retiro atrasado, dos nombres para lo mismo.
+3. Escriba **una** pregunta que no quiere dejar de hacer.
+4. Pida que traiga todo lo que usa: cajas, goteros, inhaladores, cremas y plantas.
+5. Asegure un lugar donde nadie más oiga.
 
-1. **Preocupación principal del paciente:** ¿qué es lo que más le preocupa de su tratamiento?
-2. **Historia de medicación actual:** todos los medicamentos (prescritos, automedicación, productos naturales), dosis, pauta, duración.
-3. **Experiencia con los medicamentos:** efectividad percibida, efectos adversos, dificultades.
-4. **Conocimiento del tratamiento:** ¿sabe para qué toma cada medicamento?
-5. **Adherencia:** ¿cómo toma realmente los medicamentos? Explorar sin juzgar.
-6. **Estilo de vida y creencias:** alimentación, ejercicio, consumo de alcohol/tabaco, creencias sobre la medicación.
-7. **Alergias y reacciones adversas previas.**
+## ¿Cuáles son las fases de la entrevista?
 
-### Fase 3: Identificación de problemas y necesidades (5 minutos)
+**Tabla 1.** Una primera entrevista en cinco pasos. Los tiempos son una propuesta de trabajo, no un estándar
 
-- Resumir lo encontrado y verificar con el paciente.
-- Identificar PRM, RNM y necesidades de información.
-- Priorizar junto con el paciente los problemas a abordar.
+| Fase | Tiempo | Qué hace | Frase que ayuda |
+|---|---|---|---|
+| Abrir | 2 min | Se presenta, dice para qué es y cuánto dura, pide permiso | «Soy la química farmacéutica. Quiero revisar con usted lo que toma. ¿Le parece bien?» |
+| Escuchar | 3 min | Una pregunta abierta y silencio | «¿Qué es lo que más le preocupa de su tratamiento?» |
+| Revisar | 10 min | Un medicamento a la vez | «Cuénteme cómo usa este, desde que se levanta» |
+| Acordar | 4 min | Elige con el paciente uno o dos problemas | «De todo esto, ¿por cuál empezamos?» |
+| Cerrar | 1 min | Comprueba y fija el próximo contacto | «¿Me cuenta con sus palabras qué va a hacer?» |
 
-### Fase 4: Plan de cuidado y acuerdo (5-10 minutos)
+La guía Calgary-Cambridge, creada para consultas médicas, ordena la conversación de forma parecida. Un estudio la aplicó a consultas de farmacéuticos y encontró que explicaban bien los pasos y cerraban bien. Fallaban en escuchar, en pedir el punto de vista del paciente y en usar el computador sin perderlo de vista [4]. Son buenos tres puntos para practicar.
 
-- Proponer intervenciones para cada problema identificado.
-- Negociar objetivos realistas y alcanzables.
-- Acordar un plan de seguimiento.
-- Verificar la comprensión del paciente: "Para asegurarme de que he sido claro, ¿podría contarme con sus palabras lo que hemos acordado?"
+### Los primeros segundos
 
-### Fase 5: Cierre (2 minutos)
+En las consultas grabadas, los pacientes que no fueron interrumpidos dijeron lo suyo en 6 segundos de mediana [1]. Dejar terminar casi nunca retrasa la consulta.
 
-- Resumen final de acuerdos.
-- Próxima cita o contacto.
-- Espacio para preguntas finales.
-- Agradecimiento.
+### La palabra que cambia la respuesta
 
-## Técnicas de comunicación clínica
+Un ensayo con 20 médicos comparó dos preguntas de cierre. «¿Hay **algo** más que quiera tratar hoy?» (en inglés, *something*) redujo en un 78 % las preocupaciones que quedaban sin atender. La versión con *anything*, que en español se parece a «¿nada más?», no se distinguió de no preguntar. Ninguna alargó la visita [5].
 
-### Preguntas abiertas vs. cerradas
+## ¿Cómo obtener una lista de medicamentos completa?
 
-Las preguntas abiertas invitan a la narración y revelan información que el paciente considera relevante:
+Se usa el método de la mejor historia farmacoterapéutica posible: entrevista más otra fuente. Un estudio en urgencias comparó las fuentes sueltas en 455 pacientes. El historial de la farmacia y la carta del médico general tenían, de mediana, tres diferencias por paciente cada uno. Más de la mitad de los errores fueron omisiones [6].
 
-- "¿Cómo describiría su experiencia con este medicamento?"
-- "¿Qué es lo que más le preocupa de su tratamiento?"
+**Tabla 2.** Preguntas para que no se escape nada, a partir de las guías reunidas en una revisión de 2026 [2]
 
-Las preguntas cerradas son útiles para confirmar datos específicos, pero no deben dominar la entrevista.
+| Qué busca | Pregunta |
+|---|---|
+| Lo de siempre | «¿Para qué lo toma? ¿Cuánto? ¿Cuándo fue la última vez?» |
+| Lo de vez en cuando | «¿Qué toma cuando le duele, cuando no duerme o cuando le arde el estómago?» |
+| Lo que no parece medicamento | «¿Usa gotas, cremas, parches, inhaladores o inyecciones?» |
+| Lo natural | «¿Vitaminas, tés, plantas o productos caseros?» |
+| Lo comprado en otro lado | «¿Compra algo en otra droguería o por internet?» |
+| Lo reciente | «¿Le empezaron, quitaron o cambiaron algo esta semana? ¿Por qué?» |
+| Alergias y malas experiencias | «¿Qué le pasó exactamente? ¿Hace cuánto?» |
+| Alcohol, cigarrillo y otras sustancias | «Le pregunto a todos, porque pueden chocar con los medicamentos» |
 
-### Escucha activa
+El paso siguiente es comparar esa lista con la orden médica. Está en la guía de [conciliación medicamentosa](/articulos/conciliacion-medicamentosa).
 
-Implica demostrar al paciente que estamos comprendiendo:
+## ¿Cómo hablar para que se entienda?
 
-- **Parafrasear:** "Si le entiendo bien, lo que me dice es que el enalapril le produce una tos que le molesta para dormir."
-- **Reflejar emociones:** "Noto que se siente frustrado porque no ve resultados."
-- **Resumir:** "Hemos hablado de tres temas principales: la tos con el enalapril, la dificultad para recordar la dosis de la noche y su preocupación por el costo del tratamiento."
-- **Lenguaje no verbal:** contacto visual, postura abierta, asentir.
+Decir «dos tabletas dos veces al día» parece claro. En un estudio con 395 adultos, el 70,7 % de quienes tenían baja lectura repitió bien esa instrucción, pero solo el 34,7 % pudo mostrar cuántas tabletas eran al día [7].
 
-### Empatía
+De ahí salen cuatro hábitos:
 
-La empatía no es simpatía. Es la capacidad de comprender la perspectiva del paciente sin necesariamente compartirla:
+- **Pida que muestre, no solo que repita.** «Sírvame aquí las de un día completo».
+- **Una idea por frase.** Primero qué es, luego cómo se usa, luego qué vigilar.
+- **Cambie la palabra técnica.** «Presión alta» en vez de «hipertensión no controlada».
+- **Escriba lo acordado** en una hoja, con letra grande.
 
-- "Debe ser difícil tomar tantos medicamentos todos los días."
-- "Entiendo que le preocupe que el medicamento pueda hacerle daño."
+### ¿Sirve pedirle que lo explique con sus palabras?
 
-## Entrevista motivacional en farmacia
+Sí, con expectativas realistas. Una revisión de 18 ensayos encontró que esta técnica mejoró la confianza del paciente y el cumplimiento a corto plazo, con certeza baja o muy baja. No mostró una mejoría clara del conocimiento [8].
 
-La entrevista motivacional (EM) es especialmente útil cuando el paciente muestra ambivalencia o resistencia al cambio. Sus principios fundamentales:
+Hágala como responsabilidad suya: «Quiero ver si yo lo expliqué bien». Nunca como examen.
 
-1. **Expresar empatía:** aceptar la ambivalencia como normal.
-2. **Desarrollar la discrepancia:** ayudar al paciente a ver la diferencia entre su situación actual y sus metas.
-3. **Evitar la discusión:** la resistencia es señal de cambiar de estrategia, no de insistir.
-4. **Rodar con la resistencia:** no confrontar directamente, sino explorar otras perspectivas.
-5. **Fomentar la autoeficacia:** reforzar la capacidad del paciente para lograr el cambio.
+## ¿Qué hacer en situaciones difíciles?
 
-Técnica OARS (Preguntas abiertas, Afirmaciones, Escucha reflexiva, Resúmenes):
+**Tabla 3.** Cuatro escenas frecuentes
 
-- **Open questions:** "¿Qué le gustaría lograr con su tratamiento?"
-- **Affirmations:** "Ha sido muy constante con sus controles, eso demuestra compromiso."
-- **Reflective listening:** "Parece que por un lado quiere controlar su presión, pero por otro le preocupan los efectos del medicamento."
-- **Summaries:** "Entonces, lo que hemos conversado es que..."
+| Situación | Evite | Pruebe |
+|---|---|---|
+| «No quiero tomar más pastillas» | Asustar con complicaciones | «¿Qué le hizo pensar en dejarlas?». Escuche. Informe al médico antes de cualquier cambio |
+| Pide un medicamento de fórmula sin fórmula | Discutir o ceder | «No se lo puedo entregar sin fórmula. Le ayudo a ver qué síntoma le preocupa y a dónde ir» |
+| Llega molesto por la espera | Explicarse de inmediato | «Tiene razón en estar cansado». Luego, una solución concreta con hora |
+| Responde el familiar | Ignorar a uno de los dos | «Gracias. Ahora quiero oírlo a usted, don Luis» |
 
-## Manejo de situaciones difíciles
+Sobre la segunda fila: el Decreto 780 de 2016 obliga a exigir la fórmula cuando el medicamento la requiere y prohíbe al dispensador recomendarle medicamentos al usuario [9].
 
-### Paciente que no quiere tomar medicamentos
+Si el paciente no oye bien o no habla español, consiga apoyo antes de empezar. No use a un niño como intérprete.
 
-Explorar las razones sin juzgar. Preguntar sobre experiencias previas, creencias y miedos. Ofrecer información neutral y basada en evidencia. Negociar un período de prueba.
+## ¿Qué se registra y cómo?
 
-### Paciente que exige un medicamento específico
+Escriba para el colega que no estuvo presente:
 
-Validar su preocupación, explicar los criterios de indicación, ofrecer alternativas si existen y, si no está indicado, explicar por qué de forma clara y respetuosa.
+- Fecha, lugar y quién respondió.
+- La lista de medicamentos, con las dos fuentes usadas.
+- Lo que preocupa al paciente, con sus palabras.
+- Problemas encontrados, en orden de importancia.
+- Lo que se acordó, quién lo hace y cuándo.
+- Lo que se informó al médico y su respuesta.
 
-### Paciente con barrera idiomática o cultural
+Son datos de salud. La Ley 1581 de 2012 los trata como datos sensibles y exige cuidado especial para su uso [10]. No los envíe por un chat personal. Para clasificar cada hallazgo, vea [cómo identificar y clasificar problemas farmacoterapéuticos](/articulos/problemas-farmacoterapeuticos-identificacion-clasificacion).
 
-Utilizar intérprete si es necesario. Explorar concepciones culturales sobre salud y medicamentos. Adaptar las explicaciones al marco de referencia del paciente.
+## Caso docente: la gota que nadie anotó
 
-### Paciente agresivo o muy ansioso
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-Mantener la calma, no tomar la agresión como algo personal, validar la emoción, ofrecer opciones y, si es necesario, posponer la entrevista.
+**Situación.** Mujer de 71 años con presión alta y asma, que en otra época la llevó dos veces al hospital. Viene por mareo. En la fórmula hay tres medicamentos, y dice que toma «todo juicioso».
 
-## Documentación de la entrevista
+**Paso 1. Pregunta abierta.** «¿Qué le preocupa?». Cuenta que se marea al levantarse y que este mes usó más el inhalador.
 
-La entrevista debe documentarse de forma estructurada en la historia farmacoterapéutica:
+**Paso 2. Revisar por categorías.** Al preguntar por gotas, recuerda unas para los ojos que le mandaron hace un mes. No están en la fórmula. La hija trae el frasco: timolol.
 
-- Fecha, hora y duración.
-- Motivo de la entrevista.
-- Información obtenida (medicación, adherencia, problemas identificados).
-- Intervenciones realizadas o propuestas.
-- Acuerdos con el paciente.
-- Plan de seguimiento.
+**Paso 3. Segunda fuente.** El historial de la otra droguería confirma la fecha de inicio.
 
-Utilizar un formato SOAP (Subjetivo, Objetivo, Análisis, Plan) o similar facilita la comunicación con otros profesionales.
+**Paso 4. Actuar.** El timolol en gotas puede pasar a la sangre, y su ficha lo contraindica en el asma bronquial grave, también si fue en el pasado [11]. El químico farmacéutico llama ese mismo día al oftalmólogo y al médico tratante. No le dice a la paciente que suspenda por su cuenta: le consigue una respuesta médica el mismo día y le explica cuándo ir a urgencias.
 
-## Errores frecuentes en la entrevista
+**Paso 5. Cerrar.** La señora repite con sus palabras qué va a esperar y a quién llamar.
 
-1. **Interrumpir al paciente:** estudios muestran que los profesionales interrumpen al paciente en promedio a los 18 segundos.
-2. **Usar lenguaje técnico sin explicar:** "tiene un PRM de seguridad por una interacción farmacocinética".
-3. **Juzgar:** "¿cómo es posible que no se tome el medicamento?".
-4. **Dar soluciones prematuras:** antes de entender completamente el problema.
-5. **No verificar la comprensión:** asumir que el paciente entendió.
-6. **Ignorar las señales emocionales:** cambiar de tema cuando el paciente expresa miedo o frustración.
-7. **Hacer la entrevista de pie o en un pasillo:** la falta de privacidad inhibe la comunicación.
+**Qué enseña el caso.** Ella no mintió. Nadie le había dicho que unas gotas también son un medicamento.
 
-## Formación especializada
+## ¿Cuándo consultar con el médico?
 
-La entrevista farmacéutica es una habilidad que se desarrolla con formación y práctica. Si deseas dominar las técnicas avanzadas de comunicación clínica, te recomendamos:
+La entrevista se detiene y se busca atención cuando aparece:
 
-**[Entrevista Farmacéutica Avanzada](https://go.hotmart.com/N107033004S?dp=1)** — Un programa completo que te enseñará a conducir entrevistas clínicas efectivas, aplicar entrevista motivacional y manejar situaciones complejas en la práctica farmacéutica.
+- **Urgencia inmediata:** dificultad para respirar, dolor en el pecho, confusión, desmayo, sangrado que no para, hinchazón de cara o lengua.
+- **Riesgo para la vida:** cualquier idea de hacerse daño. No deje sola a la persona. En Colombia, la Línea 106 orienta y da apoyo inicial en salud mental [12].
+- **Mismo día:** sospecha de reacción adversa seria, embarazo con un medicamento de riesgo o una dosis equivocada.
 
----
+## Preguntas frecuentes
+
+### ¿Cuánto debe durar una entrevista farmacéutica?
+
+Lo que alcance para un problema bien resuelto. Veinte minutos son una meta razonable para la primera. Si hay ocho medicamentos, es mejor citar dos veces que correr.
+
+### ¿Se puede hacer por teléfono o video?
+
+Sí, y las guías recientes ya la incluyen [2]. Confirme identidad, pregunte si puede hablar con privacidad y pida que tenga las cajas a la mano. Si oye mal, prefiera que venga.
+
+### ¿Un estudiante o un regente puede obtener la lista de medicamentos?
+
+Puede ayudar, con entrenamiento y verificación. En un estudio, estudiantes de último año de farmacia lograron listas sin errores importantes en el 71,4 % de los pacientes, y un farmacéutico las revisaba después [13].
+
+### ¿Qué pregunta no debería faltar?
+
+«¿Hay algo más que quiera que veamos hoy?». Va al final de la fase de escucha, no en la puerta.
+
+### ¿Existe un curso o capacitación en entrevista farmacéutica?
+
+En Edvanta, el [curso de comunicación asertiva](/curso-de-comunicacion-asertiva) trabaja la conversación y el [curso de servicio al cliente](/curso-de-servicio-al-cliente), el trato en el mostrador. Son parte de los [cursos y capacitaciones](/cursos) para químicos farmacéuticos y regentes. La técnica se afianza practicando: grabe una entrevista simulada con un colega y cuente cuántas veces interrumpió.
+
+## Lista de verificación
+
+- [ ] Leí la historia y lo dispensado antes de empezar.
+- [ ] Hay privacidad.
+- [ ] Me presenté y pedí permiso.
+- [ ] Hice una pregunta abierta y no interrumpí.
+- [ ] Pregunté por gotas, cremas, plantas y compras aparte.
+- [ ] Usé una segunda fuente.
+- [ ] El paciente eligió por dónde empezar.
+- [ ] Me mostró o explicó el plan.
+- [ ] Registré y avisé a quien corresponde.
+
+## Límites de esta guía
+
+Varios de los estudios citados son de consultas médicas en Estados Unidos, no de farmacias colombianas. Sirven como orientación. Los tiempos y las frases sin cita son propuestas docentes que cada servicio debe ajustar.
+
+## Para seguir aprendiendo
+
+- [Técnicas de entrevista para mejorar la adherencia](/articulos/entrevista-farmaceutica-tecnicas-comunicacion)
+- [Método Dáder paso a paso](/articulos/metodo-dader-seguimiento-farmacoterapeutico)
+- [Paciente polimedicado: manejo integral](/articulos/paciente-polidrogado-manejo-integral)
+
+## Aviso médico
+
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
 
 ## Referencias
 
-1. Miller WR, Rollnick S. Motivational Interviewing: Helping People Change. 3rd ed. New York: Guilford Press; 2013.
-2. Greenhill N, Anderson C, Avery A, Pilnick A. Analysis of pharmacist-patient communication using the Calgary-Cambridge guide. Patient Educ Couns. 2011;83(3):423-31. doi: [10.1016/j.pec.2011.04.036](https://doi.org/10.1016/j.pec.2011.04.036). PMID: [21640542](https://pubmed.ncbi.nlm.nih.gov/21640542/).
-3. Murad MS, et al. A meta-analysis of pharmaceutical care interventions to improve medication adherence. J Am Pharm Assoc. 2020;60(5):e64-e75.
-4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice: The Patient-Centered Approach to Medication Management. 3rd ed. New York: McGraw-Hill; 2012.
+1. Singh Ospina N, Phillips KA, Rodriguez-Gutierrez R, Castaneda-Guarderas A, Gionfriddo MR, Branda ME, et al. Eliciting the Patient's Agenda- Secondary Analysis of Recorded Clinical Encounters. J Gen Intern Med. 2019;34(1):36-40. doi: [10.1007/s11606-018-4540-5](https://doi.org/10.1007/s11606-018-4540-5). PMID: [29968051](https://pubmed.ncbi.nlm.nih.gov/29968051/).
+2. Ho JM, Tung JM, Watt A, Antoniou T, Yantha D, Hoffman C, et al. Best possible medication history interview guide: a rapid scoping review. BMJ Open Qual. 2026;15(1). doi: [10.1136/bmjoq-2025-004015](https://doi.org/10.1136/bmjoq-2025-004015). PMID: [41692512](https://pubmed.ncbi.nlm.nih.gov/41692512/).
+3. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)
+4. Greenhill N, Anderson C, Avery A, Pilnick A. Analysis of pharmacist-patient communication using the Calgary-Cambridge guide. Patient Educ Couns. 2011;83(3):423-31. doi: [10.1016/j.pec.2011.04.036](https://doi.org/10.1016/j.pec.2011.04.036). PMID: [21640542](https://pubmed.ncbi.nlm.nih.gov/21640542/).
+5. Heritage J, Robinson JD, Elliott MN, Beckett M, Wilkes M. Reducing patients' unmet concerns in primary care: the difference one word can make. J Gen Intern Med. 2007;22(10):1429-33. doi: [10.1007/s11606-007-0279-0](https://doi.org/10.1007/s11606-007-0279-0). PMID: [17674111](https://pubmed.ncbi.nlm.nih.gov/17674111/).
+6. Chen HH, Taylor SE, Harding AM, Taylor DM. Accuracy of medication information sources compared to the best possible medication history for patients presenting to the emergency department. Emerg Med Australas. 2018;30(5):654-661. doi: [10.1111/1742-6723.12965](https://doi.org/10.1111/1742-6723.12965). PMID: [29609221](https://pubmed.ncbi.nlm.nih.gov/29609221/).
+7. Davis TC, Wolf MS, Bass PF 3rd, Thompson JA, Tilson HH, Neuberger M, et al. Literacy and misunderstanding prescription drug labels. Ann Intern Med. 2006;145(12):887-94. doi: [10.7326/0003-4819-145-12-200612190-00144](https://doi.org/10.7326/0003-4819-145-12-200612190-00144). PMID: [17135578](https://pubmed.ncbi.nlm.nih.gov/17135578/).
+8. Vick JB, Pace R, Klimek-Johnson P, Rushton S, Roberts M, Lewinski A, et al. Teach-Back in Clinical Communication: A Systematic Review and Meta-analysis. J Gen Intern Med. 2026. doi: [10.1007/s11606-026-10678-y](https://doi.org/10.1007/s11606-026-10678-y). PMID: [42693371](https://pubmed.ncbi.nlm.nih.gov/42693371/).
+9. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+10. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cusimolol 5 mg/ml colirio en solución (timolol) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/55808/FT_55808.html)
+12. Ministerio de Salud y Protección Social (Colombia). Línea 106 [Internet]. Bogotá: Minsalud; [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx)
+13. Francis M, Deep L, Schneider CR, Moles RJ, Patanwala AE, Do LL, et al. Accuracy of best possible medication histories by pharmacy students: an observational study. Int J Clin Pharm. 2023;45(2):414-420. doi: [10.1007/s11096-022-01516-2](https://doi.org/10.1007/s11096-022-01516-2). PMID: [36515780](https://pubmed.ncbi.nlm.nih.gov/36515780/).

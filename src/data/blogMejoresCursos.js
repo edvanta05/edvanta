@@ -106,7 +106,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-diabetes-para-profesionales-de-la-salud',
     title: 'Cursos de diabetes para profesionales de la salud: online y con certificado',
-    seoTitle: 'Cursos de diabetes para profesionales de la salud 2026',
+    seoTitle: 'Cursos de diabetes para profesionales de la salud',
     description: 'Cursos de diabetes online con certificado: farmacoterapia con casos clínicos, endocrinología y nutrición, según tu rol en el equipo de salud.',
     readingTime: '7 min',
     image: '/img/escuelas/salud.webp',
@@ -140,7 +140,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-para-regentes-y-auxiliares-de-farmacia',
     title: 'Cursos para regentes y auxiliares de farmacia: en vivo, online y con certificado',
-    seoTitle: 'Cursos para regentes y auxiliares de farmacia (2026)',
+    seoTitle: 'Cursos para regentes y auxiliares de farmacia',
     description: 'Para auxiliares y regentes de farmacia: el curso en vivo de operación segura y cursos de servicio farmacéutico y farmacología con la primera unidad gratis.',
     readingTime: '7 min',
     image: '/img/publicos/profesionales.webp',
@@ -150,7 +150,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-antibioticos-y-resistencia-antimicrobiana',
     title: 'Cursos de antibióticos y resistencia antimicrobiana para profesionales de la salud',
-    seoTitle: 'Cursos de antibióticos y resistencia antimicrobiana 2026',
+    seoTitle: 'Cursos de antibióticos y resistencia antimicrobiana',
     description: 'Cursos para usar bien los antibióticos y trabajar en programas de optimización (PROA): uso prudente en español, stewardship y resistencia antimicrobiana.',
     readingTime: '6 min',
     image: '/img/escuelas/salud.webp',
@@ -170,7 +170,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-ingles-para-profesionales-de-la-salud',
     title: 'Cursos de inglés para profesionales de la salud y químicos farmacéuticos',
-    seoTitle: 'Cursos de inglés para profesionales de la salud (2026)',
+    seoTitle: 'Cursos de inglés para profesionales de la salud',
     description: 'Qué nivel de inglés piden las vacantes, cursos de inglés A1 a B2 y cursos de farmacia en inglés para practicar el vocabulario técnico.',
     readingTime: '6 min',
     image: '/img/publicos/profesionales.webp',
@@ -180,7 +180,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-farmacologia-gratis',
     title: 'Cursos de farmacología online para profesionales de la salud: opciones gratis y con certificado',
-    seoTitle: 'Cursos de farmacología gratis y con certificado (2026)',
+    seoTitle: 'Cursos de farmacología gratis y con certificado',
     description: 'Doce cursos de farmacología por sistemas y cuatro de farmacoterapia con la primera unidad gratis, y cursos de farmacocinética en Coursera y Edutin.',
     readingTime: '7 min',
     image: '/img/escuelas/salud.webp',
@@ -270,7 +270,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-talento-humano-y-liderazgo-en-salud',
     title: 'Cursos de talento humano, planeación estratégica y liderazgo para quienes dirigen en salud',
-    seoTitle: 'Cursos de talento humano y liderazgo en salud',
+    seoTitle: 'Cursos de talento humano y liderazgo para jefes en salud',
     description: 'Talento humano, reclutamiento, planeación estratégica y gestión del cambio en Edutin, y liderazgo en Edvanta con la primera unidad gratis.',
     readingTime: '8 min',
     image: '/img/publicos/instituciones.webp',
@@ -300,7 +300,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-claude-code',
     title: 'Cursos de Claude Code: cuáles tomar para programar y automatizar con IA',
-    seoTitle: 'Cursos de Claude Code: cuáles tomar en 2026',
+    seoTitle: 'Cursos de Claude Code: gratis, en español y cuál elegir',
     description: 'Los cursos de Claude Code de Udemy por nivel, en español e inglés, qué deberías aprender y cómo usarlo con seguridad en el sector salud.',
     readingTime: '8 min',
     image: '/img/clinico-digital.jpg',

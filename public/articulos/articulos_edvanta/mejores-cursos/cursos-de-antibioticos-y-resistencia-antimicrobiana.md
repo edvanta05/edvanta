@@ -1,108 +1,125 @@
 # Cursos de antibióticos y resistencia antimicrobiana para profesionales de la salud
 
-La resistencia a los antimicrobianos es una de las amenazas más serias para la salud pública: infecciones que antes se curaban con un antibiótico común hoy pueden requerir tratamientos de último recurso, o no tener tratamiento. Una parte del problema es el uso inadecuado de antibióticos, y ahí los profesionales de la salud, incluidos químicos farmacéuticos y regentes, tienen mucho que aportar. Esta guía reúne los cursos para formarte en uso prudente de antibióticos y programas de optimización, con enlaces directos para inscribirte.
+Para empezar en español, el curso con mejor ajuste es Uso prudente de antimicrobianos en el entorno hospitalario, de la Universidad Nacional de Colombia en Coursera. Si vas a trabajar en un programa de optimización (PROA), sigue con Antimicrobial Stewardship de Stanford y con farmacocinética clínica. Todos piden bases previas.
 
 > **En resumen**
 >
-> - Para empezar en español: Antibióticos: uso prudente, en Coursera.
-> - Para trabajar en un programa de optimización: Antibiotic Stewardship.
-> - Para entender el problema completo: Antimicrobial Resistance y The Social Dimensions of Antimicrobial Resistance.
+> - La resistencia bacteriana se asoció con 4,71 millones de muertes en 2021.
+> - En Colombia, las IPS deben tener un comité que incluya el PROA, con químico farmacéutico o regente según la complejidad.
+> - De los cinco cursos de esta guía, uno está en español y cuatro en inglés. Ninguno es de nivel principiante.
+> - Los programas educativos funcionan mejor cuando se combinan con auditoría, seguimiento y cambios en el proceso.
 
-## Por qué se forman los químicos farmacéuticos en esto
+## Por qué vale la pena formarse en esto
 
-Los programas de optimización del uso de antimicrobianos (PROA) son equipos de una institución de salud que revisan y mejoran cómo se prescriben los antibióticos. El químico farmacéutico aporta:
+En 2021 murieron 1,14 millones de personas por infecciones atribuibles a bacterias resistentes, y 4,71 millones de muertes estuvieron asociadas a esa resistencia. Desde 1990 las muertes bajaron más de la mitad en menores de cinco años y subieron más de 80 % en mayores de 70 [1].
 
-- **Validación de la prescripción:** indicación, dosis, vía y duración.
-- **Ajuste de dosis** según la función renal y, cuando aplica, según concentraciones medidas.
-- **Vigilancia del consumo** de antibióticos en el hospital, con indicadores.
-- **Educación** a pacientes y equipos sobre la automedicación y la adherencia.
+El problema también está en la esquina. En Bucaramanga, una encuesta de 2025 a 428 clientes de farmacias comunitarias encontró que el 90,7 % de quienes compraron antibióticos lo hizo sin fórmula; amoxicilina y azitromicina fueron los más vendidos [2]. La dispensación sin receta es frecuente en América del Sur: una revisión mundial la estimó en 78 % para la región [3].
 
-En el mostrador, la orientación al paciente que pide un antibiótico sin fórmula es también una forma de prevenir la resistencia.
+## Qué hace el químico farmacéutico en un PROA
 
-## Cursos recomendados
+La Resolución 2471 de 2022 adoptó los lineamientos colombianos de estos programas. Ordena que cada IPS conforme un comité de infecciones y resistencia. Lo integra, entre otros, un químico farmacéutico del servicio, o un regente en baja complejidad [4].
 
-| Curso | Plataforma | Idioma | Nivel | Inscribirte |
+Las tareas habituales son revisar indicación, dosis, vía y duración; ajustar según función renal o concentraciones medidas; seguir el consumo y capacitar al equipo. Los resultados respaldan esa presencia:
+
+- En urgencias, la intervención del farmacéutico se asoció con más prescripciones apropiadas (odds ratio de 3,47 en 22 estudios) [5].
+- Una revisión de 20 años, con 111 artículos, encontró mejor uso y menor consumo de antimicrobianos cuando participaba el farmacéutico [6].
+- En hospitales, las intervenciones para mejorar la prescripción subieron el cumplimiento de las políticas de 43 % a 58 % y acortaron el tratamiento cerca de dos días [7].
+
+## Cinco cursos comparados
+
+| Curso | Quién lo dicta | Idioma | Nivel y extensión | Inscribirte |
 |---|---|---|---|---|
-| [Antibióticos: uso prudente](/curso-de-antibioticos-uso-prudente) | Coursera | Español | Inicial | [Ver en Coursera](https://imp.i384100.net/k4b2xN) |
-| [Antibiotic Stewardship](/curso-de-antibiotic-stewardship) | Coursera | Inglés | Intermedio | [Ver en Coursera](https://imp.i384100.net/gRNX0r) |
-| [Antimicrobial Resistance](/curso-de-antimicrobial-resistance) | Coursera | Inglés | Intermedio | [Ver en Coursera](https://imp.i384100.net/aN6GEZ) |
-| [The Social Dimensions of Antimicrobial Resistance](/curso-de-the-social-dimensions-of-antimicrobial-resistance) | Coursera | Inglés | Inicial | [Ver en Coursera](https://imp.i384100.net/enBZmj) |
-| [Clinical Pharmacokinetics: Dosing and Monitoring](/curso-de-clinical-pharmacokinetics-dosing-and-monitoring) | Coursera | Inglés | Intermedio | [Ver en Coursera](https://imp.i384100.net/vDb6Ye) |
+| [Uso prudente de antimicrobianos en el entorno hospitalario](/curso-de-antibioticos-uso-prudente) | Universidad Nacional de Colombia | Español | Intermedio, 5 módulos | [Ver en Coursera](https://imp.i384100.net/k4b2xN) |
+| [Antibiotic Stewardship](/curso-de-antibiotic-stewardship) | Stanford | Inglés | Avanzado, 6 módulos, 6 horas | [Ver en Coursera](https://imp.i384100.net/gRNX0r) |
+| [Antimicrobial Resistance: theory and methods](/curso-de-antimicrobial-resistance) | Universidad Técnica de Dinamarca | Inglés | Intermedio, 8 módulos | [Ver en Coursera](https://imp.i384100.net/aN6GEZ) |
+| [The Social Dimensions of Antimicrobial Resistance](/curso-de-the-social-dimensions-of-antimicrobial-resistance) | Universidad de Ámsterdam | Inglés | Intermedio, 4 módulos | [Ver en Coursera](https://imp.i384100.net/enBZmj) |
+| [Clinical Pharmacokinetics: Dosing and Monitoring](/curso-de-clinical-pharmacokinetics-dosing-and-monitoring) | Taipei Medical University | Inglés | Intermedio, 7 módulos | [Ver en Coursera](https://imp.i384100.net/vDb6Ye) |
 
-En algunos cursos de Coursera puedes ver parte o todo el material sin pagar; el certificado tiene costo. Revisa las condiciones de cada uno.
+Datos de la página oficial de cada curso, consultada el 31 de diciembre de 2026. Los de Stanford y Dinamarca muestran traducción automática al español. La versión de Stanford en Coursera no entrega créditos de educación médica continua.
 
-## Cómo combinarlos
+### Cuál elegir según tu cargo
 
-1. **Empieza por Antibióticos: uso prudente,** en español, para tener el panorama.
-2. **Sigue con Antimicrobial Resistance** si quieres entender los mecanismos y la epidemiología.
-3. **Pasa a Antibiotic Stewardship** cuando vayas a participar en un programa de optimización.
-4. **Agrega farmacocinética clínica** si vas a ajustar dosis en el hospital.
-5. **Lee la dimensión social:** la resistencia no se resuelve solo con prescripción; también influyen el acceso, la cultura y la comunicación.
+- **Regente o farmacéutico de droguería:** el de la Universidad Nacional te da criterio, aunque sus ejemplos son hospitalarios. Complétalo con las guías por familia de antibióticos que aparecen más abajo.
+- **Farmacéutico hospitalario:** el de la Universidad Nacional y luego el de Stanford.
+- **Quien ajusta dosis:** farmacocinética clínica, que trabaja con fármacos como vancomicina y aminoglucósidos. La guía de consenso sobre monitorización de vancomicina en infecciones graves por *S. aureus* resistente a meticilina es lectura obligada en ese punto [8].
+- **Laboratorio o vigilancia:** el curso danés, por su enfoque en métodos.
+- **Salud pública y educación comunitaria:** el de dimensiones sociales.
 
-## Clases de antibióticos para estudiar
+## ¿Un curso cambia la práctica?
 
-Antes o después del curso, estas guías ordenan las familias y los mecanismos:
+Ayuda, con límites. El curso en línea de la Universidad de Dundee sobre optimización de antimicrobianos fue bien calificado; seis meses después, el 49 % de quienes respondieron la encuesta dijo haber aplicado alguna intervención. Los autores reconocen que medir su efecto real sigue siendo difícil [9].
 
-- [Betalactámicos: clasificación y mecanismo](/articulos/betalactamicos-clasificacion)
-- [Penicilinas: tipos, espectro y usos](/articulos/penicilinas-tipos-y-usos)
-- [Cefalosporinas: generaciones, espectro y usos](/articulos/cefalosporinas-generaciones)
-- [Macrólidos: mecanismo, espectro e interacciones](/articulos/macrolidos-antibioticos)
-- [Quinolonas: mecanismo, espectro y seguridad](/articulos/quinolonas-antibioticos)
-- [Tetraciclinas: mecanismo, espectro y precauciones](/articulos/tetraciclinas-antibioticos)
-- [Nitroimidazoles: metronidazol y secnidazol](/articulos/nitroimidazoles-metronidazol-secnidazol)
-- [Aminoglucósidos: mecanismo, espectro y toxicidad](/articulos/aminoglucosidos-antibioticos)
-- [Carbapenémicos: espectro, uso y resistencia](/articulos/carbapenemicos-antibioticos)
-- [Sulfonamidas: mecanismo, usos y seguridad](/articulos/sulfonamidas-antibioticos)
-- [Antibióticos de reserva: cuándo y cómo usarlos](/articulos/antibioticos-de-reserva)
+En farmacia comunitaria, una revisión de siete estudios halló mejor consejería y menos venta sin receta tras programas educativos, con ventaja para los que combinaban varias estrategias [10]. Una revisión Cochrane del mismo año fue más prudente: las intervenciones múltiples podrían no reducir la venta sin fórmula, con certeza muy baja [11].
+
+Leídas juntas, sugieren un camino: estudia, y al mismo tiempo cambia algo del proceso. Por ejemplo, un protocolo de respuesta para quien pide un antibiótico sin receta, y un registro de esas solicitudes.
+
+## Conceptos que debes dominar antes de empezar
+
+Los cursos asumen que reconoces familias, espectro y mecanismos. Repásalos en estas guías:
+
+- [Betalactámicos](/articulos/betalactamicos-clasificacion), [penicilinas](/articulos/penicilinas-tipos-y-usos), [cefalosporinas](/articulos/cefalosporinas-generaciones) y [carbapenémicos](/articulos/carbapenemicos-antibioticos)
+- [Macrólidos](/articulos/macrolidos-antibioticos), [tetraciclinas](/articulos/tetraciclinas-antibioticos) y [quinolonas](/articulos/quinolonas-antibioticos)
+- [Aminoglucósidos](/articulos/aminoglucosidos-antibioticos), [sulfonamidas](/articulos/sulfonamidas-antibioticos) y [nitroimidazoles](/articulos/nitroimidazoles-metronidazol-secnidazol)
+- [Antibióticos de reserva](/articulos/antibioticos-de-reserva)
+
+Conoce también la clasificación AWaRe de la OMS, que separa los antibióticos en Acceso, Vigilancia y Reserva para orientar qué usar primero y qué guardar [12]. La vas a encontrar en casi todos los indicadores de consumo.
 
 ## Formación de Edvanta que lo complementa
 
-- La guía [Stewardship farmacéutico (PROA)](/guia/stewardship-farmaceutico-proa), con el trabajo del químico farmacéutico en estos programas.
-- El curso gratuito de [Farmacología Renal](/curso-de-farmacologia-renal), útil para ajustar dosis en pacientes con función renal disminuida.
-- El artículo sobre [interacciones medicamentosas](/articulos/interacciones-medicamentosas-deteccion-manejo), frecuentes con algunos antibióticos.
-- El artículo sobre [amoxicilina: para qué sirve](/articulos/amoxicilina-para-que-sirve), para orientar a pacientes.
+El curso de [farmacología renal](/curso-de-farmacologia-renal) sirve para el ajuste de dosis en función renal disminuida: 5 unidades, 35 clases y 20 horas. La primera unidad se estudia sin costo; el curso completo es pago. La guía de [stewardship farmacéutico](/guia/stewardship-farmaceutico-proa) desarrolla el trabajo del farmacéutico dentro del programa.
 
-## Indicadores que maneja un programa de optimización
+Si tu institución está montando el comité, puedes pedir una [capacitación para el equipo](/instituciones). La misma Resolución 2471 le asigna a ese comité participar en la formación continua del personal [4].
 
-Si vas a participar en un PROA, te encontrarás con indicadores como estos. Entenderlos es parte de lo que enseñan los cursos de stewardship:
+## Qué decirle a quien pide un antibiótico sin fórmula
 
-- **Consumo de antibióticos,** expresado con frecuencia en dosis diarias definidas por cada 100 camas-día, para comparar en el tiempo y entre servicios.
-- **Porcentaje de prescripciones con indicación y duración documentadas.**
-- **Desescalamiento:** cuántos tratamientos de amplio espectro se ajustan a uno más dirigido cuando llegan los cultivos.
-- **Paso de la vía intravenosa a la oral** cuando el paciente lo permite.
-- **Intervenciones farmacéuticas aceptadas,** como ajustes de dosis según la función renal.
+- **Para el resfriado no sirven.** La revisión Cochrane actualizada en 2025 no encontró beneficio, y en adultos sí más efectos adversos que con placebo [13].
+- **El tiempo de tratamiento lo define quien formula.** No lo acortes ni lo alargues por tu cuenta, y consulta si aparecen efectos adversos o no mejoras.
+- **No guardes sobrantes ni los compartas.** La próxima infección puede ser distinta.
+- **Si hay dificultad para respirar, confusión, dolor intenso o fiebre que no cede,** la respuesta es atención médica, no otra caja.
 
-Un tablero sencillo con estos indicadores ayuda a mostrar resultados al comité. La guía sobre [para qué sirve Power BI en salud y farmacia](/articulos/power-bi-para-que-sirve-en-salud-y-farmacia) explica cómo construirlo.
+En Colombia, el dispensador debe exigir la fórmula de los medicamentos rotulados «Venta bajo fórmula médica» [14]. Decir que no, y explicar por qué, forma parte del trabajo.
 
-## Mensajes clave para orientar al paciente
-
-- **Los antibióticos no sirven para la gripa ni para el resfriado,** que son causados por virus.
-- **Hay que terminar el tratamiento como lo indicó el médico,** aunque los síntomas mejoren.
-- **No se deben guardar sobrantes ni compartir antibióticos.**
-- **La automedicación con antibióticos** contribuye a la resistencia y puede ocultar infecciones que necesitan otro tratamiento.
-
-El artículo sobre [gripa, resfriado o COVID: diferencias](/articulos/gripa-resfriado-o-covid-diferencias) ayuda a explicar por qué un antibiótico no sirve para una infección viral.
-
-> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado de Edvanta; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Coursera; confirma precio y certificado en la plataforma.
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Coursera. Confirma precio y certificado en la plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Hay un curso de uso prudente de antibióticos en español?
 
-Sí. Antibióticos: uso prudente, en Coursera, está en español y tiene nivel inicial.
+Sí. El de la Universidad Nacional de Colombia en Coursera se dicta en español, tiene cinco módulos y nivel intermedio.
 
-### ¿Qué es un programa de optimización de antimicrobianos?
+### ¿Qué es un PROA?
 
-Es un programa de una institución de salud, con un equipo interdisciplinario, que revisa y mejora la prescripción de antibióticos para obtener mejores resultados y frenar la resistencia.
-
-### ¿Qué curso sirve para trabajar en un PROA?
-
-Antibiotic Stewardship es el más específico. Combínalo con farmacocinética clínica si vas a ajustar dosis.
+Es un programa de optimización del uso de antimicrobianos. Un equipo de la institución revisa cómo se prescriben, propone ajustes y mide el resultado. En Colombia lo regula la Resolución 2471 de 2022 [4].
 
 ### ¿Los cursos de Coursera sobre antibióticos son gratis?
 
-Algunos permiten ver material sin pagar; el certificado y algunos programas tienen costo. Revisa las condiciones de cada curso.
+Las condiciones dependen de cada curso y pueden cambiar. Coursera los incluye en su suscripción; revisa en la página qué puedes ver sin pagar y cuánto cuesta el certificado.
 
-### ¿Por qué los antibióticos no sirven para la gripa?
+### ¿Necesito saber microbiología?
 
-Porque la gripa y el resfriado son causados por virus, y los antibióticos actúan contra bacterias.
+Sí, lo básico: diferencias entre grampositivos y gramnegativos, qué dice un antibiograma y qué es la concentración mínima inhibitoria. Si no lo recuerdas, dedica una semana a repasarlo.
+
+### ¿Un regente puede participar en un PROA?
+
+La Resolución 2471 prevé un regente de farmacia en el comité de las instituciones de baja complejidad [4]. Sus aportes típicos son el registro de consumo, la verificación de existencias y la educación al usuario.
+
+## Siguiente paso
+
+Cuenta durante una semana cuántas personas piden un antibiótico sin fórmula en tu mostrador, o cuántas prescripciones de tu servicio no dicen la duración. Ese número te dirá si necesitas primero un curso, un protocolo o los dos.
+
+## Referencias
+
+1. GBD 2021 Antimicrobial Resistance Collaborators. Global burden of bacterial antimicrobial resistance 1990-2021: a systematic analysis with forecasts to 2050. Lancet. 2024;404(10459):1199-1226. doi: [10.1016/S0140-6736(24)01867-1](https://doi.org/10.1016/S0140-6736%2824%2901867-1). PMID: [39299261](https://pubmed.ncbi.nlm.nih.gov/39299261/).
+2. Caamaño-López JC, Torres-Chaverra RJ, Fonseca-Meneses AN, Pérez-Cujia EJ, Domínguez-Quintero V, Ortiz-Centeno HY, et al. High prevalence of antibiotic purchase without prescription in community pharmacies in Bucaramanga, Colombia. IJID Reg. 2026;20:100956. doi: [10.1016/j.ijregi.2026.100956](https://doi.org/10.1016/j.ijregi.2026.100956). PMID: [42602623](https://pubmed.ncbi.nlm.nih.gov/42602623/).
+3. Auta A, Hadi MA, Oga E, Adewuyi EO, Abdu-Aguye SN, Adeloye D, et al. Global access to antibiotics without prescription in community pharmacies: A systematic review and meta-analysis. J Infect. 2019;78(1):8-18. doi: [10.1016/j.jinf.2018.07.001](https://doi.org/10.1016/j.jinf.2018.07.001). PMID: [29981773](https://pubmed.ncbi.nlm.nih.gov/29981773/).
+4. Colombia. Ministerio de Salud y Protección Social. Resolución 2471 de 2022, por medio de la cual se adoptan los lineamientos técnicos para los Programas de Prevención, Vigilancia y Control de las Infecciones Asociadas a la Atención en Salud y de Optimización del Uso de Antimicrobianos (PROA) [Internet]. Bogotá: Minsalud; 9 dic 2022 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No.%202471%20de%202022.pdf)
+5. Kooda K, Canterbury E, Bellolio F. Impact of Pharmacist-Led Antimicrobial Stewardship on Appropriate Antibiotic Prescribing in the Emergency Department: A Systematic Review and Meta-Analysis. Ann Emerg Med. 2022;79(4):374-387. doi: [10.1016/j.annemergmed.2021.11.031](https://doi.org/10.1016/j.annemergmed.2021.11.031). PMID: [35039180](https://pubmed.ncbi.nlm.nih.gov/35039180/).
+6. Nampoothiri V, Hisham M, Mbamalu O, Mohamed ZU, Singh SK, Charani E. Evolution of pharmacist roles in antimicrobial stewardship: A 20-year systematic review. Int J Infect Dis. 2025;151:107306. doi: [10.1016/j.ijid.2024.107306](https://doi.org/10.1016/j.ijid.2024.107306). PMID: [39551088](https://pubmed.ncbi.nlm.nih.gov/39551088/).
+7. Davey P, Marwick CA, Scott CL, Charani E, McNeil K, Brown E, et al. Interventions to improve antibiotic prescribing practices for hospital inpatients. Cochrane Database Syst Rev. 2017;2(2):CD003543. doi: [10.1002/14651858.CD003543.pub4](https://doi.org/10.1002/14651858.CD003543.pub4). PMID: [28178770](https://pubmed.ncbi.nlm.nih.gov/28178770/).
+8. Rybak MJ, Le J, Lodise TP, Levine DP, Bradley JS, Liu C, et al. Therapeutic monitoring of vancomycin for serious methicillin-resistant Staphylococcus aureus infections: A revised consensus guideline and review by the American Society of Health-System Pharmacists, the Infectious Diseases Society of America, the Pediatric Infectious Diseases Society, and the Society of Infectious Diseases Pharmacists. Am J Health Syst Pharm. 2020;77(11):835-864. doi: [10.1093/ajhp/zxaa036](https://doi.org/10.1093/ajhp/zxaa036). PMID: [32191793](https://pubmed.ncbi.nlm.nih.gov/32191793/).
+9. Sneddon J, Barlow G, Bradley S, Brink A, Chandy SJ, Nathwani D. Development and impact of a massive open online course (MOOC) for antimicrobial stewardship. J Antimicrob Chemother. 2018;73(4):1091-1097. doi: [10.1093/jac/dkx493](https://doi.org/10.1093/jac/dkx493). PMID: [29340600](https://pubmed.ncbi.nlm.nih.gov/29340600/).
+10. Vieira de Souza E, Santos Caxico-Vieira LJ, da Silva Moura MAJ, Stancine Santos Rocha K, Cerqueira-Santos S, de Oliveira Santos Silva R, et al. Effectiveness of educational interventions in improving antimicrobial dispensing by community pharmacists: a systematic review. BMC Med Educ. 2025;25(1):1140. doi: [10.1186/s12909-025-07309-1](https://doi.org/10.1186/s12909-025-07309-1). PMID: [40753242](https://pubmed.ncbi.nlm.nih.gov/40753242/).
+11. Thandar MM, Baba T, Matsuoka S, Ota E. Interventions to reduce non-prescription antimicrobial sales in community pharmacies. Cochrane Database Syst Rev. 2025;1(1):CD013722. doi: [10.1002/14651858.CD013722.pub2](https://doi.org/10.1002/14651858.CD013722.pub2). PMID: [39878150](https://pubmed.ncbi.nlm.nih.gov/39878150/).
+12. Moja L, Zanichelli V, Mertz D, Gandra S, Cappello B, Cooke GS, et al. WHO's essential medicines and AWaRe: recommendations on first- and second-choice antibiotics for empiric treatment of clinical infections. Clin Microbiol Infect. 2024;30 Suppl 2:S1-S51. doi: [10.1016/j.cmi.2024.02.003](https://doi.org/10.1016/j.cmi.2024.02.003). PMID: [38342438](https://pubmed.ncbi.nlm.nih.gov/38342438/).
+13. Kenealy T, Arroll B. Antibiotics for the common cold and acute purulent rhinitis. Cochrane Database Syst Rev. 2025;11(11):CD000247. doi: [10.1002/14651858.CD000247.pub4](https://doi.org/10.1002/14651858.CD000247.pub4). PMID: [41277585](https://pubmed.ncbi.nlm.nih.gov/41277585/).
+14. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)

@@ -1,15 +1,15 @@
 ---
 title: "Técnicas de entrevista farmacéutica para mejorar la adherencia"
 meta_title: "Técnicas de entrevista farmacéutica para mejorar la adherencia"
-meta_description: "Aprende técnicas de comunicación efectiva para la entrevista farmacéutica: escucha activa, preguntas abiertas, entrevista motivacional y manejo de barreras de adherencia."
+meta_description: "Técnicas de entrevista farmacéutica para la adherencia: preguntas sin culpa, entrevista motivacional, cuestionario de Morisky y casos docentes."
 slug: "/articulos/entrevista-farmaceutica-tecnicas-comunicacion"
 canonical: "https://edvanta.co/articulos/entrevista-farmaceutica-tecnicas-comunicacion"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico realizando una entrevista clínica con un paciente para evaluar la adherencia terapéutica"
 og_title: "Técnicas de entrevista farmacéutica para mejorar la adherencia"
@@ -19,283 +19,226 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Entrevista farmacéutica
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico realizando una entrevista clínica con un paciente para evaluar la adherencia terapéutica](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Técnicas de entrevista farmacéutica para mejorar la adherencia
 
-La entrevista farmacéutica es la herramienta principal para obtener información sobre el uso real de los medicamentos, identificar barreras de adherencia y construir una relación terapéutica efectiva. Una entrevista bien conducida puede revelar problemas que ningún software de interacciones detectaría [1].
+Para mejorar la adherencia, la entrevista debe responder una pregunta: ¿por qué esta persona no toma el medicamento como se acordó? El olvido, el miedo, el costo y los efectos adversos piden soluciones distintas. Preguntar sin culpar, escuchar y pactar un solo cambio funciona mejor que repetir la instrucción.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Preguntar por las dosis perdidas sin que el paciente mienta por pena.
+- Distinguir si no puede, no quiere o no sabe.
+- Usar las cuatro herramientas de la entrevista motivacional.
+- Interpretar bien el cuestionario de Morisky-Green-Levine.
+- Elegir una intervención que corresponda a la causa.
 
-1. [Fundamentos de la comunicación clínica](#fundamentos)
-2. [Estructura de la entrevista farmacéutica](#estructura)
-3. [Tipos de preguntas](#tipos-de-preguntas)
-4. [Entrevista motivacional](#entrevista-motivacional)
-5. [Evaluación de la adherencia](#evaluación-de-la-adherencia)
-6. [Manejo de barreras](#manejo-de-barreras)
-7. [Casos prácticos](#casos-prácticos)
-8. [Errores de comunicación](#errores-de-comunicación)
-9. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Entre el 30 % y el 50 % de los medicamentos para enfermedades crónicas no se toman como se formularon [1].
+> - La entrevista motivacional ayuda, pero su efecto promedio es pequeño [2].
+> - Las personas con más dudas sobre un medicamento lo toman menos [3]. Por eso hay que preguntar por las dudas.
+> - Ninguna técnica sirve si el problema es que el medicamento cuesta demasiado o no llega.
 
-## Fundamentos
+Si es la primera vez que ve al paciente, empiece por la guía de [entrevista farmacéutica paso a paso](/articulos/entrevista-farmaceutica-claves-comunicacion-clinica). Esta trata lo que sigue.
 
-La comunicación clínica efectiva se basa en tres pilares:
+## ¿Cómo preguntar por las dosis perdidas?
 
-### 1. Escucha activa
+La mayoría de la gente quiere quedar bien. Si usted pregunta «¿se toma todo juicioso?», ya dio la respuesta.
 
-No es simplemente oír. Implica prestar atención plena, observar el lenguaje no verbal, hacer pausas, parafrasear y validar las emociones del paciente. La escucha activa transmite respeto y construye confianza.
+**Tabla 1.** La misma pregunta, con y sin culpa
 
-### 2. Empatía
-
-La empatía clínica es la capacidad de comprender la experiencia del paciente desde su perspectiva, sin juzgar. No significa estar de acuerdo, sino reconocer y validar sus sentimientos y preocupaciones.
-
-### 3. Comunicación centrada en el paciente
-
-El paciente es el experto en su propia vida. El farmacéutico aporta el conocimiento técnico. La entrevista debe ser un diálogo, no un interrogatorio.
-
-## Estructura de la entrevista farmacéutica
-
-### Fase 1. Apertura (2-3 minutos)
-
-- Saludo y presentación
-- Explicación del propósito de la entrevista
-- Creación de un ambiente de confianza
-- Verificación de la disposición del paciente
-
-**Ejemplo:** "Buenos días, Sra. García. Soy Karla Hernández, farmacéutica. Me gustaría dedicar unos minutos a revisar juntos su tratamiento para asegurarnos de que está funcionando bien y resolver cualquier duda que tenga. ¿Le parece bien?"
-
-### Fase 2. Exploración (10-15 minutos)
-
-- Indagación sobre problemas de salud y preocupaciones
-- Revisión de cada medicamento
-- Exploración del uso real (no el prescrito)
-- Identificación de efectos adversos
-- Detección de barreras de adherencia
-
-### Fase 3. Respuesta empática y educación (5-10 minutos)
-
-- Validación de las preocupaciones del paciente
-- Información adaptada a su nivel de comprensión
-- Resolución de dudas
-- Refuerzo positivo de conductas adecuadas
-
-### Fase 4. Acuerdo y cierre (3-5 minutos)
-
-- Resumen de lo acordado
-- Verificación de la comprensión (técnica teach-back)
-- Plan de seguimiento
-- Despedida y puerta abierta para futuras consultas
-
-## Tipos de preguntas
-
-### Preguntas abiertas
-
-Invitan a una respuesta amplia y narrativa. Son ideales para la fase de exploración.
-
-- "Cuénteme cómo usa sus medicamentos en un día normal"
-- "¿Qué efectos ha notado desde que empezó este tratamiento?"
-- "¿Hay algo de su tratamiento que le preocupe?"
-
-### Preguntas cerradas
-
-Buscan información específica. Útiles para confirmar datos concretos.
-
-- "¿Toma la metformina con las comidas?"
-- "¿Ha tenido algún episodio de mareo esta semana?"
-
-### Preguntas circulares
-
-Exploran la perspectiva de terceros significativos.
-
-- "¿Qué opina su familia sobre este tratamiento?"
-- "¿Cómo describiría su médico su control de la diabetes?"
-
-### Preguntas de verificación (teach-back)
-
-Confirman que el paciente ha comprendido la información.
-
-- "Para asegurarme de que he sido clara, ¿podría explicarme con sus palabras cómo va a tomar este medicamento?"
-
-## Entrevista motivacional
-
-La entrevista motivacional es un estilo de comunicación colaborativa orientada a fortalecer la motivación y el compromiso con el cambio. Desarrollada por Miller y Rollnick, es especialmente útil en pacientes con baja adherencia [2].
-
-### Principios RULE
-
-| Principio | Significado | Aplicación |
-|---|---|---|
-| R (Resist) | Resistir el reflejo de corregir | No decir "lo está haciendo mal" |
-| U (Understand) | Comprender la motivación del paciente | Explorar sus razones para no tomar el medicamento |
-| L (Listen) | Escuchar con empatía | Validar sus preocupaciones |
-| E (Empower) | Empoderar al paciente | Reforzar su capacidad de cambio |
-
-### Herramientas OARS
-
-| Herramienta | Descripción | Ejemplo |
-|---|---|---|
-| Open questions | Preguntas abiertas | "¿Qué le gustaría conseguir con su tratamiento?" |
-| Affirmations | Afirmaciones | "Me impresiona su constancia con la dieta" |
-| Reflections | Reflejos | "Parece que le preocupa depender de la insulina" |
-| Summaries | Resúmenes | "Si he entendido bien, lo que más le cuesta es..." |
-
-## Evaluación de la adherencia
-
-### Métodos directos
-
-- Determinación de niveles plasmáticos del fármaco o metabolitos
-- Monitorización de marcadores biológicos (INR, HbA1c)
-- Observación directa de la administración
-
-### Métodos indirectos
-
-| Método | Ventajas | Limitaciones |
-|---|---|---|
-| Test de Morisky-Green (4 ítems) | Rápido, validado | Subjetivo, sobreestima adherencia |
-| Test de Haynes-Sackett | Sencillo | Poco sensible |
-| Recuento de comprimidos | Objetivo | No confirma ingesta real |
-| Registros de dispensación | Poblacional | No mide uso real |
-| Cuestionario SMAQ | Validado en español | Requiere tiempo |
-
-### Test de Morisky-Green
-
-1. ¿Olvida alguna vez tomar sus medicamentos?
-2. ¿Toma sus medicamentos a la hora indicada?
-3. Cuando se encuentra bien, ¿deja de tomar su medicación?
-4. Si alguna vez le sienta mal, ¿deja de tomar la medicación?
-
-**Interpretación:** Cada "Sí" = 0 puntos, cada "No" = 1 punto. Puntuación 4 = adherente; <4 = no adherente.
-
-## Manejo de barreras
-
-### Barreras relacionadas con el paciente
-
-| Barrera | Estrategia |
+| Cierra la conversación | La abre |
 |---|---|
-| Olvidos | Asociar toma a rutinas diarias; alarmas; pastilleros |
-| Creencias erróneas | Educación personalizada; abordar mitos con evidencia |
-| Baja alfabetización en salud | Lenguaje sencillo; material visual; teach-back |
-| Deterioro cognitivo | Implicar al cuidador; simplificar pauta |
-| Falta de motivación | Entrevista motivacional; objetivos personalizados |
+| «¿Por qué no se lo toma?» | «A casi todos se nos pasa una dosis. ¿Cuántas se le pasaron esta semana?» |
+| «Usted sabe que eso es peligroso» | «¿Qué ha notado los días que no lo toma?» |
+| «¿Entendió?» | «¿Me muestra cómo lo usa en un día normal?» |
+| «Tiene que ser más responsable» | «¿Qué es lo más difícil de este tratamiento?» |
 
-### Barreras relacionadas con el medicamento
+Vale la pena preguntar. En un estudio clásico con 134 hombres con presión alta, el 90 % de quienes admitieron fallar de verdad estaba fallando. El error iba para el otro lado: en promedio, los pacientes sobreestimaron su cumplimiento en un 17 % [4]. En la práctica, **crea el «sí, se me pasa» y verifique el «no, nunca».**
 
-| Barrera | Estrategia |
+## ¿No puede, no quiere o no sabe?
+
+**Tabla 2.** De la causa a la intervención
+
+| Lo que oye | Tipo de barrera | Qué ofrecer |
+|---|---|---|
+| «Se me olvida la de la noche» | No puede recordarlo | Unirla a una rutina fija; alarma; pastillero o empaque por días |
+| «Son demasiadas» | Pauta compleja | Preguntar al médico si se puede simplificar |
+| «Me cae mal» | Efecto adverso | Informar al médico y reportar; nunca aguantar en silencio |
+| «Me da miedo que me dañe» | Creencia o preocupación | Explorar de dónde viene, dar un dato claro |
+| «Ya me siento bien» | No percibe la necesidad | Explicar qué hace el medicamento cuando no se siente nada |
+| «No me alcanza» o «no me lo entregaron» | Acceso | Trabajo social, EPS, revisar con el médico otra opción cubierta |
+| «Creí que era solo por un mes» | No sabe | Aclarar duración y anotar fechas |
+
+Algunas respuestas tienen respaldo medido:
+
+- **Menos tomas al día.** Pasar de varias dosis diarias a una mejoró el cumplimiento en un conjunto de metaanálisis [5].
+- **Combinaciones en una tableta.** En 61 estudios, la probabilidad de cumplir fue 1,29 veces mayor que con las mismas sustancias por separado, con mucha diferencia entre estudios [6].
+- **Empaques por dosis.** Funcionaron más con blísteres y entregados en farmacias. Funcionaron menos en personas mayores o con deterioro cognitivo [7]. No basta con entregar el pastillero: alguien debe llenarlo.
+
+La decisión de cambiar dosis, horario o medicamento es del médico. Su papel es llevarle el problema ya entendido.
+
+## ¿Qué es la entrevista motivacional?
+
+Es un estilo de conversación en colaboración para fortalecer la motivación y el compromiso de la persona con un cambio [2]. La idea central: los argumentos que mueven son los que dice el paciente, no los suyos.
+
+### Las cuatro herramientas
+
+**Tabla 3.** Ejemplos con un mismo paciente, que dejó la pastilla del colesterol
+
+| Herramienta | Ejemplo |
 |---|---|
-| Efectos adversos | Ajuste de dosis; cambio de horario; alternativa terapéutica |
-| Pauta compleja | Simplificación; combinaciones a dosis fijas |
-| Vía de administración difícil | Entrenamiento en técnica; dispositivos adaptados |
-| Costo | Alternativas genéricas; programas de acceso |
+| Pregunta abierta | «¿Qué lo llevó a dejarla?» |
+| Afirmación | «Vino hasta aquí a contarlo. Eso muestra que le importa» |
+| Reflejo | «Por un lado no quiere otro susto del corazón, y por otro le duelen las piernas» |
+| Resumen | «Entonces: la dejó por el dolor, le preocupa un infarto y quisiera saber si hay otra opción» |
 
-### Barreras relacionadas con el sistema
+### Una regla útil: preguntar, informar, preguntar
 
-| Barrera | Estrategia |
-|---|---|
-| Múltiples prescriptores | Conciliación; comunicación entre niveles |
-| Falta de seguimiento | Citas programadas; telefarmacia |
-| Información contradictoria | Mensajes coordinados con el equipo |
+1. «¿Qué ha oído de este medicamento?»
+2. «¿Le puedo contar qué se sabe?». Un solo dato.
+3. «¿Cómo lo ve usted ahora?»
 
-## Casos prácticos
+### ¿Funciona?
 
-### Caso 1: Paciente que omite dosis por efectos adversos
+Un metaanálisis de 17 ensayos encontró un 17 % más de probabilidad de cumplir que en el grupo de comparación; diez de ellos eran sobre tratamiento del VIH [8]. Otro, con 16 ensayos en enfermedades crónicas, midió un efecto pequeño. Fue mejor cara a cara que solo por teléfono, y cuando alguien acompañaba y corregía a quien entrevistaba [2].
 
-**Situación:** Mujer de 55 años con hipertensión. Toma enalapril pero lo suspende con frecuencia porque le produce tos.
+En farmacéuticos, una revisión de 45 estudios publicada en 2026 encontró resultados positivos o neutros. Ninguno empeoró. Los más claros fueron en presión alta, colesterol y cigarrillo [9].
 
-**Entrevista:**
-- Farmacéutico: "He notado que a veces no toma el enalapril. ¿Puede contarme qué sucede?"
-- Paciente: "Es que me da una tos muy molesta, sobre todo por la noche. Prefiero no tomarlo."
-- Farmacéutico: "Entiendo. La tos es un efecto conocido de este medicamento y debe ser muy incómodo. ¿Le importaría que comentara con su médico la posibilidad de cambiar a otro antihipertensivo que no produce tos?"
-- Paciente: "No sabía que había otras opciones. Sí, por favor."
+Sea franco con las expectativas. Una revisión Cochrane concluyó que los métodos para mejorar la adherencia son en su mayoría complejos y poco eficaces, y que ni los mejores lograron grandes cambios [10].
 
-**Resultado:** Cambio a ARA-II. Desaparición de la tos. Adherencia recuperada.
+## ¿Cómo se mide la adherencia?
 
-### Caso 2: Paciente con creencias limitantes
+Combine siempre dos métodos. Preguntar es lo más práctico, pero suele dar cifras más optimistas que los frascos electrónicos o los registros de entrega [1].
 
-**Situación:** Hombre de 60 años con diabetes tipo 2. No toma metformina porque "los medicamentos dañan el riñón".
+**Tabla 4.** Métodos y lo que no le dicen
 
-**Entrevista:**
-- Farmacéutico: "He visto que no ha retirado la metformina en los últimos meses. ¿Hay algo que le preocupe?"
-- Paciente: "Mi vecino se quedó en diálisis por tomar pastillas para el azúcar."
-- Farmacéutico: "Comprendo su preocupación. La metformina es diferente: no daña el riñón, pero sí debemos ajustar la dosis si el riñón no funciona bien. De hecho, protege el corazón. ¿Le gustaría que revisemos juntos sus análisis?"
-- Paciente: "Si no daña el riñón... bueno, revisemos."
+| Método | Ventaja | Lo que no le dice |
+|---|---|---|
+| Pregunta directa | Rápida, da la causa | Cuánto exactamente |
+| Cuestionario | Permite comparar en el tiempo | Puede sobreestimar |
+| Registro de entregas | Cubre meses | Si lo tomó |
+| Contar tabletas | Da un número | Si botó las sobrantes |
+| Medida en sangre o resultado clínico | Muestra el efecto | Otras causas, como dosis baja o interacción |
 
-**Resultado:** Educación personalizada. Paciente inicia metformina con seguimiento.
+### El cuestionario de Morisky-Green-Levine
 
-## Errores de comunicación
+Son cuatro preguntas de sí o no [11]:
 
-1. **Interrogar en lugar de conversar:** lista de preguntas cerradas sin espacio para la narrativa del paciente
-2. **Juzgar:** "¿Por qué no toma la medicación?" en lugar de "¿Qué dificultades encuentra?"
-3. **Usar lenguaje técnico:** "inhibidor de la ECA" en lugar de "medicamento para la presión"
-4. **No escuchar:** interrumpir, completar frases, mirar la pantalla en lugar del paciente
-5. **Dar información no solicitada:** educar antes de explorar qué sabe y qué necesita el paciente
-6. **Minimizar preocupaciones:** "eso no es nada" en lugar de validar la experiencia
-7. **No verificar comprensión:** asumir que el paciente entendió sin comprobarlo
+1. ¿Alguna vez olvida tomar el medicamento?
+2. ¿A veces es descuidado al tomarlo?
+3. Cuando se siente mejor, ¿a veces deja de tomarlo?
+4. Si a veces se siente peor cuando lo toma, ¿deja de tomarlo?
+
+Cada «sí» suma 1. Cero es adherencia alta; 1 o 2, media; 3 o 4, baja [11].
+
+**El error más común** ocurre con versiones en español que cambian la segunda por «¿toma los medicamentos a la hora indicada?». Ahí la respuesta buena es «sí». Si suma esa pregunta como las demás, el resultado sale al revés. Revise qué versión usa su servicio.
+
+El puntaje dice algo del futuro: en el estudio original, el 75 % de quienes puntuaron bien a los dos años tenía la presión controlada a los cinco, frente al 47 % de quienes puntuaron mal [12]. Pero lo más valioso no es el número. Es la pregunta que salió en «sí», porque señala la causa.
+
+## Caso docente 1: la tos que nadie preguntó
+
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
+
+Mujer de 55 años con enalapril. Retiró la fórmula dos veces en cinco meses.
+
+- **QF:** «A muchos se les pasa. ¿Cómo le ha ido con este?»
+- **Paciente:** «Me da una tos seca, sobre todo de noche. Lo tomo cuando siento la presión alta.»
+- **QF:** «La tos la cansa, pero también le preocupa la presión.»
+- **Paciente:** «Sí. Mi mamá tuvo una trombosis.»
+- **QF:** «La tos es un efecto conocido de este grupo. Hay otras opciones y las decide su médica. ¿Le parece si le escribo hoy y la llamo mañana?»
+
+**Qué enseña el caso.** Con esta familia de medicamentos, la tos fue 3,2 veces más frecuente que con los antagonistas del receptor de angiotensina [13]. Una charla sobre la importancia del tratamiento no la habría quitado. El farmacéutico tampoco le dijo que lo suspendiera ni eligió el reemplazo.
+
+## Caso docente 2: «eso daña los riñones»
+
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
+
+Hombre de 60 años con diabetes tipo 2. No reclama la metformina desde hace tres meses.
+
+- **QF:** «¿Qué ha oído de la metformina?»
+- **Paciente:** «Mi vecino la tomaba y terminó en diálisis.»
+- **QF:** «Da miedo pensar que le pase lo mismo. ¿Le cuento qué se sabe?»
+- **Paciente:** «A ver.»
+- **QF:** «La diabetes sí puede dañar el riñón. Con la metformina, lo que hacemos es medir el riñón antes de empezar y por lo menos una vez al año, porque si funciona muy poco no se debe usar. ¿Cuándo fue su último examen?»
+
+**Qué enseña el caso.** No se le dijo «eso es mentira». La ficha pide justo esos controles y contraindica la metformina con una filtración menor de 30 ml/min [14]. El miedo tenía una parte razonable, y reconocerla abrió la puerta.
+
+## ¿Cómo cerrar con un acuerdo que se cumpla?
+
+- **Un solo cambio.** Tres compromisos son ninguno.
+- **Que lo diga él.** «¿Qué está dispuesto a probar esta semana?»
+- **Con obstáculo previsto.** «¿Qué podría hacer que no funcione?»
+- **Con fecha.** Una llamada en siete días vale más que un folleto.
+
+En los ensayos de mejor calidad, las llamadas de recordatorio para reclamar la fórmula y la consulta con el farmacéutico estuvieron entre las medidas útiles y fáciles de aplicar [1].
+
+## ¿Cuándo consultar con el médico?
+
+- **De inmediato:** suspensión brusca de insulina, anticoagulantes, anticonvulsivos o corticoides; dolor en el pecho, convulsión, confusión o dificultad para respirar.
+- **El mismo día:** efecto adverso que llevó a dejar un medicamento, o ideas de hacerse daño. En ese caso no deje sola a la persona y use la Línea 106 [15].
+- **Esta semana:** cualquier propuesta de simplificar o cambiar el tratamiento.
 
 ## Preguntas frecuentes
 
-### ¿Cuánto debe durar una entrevista farmacéutica?
-
-La primera entrevista suele requerir 20-30 minutos. Las de seguimiento, 10-15 minutos. La duración debe adaptarse a la complejidad del paciente, no al reloj.
-
-### ¿Cómo manejo a un paciente hostil o desconfiado?
-
-Reconocer la emoción sin confrontar: "Noto que está molesto. ¿Hay algo específico que le preocupe?". Mantener la calma, no tomar la hostilidad como algo personal y ofrecer una alternativa: "Si prefiere, podemos hablarlo en otro momento".
-
 ### ¿Qué hago si el paciente no quiere hablar?
 
-Respetar su decisión. Dejar la puerta abierta: "Entiendo. Si en algún momento tiene dudas sobre su medicación, estaré aquí para ayudarle". Una experiencia negativa forzada cierra la puerta a futuras intervenciones.
+Respételo. Diga: «Está bien. Aquí estoy si más adelante tiene una duda». Anote que lo ofreció y vuelva a intentarlo en la siguiente entrega.
 
-## Video recomendado
+### ¿Y si llega hostil o desconfiado?
 
-**"Entrevista motivacional en farmacia: casos prácticos"** — Video que muestra ejemplos reales de entrevista motivacional aplicada a pacientes con baja adherencia, con análisis de las técnicas utilizadas.
+Nombre lo que ve, sin discutir: «Noto que está molesto. ¿Qué pasó?». Si sube el tono, ofrezca otro momento.
 
-**"Comunicación efectiva con el paciente: errores que debes evitar"** — Recopilación de errores comunes en la comunicación farmacéutico-paciente, con ejemplos de cómo corregirlos.
+### ¿Cómo hablo con el cuidador?
 
-## Conclusión
+Pida permiso al paciente. Luego pregunte quién prepara las dosis, qué pasa los fines de semana y si el cuidador duerme bien. Un cuidador agotado también olvida.
 
-La entrevista farmacéutica es mucho más que una recogida de datos: es el instrumento que permite construir una relación terapéutica, comprender la experiencia del paciente con sus medicamentos y diseñar intervenciones personalizadas que mejoren la adherencia y los resultados en salud.
+### ¿La adherencia y el cumplimiento son lo mismo?
 
-Desarrollar estas habilidades requiere práctica, formación y reflexión sobre la propia comunicación. El curso de [Prácticas clínicas de Edutin](https://edutin.com/sh-20798) ofrece escenarios prácticos para entrenar estas competencias. El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) proporciona la base de conocimiento necesaria para responder con evidencia a las preocupaciones del paciente.
+En la práctica se usan como sinónimos. Una propuesta internacional contó más de diez términos con significados distintos y definió la adherencia como el proceso por el cual el paciente toma el medicamento según lo formulado [16]. «Cumplir» suena a obedecer. Si la persona nunca estuvo de acuerdo con el tratamiento, el problema es anterior a las dosis.
 
-## Checklist de entrevista farmacéutica
+### ¿Qué curso o capacitación sirve para aprender estas técnicas?
 
-- [ ] Preparar el espacio (privacidad, sin interrupciones)
-- [ ] Presentarse y explicar el propósito
-- [ ] Utilizar preguntas abiertas en la fase de exploración
-- [ ] Escuchar sin interrumpir
-- [ ] Observar lenguaje no verbal
-- [ ] Validar preocupaciones y emociones
-- [ ] Evaluar adherencia con método validado
-- [ ] Identificar barreras específicas
-- [ ] Proporcionar información adaptada al paciente
-- [ ] Verificar comprensión (teach-back)
-- [ ] Acordar plan de acción
-- [ ] Programar seguimiento
+La lectura no alcanza: los programas con acompañamiento a quien entrevista dieron mejores resultados [2]. En Edvanta, el [curso de comunicación asertiva](/curso-de-comunicacion-asertiva) practica la escucha y el [curso de farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) da los datos para responder dudas reales. Sirven como capacitación y educación continua para químicos farmacéuticos y regentes. Vea [todos los cursos](/cursos).
 
-## Artículos relacionados
+## Lista de verificación
 
-- [Adherencia terapéutica: intervenciones farmacéuticas que funcionan](/articulos/adherencia-terapeutica-intervenciones-efectivas)
-- [Método Dáder: seguimiento farmacoterapéutico paso a paso](/articulos/metodo-dader-seguimiento-farmacoterapeutico)
-- [Paciente polimedicado: estrategias de manejo integral](/articulos/paciente-polidrogado-manejo-integral)
+- [ ] Normalicé el olvido antes de preguntar.
+- [ ] Sé si no puede, no quiere o no sabe.
+- [ ] Pregunté por miedos y por costo.
+- [ ] Usé al menos dos reflejos antes de dar un consejo.
+- [ ] Comparé lo que dijo con el registro de entregas.
+- [ ] Hay un solo acuerdo, con fecha.
+- [ ] Informé al médico lo que él debe decidir.
 
-## Referencias
+## Límites de esta guía
 
-1. Miller WR, Rollnick S. Motivational Interviewing: Helping People Change. 3rd ed. New York: Guilford Press; 2013.
-2. Rollnick S, Miller WR, Butler CC. Motivational Interviewing in Health Care: Helping Patients Change Behavior. New York: Guilford Press; 2008.
-3. Morisky DE, Green LW, Levine DM. Concurrent and predictive validity of a self-reported measure of medication adherence. Med Care. 1986;24(1):67-74. doi: [10.1097/00005650-198601000-00007](https://doi.org/10.1097/00005650-198601000-00007). PMID: [3945130](https://pubmed.ncbi.nlm.nih.gov/3945130/).
-4. Haynes RB, Taylor DW, Sackett DL, Gibson ES, Bernholz CD, Mukherjee J. Can simple clinical measurements detect patient noncompliance? Hypertension. 1980;2(6):757-64. doi: [10.1161/01.hyp.2.6.757](https://doi.org/10.1161/01.hyp.2.6.757). PMID: [7007235](https://pubmed.ncbi.nlm.nih.gov/7007235/).
-5. Sabaté E, editor. Adherence to Long-Term Therapies: Evidence for Action. Geneva: World Health Organization; 2003.
-6. Berger BA. Communication Skills for Pharmacists: Building Relationships, Improving Patient Care. 3rd ed. Washington, DC: American Pharmacists Association; 2009.
+La mayor parte de los estudios viene de otros países y muchos miden la adherencia por lo que dice el paciente, que tiende a verse mejor. Los diálogos son ejemplos docentes. No se revisaron las condiciones de uso de cada cuestionario: averígüelas antes de incluirlo en un formato institucional.
+
+## Para seguir aprendiendo
+
+- [Adherencia terapéutica: intervenciones efectivas](/articulos/adherencia-terapeutica-intervenciones-efectivas)
+- [Método Dáder: seguimiento paso a paso](/articulos/metodo-dader-seguimiento-farmacoterapeutico)
+- [Paciente polimedicado: manejo integral](/articulos/paciente-polidrogado-manejo-integral)
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. La entrevista farmacéutica debe realizarse en el contexto de la práctica profesional, respetando la confidencialidad y la normativa aplicable en cada país.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
+
+## Referencias
+
+1. Kini V, Ho PM. Interventions to Improve Medication Adherence: A Review. JAMA. 2018;320(23):2461-2473. doi: [10.1001/jama.2018.19271](https://doi.org/10.1001/jama.2018.19271). PMID: [30561486](https://pubmed.ncbi.nlm.nih.gov/30561486/).
+2. Zomahoun HTV, Guénette L, Grégoire JP, Lauzier S, Lawani AM, Ferdynus C, et al. Effectiveness of motivational interviewing interventions on medication adherence in adults with chronic diseases: a systematic review and meta-analysis. Int J Epidemiol. 2017;46(2):589-602. doi: [10.1093/ije/dyw273](https://doi.org/10.1093/ije/dyw273). PMID: [27864410](https://pubmed.ncbi.nlm.nih.gov/27864410/).
+3. Horne R, Chapman SC, Parham R, Freemantle N, Forbes A, Cooper V. Understanding patients' adherence-related beliefs about medicines prescribed for long-term conditions: a meta-analytic review of the Necessity-Concerns Framework. PLoS One. 2013;8(12):e80633. doi: [10.1371/journal.pone.0080633](https://doi.org/10.1371/journal.pone.0080633). PMID: [24312488](https://pubmed.ncbi.nlm.nih.gov/24312488/).
+4. Haynes RB, Taylor DW, Sackett DL, Gibson ES, Bernholz CD, Mukherjee J. Can simple clinical measurements detect patient noncompliance? Hypertension. 1980;2(6):757-64. doi: [10.1161/01.hyp.2.6.757](https://doi.org/10.1161/01.hyp.2.6.757). PMID: [7007235](https://pubmed.ncbi.nlm.nih.gov/7007235/).
+5. Srivastava K, Arora A, Kataria A, Cappelleri JC, Sadosky A, Peterson AM. Impact of reducing dosing frequency on adherence to oral therapies: a literature review and meta-analysis. Patient Prefer Adherence. 2013;7:419-34. doi: [10.2147/PPA.S44646](https://doi.org/10.2147/PPA.S44646). PMID: [23737662](https://pubmed.ncbi.nlm.nih.gov/23737662/).
+6. Wei Q, Zhou J, Li H, Wang L, Wu Y, Ma A, et al. Medication adherence with fixed-dose versus free-equivalent combination therapies: Systematic review and meta-analysis. Front Pharmacol. 2023;14:1156081. doi: [10.3389/fphar.2023.1156081](https://doi.org/10.3389/fphar.2023.1156081). PMID: [37033611](https://pubmed.ncbi.nlm.nih.gov/37033611/).
+7. Conn VS, Ruppar TM, Chan KC, Dunbar-Jacob J, Pepper GA, De Geest S. Packaging interventions to increase medication adherence: systematic review and meta-analysis. Curr Med Res Opin. 2015;31(1):145-60. doi: [10.1185/03007995.2014.978939](https://doi.org/10.1185/03007995.2014.978939). PMID: [25333709](https://pubmed.ncbi.nlm.nih.gov/25333709/).
+8. Palacio A, Garay D, Langer B, Taylor J, Wood BA, Tamariz L. Motivational Interviewing Improves Medication Adherence: a Systematic Review and Meta-analysis. J Gen Intern Med. 2016;31(8):929-40. doi: [10.1007/s11606-016-3685-3](https://doi.org/10.1007/s11606-016-3685-3). PMID: [27160414](https://pubmed.ncbi.nlm.nih.gov/27160414/).
+9. Woodard B, LaPresta A, Eastes B, Tubb SM, Chen AMH. A Systematic Review of Pharmacists Using Motivational Interviewing and Patient Outcomes. Pharmacy (Basel). 2026;14(6). doi: [10.3390/pharmacy14060136](https://doi.org/10.3390/pharmacy14060136). PMID: [42784225](https://pubmed.ncbi.nlm.nih.gov/42784225/).
+10. Nieuwlaat R, Wilczynski N, Navarro T, Hobson N, Jeffery R, Keepanasseril A, et al. Interventions for enhancing medication adherence. Cochrane Database Syst Rev. 2014;2014(11):CD000011. doi: [10.1002/14651858.CD000011.pub4](https://doi.org/10.1002/14651858.CD000011.pub4). PMID: [25412402](https://pubmed.ncbi.nlm.nih.gov/25412402/).
+11. Awwad O, AlMuhaissen S, Al-Nashwan A, AbuRuz S. Translation and validation of the Arabic version of the Morisky, Green and Levine (MGL) adherence scale. PLoS One. 2022;17(10):e0275778. doi: [10.1371/journal.pone.0275778](https://doi.org/10.1371/journal.pone.0275778). PMID: [36206237](https://pubmed.ncbi.nlm.nih.gov/36206237/).
+12. Morisky DE, Green LW, Levine DM. Concurrent and predictive validity of a self-reported measure of medication adherence. Med Care. 1986;24(1):67-74. doi: [10.1097/00005650-198601000-00007](https://doi.org/10.1097/00005650-198601000-00007). PMID: [3945130](https://pubmed.ncbi.nlm.nih.gov/3945130/).
+13. Hu Y, Liang L, Liu S, Kung JY, Banh HL. Angiotensin-converting enzyme inhibitor induced cough compared with placebo, and other antihypertensives: A systematic review, and network meta-analysis. J Clin Hypertens (Greenwich). 2023;25(8):661-688. doi: [10.1111/jch.14695](https://doi.org/10.1111/jch.14695). PMID: [37417783](https://pubmed.ncbi.nlm.nih.gov/37417783/).
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metformina Cinfa 850 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
+15. Ministerio de Salud y Protección Social (Colombia). Línea 106 [Internet]. Bogotá: Minsalud; [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx)
+16. Vrijens B, De Geest S, Hughes DA, Przemyslaw K, Demonceau J, Ruppar T, et al. A new taxonomy for describing and defining adherence to medications. Br J Clin Pharmacol. 2012;73(5):691-705. doi: [10.1111/j.1365-2125.2012.04167.x](https://doi.org/10.1111/j.1365-2125.2012.04167.x). PMID: [22486599](https://pubmed.ncbi.nlm.nih.gov/22486599/).

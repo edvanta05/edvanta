@@ -1,100 +1,123 @@
 # Cursos de Edutin Academy para salud y farmacia: cuáles valen la pena
 
-Edutin Academy es una plataforma de cursos en línea en español con un modelo sencillo: tomas el curso sin costo y, si quieres el certificado, lo pagas. Tiene cientos de cursos, y por eso la pregunta no es si hay algo útil, sino cuál elegir. En Edvanta revisamos el catálogo y seleccionamos los cursos que más le aportan a quien trabaja en salud, en farmacia o en la industria farmacéutica. Aquí están, agrupados por objetivo.
+Valen la pena los que cubren lo que la carrera no enseñó: gestión de calidad, auditoría, Excel, Power BI y seguridad en el trabajo. Edutin deja estudiar sin pagar y cobra el certificado. Para normas farmacéuticas colombianas te sirve más un curso especializado, porque los suyos son generales.
 
 > **En resumen**
 >
-> - Edutin sirve para sumar competencias transversales: calidad, auditoría, seguridad y salud en el trabajo, datos, Excel e inglés.
-> - Para temas propios del químico farmacéutico, como registro sanitario o BPM, los cursos de Edvanta (primera unidad gratis) están hechos con normativa colombiana.
-> - Elige pocos cursos y termínalos: dos certificados terminados valen más que diez inscripciones.
+> - Edutin anuncia más de 6.000 cursos gratuitos con certificado de pago.
+> - Los nombres «Diplomado en…» que aparecen en sus certificados no equivalen a un título.
+> - Varias fichas marcadas como nivel II, III o avanzado llevan hoy al curso básico. Aquí solo listamos los que comprobamos.
+> - Elige uno, termínalo y aplícalo antes de abrir el siguiente.
 
-## Cómo funciona Edutin Academy
+## Cómo funciona Edutin
 
-- **Acceso:** los cursos de esta selección se pueden tomar sin pagar.
-- **Certificado:** tiene costo. Revisa el precio vigente en Edutin antes de inscribirte.
-- **Ritmo:** cada persona avanza a su ritmo; algunos cursos indican una duración de 4 a 6 semanas.
-- **Idioma:** español.
+La plataforma ofrece acceso gratuito a sus cursos y vende el certificado [1]. Las clases son videos y lecturas a tu ritmo. En las páginas que revisamos el 31 de diciembre de 2026, la dedicación sugerida es de una a dos horas por semana durante tres a ocho semanas.
 
-Un buen uso de Edutin es cubrir las habilidades que la universidad no siempre enseña y que las vacantes sí piden: gestión de calidad, Excel, Power BI o inglés.
+### Fíjate en las horas del certificado
 
-## Calidad y mejora de procesos
+Las horas que declara el certificado suelen ser muchas más que las que sugiere el calendario. El curso de gestión de calidad, por ejemplo, propone seis semanas a una o dos horas semanales y certifica 120 [2]. No es un error tuyo de cuentas. Si una convocatoria pide una intensidad mínima, pregunta antes cómo la verifican.
 
-| Curso | Duración indicada | Para quién |
+### ¿«Diplomado» significa título?
+
+No. En Colombia los cursos y diplomados cortos no conducen a título [3]. Un «Diplomado en Cuidados de Enfermería» de Edutin no habilita para ejercer enfermería, y conviene escribirlo en la hoja de vida como lo que es: un curso.
+
+## Curso de gestión de calidad, ISO 9001 y auditoría
+
+| Curso | Duración sugerida | Contenido | Para quién |
+|---|---|---|---|
+| [Gestión de calidad](/curso-de-gestion-de-calidad) | 6 semanas | 6 unidades, 27 clases, basado en ISO 9001:2015 | Quien empieza en un sistema de calidad |
+| [Auditoría](/curso-de-auditoria) | 4 semanas | 4 unidades, 16 clases, ISO 19011:2018 | Quien participará en auditorías internas |
+| [Gestión del riesgo](/curso-de-gestion-del-riesgo) | 4 semanas | 4 unidades, 17 clases, ISO 31000 | Quien evalúa riesgos de proceso |
+| [Lean Six Sigma](/curso-de-lean-six-sigma) | 4 semanas | 4 unidades, 13 clases | Quien lidera mejoras |
+| [Lean](/curso-de-lean) | 3 semanas | 3 unidades, 11 clases | Quien quiere reducir esperas y reprocesos |
+| [Gestión de proyectos](/curso-de-gestion-de-proyectos) | 4 semanas | 4 unidades, 14 clases | Quien coordina cambios o implementaciones |
+
+Dos advertencias. La primera: ISO 9001 está en renovación, así que confirma cuál edición está vigente cuando te inscribas; aquí comparamos [la versión 2015 con la 2026](/articulos/iso-9001-2015-vs-2026). La segunda: las fichas de Gestión de calidad II, III y IV y de Auditoría II abren hoy el mismo curso básico. No pagues dos certificados por un solo contenido.
+
+ISO 9001 y las Buenas Prácticas de Manufactura no son lo mismo. Si trabajas en un laboratorio farmacéutico, complementa con [Gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) o [Auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica), de Edvanta, que son pagos y tienen la primera unidad gratis.
+
+## Cursos de salud
+
+| Curso | Contenido | Cuándo te sirve |
 |---|---|---|
-| [Gestión de calidad](/curso-de-gestion-de-calidad) | 6 semanas | Quien empieza en un área de calidad o en un sistema ISO 9001 |
-| [Auditoría](/curso-de-auditoria) | 5 semanas | Quien participará en auditorías internas o a proveedores |
-| [Lean Six Sigma](/curso-de-lean-six-sigma) | 6 semanas | Quien quiere liderar proyectos de mejora |
-| [Lean](/curso-de-lean) | 4 semanas | Quien busca eliminar desperdicios en su área |
-| [Gestión del riesgo](/curso-de-gestion-del-riesgo) | — | Quien evalúa riesgos en procesos o proyectos |
-| [Gestión de proyectos](/curso-de-gestion-de-proyectos) | 6 semanas | Quien coordina proyectos, cambios o implementaciones |
+| [Farmacología clínica](/curso-de-farmacologia-clinica) | 5 unidades, 24 clases | Repaso con casos. Lo dicta Karla Hernández, química farmacéutica |
+| [Diabetes](/curso-de-diabetes) | 3 unidades, 11 clases | Primer acercamiento a la enfermedad |
+| [Endocrinología](/curso-de-endocrinologia) | 4 unidades, 20 clases | Bases hormonales |
+| [Electrocardiograma](/curso-de-electrocardiograma) | 6 unidades, 28 clases | Reconocer trazados básicos |
+| [Nutrición](/curso-de-nutricion) | 5 unidades, 27 clases | Conceptos generales de alimentación |
+| [Telesalud y telemedicina](/curso-de-telesalud-y-telemedicina) | 4 unidades, 18 clases | Seguimiento a distancia |
+| [Pediatría](/curso-de-pediatria) | 6 unidades, 31 clases | Panorama del cuidado infantil |
+| [Primeros auxilios pediátricos](/curso-de-primeros-auxilios-pediatricos) | 5 unidades, 22 clases | Teoría; la maniobra se practica con instructor |
+| [Soporte vital avanzado ACLS](/curso-de-soporte-vital-avanzado-acls) | 5 unidades, 20 clases | Repaso de algoritmos antes o después del curso con práctica |
 
-Edutin también tiene continuaciones como [Gestión de calidad II](/curso-de-gestion-de-calidad-ii) y [Auditoría II](/curso-de-auditoria-ii). Si trabajas en la industria farmacéutica, completa con los cursos de Edvanta (primera unidad gratis) de [Gestión de Calidad Farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) y [Auditoría de Calidad Farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica), que aplican esos principios a las BPM.
+Los dos últimos no reemplazan una certificación con evaluación de habilidades. Si tu servicio exige soporte vital, pregunta qué constancia recibe.
 
-## Seguridad y salud en el trabajo y medio ambiente
+Para profundizar en medicamentos con casos clínicos, Edvanta tiene [Farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-diabetes) y [Farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial). Son cursos pagos de 20 horas.
 
-| Curso | Por qué le sirve a un profesional de farmacia |
-|---|---|
-| [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) | Identificación de peligros y evaluación de riesgos en el lugar de trabajo |
-| [Prevención de riesgos laborales (PRL)](/curso-de-prevencion-de-riesgos-laborales-prl) | Complemento para quien tiene personal a cargo |
-| [Manejo de sustancias químicas peligrosas](/curso-de-manejo-de-sustancias-quimicas-peligrosas) | Laboratorios, almacenes y plantas que manejan reactivos y solventes |
-| [Manejo de materiales peligrosos](/curso-de-manejo-de-materiales-peligrosos) | Almacenamiento y transporte de materiales peligrosos |
-| [Gestión ambiental](/curso-de-gestion-ambiental) | Residuos, impactos ambientales y cumplimiento |
+## Seguridad, químicos y ambiente
 
-La guía de [cursos de seguridad y salud en el trabajo gratis](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) explica cómo se relacionan con el curso obligatorio de 50 horas del SG-SST en Colombia.
+- [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo): 5 unidades basadas en ISO 45001:2018.
+- [Prevención de riesgos laborales](/curso-de-prevencion-de-riesgos-laborales-prl): 4 unidades, 16 clases.
+- [Manejo de sustancias químicas peligrosas](/curso-de-manejo-de-sustancias-quimicas-peligrosas) y [Manejo de materiales peligrosos](/curso-de-manejo-de-materiales-peligrosos): para laboratorios, bodegas y plantas. En ambos aparece como docente Karla Hernández.
+- [Gestión ambiental](/curso-de-gestion-ambiental): 5 unidades sobre ISO 14001.
 
-## Salud y medicina
-
-| Curso | Útil para |
-|---|---|
-| [Farmacología clínica](/curso-de-farmacologia-clinica) | Repasar farmacología con enfoque clínico |
-| [Diabetes](/curso-de-diabetes) | Profesionales que acompañan pacientes con diabetes |
-| [Endocrinología](/curso-de-endocrinologia) | Bases de las enfermedades endocrinas |
-| [Telesalud y telemedicina](/curso-de-telesalud-y-telemedicina) | Atención y seguimiento a distancia |
-| [Electrocardiograma](/curso-de-electrocardiograma) | Interpretación básica del electrocardiograma |
-| [Soporte vital avanzado ACLS](/curso-de-soporte-vital-avanzado-acls) | Personal de urgencias y servicios hospitalarios |
-| [Pediatría](/curso-de-pediatria) y [Primeros auxilios pediátricos](/curso-de-primeros-auxilios-pediatricos) | Quien atiende niños o trabaja en servicios pediátricos |
-| [Nutrición](/curso-de-nutricion) | Bases de alimentación y nutrición |
-
-Un curso de Edutin de farmacología o de diabetes da un repaso general. Para profundizar con casos clínicos, Edvanta ofrece gratis [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes) y [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial).
+Ninguno sustituye el curso virtual de 50 horas que el Decreto 1072 de 2015 exige a los responsables del Sistema de Gestión de la Seguridad y Salud en el Trabajo [4]. La guía de [cursos de SST](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) explica dónde se hace.
 
 ## Datos, Excel e inteligencia artificial
 
-- [Excel](/curso-de-excel): la base para cualquier cargo con indicadores.
-- [Power BI](/curso-de-power-bi) (4 semanas), [Power BI avanzado](/curso-de-power-bi-avanzado) y [Analista de datos con Power BI](/curso-de-analista-de-datos-con-power-bi).
-- [Análisis de datos](/curso-de-analisis-de-datos), [SQL Server](/curso-de-sql-server) y [Python](/curso-de-python).
-- [IA para gestión documental](/curso-de-ia-para-gestion-documental) e [IA para análisis de datos](/curso-de-ia-para-analisis-de-datos).
+[Excel](/curso-de-excel) es la mejor inversión si llevas indicadores a mano: 5 unidades y 19 clases. Después sigue [Power BI](/curso-de-power-bi), con 4 unidades y 14 clases. La ficha de Power BI avanzado conduce hoy a ese mismo curso.
+
+Si el análisis de datos te engancha, continúa con [Análisis de datos](/curso-de-analisis-de-datos), [SQL Server](/curso-de-sql-server) o [Python](/curso-de-python). El programa [Analista de datos con Power BI](/curso-de-analista-de-datos-con-power-bi) es mucho más largo. También hay cursos de [IA para gestión documental](/curso-de-ia-para-gestion-documental) e [IA para análisis de datos](/curso-de-ia-para-analisis-de-datos).
+
+Antes de subir datos a una herramienta de IA, quita todo lo que identifique a un paciente. La Ley 1581 de 2012 considera sensibles los datos de salud [5].
 
 ## Idiomas
 
-El inglés abre la puerta a la industria multinacional y a los cursos internacionales. Edutin tiene [Inglés básico A1](/curso-de-ingles-basico-a1), [Inglés intermedio B1](/curso-de-ingles-intermedio-b1) e [Inglés avanzado B2](/curso-de-ingles-avanzado-b2), además de [Portugués básico A1](/curso-de-portugues-basico-a1), útil para trabajar con Brasil.
+El [Inglés básico A1](/curso-de-ingles-basico-a1) tiene 6 unidades y 29 clases. No recomendamos por ahora las fichas de inglés B1 y B2: el 31 de diciembre de 2026 sus enlaces abrían cursos de portugués y de francés. En la guía de [inglés para profesionales de la salud](/articulos/cursos-de-ingles-para-profesionales-de-la-salud) está el detalle.
 
-## Cómo sacarle provecho a Edutin
+## Cómo elegir uno y terminarlo
 
-1. **Elige según la vacante que quieres,** no según lo que se ve interesante. Lee tres ofertas del cargo y anota las habilidades que se repiten.
-2. **Termina antes de empezar otro.** Agenda dos o tres sesiones fijas por semana.
-3. **Aplica lo aprendido:** un tablero de Power BI con datos de tu práctica o un procedimiento revisado valen más en una entrevista que el certificado solo.
-4. **Combina plataformas:** Edutin para competencias transversales, Edvanta para la normativa farmacéutica colombiana y Coursera para cursos internacionales. La guía de [los mejores cursos de Coursera para químicos farmacéuticos](/articulos/mejores-cursos-de-coursera-para-quimicos-farmaceuticos) completa el panorama.
+1. Lee tres vacantes del cargo que quieres y anota la habilidad que se repite.
+2. Abre el temario. Si más de la mitad ya lo sabes, busca otro.
+3. Reserva dos sesiones fijas por semana.
+4. Produce algo con lo aprendido: un tablero, un procedimiento corregido, una lista de auditoría.
+5. Solo entonces decide si el certificado vale su precio para ti.
 
-> **Contenido editorial:** Edvanta no imparte ni certifica los cursos de Edutin Academy. Algunos enlaces de las fichas pueden ser de afiliado; la selección no depende de eso. Confirma condiciones y precio del certificado en Edutin.
+Terminar no es lo usual. En un curso masivo sobre antibióticos para estudiantes de medicina, el 23 % de los participantes llegó al examen final [6]. Una fecha en el calendario ayuda más que otra inscripción.
+
+> **Contenido editorial:** Edvanta no administra ni certifica los cursos de Edutin Academy. Las fichas pueden tener enlaces de afiliado, por los que Edvanta recibiría una comisión sin costo para ti. Confirma condiciones y precio del certificado en Edutin.
 
 ## Preguntas frecuentes
 
 ### ¿Los cursos de Edutin Academy son gratis?
 
-Los cursos de esta selección se pueden tomar sin costo. El certificado es opcional y tiene un precio que define Edutin.
+Estudiar, sí. El certificado se paga y el precio lo define Edutin.
 
 ### ¿El certificado de Edutin sirve en Colombia?
 
-Sirve como evidencia de formación complementaria en tu hoja de vida. No es un título académico ni reemplaza los cursos que exige la ley para algunos cargos, como el curso de 50 horas del SG-SST.
+Sirve para mostrar formación complementaria. Edutin afirma que tiene validez internacional, pero no es un título ni un certificado de aptitud ocupacional. La empresa decide cuánto lo valora.
 
-### ¿Qué cursos de Edutin le sirven a un químico farmacéutico?
+### ¿Qué cursos le sirven a un químico farmacéutico?
 
-Los de gestión de calidad, auditoría, Lean Six Sigma, Excel, Power BI, seguridad y salud en el trabajo e inglés. Para normativa farmacéutica colombiana, los cursos de Edvanta (primera unidad gratis) son más específicos.
+Gestión de calidad, auditoría, gestión del riesgo y Excel, en ese orden si trabajas en industria. En farmacia hospitalaria, Excel y farmacología clínica primero.
 
-### ¿Cuánto tiempo toma un curso de Edutin?
+### ¿Hay curso de BPM farmacéuticas en Edutin?
 
-Depende del curso y de tu ritmo. Algunos indican entre 4 y 6 semanas de dedicación parcial.
+No lo incluimos en esta selección. Las [Buenas Prácticas de Manufactura para la industria farmacéutica](/curso-de-buenas-practicas-de-manufactura-bpm) tienen norma propia en Colombia y Edvanta dedica un curso a ese tema.
 
 ### ¿Edutin o Edvanta?
 
-Se complementan. Edutin cubre muchos temas generales en español; Edvanta se especializa en formación farmacéutica con normativa y casos de Colombia, también gratuita y con certificado verificable opcional.
+Depende de la necesidad. Para una habilidad general y presupuesto cero, Edutin. Para regulación, calidad farmacéutica y farmacoterapia con contexto colombiano, Edvanta. Si buscas cursos universitarios en inglés, mira la [selección de Coursera](/articulos/mejores-cursos-de-coursera-para-quimicos-farmaceuticos).
+
+## Siguiente paso
+
+Escoge un solo curso de esta página y ponle fecha de cierre. Cuando lo termines, compara lo que aprendiste con la vacante que anotaste. Si la brecha es normativa, revisa el [catálogo de Edvanta](/cursos).
+
+## Referencias
+
+1. Edutin Academy. Cursos en línea [Internet]. Edutin; [citado 31 dic 2026]. Disponible en: [edutin.com](https://edutin.com/)
+2. Edutin Academy. Curso de Gestión de Calidad [Internet]. Edutin; [citado 31 dic 2026]. Disponible en: [edutin.com](https://edutin.com/curso-de-gestion-de-calidad)
+3. Ministerio de Educación Nacional (Colombia). Diplomado en pedagogía para efectos del requisito de programa de pedagogía para profesionales no licenciados: concepto 2016-EE-024139 [Internet]. Bogotá: Mineducación; 2 mar 2016 [citado 31 dic 2026]. Disponible en: [mineducacion.gov.co](https://www.mineducacion.gov.co/1780/articles-357084_archivo_pdf_Consulta.pdf)
+4. Colombia. Presidencia de la República. Decreto 1072 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Trabajo [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1072_2015.htm)
+5. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
+6. Wiese-Posselt M, Saydan S, Lâm TT, Rörig A, Bergmann C, Becker F, et al. Development and evaluation of a massive open online course (MOOC) to teach medical students the prudent use of antibiotics. Antimicrob Resist Infect Control. 2025;14(1):105. doi: [10.1186/s13756-025-01640-4](https://doi.org/10.1186/s13756-025-01640-4). PMID: [40983952](https://pubmed.ncbi.nlm.nih.gov/40983952/).

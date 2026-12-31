@@ -1,67 +1,136 @@
-> **Importante:** La información sobre medicamentos se basa en los Standards of Care in Diabetes 2026 de la Asociación Americana de Diabetes (ADA), en las fichas técnicas oficiales y en datos de la Cuenta de Alto Costo de Colombia.
+La diabetes tipo 2 se trata con alimentación saludable, actividad física, control del peso y, casi siempre, medicamentos. Hoy no se eligen solo por el azúcar: también se busca proteger el corazón y los riñones [1]. No tiene cura, pero con buen control se pueden evitar muchas complicaciones [2].
+
+> **En resumen**
+>
+> - Muchas personas no tienen síntomas durante años. Se confirma con exámenes de laboratorio [2].
+> - Para muchos adultos la meta de hemoglobina glicosilada (HbA1c) es menor de 7 % [3]. La suya puede ser otra.
+> - No suspenda ni cambie sus medicamentos por su cuenta.
+> - Una glucosa por debajo de 70 mg/dL es hipoglucemia y se trata de inmediato [3].
+> - **Urgencia:** desmayo, confusión, convulsiones, dolor en el pecho o dificultad para respirar. Llame al 123.
 
 ## ¿Qué es la diabetes tipo 2?
-La diabetes tipo 2 es una enfermedad crónica en la que el cuerpo no usa bien la insulina (resistencia a la insulina) y, con el tiempo, el páncreas produce menos insulina de la que se necesita. La insulina es la hormona que permite que el azúcar de la sangre (glucosa) entre a las células para dar energía. Cuando no funciona bien, la glucosa se acumula en la sangre.
 
-En Colombia es una enfermedad muy frecuente. La Cuenta de Alto Costo reportó más de 2,1 millones de personas con diabetes con corte a agosto de 2024, y cerca de dos de cada tres adultos con diabetes tienen sobrepeso u obesidad. Por eso es tan importante detectarla a tiempo y tratarla bien.
+Es una enfermedad crónica en la que el cuerpo no responde bien a la insulina. La insulina es la hormona que permite que el azúcar (glucosa) entre a las células. Cuando no funciona bien, el azúcar se acumula en la sangre [2].
+
+En Colombia es muy frecuente. Al 31 de agosto de 2026 había 2.769.364 personas con diabetes reportadas en el sistema de salud, según datos preliminares de la Cuenta de Alto Costo. Solo la mitad se había medido la función de los riñones en el último año [4].
 
 ## ¿Cuáles son los síntomas de la diabetes tipo 2?
-Muchas personas no sienten nada durante años. Cuando aparecen, los síntomas más comunes son:
-- Sed intensa y boca seca.
-- Orinar con mucha frecuencia, incluso de noche.
-- Cansancio.
-- Pérdida de peso sin explicación.
+
+Al principio puede no sentir nada. Cuando aparecen, los síntomas más comunes son [2]:
+
+- Mucha sed.
+- Orinar con mucha frecuencia.
+- Cansancio y hambre.
 - Visión borrosa.
-- Heridas que tardan en sanar o infecciones repetidas.
-Si tiene alguno de estos síntomas, o factores de riesgo como sobrepeso, antecedentes familiares de diabetes o diabetes durante el embarazo, consulte a su médico. El diagnóstico se hace con exámenes de laboratorio (hemoglobina glicosilada o HbA1c, y glucosa en sangre), no con una glucometría en la farmacia.
+- Infecciones frecuentes o heridas que sanan lento.
+
+También puede haber pérdida de peso sin explicación [5]. Vea más en [síntomas de diabetes tipo 2](/articulos/sintomas-de-diabetes-tipo-2).
+
+## ¿Cómo se confirma el diagnóstico?
+
+Con sangre analizada en un laboratorio. La prueba del dedo en la farmacia sirve para sospechar, no para confirmar. Estos resultados indican diabetes [2]:
+
+- **Glucosa en ayunas:** 126 mg/dL o más.
+- **HbA1c:** 6,5 % o más. Muestra el promedio del azúcar de los últimos meses.
+- **Curva de glucosa:** 200 mg/dL o más, dos horas después de tomar una bebida azucarada especial.
+
+Por lo general se necesitan dos resultados alterados para confirmarlo [5].
 
 ## ¿La diabetes tipo 2 tiene cura?
-La diabetes tipo 2 es una enfermedad crónica. En algunas personas, sobre todo al inicio y con una pérdida de peso importante, los niveles de glucosa pueden volver a valores normales sin medicamentos; a esto se le llama remisión. Aun así, se necesita seguimiento médico, porque la enfermedad puede volver. Lo más importante es que, con un buen tratamiento, la mayoría de las personas puede llevar una vida plena y prevenir complicaciones.
+
+No, es una enfermedad de por vida [2]. Algunas personas logran la **remisión**: su HbA1c baja de 6,5 % y se mantiene así al menos tres meses después de dejar los medicamentos, con guía médica. Es más posible cuando se pierde más del 10 % del peso y se mantiene esa pérdida [6]. Aun así se necesitan controles, porque el azúcar puede volver a subir.
 
 ## ¿La diabetes tipo 2 es peligrosa?
-Sin control, la glucosa alta daña poco a poco los vasos sanguíneos, el corazón, los riñones, los ojos y los nervios de los pies. Por eso la diabetes aumenta el riesgo de infarto, enfermedad renal, problemas de visión y amputaciones. La buena noticia es que controlar la glucosa, la presión arterial y el colesterol, y no fumar, reduce mucho estos riesgos.
+
+Sin control, puede dañar los ojos, los riñones, los nervios, el corazón y la circulación de los pies. Puede causar infarto, accidente cerebrovascular, ceguera, diálisis o amputaciones [2]. Por eso el control incluye el azúcar, la presión, el colesterol y no fumar.
 
 ![Fotografía del fondo de un ojo con cuatro lesiones señaladas con sus nombres en inglés.](/img/clases/retina-con-cuatro-lesiones.webp)
 
 *Fondo del ojo con cuatro huellas de la diabetes: un vaso abombado (MA), una hemorragia (HE) y dos tipos de exudados. Aparecen antes de que la persona note cambios en la visión; por eso se pide el examen de los ojos. Imagen: [Wan C, Chen Y, Li H, et al. Dis Markers. 2021;2021:6482665, figura 1](https://doi.org/10.1155/2021/6482665). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
 
 ## ¿Cómo se trata la diabetes tipo 2?
+
 El tratamiento tiene varias partes que funcionan juntas:
-- Alimentación saludable, con porciones adecuadas y menos azúcares y harinas refinadas.
-- Actividad física regular, según lo que su médico le recomiende.
-- Control del peso.
-- Medicamentos, cuando el médico los indica.
-- Educación en diabetes y controles periódicos.
-Hoy el médico elige los medicamentos no solo según el nivel de azúcar, sino también según si la persona tiene enfermedad del corazón, de los riñones u obesidad.
+
+- **Alimentación.** No hay una dieta única. La alimentación mediterránea, con verduras, leguminosas, pescado y frutos secos, es una de las opciones con respaldo [7]. Vea ideas en [desayunos para diabéticos](/articulos/desayunos-para-diabeticos).
+- **Actividad física.** La meta para la mayoría es de 150 minutos o más por semana, repartidos en al menos 3 días [7]. Empiece con lo que pueda y pregunte qué ejercicio le conviene.
+- **Peso.** Si hay exceso de peso, bajarlo mejora la glucosa y puede reducir la necesidad de medicamentos [6].
+- **Medicamentos,** cuando el médico los indica.
+- **Educación y controles,** para aprender a medirse, a comer y a actuar si el azúcar sube o baja.
 
 ## Medicamentos para la diabetes tipo 2
-Todos estos medicamentos son de venta con fórmula médica. Esta información es solo para que usted conozca su tratamiento:
-- Metformina: suele ser uno de los primeros medicamentos. Disminuye la producción de glucosa en el hígado. Se toma con las comidas para reducir molestias digestivas.
-- Inhibidores de SGLT2 (por ejemplo, dapagliflozina o empagliflozina): ayudan a eliminar glucosa por la orina y protegen el corazón y los riñones.
-- Agonistas del receptor GLP-1 (por ejemplo, liraglutida o semaglutida, esta última conocida comercialmente como Ozempic): son inyecciones que bajan la glucosa y el apetito. Algunos protegen el corazón o los riñones.
-- Tirzepatida (conocida comercialmente como Mounjaro): inyección semanal que actúa sobre dos hormonas intestinales y baja la glucosa y el peso.
-- Inhibidores de la DPP-4 (por ejemplo, sitagliptina o linagliptina): pastillas que ayudan al páncreas a liberar insulina después de comer.
-- Sulfonilureas (por ejemplo, glibenclamida o glimepirida): estimulan el páncreas; pueden causar bajones de azúcar.
-- Insulina: se usa cuando los otros medicamentos no son suficientes o la glucosa está muy alta. No significa que la persona "fracasó"; es una herramienta más.
 
-## ¿Qué metas de control se buscan?
-Para muchas personas adultas, la meta es una HbA1c menor de 7 %, siempre que se logre sin bajones de azúcar. Su médico puede fijar una meta diferente según su edad y su salud. También se controlan la presión arterial, el colesterol, la función de los riñones (con examen de sangre y de orina) y los pies y los ojos al menos una vez al año.
+Los formula el médico. Esta tabla es solo para que usted entienda su tratamiento [1]:
+
+| Grupo | Ejemplos | Qué hace | Qué vigilar |
+| --- | --- | --- | --- |
+| Metformina | Metformina | Baja la producción de azúcar en el hígado | Puede dar diarrea o malestar; tomarla con comida ayuda |
+| Inhibidores de SGLT2 | Dapagliflozina, empagliflozina | Eliminan azúcar por la orina; protegen corazón y riñones | Se pausan durante una enfermedad aguda o una cirugía, con indicación médica |
+| Agonistas de GLP-1 | Semaglutida, liraglutida | Bajan el azúcar y el apetito; algunos protegen corazón y riñones | Molestias digestivas |
+| GIP y GLP-1 | Tirzepatida | Baja el azúcar y el peso | Molestias digestivas |
+| Inhibidores de DPP-4 | Sitagliptina, linagliptina | Ayudan al cuerpo a liberar insulina | No se combinan con un agonista de GLP-1 |
+| Sulfonilureas | Glibenclamida, glimepirida | Hacen que el páncreas libere más insulina | Pueden causar bajones de azúcar |
+| Insulina | Varios tipos | Aporta la insulina que el cuerpo no produce | Puede causar bajones de azúcar |
+
+**¿Cuál se usa primero?** Depende de cada persona. La guía de la Asociación Americana de Diabetes para 2027 da prioridad a los inhibidores de SGLT2 y a los agonistas de GLP-1, por su beneficio en el corazón y los riñones [1]. La metformina se sigue usando. Si usted la toma y está bien controlado, no la deje: pregunte en su próxima cita si su tratamiento necesita algún ajuste.
+
+**La insulina no es un fracaso ni un castigo.** Se considera cuando el azúcar está muy alta o hay síntomas importantes, a veces solo por un tiempo [1].
+
+## ¿Qué metas y controles se buscan?
+
+- **HbA1c:** menor de 7 % para muchos adultos. Puede ser más baja si hay buena salud y poco riesgo de bajones, o más flexible en personas frágiles o con otras enfermedades graves [3].
+- **En adultos mayores** frágiles o con varias enfermedades graves se busca una meta menos estricta, por ejemplo menor de 8 % [8].
+- **Riñones:** examen de sangre y de orina al menos una vez al año [9].
+- **Pies:** revisión completa al menos una vez al año [10]. Revíselos usted todos los días.
+- **Ojos:** examen desde el diagnóstico y luego cada uno o dos años, según el resultado [10].
+- **Presión, colesterol y triglicéridos:** al menos una vez al año [2].
 
 ## Hipoglucemia: cómo reconocerla y qué hacer
-La hipoglucemia es una baja de azúcar en la sangre, por debajo de 70 mg/dL. Es más común con insulina o sulfonilureas. Los síntomas incluyen temblor, sudor, palpitaciones, hambre, mareo o confusión. Si tiene un glucómetro, mida su glucosa. Si está baja y puede tragar, tome 15 a 20 gramos de azúcar de absorción rápida (por ejemplo, medio vaso de jugo o gaseosa normal, no dietética), espere 15 minutos y vuelva a medir; repita si sigue baja. Luego coma algo. Si una persona está inconsciente, no le dé nada por la boca y busque ayuda de urgencia. Cuente siempre a su médico si tuvo una hipoglucemia.
+
+La hipoglucemia es una baja de azúcar por debajo de 70 mg/dL. Es más probable con insulina o sulfonilureas. Puede sentir temblor, hambre, cansancio, mareo, confusión, irritabilidad o palpitaciones [11].
+
+Si está despierto y puede tragar:
+
+1. Mida su glucosa, si tiene cómo hacerlo.
+2. Tome 15 gramos de azúcar de acción rápida, como jugo de naranja, azúcar o tabletas de glucosa [2]. El chocolate y otros alimentos con grasa no sirven para empezar [3].
+3. Espere 15 minutos y vuelva a medir. Repita si sigue baja [3].
+4. Si no mejora, vaya a urgencias.
+
+**Si la persona está inconsciente o no puede tragar, no le dé nada por la boca.** Llame al 123. Si tiene glucagón formulado, debe aplicarse en ese momento [3].
+
+Cuente a su médico cada episodio.
 
 ## Consejos para usar bien los medicamentos
-- Tome los medicamentos como se los formularon; si tiene dudas, pregunte a su médico o al químico farmacéutico.
-- No suspenda ni cambie la dosis por su cuenta, aunque se sienta bien.
-- Si tiene vómito, diarrea o no puede comer, consulte: algunos medicamentos se suspenden temporalmente en esos casos.
-- Guarde las inyecciones según el inserto: en general, sin abrir en la nevera y protegidas del calor y la luz.
-- Lleve una lista de todos sus medicamentos, incluidos los naturales, a cada consulta.
+
+- Tome todo como se lo formularon, aunque se sienta bien.
+- Si tiene vómito, diarrea, fiebre o no puede comer ni beber, llame a su médico **el mismo día**. La metformina [12] y los inhibidores de SGLT2 [1] a veces deben pausarse, y eso lo decide él.
+- Avise que tiene diabetes antes de una cirugía o un examen con medio de contraste.
+- Guarde la insulina y las demás inyecciones como dice el inserto del producto.
+- Lleve a cada cita la lista de todo lo que toma, incluidos los productos naturales.
 
 ## Cuidado con los productos sin registro
-El INVIMA ha emitido alertas por productos fraudulentos o falsificados que se venden por redes sociales, como supuestas "semaglutida + B12" o "tirzepatida" para uso estético, y lotes falsificados de un medicamento con semaglutida. No compre medicamentos por redes sociales ni sin fórmula. Si sospecha que usó un producto falsificado o tuvo un efecto adverso, informe a su médico y repórtelo al INVIMA.
 
-## ¿Cuándo consultar al médico?
-Consulte si tiene glucosas muy altas o muy bajas con frecuencia, vómito persistente, dolor abdominal intenso, dificultad para respirar, heridas en los pies que no sanan o cambios en la visión. Ante una urgencia, acuda al servicio de urgencias.
+El INVIMA ha alertado sobre productos fraudulentos, como «Semaglutida + B12» [13] y una tirzepatida inyectable ofrecida en Facebook para uso estético [14]. También ha encontrado lotes falsificados de Ozempic [15].
+
+No compre estos medicamentos por redes sociales ni sin fórmula. Si cree que usó un producto falso, consulte y repórtelo al INVIMA.
+
+## Cuándo consultar y qué es una urgencia
+
+**Pida una cita pronto si** [2]:
+
+- Su glucosa está por encima de la meta con frecuencia, o ha tenido bajones.
+- Tiene una herida o infección en un pie. Consulte el mismo día, aunque no le duela.
+- Siente hormigueo, dolor o adormecimiento en pies o piernas.
+- Nota cambios en la visión.
+
+**Llame al 123 o vaya a urgencias si tiene:**
+
+- Desmayo, confusión o convulsiones [2].
+- Dolor o presión en el pecho, o dificultad para respirar [2].
+- Mucha sed y orina con vómito, deshidratación o confusión. Puede ser una crisis por azúcar muy alta [3].
+- Enrojecimiento y dolor en la piel que se extienden rápido [2].
+
+Este contenido es educativo y no reemplaza la consulta médica.
 
 ## Para profesionales de la salud
 
@@ -71,25 +140,38 @@ El [vademécum de diabetes tipo 2](/vademecum/medicamentos-para-la-diabetes-tipo
 
 ### ¿La diabetes tipo 2 se cura?
 
-Es una enfermedad crónica. Puede controlarse y algunas personas entran en remisión con pérdida de peso y cambios sostenidos, pero la enfermedad puede volver. Por eso se necesita seguimiento médico aunque la glucosa esté normal.
+No. Se controla, y algunas personas entran en remisión al bajar de peso y sostener los cambios [6]. Los controles siguen siendo necesarios aunque la glucosa esté normal.
 
 ### ¿Qué es la HbA1c?
 
-Es un análisis que refleja el promedio de la glucosa de los últimos dos o tres meses. Para muchas personas adultas la meta es menor de 7 %, pero el médico puede fijar una meta diferente según la edad, otras enfermedades y el riesgo de hipoglucemia.
+Es un examen de sangre que muestra el promedio del azúcar de los últimos meses. Suele repetirse cada 6 meses si está bien controlada, o cada 3 meses si no lo está [2].
 
 ### ¿La metformina es suficiente?
 
-No siempre. El médico puede combinarla con otros medicamentos o indicar insulina según el nivel de glucosa, la función renal, el peso y las enfermedades cardiovasculares. No cambies ni suspendas el tratamiento por tu cuenta.
+A veces no. El médico puede combinarla con otros medicamentos según su corazón, sus riñones, su peso y su glucosa [1]. Si la toma por mucho tiempo, pregunte por el control de la vitamina B12 [2].
 
-### ¿Puedo dejar los medicamentos si controlo la glucosa?
+### ¿Puedo dejar los medicamentos si mi glucosa está bien?
 
-Solo si el médico lo indica. Un buen control no significa que la diabetes haya desaparecido: muchas veces es el resultado del tratamiento. Suspenderlo sin supervisión puede provocar descompensaciones.
+Solo si su médico lo indica. Muchas veces la glucosa está bien **gracias** al tratamiento, y dejarlo hace que vuelva a subir.
 
-## Fuentes
+### ¿Puedo comer fruta si tengo diabetes?
 
-- American Diabetes Association Professional Practice Committee for Diabetes. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S183-S215. doi: [10.2337/dc26-S009](https://doi.org/10.2337/dc26-S009). PMID: [41358900](https://pubmed.ncbi.nlm.nih.gov/41358900/). [Texto completo en PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185).
-- American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Supplement 1):S132-S149. doi: [10.2337/dc26-S006](https://doi.org/10.2337/dc26-S006). PMID: [41358894](https://pubmed.ncbi.nlm.nih.gov/41358894/).
-- [Cuenta de Alto Costo. Día mundial de la diabetes 2024](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-diabetes-2024/)
-- [INVIMA. Alerta sanitaria: Semaglutida + B12](https://www.invima.gov.co/alertas-sanitarias/semaglutida-b12)
-- [INVIMA. Alerta sanitaria: Ozempic® (1,34 mg/mL), semaglutida, lotes LP6F832, MP5E511, NAR0074 y NP5G443](https://www.invima.gov.co/alertas-sanitarias/ozempic-134-mgml-semaglutida-lotes-lp6f832-mp5e511-nar0074-np5g443)
-- [INVIMA. Alerta sanitaria: tirzepatida inyectable 20 mg/mL](https://www.invima.gov.co/alertas-sanitarias/tirzepatida-inyectable-20mgml)
+Sí. Se recomienda la fruta entera, y se aconseja cambiar los jugos y las bebidas azucaradas por agua [7]. El jugo se reserva para tratar un bajón de azúcar. Un nutricionista puede ajustar las porciones a su caso.
+
+## Referencias
+
+1. American Diabetes Association Professional Practice Committee for Diabetes. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S209-S246. doi: [10.2337/dc27-S009](https://doi.org/10.2337/dc27-S009). PMID: [43183012](https://pubmed.ncbi.nlm.nih.gov/43183012/).
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Diabetes tipo 2; [revisado el 10 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000313.htm)
+3. American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S144-S171. doi: [10.2337/dc27-S006](https://doi.org/10.2337/dc27-S006). PMID: [43183007](https://pubmed.ncbi.nlm.nih.gov/43183007/).
+4. Cuenta de Alto Costo. Día mundial de la diabetes 2026: Colombia suma 2,7 millones de casos de diabetes reportados [Internet]. Bogotá: Cuenta de Alto Costo; 2026 [citado 31 dic 2026]. Disponible en: [cuentadealtocosto.org](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-diabetes-2026/)
+5. American Diabetes Association Professional Practice Committee for Diabetes. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S27-S52. doi: [10.2337/dc27-S002](https://doi.org/10.2337/dc27-S002). PMID: [43183006](https://pubmed.ncbi.nlm.nih.gov/43183006/).
+6. American Diabetes Association Professional Practice Committee for Diabetes. 8. Obesity and Weight Management for the Treatment of Diabetes: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S191-S208. doi: [10.2337/dc27-S008](https://doi.org/10.2337/dc27-S008). PMID: [43183000](https://pubmed.ncbi.nlm.nih.gov/43183000/).
+7. American Diabetes Association Professional Practice Committee for Diabetes. 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S95-S143. doi: [10.2337/dc27-S005](https://doi.org/10.2337/dc27-S005). PMID: [43183009](https://pubmed.ncbi.nlm.nih.gov/43183009/).
+8. American Diabetes Association Professional Practice Committee for Diabetes. 13. Older Adults: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S311-S333. doi: [10.2337/dc27-S013](https://doi.org/10.2337/dc27-S013). PMID: [43183001](https://pubmed.ncbi.nlm.nih.gov/43183001/).
+9. American Diabetes Association Professional Practice Committee for Diabetes. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S279-S295. doi: [10.2337/dc27-S011](https://doi.org/10.2337/dc27-S011). PMID: [43182996](https://pubmed.ncbi.nlm.nih.gov/43182996/).
+10. American Diabetes Association Professional Practice Committee for Diabetes. 12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S296-S310. doi: [10.2337/dc27-S012](https://doi.org/10.2337/dc27-S012). PMID: [43182999](https://pubmed.ncbi.nlm.nih.gov/43182999/).
+11. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Concentración baja de glucosa en la sangre (hipoglucemia) [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia)
+12. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Metformina; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html)
+13. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 090-2024: Semaglutida + B12, producto fraudulento [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/semaglutida-b12)
+14. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 95-2026: tirzepatida inyectable 20 mg/mL, producto fraudulento [Internet]. Bogotá: INVIMA; 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/tirzepatida-inyectable-20mgml)
+15. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria: Ozempic (1,34 mg/mL), semaglutida, lotes LP6F832, MP5E511, NAR0074 y NP5G443 [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/ozempic-134-mgml-semaglutida-lotes-lp6f832-mp5e511-nar0074-np5g443)

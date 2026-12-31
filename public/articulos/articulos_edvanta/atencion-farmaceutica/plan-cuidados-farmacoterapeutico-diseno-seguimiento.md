@@ -8,7 +8,7 @@ category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-08-05"
-date_modified: "2026-08-05"
+date_modified: "2026-12-31"
 reading_time: "11 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico diseñando un plan de cuidados farmacoterapéutico"
@@ -19,228 +19,215 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Plan de cuidados farmacoterapéutico
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 5 de agosto de 2026  
-**Última actualización:** 5 de agosto de 2026  
-**Tiempo de lectura:** 11 minutos
-
-![Farmacéutico diseñando un plan de cuidados farmacoterapéutico](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Plan de cuidados farmacoterapéutico: diseño, implementación y seguimiento
 
-El plan de cuidados farmacoterapéutico (PCF) es el documento que traduce la evaluación del farmacéutico en acciones concretas, medibles y temporalizadas. Es la herramienta que conecta la identificación de problemas con la obtención de resultados en salud. Sin un plan de cuidado estructurado, la atención farmacéutica se convierte en una serie de intervenciones aisladas sin dirección ni posibilidad de evaluar su impacto.
+El plan de cuidados farmacoterapéutico es el acuerdo escrito que dice qué se quiere lograr con los medicamentos de una persona, qué cambio se propone, quién lo hace, qué se va a medir y cuándo. Convierte una lista de problemas en acciones con responsable y fecha.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- escribir metas que se puedan comprobar;
+- decidir qué problema va primero;
+- fijar fechas de control con fundamento;
+- cerrar, mantener o cambiar un plan.
 
-1. [Qué es un PCF](#qué-es-un-plan-de-cuidados-farmacoterapéutico)
-2. [Componentes del PCF](#componentes-del-plan-de-cuidados)
-3. [Diseño de objetivos terapéuticos](#diseño-de-objetivos-terapéuticos)
-4. [Selección de intervenciones](#selección-de-intervenciones)
-5. [Programación del seguimiento](#programación-del-seguimiento)
-6. [Documentación](#documentación-del-pcf)
-7. [Evaluación de resultados](#evaluación-de-resultados)
-8. [Caso clínico](#ejemplo-clínico-aplicado)
-9. [Formación recomendada](#formación-especializada)
+> **En resumen**
+>
+> - El plan se construye *con* la persona y con su equipo; incluye qué vigilar, quién lo implementa y cómo será el seguimiento [1].
+> - Cuando los problemas estaban ligados a una meta de la persona, se cumplió el 81 % de las recomendaciones; sin esa relación, el 62 % [2].
+> - Con cambios recientes en diabetes, la HbA1c se repite más seguido, por ejemplo cada tres meses [3].
+> - Antes de proponer una dosis mayor, comprueba si la persona toma la que ya tiene.
 
-## Qué es un plan de cuidados farmacoterapéutico
+## ¿Qué debe tener un plan?
 
-El PCF es un documento estructurado que, para cada problema farmacoterapéutico identificado, establece:
+**Tabla 1.** Las seis columnas que no pueden faltar [1].
 
-- **Qué** se quiere lograr (objetivo terapéutico).
-- **Cómo** se va a lograr (intervenciones).
-- **Cuándo** se evaluará el resultado (seguimiento).
-- **Quién** es responsable de cada acción.
+| Columna | Pregunta | Ejemplo |
+|---|---|---|
+| Problema | ¿Qué falla y por qué? | Presión sin controlar porque olvida la dosis de la noche |
+| Meta | ¿Qué valor o cambio, y para cuándo? | Menos de 130/80 en casa, en ocho semanas |
+| Acción | ¿Qué se va a hacer? | Proponer una sola toma en la mañana |
+| Responsable | ¿Quién? | Farmacéutico propone, médico decide, paciente mide |
+| Vigilancia | ¿Qué confirma que sirve y que no daña? | Presión, mareo, potasio |
+| Fecha y medio | ¿Cuándo y cómo se revisa? | Llamada el día 15; cita en la semana 8 |
 
-El PCF no es un documento estático: se revisa y actualiza en cada encuentro con el paciente, reflejando la evolución de su farmacoterapia y la resolución (o aparición) de problemas.
+Una lista de medicamentos actualizada va siempre con el plan, y una copia se entrega a la persona.
 
-## Componentes del plan de cuidados
+## ¿Cómo se escribe una buena meta?
 
-Un PCF completo debe contener:
+Una meta útil dice qué, cuánto y para cuándo. La regla SMART lo resume: específica, medible, alcanzable, relevante y con plazo.
 
-### 1. Datos del paciente
+**Tabla 2.** De una intención a una meta.
 
-- Nombre, edad, identificador.
-- Diagnósticos relevantes.
-- Alergias y reacciones adversas previas.
-- Parámetros clínicos basales (PA, peso, TFG, HbA1c, etc.).
+| Intención | Meta escrita |
+|---|---|
+| «Mejorar la diabetes» | HbA1c menor de 7 % en el control de tres meses, sin hipoglucemias |
+| «Que tome las pastillas» | No más de dos dosis olvidadas al mes, según conteo y conversación |
+| «Que no tosa» | Sin tos cuatro semanas después del cambio que haga el médico |
+| «Bajar la presión» | Promedio en casa menor de 130/80 en ocho semanas |
 
-### 2. Listado de medicación actual
+### ¿De dónde salen los valores?
 
-- Nombre del medicamento, dosis, pauta, duración.
-- Indicación para cada uno.
-- Fecha de inicio.
+De la guía, ajustados a la persona. Tres ejemplos vigentes:
 
-### 3. Problemas farmacoterapéuticos identificados
+- **HbA1c:** menos de 7 % sirve para muchos adultos. Puede ser más flexible si hay fragilidad, varias enfermedades o riesgo de hipoglucemia [3].
+- **Presión arterial:** menos de 130/80 mmHg como meta general en adultos [4].
+- **LDL en diabetes:** menos de 100 mg/dL como base, menos de 70 si el riesgo es alto y menos de 55 si ya hubo enfermedad cardiovascular por aterosclerosis [5].
 
-- Descripción del PRM.
-- Clasificación según el sistema utilizado (PTW, Granada, PCNE).
-- Medicamento(s) implicado(s).
+### Pregunta también por su meta
 
-### 4. Plan para cada PRM
+A la persona casi nunca le importa un número. Le importa dormir, caminar o dejar de sentir dolor. En un estudio con mayores que tomaban muchos medicamentos, las metas más frecuentes fueron reducir el dolor, moverse mejor y tomar menos pastillas [2]. En el ensayo del que salió ese análisis, revisar la medicación con esas metas mejoró una escala de calidad de vida, aunque otra no mostró diferencia [6].
 
-- Objetivo terapéutico.
-- Intervenciones.
-- Responsable de cada intervención.
-- Fecha programada de seguimiento.
+Escribe las dos: «HbA1c menor de 7 %» y «volver a caminar con mi hermana los domingos».
 
-### 5. Resultados del seguimiento
+## ¿Qué problema va primero?
 
-- Fecha de evaluación.
-- Estado del objetivo (alcanzado, parcialmente alcanzado, no alcanzado).
-- Nuevos problemas detectados.
-- Ajustes al plan.
+Usa este orden:
 
-## Diseño de objetivos terapéuticos
+1. **Lo que puede dañar ya:** sangrado, hipoglucemia, alergia, dosis excesiva.
+2. **Lo que explica a los demás:** a menudo, la adherencia o un medicamento mal indicado.
+3. **Lo que más le importa a la persona.**
+4. **Lo que da beneficio a largo plazo:** metas de LDL, vacunas.
 
-Un objetivo terapéutico bien formulado debe ser SMART:
+**Regla práctica:** no más de dos o tres cambios por visita. Si algo mejora o empeora, sabrás a qué se debió.
 
-- **S**pecific (específico): ¿qué parámetro clínico se va a modificar?
-- **M**easurable (medible): ¿cómo se va a medir el cambio?
-- **A**chievable (alcanzable): ¿es realista para este paciente?
-- **R**elevant (relevante): ¿es importante para la salud del paciente?
-- **T**ime-bound (temporalizado): ¿en qué plazo se espera alcanzar?
+## ¿Qué acciones puede incluir?
 
-### Ejemplos de objetivos bien formulados
+| Tipo | Ejemplos | Quién decide |
+|---|---|---|
+| Sobre el medicamento | Iniciar, ajustar, cambiar o suspender | El médico, con tu propuesta escrita |
+| Sobre el uso | Técnica de inhalador, horario, organizador semanal | Farmacéutico con la persona |
+| De vigilancia | Exámenes, medición en casa, diario de síntomas | Se acuerda en equipo |
+| De coordinación | Remitir, llamar, dejar constancia | Farmacéutico |
 
-| PRM | Objetivo SMART |
-|-----|----------------|
-| HTA no controlada (PA 158/95) | Reducir PA a < 140/90 mmHg en 4 semanas |
-| HbA1c 9.2% en DM2 | Reducir HbA1c a < 8% en 3 meses |
-| INR 1.3 (subterapéutico) | Alcanzar INR 2.0-3.0 en 7 días |
-| Tos por IECA | Eliminar la tos en 2 semanas tras cambio a ARA-II |
-| Adherencia < 50% a estatinas | Alcanzar adherencia > 80% en 8 semanas |
+Una buena propuesta al médico cabe en cuatro líneas: qué encontraste, por qué importa, qué propones y qué vigilarás.
 
-### Objetivos mal formulados
+## ¿Cada cuánto se hace seguimiento?
 
-- "Mejorar el control de la diabetes" (no es específico ni medible).
-- "Que el paciente se tome la medicación" (no es medible ni temporalizado).
-- "Bajar la presión" (no especifica cuánto ni en qué plazo).
+**Tabla 3.** Intervalos con fuente. El médico puede pedir otros.
 
-## Selección de intervenciones
+| Situación | Control |
+|---|---|
+| Inicio de warfarina | INR cada 24 horas hasta fijar la dosis; luego semanal el primer mes y después mensual [7] |
+| Diabetes con cambio reciente o fuera de meta | HbA1c cada tres meses; si está estable, mínimo dos veces al año [3] |
+| Inicio o cambio de estatina | Perfil lipídico entre 4 y 12 semanas [5] |
+| Losartán, enalapril y similares | Potasio y función renal al inicio y de forma periódica [5] |
+| Metformina | Filtración antes de empezar y al menos una vez al año; más seguido en mayores o con riesgo renal [8] |
+| Persona estable en el servicio | Revisión completa al menos una vez al año [1] |
 
-Las intervenciones farmacéuticas se clasifican en:
+La fecha también depende del daño posible. Un anticoagulante no espera a la próxima cita; una estatina, sí.
 
-### Intervenciones sobre la farmacoterapia
+## ¿Cómo se documenta?
 
-- **Iniciar** un nuevo medicamento.
-- **Modificar** la dosis, pauta o forma farmacéutica.
-- **Suspender** un medicamento.
-- **Sustituir** un medicamento por otro.
+El formato SOAP funciona porque cualquiera del equipo lo entiende.
 
-Estas intervenciones requieren coordinación con el médico prescriptor.
+- **S, subjetivo:** «Dice que ya no tose desde que le cambiaron el medicamento».
+- **O, objetivo:** presión 128/78, potasio 4,3 mEq/L.
+- **A, análisis:** problema de seguridad resuelto; presión en meta.
+- **P, plan:** continúa igual. Presión en casa tres días antes de la cita. Control en tres meses.
 
-### Intervenciones sobre el paciente
+Escribe hechos y no juicios. «Olvida 4 de 10 dosis de la noche» sirve. «Paciente incumplido» no sirve y ofende.
 
-- **Educación** sobre la enfermedad y el tratamiento.
-- **Entrenamiento** en el uso de dispositivos (inhaladores, glucómetros, plumas de insulina).
-- **Asesoramiento** sobre medidas no farmacológicas (dieta, ejercicio, hábitos).
-- **Estrategias de adherencia** (pastilleros, alarmas, simplificación de horarios).
+## ¿Cómo se cierra un plan?
 
-### Intervenciones de monitorización
+En cada control, marca un estado:
 
-- Solicitar o recomendar **parámetros de laboratorio**.
-- **Monitorizar** signos y síntomas.
-- **Seguimiento** de efectos adversos.
+| Estado | Qué haces |
+|---|---|
+| Meta lograda | Cierras el problema y dejas el control de rutina |
+| Va mejorando | Mantienes y pones nueva fecha |
+| Sin cambio | Buscas la causa: ¿se hizo la acción?, ¿la toma?, ¿la dosis alcanza? |
+| Empeoró | Avisas al médico el mismo día |
+| La persona no quiere seguir | Respetas, explicas riesgos y lo escribes |
 
-### Intervenciones de coordinación
+**Dato para no frustrarse:** en el estudio con mayores, a los seis meses se había logrado el 43 % de las metas evaluadas [2]. No llegar a todas es normal. Lo que no es normal es no enterarse.
 
-- **Derivar** a otro profesional (médico, nutricionista, psicólogo).
-- **Comunicar** hallazgos al equipo de salud.
-- **Documentar** en la historia clínica compartida.
+## Caso docente: tres metas perdidas y una sola causa
 
-## Programación del seguimiento
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-La frecuencia del seguimiento depende de:
+**Situación.** Rocío, 55 años, tiene diabetes tipo 2, hipertensión y colesterol alto. No ha tenido infarto ni ictus. Toma metformina 850 mg cada 12 horas, glimepirida 2 mg, losartán 50 mg y atorvastatina 20 mg. HbA1c 9,1 %, presión 148/92, LDL 145 mg/dL. Su función renal es normal.
 
-- **Urgencia del problema:** un INR subterapéutico requiere seguimiento en días; una HbA1c elevada, en semanas o meses.
-- **Riesgo de la intervención:** iniciar un anticoagulante requiere seguimiento más frecuente que ajustar una estatina.
-- **Estabilidad del paciente:** pacientes estables pueden espaciar los seguimientos.
-- **Capacidad del paciente:** algunos pacientes necesitan refuerzos más frecuentes.
+**La tentación.** Tres números altos, tres aumentos de dosis.
 
-### Ejemplos de programación
+**Paso 1. Preguntar antes de proponer.** «En las últimas dos semanas, ¿cuántas veces se le pasó alguna?» Rocío trabaja turnos de noche. Olvida casi siempre la segunda toma y deja todo cuando dobla turno. El conteo da cerca de 60 %.
 
-| Situación | Frecuencia de seguimiento |
-|-----------|--------------------------|
-| Inicio de warfarina | Cada 2-3 días hasta INR estable |
-| Ajuste de antihipertensivo | 2-4 semanas |
-| Inicio de antidepresivo | 1-2 semanas (riesgo de suicidio), luego 4-8 semanas |
-| Educación en inhaladores | 1-2 semanas para verificar técnica |
-| Paciente estable crónico | 3-6 meses |
+**Paso 2. Pensar.** Con 60 % de las dosis no se sabe si el tratamiento falla. Si se duplica todo y ella empieza a tomarlo completo, puede tener hipoglucemia o mareo.
 
-## Documentación del PCF
+**Paso 3. Escribir el plan.**
 
-La documentación debe ser:
+**Tabla 4.** Plan acordado con Rocío y con su médica.
 
-- **Estructurada:** utilizar un formato consistente (SOAP, DAP, etc.).
-- **Concisa:** información relevante, sin paja.
-- **Comprensible:** para otros profesionales que puedan consultarla.
-- **Actualizada:** reflejar el estado actual del paciente.
+| Prioridad | Problema | Meta | Acción | Responsable | Control |
+|---|---|---|---|---|---|
+| 1 | Olvida dosis por los turnos | No más de 2 olvidos en dos semanas | Una sola hora de toma, unida al desayuno después del turno; organizador; preguntar por presentaciones de una vez al día | Farmacéutico, Rocío y médica | Llamada en 2 semanas |
+| 2 | Presión alta | Menos de 130/80 en casa | Medirla tres días por semana. No subir la dosis todavía | Rocío | 4 semanas |
+| 3 | HbA1c 9,1 % | Menos de 7 % sin hipoglucemias | Repetir tras tres meses con toma regular. Enseñar signos de azúcar baja, porque usa glimepirida | Médica y farmacéutico | 3 meses |
+| 4 | LDL 145 | Menos de 100, o menos de 70 si la médica la clasifica en riesgo alto | Perfil lipídico con toma regular | Médica | 4 a 12 semanas |
 
-### Formato SOAP para notas de seguimiento
+**Paso 4. Revisar.** A las cuatro semanas olvidó una sola dosis. La presión promedio es 136/84: mejoró sin cambiar la dosis, pero no llegó. Ahora sí hay una razón clara para que la médica ajuste.
 
-- **S (Subjetivo):** lo que el paciente refiere. "El paciente dice que la tos ha disminuido desde que cambiamos el enalapril por losartán."
-- **O (Objetivo):** datos medibles. "PA: 132/84 mmHg. FC: 72 lpm. K+: 4.3 mEq/L."
-- **A (Análisis):** interpretación del farmacéutico. "PA en meta. Tos resuelta. Sin signos de hiperpotasemia. PRM de seguridad resuelto."
-- **P (Plan):** acciones a seguir. "Continuar losartán 50 mg/día. Próximo control en 3 meses. Mantener monitorización de PA domiciliaria."
+**Qué enseña el caso.** La decisión de subir la dosis se tomó *después*, con un dato que la sostenía.
 
-## Evaluación de resultados
+## Autoevaluación
 
-En cada seguimiento, el farmacéutico debe evaluar:
+**1.** Corrige esta meta: «Mejorar la adherencia».
 
-1. **Estado de cada objetivo:** ¿alcanzado, parcialmente alcanzado, no alcanzado?
-2. **Causas de no consecución:** ¿dosis insuficiente?, ¿falta de adherencia?, ¿nuevo problema intercurrente?
-3. **Nuevos PRM:** ¿han aparecido problemas que no estaban presentes en la evaluación anterior?
-4. **Ajustes al plan:** ¿se mantiene, se modifica o se cierra el plan para este PRM?
+**2.** ¿Qué falta en este plan? «Se sugiere control de potasio.»
 
-La evaluación sistemática de resultados es lo que permite demostrar el valor de la atención farmacéutica y justificar la inversión en estos servicios.
+**3.** El médico no aceptó tu propuesta. ¿Se borra el problema?
 
-## Ejemplo clínico aplicado
+**Respuestas.** 1: Por ejemplo, «no más de dos dosis olvidadas en el próximo mes, según conteo y conversación». 2: Quién lo pide, cuándo y qué se hará según el resultado. 3: No. Se registra la propuesta, la razón de la respuesta y qué se va a vigilar.
 
-**Caso:** Paciente femenina de 55 años con DM2, HTA y dislipidemia.
+## Preguntas frecuentes
 
-**Medicación actual:** metformina 850 mg/12h, glimepirida 2 mg/día, losartán 50 mg/día, atorvastatina 20 mg/día.
+### ¿El farmacéutico puede cambiar una dosis por su cuenta?
 
-**Evaluación inicial:**
+En Colombia, no. Contribuye *con* el médico tratante a lograr los resultados del tratamiento [9]. Puede proponer, educar, vigilar y avisar. La fuerza de una propuesta está en los datos que la acompañan.
 
-| Parámetro | Valor | Meta |
-|-----------|-------|------|
-| HbA1c | 9.1% | < 7% |
-| PA | 148/92 | < 130/80 |
-| LDL | 145 | < 100 |
-| Adherencia | 60% | > 80% |
+### ¿Qué diferencia hay entre plan de cuidados y seguimiento?
 
-**PRM identificados:**
+El plan es lo que se acuerda. El seguimiento es comprobar si funcionó y ajustar. Uno sin el otro no cambia nada: un plan sin control es un papel, y un control sin metas es una visita social.
 
-1. Efectividad: HbA1c no controlada.
-2. Efectividad: PA no controlada.
-3. Efectividad: LDL no en meta.
-4. Adherencia: incumplimiento parcial.
+### ¿Cuántos problemas debe tener un plan?
 
-**Plan de cuidados:**
+Los que existan, pero no todos se atienden el mismo día. Anota todos, escoge dos o tres y deja fecha para el resto. Para nombrarlos bien, consulta la [clasificación de problemas de la farmacoterapia](/articulos/problemas-farmacoterapeuticos-identificacion-clasificacion).
 
-| PRM | Objetivo | Intervención | Plazo |
-|-----|----------|-------------|-------|
-| HbA1c 9.1% | HbA1c < 7% en 3 meses | Proponer añadir empagliflozina 10 mg/día. Educación en autocontrol glucémico. | 12 semanas |
-| PA 148/92 | PA < 130/80 en 4 semanas | Aumentar losartán a 100 mg/día. Recomendar reducción de sal. Automonitoreo de PA. | 4 semanas |
-| LDL 145 | LDL < 100 en 8 semanas | Cambiar atorvastatina a 40 mg/día. Refuerzo de dieta. | 8 semanas |
-| Adherencia 60% | Adherencia > 80% en 4 semanas | Pastillero semanal. App de recordatorios. Educación sobre consecuencias de no adherencia. | 4 semanas |
+### ¿Sirve una plantilla?
 
-## Formación especializada
+Sí, si obliga a llenar meta, responsable y fecha. Las que solo piden «observaciones» terminan llenas de texto que nadie usa. Empieza con las seis columnas de la Tabla 1 en una hoja de cálculo.
 
-El diseño de planes de cuidado farmacoterapéutico es una competencia central del farmacéutico clínico. Si deseas dominar esta habilidad, te recomendamos:
+### ¿Hay cursos para aprender a hacer planes de cuidado?
 
-**[Plan de Cuidados Farmacoterapéutico](https://go.hotmart.com/S107033035L?dp=1)** — Un programa práctico que te enseñará a diseñar, implementar y evaluar planes de cuidado individualizados, con plantillas, casos clínicos y herramientas de documentación.
+Se aprende haciendo y corrigiendo. Una buena capacitación para químicos farmacéuticos entrega casos con datos incompletos y revisa lo que escribes. Complementa con formación en las enfermedades que atiendes: sin farmacoterapia, el formato queda vacío.
 
----
+## Lista de verificación antes de archivar
+
+- [ ] Cada problema tiene meta con valor y plazo
+- [ ] Hay una meta en palabras de la persona
+- [ ] Revisé la adherencia antes de proponer más dosis
+- [ ] Cada acción tiene un responsable con nombre
+- [ ] Está escrito qué signo obliga a llamar antes
+- [ ] El médico recibió lo que debe decidir
+- [ ] La persona tiene su lista y la próxima fecha
+
+## Para seguir aprendiendo
+
+- En Edvanta puedes profundizar con el [curso de farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) o el de [farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-diabetes).
+- Lecturas relacionadas: [gestión integral de la farmacoterapia](/articulos/gestion-integral-farmacoterapia-fundamentos) y [adherencia terapéutica](/articulos/adherencia-terapeutica-intervenciones-efectivas).
+- Curso externo: [Plan de Cuidados Farmacoterapéutico, en Hotmart](https://go.hotmart.com/S107033035L?dp=1).
+
+## Aviso médico
+
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la valoración médica ni los protocolos de cada institución. Las metas y los intervalos se ajustan a cada persona con su equipo tratante.
 
 ## Referencias
 
-1. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice: The Patient-Centered Approach to Medication Management. 3rd ed. New York: McGraw-Hill; 2012.
-2. American Pharmacists Association. Medication therapy management in pharmacy practice: core elements of an MTM service model (version 2.0). J Am Pharm Assoc (2003). 2008;48(3):341-53. doi: [10.1331/JAPhA.2008.08514](https://doi.org/10.1331/JAPhA.2008.08514). PMID: [18595820](https://pubmed.ncbi.nlm.nih.gov/18595820/).
-3. Joint Commission of Pharmacy Practitioners. The Pharmacists' Patient Care Process. 2014.
-4. Ramalho de Oliveira D, et al. Pharmaceutical care in Brazil: from philosophy to practice. Pharm Pract. 2011;9(1):1-7.
+1. CMM in Primary Care Research Team. The Patient Care Process for Delivering Comprehensive Medication Management (CMM): optimizing medication use in patient-centered, team-based care settings [Internet]. Lenexa (KS): American College of Clinical Pharmacy; 2018 [citado 31 dic 2026]. Disponible en: [accp.com](https://www.accp.com/docs/positions/misc/CMM_Care_Process.pdf)
+2. Verdoorn S, Blom J, Vogelzang T, Kwint HF, Gussekloo J, Bouvy ML. The use of goal attainment scaling during clinical medication review in older persons with polypharmacy. Res Social Adm Pharm. 2019;15(10):1259-1265. doi: [10.1016/j.sapharm.2018.11.002](https://doi.org/10.1016/j.sapharm.2018.11.002). PMID: [30425008](https://pubmed.ncbi.nlm.nih.gov/30425008/).
+3. American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S144-S171. doi: [10.2337/dc27-S006](https://doi.org/10.2337/dc27-S006). PMID: [43183007](https://pubmed.ncbi.nlm.nih.gov/43183007/).
+4. American College of Cardiology. New in clinical guidance: high blood pressure focus of new ACC/AHA guideline [Internet]. Washington (DC): ACC; 1 oct 2025 [citado 31 dic 2026]. Disponible en: [acc.org](https://www.acc.org/latest-in-cardiology/articles/2025/10/01/01/new-in-clinical-guidance-hbp)
+5. American Diabetes Association Professional Practice Committee for Diabetes. 10. Cardiovascular Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S247-S278. doi: [10.2337/dc27-S010](https://doi.org/10.2337/dc27-S010). PMID: [43183014](https://pubmed.ncbi.nlm.nih.gov/43183014/).
+6. Verdoorn S, Kwint HF, Blom JW, Gussekloo J, Bouvy ML. Effects of a clinical medication review focused on personal goals, quality of life, and health problems in older persons with polypharmacy: A randomised controlled trial (DREAMeR-study). PLoS Med. 2019;16(5):e1002798. doi: [10.1371/journal.pmed.1002798](https://doi.org/10.1371/journal.pmed.1002798). PMID: [31067214](https://pubmed.ncbi.nlm.nih.gov/31067214/).
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aldocumar 1 mg comprimidos (warfarina sódica) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2021 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63062/FT_63062.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metformina Cinfa 850 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
+9. Colombia. Presidencia de la República. Decreto 2200 de 2005, por el cual se reglamenta el servicio farmacéutico y se dictan otras disposiciones [Internet]. Diario Oficial 45.954; 29 jun 2005 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_2200_2005.htm)

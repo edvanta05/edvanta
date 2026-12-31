@@ -1,100 +1,127 @@
 # Cursos de primeros auxilios y pediatría online: qué aprender y qué practicar en persona
 
-Un curso de primeros auxilios es de los pocos que pueden servir para salvar una vida la semana siguiente. Por eso lo buscan madres, padres, docentes, cuidadores, auxiliares de farmacia y estudiantes de carreras de la salud. Esta guía reúne los cursos online de primeros auxilios pediátricos y de pediatría de Edutin Academy, explica qué parte se puede aprender en línea y qué parte necesita práctica presencial, y conecta el tema con el uso seguro de medicamentos en niños.
+En línea puedes aprender a reconocer una emergencia infantil y el orden de los pasos. La reanimación y la maniobra para un atragantamiento se aprenden con las manos, en un taller con maniquí. Lo más útil es combinar ambas cosas y repetir la práctica, porque se olvida pronto.
 
 > **En resumen**
 >
-> - Para padres, docentes y cuidadores: Primeros auxilios pediátricos de Edutin Academy, en español.
-> - Para profesionales y estudiantes de la salud: Pediatría y Enfermería en Edutin, más el artículo de Edvanta sobre dosificación pediátrica.
-> - La reanimación cardiopulmonar (RCP) se aprende de verdad con práctica en maniquí: complementa el curso online con uno presencial.
-> - En una emergencia en Colombia, llama a la línea 123.
+> - Edutin tiene Primeros auxilios pediátricos, gratis para estudiar y con certificado de pago.
+> - Las guías de 2025 cambiaron dos maniobras: el atragantamiento en niños y las compresiones en bebés. Confirma que tu curso ya las enseñe.
+> - Medir mal un jarabe es frecuente. La jeringa dosificadora reduce el error.
+> - En una emergencia en Colombia, llama al 123.
 
-## Los cursos recomendados
+## Cursos de primeros auxilios y pediatría en Edutin
 
-| Curso | Plataforma | Idioma | Para quién | Inscribirte |
-|---|---|---|---|---|
-| [Primeros auxilios pediátricos](/curso-de-primeros-auxilios-pediatricos) | Edutin Academy | Español | Padres, docentes, cuidadores | [Ver en Edutin](https://edutin.com/sh-22858) |
-| [Pediatría](/curso-de-pediatria) | Edutin Academy | Español | Estudiantes y personal de salud | [Ver en Edutin](https://edutin.com/sh-22883) |
-| [Nutrición infantil](/curso-de-nutricion-infantil) | Edutin Academy | Español | Familias y personal de salud infantil | [Ver en Edutin](https://edutin.com/sh-9768) |
-| [Enfermería](/curso-de-enfermeria) | Edutin Academy | Español | Auxiliares y estudiantes de salud | [Ver en Edutin](https://edutin.com/sh-22592) |
+| Curso | Para quién | Contenido | Inscribirte |
+|---|---|---|---|
+| [Primeros auxilios pediátricos](/curso-de-primeros-auxilios-pediatricos) | Familias, docentes, cuidadores | 5 unidades, 22 clases | [Ver en Edutin](https://edutin.com/sh-22858) |
+| [Pediatría](/curso-de-pediatria) | Estudiantes y personal de salud | 6 unidades, 31 clases | [Ver en Edutin](https://edutin.com/sh-22883) |
+| [Nutrición infantil](/curso-de-nutricion-infantil) | Familias y personal de atención infantil | 10 unidades, 85 clases | [Ver en Edutin](https://edutin.com/sh-9768) |
+| [Enfermería](/curso-de-enfermeria) | Auxiliares y estudiantes | 5 unidades, 22 clases | [Ver en Edutin](https://edutin.com/sh-22592) |
 
-En Edutin el curso se toma sin costo y el certificado es de pago. Revisa el temario y el precio vigente en la plataforma.
+Son datos de la página oficial de cada curso, revisada el 31 de diciembre de 2026. El de primeros auxilios dedica una unidad a emergencias respiratorias y RCP, otra a traumas, otra a convulsiones, intoxicaciones y picaduras, y cierra con botiquín y prevención.
 
-## Qué deberías aprender en un curso de primeros auxilios pediátricos
+Los certificados de Edutin acreditan estudio. No son una certificación en reanimación ni un título de enfermería o pediatría.
 
-Los niños no son adultos pequeños: su vía aérea, su forma de respirar y sus reacciones son distintas. Un buen curso para cuidadores cubre:
+## ¿Qué cambió en las guías de 2025?
 
-1. **Evaluar la escena y pedir ayuda:** primero tu seguridad, después la del niño, y llamar al 123.
-2. **Atragantamiento:** en lactantes menores de un año se alternan golpes en la espalda y compresiones en el pecho; en niños mayores se usan compresiones abdominales. Son técnicas distintas y conviene practicarlas.
-3. **Reanimación cardiopulmonar básica:** cuándo empezar, dónde comprimir y a qué profundidad según la edad.
-4. **Fiebre y convulsiones febriles:** qué hacer, qué no hacer y cuándo consultar de inmediato.
-5. **Quemaduras, heridas y caídas:** limpieza, enfriamiento con agua y señales de gravedad.
-6. **Intoxicaciones:** medicamentos, productos de limpieza y plantas; por qué no se debe provocar el vómito sin indicación.
-7. **Prevención en casa:** la mayoría de los accidentes infantiles se pueden evitar.
+La Asociación Americana del Corazón y la Academia Americana de Pediatría publicaron su actualización en octubre de 2025. Dos cambios afectan lo que se enseña en un curso básico [1]:
 
-## Lo que un curso online no reemplaza
+| Situación | Lo que recomiendan ahora |
+|---|---|
+| Bebé con atragantamiento grave | Ciclos de 5 golpes en la espalda y 5 compresiones en el pecho. Nunca compresiones abdominales |
+| Niño con atragantamiento grave | Ciclos de 5 golpes en la espalda y 5 compresiones abdominales |
+| Compresiones en bebés | Con una mano o con los dos pulgares rodeando el tórax. Ya no se recomienda la técnica de dos dedos |
 
-La teoría se aprende bien en línea: reconocer una emergencia, el orden de los pasos, los errores que no se deben cometer. Pero las maniobras se aprenden con las manos. Para la RCP y el atragantamiento, busca después un taller presencial con práctica en maniquí, dictado por una entidad reconocida. Si tu trabajo lo exige (por ejemplo, en un jardín infantil o en un servicio de salud), confirma con tu empleador qué certificación piden.
+«Grave» significa que el niño no puede toser con fuerza, llorar ni respirar bien. Si tose con fuerza, déjalo toser y vigila.
 
-## Medicamentos en niños: el error más evitable
+Un curso grabado antes de esa fecha puede enseñar lo anterior. Pregunta en qué año se actualizó el módulo.
 
-Una parte importante de las consultas de urgencias pediátricas tiene que ver con medicamentos: dosis mal medidas, presentaciones confundidas o ingestas accidentales. Lo que todo cuidador debería saber:
+## Qué puedes aprender en línea y qué no
 
-- **La dosis se calcula por peso:** por eso la indicación cambia de un niño a otro y no se debe «adivinar».
-- **Usa la jeringa o el vaso dosificador del medicamento:** una cuchara de cocina no mide lo mismo.
-- **Revisa la concentración:** gotas y jarabe del mismo medicamento pueden tener concentraciones muy distintas.
-- **No combines dos productos con el mismo principio activo:** por ejemplo, un antigripal que ya trae acetaminofén más acetaminofén solo.
-- **Guarda los medicamentos fuera del alcance de los niños,** con la tapa de seguridad cerrada.
+**En línea funciona** reconocer señales de gravedad, memorizar el orden de los pasos, preparar el botiquín y saber qué no hacer.
 
-El artículo de Edvanta sobre [fármacos pediátricos y dosificación segura](/articulos/farmacos-pediatricos-dosificacion-segura) profundiza en estos puntos, y el de [cómo reportar un efecto adverso](/articulos/como-reportar-efecto-adverso-medicamento) explica qué hacer si un medicamento le hace daño a un niño.
+**En persona se aprende** la profundidad y el ritmo de las compresiones, la posición de un bebé sobre el antebrazo y el uso del desfibrilador. Los dispositivos que corrigen la compresión en tiempo real mejoran tanto el aprendizaje como lo que se conserva después [2]. Pregunta si el taller los tiene.
 
-## Si trabajas en una farmacia
+La habilidad se deteriora rápido tras el curso. Las sesiones repetidas y espaciadas la conservan mejor que una sola jornada larga [3]. Agenda el repaso el mismo día que termines.
 
-Los padres suelen ir primero a la farmacia. El auxiliar o regente que conoce las señales de alarma puede orientar a tiempo: dificultad para respirar, decaimiento marcado, convulsión, deshidratación o fiebre en un bebé de pocos meses son motivos para consultar de inmediato, no para recomendar un producto.
+## Cuatro emergencias que un curso debe cubrir
 
-Para formarte en el uso de medicamentos, los cursos de Edvanta (primera unidad gratis) complementan esta ruta:
+### Convulsión con fiebre
 
-- [Farmacología Respiratoria](/curso-de-farmacologia-respiratoria): broncodilatadores, corticoides inhalados y la técnica de los inhaladores, que en niños se usan con inhalocámara.
-- [Farmacoterapia del Asma y la EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc): casos clínicos de control del asma.
-- [Farmacología Gastrointestinal](/curso-de-farmacologia-gastrointestinal): diarrea, vómito y rehidratación.
+Pon al niño en el suelo, en un lugar seguro, y afloja la ropa. No lo sujetes ni le metas nada en la boca. Si vomita, gíralo de lado. Llama a emergencias si dura varios minutos. La mayoría de estas crisis no deja daño, pero el médico debe enterarse [4].
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Si eres auxiliar o regente, revisa también la guía de [cursos para regentes y auxiliares de farmacia](/articulos/cursos-para-regentes-y-auxiliares-de-farmacia).
+### Intoxicación
 
-## Cómo estudiar primeros auxilios para recordarlo en una emergencia
+No provoques el vómito, salvo que un centro de toxicología o un profesional te lo indique. Trata de identificar qué tomó y busca ayuda de inmediato [5]. Lleva el envase al servicio de urgencias.
 
-- **Repasa con frecuencia:** en una emergencia no hay tiempo de buscar; lo que no se repasa se olvida.
-- **Practica en voz alta:** decir los pasos mientras los simulas fija el orden.
-- **Ten a mano lo básico:** un botiquín revisado y los números de emergencia visibles.
-- **Enseña a otros:** explicarle a otro cuidador es una de las mejores formas de aprender.
-- **Actualízate:** las recomendaciones de reanimación se revisan cada cierto tiempo.
+### Quemadura
 
-## Para quién es cada ruta
+En una quemadura menor sin piel rota, deja correr agua fría, no helada, al menos cinco minutos. Una quemadura extensa, eléctrica o química necesita atención de urgencia, y las graves no se sumergen en agua fría [6].
 
-- **Madre, padre o cuidador:** Primeros auxilios pediátricos y Nutrición infantil, más un taller presencial de RCP.
-- **Docente o personal de jardín infantil:** Primeros auxilios pediátricos y la certificación que pida la institución.
-- **Auxiliar de enfermería o estudiante de salud:** Pediatría y Enfermería en Edutin.
-- **Auxiliar o regente de farmacia:** Primeros auxilios pediátricos, el artículo de dosificación pediátrica y los cursos de farmacología de Edvanta.
+### Fiebre en un bebé pequeño
 
-> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado de Edvanta; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Edutin Academy; confirma el precio y el certificado en la plataforma. Esta guía es educativa y no reemplaza la atención médica.
+Con tres meses o menos y 38 °C de temperatura rectal, hay que consultar enseguida, y también antes de dar cualquier medicamento [7].
+
+## Medicamentos en niños: donde más se falla en casa
+
+Los niños no son adultos pequeños, y una dosis equivocada puede causarles efectos graves [8]. Los estudios sobre errores de medicación cometidos en casa por familiares encuentran frecuencias de entre 30 % y 80 % [9].
+
+En un experimento con 2.110 madres y padres, el 84,4 % cometió al menos un error al medir nueve dosis. Con el vaso dosificador hubo muchos más errores que con la jeringa [10]. Hablar en mililitros también ayuda: quienes usaban «cucharaditas» se equivocaron más [11].
+
+Para enseñar a una familia en el mostrador:
+
+1. Escribe la dosis en mililitros, tal como la formuló el médico.
+2. Entrega o recomienda una jeringa oral y marca la línea.
+3. Pide que te muestre cómo la mide.
+4. Compara la concentración: las gotas y el jarabe de un mismo medicamento no se intercambian.
+5. Pregunta si le están dando otro producto con el mismo principio activo, como un antigripal que ya trae acetaminofén.
+
+El artículo sobre [fármacos pediátricos y dosificación segura](/articulos/farmacos-pediatricos-dosificacion-segura) amplía el tema. Si sospechas que un medicamento le hizo daño a un niño, aprende a [reportar el efecto adverso](/articulos/como-reportar-efecto-adverso-medicamento).
+
+## Si trabajas en una droguería
+
+Tu papel más valioso es detectar a quién no se le debe vender un producto, sino remitir. Dificultad para respirar, decaimiento marcado, convulsión, signos de deshidratación y fiebre en un bebé de pocos meses van a urgencias.
+
+Para formarte en los medicamentos que más se usan en estos cuadros, Edvanta tiene [Farmacología respiratoria](/curso-de-farmacologia-respiratoria), [Farmacoterapia del asma y la EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc) y [Farmacología gastrointestinal](/curso-de-farmacologia-gastrointestinal). Son cursos pagos de 20 horas; la primera unidad se estudia sin costo. La guía de [cursos para regentes y auxiliares](/articulos/cursos-para-regentes-y-auxiliares-de-farmacia) reúne el resto de opciones.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Edutin Academy. Esta guía es educativa y no reemplaza la atención médica ni un taller práctico.
 
 ## Preguntas frecuentes
 
 ### ¿Sirve un curso de primeros auxilios online?
 
-Sí, para aprender a reconocer una emergencia y el orden de los pasos. Las maniobras de RCP y atragantamiento se deben practicar en persona con maniquí.
+Sirve para saber qué hacer y en qué orden. Para RCP y atragantamiento, complétalo con práctica en maniquí.
 
-### ¿Dónde tomar un curso de primeros auxilios pediátricos gratis?
+### ¿Dónde hay un curso de primeros auxilios pediátricos gratis?
 
-En Edutin Academy, el curso Primeros auxilios pediátricos se toma sin costo y el certificado es de pago.
+En Edutin, con certificado opcional de pago. Está en español y propone cinco semanas a una o dos horas por semana.
 
-### ¿Qué número llamo en una emergencia en Colombia?
+### ¿Cada cuánto debo repetir la práctica de RCP?
 
-La línea 123.
+No esperes a que venza un certificado. Las habilidades bajan pronto y los repasos cortos y espaciados ayudan a mantenerlas [3]. Acuerda con tu institución una frecuencia y cúmplela.
 
-### ¿Cómo se calcula la dosis de un medicamento para un niño?
+### ¿Cómo se calcula la dosis de un niño?
 
-Según el peso del niño y la indicación del médico. Usa siempre el dosificador del producto y revisa la concentración.
+La define quien formula, según el peso, la edad y el diagnóstico. Tú puedes comprobar que la concentración entregada sea la correcta y que la familia sepa medirla.
 
-### ¿Qué curso de pediatría sirve a un estudiante de salud?
+### ¿Un jardín infantil acepta el certificado de Edutin?
 
-El curso Pediatría de Edutin Academy, complementado con los cursos de farmacología de Edvanta.
+Depende de lo que exija su reglamento y la autoridad local. Pregunta por escrito si piden práctica presencial antes de inscribirte.
+
+## Siguiente paso
+
+Hoy, en diez minutos: pega el 123 en un lugar visible, busca la jeringa dosificadora de tu botiquín y averigua dónde hay un taller de RCP con maniquí cerca de ti. Después elige el curso en línea.
+
+## Referencias
+
+1. Joyner BL Jr, Dewan M, Bavare A, de Caen A, DiMaria K, Donofrio-Odmann J, et al. Part 6: Pediatric Basic Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 suppl 2):S424-S447. doi: [10.1161/CIR.0000000000001370](https://doi.org/10.1161/CIR.0000000000001370). PMID: [41122891](https://pubmed.ncbi.nlm.nih.gov/41122891/).
+2. Nicolau A, Jorge I, Vieira-Marques P, Sa-Couto C. Influence of Training With Corrective Feedback Devices on Cardiopulmonary Resuscitation Skills Acquisition and Retention: Systematic Review and Meta-Analysis. JMIR Med Educ. 2024;10:e59720. doi: [10.2196/59720](https://doi.org/10.2196/59720). PMID: [39699935](https://pubmed.ncbi.nlm.nih.gov/39699935/).
+3. Lee HJ. Training interval, feedback, and retention in cardiopulmonary resuscitation education: a systematic review. BMC Med Educ. 2026;26(1). doi: [10.1186/s12909-026-09538-4](https://doi.org/10.1186/s12909-026-09538-4). PMID: [42185826](https://pubmed.ncbi.nlm.nih.gov/42185826/).
+4. Biblioteca Nacional de Medicina (EE. UU.). Convulsiones febriles [Internet]. Bethesda (MD): MedlinePlus; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000980.htm)
+5. Biblioteca Nacional de Medicina (EE. UU.). Primeros auxilios en casos de envenenamiento o intoxicación [Internet]. Bethesda (MD): MedlinePlus; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/007579.htm)
+6. Biblioteca Nacional de Medicina (EE. UU.). Quemaduras [Internet]. Bethesda (MD): MedlinePlus; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000030.htm)
+7. Biblioteca Nacional de Medicina (EE. UU.). Fiebre [Internet]. Bethesda (MD): MedlinePlus; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003090.htm)
+8. Biblioteca Nacional de Medicina (EE. UU.). Medicamentos y los niños [Internet]. Bethesda (MD): MedlinePlus; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/medicinesandchildren.html)
+9. Lopez-Pineda A, Gonzalez de Dios J, Guilabert Mora M, Mira-Perceval Juan G, Mira Solves JJ. A systematic review on pediatric medication errors by parents or caregivers at home. Expert Opin Drug Saf. 2022;21(1):95-105. doi: [10.1080/14740338.2021.1950138](https://doi.org/10.1080/14740338.2021.1950138). PMID: [34251951](https://pubmed.ncbi.nlm.nih.gov/34251951/).
+10. Yin HS, Parker RM, Sanders LM, Dreyer BP, Mendelsohn AL, Bailey S, et al. Liquid Medication Errors and Dosing Tools: A Randomized Controlled Experiment. Pediatrics. 2016;138(4). doi: [10.1542/peds.2016-0357](https://doi.org/10.1542/peds.2016-0357). PMID: [27621414](https://pubmed.ncbi.nlm.nih.gov/27621414/).
+11. Yin HS, Dreyer BP, Ugboaja DC, Sanchez DC, Paul IM, Moreira HA, et al. Unit of measurement used and parent medication dosing errors. Pediatrics. 2014;134(2):e354-61. doi: [10.1542/peds.2014-0395](https://doi.org/10.1542/peds.2014-0395). PMID: [25022742](https://pubmed.ncbi.nlm.nih.gov/25022742/).

@@ -1,162 +1,149 @@
-El ketorolaco es un antiinflamatorio no esteroideo (AINE) con un efecto analgésico potente. Su ficha técnica lo indica solo para el dolor leve o moderado después de una cirugía y por pocos días. No es un analgésico para el uso diario: tiene más contraindicaciones que otros antiinflamatorios por su riesgo de sangrado y de daño al riñón.
+El ketorolaco es un antiinflamatorio no esteroideo (AINE) que sirve para calmar el dolor después de una cirugía, por muy pocos días [1]. No es para el dolor de todos los días: de los antiinflamatorios conocidos, es uno de los que más se asocian con sangrado digestivo [2]. Solo se usa con fórmula médica.
 
 > **En resumen**
-> - Sirve para el dolor después de una cirugía, a corto plazo.
-> - Por vía oral, máximo 40 mg al día y no más de 7 días de tratamiento en total.
-> - No se combina con otro antiinflamatorio ni con anticoagulantes.
-> - No se usa si has tenido úlcera, sangrado, enfermedad renal o asma.
-> - Está contraindicado en el embarazo, el parto y la lactancia.
+> - Sirve para el dolor posoperatorio. La inyección también se usa en el cólico renal [3].
+> - El tratamiento completo, entre inyección y tabletas, no pasa de 7 días [1].
+> - No se combina con otro antiinflamatorio, con aspirina ni con anticoagulantes [1].
+> - No se usa si has tenido úlcera o sangrado digestivo, si tienes asma o si tu riñón no funciona bien [1].
+> - Está contraindicado en el embarazo, el parto y la lactancia [1].
 
 ## ¿Qué es el ketorolaco?
 
-El ketorolaco es un AINE con un efecto analgésico potente, indicado a corto plazo en el dolor leve o moderado posoperatorio. Su ficha técnica es de las más restrictivas del grupo: duración máxima de 7 días, dosis oral máxima de 40 mg al día y una larga lista de contraindicaciones por riesgo de sangrado digestivo, renal y hemorrágico. No debe combinarse con otro AINE ni con anticoagulantes a dosis plenas. La atención farmacéutica se centra en respetar la duración, la dosis y las contraindicaciones.
+Es un AINE. Bloquea la producción de prostaglandinas, unas sustancias que participan en el dolor y la inflamación. En las dosis que se usan para el dolor desinflama menos que otros antiinflamatorios: su papel es calmar [1].
+
+No es un opioide y no produce adicción [1]. Su límite es otro: el estómago, el riñón y el sangrado.
 
 ## ¿Para qué sirve el ketorolaco?
 
-Según su ficha técnica, el ketorolaco en tabletas está indicado para el tratamiento a corto plazo del dolor leve o moderado después de una cirugía. En Colombia también existe en solución inyectable, que se aplica en servicios de salud.
+| Presentación | Para qué la indica la ficha técnica | Cuánto tiempo |
+| --- | --- | --- |
+| Tabletas de 10 mg | Dolor leve o moderado después de una cirugía [1] | Máximo 7 días, contando la inyección [1] |
+| Inyección de 30 mg | Dolor moderado o intenso después de una cirugía [3] | Máximo 2 días [3] |
+| Inyección de 30 mg | Dolor del cólico renal [3] | Una sola dosis [3] |
 
-## Cómo funciona
-
-Inhibe la actividad de la ciclooxigenasa y, por tanto, la síntesis de prostaglandinas.
-
-Inhibe la agregación plaquetaria y puede prolongar el tiempo de sangría; por eso está contraindicado como analgésico profiláctico antes o durante la cirugía.
+Las dos fichas dicen que el tratamiento se empieza en el hospital. No está indicado para la gripa, el dolor menstrual, la artrosis ni el dolor de espalda de siempre.
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Rápida y completa por vía oral y parenteral  |
-| Concentración máxima | En promedio 44 minutos tras 10 mg orales  |
-| Unión a proteínas | Más del 99 %  |
-| Semivida | Unas 5 horas en adultos; 7 horas en personas mayores  |
-| Eliminación | Sobre todo en orina (91,4 %) y el resto en heces  |
+La inyección en el músculo empieza a aliviar en la primera media hora. El alivio es máximo entre 1 y 2 horas, y dura de 4 a 6 [3]. La tableta alcanza su nivel más alto en la sangre en unos 44 minutos [1].
 
-## Cómo se toma
+Si el dolor vuelve antes de la siguiente toma, no la adelantes: avísale a quien te operó.
 
-La dosis la define tu médico. Como referencia, la ficha técnica indica 10 mg cada 4 a 6 horas, sin pasar de 40 mg al día por vía oral. La duración total no debe superar 7 días.
+## Cómo se toma y en qué dosis
 
-- En personas mayores se usan las dosis más bajas.
-- Si recibiste ketorolaco inyectado y sigues con tabletas, la suma no debe pasar de 90 mg al día (60 mg en personas mayores).
+La dosis la define tu médico. Como referencia, la ficha técnica de las tabletas indica [1]:
+
+- 10 mg cada 4 a 6 horas, sin pasar de 40 mg al día;
+- la dosis más baja en mayores de 65 años;
+- si el mismo día recibiste inyección y tabletas, la suma no pasa de 90 mg, o de 60 mg en personas mayores;
+- no se recomienda en menores de 16 años.
+
+Anota la fecha de la primera dosis, incluida la que te pusieron en la clínica. Así sabrás qué día se cumplen los 7.
 
 ## Efectos secundarios
 
-Los más frecuentes son las molestias digestivas: indigestión, náuseas, dolor abdominal, diarrea o estreñimiento. También puede causar úlcera y sangrado del estómago.
+Los más comunes son del aparato digestivo: náuseas, indigestión, dolor de estómago, vómito, diarrea o estreñimiento. También puede dar mareo, sueño, dolor de cabeza e hinchazón [1].
 
-Busca atención de inmediato si tienes heces negras, vómito con sangre, orinas muy poco, se te hinchan las piernas, te falta el aire o aparecen ronchas o ampollas.
+Los graves son la úlcera, el sangrado y la perforación del estómago o del intestino, el daño agudo del riñón, la alergia grave y las ampollas en la piel [1]. El sangrado puede aparecer sin aviso y es más peligroso en personas mayores o debilitadas [1].
 
-Las más frecuentes son digestivas: dispepsia, náuseas, dolor abdominal, diarrea, estreñimiento, úlcera y hemorragia digestiva.
-
-- Graves: insuficiencia renal aguda, nefritis intersticial, insuficiencia cardiaca, infarto o ictus, broncoespasmo, hepatitis, anafilaxia, síndrome de Stevens-Johnson y convulsiones.
+**Deja de tomarlo y ve a urgencias** si tienes heces negras, vómito con sangre, sangrado de la herida, muy poca orina, dificultad para respirar, hinchazón de la cara o ampollas.
 
 ## Interacciones
 
-| Medicamento | Qué puede pasar |
-|---|---|
-| Otros antiinflamatorios ([ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [diclofenaco](/articulos/diclofenaco-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve)) o aspirina | Úlcera y sangrado; combinación contraindicada  |
-| Anticoagulantes | Sangrado grave  |
-| Antidepresivos como la [sertralina](/articulos/sertralina-para-que-sirve) | Más sangrado digestivo  |
-| Medicamentos para la presión ([losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve)) y diuréticos | Menos efecto y riesgo de daño renal  |
-| Litio | Sube el litio; combinación contraindicada  |
-
-| Medicamento | Efecto | Qué hacer |
+| Si tomas | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Otros AINE, ácido acetilsalicílico | Más úlcera y hemorragia | Contraindicado  |
-| Anticoagulantes a dosis plenas, pentoxifilina | Sangrado grave | Contraindicado  |
-| Antiagregantes, ISRS, IRSN, corticoides | Más sangrado digestivo | Precaución  |
-| Probenecid | Sube los niveles de ketorolaco | Contraindicado  |
-| Litio | Sube el litio | Contraindicado  |
-| Metotrexato | Aumenta su toxicidad | Extremar precauciones  |
-| IECA, ARA-II, diuréticos, betabloqueadores | Menos efecto y riesgo de insuficiencia renal | Vigilar presión y función renal  |
+| Otro antiinflamatorio ([ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [diclofenaco](/articulos/diclofenaco-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve)) o aspirina | Úlcera y sangrado [1] | Contraindicado |
+| Warfarina o heparina en dosis plenas | Sangrado grave [1] | Contraindicado |
+| Pentoxifilina | Sangrado digestivo [1] | Contraindicado |
+| Probenecid | Sube el ketorolaco en la sangre [1] | Contraindicado |
+| Litio | Sube el litio en la sangre [1] | Contraindicado |
+| Clopidogrel y otros antiagregantes | Más sangrado [1] | No se combinan |
+| Corticoides o antidepresivos como la [sertralina](/articulos/sertralina-para-que-sirve) | Más úlcera y sangrado [1] | El médico valora si hace falta un protector del estómago |
+| [Losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve) y diuréticos | Controlan menos la presión y el riñón puede fallar [1] | Precaución y buena hidratación |
+| Metotrexato | Aumenta su toxicidad [1] | Precaución extrema |
+
+Si tomas apixabán, rivaroxabán u otro anticoagulante, díselo al equipo antes de la cirugía y otra vez al salir con la fórmula.
 
 ## Quién no debe tomarlo
 
-No lo tomes si:
+Está contraindicado si [1]:
 
-- Tienes o tuviste úlcera, sangrado o perforación del estómago o del intestino.
-- Tienes asma, pólipos nasales o te dio alergia con otro antiinflamatorio o con aspirina.
-- Tienes enfermedad moderada o grave del riñón, insuficiencia cardiaca grave o estás deshidratado.
-- Tienes problemas de coagulación o tomas anticoagulantes a dosis plenas.
-- Tomas otro antiinflamatorio, aspirina, litio, probenecid o pentoxifilina.
-- Estás embarazada, en trabajo de parto o lactando.
+- tienes una úlcera, o alguna vez tuviste úlcera, sangrado o perforación digestiva;
+- tienes asma, pólipos en la nariz o alergia a la aspirina o a otro antiinflamatorio;
+- tienes insuficiencia moderada o grave del riñón, o insuficiencia cardiaca grave;
+- estás deshidratado o perdiste mucha sangre;
+- tienes un trastorno de la coagulación o una hemorragia cerebral;
+- te hicieron una cirugía con alto riesgo de sangrado;
+- estás embarazada, en trabajo de parto o lactando.
 
-Está contraindicado en:
+Tampoco se usa antes de la cirugía ni durante ella para prevenir el dolor, porque dificulta la coagulación [1].
 
-- Úlcera péptica activa o cualquier antecedente de úlcera, sangrado o perforación digestiva.
-- Hipersensibilidad a otros AINE, asma, pólipos nasales, angioedema o broncoespasmo.
-- Insuficiencia cardiaca grave, insuficiencia renal moderada o grave, hipovolemia o deshidratación.
-- Trastornos de la coagulación, hemorragia cerebral o cirugía con alto riesgo de sangrado.
-- Uso con otros AINE, ácido acetilsalicílico, anticoagulantes a dosis plenas, probenecid, litio o pentoxifilina.
-- Embarazo, parto y lactancia; uso profiláctico antes o durante la cirugía.
+## Embarazo, lactancia y fertilidad
 
-Advertencias: toxicidad digestiva grave en cualquier momento; aumento de urea y creatinina; retención de líquidos y edema; prolongación del tiempo de sangría; elevación de transaminasas; reacciones cutáneas graves muy raras; y mayor sensibilidad en personas mayores.
-
-## Embarazo, lactancia y niños
-
-Está contraindicado en el embarazo, el parto y la lactancia. Puede afectar la fertilidad, por lo que no se recomienda si buscas un embarazo.
-
-- Contraindicado en el embarazo, el parto y la lactancia.
-- Puede afectar la fertilidad; no se recomienda en mujeres que buscan un embarazo.
+No se usa en el embarazo, en el parto ni en la lactancia: puede afectar la circulación del bebé, frenar las contracciones y aumentar el sangrado. También puede dificultar quedar en embarazo mientras se toma [1]. Si te operaron y estás lactando, pide otra opción para el dolor.
 
 ## Ketorolaco en Colombia
 
-El Código Único de Medicamentos del INVIMA registra 8 registros sanitarios vigentes que contienen ketorolaco; predominan las soluciones inyectables.
+El 31 de diciembre de 2026, el INVIMA tenía 8 registros vigentes y activos con ketorolaco [4]:
+
+- cuatro inyecciones de 30 mg;
+- tres gotas para los ojos;
+- una tableta sublingual de 30 mg.
+
+No había tabletas de 10 mg para tragar. Fíjate en la diferencia: una sola tableta sublingual colombiana tiene tres veces la cantidad de la tableta de la ficha europea. No uses una pauta que encontraste para la de 10 mg con la de 30 mg; sigue la fórmula y el inserto de la tuya. Las gotas para los ojos son otro producto y no sirven para el dolor del cuerpo.
 
 ## Qué dice la evidencia
 
-El ketorolaco es útil cuando se necesita un analgésico no opioide potente por pocos días tras una cirugía. Las restricciones de dosis y duración de su ficha técnica responden a su perfil de sangrado digestivo y daño renal.
+- **Alivia:** en una revisión Cochrane de 12 ensayos, una dosis en la vena alivió el dolor posoperatorio más que el placebo, aunque la certeza fue baja o muy baja. Los efectos adversos fueron un poco más frecuentes: 74 % frente a 65 % [5].
+- **Sangra más que otros:** al comparar con personas que no tomaban antiinflamatorios, el riesgo de complicaciones digestivas altas fue unas 11 veces mayor con ketorolaco, y cerca de 2 veces mayor con ibuprofeno [2]. Son estudios observacionales: muestran una asociación fuerte, no un cálculo exacto para cada persona.
 
-Fuera del posoperatorio a corto plazo, su relación beneficio-riesgo es desfavorable frente a otros analgésicos.
-
-- España: autorizado en comprimidos de 10 mg para el dolor posoperatorio a corto plazo.
+Por eso los límites de dosis y de días no son una formalidad.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Llama a quien te operó si el dolor no cede con la dosis formulada, si llegas al día 7 y todavía te duele, o si la herida está roja, caliente o con pus. Un dolor que empeora después de una cirugía puede indicar una complicación.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Llama a la línea 123 si vomitas sangre, te desmayas o te cuesta respirar.
 
 ## Para profesionales
 
-Consulta la [monografía de ketorolaco](/vademecum/ketorolaco), con sus límites de dosis y duración y la atención farmacéutica, y el grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion). El [curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta incluye la clase «AINE y paracetamol en el manejo del dolor: visión desde el SNC».
+La [monografía de ketorolaco](/vademecum/ketorolaco) del vademécum trata los límites de dosis y duración y la atención farmacéutica.
 
 ## Preguntas frecuentes
 
 ### ¿El ketorolaco es más fuerte que el ibuprofeno?
 
-Su efecto analgésico es potente, pero también sus riesgos. Por eso se limita al dolor posoperatorio y a pocos días.
+Se reserva para un dolor más intenso, después de una cirugía, pero eso no lo hace mejor para cualquier dolor. Lo que sí se sabe es que se asocia con más sangrado digestivo que el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) [2].
 
 ### ¿Puedo tomar ketorolaco para el dolor de muela?
 
-Solo si el odontólogo o el médico lo indica, por el tiempo que defina y revisando tus antecedentes.
+Solo si el odontólogo lo formula, por ejemplo después de una cirugía, y tras revisar tus antecedentes. No lo compres por tu cuenta para aguantar mientras consigues la cita.
 
 ### ¿Cuántos días puedo tomar ketorolaco?
 
-No más de 7 días en total, contando la inyección y las tabletas.
+No más de 7 en total, contando los días en que te lo inyectaron [1].
 
 ### ¿Para qué sirve el ketorolaco en ampolla?
 
-Para el dolor después de una cirugía, aplicado por personal de salud. En Colombia la mayoría de los registros de ketorolaco son soluciones inyectables. La inyección tiene los mismos riesgos que las tabletas.
+Para el dolor moderado o intenso después de una cirugía y para el cólico renal [3]. La aplica personal de salud. Tiene los mismos riesgos que la tableta.
 
 ### ¿Existe el ketorolaco sublingual?
 
-Sí. En Colombia hay registrada una tableta sublingual de ketorolaco, que se deja disolver debajo de la lengua. Tiene las mismas precauciones que las demás presentaciones y el mismo límite de días.
+Sí. En Colombia hay registrada una tableta sublingual de 30 mg [4], que se deshace debajo de la lengua. Que no pase entera por el estómago no lo protege: la inyección tampoco pasa por ahí y también se ha asociado con úlceras y sangrado [1].
 
 ## Artículos relacionados
 
-- [Monografía de Ketorolaco en el vademécum](/vademecum/ketorolaco)
 - [Ibuprofeno: para qué sirve](/articulos/ibuprofeno-para-que-sirve)
+- [Tramadol: para qué sirve](/articulos/tramadol-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
-- [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ketorolaco trometamol Qualigen 10 mg comprimidos recubiertos con película EFG, consultada el 16-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/70105/FT_70105.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 16-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ketorolaco trometamol Qualigen 10 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/70105/FT_70105.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
-- Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ketorolaco trometamol Qualigen 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en enero de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/70105/FT_70105.html)
+2. Castellsague J, Riera-Guardia N, Calingaert B, Varas-Lorenzo C, Fourrier-Reglat A, Nicotra F, et al. Individual NSAIDs and upper gastrointestinal complications: a systematic review and meta-analysis of observational studies (the SOS project). Drug Saf. 2012;35(12):1127-46. doi: [10.2165/11633470-000000000-00000](https://doi.org/10.2165/11633470-000000000-00000). PMID: [23137151](https://pubmed.ncbi.nlm.nih.gov/23137151/).
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ketorolaco trometamol Normon 30 mg/ml solución inyectable [Internet]. Madrid: AEMPS; actualizada en junio de 2023 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/70102/FT_70102.html)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+5. McNicol ED, Ferguson MC, Schumann R. Single-dose intravenous ketorolac for acute postoperative pain in adults. Cochrane Database Syst Rev. 2021;5(5):CD013263. doi: [10.1002/14651858.CD013263.pub2](https://doi.org/10.1002/14651858.CD013263.pub2). PMID: [33998669](https://pubmed.ncbi.nlm.nih.gov/33998669/).
 
 ## Sobre este artículo
 

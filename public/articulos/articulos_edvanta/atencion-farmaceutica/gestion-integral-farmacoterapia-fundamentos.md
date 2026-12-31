@@ -8,7 +8,7 @@ category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-08-05"
-date_modified: "2026-08-05"
+date_modified: "2026-12-31"
 reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico gestionando la farmacoterapia de un paciente"
@@ -19,202 +19,189 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Gestión integral de la farmacoterapia
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 5 de agosto de 2026  
-**Última actualización:** 5 de agosto de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico gestionando la farmacoterapia de un paciente](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Gestión integral de la farmacoterapia: fundamentos y aplicación clínica
 
-La gestión integral de la farmacoterapia (GIF) es un modelo de práctica farmacéutica que va más allá de la revisión puntual de medicamentos. Implica asumir la responsabilidad sobre los resultados de la farmacoterapia de un paciente, trabajando de forma colaborativa con el equipo de salud y, sobre todo, con el propio paciente.
+La gestión integral de la farmacoterapia es un servicio en el que el farmacéutico revisa *todos* los medicamentos de una persona, comprueba que cada uno sea adecuado, efectivo, seguro y posible de usar, y la sigue en el tiempo hasta lograr las metas acordadas [1].
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- explicar en qué se diferencia de una revisión puntual;
+- aplicar el proceso de cinco pasos con una persona real;
+- citar la evidencia sin exagerarla;
+- dar los primeros pasos para montar el servicio.
 
-1. [Qué es la GIF](#qué-es-la-gestión-integral-de-la-farmacoterapia)
-2. [Principios fundamentales](#principios-fundamentales)
-3. [Proceso de gestión](#el-proceso-de-gestión-integral)
-4. [Herramientas del farmacéutico](#herramientas-del-farmacéutico-gestor)
-5. [Indicadores de resultado](#indicadores-de-resultado)
-6. [Implementación en la práctica](#implementación-en-la-práctica)
-7. [Caso clínico](#ejemplo-clínico-aplicado)
-8. [Formación recomendada](#formación-especializada)
+> **En resumen**
+>
+> - El proceso tiene cinco funciones: reunir y analizar, evaluar, planear, implementar y hacer seguimiento [1].
+> - El orden de la evaluación importa: indicación, efectividad, seguridad y adherencia [1].
+> - En un estudio con 2.985 adultos, el 61 % tenía al menos un problema con sus medicamentos en la primera consulta [2].
+> - En Colombia, la atención farmacéutica la presta el químico farmacéutico, junto con el médico tratante [3].
 
-## Qué es la gestión integral de la farmacoterapia
+## ¿Qué es y en qué se diferencia de otros servicios?
 
-La GIF se define como un servicio profesional en el que el farmacéutico asume la responsabilidad de gestionar la farmacoterapia completa de un paciente, en colaboración con el médico prescriptor y otros profesionales de la salud. No se limita a detectar problemas: incluye la implementación de intervenciones, el seguimiento de resultados y la documentación sistemática.
+En inglés se llama *comprehensive medication management*. Nace de la atención farmacéutica, la idea de que el farmacéutico comparte la responsabilidad de reducir el daño prevenible causado por los medicamentos [4].
 
-A diferencia de la revisión de medicación tradicional, la GIF:
+**Tabla 1.** Servicios que se confunden.
 
-- Es **longitudinal:** sigue al paciente a lo largo del tiempo, no en un único encuentro.
-- Es **proactiva:** anticipa problemas antes de que ocurran.
-- Es **colaborativa:** el farmacéutico propone cambios y coordina con el prescriptor.
-- Es **medible:** utiliza indicadores de proceso y resultado para evaluar el impacto.
+| Servicio | Qué pregunta | Cuándo termina |
+|---|---|---|
+| Dispensación | ¿Se entrega bien y se entiende? | En la entrega |
+| Conciliación | ¿Coincide la lista al cambiar de servicio? | Cuando se resuelven las diferencias |
+| Revisión de la medicación | ¿Hay problemas en esta lista? | En el informe |
+| Gestión integral | ¿Esta persona está logrando sus metas con todo lo que toma? | No termina: se repite una revisión completa al menos cada año [1] |
 
-## Principios fundamentales
+El modelo descansa en tres partes: una filosofía de práctica compartida, un proceso de atención y una organización que lo haga posible [1]. Sin la tercera —agenda, registro, tiempo—, el servicio depende del entusiasmo de alguien y se acaba cuando esa persona se va.
 
-### 1. Responsabilidad compartida
+## ¿Cuáles son los cinco pasos?
 
-El farmacéutico no reemplaza al médico, pero asume la responsabilidad sobre los resultados de la farmacoterapia. Esto implica:
+**Tabla 2.** El proceso, con lo que se hace en consulta [1].
 
-- Evaluar que cada medicamento esté indicado, sea efectivo, seguro y que el paciente pueda y quiera utilizarlo.
-- Proponer intervenciones cuando se detectan problemas.
-- Documentar y comunicar las decisiones.
+| Paso | Qué haces | Error común |
+|---|---|---|
+| 1. Reunir y analizar | Entrevista, historia, exámenes, todo lo que toma, incluidos los de venta libre | Copiar la lista del sistema sin preguntar |
+| 2. Evaluar | Cada medicamento, en orden: indicación, efectividad, seguridad, adherencia | Empezar por la adherencia |
+| 3. Planear | Metas, cambios propuestos, qué vigilar, quién lo hace y cuándo | «Control en un mes», sin decir qué se controla |
+| 4. Implementar | Acordar con la persona, comunicar al equipo, documentar | Avisar al paciente antes que al médico |
+| 5. Seguir | Medir lo logrado y ajustar el plan | Llamar solo si hay problema |
 
-### 2. Centrado en el paciente
+### ¿Por qué el orden no se cambia?
 
-Las decisiones no se toman solo con base en guías clínicas, sino considerando:
+Imagina a alguien que olvida la mitad de sus pastillas para el azúcar. Si empiezas por la adherencia, le regalas un pastillero. Pero si la dosis era excesiva para su riñón, acabas de lograr que se la tome completa. Primero se confirma que el medicamento *debe* tomarse; después se ayuda a tomarlo.
 
-- Las metas y preferencias del paciente.
-- Su contexto social, económico y cultural.
-- Su capacidad para manejar el tratamiento.
+El desarrollo de esas cuatro preguntas está en [Pharmacotherapy Workup](/articulos/pharmacotherapy-workup-cipolle-strand-morley).
 
-### 3. Basado en evidencia
+### La experiencia con la medicación
 
-Las intervenciones se fundamentan en la mejor evidencia disponible, adaptada al paciente individual:
+Cada persona tiene una historia con sus medicamentos: miedos, creencias, efectos vividos. Quien los toma por años a veces duda de necesitarlos y cambia por su cuenta la forma de usarlos [5]. Tres preguntas la abren:
 
-- Guías de práctica clínica actualizadas.
-- Estudios de efectividad comparada.
-- Farmacocinética y farmacodinamia aplicadas.
+- «¿Qué espera de este tratamiento?»
+- «¿Qué le preocupa de lo que toma?»
+- «¿Ha dejado o cambiado alguno por su cuenta? Cuénteme qué pasó.»
 
-### 4. Sistemático y documentado
+## ¿Qué dice la evidencia?
 
-La GIF sigue un proceso estructurado y cada paso se documenta para:
+**Tabla 3.** Resultados y lo que no permiten afirmar.
 
-- Permitir el seguimiento longitudinal.
-- Facilitar la comunicación con el equipo.
-- Evaluar resultados y generar evidencia del impacto del farmacéutico.
+| Estudio | Encontró | Límite |
+|---|---|---|
+| Croacia, 133 personas mayores con enfermedad cardiovascular [6] | 9 mmHg menos de presión sistólica; hospitalizaciones 3,35 veces más frecuentes en el grupo sin el servicio | No fue aleatorizado y es pequeño |
+| Revisión de revisiones sobre riesgo cardiovascular [7] | Descenso de unos 6/3 mmHg y más personas con lípidos y glucosa en meta | Casi la mitad de los análisis eran de calidad muy baja |
+| Cochrane, revisión de la medicación en hospitalizados: 25 ensayos [8] | Probablemente menos reingresos (riesgo relativo 0,93) | Poco o ningún efecto en mortalidad; evalúa la revisión, no el servicio completo |
 
-## El proceso de gestión integral
+La conclusión honesta: mejora parámetros clínicos y resuelve problemas. Que evite muertes no está demostrado.
 
-### Paso 1: Evaluación inicial
+## ¿Qué permite la norma colombiana?
 
-Recopilación de la historia farmacoterapéutica completa:
+El Decreto 2200 de 2005 pide contacto directo con el paciente, entrevista, perfil farmacoterapéutico, detección y resolución de problemas, intervenciones y seguimiento permanente con otros profesionales [3]. Es casi la misma lista de los cinco pasos.
 
-- Todos los medicamentos (prescritos, OTC, productos naturales).
-- Indicación, dosis, pauta, duración de cada uno.
-- Experiencia del paciente (efectividad percibida, efectos adversos).
-- Adherencia real (no la declarada).
-- Parámetros clínicos relevantes (PA, glucemia, INR, función renal, etc.).
+El límite está claro. El farmacéutico **propone** cambios; la prescripción la modifica quien formula. El regente de farmacia aporta en la dispensación, la educación y la detección, y remite lo clínico.
 
-### Paso 2: Identificación de necesidades y problemas
+## ¿Cómo empezar en un servicio pequeño?
 
-Para cada medicamento, evaluar:
+1. **Escoge un solo grupo.** Por ejemplo, personas con diabetes y cinco o más medicamentos.
+2. **Aparta dos horas fijas a la semana.** Si no están en la agenda, no existen.
+3. **Usa un formato único,** con las cuatro preguntas por cada medicamento.
+4. **Acuerda con un médico** cómo recibirá tus propuestas y en cuánto tiempo responde.
+5. **Registra desde el primer caso:** problemas, propuestas, aceptadas o no, y si se llegó a la meta.
+6. **Muestra resultados a los tres meses,** con los casos que salieron mal también.
 
-- **Indicación:** ¿está indicado para la condición del paciente? ¿hay condiciones no tratadas?
-- **Efectividad:** ¿está logrando el objetivo terapéutico? ¿la dosis es adecuada?
-- **Seguridad:** ¿hay efectos adversos? ¿la dosis es segura para este paciente (edad, función renal/hepática)?
-- **Adherencia:** ¿puede y quiere el paciente utilizarlo según lo acordado?
+**Qué medir:** personas atendidas, problemas resueltos, propuestas aceptadas, porcentaje en meta y opinión del paciente. Ayuda a escogerlos la guía de [indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico).
 
-### Paso 3: Plan de cuidado
+## Caso docente: seis medicamentos y un riñón que cambió
 
-Para cada problema identificado, establecer:
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-- **Objetivo terapéutico:** concreto, medible y temporalizado.
-- **Intervención:** qué se hará (iniciar, modificar, suspender, educar, monitorizar).
-- **Responsable:** quién ejecutará cada acción.
-- **Plazo:** cuándo se evaluará el resultado.
+**Situación.** Elvira, 72 años, vive sola y es independiente. Tiene diabetes tipo 2, hipertensión y enfermedad renal crónica. Toma metformina 850 mg cada 12 horas, glibenclamida 5 mg cada 12 horas, enalapril 20 mg, atorvastatina 20 mg, ácido acetilsalicílico 100 mg y omeprazol 20 mg al día. Filtración estimada: 42 mL/min/1,73 m². HbA1c: 8,9 %. Presión: 148/85. Último potasio: hace 8 meses.
 
-### Paso 4: Implementación y seguimiento
+**Paso 1. Reunir.** Cuenta que a veces amanece «temblorosa y sudando» y come pan para que se le pase. No se lo había dicho a nadie. No recuerda por qué toma omeprazol.
 
-- Ejecutar las intervenciones acordadas.
-- Programar y realizar el seguimiento en los plazos establecidos.
-- Evaluar si se alcanzaron los objetivos.
-- Si no se alcanzaron, reevaluar y ajustar el plan.
+**Paso 2. Evaluar.**
 
-### Paso 5: Documentación
+**Tabla 4.** Hallazgos, en el orden de las cuatro preguntas.
 
-Registrar en la historia farmacoterapéutica:
+| Medicamento | Pregunta que falla | Por qué |
+|---|---|---|
+| Omeprazol | Indicación | Nadie recuerda el motivo |
+| Ácido acetilsalicílico | Indicación | No hay registro de infarto, ictus ni enfermedad arterial; se aclara con el médico |
+| Glibenclamida | Seguridad | Debe evitarse en personas mayores y con daño renal, por el riesgo de hipoglucemia prolongada [9] |
+| Metformina | Seguridad | Toma 1.700 mg; con filtración entre 30 y 44, la dosis máxima diaria de la ficha es 1.000 mg [10] |
+| Enalapril | Efectividad y seguridad | Presión sin controlar y potasio sin medir. Con este grupo se vigilan potasio y función renal de forma periódica [11] |
 
-- Datos del paciente y motivo de consulta.
-- Medicación actual.
-- Problemas identificados (PRM/RNM).
-- Intervenciones realizadas.
-- Resultados obtenidos.
-- Plan de seguimiento.
+**Paso 3. Planear.** Meta de HbA1c individual: en una persona mayor con pocas enfermedades estables, menos de 7,0 a 7,5 %; si hay fragilidad o enfermedad compleja, menos de 8 % [12]. Para Elvira, el equipo decide primero quitar las hipoglucemias y luego buscar la meta. Presión: menos de 130/80 si la tolera [12].
 
-## Herramientas del farmacéutico gestor
+**Paso 4. Implementar.** El farmacéutico llama al médico *ese mismo día* por la glibenclamida: hay síntomas. Propone cambiarla por una opción que no cause hipoglucemia y que proteja el riñón, porque con filtración entre 20 y 60 se recomienda un inhibidor de SGLT2 o un agonista de GLP-1 con beneficio demostrado [9]. También pide revisar la dosis de metformina, el ácido acetilsalicílico y el omeprazol, y solicitar potasio y creatinina. El médico decide y ajusta.
 
-### Historia farmacoterapéutica
+Mientras tanto, Elvira aprende qué hacer ante una baja de azúcar y a quién llamar.
 
-Documento estructurado que recoge toda la información relevante sobre la medicación del paciente. Debe ser un documento vivo que se actualiza en cada encuentro.
+**Paso 5. Seguir.** Llamada a la semana para preguntar por hipoglucemias. Exámenes de control. HbA1c a los tres meses, porque hubo cambios recientes [13].
 
-### Clasificación de PRM y RNM
+**Qué enseña el caso.** Con solo ver la HbA1c de 8,9 %, la respuesta fácil era «más medicamento». La entrevista mostró lo contrario: lo primero era quitar un riesgo.
 
-Sistemas como el Pharmacotherapy Workup de Cipolle-Strand-Morley, la clasificación del Tercer Consenso de Granada o el sistema PCNE permiten categorizar los problemas de forma estandarizada.
+## Autoevaluación
 
-### Bases de datos de medicamentos
+**1.** ¿Qué diferencia hay entre revisar la medicación y gestionarla de forma integral?
 
-Fuentes como Micromedex, UpToDate, Lexicomp o BotPlus para verificar indicaciones, dosis, interacciones y seguridad.
+**2.** Un paciente no toma su medicamento porque ya no tiene la enfermedad para la que se lo dieron. ¿Es un problema de adherencia?
 
-### Calculadoras clínicas
+**3.** ¿Por qué se cita con cautela el estudio de Croacia?
 
-Herramientas para estimar función renal (CKD-EPI, Cockcroft-Gault), ajustar dosis, calcular superficie corporal, etc.
+**Respuestas.** 1: La revisión termina en un informe; la gestión integral sigue a la persona hasta la meta y se repite. 2: No, es de indicación: el medicamento sobra. 3: Porque no fue aleatorizado y tuvo 133 participantes, así que los grupos podían ser distintos desde el inicio.
 
-## Indicadores de resultado
+## Preguntas frecuentes
 
-Para evaluar el impacto de la GIF, se utilizan indicadores de:
+### ¿Es lo mismo que el seguimiento farmacoterapéutico?
 
-- **Proceso:** número de pacientes atendidos, PRM detectados, intervenciones realizadas, tasa de aceptación de intervenciones.
-- **Resultado clínico:** porcentaje de pacientes que alcanzan metas terapéuticas (PA controlada, HbA1c en rango, INR en rango).
-- **Resultado humanístico:** satisfacción del paciente, calidad de vida relacionada con la salud.
-- **Resultado económico:** reducción de visitas a urgencias, hospitalizaciones, costo de la medicación.
+Se parecen mucho. Los dos siguen a la persona y documentan. El seguimiento con método Dáder nació en España y clasifica resultados negativos de la medicación; la gestión integral viene de Minnesota y organiza todo por cuatro necesidades. Puedes leer el [método Dáder](/articulos/metodo-dader-seguimiento-farmacoterapeutico) y escoger uno. Lo importante es no mezclar sus categorías.
 
-## Implementación en la práctica
+### ¿Cuánto dura la primera consulta?
 
-### Barreras frecuentes
+Depende de cuántos medicamentos y enfermedades haya. Mide tus diez primeros casos y programa la agenda con ese promedio. No prometas a la gerencia un tiempo copiado de otro país.
 
-- Falta de tiempo y carga asistencial.
-- Resistencia de otros profesionales.
-- Ausencia de sistemas de documentación.
-- Falta de remuneración por el servicio.
-- Formación insuficiente.
+### ¿A quién conviene ofrecerlo primero?
 
-### Estrategias de implementación
+A quien tiene más que ganar: varias enfermedades crónicas, muchos medicamentos, una hospitalización reciente, metas que no se logran o dudas sobre lo que toma. La OMS señala la polimedicación y los traslados entre servicios como prioridades de seguridad [14].
 
-1. **Empezar con un grupo reducido de pacientes:** por ejemplo, pacientes con diabetes no controlada o polimedicados.
-2. **Documentar resultados desde el inicio:** los datos son la mejor herramienta para demostrar el valor del servicio.
-3. **Comunicar efectivamente con el equipo:** informes claros, concisos y oportunos.
-4. **Buscar aliados:** identificar médicos y enfermeras que valoren la colaboración farmacéutica.
-5. **Formación continua:** la GIF requiere actualización constante en farmacoterapia y habilidades clínicas.
+### ¿Puede hacerlo un regente de farmacia?
 
-## Ejemplo clínico aplicado
+La norma asigna la atención farmacéutica al químico farmacéutico [3]. El regente es clave para detectar a quién le conviene, actualizar la lista de medicamentos, educar y confirmar el uso en casa.
 
-**Caso:** Paciente femenina de 72 años con diabetes tipo 2, HTA, dislipidemia e insuficiencia renal crónica etapa 3. Medicación: metformina 850 mg/12h, glibenclamida 5 mg/12h, enalapril 20 mg/día, atorvastatina 20 mg/día, AAS 100 mg/día, omeprazol 20 mg/día.
+### ¿Qué curso o capacitación ayuda a empezar?
 
-**Evaluación inicial del farmacéutico:**
+Hacen falta dos cosas: farmacoterapia de las enfermedades frecuentes y práctica con casos. Una capacitación para químicos farmacéuticos que solo explica el modelo se queda corta. Busca cursos con casos completos, y dedica la educación continua a las enfermedades que más ves en tu servicio.
 
-1. Metformina contraindicada con TFG < 30 mL/min (paciente con TFG 42 mL/min: precaución, no contraindicación absoluta).
-2. Glibenclamida en anciano con IRC: alto riesgo de hipoglucemia prolongada.
-3. Enalapril: adecuado, pero no se monitoriza potasio desde hace 8 meses.
-4. HbA1c: 8.9% (meta < 8% en anciano frágil).
-5. PA: 148/85 (meta < 140/90 en >65 años).
+## Lista de verificación de una consulta
 
-**Intervenciones propuestas:**
+- [ ] Pregunté por todo lo que toma, con los empaques a la vista
+- [ ] Cada medicamento tiene un motivo claro
+- [ ] Hay una meta escrita por cada problema
+- [ ] Revisé función renal y exámenes vencidos
+- [ ] Comuniqué lo urgente el mismo día
+- [ ] Quedó escrito quién hace qué y cuándo
+- [ ] La persona se fue con su lista actualizada
 
-- Suspender glibenclamida y cambiar a linagliptina 5 mg/día (no requiere ajuste renal, menor riesgo de hipoglucemia).
-- Reducir metformina a 850 mg/día y monitorizar TFG cada 3 meses.
-- Solicitar potasio y creatinina.
-- Intensificar medidas no farmacológicas para diabetes.
-- Seguimiento en 4 semanas.
+## Para seguir aprendiendo
 
-## Formación especializada
+- Edvanta tiene un [curso de farmacología clínica](/curso-de-farmacologia-clinica) y uno de [farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-diabetes), y otros [cursos para químicos farmacéuticos y regentes](/cursos).
+- Lectura que sigue: [cómo diseñar un plan de cuidados farmacoterapéutico](/articulos/plan-cuidados-farmacoterapeutico-diseno-seguimiento).
+- Curso externo: [Fundamentos de la Gestión Integral de la Farmacoterapia, en Hotmart](https://go.hotmart.com/E107033125O?dp=1).
 
-La gestión integral de la farmacoterapia es una competencia avanzada que requiere formación estructurada. Si deseas dominar este modelo de práctica, te recomendamos:
+## Aviso médico
 
-**[Fundamentos de la Gestión Integral de la Farmacoterapia](https://go.hotmart.com/E107033125O?dp=1)** — Un programa que te proporcionará las bases conceptuales, metodológicas y prácticas para implementar la GIF en tu entorno profesional.
-
----
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la valoración médica ni los protocolos de cada institución. Ningún paciente debe cambiar o suspender un medicamento a partir de esta lectura.
 
 ## Referencias
 
-1. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice: The Patient-Centered Approach to Medication Management. 3rd ed. New York: McGraw-Hill; 2012.
-2. Hepler CD, Strand LM. Opportunities and responsibilities in pharmaceutical care. Am J Hosp Pharm. 1990;47(3):533-43. PMID: [2316538](https://pubmed.ncbi.nlm.nih.gov/2316538/).
-3. Joint Commission of Pharmacy Practitioners. The Pharmacists' Patient Care Process. 2014.
-4. American College of Clinical Pharmacy. Comprehensive Medication Management in Team-Based Care. 2018.
+1. CMM in Primary Care Research Team. The Patient Care Process for Delivering Comprehensive Medication Management (CMM): optimizing medication use in patient-centered, team-based care settings [Internet]. Lenexa (KS): American College of Clinical Pharmacy; 2018 [citado 31 dic 2026]. Disponible en: [accp.com](https://www.accp.com/docs/positions/misc/CMM_Care_Process.pdf)
+2. Strand LM, Cipolle RJ, Morley PC, Frakes MJ. The impact of pharmaceutical care practice on the practitioner and the patient in the ambulatory practice setting: twenty-five years of experience. Curr Pharm Des. 2004;10(31):3987-4001. doi: [10.2174/1381612043382576](https://doi.org/10.2174/1381612043382576). PMID: [15579084](https://pubmed.ncbi.nlm.nih.gov/15579084/).
+3. Colombia. Presidencia de la República. Decreto 2200 de 2005, por el cual se reglamenta el servicio farmacéutico y se dictan otras disposiciones [Internet]. Diario Oficial 45.954; 29 jun 2005 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_2200_2005.htm)
+4. Hepler CD, Strand LM. Opportunities and responsibilities in pharmaceutical care. Am J Hosp Pharm. 1990;47(3):533-43. PMID: [2316538](https://pubmed.ncbi.nlm.nih.gov/2316538/).
+5. Shoemaker SJ, Ramalho de Oliveira D. Understanding the meaning of medications for patients: the medication experience. Pharm World Sci. 2008;30(1):86-91. doi: [10.1007/s11096-007-9148-5](https://doi.org/10.1007/s11096-007-9148-5). PMID: [17653833](https://pubmed.ncbi.nlm.nih.gov/17653833/).
+6. Brajković A, Bosnar L, Nascimento MMGD, Prkačin I, Balenović A, Ramalho de Oliveira D, et al. Healthcare Utilisation and Clinical Outcomes in Older Cardiovascular Patients Receiving Comprehensive Medication Management Services: A Nonrandomised Clinical Study. Int J Environ Res Public Health. 2022;19(5). doi: [10.3390/ijerph19052781](https://doi.org/10.3390/ijerph19052781). PMID: [35270472](https://pubmed.ncbi.nlm.nih.gov/35270472/).
+7. Rattanavipanon W, Chaiyasothi T, Puchsaka P, Mungkornkaew R, Nathisuwan S, Veettil SK, et al. Effects of pharmacist interventions on cardiovascular risk factors and outcomes: An umbrella review of meta-analysis of randomized controlled trials. Br J Clin Pharmacol. 2022;88(7):3064-3077. doi: [10.1111/bcp.15279](https://doi.org/10.1111/bcp.15279). PMID: [35174525](https://pubmed.ncbi.nlm.nih.gov/35174525/).
+8. Bülow C, Clausen SS, Lundh A, Christensen M. Medication review in hospitalised patients to reduce morbidity and mortality. Cochrane Database Syst Rev. 2023;1(1):CD008986. doi: [10.1002/14651858.CD008986.pub4](https://doi.org/10.1002/14651858.CD008986.pub4). PMID: [36688482](https://pubmed.ncbi.nlm.nih.gov/36688482/).
+9. American Diabetes Association Professional Practice Committee for Diabetes. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S209-S246. doi: [10.2337/dc27-S009](https://doi.org/10.2337/dc27-S009). PMID: [43183012](https://pubmed.ncbi.nlm.nih.gov/43183012/).
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metformina Cinfa 850 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
+11. American Diabetes Association Professional Practice Committee for Diabetes. 10. Cardiovascular Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S247-S278. doi: [10.2337/dc27-S010](https://doi.org/10.2337/dc27-S010). PMID: [43183014](https://pubmed.ncbi.nlm.nih.gov/43183014/).
+12. American Diabetes Association Professional Practice Committee for Diabetes. 13. Older Adults: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S311-S333. doi: [10.2337/dc27-S013](https://doi.org/10.2337/dc27-S013). PMID: [43183001](https://pubmed.ncbi.nlm.nih.gov/43183001/).
+13. American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S144-S171. doi: [10.2337/dc27-S006](https://doi.org/10.2337/dc27-S006). PMID: [43183007](https://pubmed.ncbi.nlm.nih.gov/43183007/).
+14. Organización Mundial de la Salud. La OMS lanza una iniciativa mundial para reducir a la mitad los errores relacionados con la medicación en cinco años [Internet]. Ginebra: OMS; 29 mar 2017 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news/item/29-03-2017-who-launches-global-effort-to-halve-medication-related-errors-in-5-years)
