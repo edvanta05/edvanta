@@ -1,95 +1,122 @@
-## ¿Qué es un ataque de pánico?
+Un ataque de pánico es una ola repentina de miedo intenso, con corazón acelerado, falta de aire, temblor, mareo o dolor en el pecho [1]. Suele llegar a su punto más alto en 10 a 20 minutos y luego baja, aunque algunos síntomas pueden durar una hora o más [2]. El ataque en sí no pone en peligro la vida [1].
 
-Un ataque de pánico es una oleada súbita de miedo o malestar intenso que alcanza su máximo en minutos y se acompaña de síntomas físicos: palpitaciones, falta de aire, sudor, temblor, mareo, opresión en el pecho o sensación de perder el control. No es peligroso en sí mismo, pero se siente como una amenaza real.
+> **En resumen**
+>
+> - Si es la primera vez, o si te duele el pecho, no asumas que es ansiedad: llama al 123 o ve a urgencias.
+> - Durante el ataque: quédate donde estás si es seguro, respira despacio y recuérdate que va a pasar [3].
+> - Tener un ataque no significa tener un trastorno de pánico [1].
+> - La terapia cognitivo-conductual es el tratamiento con mejor respaldo [4].
 
-Un ataque aislado no es un trastorno. Se habla de trastorno de pánico cuando los ataques se repiten y aparece miedo a tener otro, a perder el control o a evitar situaciones por miedo.
+## Qué hacer durante un ataque de pánico
 
-## Síntomas frecuentes
+1. **Descarta el peligro.** Si tienes alguna señal de la lista de urgencias de abajo, pide ayuda ya.
+2. **Quédate donde estás**, si es un lugar seguro. Si vas manejando, detente en un sitio seguro.
+3. **Respira despacio, sin forzar.** Toma aire por la nariz contando de 1 a 5 y suéltalo contando de 1 a 5. Si no llegas a 5, está bien. Sigue al menos 5 minutos [5].
+4. **Dite la verdad de lo que pasa:** «es un ataque, es horrible y se va a acabar» [3].
+5. **Lleva la atención afuera:** los pies en el piso, un objeto en la mano, los sonidos del lugar.
 
-- Corazón acelerado o palpitaciones.
-- Falta de aire o sensación de ahogo.
-- Dolor u opresión en el pecho.
-- Sudor, escalofríos o calor.
-- Temblor o sacudidas.
-- Mareo, inestabilidad o desmayo.
-- Náuseas o molestias abdominales.
-- Adormecimiento u hormigueo.
-- Sensación de irrealidad o de estar fuera de uno mismo.
-- Miedo a morir, a volverse loco o a perder el control.
+No tomes alcohol para calmarte ni pastillas que no te hayan formulado. El alcohol y la cafeína pueden desencadenar ataques o empeorarlos [2].
 
-Los síntomas son reales. No son una actuación ni «estar exagerando».
+**Si acompañas a alguien:** quédate, habla con calma y en frases cortas, y respira despacio a su lado. No le digas «cálmate» ni «no es nada». Para esa persona el miedo es real.
 
-## Qué puede parecerse a un ataque de pánico
+## Síntomas de un ataque de pánico
 
-Antes de atribuir todo a ansiedad, el equipo descarta:
+En el cuerpo [2]:
 
-- Problemas cardíacos, como arritmias o angina.
-- Hipertiroidismo.
-- Asma o embolia pulmonar.
-- Hipoglucemia.
-- Consumo de cafeína, estimulantes, cannabis o alcohol.
-- Efectos de medicamentos.
+- palpitaciones o latidos fuertes;
+- sensación de ahogo o de falta de aire;
+- dolor o molestia en el pecho;
+- sudor, escalofríos o calor;
+- temblor;
+- mareo o sensación de desmayo;
+- náuseas o malestar en el estómago;
+- hormigueo en las manos, los pies o la cara.
 
-La evaluación depende de la edad, los antecedentes, el esfuerzo y los síntomas acompañantes. El dolor de pecho nuevo o la falta de aire intensa siempre requieren valoración.
+En la mente [2]:
+
+- miedo a morir o a perder el control;
+- sentir que nada es real o que estás fuera de tu cuerpo.
+
+Puede ocurrir en cualquier momento, incluso mientras duermes [1].
+
+## ¿Ataque de pánico o infarto?
+
+Por los síntomas solos no se puede saber, y nadie debería pedírtelo. En un estudio con 338 personas que llegaron a urgencias por dolor en el pecho, los síntomas que se preguntan de rutina no sirvieron para distinguir a quienes tenían trastorno de pánico [6]. Hace falta un examen, y muchas veces un electrocardiograma.
+
+**Llama al 123 o ve a urgencias** si tienes:
+
+- dolor, presión o ardor en el pecho, sobre todo si pasa al brazo, el cuello o la mandíbula, o viene con sudor, náuseas o falta de aire [7];
+- desmayo, o falta de aire que no cede;
+- debilidad en un lado del cuerpo o dificultad para hablar, que son señales de derrame cerebral [8];
+- síntomas distintos a los de tus ataques anteriores, aunque ya tengas el diagnóstico;
+- ganas de hacerte daño y sientes que puedes hacerlo ya, o si ya te lo hiciste [9].
+
+No manejes tú. Si después resulta ser pánico, no hiciste perder el tiempo a nadie: hiciste lo correcto.
+
+**Si piensas en la muerte o necesitas hablar con alguien ahora**, llama a la **línea 106**. Es gratuita, confidencial y atiende todos los días, a toda hora [10].
+
+## Cuándo se habla de trastorno de pánico
+
+Cuando los ataques se repiten sin aviso y, durante al menos un mes, vives preocupado por el próximo, por lo que significan, o cambias tu vida para evitarlos [1]. Es dos veces más común en las mujeres y suele empezar al final de la adolescencia o al comienzo de la vida adulta [2].
+
+Antes de ponerle ese nombre, el médico revisa que no haya otra enfermedad o una sustancia detrás, porque los síntomas se parecen [2]. Cuéntale todo lo que tomas, incluidas las bebidas energizantes, y si has tenido problemas de [tiroides](/articulos/diferencia-hipotiroidismo-e-hipertiroidismo) o del corazón.
 
 ## Tratamiento
 
-- **Psicoterapia:** la terapia cognitivo-conductual es el tratamiento con más evidencia. Trabaja la interpretación catastrófica de los síntomas y la evitación.
-- **Antidepresivos:** los ISRS son la primera opción farmacológica cuando se necesitan. No actúan de inmediato.
-- **Benzodiacepinas:** solo a corto plazo en casos seleccionados, por riesgo de dependencia.
-- **Ejercicio, sueño y reducción de cafeína:** ayudan a bajar la activación general.
-- **Exposición gradual:** evitar las situaciones que dan miedo mantiene el trastorno. Se trabaja con acompañamiento.
+El trastorno de pánico se trata con terapia, con medicamentos o con ambos [1]. La mayoría de las personas mejora con el tratamiento correcto [2].
 
-## Qué hacer durante un ataque
+**Terapia cognitivo-conductual.** Enseña a entender lo que pasa en el cuerpo, a cambiar los pensamientos que disparan el miedo y a volver poco a poco a los lugares que evitas [2]. En una revisión de 136 estudios fue la única terapia que mantuvo su ventaja al quitar los de peor calidad [4]. Suele hacerse en sesiones semanales de una a dos horas, hasta por cuatro meses [11]. También puede ser virtual [1].
 
-1. **Recuerda que es temporal.** Los ataques suelen ceder en minutos.
-2. **Respira lento**, sin forzar demasiado. Cuenta 4 segundos al inhalar y 6 al exhalar.
-3. **Ancla la atención** en algo concreto: los pies en el suelo, un objeto, sonidos.
-4. **No huyas del lugar de inmediato** si puedes quedarte; la huida refuerza el miedo.
-5. **No tomes medicamentos extra** que no estén indicados.
-6. **Después, anota** qué pasó, qué pensaste y qué hiciste. Sirve para la terapia.
+**Antidepresivos.** Los llamados ISRS son la primera opción entre los medicamentos [12]. Tardan varias semanas en funcionar [1], y al comienzo la ansiedad puede aumentar un poco [11]. No los dejes de golpe: se retiran despacio y con el médico [11].
 
-## Cuándo buscar urgencias
+**Benzodiacepinas**, como el alprazolam o el clonazepam. Alivian rápido, pero algunas personas necesitan dosis cada vez mayores o se vuelven dependientes [1]. La guía británica no las recomienda para el trastorno de pánico, porque a largo plazo los resultados son peores [11]. Si ya tomas una, **no la suspendas de un día para otro**: habla con quien te la formuló para bajarla poco a poco.
 
-- Dolor de pecho nuevo, intenso o con sudor frío.
-- Desmayo o pérdida de conciencia.
-- Falta de aire que empeora o no cede.
-- Debilidad de un lado del cuerpo o dificultad para hablar.
-- Pensamientos de hacerte daño.
-
-Si ya tienes un diagnóstico de trastorno de pánico y conoces tus síntomas, el plan acordado con tu equipo manda. Si hay algo nuevo, consulta.
+El ejercicio regular ayuda a manejar el estrés y se recomienda como parte del cuidado [3].
 
 ## Cuándo consultar
 
-- Si los ataques se repiten.
-- Si empiezas a evitar lugares o situaciones.
-- Si el miedo te limita el trabajo o las relaciones.
-- Si usas alcohol o sustancias para calmar la ansiedad.
-- Si hay depresión o pensamientos de muerte.
+- Si los ataques se repiten o vives pendiente del próximo.
+- Si dejaste de ir a lugares, usar el transporte o quedarte solo por miedo.
+- Si usas alcohol, pastillas u otras sustancias para aguantar.
+- Si además estás triste casi todos los días. Aquí explicamos los [síntomas de la depresión](/articulos/depresion-sintomas-y-tratamiento).
 
-Este contenido es educativo y no reemplaza la consulta profesional.
+Lleva anotado cuándo ocurrieron, cuánto duraron, qué sentiste y qué habías tomado ese día. Puedes empezar por medicina general.
+
+Este contenido es educativo y no reemplaza la atención de un profesional.
 
 ## Preguntas frecuentes
 
-### ¿Un ataque de pánico puede matarme?
+### ¿Cuánto dura un ataque de pánico?
 
-No. El ataque en sí no causa un infarto ni te quita la vida. Pero los síntomas pueden parecerse a problemas médicos, y la primera vez conviene descartarlos.
+Desde unos minutos hasta una hora, y a veces más [1]. El miedo más intenso suele pasar en 10 a 20 minutos [2].
 
-### ¿El ataque de pánico es lo mismo que la ansiedad?
+### ¿Un ataque de pánico puede matar?
 
-No. La ansiedad es un estado más sostenido; el ataque es una crisis intensa y breve. Pueden coexistir.
+No. El ataque en sí no pone en peligro la vida [1]. El riesgo está en confundirlo con otra cosa, y por eso el primer episodio se revisa.
 
-### ¿Los antidepresivos sirven para el pánico?
+### ¿Es lo mismo que un ataque de ansiedad?
 
-Los ISRS son eficaces y suelen ser la primera opción farmacológica. Requieren varias semanas y control.
+En la calle se usan como sinónimos. En la consulta, el ataque de pánico es repentino y muy intenso; la ansiedad suele crecer poco a poco y durar más. Mira los [síntomas físicos de la ansiedad](/articulos/ansiedad-sintomas-fisicos).
 
-### ¿Puedo curarme sin medicamentos?
+### ¿Puedo mejorar sin medicamentos?
 
-Muchas personas mejoran con psicoterapia y cambios de estilo de vida. La decisión depende de la gravedad, la frecuencia y las preferencias.
+Muchas personas sí, porque la terapia es un tratamiento completo y no un «complemento». La decisión depende de qué tan fuertes son los ataques, de lo que prefieras y de la terapia que puedas conseguir.
 
-## Fuentes
+### ¿Por qué me despierto con un ataque de pánico?
 
-- Bandelow B, Allgulander C, Baldwin DS, Costa DLDC, Denys D, Dilbaz N, et al. World Federation of Societies of Biological Psychiatry (WFSBP) guidelines for treatment of anxiety, obsessive-compulsive and posttraumatic stress disorders - Version 3. Part I: Anxiety disorders. World J Biol Psychiatry. 2023;24(2):79-117. doi: [10.1080/15622975.2022.2086295](https://doi.org/10.1080/15622975.2022.2086295). PMID: [35900161](https://pubmed.ncbi.nlm.nih.gov/35900161/).
-- National Institute of Mental Health. Panic Disorder. [Ver fuente](https://www.nimh.nih.gov/health/topics/panic-disorder)
-- National Institute for Health and Care Excellence. Generalised anxiety disorder and panic disorder in adults: management. NICE guideline CG113. [Ver fuente](https://www.nice.org.uk/guidance/cg113)
-- American Psychological Association. Panic Disorder. [Ver fuente](https://www.apa.org/topics/anxiety/panic-disorder)
+Los ataques pueden ocurrir durante el sueño [1]. Si te despiertas ahogado y además roncas, cuéntalo: hay que descartar la [apnea del sueño](/articulos/apnea-del-sueno-sintomas-tratamiento-y-medicamentos).
+
+## Referencias
+
+1. National Institute of Mental Health (NIMH). El trastorno de pánico: lo que usted debe saber [Internet]. Bethesda (MD): NIMH; revisado en 2025 [citado 31 dic 2026]. Disponible en: [nimh.nih.gov](https://www.nimh.nih.gov/health/publications/espanol/trastorno-de-panico-cuando-el-miedo-agobia)
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Trastorno de pánico; [revisado el 15 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000924.htm)
+3. National Health Service (NHS). Panic disorder [Internet]. Londres: NHS; revisado el 22 ago 2023 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/mental-health/conditions/panic-disorder/)
+4. Papola D, Ostuzzi G, Tedeschi F, Gastaldon C, Purgato M, Del Giovane C, et al. Comparative efficacy and acceptability of psychotherapies for panic disorder with or without agoraphobia: systematic review and network meta-analysis of randomised controlled trials. Br J Psychiatry. 2022;221(3):507-519. doi: [10.1192/bjp.2021.148](https://doi.org/10.1192/bjp.2021.148). PMID: [35049483](https://pubmed.ncbi.nlm.nih.gov/35049483/).
+5. National Health Service (NHS). Breathing exercises for stress [Internet]. Londres: NHS; revisado el 12 jun 2026 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/)
+6. Greenslade JH, Hawkins T, Parsonage W, Cullen L. Panic Disorder in Patients Presenting to the Emergency Department With Chest Pain: Prevalence and Presenting Symptoms. Heart Lung Circ. 2017;26(12):1310-1316. doi: [10.1016/j.hlc.2017.01.001](https://doi.org/10.1016/j.hlc.2017.01.001). PMID: [28256404](https://pubmed.ncbi.nlm.nih.gov/28256404/).
+7. National Health Service (NHS). Heart attack [Internet]. Londres: NHS; revisado el 31 mar 2026 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/heart-attack/)
+8. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Accidente cerebrovascular; [revisado el 16 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000726.htm)
+9. National Health Service (NHS). Help for suicidal thoughts [Internet]. Londres: NHS; revisado el 26 abr 2024 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/)
+10. Ministerio de Salud y Protección Social (Colombia). Línea 106 [Internet]. Bogotá: Minsalud; [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx)
+11. National Institute for Health and Care Excellence (NICE). Generalised anxiety disorder and panic disorder in adults: management. Clinical guideline CG113 [Internet]. London: NICE; 2011, actualizada en 2020 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/cg113/chapter/Recommendations)
+12. Bandelow B, Allgulander C, Baldwin DS, Costa DLDC, Denys D, Dilbaz N, et al. World Federation of Societies of Biological Psychiatry (WFSBP) guidelines for treatment of anxiety, obsessive-compulsive and posttraumatic stress disorders - Version 3. Part I: Anxiety disorders. World J Biol Psychiatry. 2023;24(2):79-117. doi: [10.1080/15622975.2022.2086295](https://doi.org/10.1080/15622975.2022.2086295). PMID: [35900161](https://pubmed.ncbi.nlm.nih.gov/35900161/).

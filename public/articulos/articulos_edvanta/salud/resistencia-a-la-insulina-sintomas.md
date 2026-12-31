@@ -1,94 +1,118 @@
-La resistencia a la insulina ocurre cuando las células del cuerpo no responden bien a la insulina y el páncreas tiene que producir más para mantener el azúcar normal. Suele no dar síntomas, pero hay señales que la sugieren: grasa abdominal, manchas oscuras en cuello y axilas, cansancio después de comer y antojos de dulce. Se mejora con pérdida de peso, ejercicio, sueño y una alimentación con menos azúcares y ultraprocesados.
+La resistencia a la insulina casi nunca da síntomas [1]. Ocurre cuando los músculos, la grasa y el hígado responden mal a la insulina y el páncreas tiene que producir más [1]. Lo que sí puedes notar son pistas: cintura grande y piel oscura en el cuello o las axilas. Moverte más y bajar algo de peso ayudan a mejorarla.
 
 > **En resumen**
-> - Es un paso previo frecuente a la prediabetes y la diabetes tipo 2.
-> - Señales: cintura grande, acantosis (manchas oscuras), triglicéridos altos, HDL bajo.
-> - No existe un examen único para diagnosticarla en la consulta diaria.
-> - El ejercicio, sobre todo el de fuerza, mejora la sensibilidad a la insulina desde las primeras semanas.
+>
+> - No se puede saber por el cansancio ni por los antojos: no son señales propias de este problema.
+> - Lo útil es medir el azúcar en la sangre para ver si ya hay prediabetes o diabetes [1].
+> - El ejercicio la mejora, con o sin pesas [2].
+> - Si tienes mucha sed, orinas más y bajas de peso sin buscarlo, consulta pronto: puede ser diabetes [3].
 
 ## Señales que la sugieren
 
-- Cintura abdominal grande (como referencia general, más de 80 cm en mujeres y 90 cm en hombres en población latinoamericana).
-- Manchas oscuras y aterciopeladas en el cuello, las axilas o las ingles (acantosis nigricans).
-- Pequeñas verrugas de piel (acrocordones) en cuello y axilas.
-- Triglicéridos altos y colesterol HDL bajo.
-- Presión arterial elevada.
-- Glucosa en ayunas en el límite alto.
-- En mujeres: ciclos irregulares, acné o exceso de vello, como en el síndrome de ovario poliquístico.
+- **Cintura grande.** En un estudio con personas de Colombia, México, El Salvador, Venezuela y Paraguay, el exceso de grasa interna se reconoció desde 94 cm en hombres y 90 a 92 cm en mujeres [4].
+- **Manchas oscuras** y aterciopeladas en el cuello, las axilas o las ingles (acantosis nigricans) [5].
+- **Verrugas pequeñas y blandas** en esas mismas zonas [1].
+- **Presión alta** o colesterol y triglicéridos alterados [1].
+- **Síndrome de ovario poliquístico** o antecedente de diabetes en el embarazo [1].
 
-## Cómo se evalúa
-
-En la práctica se identifica por el conjunto de señales y exámenes: glucosa en ayunas, hemoglobina glicosilada, perfil lipídico y medición de la cintura. Índices como el HOMA se usan sobre todo en investigación; no hay un valor único aceptado para diagnosticarla en la consulta. Lo importante es detectar la [prediabetes o la diabetes](/articulos/sintomas-de-diabetes-tipo-2) si ya existen.
-
-## Qué la causa
-
-- Exceso de grasa abdominal y en el hígado ([hígado graso](/articulos/higado-graso-sintomas-y-tratamiento)).
-- Sedentarismo.
-- Alimentación rica en azúcares, bebidas azucaradas y ultraprocesados.
-- Dormir poco.
-- Genética.
-- Algunos medicamentos, como los corticoides en uso prolongado.
-
-## Cómo revertirla
-
-### Muévete todos los días
-
-El ejercicio hace que el músculo use glucosa con menos insulina. Combina actividad aeróbica (caminar rápido, bicicleta) con ejercicios de fuerza dos o tres veces por semana. Incluso caminar 10 a 15 minutos después de comer ayuda.
-
-### Pierde algo de peso
-
-Perder entre un 5 y un 10 % del peso mejora de forma importante la sensibilidad a la insulina. [Cómo hacerlo de forma saludable](/articulos/como-bajar-de-peso-de-forma-saludable).
-
-### Ajusta tu alimentación
-
-- Elimina las bebidas azucaradas.
-- Prefiere carbohidratos con fibra: legumbres, avena, cereales integrales, frutas enteras.
-- Acompaña los carbohidratos con proteína y verduras.
-- Reduce harinas refinadas y productos de paquete.
-
-### Duerme bien
-
-Dormir menos de seis horas empeora la respuesta a la insulina.
-
-## ¿Se necesitan medicamentos?
-
-En algunos casos, sobre todo con prediabetes y otros factores de riesgo o con síndrome de ovario poliquístico, el médico puede indicar [metformina](/articulos/metformina-para-que-sirve). No reemplaza los cambios de hábitos.
+Ninguna confirma el problema por sí sola. Son razones para pedir un examen.
 
 ## Una señal en la piel
-
-Algunas personas con resistencia a la insulina o prediabetes tienen la piel oscurecida en las axilas o en la parte de atrás y los lados del cuello. Esta afección se llama acantosis nigricans y es un motivo para consultar y medir la glucosa.
 
 ![Dos fotos de piel. A la izquierda, la nuca; a la derecha, una axila. Unas flechas señalan zonas oscuras y gruesas.](/img/clases/acantosis-nigricans-cuello-y-axila.webp)
 
 *Acantosis nigricans en la nuca y la axila de una mujer de 31 años: piel oscura, gruesa y aterciopelada. No es mugre y no se quita con jabón. No diagnostica diabetes, pero es una buena razón para medir la glucosa. Imagen: [Basu P, Cohen PR. Cureus. 2019;11(1):e3956, figura 2](https://doi.org/10.7759/cureus.3956). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es).*
 
-## ¿Quiénes tienen más riesgo?
+No la restriegues: no mejora con eso. Suele desaparecer cuando se trata la causa [5].
 
-El riesgo aumenta con el sobrepeso, la inactividad física, los antecedentes familiares de diabetes y en algunos grupos de población, entre ellos las personas hispanas o latinas.
+**Pide cita esta semana** si las manchas aparecieron de repente y se extendieron rápido. Es poco frecuente, pero en ese caso el médico debe descartar un cáncer [5].
 
-## Para estudiantes y profesionales de la salud
+## ¿Hay un examen para la resistencia a la insulina?
 
-Si estudias o trabajas en salud, pon a prueba lo que sabes con el [caso clínico de síndrome metabólico](/casos-clinicos/sindrome-metabolico): un examen interactivo tipo parcial con explicaciones y nota de 0 a 5.
+No uno que se use de rutina. El más preciso es complicado y se reserva para la investigación [1]. El índice HOMA se calcula con la glucosa y la insulina en ayunas, pero no tiene un punto de corte aceptado por todos: cambia según la edad, el sexo y el origen [6]. Por eso un HOMA «alto» no es un diagnóstico.
+
+Lo que sí se mide es el azúcar. Estos resultados indican prediabetes [1]:
+
+| Examen | Prediabetes |
+| --- | --- |
+| Glucosa en ayunas | 100 a 125 mg/dL |
+| Hemoglobina glicosilada (A1C) | 5,7 a 6,4 % |
+| Glucosa dos horas después de la carga | 140 a 199 mg/dL |
+
+Si tu resultado está por encima, mira los [síntomas de la diabetes tipo 2](/articulos/sintomas-de-diabetes-tipo-2) y pide cita. Si está en este rango, sigue con [prediabetes: tratamiento](/articulos/prediabetes-sintomas-tratamiento-y-medicamentos).
+
+**¿Quién debería hacerse el examen?** Quien tenga sobrepeso y otro factor de riesgo, y toda persona desde los 45 años. Si sale normal y sigues en riesgo, se repite al menos cada tres años [1].
+
+## Qué la causa
+
+No se conoce del todo. Los dos factores que más pesan son el exceso de peso, sobre todo en el abdomen, y la falta de actividad física [1]. También influyen:
+
+- padres o hermanos con diabetes, y ser de origen latino [1];
+- dormir poco o mal, y la [apnea del sueño](/articulos/apnea-del-sueno-sintomas-tratamiento-y-medicamentos) [1,7];
+- algunos medicamentos, como los corticoides y ciertos antipsicóticos [1]. **No los suspendas por tu cuenta:** pregunta si hay que vigilar el azúcar.
+
+El exceso de peso y la resistencia a la insulina también favorecen el [hígado graso](/articulos/higado-graso-sintomas-y-tratamiento) [1].
+
+## Qué la mejora
+
+**Muévete.** En 86 estudios con personas con sobrepeso mejoraron la resistencia a la insulina el ejercicio aeróbico, las pesas, la mezcla de los dos y los intervalos intensos [2]. Escoge el que puedas sostener. Una meta útil es 150 minutos por semana de actividad moderada, como caminar rápido [3].
+
+**Camina después de comer.** El azúcar sube menos si caminas pronto después de la comida que si lo haces antes o mucho más tarde [8].
+
+**Baja algo de peso, si te sobra.** En personas con alto riesgo de diabetes, perder entre el 5 y el 7 % del peso redujo la probabilidad de tenerla [1]. Para alguien de 80 kilos son 4 a 6 kilos. Aquí hay ideas para [bajar de peso de forma saludable](/articulos/como-bajar-de-peso-de-forma-saludable).
+
+**Cambia primero las bebidas.** Agua en lugar de gaseosa y jugo. Luego suma verduras, legumbres y granos integrales, y deja los paquetes para de vez en cuando.
+
+**Duerme lo suficiente.** En los estudios, recortar las horas de sueño empeoró la respuesta a la insulina [7].
+
+## ¿Se necesitan medicamentos?
+
+La mayoría de las veces no. La [metformina](/articulos/metformina-para-que-sirve) puede retrasar la diabetes en algunas personas con prediabetes, y ayudó más a las que tuvieron diabetes en el embarazo, a los adultos jóvenes y a quienes tienen obesidad [1]. La decisión es del médico contigo. No la empieces por un consejo de redes ni con la fórmula de otra persona.
+
+Ningún té, vinagre o suplemento reemplaza estas medidas.
+
+## Cuándo consultar
+
+- **Pide una cita** si tienes las señales de arriba, si tu azúcar salió en rango de prediabetes o si tus padres o hermanos tienen diabetes.
+- **Consulta en los próximos días** si tienes mucha sed, orinas más de lo normal, ves borroso o bajas de peso sin buscarlo [3].
+- **Ve a urgencias o llama al 123** si, además de esos síntomas, tienes vómito, dolor de estómago fuerte, respiración rápida, mucho sueño o confusión. Puede ser una descompensación grave de la diabetes [9].
+
+Este contenido es educativo y no reemplaza la consulta médica.
 
 ## Preguntas frecuentes
 
-### ¿La resistencia a la insulina engorda?
+### ¿Es lo mismo que la prediabetes?
 
-Se asocia con más facilidad para acumular grasa abdominal, y a su vez esa grasa empeora la resistencia. Romper el ciclo con ejercicio y alimentación ayuda.
+No. Al principio el páncreas compensa y el azúcar sale normal. Cuando ya no alcanza, el azúcar sube y aparece la prediabetes [1].
 
-### ¿Hay que dejar todas las frutas?
+### ¿Se puede quitar?
 
-No. Las frutas enteras aportan fibra. Evita los jugos y controla las porciones.
+Puede mejorar mucho. El ejercicio y bajar de peso, si hace falta, ayudan al cuerpo a responder mejor a la insulina [1]. Si vuelven el sedentarismo y el peso, también puede volver. No hay un tratamiento que la elimine para siempre.
 
-### ¿Cuánto tarda en mejorar?
+### ¿Me da sueño después de comer por la resistencia a la insulina?
 
-Con ejercicio regular, la sensibilidad a la insulina puede mejorar en pocas semanas; los cambios en los exámenes suelen verse en dos a tres meses.
+No se puede concluir eso. El sueño después de comer es común y tiene muchas causas. Si vives cansado, consulta: puede ser falta de sueño, anemia, tiroides o el ánimo.
 
-### ¿La resistencia a la insulina es lo mismo que la prediabetes?
+### ¿Hay que dejar las frutas?
 
-No exactamente. La resistencia a la insulina ocurre cuando el cuerpo no responde bien a la insulina; con el tiempo puede elevar la glucosa hasta la prediabetes y luego la diabetes tipo 2. La buena noticia es que ambas pueden mejorar con cambios en el estilo de vida.
+No. Cómelas enteras, no en jugo.
 
-## Fuentes
+### ¿Todos los que la tienen terminan con diabetes?
 
-- National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). [La resistencia a la insulina y la prediabetes](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/que-es/resistencia-insulina-prediabetes).
-- Organización Mundial de la Salud. [Diabetes](https://www.who.int/es/news-room/fact-sheets/detail/diabetes).
+No. Incluso con prediabetes, hasta la mitad la desarrolla en 5 a 10 años, y ese riesgo baja con ejercicio y pérdida de peso [1].
+
+## Para estudiantes y profesionales de la salud
+
+El [caso clínico de síndrome metabólico](/casos-clinicos/sindrome-metabolico) es un examen interactivo con explicaciones y nota de 0 a 5.
+
+## Referencias
+
+1. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Resistencia a la insulina y la prediabetes [Internet]. Bethesda (MD): NIDDK; revisado en may 2018 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/que-es/resistencia-insulina-prediabetes)
+2. Jiao B, Li L, Hao Y, Wu S, Jiang S. Exercise and Insulin-Resistance Biomarkers in Adults With Overweight/Obesity: A Network Meta-Analysis of Randomised Controlled Trials. Diabetes Obes Metab. 2027;29(1):140-154. doi: [10.1111/dom.71340](https://doi.org/10.1111/dom.71340). PMID: [42833877](https://pubmed.ncbi.nlm.nih.gov/42833877/).
+3. Organización Mundial de la Salud (OMS). Diabetes [Internet]. Ginebra: OMS; [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/diabetes)
+4. Aschner P, Buendía R, Brajkovich I, Gonzalez A, Figueredo R, Juarez XE, et al. Determination of the cutoff point for waist circumference that establishes the presence of abdominal obesity in Latin American men and women. Diabetes Res Clin Pract. 2011;93(2):243-247. doi: [10.1016/j.diabres.2011.05.002](https://doi.org/10.1016/j.diabres.2011.05.002). PMID: [21632141](https://pubmed.ncbi.nlm.nih.gov/21632141/).
+5. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Acantosis pigmentaria; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000852.htm)
+6. Tahapary DL, Pratisthita LB, Fitri NA, Marcella C, Wafa S, Kurniawan F, et al. Challenges in the diagnosis of insulin resistance: Focusing on the role of HOMA-IR and Tryglyceride/glucose index. Diabetes Metab Syndr. 2022;16(8):102581. doi: [10.1016/j.dsx.2022.102581](https://doi.org/10.1016/j.dsx.2022.102581). PMID: [35939943](https://pubmed.ncbi.nlm.nih.gov/35939943/).
+7. Sondrup N, Termannsen AD, Eriksen JN, Hjorth MF, Færch K, Klingenberg L, et al. Effects of sleep manipulation on markers of insulin sensitivity: A systematic review and meta-analysis of randomized controlled trials. Sleep Med Rev. 2022;62:101594. doi: [10.1016/j.smrv.2022.101594](https://doi.org/10.1016/j.smrv.2022.101594). PMID: [35189549](https://pubmed.ncbi.nlm.nih.gov/35189549/).
+8. Engeroff T, Groneberg DA, Wilke J. After Dinner Rest a While, After Supper Walk a Mile? A Systematic Review with Meta-analysis on the Acute Postprandial Glycemic Response to Exercise Before and After Meal Ingestion in Healthy Subjects and Patients with Impaired Glucose Tolerance. Sports Med. 2023;53(4):849-869. doi: [10.1007/s40279-022-01808-7](https://doi.org/10.1007/s40279-022-01808-7). PMID: [36715875](https://pubmed.ncbi.nlm.nih.gov/36715875/).
+9. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Cetoacidosis diabética; [revisado el 10 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000320.htm)
