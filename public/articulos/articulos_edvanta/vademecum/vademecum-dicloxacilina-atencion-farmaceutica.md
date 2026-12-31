@@ -74,12 +74,12 @@ La dicloxacilina exige revisar la indicación, la sensibilidad del estafilococo,
 | --- | --- | --- |
 | Dosis demasiado baja | Toma con alimentos o dosis insuficiente | Corregir la administración y revisar la dosis [1] |
 | Reacción adversa | Rash, diarrea o candidiasis | Evaluar y remitir si es grave [1,2] |
-| Interacción | Uso concomitante de antiácidos o warfarina | Separar tomas y controlar INR [1] |
+| Interacción | Uso concomitante de antiácidos o warfarina | Separar los antiácidos [1]; con warfarina, vigilar que el INR no baje [5] |
 | Incumplimiento | Abandono al mejorar la lesión | Explicar la duración y el riesgo de recaída [4] |
 
 ## Experiencia farmacoterapéutica
 
-La dicloxacilina se asocia a un régimen incómodo de cuatro tomas diarias y a la creencia de que “con comida no pasa nada”. Esa combinación explica muchos fracasos y recaídas [4,5].
+La dicloxacilina se asocia a un régimen incómodo de cuatro tomas diarias y a la creencia de que “con comida no pasa nada”. Esa combinación explica muchos fracasos y recaídas [4,6].
 
 - Cómo organiza las cuatro tomas del día [1].
 - Si la toma con alimentos o leche [1].
@@ -121,4 +121,5 @@ Lee [la monografía de Dicloxacilina](/vademecum/dicloxacilina), revisa el curso
 2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/9789240080379](https://www.who.int/publications/i/item/9789240080379)
 3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
 4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
-5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).
+5. Järvinen E, Dalgård Dunvald AC, Ernst MT, Hammer HS, Pötz O, Pottegård A, et al. Dicloxacillin-warfarin drug-drug interaction-A register-based study and in vitro investigations in 3D spheroid primary human hepatocytes. Br J Clin Pharmacol. 2023;89(8):2614-24. doi: [10.1111/bcp.15738](https://doi.org/10.1111/bcp.15738). PMID: [37021780](https://pubmed.ncbi.nlm.nih.gov/37021780/).
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

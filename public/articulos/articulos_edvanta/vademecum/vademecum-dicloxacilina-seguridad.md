@@ -49,7 +49,7 @@ Advertencias: mayor riesgo de erupción en mononucleosis infecciosa; vigilar col
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Warfarina | Puede aumentar el INR | Controlar el INR [1] |
+| Warfarina | Reduce el INR: la dicloxacilina induce enzimas que la metabolizan. Tras un uso largo, más del 90 % quedó con INR menor de 2 | Riesgo de coágulos: avisar a quien formula y controlar el INR durante el tratamiento y al terminarlo [3] |
 | Metotrexato | Aumenta su toxicidad | Vigilar y ajustar [1] |
 | Probenecid | Aumenta la concentración de dicloxacilina | Considerar la interacción [1] |
 | Tetraciclinas y cloranfenicol | Posible antagonismo | Evitar combinaciones innecesarias [2] |
@@ -105,3 +105,4 @@ Lee [la monografía de Dicloxacilina](/vademecum/dicloxacilina), revisa el curso
 
 1. National Library of Medicine (US). DailyMed: Dicloxacillin sodium capsule [Internet]. Bethesda (MD): NLM; [actualizado 3 mar 2025; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca)
 2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/9789240080379](https://www.who.int/publications/i/item/9789240080379)
+3. Järvinen E, Dalgård Dunvald AC, Ernst MT, Hammer HS, Pötz O, Pottegård A, et al. Dicloxacillin-warfarin drug-drug interaction-A register-based study and in vitro investigations in 3D spheroid primary human hepatocytes. Br J Clin Pharmacol. 2023;89(8):2614-24. doi: [10.1111/bcp.15738](https://doi.org/10.1111/bcp.15738). PMID: [37021780](https://pubmed.ncbi.nlm.nih.gov/37021780/).

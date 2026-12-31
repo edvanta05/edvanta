@@ -113,7 +113,7 @@ export default {
         { tabla: {
           columnas: ['Medicamento', 'Efecto', 'Qué hacer'],
           filas: [
-            ['Warfarina', 'Puede aumentar el INR', 'Controlar el INR [1]'],
+            ['Warfarina', 'Reduce el INR: la dicloxacilina induce enzimas que la metabolizan. Tras un uso largo, más del 90 % quedó con INR menor de 2', 'Riesgo de coágulos: avisar a quien formula y controlar el INR durante el tratamiento y al terminarlo [6]'],
             ['Metotrexato', 'Aumenta su toxicidad', 'Vigilar y ajustar [1]'],
             ['Probenecid', 'Aumenta la concentración de dicloxacilina', 'Considerar la interacción [1]'],
             ['Tetraciclinas y cloranfenicol', 'Posible antagonismo', 'Evitar combinaciones innecesarias [2]'],
@@ -187,7 +187,7 @@ export default {
           filas: [
             ['Dosis demasiado baja', 'Toma con alimentos o dosis insuficiente', 'Corregir la administración y revisar la dosis [1]'],
             ['Reacción adversa', 'Rash, diarrea o candidiasis', 'Evaluar y remitir si es grave [1,2]'],
-            ['Interacción', 'Uso concomitante de antiácidos o warfarina', 'Separar tomas y controlar INR [1]'],
+            ['Interacción', 'Uso concomitante de antiácidos o warfarina', 'Separar los antiácidos [1]; con warfarina, vigilar que el INR no baje [6]'],
             ['Incumplimiento', 'Abandono al mejorar la lesión', 'Explicar la duración y el riesgo de recaída [4]'],
           ],
         } },
@@ -224,7 +224,7 @@ export default {
       ],
     },
   ],
-  referencias: [F.dmDicloxacilina, F.whoAware2023, F.invimaCum, F.cipolle2012, F.ramalho2012],
+  referencias: [F.dmDicloxacilina, F.whoAware2023, F.invimaCum, F.cipolle2012, F.ramalho2012, F.dicloxacilinaWarfarina],
   enlaces: [
     ['Dicloxacilina: para qué sirve', '/articulos/dicloxacilina-para-que-sirve'],
     ['Penicilinas: tipos y usos', '/articulos/penicilinas-tipos-y-usos'],
