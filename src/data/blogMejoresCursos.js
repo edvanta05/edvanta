@@ -46,7 +46,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'mejores-cursos-de-coursera-para-quimicos-farmaceuticos',
     title: 'Los mejores cursos de Coursera para químicos farmacéuticos',
-    seoTitle: 'Mejores cursos de Coursera para químicos farmacéuticos',
+    seoTitle: 'Cursos de Coursera para químicos farmacéuticos: cuál elegir',
     description: 'Farmacocinética, desarrollo de medicamentos, farmacovigilancia, ensayos clínicos y datos: los cursos de Coursera que más sirven a un químico farmacéutico.',
     readingTime: '7 min',
     image: '/img/escuelas/salud.webp',
@@ -86,7 +86,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'carrera-de-quimica-farmaceutica-en-colombia',
     title: 'Carrera de Química Farmacéutica en Colombia: qué se estudia, dónde y en qué se trabaja',
-    seoTitle: 'Carrera de Química Farmacéutica en Colombia',
+    seoTitle: 'Química Farmacéutica en Colombia: carrera, dónde y duración',
     description: 'Qué hace un químico farmacéutico, qué se estudia, dónde estudiar, qué exige la Ley 212 de 1995 y en qué áreas se trabaja al graduarse.',
     readingTime: '8 min',
     image: '/img/escuelas/salud.webp',
@@ -352,7 +352,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-gestion-de-calidad-por-niveles-en-edutin',
     title: 'Cursos de gestión de calidad en Edutin: qué cubre cada nivel y cómo elegir',
-    seoTitle: 'Cursos de gestión de calidad en Edutin: guía por niveles',
+    seoTitle: 'Curso de gestión de calidad en Edutin: cuál tomar y qué trae',
     description: 'Los seis niveles de gestión de calidad de Edutin, qué suele cubrir cada uno y cómo combinarlos con los de calidad de Edvanta (primera unidad gratis).',
     readingTime: '8 min',
     image: '/img/escuelas/calidad.webp',

@@ -1,83 +1,129 @@
 ## ¿Qué es la menopausia?
 
-La menopausia es el cese permanente de la menstruación por pérdida de la función ovárica. Se diagnostica después de 12 meses sin periodo, sin otra causa. La transición hacia ella, la perimenopausia, puede durar años y es cuando aparecen la mayoría de los síntomas.
+La menopausia es el fin definitivo de la menstruación, y se confirma cuando pasas 12 meses seguidos sin periodo. Suele llegar entre los 45 y los 55 años [1]. No es una enfermedad, pero los calores, el insomnio o la resequedad vaginal tienen tratamiento: no hay que aguantarlos en silencio.
+
+> **En resumen**
+>
+> - Si tienes 45 años o más, casi nunca hacen falta exámenes de hormonas para saberlo [2].
+> - Los calores frecuentes duran más de lo que se cree: 7,4 años en la mitad de las mujeres de un estudio grande [3].
+> - La terapia hormonal es lo que mejor los quita, y sus beneficios suelen superar los riesgos si se empieza antes de los 60 años o en los primeros 10 años de menopausia, sin contraindicaciones [4].
+> - **Cualquier sangrado después de la menopausia debe revisarlo un médico**, aunque sea una sola vez y muy poco.
 
 ![Gráfico de líneas con los años antes y después de la menopausia. Dos líneas descienden de forma marcada y dos ascienden.](/img/clases/hormonas-antes-y-despues-de-la-menopausia.webp)
 
 *Cómo cambian las hormonas alrededor de la menopausia: el estradiol cae y suben las hormonas del cerebro que estimulan el ovario. Son estimaciones de los autores a partir de otros estudios. Imagen: [Xia W, Khalil RA. Int J Mol Sci. 2025;26(11):5078, figura 2](https://doi.org/10.3390/ijms26115078). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Se recortó el panel A de la figura y se convirtió a formato web.*
 
-No es una enfermedad. Es una etapa fisiológica, pero sus síntomas y sus efectos sobre el hueso, el corazón y el bienestar merecen atención.
+Los años anteriores, cuando el ciclo se vuelve irregular, se llaman **perimenopausia**. Ahí empiezan casi todos los síntomas, y todavía puedes quedar en embarazo.
 
-## Síntomas frecuentes
+## Síntomas de la menopausia
 
-- Sofocos y sudoración nocturna.
-- Cambios en el sueño y cansancio.
-- Sequedad vaginal, dolor en las relaciones y más infecciones urinarias.
-- Cambios de ánimo, irritabilidad o ansiedad.
-- Dificultad para concentrarse.
-- Palpitaciones.
-- Aumento de grasa abdominal y cambios de peso.
-- Pérdida de densidad ósea a largo plazo.
+- **Calores o sofocos** y sudor en la noche.
+- **Sueño entrecortado** y cansancio.
+- **Resequedad vaginal**, dolor en las relaciones, escapes de orina.
+- **Irritabilidad, ansiedad o tristeza**, y olvidos.
+- **Dolor en las articulaciones y palpitaciones.**
 
-La intensidad varía mucho. Algunas personas casi no tienen síntomas; otras los viven con gran impacto.
+Estos son los que describe MedlinePlus [1]. Los de la vagina y la vejiga no suelen irse solos; los calores sí ceden con los años.
 
-## Cómo se diagnostica
+**No todo es menopausia.** El hipertiroidismo también da calor, palpitaciones y mal sueño, y la anemia explica mucho cansancio. Si algo no cuadra, por ejemplo si bajas de peso sin buscarlo o tienes fiebre en las noches, consulta.
 
-En la mayoría de los casos, el diagnóstico es clínico: edad, cambios del ciclo y síntomas. No siempre hacen falta análisis hormonales. En personas jóvenes, con cirugía o con síntomas atípicos, se pueden medir FSH y estradiol.
+Si tienes entre 40 y 45 años, el médico puede pedir la hormona FSH. **Si tienes menos de 40 y se te retiró el periodo, no lo dejes pasar**: puede ser una insuficiencia ovárica prematura, que necesita estudio y tratamiento propio [2].
 
-Conviene descartar otras causas de sofocos o irregularidades: tiroides, medicamentos, ansiedad, infecciones y embarazo.
+## Señales de alarma
 
-## Tratamiento
+**Llama al 123 o ve a urgencias** si, tomes o no hormonas, tienes:
 
-- **Terapia hormonal de la menopausia (THM):** es el tratamiento más eficaz para sofocos y sequedad vaginal en personas sin contraindicaciones. Se individualiza por edad, tiempo desde la menopausia, riesgos y preferencias.
-- **Terapias no hormonales:** algunos antidepresivos (paroxetina, escitalopram), gabapentina, fezolinetant y otras opciones según el caso. La Guía 2023 de la NAMS revisa la evidencia.
-- **Hidratantes y lubricantes vaginales**, y estrógenos locales cuando hay síntomas genitourinarios.
-- **Sueño, ejercicio de fuerza, alimentación y manejo del estrés.**
-- **Prevención de osteoporosis** con calcio, vitamina D, ejercicio y tratamiento cuando está indicado.
+- dolor en el pecho, falta de aire repentina o tos con sangre;
+- una pierna hinchada, caliente y con dolor;
+- cara torcida, debilidad de un lado o dificultad para hablar;
+- un sangrado vaginal que empapa una toalla por hora, o que te marea.
 
-La THM no es para todos. Se evita en antecedentes de cáncer de mama hormono-dependiente, enfermedad cardiovascular activa, trombosis o enfermedad hepática grave, entre otras situaciones. La decisión se toma con el equipo.
+**Pide una cita en los próximos días** si sangras después de 12 meses sin periodo. La mayoría de las veces la causa es benigna, pero puede ser la primera señal de un cáncer del útero, y encontrarlo temprano cambia el tratamiento [5].
 
-## Lo que ayuda en el día a día
+Si sientes que no vales, que no puedes más o piensas en hacerte daño, llama a la línea 106 o al 123. No es algo que «toque» por la edad.
 
-- Ropa en capas y ambientes frescos para los sofocos.
-- Evitar alcohol, cafeína y comidas picantes si empeoran.
-- Ejercicio regular, sobre todo fuerza y equilibrio.
-- Higiene del sueño.
-- Lubricantes sin irritantes.
-- Mantener relaciones y consultar si hay dolor.
+## Tratamiento de los calores
 
-## Cuándo consultar
+### Terapia hormonal
 
-- Si los sofocos alteran el sueño, el trabajo o el ánimo.
-- Si hay sangrado después de 12 meses sin periodo.
-- Si el sangrado es muy abundante o irregular en la perimenopausia.
-- Si hay dolor o sequedad que impide las relaciones.
-- Si hay síntomas de osteoporosis o fracturas.
-- Si estás en tratamiento hormonal y aparecen nuevos síntomas.
+Son estrógenos. Si conservas el útero, se combinan con un progestágeno para protegerlo del cáncer de endometrio [1]. Además de quitar los calores, previene la pérdida de hueso [4].
+
+Los riesgos cambian según el tipo:
+
+| Riesgo | Lo que dice la guía NICE [2] |
+| --- | --- |
+| Coágulos en las venas | Aumenta con las pastillas; no con parches o gel |
+| Cáncer de mama | Aumenta con la terapia combinada, más mientras más tiempo se usa. Con estrógeno solo, muy poco o nada |
+| Ataque cerebral | Aumenta con pastillas; es poco probable que aumente con parches |
+
+Empezarla después de los 60 años, o cuando han pasado más de 10 desde la menopausia, tiene un balance menos favorable [4]. Y no se usa para prevenir infartos ni demencia: los ensayos no lo apoyan [6].
+
+Cuéntale al médico si has tenido cáncer de mama, trombosis, infarto, ataque cerebral, enfermedad del hígado o sangrado sin explicar. Con esos antecedentes quizá no sea para ti.
+
+**Cuidado con los «chips» y las hormonas preparadas «a tu medida».** No se conocen ni su eficacia ni su seguridad cuando no están reguladas [2]. Pregunta por el registro sanitario.
+
+### Si no puedes o no quieres usar hormonas
+
+La Sociedad de Menopausia de Norteamérica recomienda, entre otras opciones, la terapia cognitivo-conductual, la hipnosis clínica, algunos antidepresivos, la gabapentina y el fezolinetant [7]. Todos los medicamentos requieren fórmula.
+
+El **fezolinetant** puede causar, rara vez, un daño grave del hígado, y por eso exige análisis de sangre antes y durante el tratamiento [8]. Suspéndelo y consulta el mismo día si notas piel u ojos amarillos, orina oscura o mucho cansancio.
+
+### Lo que no ha demostrado servir
+
+La misma sociedad **no** recomienda para los calores los suplementos ni las hierbas, la soya, la acupuntura o las técnicas de enfriamiento [7]. Vestirte en capas o dormir fresca puede hacerte sentir más cómoda, pero no reduce los episodios. Si pruebas cimicífuga (*black cohosh*) o hierba de San Juan, avisa: se han visto interacciones con otros medicamentos, como los anticoagulantes y el tamoxifeno [2].
+
+## Resequedad vaginal y dolor en las relaciones
+
+Empieza por un **hidratante vaginal** varias veces por semana y un **lubricante** al momento de la relación. Se consiguen sin fórmula. Los lubricantes con aceite dañan los condones de látex.
+
+Si no basta, existe el **estrógeno vaginal** en crema u óvulos. Actúa ahí mismo, pasa muy poco a la sangre y los efectos graves son muy raros [2]. También se usa cuando las [infecciones urinarias](/articulos/infeccion-urinaria-sintomas-tratamiento) se repiten. Si tuviste cáncer de mama, la decisión se toma con tu oncólogo.
+
+## Cuidar el hueso y el corazón
+
+En los primeros años después del último periodo se pierde hueso más rápido [1]. Lo que más rinde:
+
+- ejercicio de fuerza dos o más días por semana, además de caminar;
+- no fumar;
+- medir la [presión arterial](/articulos/presion-alta-sintomas-y-como-bajarla), el azúcar y el [colesterol](/articulos/colesterol-alto-sintomas-y-causas);
+- preguntar por la densitometría si tienes riesgo de [osteoporosis](/articulos/osteoporosis-sintomas-y-tratamiento).
 
 Este contenido es educativo y no reemplaza la consulta médica.
 
 ## Preguntas frecuentes
 
+### ¿Hasta cuándo debo planificar?
+
+Con métodos sin hormonas, la guía británica aconseja seguir un año después de la última regla si tenías 50 o más, y dos años si tenías menos [9]. Si usas pastillas, implante o dispositivo hormonal, la falta de regla no sirve para calcularlo: pregunta antes de dejarlo. La terapia hormonal no evita el embarazo.
+
 ### ¿La menopausia engorda?
 
-No la causa por sí sola, pero los cambios hormonales favorecen la grasa abdominal y la pérdida de músculo. La alimentación, el ejercicio de fuerza y el sueño influyen más que la menopausia sola.
+La grasa tiende a irse al abdomen y se pierde músculo, en parte por la edad. Comer suficiente proteína y hacer fuerza ayudan más que cualquier suplemento «para la menopausia».
 
-### ¿La terapia hormonal es peligrosa?
+### ¿Es verdad que le quitaron la advertencia a la terapia hormonal?
 
-Tiene riesgos y beneficios que dependen de la persona, la edad, el tiempo desde la menopausia y la vía de administración. No es una decisión automática; se individualiza.
+En noviembre de 2025, la agencia de Estados Unidos anunció el retiro del recuadro de advertencia que tenían estos productos desde 2003, para pasar a textos específicos de cada uno [10]. No significa que carezcan de riesgos: significa que el riesgo depende del producto, la vía y la edad.
 
-### ¿Los sofocos duran para siempre?
+### ¿Cuánto tiempo se puede usar la terapia hormonal?
 
-Suelen mejorar con el tiempo, pero en algunas personas duran años. Hay tratamientos hormonales y no hormonales.
+No hay un plazo igual para todas. Se revisa cada año, y los calores pueden volver al dejarla [2].
 
-### ¿Necesito anticoncepción en la perimenopausia?
+### ¿Y si me sacaron los ovarios?
 
-Sí, todavía puede haber embarazo. La anticoncepción se mantiene hasta 12 meses sin periodo en mujeres mayores de 50 o 24 meses en menores de 50, según el método y el criterio clínico.
+La menopausia llega de golpe y los síntomas pueden ser más fuertes [1]. Si fue antes de los 45 años, pide que hablen contigo de la terapia hormonal lo antes posible.
 
-## Fuentes
+## Comunidad
 
-- The North American Menopause Society. The 2023 nonhormone therapy position statement of The North American Menopause Society. Menopause. 2023;30(6):573-590. doi: [10.1097/GME.0000000000002200](https://doi.org/10.1097/GME.0000000000002200). PMID: [37252752](https://pubmed.ncbi.nlm.nih.gov/37252752/).
-- Davis SR, Taylor S, Hemachandra C, Magraith K, Ebeling PR, Jane F, et al. The 2023 Practitioner's Toolkit for Managing Menopause. Climacteric. 2023;26(6):517-536. doi: [10.1080/13697137.2023.2258783](https://doi.org/10.1080/13697137.2023.2258783). PMID: [37902335](https://pubmed.ncbi.nlm.nih.gov/37902335/).
-- National Institute for Health and Care Excellence. Menopause: identification and management. NICE guideline NG23. [Ver fuente](https://www.nice.org.uk/guidance/ng23)
-- National Institute on Aging. Menopause. [Ver fuente](https://www.nia.nih.gov/health/menopause)
+Puedes conversar con otras mujeres sobre el sueño, los calores y las consultas en la [comunidad de osteoporosis y menopausia](/comunidades/osteoporosis-y-menopausia).
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Menopausia; [revisado el 3 jul 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000894.htm)
+2. National Institute for Health and Care Excellence (NICE). Menopause: identification and management. NICE guideline NG23 [Internet]. Londres: NICE; 2015; actualizada el 15 abr 2026 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations)
+3. Avis NE, Crawford SL, Greendale G, Bromberger JT, Everson-Rose SA, Gold EB, et al. Duration of menopausal vasomotor symptoms over the menopause transition. JAMA Intern Med. 2015;175(4):531-9. doi: [10.1001/jamainternmed.2014.8063](https://doi.org/10.1001/jamainternmed.2014.8063). PMID: [25686030](https://pubmed.ncbi.nlm.nih.gov/25686030/).
+4. “The 2022 Hormone Therapy Position Statement of The North American Menopause Society” Advisory Panel. The 2022 hormone therapy position statement of The North American Menopause Society. Menopause. 2022;29(7):767-794. doi: [10.1097/GME.0000000000002028](https://doi.org/10.1097/GME.0000000000002028). PMID: [35797481](https://pubmed.ncbi.nlm.nih.gov/35797481/).
+5. National Health Service (NHS). Postmenopausal bleeding [Internet]. Londres: NHS; revisado el 24 sep 2026 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/post-menopausal-bleeding/)
+6. Manson JE, Crandall CJ, Rossouw JE, Chlebowski RT, Anderson GL, Stefanick ML, et al. The Women's Health Initiative Randomized Trials and Clinical Practice: A Review. JAMA. 2024;331(20):1748-1760. doi: [10.1001/jama.2024.6542](https://doi.org/10.1001/jama.2024.6542). PMID: [38691368](https://pubmed.ncbi.nlm.nih.gov/38691368/).
+7. New Collective Author. The 2023 nonhormone therapy position statement of The North American Menopause Society. Menopause. 2023;30(6):573-590. doi: [10.1097/GME.0000000000002200](https://doi.org/10.1097/GME.0000000000002200). PMID: [37252752](https://pubmed.ncbi.nlm.nih.gov/37252752/).
+8. Food and Drug Administration (FDA). FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant) for hot flashes due to menopause [Internet]. Silver Spring (MD): FDA; actualizado el 16 dic 2024 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due)
+9. Grandi G, Di Vinci P, Sgandurra A, Feliciello L, Monari F, Facchinetti F. Contraception During Perimenopause: Practical Guidance. Int J Womens Health. 2022;14:913-929. doi: [10.2147/IJWH.S288070](https://doi.org/10.2147/IJWH.S288070). PMID: [35866143](https://pubmed.ncbi.nlm.nih.gov/35866143/).
+10. Sriprasert I, Hodis HN, Mack WJ, Rosser M, Evans ML, Xu X, et al. Elimination of the Black Box Warning on Menopausal Hormone Therapy. Obstet Gynecol. 2026;147(5):642-646. doi: [10.1097/AOG.0000000000006226](https://doi.org/10.1097/AOG.0000000000006226). PMID: [41687116](https://pubmed.ncbi.nlm.nih.gov/41687116/).
