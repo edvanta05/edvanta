@@ -48,7 +48,7 @@ Hay suspensiones con concentraciones muy distintas. Si te cambian la marca o el 
 
 ## Presentaciones en Colombia: por qué no son iguales
 
-El 31 de diciembre de 2026, el INVIMA tenía 45 registros vigentes y activos con ácido clavulánico: 21 en tabletas y 24 en polvo para suspensión [3].
+El 31 de diciembre de 2026, el INVIMA tenía 51 registros vigentes y activos con ácido clavulánico: 27 en tabletas y 24 en polvo para suspensión [3].
 
 | Presentación | Amoxicilina | Ácido clavulánico |
 | --- | --- | --- |

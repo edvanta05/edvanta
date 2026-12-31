@@ -102,7 +102,9 @@ En abril de 2026 alertó sobre una «Tirzepatida inyectable 20 mg/mL» que se ve
 
 ## Cuándo consultar
 
-Pide una cita pronto si no retienes líquidos, tienes el azúcar baja varias veces, notas un bulto en el cuello o ronquera que no pasa, o crees que puedes estar en embarazo.
+**Consulta el mismo día** si vomitas o tienes diarrea y no retienes líquidos: la deshidratación puede dañar los riñones [2].
+
+Pide una cita pronto si tienes el azúcar baja varias veces, notas un bulto en el cuello o ronquera que no pasa, o crees que puedes estar en embarazo.
 
 Ve a urgencias o llama al 123 si tienes dolor de abdomen fuerte y continuo, piel u ojos amarillos con fiebre, pérdida repentina de la visión o dificultad para respirar.
 

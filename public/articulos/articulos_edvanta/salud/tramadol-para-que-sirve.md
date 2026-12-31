@@ -74,7 +74,7 @@ Avísale al médico si tienes asma u otro problema para respirar, apnea del sue�
 
 - **Embarazo:** no debe usarse. No hay datos suficientes, y el uso prolongado puede causar abstinencia en el recién nacido [1].
 - **Lactancia:** no debe usarse. Si te dieron una sola dosis, por lo general no hace falta interrumpir la lactancia [1]. Confírmalo con el médico.
-- **Niños:** las cápsulas no se usan en menores de 12 años. Existen otras presentaciones para niños, que solo indica y calcula el médico. No se recomienda en niños con problemas para respirar, porque puede ser mortal [1].
+- **Niños:** las cápsulas no se usan en menores de 12 años. Existen otras presentaciones para niños, que solo indica y calcula el médico. No se recomienda en niños con problemas para respirar, ni si los van a operar de amígdalas o adenoides por apnea del sueño, porque puede ser mortal [1].
 
 ## Dependencia
 

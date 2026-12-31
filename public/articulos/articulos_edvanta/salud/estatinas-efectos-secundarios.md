@@ -81,6 +81,10 @@ No todas las estatinas se mezclan igual. La **simvastatina** es la más delicada
 | Ciclosporina | Contraindicada | Evitar si se puede; si no, dosis baja y vigilancia |
 | Palbociclib o ribociclib, para el cáncer | No se recomiendan | Preguntar al oncólogo |
 | Ácido fusídico por boca o inyectado | Suspender la estatina mientras dure | Suspender la estatina mientras dure |
+| Amlodipino | No pasar de 20 mg de simvastatina al día | Sin límite especial de dosis |
+| Diltiazem, verapamilo o amiodarona | No pasar de 20 mg de simvastatina al día | Dosis más baja y vigilancia |
+| Antivirales para el VIH (inhibidores de la proteasa o cobicistat) | Contraindicados | Preguntar al médico antes: puede necesitar otra dosis |
+| Glecaprevir con pibrentasvir, para la hepatitis C | Preguntar al médico antes | Contraindicado |
 | Colchicina | Vigilar los músculos | Vigilar los músculos |
 | Toronja o su jugo | Evitar | Evitar grandes cantidades |
 | [Warfarina](/articulos/warfarina-dieta-e-inr) | Puede subir el INR | Controlar el INR al empezar |

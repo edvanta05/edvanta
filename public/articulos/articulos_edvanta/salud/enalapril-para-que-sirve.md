@@ -68,6 +68,7 @@ Si la tos te molesta, pide una cita. No dejes el medicamento por tu cuenta: el m
 | Medicamento o sustancia | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
 | Suplementos de potasio, sal «dietética» con potasio y espironolactona | Potasio alto en la sangre [1] | Evitarlos, salvo que el médico los indique y controle el potasio |
+| [Trimetoprim-sulfametoxazol](/articulos/trimetoprim-sulfametoxazol-para-que-sirve), un antibiótico | Potasio alto en la sangre [1] | Avisar que tomas enalapril antes de empezarlo |
 | Antiinflamatorios como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) o el [naproxeno](/articulos/naproxeno-para-que-sirve) | Menos efecto sobre la presión, potasio alto y daño del riñón [1] | Consultar antes de tomarlos |
 | Diuréticos en dosis altas | Presión muy baja al empezar [1] | El médico ajusta las dosis |
 | Losartán y otros de su grupo, o aliskirén | Presión baja, potasio alto y daño del riñón [1] | No se recomienda combinarlos |

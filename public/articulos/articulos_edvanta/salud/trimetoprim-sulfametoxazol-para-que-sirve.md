@@ -114,7 +114,7 @@ Son estudios observacionales, hechos en personas mayores. No significan que deba
 
 ## Trimetoprim/sulfametoxazol en Colombia
 
-El 31 de diciembre de 2026, el INVIMA tenía 33 registros vigentes y activos de esta combinación, en tabletas, suspensión e inyección [5]. Entre las marcas están Bactrim, Bactisol y Supribac. Se vende con fórmula médica.
+El 31 de diciembre de 2026, el INVIMA tenía 36 registros vigentes y activos de esta combinación, en tabletas, suspensión e inyección [5]. Entre las marcas están Bactrim, Bactisol y Supribac. Se vende con fórmula médica.
 
 ## Cuándo consultar
 

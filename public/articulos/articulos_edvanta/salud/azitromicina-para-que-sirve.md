@@ -72,6 +72,7 @@ Busca atención de inmediato si tienes palpitaciones, desmayo, piel u ojos amari
 | Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
 | Los que alteran el ritmo del corazón: amiodarona, citalopram, levofloxacino, hidroxicloroquina y algunos antipsicóticos | Más riesgo de arritmia [1] | Avisar antes de tomarla; el médico valora otra opción |
+| Ergotamina, para la migraña | Riesgo de ergotismo: se cierran los vasos y llega menos sangre a manos y pies [1] | No combinarlas |
 | [Warfarina](/articulos/warfarina-dieta-e-inr) | Se ha notificado más efecto anticoagulante [1] | Controlar el INR con más frecuencia |
 | Dabigatrán | Más riesgo de sangrado [1] | Precaución y vigilancia |
 | Digoxina y colchicina | Puede subir su cantidad en la sangre [1] | Vigilar signos de toxicidad |

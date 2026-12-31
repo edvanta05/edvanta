@@ -59,6 +59,7 @@ La presión baja puede dar mareo o desmayo. Acuéstate, levanta las piernas y pi
 | Clorpromazina | Baja peligrosa de la temperatura [1] | Evitar la combinación |
 | Aspirina para prevenir infartos | La dipirona puede reducir su efecto protector [1] | Consultar antes |
 | [Sertralina](/articulos/sertralina-para-que-sirve), bupropión, valproato, metadona, efavirenz, ciclosporina y tacrolimus | Pueden perder efecto [1] | El médico vigila la respuesta |
+| Anticoagulantes orales, captopril y litio | Puede cambiar su efecto [1] | Consultar antes de combinarlos |
 | Alcohol | Se potencian los efectos de los dos [1] | Evitarlo |
 
 ## Quién no debe tomarlo
@@ -83,7 +84,7 @@ Consulta antes si tienes la presión baja, estás deshidratado, tienes asma o ur
 
 ## La señal de alarma que debes conocer
 
-La agranulocitosis puede aparecer con cualquier dosis y en cualquier momento, aunque la hayas tomado antes sin problema. También puede empezar poco después de haberla dejado [1]. Suspende la dipirona y consulta el mismo día si tienes:
+La agranulocitosis puede aparecer con cualquier dosis y en cualquier momento, aunque la hayas tomado antes sin problema. También puede empezar poco después de haberla dejado [1]. Suspende la dipirona y ve a urgencias de inmediato si tienes:
 
 - Fiebre o escalofríos.
 - Dolor de garganta.
@@ -119,7 +120,7 @@ Como la agranulocitosis no depende de la dosis [1], no hay una dosis que la evit
 
 ## Cuándo consultar
 
-**El mismo día,** si tienes fiebre, escalofríos, dolor de garganta o llagas en la boca mientras tomas dipirona o poco después de dejarla. También si la piel o los ojos se ponen amarillos.
+**Ve a urgencias de inmediato** si tienes fiebre, escalofríos, dolor de garganta o llagas en la boca mientras tomas dipirona o poco después de dejarla. Consulta el mismo día si la piel o los ojos se ponen amarillos.
 
 **Llama a la línea 123** si hay dificultad para respirar, hinchazón de la cara o la garganta, desmayo, ampollas en la piel o confusión.
 

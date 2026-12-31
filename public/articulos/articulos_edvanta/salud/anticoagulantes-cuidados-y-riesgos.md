@@ -74,7 +74,7 @@ Si estás en las primeras 3 semanas de rivaroxabán por un coágulo, la regla pu
 - **Ketoconazol e itraconazol en pastillas.** Hacen lo contrario: suben el nivel de los directos y el riesgo de sangrado. Con dabigatrán están contraindicados [7].
 - **Dos anticoagulantes a la vez.** Solo se hace en cambios de tratamiento vigilados por el médico [6].
 
-Con la warfarina, muchos antibióticos y hasta el acetaminofén pueden cambiar el INR [5]. Antes de tomar un suplemento o un producto natural, muestra el frasco a tu médico o farmacéutico.
+Con la warfarina, muchos antibióticos y hasta el acetaminofén pueden cambiar el INR [5]. El miconazol para los hongos, también en gel para la boca, está contraindicado con la warfarina [5]. Antes de tomar un suplemento o un producto natural, muestra el frasco a tu médico o farmacéutico.
 
 ## Cirugías, dentista y procedimientos
 

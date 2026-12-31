@@ -103,7 +103,7 @@ En ese último estudio no redujo de forma clara los infartos, los ACV ni las mue
 
 ## Dapagliflozina en Colombia
 
-El 31 de diciembre de 2026, el INVIMA tenía 17 registros vigentes y activos [6]. Forxiga trae solo dapagliflozina. Otros, como Xigduo XR, la combinan con metformina. Revisa el nombre completo para no tomar metformina dos veces.
+El 31 de diciembre de 2026, el INVIMA tenía 19 registros vigentes y activos [6]. Forxiga trae solo dapagliflozina. Otros, como Xigduo XR, la combinan con metformina. Revisa el nombre completo para no tomar metformina dos veces.
 
 ## Cuándo consultar
 

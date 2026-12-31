@@ -61,6 +61,8 @@ En la práctica:
 | Antiinflamatorios como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve), el [naproxeno](/articulos/naproxeno-para-que-sirve) o el diclofenaco | Más riesgo de sangrado [1] | No tomarlos sin consultar |
 | Aspirina | Más riesgo de hemorragia [1] | Solo si el médico la indicó junto con la warfarina |
 | Antibióticos como la claritromicina, la ciprofloxacina, el trimetoprim-sulfametoxazol y la [doxiciclina](/articulos/doxiciclina-para-que-sirve) | Aumentan su efecto [1] | Avisar el mismo día y controlar el INR |
+| Miconazol, también el gel para la boca | Riesgo alto de hemorragia [1] | Contraindicado: no lo uses |
+| Metronidazol, fluconazol e itraconazol | Aumentan su efecto [1] | Avisar el mismo día y controlar el INR |
 | Amiodarona | Aumenta su efecto [1] | Ajuste de dosis y control más frecuente |
 | [Tramadol](/articulos/tramadol-para-que-sirve), omeprazol y algunas estatinas | Pueden aumentar su efecto [1] | Avisar al empezar y al suspender |
 | [Acetaminofén](/articulos/acetaminofen-para-que-sirve) | También puede aumentar su efecto [1] | Consultar si lo necesitas varios días |

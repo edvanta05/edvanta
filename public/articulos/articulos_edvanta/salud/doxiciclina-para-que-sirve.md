@@ -75,12 +75,11 @@ La ficha técnica no da porcentajes para estos efectos [1]:
 
 Suspender o seguir el tratamiento lo decide el médico, pero **busca atención el mismo día** si aparece:
 
-- Dolor de cabeza con visión borrosa o doble, que puede indicar aumento de la presión dentro del cráneo [1].
 - Diarrea intensa, con sangre o con fiebre, incluso semanas después de terminar [2].
 - Ampollas, descamación o un brote con fiebre [2].
 - Enrojecimiento de la piel tras el sol: hay que avisar, porque el tratamiento debería interrumpirse [1].
 
-Si tienes dificultad para respirar o se te hinchan la cara, los labios o la garganta, ve a urgencias.
+Si tienes dificultad para respirar o se te hinchan la cara, los labios o la garganta, ve a urgencias. Ve también si tienes dolor de cabeza con visión borrosa o doble, o pierdes visión: puede ser aumento de la presión dentro del cráneo y dejar un daño permanente en la vista [1].
 
 ## Interacciones
 

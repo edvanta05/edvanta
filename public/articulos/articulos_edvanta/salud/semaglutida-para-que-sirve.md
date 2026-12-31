@@ -117,9 +117,10 @@ Cuidado con las imitaciones. El INVIMA ha alertado sobre frascos de «semaglutid
 
 ## Cuándo consultar
 
+**Consulta el mismo día** si vomitas o tienes diarrea y no logras retener líquidos: la deshidratación puede dañar los riñones [5].
+
 Pide una cita pronto si:
 
-- vomitas o tienes diarrea y no logras retener líquidos;
 - el azúcar te baja varias veces;
 - notas un bulto en el cuello, ronquera que no pasa o dificultad para tragar;
 - estás en embarazo o quieres estarlo.

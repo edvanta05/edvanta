@@ -1,4 +1,4 @@
-El alopurinol baja el ácido úrico. Sirve para prevenir las crisis de gota, los tofos y algunos cálculos del riñón [1]. No quita el dolor de una crisis que ya empezó. Se toma todos los días, aunque no duela nada. Su señal de alarma más importante es un brote en la piel: suspéndelo y busca atención el mismo día.
+El alopurinol baja el ácido úrico. Sirve para prevenir las crisis de gota, los tofos y algunos cálculos del riñón [1]. No quita el dolor de una crisis que ya empezó. Se toma todos los días, aunque no duela nada. Su señal de alarma más importante es un brote en la piel: suspéndelo y ve a urgencias.
 
 > **En resumen**
 > - Se empieza con una dosis baja, que sube según el examen de ácido úrico [2].
