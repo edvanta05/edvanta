@@ -388,8 +388,8 @@ export default function BibliotecaHome() {
   const [kit, setKit] = useState(null);
 
   useEffect(() => updatePageSeo({
-    title: 'Edvanta | Escuela de cursos y capacitaciones en farmacia',
-    description: 'Cursos y capacitaciones online en calidad, farmacología y asuntos regulatorios para químicos farmacéuticos y regentes. Primera unidad gratis y certificado.',
+    title: 'Cursos gratis con certificados para químicos farmacéuticos',
+    description: 'Empieza gratis la primera unidad de cada curso: BPM, calidad, farmacología y asuntos regulatorios. Completa el curso y obtén tu certificado verificable.',
     canonical: 'https://edvanta.co/',
   }), []);
 
