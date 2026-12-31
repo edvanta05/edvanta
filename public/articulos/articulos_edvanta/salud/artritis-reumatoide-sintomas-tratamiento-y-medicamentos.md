@@ -1,160 +1,169 @@
-La artritis reumatoide es una enfermedad autoinmune en la que las defensas atacan las articulaciones y causan dolor, rigidez e inflamación. Tratarla pronto evita que las articulaciones se dañen de forma permanente. Esta guía explica sus síntomas, cómo se diagnostica, qué medicamentos existen, incluidos los biológicos, y cómo acceder a ellos en Colombia.
+La artritis reumatoide es una enfermedad autoinmune: tus defensas atacan por error las articulaciones y causan dolor, hinchazón y rigidez. No tiene cura, pero tratada pronto se puede controlar y evitar el daño permanente. Aquí encuentras cómo reconocerla, qué medicamentos se usan y qué cuidados pide cada uno.
 
 > **En resumen**
-> - Es una enfermedad autoinmune: las defensas atacan por error las articulaciones [1].
-> - Suele afectar las mismas articulaciones de ambos lados, con rigidez matinal de más de una hora [1].
-> - Empezar el tratamiento pronto evita daño permanente [1].
-> - Se trata con FARME y, cuando no bastan, con biológicos o medicamentos sintéticos dirigidos [1].
-> - Requiere seguimiento de largo plazo con un reumatólogo [1].
+> - La rigidez de la mañana que dura más de una hora es una señal típica [1].
+> - Suele afectar las mismas articulaciones en ambos lados del cuerpo [1].
+> - El tratamiento empieza por lo general con metotrexato y un corticoide por poco tiempo [2].
+> - Si en 3 a 6 meses no basta, se suma un medicamento biológico [2].
+> - El metotrexato para la artritis se usa **una vez por semana**, nunca cada día [3].
 
 ## Qué es la artritis reumatoide
 
-Es una enfermedad autoinmune: el sistema de defensa ataca por error tejidos sanos, sobre todo el revestimiento de las articulaciones [1].
+Es una inflamación de larga duración de las articulaciones y los tejidos que las rodean. Puede aparecer a cualquier edad, aunque es más común en la mediana edad y en las mujeres [1].
 
-Puede aparecer a cualquier edad, pero es más común en la mediana edad y en mujeres. Sin un tratamiento adecuado puede afectar casi cualquier parte del cuerpo, como los pulmones, los vasos sanguíneos y el corazón [1].
+Si no se trata bien, puede afectar también los pulmones, el corazón y los vasos sanguíneos [1].
+
+**No es lo mismo que la artrosis.** La artrosis aparece por el desgaste de las articulaciones con la edad y es mucho más frecuente [1]. Puedes leer sobre ella en [artrosis: síntomas y tratamiento](/articulos/artrosis-sintomas-y-tratamiento).
 
 ## Síntomas de la artritis reumatoide
 
-Suele empezar de forma lenta, con dolor leve, rigidez y cansancio [1]. Con el tiempo aparecen:
+A menudo comienza despacio, con dolor leve, rigidez y cansancio. Luego pueden aparecer [1]:
 
-- Rigidez en la mañana que dura más de una hora [1]
-- Dolor e hinchazón en la misma articulación de ambos lados del cuerpo [1]
-- Articulaciones calientes y sensibles, sobre todo en los dedos de las manos, las muñecas, las rodillas y los pies [1]
-- Cansancio y dificultad para dormir [1]
-- Nódulos bajo la piel, ojos y boca secos u hormigueo en manos y pies [1]
+- Rigidez matutina de más de una hora.
+- Dolor e hinchazón en los dedos de las manos, las muñecas, las rodillas o los pies, casi siempre en ambos lados.
+- Articulaciones calientes y sensibles.
+- Bultos o nódulos bajo la piel.
+- Ojos y boca secos.
+- Hormigueo o ardor en manos y pies.
+- Dolor en el pecho al respirar.
 
-## Señales de alarma: cuándo consultar
+## Cuándo consultar y cuándo ir a urgencias
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Pide cita** si tienes articulaciones hinchadas o rigidez al despertar que duran semanas. No esperes a que se deformen.
 
-- Dolor en el pecho al respirar o falta de aire [1]
-- Fiebre o signos de infección si recibes biológicos o inmunosupresores
-- Una articulación muy caliente, roja y dolorosa de forma repentina
-- Dolor intenso en el cuello con hormigueo en brazos o piernas [1]
+**Ve a urgencias o llama a la línea 123** si tienes:
 
-Si es una emergencia, llama a la línea 123.
+- Una sola articulación muy inflamada, roja y con dolor intenso, junto con fiebre. Puede ser una infección dentro de la articulación, más frecuente en personas con artritis reumatoide o con las defensas bajas [4].
+- Fiebre o malestar fuerte mientras usas un biológico o un inhibidor de JAK.
+- Dolor en el pecho, falta de aire, o una pierna hinchada y dolorosa. Los inhibidores de JAK pueden aumentar el riesgo de trombos y de infarto en algunas personas [5].
+- Dolor abdominal fuerte con fiebre o sangrado, si usas tocilizumab [6].
+- Dolor intenso de cuello con debilidad u hormigueo nuevos en brazos o piernas.
 
 ## Causas y factores de riesgo
 
-- La causa no se conoce; influyen los genes, infecciones y cambios hormonales [1]
-- Es más frecuente en mujeres [1]
-- Fumar aumenta el riesgo y empeora la enfermedad [1]
+No se conoce la causa exacta. Los genes, algunas infecciones y los cambios hormonales pueden influir. Fumar se relaciona con el riesgo de tenerla y parece empeorarla [1].
 
 ## Cómo se diagnostica
 
-- Historia clínica y examen de las articulaciones [1]
-- Factor reumatoide y anticuerpos anti-péptido cíclico citrulinado (anti-PCC), positivos en la mayoría de las personas [1]
-- Pruebas de inflamación en sangre y radiografías, según el caso; ningún examen por sí solo confirma o descarta la enfermedad [1]
+Ningún examen por sí solo dice con certeza si tienes o no artritis reumatoide [1]. El médico une varias pistas:
+
+- **Tus síntomas y el examen de las articulaciones.** Cuenta mucho que la hinchazón dure más de 6 semanas [1].
+- **Factor reumatoideo y anticuerpos anti-PCC.** Salen positivos en la mayoría de los casos; el segundo es más específico [1].
+- **VSG y proteína C reactiva.** Miden la inflamación.
+- **Radiografías, ecografía o resonancia.** Muestran el estado de las articulaciones.
+
+Un examen normal no descarta la enfermedad. Si los síntomas siguen, insiste en la valoración por reumatología.
 
 ## Tratamiento de la artritis reumatoide
 
-El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
+La meta es llegar a la remisión o a la menor actividad posible. Las recomendaciones europeas más recientes siguen este orden [2]:
 
-**FARME.** Los fármacos antirreumáticos modificadores de la enfermedad, como el metotrexato o la leflunomida, deben empezar temprano para frenar el daño [1].
+1. **Metotrexato**, idealmente con un corticoide por corto tiempo. Si no puedes usarlo, hay otros como la leflunomida o la sulfasalazina.
+2. **Un biológico**, si después de 3 a 6 meses la respuesta no es suficiente.
+3. **Un inhibidor de JAK**, que también puede considerarse, después de revisar con cuidado el riesgo de infarto, cáncer y trombos.
+4. **Otro biológico o un inhibidor de JAK**, si el primero falla.
 
-**Biológicos y sintéticos dirigidos.** Cuando los FARME no bastan, se añaden medicamentos biológicos, como los anti-TNF, o inhibidores de JAK en pastillas [1].
+Cuando la remisión se mantiene, a veces se reduce la dosis poco a poco. Suspender del todo suele traer una recaída [2].
 
-**Fisioterapia, ejercicio y educación.** Mantienen el movimiento y la fuerza, y ayudan a entender y seguir el tratamiento [1].
-
-**Cirugía.** Se considera cuando una articulación está muy dañada [1].
+Los antiinflamatorios, como el ibuprofeno, alivian el dolor, pero no frenan el daño y se deben usar por poco tiempo [1]. La fisioterapia y el ejercicio ayudan a conservar el movimiento y la fuerza.
 
 ## Medicamentos para la artritis reumatoide
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+| Grupo | Medicamentos | Cuándo se usan |
+|---|---|---|
+| Antirreumático clásico | [Leflunomida](/articulos/leflunomida-para-que-sirve) | Artritis activa en adultos [7] |
+| Anti-TNF | [Adalimumab](/articulos/adalimumab-para-que-sirve), [etanercept](/articulos/etanercept-para-que-sirve), [infliximab](/articulos/infliximab-para-que-sirve), [certolizumab](/articulos/certolizumab-para-que-sirve), [golimumab](/articulos/golimumab-para-que-sirve) | Cuando los clásicos no bastan; en casos graves y progresivos, a veces desde el inicio [8-12] |
+| Otros biológicos | [Tocilizumab](/articulos/tocilizumab-para-que-sirve), [abatacept](/articulos/abatacept-para-que-sirve) | Cuando otros no bastan, o en casos graves sin metotrexato previo [6,13] |
+| Biológico contra las células B | [Rituximab](/articulos/rituximab-para-que-sirve) | Artritis grave, con metotrexato, cuando ya falló al menos un anti-TNF [14] |
+| Inhibidores de JAK, en pastillas | [Tofacitinib](/articulos/tofacitinib-para-que-sirve), [baricitinib](/articulos/baricitinib-para-que-sirve), [upadacitinib](/articulos/upadacitinib-para-que-sirve) | Artritis moderada a grave, cuando uno o más clásicos no bastan [5,15,16] |
 
-### Antirreumático modificador de la enfermedad
+Estos usos son los de la ficha técnica europea. En Colombia, tu médico se guía por el registro del INVIMA.
 
-- [Leflunomida: para qué sirve, cómo se toma y efectos secundarios](/articulos/leflunomida-para-que-sirve)
+### Lo que debes saber de cada grupo
 
-### Biológicos anti-TNF
+- **Metotrexato.** Tomarlo a diario por error puede ser mortal. Elige un día fijo de la semana y escríbelo en la caja. No se usa en el embarazo ni si hay consumo excesivo de alcohol [3].
+- **Leflunomida.** Hay que descartar el embarazo antes de empezar y usar un anticonceptivo eficaz. Si quieres embarazarte, avisa con tiempo: el medicamento tarda en salir del cuerpo [7].
+- **Anti-TNF.** Antes de empezar se busca tuberculosis, activa o dormida. Si la insuficiencia cardíaca es moderada o grave, el adalimumab no se puede usar [8].
+- **Inhibidores de JAK.** Desde los 65 años, si fumas o fumaste mucho tiempo, o si tienes riesgo cardiovascular o de cáncer, solo se usan cuando no hay otra opción adecuada. Tampoco se usan en el embarazo [5,15,16].
+- **Vacunas.** Ponte al día antes de empezar. Con adalimumab puedes vacunarte, excepto con vacunas de virus o bacterias vivos [8]; estas tampoco se recomiendan con upadacitinib o baricitinib [15,16].
 
-- [Adalimumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/adalimumab-para-que-sirve)
-- [Etanercept: para qué sirve, cómo se aplica y efectos secundarios](/articulos/etanercept-para-que-sirve)
-- [Infliximab: para qué sirve, cómo se administra y efectos secundarios](/articulos/infliximab-para-que-sirve)
-- [Certolizumab pegol: para qué sirve, cómo se aplica y efectos secundarios](/articulos/certolizumab-para-que-sirve)
-- [Golimumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/golimumab-para-que-sirve)
+## Conseguir el tratamiento en Colombia
 
-### Otros biológicos
+Varios biológicos se aplican cada pocas semanas, así que un retraso en la entrega se nota. Anota en un calendario la fecha de aplicación, la de entrega y la del vencimiento de la fórmula.
 
-- [Tocilizumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/tocilizumab-para-que-sirve)
-- [Abatacept: para qué sirve, cómo se aplica y efectos secundarios](/articulos/abatacept-para-que-sirve)
-- [Rituximab: para qué sirve, cómo se administra y efectos secundarios](/articulos/rituximab-para-que-sirve)
+- Si tu medicamento se formula por MIPRES, un tratamiento continuo puede quedar en una sola prescripción, sin pedir autorizaciones nuevas en cada entrega [17].
+- Si solo te entregan una parte, lo pendiente debe llegar en máximo 48 horas a tu casa o trabajo, si lo autorizas [18].
+- Si te cambian de marca o de biológico, pregunta quién lo decidió y pide que tu reumatólogo lo confirme. Si hay barreras, reclama en la EPS y en la Supersalud, 01 8000 513 700 [19].
 
-### Inhibidores de JAK (en pastillas)
+Guarda en la nevera los biológicos que lo necesiten y llévalos en una nevera portátil cuando viajes.
 
-- [Tofacitinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/tofacitinib-para-que-sirve)
-- [Baricitinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/baricitinib-para-que-sirve)
-- [Upadacitinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/upadacitinib-para-que-sirve)
+## Vivir con artritis reumatoide
 
-## Artritis reumatoide: el tratamiento en Colombia
+- **Muévete a diario.** Alterna actividad y descanso. En un brote, baja la intensidad sin quedarte inmóvil.
+- **Protege tus manos.** Abrelatas eléctricos, mangos gruesos y bolsas al hombro reducen el esfuerzo.
+- **Deja el cigarrillo.** Es importante evitarlo porque parece empeorar la enfermedad [1].
+- **Cuida tu corazón.** La artritis aumenta el riesgo cardiovascular [1]. Pide que te midan la presión y el colesterol.
+- **Habla de tu ánimo.** El dolor constante agota. Contarlo en la consulta es parte del tratamiento.
 
-En Colombia, la artritis reumatoide se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Si un medicamento no está en el plan de beneficios, el médico lo formula por MIPRES, la herramienta del Ministerio de Salud para lo que no se financia con la UPC.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con la artritis reumatoide
-
-- Muévete todos los días: el ejercicio adaptado y la fisioterapia mantienen las articulaciones y la fuerza [1].
-- Si fumas, dejar de hacerlo mejora la respuesta al tratamiento [1].
-- Con biológicos, pregunta qué vacunas debes ponerte antes de empezar y evita las de virus vivos sin consultar.
-- Asiste a los controles con el reumatólogo: el tratamiento se ajusta según la actividad de la enfermedad [1].
-- La enfermedad también aumenta el riesgo cardiovascular: controla la presión y el colesterol [1].
-
-## Si cuidas a alguien con artritis reumatoide
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
+Si vives con alguien que tiene artritis reumatoide, créele cuando diga que hoy no puede. El dolor cambia de un día a otro y muchas veces no se ve.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Anoté cuántos minutos dura mi rigidez en la mañana y qué articulaciones me duelen.
-- [ ] Sé qué vacunas necesito antes de empezar un biológico.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿Qué tan activa está mi artritis hoy? ¿Cuál es la meta?
+- [ ] ¿Cuándo sabremos si este medicamento funciona?
+- [ ] ¿Ya me hicieron la prueba de tuberculosis y las de hepatitis?
+- [ ] ¿Qué vacunas me faltan?
+- [ ] ¿Qué hago con el medicamento si tengo fiebre o una infección?
+- [ ] Si quiero un embarazo, ¿qué debo cambiar y con cuánto tiempo?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Contigo Alto Costo](/contigo/alto-costo): orientación de químicos farmacéuticos sobre biológicos y otros medicamentos de alto costo.
+- [Comunidad de artrosis y dolor crónico](/comunidades/artrosis-y-dolor-cronico): ideas para manejar el dolor del día a día.
+- [Comunidad de salud mental](/comunidades/salud-mental): para los días en que la enfermedad pesa.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con artritis reumatoide? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta con tu reumatólogo. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
 ### ¿La artritis reumatoide tiene cura?
 
-No tiene cura, pero el tratamiento temprano con FARME, biológicos o sintéticos dirigidos puede llevar a una remisión y prevenir el daño de las articulaciones [1].
+No, pero puede entrar en remisión, es decir, quedar sin actividad o casi. Empezar pronto el tratamiento ayuda a prevenir el dolor y el daño de las articulaciones [1].
 
-### ¿Artritis reumatoide y artrosis son lo mismo?
+### ¿Cuánto tarda en hacer efecto el tratamiento?
 
-No. La artritis reumatoide es autoinmune e inflamatoria; la artrosis es el desgaste del cartílago. Se tratan de forma distinta.
+Con los antirreumáticos clásicos pueden pasar semanas o meses antes de notar mejoría [1]. No los suspendas por creer que no sirven; coméntalo en el control.
 
 ### ¿Qué es un medicamento biológico?
 
-Es un medicamento hecho a partir de células vivas que bloquea una molécula de la inflamación, como el TNF. Se usa cuando los FARME no bastan.
+Es un medicamento producido con células vivas que bloquea una parte precisa de la inflamación, como el TNF. Se aplica con inyección o por la vena.
 
-### ¿La artritis reumatoide se hereda?
+### ¿Puedo dejar el medicamento si ya no tengo dolor?
 
-Los genes influyen, pero también otros factores como infecciones, hormonas y el tabaco [1].
+No por tu cuenta. Suspenderlo suele provocar una recaída. Si llevas tiempo en remisión, el reumatólogo puede evaluar una reducción lenta [2].
 
-## Fuentes
+### ¿Se hereda?
 
-1. MedlinePlus en español. Artritis reumatoidea (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000431.htm)
-2. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Los genes influyen, pero no determinan que vayas a tenerla. También cuentan otros factores, como las infecciones, las hormonas y el tabaco [1].
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Artritis reumatoidea; [revisado el 28 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000431.htm)
+2. Smolen JS, Edwards CJ, Konzett V, Laskou F, Aletaha D, Caporali R, et al. EULAR recommendations for the management of rheumatoid arthritis with synthetic and biologic disease-modifying antirheumatic drugs: 2025 update. Ann Rheum Dis. 2026;85(6):991-1009. doi: [10.1016/j.ard.2026.01.023](https://doi.org/10.1016/j.ard.2026.01.023). PMID: [41826212](https://pubmed.ncbi.nlm.nih.gov/41826212/).
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imeth 10 mg/0,4 ml solución inyectable en jeringa precargada (metotrexato) [Internet]. Madrid: AEMPS; actualizada en junio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/79580/FT_79580.html)
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Artritis séptica; [revisado el 12 may 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000430.htm)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Xeljanz 10 mg comprimidos recubiertos con película (tofacitinib) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171178007/FT_1171178007.html)
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Roactemra 162 mg solución inyectable en jeringa precargada (tocilizumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/108492007/FT_108492007.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Arava 10 mg comprimidos recubiertos con película (leflunomida) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99118003/FT_99118003.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Humira 40 mg solución inyectable en pluma precargada (adalimumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/103256017/FT_103256017.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enbrel 50 mg solución inyectable en plumas precargadas (etanercept) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99126020/FT_99126020.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Remicade 100 mg polvo para concentrado para solución para perfusión (infliximab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99116001/FT_99116001.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cimzia 200 mg solución inyectable en jeringa precargada (certolizumab pegol) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/109544001/FT_109544001.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Simponi 100 mg solución inyectable en pluma precargada (golimumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/109546005/FT_109546005.html)
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Orencia 125 mg solución inyectable en jeringa precargada (abatacept) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/07389008/FT_07389008.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Mabthera 100 mg concentrado para solución para perfusión (rituximab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/98067001/FT_98067001.html)
+15. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Olumiant 2 mg comprimidos recubiertos con película (baricitinib) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1161170002/FT_1161170002.html)
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Rinvoq 15 mg comprimidos de liberación prolongada (upadacitinib) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1191404001/FT_1191404001.html)
+17. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)
+18. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+19. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)

@@ -1,142 +1,162 @@
-La hepatitis C es una infección del hígado causada por un virus que se transmite por la sangre. A menudo no da síntomas durante años, mientras dañal hígado. La buena noticia es que hoy existen antivirales orales que, en la mayoría de las personas, logran que el virus deje de detectarse. Esta guía te explica cómo se diagnostica y se trata.
+La hepatitis C es una infección del hígado por un virus que pasa de sangre a sangre. Puede estar años sin dar síntomas, por eso muchas personas se enteran con una prueba. Hoy se trata con pastillas durante unas semanas y, en la gran mayoría de los casos, el virus desaparece de la sangre.
 
 > **En resumen**
-> - Se transmite cuando la sangre de una persona con el virus entra al cuerpo de otra [1].
-> - La mayoría de las personas no tienen síntomas durante años [1].
-> - Sin tratamiento, la mayoría desarrolla una infección crónica con riesgo de cirrosis y cáncer de hígado [1].
-> - Los antivirales buscan eliminar el virus; la respuesta se confirma con la carga viral [1].
-> - Todos los adultos de 18 a 79 años deberían hacerse una prueba al menos una vez [1].
+> - La mayoría de las personas no siente nada al comienzo [1].
+> - En Colombia, la prueba rápida se ofrece una vez en la vida desde los 50 años, o antes si recibiste una transfusión antes de 1996 [2].
+> - El tratamiento es por boca y suele durar de 8 a 24 semanas [1].
+> - Antes de empezarlo hay que hacer la prueba de **hepatitis B** [3-5].
+> - Aunque te cures, puedes volver a infectarte [1].
 
 ## Qué es la hepatitis C
 
-Es la infección del hígado por el virus de la hepatitis C. Entre el 75 % y el 85 % de las personas infectadas desarrollan una infección crónica si no reciben tratamiento, con riesgo de cirrosis y cáncer de hígado [1].
+Es la inflamación del hígado causada por el virus de la hepatitis C. Entre 75 y 85 de cada 100 personas que se infectan y no reciben tratamiento quedan con una infección crónica [1]. Con el tiempo puede aparecer cirrosis, es decir, cicatrices en el hígado, o cáncer de hígado. Tratarla ayuda a prevenirlo.
 
-El resultado depende en parte del genotipo del virus. Una buena respuesta es cuando el virus ya no se detecta en la sangre 12 semanas o más después del tratamiento: la respuesta virológica sostenida [1].
+El virus tiene seis genotipos, numerados del 1 al 6. Conocer el tuyo ayuda a escoger el medicamento [1].
 
 ## Síntomas de la hepatitis C
 
-La mayoría de las personas recién infectadas no tienen síntomas, y la infección crónica a menudo tampoco los da hasta que hay cicatrización del hígado [1]. Pueden aparecer:
+Lo más frecuente es no tener ninguno hasta que el hígado ya tiene cicatrices. Cuando aparecen, pueden ser [1]:
 
-- Coloración amarilla de la piel o los ojos [1]
-- Cansancio [1]
-- Dolor abdominal [1]
-- Ánimo decaído [1]
+- Cansancio, falta de apetito o náuseas.
+- Dolor en la parte superior derecha del abdomen.
+- Piel u ojos amarillos.
+- Orina oscura o turbia y heces pálidas.
+- Picazón.
+- Tristeza o desánimo.
 
-## Señales de alarma: cuándo consultar
+## Cuándo consultar y cuándo ir a urgencias
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Pide cita** si tienes estos síntomas, si crees que tuviste contacto con sangre de otra persona o si nunca te has hecho la prueba y tienes 50 años o más.
 
-- Coloración amarilla de la piel o los ojos [1]
-- Hinchazón del abdomen, confusión o sangrado: pueden indicar daño avanzado del hígado
-- Si crees que estuviste expuesto al virus [1]
+**Ve a urgencias o llama a la línea 123** si tienes:
 
-Si es una emergencia, llama a la línea 123.
+- Vómito con sangre, o heces negras y pegajosas [6].
+- Confusión o somnolencia fuera de lo normal.
+- Abdomen muy hinchado con dolor o fiebre.
+- Piel u ojos amarillos que aparecen de repente, con vómito o mucho decaimiento.
+- Desmayo, mareo fuerte o pulso muy lento, si tomas amiodarona y un tratamiento con sofosbuvir. Esta mezcla ha causado problemas del ritmo del corazón que pueden ser mortales [3,5].
 
-## Causas y factores de riesgo
+## Cómo se transmite
 
-- Pinchazos con agujas o lesiones con objetos cortopunzantes con sangre de otra persona [1]
-- Compartir agujas para inyectarse drogas [1]
-- Transfusiones de sangre, sobre todo antiguas [1]
-- Tatuajes o perforaciones hechos sin las medidas de higiene adecuadas [1]
+El virus entra cuando la sangre de una persona infectada llega a la tuya. El riesgo es mayor si [1]:
+
+- Compartiste agujas o te pinchaste por accidente.
+- Recibiste transfusiones hace muchos años.
+- Estuviste en diálisis durante mucho tiempo.
+- Te hicieron tatuajes o acupuntura con agujas mal desinfectadas.
+- Tu mamá tenía hepatitis C cuando naciste.
+- Has tenido sexo sin protección con alguien que la tiene. En una pareja estable y sin otros compañeros el riesgo es bajo.
+
+**No se contagia** por darse la mano, besarse, toser, amamantar ni compartir vasos o platos [1].
+
+## Prueba de hepatitis C en Colombia
+
+En la ruta de promoción y mantenimiento de la salud, la prueba rápida se ofrece así [2]:
+
+- **Desde los 50 años:** una vez en la vida, aunque no tengas síntomas ni factores de riesgo.
+- **Antes de los 50:** una vez, si recibiste transfusiones de sangre antes de 1996.
+
+Si tienes otro riesgo, como los de la lista anterior, cuéntalo y pide que evalúen la prueba. Es un examen de rutina, no un juicio sobre tu vida.
 
 ## Cómo se diagnostica
 
-- Prueba de anticuerpos contra el virus en la sangre [1]
-- PCR para detectar el virus, medir la carga viral e identificar el genotipo [1]
-- Evaluación del hígado para saber si hay fibrosis o cirrosis
+1. **Prueba de anticuerpos.** Dice si tu cuerpo tuvo contacto con el virus. Un resultado positivo no significa todavía que la infección siga activa.
+2. **PCR o carga viral.** Confirma si el virus está presente [1].
+3. **Genotipo**, si lo necesitan para elegir el tratamiento.
+4. **Estado del hígado.** Exámenes de sangre y elastografía, una ecografía especial que mide las cicatrices [1].
+5. **Hepatitis B.** Se busca antes de iniciar el tratamiento.
 
 ## Tratamiento de la hepatitis C
 
-El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
+Los antivirales actuales se toman por boca, tienen menos efectos secundarios que los antiguos y logran muy buenos resultados: hasta 90 de cada 100 personas responden [1].
 
-**Antivirales de acción directa.** Son pastillas que atacan el virus. La meta es eliminarlo del cuerpo para prevenir la insuficiencia y el cáncer de hígado [1].
-
-**Seguimiento.** La carga viral después del tratamiento confirma la respuesta [1]; si hay cirrosis, el control del hígado continúa.
+El éxito se confirma con otra carga viral, unas 12 semanas después de terminar. Si el virus sigue sin detectarse, se llama **respuesta virológica sostenida**, y es lo que se considera curación. Si no funciona, se puede intentar con otros medicamentos [1].
 
 ## Medicamentos para la hepatitis C
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+La información viene de la ficha técnica europea. En Colombia, el uso autorizado es el del registro del INVIMA.
 
-### Antivirales de acción directa
+| Medicamento | Edad | Ten en cuenta |
+|---|---|---|
+| [Sofosbuvir y velpatasvir](/articulos/sofosbuvir-velpatasvir-para-que-sirve) | Desde los 6 años y 17 kg | No se recomienda con omeprazol y similares; si son necesarios, el médico indica cómo separarlos [3] |
+| [Glecaprevir y pibrentasvir](/articulos/glecaprevir-pibrentasvir-para-que-sirve) | Desde los 3 años | No se usa si la cirrosis es avanzada. No se mezcla con atorvastatina, simvastatina, dabigatrán ni anticonceptivos con etinilestradiol [4] |
+| [Ledipasvir y sofosbuvir](/articulos/ledipasvir-sofosbuvir-para-que-sirve) | Desde los 3 años | Sirve para algunos genotipos. El omeprazol no se debe tomar antes [5] |
 
-- [Sofosbuvir/velpatasvir: para qué sirve, cómo se toma y efectos secundarios](/articulos/sofosbuvir-velpatasvir-para-que-sirve)
-- [Glecaprevir/pibrentasvir: para qué sirve, cómo se toma y efectos secundarios](/articulos/glecaprevir-pibrentasvir-para-que-sirve)
-- [Ledipasvir/sofosbuvir: para qué sirve, cómo se toma y efectos secundarios](/articulos/ledipasvir-sofosbuvir-para-que-sirve)
+A veces se agrega ribavirina. Este medicamento puede causar daños graves al bebé en gestación, así que la mujer y la pareja deben evitar el embarazo [5].
 
-## Hepatitis C: el tratamiento en Colombia
+### Antes de la primera pastilla
 
-En Colombia, la hepatitis C se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+- **Hepatitis B.** El tratamiento puede reactivarla y ha habido casos mortales. La prueba se hace a todas las personas [3-5].
+- **Diabetes.** Al bajar el virus, el azúcar puede mejorar y causar una hipoglucemia. Mídete con más frecuencia y pregunta si hay que ajustar tu tratamiento [3,4].
+- **Epilepsia, tuberculosis y hierba de San Juan.** La carbamazepina, la fenitoína, el fenobarbital, la rifampicina y la hierba de San Juan les quitan el efecto a estos antivirales; no se combinan [3-5]. No suspendas por tu cuenta un medicamento para la epilepsia: avisa y espera instrucciones.
+- **Corazón.** Di si tomas amiodarona.
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Si un medicamento no está en el plan de beneficios, el médico lo formula por MIPRES, la herramienta del Ministerio de Salud para lo que no se financia con la UPC.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+Lleva **todo** lo que tomas, incluidos productos naturales y lo que compras sin fórmula.
 
-## Vivir con la hepatitis C
+## Cómo recibir el tratamiento en Colombia
 
-- Evita el alcohol: suma daño al hígado.
-- Consulta antes de tomar cualquier medicamento o producto natural durante el tratamiento: hay interacciones importantes.
-- No compartas máquinas de afeitar ni cepillos de dientes [1].
-- Curarte no da inmunidad: evita las situaciones de riesgo para no volver a infectarte.
+Como dura pocas semanas, lo ideal es tenerlo asegurado de principio a fin antes de la primera pastilla.
 
-## Si cuidas a alguien con hepatitis c
+- Pregunta cuántas entregas serán y en qué fechas.
+- Si se formula por MIPRES, tienes 30 días calendario para reclamarlo desde que la EPS te informa la fecha y el lugar, o 15 si es prioritario [7].
+- Si el tratamiento se interrumpe porque no hay entrega, avisa ese mismo día al médico y reclama en la EPS. Si no responde, acude a la Supersalud: 01 8000 513 700 [8].
+- Deja agendado desde ya el examen de las 12 semanas posteriores. Es el que confirma la curación y es fácil olvidarlo.
 
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
+## Vivir con hepatitis C
 
-## Prevención y detección temprana
+- **Evita el alcohol.** Acelera el daño del hígado y puede reducir el efecto del tratamiento [1].
+- **Vacúnate contra las hepatitis A y B** si no tienes defensas contra ellas [1].
+- **No compartas** cepillo de dientes, máquina de afeitar ni cortaúñas.
+- **Haz tatuajes y perforaciones** solo en sitios con permiso y agujas nuevas.
+- **Si ya hay cirrosis**, los controles siguen aunque el virus desaparezca. Pregunta cada cuánto te toca cada uno.
 
-- No compartas agujas, máquinas de afeitar ni cepillos de dientes [1].
-- Hazte tatuajes y perforaciones solo en sitios con licencia [1].
-- Pregunta por la prueba si tienes entre 18 y 79 años y nunca te la has hecho [1].
+Si vives con alguien que tiene hepatitis C, no hace falta separar platos ni evitar abrazos. Lo que más ayuda es acompañar las citas y recordar las pastillas sin juzgar cómo se infectó.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Sé cuál es mi genotipo y si tengo fibrosis o cirrosis.
-- [ ] Llevé la lista completa de medicamentos para revisar interacciones con los antivirales.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿La PCR confirmó que el virus está activo?
+- [ ] ¿Cuál es mi genotipo? ¿Tengo cicatrices en el hígado?
+- [ ] ¿Ya me hicieron la prueba de hepatitis B?
+- [ ] ¿Cuántas semanas dura mi tratamiento?
+- [ ] ¿Alguno de mis medicamentos interfiere con él?
+- [ ] ¿En qué fecha hago el examen final?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Contigo Alto Costo](/contigo/alto-costo): orientación farmacéutica para tratamientos de alto costo.
+- [Comunidad de salud mental](/comunidades/salud-mental): si el diagnóstico te tiene con miedo o vergüenza, no lo cargues solo.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con hepatitis c? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Problemas farmacoterapéuticos](/guia/problemas-farmacoterapeuticos) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta con tu equipo de salud. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
 ### ¿La hepatitis C tiene cura?
 
-Con los antivirales de acción directa, en la mayoría de las personas el virus deja de detectarse de forma sostenida después del tratamiento, lo que se considera curación [1].
+En la mayoría de las personas, sí. Se considera así cuando el virus no se detecta en la sangre 12 semanas o más después de terminar el tratamiento [1].
 
-### ¿Cómo se transmite la hepatitis C?
+### ¿Un resultado positivo de la prueba rápida confirma la enfermedad?
 
-Por contacto con sangre de una persona infectada: agujas compartidas, pinchazos accidentales o tatuajes sin higiene adecuada, entre otros [1].
+No. Indica que hubo contacto con el virus. La PCR es la que confirma si la infección está activa [1].
 
 ### ¿Hay vacuna contra la hepatitis C?
 
-No existe vacuna contra la hepatitis C. La prevención se basa en evitar el contacto con sangre.
+Por ahora no [1]. Se previene evitando el contacto con sangre de otras personas.
 
-### ¿Puedo volver a infectarme después de curarme?
+### ¿Me puedo volver a infectar?
 
-Sí. La curación no da inmunidad.
+Sí, algunas personas se infectan de nuevo, incluso con otro genotipo [1]. Haberla tenido no te protege.
 
-## Fuentes
+### ¿Puedo tratarme si estoy embarazada?
 
-1. MedlinePlus en español. Hepatitis C (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000284.htm)
-2. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Hay muy pocos datos de estos antivirales en el embarazo y, como precaución, se prefiere evitarlos [3,4]. Habla con tu médico sobre el mejor momento.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Hepatitis C; [revisado el 21 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000284.htm)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 3280 de 2018, por medio de la cual se adoptan los lineamientos técnicos y operativos de la Ruta Integral de Atención para la Promoción y Mantenimiento de la Salud [Internet]. Bogotá: Minsalud; 2 ago 2018 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3280-de-2018.pdf)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Epclusa 400 mg/100 mg comprimidos recubiertos con película (sofosbuvir y velpatasvir) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1161116001/FT_1161116001.html)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Maviret 100 mg/40 mg comprimidos recubiertos con película (glecaprevir y pibrentasvir) [Internet]. Madrid: AEMPS; actualizada en julio de 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171213001/FT_1171213001.html)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Harvoni 90 mg/400 mg comprimidos recubiertos con película (ledipasvir y sofosbuvir) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114958001/FT_114958001.html)
+6. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Hemorragia digestiva; [revisado el 24 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003133.htm)
+7. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)
+8. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)
