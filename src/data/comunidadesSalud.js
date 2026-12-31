@@ -96,7 +96,7 @@ const HERRAMIENTAS = {
       'Visión borrosa o mareo.',
       'Debilidad o sensación de desmayo.',
     ],
-    nota: 'Si hay pérdida de conciencia o convulsión, es una emergencia: llama a urgencias. No des alimentos ni líquidos a una persona inconsciente.',
+    nota: 'Si no mejoras después de comer o beber algo con azúcar, pide que te lleven a urgencias; no conduzcas. Si hay pérdida de conciencia o convulsión, es una emergencia: llama a la línea 123. No des alimentos ni líquidos a una persona inconsciente.',
   },
   colesterol: {
     tipo: 'quiz',
@@ -150,7 +150,7 @@ const HERRAMIENTAS = {
       'Tos seca persistente o sibilancias.',
       'Orinar mucho menos de lo habitual.',
     ],
-    nota: 'Si hay dolor en el pecho, desmayo o dificultad para respirar en reposo, busca urgencias. No aumentes diuréticos por tu cuenta.',
+    nota: 'Si hay dolor en el pecho, desmayo o dificultad para respirar en reposo, llama a la línea 123 o ve a urgencias. Con cualquiera de las señales de la lista, llama hoy a tu equipo de salud. No aumentes diuréticos por tu cuenta.',
   },
   asma: {
     tipo: 'checklist',
@@ -258,7 +258,7 @@ const HERRAMIENTAS = {
       'Síntomas que empezaron después de los 50 años.',
       'Despertar por dolor o diarrea nocturna.',
     ],
-    nota: 'Si marcaste alguno, coméntalo pronto con tu médico. No lo atribuyas al colon irritable sin valoración.',
+    nota: 'Si el sangrado es abundante o no para, llama a la línea 123 o ve a urgencias. Si las heces son negras o rojo oscuro, busca atención hoy. Las demás señales, coméntalas pronto con tu médico. No las atribuyas al colon irritable sin valoración.',
   },
   estrenimiento: {
     tipo: 'checklist',
@@ -273,7 +273,7 @@ const HERRAMIENTAS = {
       'Heces muy delgadas de forma persistente.',
       'Necesidad de laxantes durante semanas sin control.',
     ],
-    nota: 'No uses laxantes estimulantes todos los días sin revisión. La fibra y el agua solo ayudan si se aumentan de forma gradual.',
+    nota: 'Si el dolor es intenso y vomitas, o no puedes expulsar gases, ve a urgencias. Si hay sangre en las heces, busca atención hoy. No uses laxantes estimulantes todos los días sin revisión. La fibra y el agua solo ayudan si se aumentan de forma gradual.',
   },
   infeccionUrinaria: {
     tipo: 'checklist',
@@ -288,7 +288,7 @@ const HERRAMIENTAS = {
       'Embarazo o inmunosupresión.',
       'Síntomas en un hombre o en un niño pequeño.',
     ],
-    nota: 'Estos casos necesitan valoración. No reutilices antibióticos de una infección anterior.',
+    nota: 'Si hay confusión o somnolencia, llama a la línea 123 o ve a urgencias. Con cualquiera de las demás, busca valoración hoy: la infección puede haber llegado al riñón. No reutilices antibióticos de una infección anterior.',
   },
   artrosis: {
     tipo: 'preparar',
@@ -303,7 +303,7 @@ const HERRAMIENTAS = {
       'Si hay hinchazón, enrojecimiento o calor.',
       'Qué actividades dejaste de hacer por el dolor.',
     ],
-    nota: 'La hinchazón con fiebre o un dolor súbito e intenso requieren valoración pronto.',
+    nota: 'Una articulación hinchada con fiebre, o un dolor súbito e intenso, puede ser una infección: busca atención hoy, no esperes a la cita.',
   },
   migrana: {
     tipo: 'checklist',
@@ -363,7 +363,7 @@ const HERRAMIENTAS = {
       'Confusión, somnolencia o debilidad marcada.',
       'Dolor en el pecho o palpitaciones con mareo.',
     ],
-    nota: 'Si marcaste uno o más, busca valoración hoy. No aumentes ni suspendas medicamentos por tu cuenta.',
+    nota: 'Si dejaste de orinar, te falta el aire en reposo, hay confusión o somnolencia, dolor en el pecho o palpitaciones con mareo, llama a la línea 123 o ve a urgencias. Con cualquier otra señal, busca valoración hoy. No aumentes ni suspendas medicamentos por tu cuenta.',
   },
   fibrilacion: {
     tipo: 'checklist',
@@ -379,7 +379,7 @@ const HERRAMIENTAS = {
       'Falta de aire intensa o repentina.',
       'Sangrado que no se detiene si tomas anticoagulante.',
     ],
-    nota: 'Los primeros cuatro son signos de accidente cerebrovascular: llama a urgencias de inmediato. No esperes a que pase.',
+    nota: 'Los tres primeros son signos de accidente cerebrovascular. Con cualquiera de los siete, llama a la línea 123 o ve a urgencias de inmediato. No esperes a que pase ni conduzcas.',
   },
   saludMental: {
     tipo: 'preparar',

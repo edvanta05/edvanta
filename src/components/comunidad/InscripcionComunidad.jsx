@@ -224,7 +224,7 @@ export default function InscripcionComunidad({ comunidad, relacionados = [] }) {
     setEnviando(false);
     if (!r.ok) { setError({ texto: r.error, campo: r.campo }); return; }
     trackEvent('community_signup', {
-      enfermedad: comunidad.slug, rol: f.rol, intereses: f.intereses.join(','), formato: f.formato || '', sensibles, novedades: f.aceptaNovedades,
+      formato: f.formato || '', novedades: f.aceptaNovedades,
     });
     recordarInscripcion(comunidad.slug, f.nombre);
     setHecho({ nombre: f.nombre, intereses: f.intereses });
@@ -330,7 +330,7 @@ export default function InscripcionComunidad({ comunidad, relacionados = [] }) {
               <div className="space-y-2.5 text-sm leading-6 text-edvanta-ink/85">
                 <label className="flex cursor-pointer gap-3">
                   <input type="checkbox" checked={f.aceptaTratamiento} onChange={(e) => poner('aceptaTratamiento', e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-[#082E86]" aria-invalid={error.campo === 'aceptaTratamiento'} />
-                  <span>Autorizo a Edvanta a usar mis datos para inscribirme en el grupo de apoyo de {corto} y darme el acceso, según la <Link to="/tratamiento-de-datos" className="font-semibold text-edvanta-blue underline">política de tratamiento de datos</Link>.</span>
+                  <span>Autorizo a Edvanta a usar mis datos para inscribirme en el grupo de apoyo de {corto} y darme el acceso, según la <Link to="/tratamiento-de-datos" className="font-semibold text-edvanta-blue underline">política de tratamiento de datos</Link>. Sé que inscribirme puede revelar mi estado de salud y que, si entro al grupo de WhatsApp, los demás verán mi número. Lo autorizo de forma expresa y no estoy obligado a hacerlo.</span>
                 </label>
                 <label className="flex cursor-pointer gap-3">
                   <input type="checkbox" checked={f.aceptaNovedades} onChange={(e) => poner('aceptaNovedades', e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-[#082E86]" />

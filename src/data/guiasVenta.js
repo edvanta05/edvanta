@@ -469,6 +469,7 @@ const FELIZ_SIN_TIROIDES = [
     dolores: ['Vives con el estómago inflamado y pesado después de comer.', 'Has probado de todo sin un orden ni un seguimiento.', 'No sabes qué hábitos ayudan a tu digestión.'],
     logros: ['Seguir un plan alimentario de 21 días.', 'Ordenar hábitos que acompañan tu digestión.', 'Llevar un seguimiento educativo de tu avance.'],
     paraQuien: ['Pacientes tiroideos con molestias digestivas', ...PARA_PACIENTES.slice(1)],
+    aviso: 'No es para tratar síntomas que no se han estudiado. Consulta antes si bajas de peso sin explicación, te cuesta tragar o vomitas seguido. Si vomitas sangre, tus heces son negras o el dolor es intenso, ve a urgencias.',
   }),
   fst('fst-nutrir-hashimoto', 'https://pay.hotmart.com/M107038625A?sck=HOTMART_PRODUCT_PAGE&hotfeature=32', 'https://go.hotmart.com/M107038625A?dp=1', {
     slug: 'nutrir-tu-tiroides-hashimoto',
@@ -497,6 +498,7 @@ const FELIZ_SIN_TIROIDES = [
     dolores: ['Hay decenas de probióticos y todos prometen lo mismo.', 'No sabes cómo leer una etiqueta ni comparar productos.', 'Te preguntas si te sirven y qué consultar antes.'],
     logros: ['Comprender qué son los probióticos.', 'Evaluar productos con criterio.', 'Saber qué preguntar antes de incorporarlos.'],
     paraQuien: PARA_PACIENTES,
+    aviso: 'No tomes probióticos sin hablar con tu médico si tienes las defensas bajas o una enfermedad grave, o si estás hospitalizado. No se los des a un bebé prematuro: hay casos de infecciones graves. No reemplazan ningún tratamiento.',
   }),
   fst('fst-guia-definitiva-hipertiroidismo', 'https://pay.hotmart.com/E107037884A', 'https://go.hotmart.com/E107037884A?dp=1', {
     slug: 'guia-definitiva-hipertiroidismo',
@@ -525,6 +527,7 @@ const FELIZ_SIN_TIROIDES = [
     dolores: ['Bajas de peso o tienes hambre todo el tiempo y no sabes cómo comer.', 'No encuentras información de alimentación para hipertiroidismo.', 'Quieres apoyar tu tratamiento con hábitos.'],
     logros: ['Organizar tu alimentación con hipertiroidismo o Graves.', 'Acompañar tu tratamiento desde la mesa.'],
     paraQuien: ['Personas con hipertiroidismo o enfermedad de Graves', ...PARA_PACIENTES.slice(1)],
+    aviso: 'La alimentación no reemplaza el tratamiento del hipertiroidismo. No suspendas el antitiroideo y evita las algas y los suplementos con yodo, salvo que tu médico los indique.',
   }),
   fst('fst-guia-ayunos', 'https://pay.hotmart.com/I103583345S', 'https://go.hotmart.com/I103583345S?dp=1', {
     slug: 'guia-completa-de-ayunos',
@@ -532,7 +535,7 @@ const FELIZ_SIN_TIROIDES = [
     dolores: ['Ves el ayuno en todas partes y no sabes si es para ti.', 'Te preocupa cómo se relaciona con tu medicación.', 'Quieres información clara antes de intentarlo.'],
     logros: ['Conocer los tipos de ayuno.', 'Entender cómo aplicarlo cuidando tu salud tiroidea.', 'Conversar la decisión con tu equipo de salud.'],
     paraQuien: PARA_PACIENTES,
-    aviso: 'Antes de ayunar o cambiar tu alimentación, consúltalo con tu médico, sobre todo si tomas medicamentos.',
+    aviso: 'No empieces a ayunar sin hablar con tu médico si usas insulina u otros medicamentos para la diabetes (el azúcar puede bajar demasiado), si estás embarazada o lactando, si eres menor de 25 años, si tienes convulsiones, si has tenido un trastorno de la alimentación o si tomas medicamentos que van con comida. No cambies ni suspendas ningún medicamento para ayunar.',
   }),
   fst('fst-yodoterapia', 'https://pay.hotmart.com/P100879796W', 'https://go.hotmart.com/P100879796W?dp=1', {
     slug: 'guia-yodoterapia-i-131',
@@ -540,6 +543,7 @@ const FELIZ_SIN_TIROIDES = [
     dolores: ['Te programaron yodoterapia y no sabes cómo prepararte.', 'Tienes dudas sobre los cuidados en casa y con tu familia.', 'El miedo a lo desconocido te quita el sueño.'],
     logros: ['Entender qué esperar de la yodoterapia.', 'Organizar los cuidados.', 'Resolver dudas frecuentes y prepararlas para tu equipo.'],
     paraQuien: ['Personas que recibirán yodoterapia con I-131', 'Familiares y cuidadores'],
+    aviso: 'El yodo radiactivo nunca se usa en el embarazo ni en la lactancia: avisa a tu equipo si estás embarazada, puedes estarlo o lactas. Sigue las instrucciones de medicina nuclear por encima de cualquier guía. No suspendas la levotiroxina ni otro medicamento, ni empieces una dieta baja en yodo, sin su indicación.',
   }),
   fst('fst-diario-hipotiroidismo', 'https://pay.hotmart.com/B103582518G', 'https://go.hotmart.com/B103582518G?dp=1', {
     slug: 'diario-de-emociones-hipotiroidismo',
@@ -570,6 +574,7 @@ const FELIZ_SIN_TIROIDES = [
     dolores: ['Quieres incorporar más frutas y vegetales y no sabes cómo.', 'Tu digestión te molesta con frecuencia.', 'Buscas recetas fáciles para el día a día.'],
     logros: ['Preparar jugos y bebidas con recetas sencillas.', 'Incorporarlos a tu rutina.'],
     paraQuien: PARA_PACIENTES,
+    aviso: 'Toma la levotiroxina con agua, no con jugo, y espera el tiempo que te indicaron. Si tienes diabetes o enfermedad renal, o si tomas warfarina, consulta con tu médico antes de agregar jugos a diario. Un jugo no trata la tiroides.',
   }),
   fst('fst-autocuidado', 'https://pay.hotmart.com/E104236731U', 'https://go.hotmart.com/E104236731U?dp=1', {
     slug: 'curso-autocuidado-de-la-tiroides',

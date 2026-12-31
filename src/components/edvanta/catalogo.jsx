@@ -494,11 +494,12 @@ function Chip({ activo, onClick, children }) {
 export function EncuestaRapida({
   referencia, titulo, desc, temas, roles, modalidades, preguntaModalidad = '¿Cómo prefieres aprender?',
   preguntaTemas = '¿Qué te gustaría aprender?', preguntaIdea = '¿Qué curso o guía te gustaría que creáramos? (opcional)',
+  temasDeSalud = false,
 }) {
   const { pathname } = useLocation();
   const [paso, setPaso] = useState(0);
   const [datos, setDatos] = useState({
-    temas: [], modalidad: '', rol: '', mensaje: '', nombre: '', correo: '', whatsapp: '', aceptaTratamiento: false, aceptaNovedades: true, sitioWeb: '',
+    temas: [], modalidad: '', rol: '', mensaje: '', nombre: '', correo: '', whatsapp: '', aceptaTratamiento: false, aceptaSalud: false, aceptaNovedades: false, sitioWeb: '',
   });
   const [estado, setEstado] = useState('editando');
   const [error, setError] = useState(null);
@@ -653,6 +654,13 @@ export function EncuestaRapida({
                     <input type="checkbox" required checked={datos.aceptaTratamiento} onChange={(e) => poner('aceptaTratamiento', e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-[#0F7480]" />
                     <span>Autorizo a Edvanta a usar estos datos para responderme, según la <Link to="/tratamiento-de-datos" className="font-semibold text-edvanta-blue underline">política de tratamiento de datos</Link>.</span>
                   </label>
+                  {/* Los temas de salud son datos sensibles: piden autorización expresa y aparte (Ley 1581 de 2012, arts. 5 y 6). */}
+                  {temasDeSalud && (
+                    <label className="flex items-start gap-2.5 text-sm leading-6 text-edvanta-muted">
+                      <input type="checkbox" required checked={datos.aceptaSalud} onChange={(e) => poner('aceptaSalud', e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-[#0F7480]" />
+                      <span>Los temas que elegí pueden revelar mi salud. Autorizo de forma expresa a Edvanta a tratarlos para responderme. No estoy obligado a darlos: puedo elegir «Prefiero no decirlo».</span>
+                    </label>
+                  )}
                   <label className="flex items-start gap-2.5 text-sm leading-6 text-edvanta-muted">
                     <input type="checkbox" checked={datos.aceptaNovedades} onChange={(e) => poner('aceptaNovedades', e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-[#0F7480]" />
                     <span>Quiero recibir avisos de cursos y guías nuevas.</span>

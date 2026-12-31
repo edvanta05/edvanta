@@ -318,7 +318,7 @@ export default function RetoDia() {
               )}
 
               <p className="rounded-md border border-amber-200 bg-amber-50 p-3 text-xs leading-5 text-amber-900">
-                <strong>Aviso:</strong> contenido educativo y de bienestar. No sustituye valoración, diagnóstico ni tratamiento individual por profesionales de salud.
+                <strong>Aviso:</strong> contenido educativo y de bienestar. No sustituye valoración, diagnóstico ni tratamiento individual por profesionales de salud. Si estás en embarazo, te operaron hace poco, tienes una enfermedad del corazón, hipertiroidismo sin controlar o usas insulina, habla con tu médico antes de empezar. Detente si sientes mareo o palpitaciones. Con dolor en el pecho, desmayo o falta de aire que no pasa, llama a la línea 123.
               </p>
             </aside>
           </div>
