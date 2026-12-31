@@ -8,6 +8,7 @@
  * guarda en el repositorio, que es público.
  */
 import { AVATARES } from '../api/lib/aula/avatares.js';
+import { PRIVACIDAD, frasesDeCierre } from '../api/lib/aula/cierres.js';
 import { C, dibujo, e, hoja, ico, imagen, imprimir } from './lib/studygram.mjs';
 import { CARAS, MOMENTOS, cargar, revisar } from './lib/visitadores.mjs';
 
@@ -39,7 +40,7 @@ const unidad = (u) => {
   const fuentes = [];
   const pasar = (c) => (t) => e(t).replace(/ ?\[([a-z]?\d+(?:,[a-z]?\d+)*)\]/g, (_, g) => `<sup>${g.split(',').map((k) => { const f = datos.propias[k] || c.larga.referencias[Number(k) - 1]; let i = fuentes.findIndex((x) => x.cita === f.cita || (/doi\.org/.test(f.url || '') && x.url === f.url)); if (i < 0) i = fuentes.push(f) - 1; return i + 1; }).sort((a, b) => a - b).join(',')}</sup>`);
   const clase = (c) => {
-    const p = `Unidad ${u.n} · Clase ${c.n}`; const t = pasar(c);
+    const p = `Unidad ${u.n} · Clase ${c.n}`; const t = pasar(c); const frases = frasesDeCierre(c.cierre.tipo, c.n - 1);
     return [
       hoja({ pildora: `${p} · 15 minutos`, titulo: `**${c.titulo}**`, clase: 'porta', color: C[(c.n - 1) % 5], pie: pieDibujo, cuerpo: `<div class="dos p"><div>${dibujo(c.dibujo)}</div><div class="col"><p class="sub">${e(c.es)}</p><div class="caja"><h3>Al terminar puedo</h3><ul class="ok">${c.puedo.map((x) => `<li>${ico.si}<span>${e(x)}</span></li>`).join('')}</ul></div><div class="nota"><h3>${mom.recuerda.nombre}, ${mom.recuerda.min} min</h3><p>${e(c.recuerda)}</p></div></div></div>` }),
       hoja({ pildora: p, titulo: '**Escucha** la visita', min: mom.escucha.min, color: C[1], pie, cuerpo: `<p class="esc">${e(c.escena)}</p><div class="ch visita">${c.dialogo.map(([q, x]) => `<div class="${q === c.dialogo[0][0] ? 'iz' : 'de'}">${cara(q, q === c.dialogo[0][0] ? C[0] : C[1])}<p><small>${e(q)}</small><strong>${e(x)}</strong></p></div>`).join('')}</div><div class="preg">${c.preguntas.map(([a], i) => `<p><i>${i + 1}</i>${e(a)}</p>`).join('')}</div>${respuestas(c.preguntas.map((x) => x[1]))}` }),
@@ -48,6 +49,7 @@ const unidad = (u) => {
       hoja({ pildora: p, titulo: '**Fíjate**: no digas eso, di esto', min: mom.fijate.min, color: C[3], pie, cuerpo: `<ul class="par3">${c.pares.map(([a, b, x]) => `<li><p class="no">${ico.no}<span>${e(a)}</span></p><p class="si">${ico.si}<span>${e(b)}</span></p><p class="por">${t(x)}</p></li>`).join('')}</ul>` }),
       hoja({ pildora: p, titulo: `Practica y **conversa con ${tutora.nombre.split(' ')[0]}**`, min: mom.practica.min, color: C[0], pie: `${pie}. ${tutora.nombre} es una tutora virtual.`, cuerpo: `<div class="dos q"><div class="col"><h3>Responde</h3><ol class="ej">${c.practica.map(([a], i) => `<li><i>${i + 1}</i><p>${e(a)}<u></u></p></li>`).join('')}</ol></div><div class="col"><h3>La tutora virtual hace de médico</h3><div class="ch tut">${c.conversa.map(([a, b]) => `<div class="iz">${foto}<p><strong>${e(a)}</strong></p></div><div class="de"><p><strong>${e(b)}</strong></p></div>`).join('')}</div></div></div>${respuestas(c.practica.map((x) => x[1]))}` }),
       hoja({ pildora: p, titulo: '**Dilo sin leer**, en un minuto', min: mom.dilo.min, color: C[4], pie, cuerpo: `${curso.condicion?.clases.includes(c.n) ? `<p class="esc">${e(curso.condicion.texto)}</p>` : ''}<p class="dilo">${e(c.dilo)}</p><div class="dos r"><div class="col"><h3>Repasa los días 1, 3 y 7</h3><ul class="ta">${c.repaso.map(([a, b]) => `<li><span>${e(a)}</span><strong>${e(b)}</strong></li>`).join('')}</ul></div><div class="col"><h3>Antes de la próxima clase</h3><p class="nota"><b>Tarea:</b> ${e(c.tarea)}</p></div></div>` }),
+      hoja({ pildora: `${p} · Tu opinión`, titulo: `**${frases.saludo}**`, color: C[2], pie: `${pie}. ${tutora.nombre} es una tutora virtual. Situación ficticia.`, cuerpo: `<div class="cierre"><div class="caja"><p>${e(c.cierre.situacion)}</p><p class="preg-c">${e(c.cierre.pregunta)}</p><div class="tutora">${foto}<p><b>${e(tutora.nombre)}</b>Tutora virtual del curso</p></div></div><p class="inv">${e(frases.invitacion)}</p><p class="nota">${e(PRIVACIDAD)}</p></div>` }),
     ].join('');
   };
   const portada = hoja({ pildora: `${curso.corto} · Unidad ${u.n} de ${datos.unidades.length}`, titulo: `**${u.titulo}**`, clase: 'tapa', pie: pieDibujo, cuerpo: `<div class="dos p"><div>${dibujo(u.dibujo)}</div><div class="col"><p class="meta">${e(u.n === 1 ? curso.meta : u.es)}</p><div class="tutora">${foto}<p><b>${e(tutora.nombre)}</b>Tutora virtual del curso</p></div></div></div><ol class="cam">${u.clases.map((c, i) => `<li style="--c:${C[i]}"><i>${c.n}</i><b>${e(c.titulo)}</b><span>${e(c.es)}</span></li>`).join('')}</ol>` });

@@ -21,8 +21,9 @@ import {
   borrarMiOpinionDeCurso, comentarClase, comentarCurso, comentariosDeLaClase,
   comentariosDelCurso, editarComentario, guardarOpinionDeClase, guardarOpinionDeCurso,
   miOpinionDelCurso, opinionesDeLaClase, opinionesDelCurso, reportar, resolverCurso,
-  retirarComentario,
+  retirarComentario, yaComentoLaClase,
 } from '../../lib/aula/opiniones.js';
+import { cierreDeClase } from '../../lib/aula/cierres.js';
 
 /** Quien no ha entrado puede leer; para escribir hace falta sesión. */
 const exigeSesion = (req) => {
@@ -141,13 +142,15 @@ export function opinionesRouter() {
   router.get('/clase/:courseId/:lessonId', route(async (req, res) => {
     const { user, courseId, lessonId } = await claseDe(req);
     const { db } = req.aula;
-    const [comentarios, nota] = await Promise.all([
+    const [comentarios, nota, cierre, yaRespondi] = await Promise.all([
       comentariosDeLaClase(db, courseId, lessonId, {
         pagina: pagina(req.query.pagina), yo: user.id, esModerador: esModerador(req),
       }),
       opinionesDeLaClase(db, courseId, lessonId, user.id),
+      cierreDeClase(db, courseId, lessonId),
+      yaComentoLaClase(db, courseId, lessonId, user.id),
     ]);
-    res.json({ comentarios, nota, puedo: { comentar: true, opinar: true, moderar: esModerador(req) } });
+    res.json({ comentarios, nota, cierre, yaRespondi, puedo: { comentar: true, opinar: true, moderar: esModerador(req) } });
   }));
 
   router.post('/clase/:courseId/:lessonId/comentarios', route(async (req, res) => {

@@ -50,6 +50,7 @@ footer{display:flex;justify-content:space-between;padding-top:8px;border-top:1.5
 .caja{padding:16px 19px;border:2.5px solid var(--c);border-radius:18px;display:grid;gap:9px}.caja>p{font-size:18.5px;line-height:1.45}
 .ok{display:grid;gap:9px}.ok li{display:grid;grid-template-columns:26px 1fr;gap:10px}
 svg:not(.logo):not(.g){flex:none;width:26px;height:26px;padding:4px;border-radius:50%;background:var(--c);fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.cierre{display:grid;gap:22px}.cierre .caja{padding:28px 32px}.cierre .caja>p{font-size:23px;line-height:1.5}.cierre .caja .preg-c{margin:18px 0 22px;font-size:30px;line-height:1.3;font-weight:800;color:#14214a}.cierre .inv{font-size:22px;line-height:1.45;font-weight:600}
 .nota{padding:12px 17px;border-left:7px solid #ffd935;border-radius:12px;background:#fff6c9;font-size:16.5px}.nota h3{color:#14214a;font-size:18px;margin-bottom:4px}
 .esc{font-size:18px;font-weight:600}
 .cara{flex:none;width:58px;height:58px;border-radius:50%;border:3px solid var(--c);background:#fff center/cover no-repeat}

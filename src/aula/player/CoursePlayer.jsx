@@ -68,7 +68,7 @@ export function CoursePlayer({
   const secciones = useMemo(() => {
     if (!lesson) return [];
     const s = seccionesDe(bloquesVisibles(lesson.blocks));
-    return conForo ? [...s, { id: 'preguntas', nombre: 'Preguntas' }] : s;
+    return conForo ? [...s, { id: 'preguntas', nombre: 'Minicaso y comentarios' }] : s;
   }, [lesson, conForo]);
 
   // Al cambiar de clase, el foco y el desplazamiento vuelven al inicio.
