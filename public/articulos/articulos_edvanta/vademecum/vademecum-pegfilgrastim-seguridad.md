@@ -44,8 +44,12 @@ Advertencias principales:
 
 - Esplenomegalia y ruptura esplénica, incluso mortal [1].
 - Síndrome de fuga capilar [1].
+- Síndrome de distrés respiratorio: suspender y consultar ante tos, fiebre y falta de aire [1].
+- Crisis en personas con anemia o rasgo de células falciformes: precaución y vigilancia [1].
+- Aortitis y glomerulonefritis: consultar ante fiebre con dolor de abdomen o de espalda [1].
+- No volver a usarlo tras una alergia grave al pegfilgrastim o al filgrastim, ni tras un síndrome de Stevens-Johnson [1].
 - Dolor óseo muy frecuente y dolor musculoesquelético frecuente [1].
-- En la leucemia mieloide aguda, usar con precaución [1].
+- En la leucemia mieloide aguda, usar con precaución. No debe utilizarse en síndrome mielodisplásico, leucemia mieloide crónica ni leucemia mieloide aguda secundaria [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

@@ -40,6 +40,15 @@ Está contraindicado en hipersensibilidad al omeprazol o a los benzimidazoles su
 
 Advertencias: se han descrito reacciones cutáneas graves (síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, DRESS y pustulosis exantemática) [1].
 
+- Uso prolongado: hipomagnesemia grave tras al menos 3 meses y menor absorción de vitamina B12 [1].
+- Síntomas de alarma (pérdida de peso, vómitos recurrentes, dificultad para tragar, vómito con sangre o heces negras) o úlcera gástrica: descartar malignidad antes de tratar [1].
+- Nefritis tubulointersticial aguda, en cualquier momento: suspender y evaluar la función renal [1].
+- Fracturas de cadera, muñeca y columna, sobre todo con dosis altas durante más de un año y en mayores [1].
+- Lupus eritematoso cutáneo subagudo: si aparecen lesiones en zonas expuestas al sol, consultar y valorar suspenderlo [1].
+- Infecciones digestivas por Salmonella, Campylobacter y, en hospitalizados, Clostridioides difficile: ligero aumento del riesgo [1].
+- Medir el magnesio si el uso será prolongado o se toma con digoxina o diuréticos [1].
+- Suspender al menos 5 días antes de medir cromogranina A [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -52,6 +61,11 @@ Advertencias: se han descrito reacciones cutáneas graves (síndrome de Stevens-
 | Warfarina, cilostazol, diazepam, fenitoína | Más exposición por inhibición del CYP2C19 | Vigilar efecto y niveles [1] |
 | Posaconazol, erlotinib, ketoconazol, itraconazol | Menos absorción | Evitar con posaconazol y erlotinib [1] |
 | Digoxina | Biodisponibilidad 10 % mayor | Vigilar en mayores [1] |
+| Metotrexato en dosis altas | Suben sus niveles | Considerar suspender temporalmente el omeprazol [1] |
+| Tacrolimus | Suben sus niveles | Vigilar niveles y función renal [1] |
+| Saquinavir con ritonavir | Sube el saquinavir cerca de 70 % | Vigilar [1] |
+| Rifampicina e hipérico | Bajan el omeprazol | Pueden restarle efecto [1] |
+| Voriconazol y claritromicina | Suben el omeprazol | Ajustar solo en insuficiencia hepática grave o uso prolongado [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

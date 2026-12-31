@@ -33,7 +33,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '3 min',
     seoTitle: 'Anticoagulantes orales y nefropatía: alerta del INVIMA',
-    seoDescription: 'Informe de seguridad 153-2026: los anticoagulantes orales pueden causar daño renal por sangrado. Señales de alarma y qué deben hacer pacientes y médicos.',
+    seoDescription: 'El INVIMA advierte que los anticoagulantes orales pueden dañar el riñón. Señales de alarma, quién tiene más riesgo y seguimiento farmacéutico.',
     description: 'Informe de seguridad 153-2026: los anticoagulantes orales pueden causar daño renal por sangrado. Señales de alarma y qué deben hacer pacientes y médicos.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -43,8 +43,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Sunitinib y encefalopatía hiperamonémica: alerta INVIMA',
-    seoDescription: 'Informe de seguridad 152-2026: el sunitinib puede elevar el amonio en sangre y causar encefalopatía. Síntomas de alarma y cómo vigilar a los pacientes.',
-    description: 'Informe de seguridad 152-2026: el sunitinib puede elevar el amonio en sangre y causar encefalopatía. Síntomas de alarma y cómo vigilar a los pacientes.',
+    seoDescription: 'El sunitinib puede elevar el amonio y causar confusión o coma. Cuándo medirlo, cinco casos publicados y farmacovigilancia para químicos farmacéuticos.',
+    description: 'El sunitinib puede elevar el amonio y causar confusión o coma. Cuándo medirlo, cinco casos publicados y farmacovigilancia para químicos farmacéuticos.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-alerta-por-falsificacion-de-darzalex-sc-del-lote-pjs0c02': {
@@ -63,8 +63,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '3 min',
     seoTitle: '14 suplementos sin registro sanitario: alerta del INVIMA',
-    seoDescription: 'Alerta 331-2026: Glyconorm, Diabetna, Carditone, Prostatof y otros 10 suplementos sin registro sanitario. Cómo verificar si un suplemento es legal.',
-    description: 'Alerta 331-2026: Glyconorm, Diabetna, Carditone, Prostatof y otros 10 suplementos sin registro sanitario. Cómo verificar si un suplemento es legal.',
+    seoDescription: 'Lista de los 14 productos de la alerta 331-2026 del INVIMA y un control de compra en cinco pasos para droguerías, con lo que debe preguntar al paciente.',
+    description: 'Lista de los 14 productos de la alerta 331-2026 del INVIMA y un control de compra en cinco pasos para droguerías, con lo que debe preguntar al paciente.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-publica-alerta-sobre-pumpkin-seed-oil-hair-bond-softgels': {
@@ -74,8 +74,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Pumpkin Seed Oil-Hair Bond sin registro: alerta del INVIMA',
-    seoDescription: 'Alerta 358-2026: se vende para la caída del cabello y promete «equilibrar la DHT» sin registro sanitario. Qué riesgos tiene y qué hacer.',
-    description: 'Alerta 358-2026: se vende para la caída del cabello y promete «equilibrar la DHT» sin registro sanitario. Qué riesgos tiene y qué hacer.',
+    seoDescription: 'Pumpkin Seed Oil-Hair Bond se vende para la caída del cabello sin registro INVIMA. Qué dice la alerta, qué evidencia tiene el aceite y cuándo remitir.',
+    description: 'Pumpkin Seed Oil-Hair Bond se vende para la caída del cabello sin registro INVIMA. Qué dice la alerta, qué evidencia tiene el aceite y cuándo remitir.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-advierte-que-dialux-se-comercializa-ilegalmente-como-suplemento': {
@@ -95,8 +95,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Flexacil Ultra 6 CH sin registro sanitario: alerta INVIMA',
-    seoDescription: 'Alerta 356-2026: Flexacil Ultra 6 CH se anuncia como «medicamento oficinal», un término no reconocido, y no tiene registro. Qué hacer si lo usa.',
-    description: 'Alerta 356-2026: Flexacil Ultra 6 CH se anuncia como «medicamento oficinal», un término no reconocido, y no tiene registro. Qué hacer si lo usa.',
+    seoDescription: 'Flexacil Ultra 6 CH no tiene registro sanitario. Qué significa 6 CH, cuándo es legal un homeopático oficinal en Colombia y qué hacer si lo tomas.',
+    description: 'Flexacil Ultra 6 CH no tiene registro sanitario. Qué significa 6 CH, cuándo es legal un homeopático oficinal en Colombia y qué hacer si lo tomas.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-alerta-sobre-ethiopian-black-seed-oil': {
@@ -106,8 +106,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Ethiopian Black Seed Oil sin registro: alerta del INVIMA',
-    seoDescription: 'Alerta 330-2026: cápsulas de aceite de semilla negra vendidas en línea desde Medellín sin registro sanitario. Riesgos y qué hacer si las compró.',
-    description: 'Alerta 330-2026: cápsulas de aceite de semilla negra vendidas en línea desde Medellín sin registro sanitario. Riesgos y qué hacer si las compró.',
+    seoDescription: 'Ethiopian Black Seed Oil se vende sin registro sanitario. Qué dice el INVIMA, con qué medicamentos interactúa la semilla negra y qué hacer.',
+    description: 'Ethiopian Black Seed Oil se vende sin registro sanitario. Qué dice el INVIMA, con qué medicamentos interactúa la semilla negra y qué hacer.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-alerta-por-buscapina-compositum-nf-falsificada-del-lote-f0537a': {
@@ -116,7 +116,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '3 min',
     seoTitle: 'Buscapina Compositum NF falsificada, lote F0537A: INVIMA',
-    seoDescription: 'Alerta 329-2026: el lote F0537A original venció en 2021, pero las unidades falsas dicen vencer en 2026. Cómo reconocerlas y qué hacer.',
+    seoDescription: 'El INVIMA alerta por Buscapina Compositum NF falsificada, lote F0537A. Mira las fechas que la delatan, qué hacer si ya la tomaste y dónde reportar.',
     description: 'Alerta 329-2026: el lote F0537A original venció en 2021, pero las unidades falsas dicen vencer en 2026. Cómo reconocerlas y qué hacer.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -126,8 +126,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Shape 1TM Tablet sin registro sanitario: alerta del INVIMA',
-    seoDescription: 'Alerta 265-2026: promete bajar de peso, controlar la glucosa y prevenir la diabetes sin registro sanitario. Por qué no debe consumirse.',
-    description: 'Alerta 265-2026: promete bajar de peso, controlar la glucosa y prevenir la diabetes sin registro sanitario. Por qué no debe consumirse.',
+    seoDescription: 'El INVIMA alertó sobre Shape 1TM Tablet: promete bajar de peso y prevenir la diabetes sin registro. Señales para reconocerlo y qué hace la droguería.',
+    description: 'El INVIMA alertó sobre Shape 1TM Tablet: promete bajar de peso y prevenir la diabetes sin registro. Señales para reconocerlo y qué hace la droguería.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-crea-ruta-prioritaria-para-donaciones-internacionales-durante-el-desastre-nacional': {
@@ -136,8 +136,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Donaciones internacionales por desastre: ruta del INVIMA',
-    seoDescription: 'El INVIMA autoriza en máximo 24 horas las donaciones internacionales para el desastre nacional (Decreto 1327 de 2026). Pasos, requisitos y contacto.',
-    description: 'El INVIMA autoriza en máximo 24 horas las donaciones internacionales para el desastre nacional (Decreto 1327 de 2026). Pasos, requisitos y contacto.',
+    seoDescription: 'Cómo autorizar donaciones internacionales de medicamentos ante el INVIMA en 24 horas: documentos, vida útil mínima y control para químicos farmacéuticos.',
+    description: 'Cómo autorizar donaciones internacionales de medicamentos ante el INVIMA en 24 horas: documentos, vida útil mínima y control para químicos farmacéuticos.',
     autor: 'Equipo editorial de Edvanta'
   },
   'colombia-registra-en-promedio-10-614-reportes-mensuales-relacionados-con-medicamentos': {
@@ -156,8 +156,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Laboratorios del INVIMA: ONAC recomienda la acreditación',
-    seoDescription: 'La ONAC recomendó mantener la acreditación 13-LAB-034 de los laboratorios del INVIMA bajo la ISO/IEC 17025:2017 y actualizar su alcance.',
-    description: 'La ONAC recomendó mantener la acreditación 13-LAB-034 de los laboratorios del INVIMA bajo la ISO/IEC 17025:2017 y actualizar su alcance.',
+    seoDescription: 'ONAC mantuvo la acreditación 13-LAB-034 de los laboratorios del INVIMA: siete grupos, ensayos del alcance y claves de lectura para químicos farmacéuticos.',
+    description: 'ONAC mantuvo la acreditación 13-LAB-034 de los laboratorios del INVIMA: siete grupos, ensayos del alcance y claves de lectura para químicos farmacéuticos.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-precisa-la-implementacion-del-ctd-para-medicamentos-quimicos-y-biologicos': {
@@ -176,8 +176,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Comisión Revisora del INVIMA: qué cambiaría con la reforma',
-    seoDescription: 'El INVIMA consultó un acuerdo y una resolución para actualizar la Comisión Revisora y sus salas. Qué cambiaría en medicamentos y qué sigue.',
-    description: 'El INVIMA consultó un acuerdo y una resolución para actualizar la Comisión Revisora y sus salas. Qué cambiaría en medicamentos y qué sigue.',
+    seoDescription: 'Nuevas reglas para la Comisión Revisora del INVIMA: qué trámites de medicamentos pasarían a la Dirección, perfiles de expertos y qué falta por publicar.',
+    description: 'Nuevas reglas para la Comisión Revisora del INVIMA: qué trámites de medicamentos pasarían a la Dirección, perfiles de expertos y qué falta por publicar.',
     autor: 'Equipo editorial de Edvanta'
   },
   // ── Internacionales ──
@@ -187,8 +187,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Anvisa aprueba 5 plumas de liraglutida y semaglutida',
-    seoDescription: 'Brasil aprobó Aribet, Lyrza y Wylovol (liraglutida) y Embeltah y Sevema (semaglutida) para diabetes y obesidad. Qué implica para Colombia.',
-    description: 'Brasil aprobó Aribet, Lyrza y Wylovol (liraglutida) y Embeltah y Sevema (semaglutida) para diabetes y obesidad. Qué implica para Colombia.',
+    seoDescription: 'Cinco plumas de liraglutida y semaglutida aprobadas en Brasil en octubre de 2026: marcas, indicación, riesgos y qué revisa el farmacéutico en Colombia.',
+    description: 'Cinco plumas de liraglutida y semaglutida aprobadas en Brasil en octubre de 2026: marcas, indicación, riesgos y qué revisa el farmacéutico en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-suspende-implantes-hormonales-irregulares-y-ordena-aprehension-de-tirzepatida': {
@@ -208,8 +208,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Plumas de tirzepatida y retatrutida sin registro: Anvisa',
-    seoDescription: 'Brasil prohibió y ordenó decomisar plumas de tirzepatida y retatrutida vendidas por internet. La retatrutida no tiene registro en ningún país.',
-    description: 'Brasil prohibió y ordenó decomisar plumas de tirzepatida y retatrutida vendidas por internet. La retatrutida no tiene registro en ningún país.',
+    seoDescription: 'La retatrutida no tiene registro en ningún país. Qué prohibió la Anvisa, 16 casos de intoxicación publicados y qué está aprobado en Colombia.',
+    description: 'La retatrutida no tiene registro en ningún país. Qué prohibió la Anvisa, 16 casos de intoxicación publicados y qué está aprobado en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'chmp-recomienda-foundayo-orforglipron-oral-para-obesidad-y-diabetes-tipo-2': {
@@ -228,8 +228,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'MHRA incauta 12.000 plumas falsas para bajar de peso',
-    seoDescription: 'En Birmingham se incautaron plumas falsas de retatrutida y tirzepatida valoradas en 2 millones de libras. Cómo evitar productos falsificados.',
-    description: 'En Birmingham se incautaron plumas falsas de retatrutida y tirzepatida valoradas en 2 millones de libras. Cómo evitar productos falsificados.',
+    seoDescription: 'Reino Unido incautó más de 12.000 plumas falsas para bajar de peso. Qué halló la MHRA y qué debe revisar una droguería en Colombia antes de comprar.',
+    description: 'Reino Unido incautó más de 12.000 plumas falsas para bajar de peso. Qué halló la MHRA y qué debe revisar una droguería en Colombia antes de comprar.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-aprueba-insulina-icodec-semanal-para-pacientes-pediatricos-con-diabetes-tipo-2': {
@@ -238,8 +238,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Awiqli: la FDA aprueba insulina semanal para niños',
-    seoDescription: 'La FDA aprobó la insulina icodec (Awiqli) para niños de 10 años o más con diabetes tipo 2: una inyección a la semana. Riesgos y qué significa.',
-    description: 'La FDA aprobó la insulina icodec (Awiqli) para niños de 10 años o más con diabetes tipo 2: una inyección a la semana. Riesgos y qué significa.',
+    seoDescription: 'La FDA aprobó Awiqli, insulina semanal, desde los 10 años en diabetes tipo 2. Evidencia, riesgo de hipoglucemia, errores de dosis y Colombia.',
+    description: 'La FDA aprobó Awiqli, insulina semanal, desde los 10 años en diabetes tipo 2. Evidencia, riesgo de hipoglucemia, errores de dosis y Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-autoriza-insulina-efsitora-alfa-semanal-para-diabetes-tipo-2': {
@@ -248,8 +248,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Onswik: insulina semanal autorizada en el Reino Unido',
-    seoDescription: 'La MHRA autorizó la insulina efsitora alfa (Onswik) para adultos con diabetes tipo 2: 52 inyecciones al año en lugar de hasta 365. Qué se sabe.',
-    description: 'La MHRA autorizó la insulina efsitora alfa (Onswik) para adultos con diabetes tipo 2: 52 inyecciones al año en lugar de hasta 365. Qué se sabe.',
+    seoDescription: 'Efsitora alfa semanal: qué autorizó la MHRA, resultados QWINT, riesgos, controles al dispensar para químicos farmacéuticos y situación en Colombia.',
+    description: 'Efsitora alfa semanal: qué autorizó la MHRA, resultados QWINT, riesgos, controles al dispensar para químicos farmacéuticos y situación en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-aclara-que-suplementos-no-tratan-resistencia-a-la-insulina': {
@@ -258,8 +258,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Suplementos no tratan la resistencia a la insulina: Anvisa',
-    seoDescription: 'Berberina, magnesio o mio-inositol no tratan la resistencia a la insulina, aclaró la Anvisa. Por qué es riesgoso creerlo y qué dice la norma en Colombia.',
-    description: 'Berberina, magnesio o mio-inositol no tratan la resistencia a la insulina, aclaró la Anvisa. Por qué es riesgoso creerlo y qué dice la norma en Colombia.',
+    seoDescription: 'Anvisa recordó que ningún suplemento trata la resistencia a la insulina. Qué dicen los estudios de berberina, magnesio e inositol y la norma en Colombia.',
+    description: 'Anvisa recordó que ningún suplemento trata la resistencia a la insulina. Qué dicen los estudios de berberina, magnesio e inositol y la norma en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-prohibe-lotes-falsificados-de-keytruda': {
@@ -268,8 +268,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Keytruda falsificado: la Anvisa decomisa dos lotes',
-    seoDescription: 'La Anvisa ordenó decomisar los lotes Z005197 y Z012354 de Keytruda (pembrolizumab) por falsificación. Qué deben revisar hospitales y pacientes.',
-    description: 'La Anvisa ordenó decomisar los lotes Z005197 y Z012354 de Keytruda (pembrolizumab) por falsificación. Qué deben revisar hospitales y pacientes.',
+    seoDescription: 'La Anvisa decomisó dos lotes de Keytruda por sospecha de falsificación. Alertas previas del INVIMA y controles para farmacia oncológica en Colombia.',
+    description: 'La Anvisa decomisó dos lotes de Keytruda por sospecha de falsificación. Alertas previas del INVIMA y controles para farmacia oncológica en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-ordena-aprehension-de-lote-falsificado-de-toxina-botulinica': {
@@ -278,8 +278,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Dysport falsificado: cómo reconocer el lote 025155',
-    seoDescription: 'La Anvisa ordenó decomisar el lote 025155 de Dysport, una toxina botulínica falsificada. Señales para reconocerla y cómo protegerse en Colombia.',
-    description: 'La Anvisa ordenó decomisar el lote 025155 de Dysport, una toxina botulínica falsificada. Señales para reconocerla y cómo protegerse en Colombia.',
+    seoDescription: 'La Anvisa decomisó el lote 025155 de Dysport. Diferencias con el original, señales de botulismo y controles al recibir toxina botulínica en Colombia.',
+    description: 'La Anvisa decomisó el lote 025155 de Dysport. Diferencias con el original, señales de botulismo y controles al recibir toxina botulínica en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-informa-sobre-versiones-falsificadas-de-gotas-oftalmicas': {
@@ -309,8 +309,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'La ivermectina no cura el cáncer, aclara la Anvisa',
-    seoDescription: 'No hay evidencia de que la ivermectina cure el cáncer. La Anvisa explica de dónde viene el mito y el riesgo real: abandonar un tratamiento eficaz.',
-    description: 'No hay evidencia de que la ivermectina cure el cáncer. La Anvisa explica de dónde viene el mito y el riesgo real: abandonar un tratamiento eficaz.',
+    seoDescription: 'No hay ensayos en personas que demuestren que la ivermectina cure el cáncer. Qué estudios existen, cuál fue retractado y cómo responder en la droguería.',
+    description: 'No hay ensayos en personas que demuestren que la ivermectina cure el cáncer. Qué estudios existen, cuál fue retractado y cómo responder en la droguería.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-refuerza-informacion-de-seguridad-de-antidepresivos': {
@@ -339,8 +339,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'ICH E6(R3) y E8(R1): el plan de Brasil para adoptarlas',
-    seoDescription: 'La Anvisa publicó su plan para implementar las guías ICH E8(R1) y E6(R3) de buenas prácticas clínicas. Qué incluye y qué significa para Colombia.',
-    description: 'La Anvisa publicó su plan para implementar las guías ICH E8(R1) y E6(R3) de buenas prácticas clínicas. Qué incluye y qué significa para Colombia.',
+    seoDescription: 'La Anvisa aplicará ICH E8(R1) y las buenas prácticas clínicas E6(R3) desde el 1 de agosto de 2027. Cronograma y tareas para centros en Colombia.',
+    description: 'La Anvisa aplicará ICH E8(R1) y las buenas prácticas clínicas E6(R3) desde el 1 de agosto de 2027. Cronograma y tareas para centros en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-finaliza-guia-e2b-r3-para-transmision-electronica-de-reportes-de-seguridad': {
@@ -349,8 +349,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'E2B(R3): la FDA publica la guía final para reportes ICSR',
-    seoDescription: 'La FDA finalizó la guía E2B(R3) para transmitir reportes de seguridad de casos individuales. Qué incluye y cómo se reporta en Colombia.',
-    description: 'La FDA finalizó la guía E2B(R3) para transmitir reportes de seguridad de casos individuales. Qué incluye y cómo se reporta en Colombia.',
+    seoDescription: 'E2B(R3) es obligatorio para enviar ICSR a la FDA desde el 1 de octubre de 2026. Calendario, excepciones y plazos del INVIMA para químicos farmacéuticos.',
+    description: 'E2B(R3) es obligatorio para enviar ICSR a la FDA desde el 1 de octubre de 2026. Calendario, excepciones y plazos del INVIMA para químicos farmacéuticos.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-finaliza-guia-sobre-cambios-posaprobacion-de-biosimilares': {
@@ -360,8 +360,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Biosimilares: guía final de la FDA sobre cambios',
-    seoDescription: 'La FDA finalizó su guía de preguntas y respuestas sobre cambios de fabricación en biosimilares e intercambiables aprobados. Qué es y por qué importa.',
-    description: 'La FDA finalizó su guía de preguntas y respuestas sobre cambios de fabricación en biosimilares e intercambiables aprobados. Qué es y por qué importa.',
+    seoDescription: 'Qué datos de comparabilidad pide la guía final de la FDA para cambiar la fabricación de un biosimilar y cómo se clasifican esos cambios en Colombia.',
+    description: 'Qué datos de comparabilidad pide la guía final de la FDA para cambiar la fabricación de un biosimilar y cómo se clasifican esos cambios en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-publica-preguntas-y-respuestas-sobre-productos-de-cannabis': {
@@ -371,8 +371,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Cannabis medicinal en Brasil: preguntas de la Anvisa',
-    seoDescription: 'La Anvisa explicó la RDC 1.015/2026 sobre productos de cannabis medicinal, vigente desde mayo de 2026. Qué cambia y cómo se regula en Colombia.',
-    description: 'La Anvisa explicó la RDC 1.015/2026 sobre productos de cannabis medicinal, vigente desde mayo de 2026. Qué cambia y cómo se regula en Colombia.',
+    seoDescription: 'Qué fórmulas, vías y publicidad admite la norma brasileña de cannabis medicinal, y qué cambió en Colombia con el Decreto 1138 de 2025 para farmacéuticos.',
+    description: 'Qué fórmulas, vías y publicidad admite la norma brasileña de cannabis medicinal, y qué cambió en Colombia con el Decreto 1138 de 2025 para farmacéuticos.',
     autor: 'Equipo editorial de Edvanta'
   },
   'chmp-respalda-cambio-de-nyxoid-a-dispensacion-sin-receta': {
@@ -381,8 +381,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Naloxona nasal sin receta: la EMA respalda el cambio',
-    seoDescription: 'El CHMP recomendó que Nyxoid, naloxona en aerosol nasal para sobredosis de opioides, se venda sin receta en Europa. Qué es y qué hacer en Colombia.',
-    description: 'El CHMP recomendó que Nyxoid, naloxona en aerosol nasal para sobredosis de opioides, se venda sin receta en Europa. Qué es y qué hacer en Colombia.',
+    seoDescription: 'Europa aprobó vender sin receta la naloxona nasal Nyxoid. Qué cambia, sus límites y qué debe saber el químico farmacéutico en Colombia, sin registro aún.',
+    description: 'Europa aprobó vender sin receta la naloxona nasal Nyxoid. Qué cambia, sus límites y qué debe saber el químico farmacéutico en Colombia, sin registro aún.',
     autor: 'Equipo editorial de Edvanta'
   },
 
@@ -406,8 +406,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Ort-Flx: la FDA halla diclofenaco y dexametasona ocultos',
-    seoDescription: 'Ort-Flx se vende para dolor y artritis, pero contiene diclofenaco, dexametasona y metocarbamol sin declarar. Riesgos y qué hacer si lo tomas.',
-    description: 'Ort-Flx se vende para dolor y artritis, pero contiene diclofenaco, dexametasona y metocarbamol sin declarar. Riesgos y qué hacer si lo tomas.',
+    seoDescription: 'Ort-Flx contiene diclofenaco, dexametasona y metocarbamol sin declararlos. Riesgos, por qué no suspenderlo de golpe y qué hacer en la droguería.',
+    description: 'Ort-Flx contiene diclofenaco, dexametasona y metocarbamol sin declararlos. Riesgos, por qué no suspenderlo de golpe y qué hacer en la droguería.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-amplia-indicacion-de-nogapendekin-alfa-inbakicept-en-cancer-de-vejiga': {
@@ -416,8 +416,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Anktiva (nogapendekin alfa): nueva indicación en vejiga',
-    seoDescription: 'La FDA amplió Anktiva con BCG a cáncer de vejiga no músculo invasivo papilar de alto grado que no responde a BCG. Evidencia y efectos adversos.',
-    description: 'La FDA amplió Anktiva con BCG a cáncer de vejiga no músculo invasivo papilar de alto grado que no responde a BCG. Evidencia y efectos adversos.',
+    seoDescription: 'La FDA amplió Anktiva más BCG al cáncer de vejiga papilar de alto grado. Resultados, límites del estudio, riesgos y situación en Colombia.',
+    description: 'La FDA amplió Anktiva más BCG al cáncer de vejiga papilar de alto grado. Resultados, límites del estudio, riesgos y situación en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-retira-lotes-de-mynzepli-40-mg-ml': {
@@ -426,8 +426,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Mynzepli (aflibercept): la MHRA retira dos lotes',
-    seoDescription: 'Retiro preventivo de clase 2 de dos lotes de Mynzepli 40 mg/mL por una variación en el soporte de la jeringa. Qué hacer y qué enseña sobre calidad.',
-    description: 'Retiro preventivo de clase 2 de dos lotes de Mynzepli 40 mg/mL por una variación en el soporte de la jeringa. Qué hacer y qué enseña sobre calidad.',
+    seoDescription: 'La MHRA retiró dos lotes de Mynzepli por el apoyo para dedos de la jeringa. Qué enseña a los químicos farmacéuticos sobre calidad y retiros.',
+    description: 'La MHRA retiró dos lotes de Mynzepli por el apoyo para dedos de la jeringa. Qué enseña a los químicos farmacéuticos sobre calidad y retiros.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-advierte-sobre-ingrediente-oculto-en-demograss-premier': {
@@ -436,8 +436,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '2 min',
     seoTitle: 'Demograss Premier: la FDA halla fenolftaleína oculta',
-    seoDescription: 'La FDA advierte que demograss Premier, vendido para bajar de peso, contiene fenolftaleína sin declarar. Por qué es riesgoso y cómo protegerte.',
-    description: 'La FDA advierte que demograss Premier, vendido para bajar de peso, contiene fenolftaleína sin declarar. Por qué es riesgoso y cómo protegerte.',
+    seoDescription: 'La FDA halló fenolftaleína sin declarar en demograss Premier, vendido para bajar de peso. Qué riesgo tiene y qué hacer si un paciente lo está tomando.',
+    description: 'La FDA halló fenolftaleína sin declarar en demograss Premier, vendido para bajar de peso. Qué riesgo tiene y qué hacer si un paciente lo está tomando.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-aclara-que-ashwagandha-no-tiene-registro-como-suplemento-en-brasil': {
@@ -446,8 +446,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Ashwagandha: la Anvisa la prohíbe como suplemento',
-    seoDescription: 'La Anvisa aclaró que la ashwagandha no tiene registro en Brasil y prohibió su venta y uso. Qué dijo, qué riesgos citó y qué hacer en Colombia.',
-    description: 'La Anvisa aclaró que la ashwagandha no tiene registro en Brasil y prohibió su venta y uso. Qué dijo, qué riesgos citó y qué hacer en Colombia.',
+    seoDescription: 'Por qué la Anvisa prohíbe la ashwagandha, qué daños al hígado se han reportado, con qué interactúa y qué debe preguntar el farmacéutico en Colombia.',
+    description: 'Por qué la Anvisa prohíbe la ashwagandha, qué daños al hígado se han reportado, con qué interactúa y qué debe preguntar el farmacéutico en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-prohibe-tiras-de-glucemia-accu-chek-identificadas-en-la-medida': {
@@ -456,8 +456,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Tiras Accu-Chek irregulares: alerta de la Anvisa',
-    seoDescription: 'La Anvisa prohibió tiras Accu-Chek Active vendidas en Amazon y un lote falsificado de NAC. Por qué importa y cómo comprar tiras seguras.',
-    description: 'La Anvisa prohibió tiras Accu-Chek Active vendidas en Amazon y un lote falsificado de NAC. Por qué importa y cómo comprar tiras seguras.',
+    seoDescription: 'Anvisa prohibió tiras Accu-Chek Active vendidas en dos anuncios de Amazon. Cómo reconocer una tira dudosa y qué hacer en la droguería en Colombia.',
+    description: 'Anvisa prohibió tiras Accu-Chek Active vendidas en dos anuncios de Amazon. Cómo reconocer una tira dudosa y qué hacer en la droguería en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-advierte-sobre-ingredientes-ocultos-en-10-day-forecast': {
@@ -476,8 +476,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Deuruxolitinib: la MHRA lo aprueba para alopecia areata',
-    seoDescription: 'La MHRA aprobó el deuruxolitinib (Leqselvi) en tabletas para la alopecia areata grave en adultos. Cómo actúa, qué lograron los estudios y sus riesgos.',
-    description: 'La MHRA aprobó el deuruxolitinib (Leqselvi) en tabletas para la alopecia areata grave en adultos. Cómo actúa, qué lograron los estudios y sus riesgos.',
+    seoDescription: 'Qué es el deuruxolitinib, cuánto cabello se recupera en la alopecia areata grave, sus advertencias graves, interacciones y qué pasa en Colombia.',
+    description: 'Qué es el deuruxolitinib, cuánto cabello se recupera en la alopecia areata grave, sus advertencias graves, interacciones y qué pasa en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-amplia-casgevy-a-ninos-desde-cinco-anos': {
@@ -486,8 +486,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Casgevy: la MHRA lo amplía a niños desde los 5 años',
-    seoDescription: 'La MHRA amplió Casgevy, terapia de edición genética, a niños desde 5 años con anemia falciforme grave o beta talasemia. Cómo funciona y sus riesgos.',
-    description: 'La MHRA amplió Casgevy, terapia de edición genética, a niños desde 5 años con anemia falciforme grave o beta talasemia. Cómo funciona y sus riesgos.',
+    seoDescription: 'El Reino Unido autorizó Casgevy desde los 5 años para anemia falciforme y beta talasemia. Resultados, riesgos graves y qué significa para Colombia.',
+    description: 'El Reino Unido autorizó Casgevy desde los 5 años para anemia falciforme y beta talasemia. Resultados, riesgos graves y qué significa para Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-aprueba-evrysdi-go-para-atrofia-muscular-espinal': {
@@ -496,8 +496,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Evrysdi Go: Anvisa aprueba risdiplam en comprimidos',
-    seoDescription: 'La Anvisa aprobó Evrysdi Go, risdiplam en comprimidos para la atrofia muscular espinal 5q, sin reconstitución ni nevera. Para quién es y qué cambia.',
-    description: 'La Anvisa aprobó Evrysdi Go, risdiplam en comprimidos para la atrofia muscular espinal 5q, sin reconstitución ni nevera. Para quién es y qué cambia.',
+    seoDescription: 'Risdiplam en tableta, aprobado en Brasil desde los 2 años y 20 kg. Cómo se toma, qué resultados tiene y qué presentación hay en Colombia.',
+    description: 'Risdiplam en tableta, aprobado en Brasil desde los 2 años y 20 kg. Cómo se toma, qué resultados tiene y qué presentación hay en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-aprueba-nuevo-tratamiento-oral-para-psoriasis-en-placas': {
@@ -506,8 +506,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Icotrokinra: la MHRA aprueba una tableta para psoriasis',
-    seoDescription: 'La MHRA autorizó el icotrokinra (Icotyde), una tableta diaria que bloquea el receptor de IL-23, para psoriasis en placas moderada a grave.',
-    description: 'La MHRA autorizó el icotrokinra (Icotyde), una tableta diaria que bloquea el receptor de IL-23, para psoriasis en placas moderada a grave.',
+    seoDescription: 'El icotrokinra es una tableta diaria para la psoriasis en placas moderada a grave. Dónde está aprobada, qué tan bien funciona, riesgos y Colombia.',
+    description: 'El icotrokinra es una tableta diaria para la psoriasis en placas moderada a grave. Dónde está aprobada, qué tan bien funciona, riesgos y Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-autoriza-plozasiran-para-sindrome-de-quilomicronemia-familiar': {
@@ -516,8 +516,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Plozasiran: la MHRA lo autoriza para quilomicronemia',
-    seoDescription: 'La MHRA autorizó el plozasiran (Redemplo) para la quilomicronemia familiar: una inyección cada 3 meses que bajó cerca del 80 % los triglicéridos.',
-    description: 'La MHRA autorizó el plozasiran (Redemplo) para la quilomicronemia familiar: una inyección cada 3 meses que bajó cerca del 80 % los triglicéridos.',
+    seoDescription: 'Plozasiran baja los triglicéridos en la quilomicronemia familiar. Resultados, efectos adversos y qué medicamento está registrado en Colombia.',
+    description: 'Plozasiran baja los triglicéridos en la quilomicronemia familiar. Resultados, efectos adversos y qué medicamento está registrado en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'chmp-recomienda-daraxonrasib-para-cancer-pancreatico-metastasico': {
@@ -626,7 +626,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Atezolizumab adyuvante en cáncer de colon dMMR: FDA',
-    seoDescription: 'La FDA aprobó atezolizumab con quimioterapia después de la cirugía del cáncer de colon estadio III dMMR: redujo a la mitad el riesgo de recaída.',
+    seoDescription: 'La FDA aprobó atezolizumab con quimioterapia tras operar el cáncer de colon dMMR estadio III. Beneficio real, riesgos, examen MMR y Colombia.',
     description: 'La FDA aprobó atezolizumab con quimioterapia después de la cirugía del cáncer de colon estadio III dMMR: redujo a la mitad el riesgo de recaída.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -666,8 +666,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '2 min',
     seoTitle: 'Movicol: la MHRA retira dos lotes por precaución',
-    seoDescription: 'La MHRA retiró dos lotes de MOVICOL Plain 13,7 g porque algunas unidades podrían tener cantidades incorrectas de activos. Qué deben hacer pacientes.',
-    description: 'La MHRA retiró dos lotes de MOVICOL Plain 13,7 g porque algunas unidades podrían tener cantidades incorrectas de activos. Qué deben hacer pacientes.',
+    seoDescription: 'La MHRA retiró dos lotes de Movicol (macrogol) por cantidades incorrectas de activos. Uniformidad de contenido, uso seguro y opciones en Colombia.',
+    description: 'La MHRA retiró dos lotes de Movicol (macrogol) por cantidades incorrectas de activos. Uniformidad de contenido, uso seguro y opciones en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-consulta-uso-de-aerosoles-nasales-de-adrenalina-de-reserva-en-escuelas': {
@@ -806,7 +806,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Apps de medicamentos: la FDA publica su guía final',
-    seoDescription: 'La FDA publicó su guía final sobre apps y software de medicamentos de prescripción: cuándo su contenido es etiquetado y cuándo es promoción.',
+    seoDescription: 'Cuándo la aplicación de un medicamento es etiquetado y cuándo es promoción, según la guía final de la FDA, y qué normas aplican en Colombia.',
     description: 'La FDA publicó su guía final sobre apps y software de medicamentos de prescripción: cuándo su contenido es etiquetado y cuándo es promoción.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -816,8 +816,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Anvisa cierra preparaciones de una farmacia magistral',
-    seoDescription: 'La Anvisa suspendió por 90 días las preparaciones magistrales de la farmacia Formédica por riesgo de contaminación. Lecciones de BPE para Colombia.',
-    description: 'La Anvisa suspendió por 90 días las preparaciones magistrales de la farmacia Formédica por riesgo de contaminación. Lecciones de BPE para Colombia.',
+    seoDescription: 'Anvisa frenó 90 días las fórmulas de una farmacia por riesgo de contaminación. Los cuatro hallazgos, la norma colombiana de BPE y una autoinspección.',
+    description: 'Anvisa frenó 90 días las fórmulas de una farmacia por riesgo de contaminación. Los cuatro hallazgos, la norma colombiana de BPE y una autoinspección.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-prohibe-suplementos-alimentarios-de-origen-desconocido': {
@@ -866,8 +866,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Programas de antimicrobianos: evaluación de la Anvisa',
-    seoDescription: 'La Anvisa abrió la evaluación 2026 de los programas de gestión de antimicrobianos en hospitales. Qué mostró la de 2024 y el papel de la farmacia.',
-    description: 'La Anvisa abrió la evaluación 2026 de los programas de gestión de antimicrobianos en hospitales. Qué mostró la de 2024 y el papel de la farmacia.',
+    seoDescription: 'Brasil evaluó sus programas de uso de antimicrobianos hasta el 20 de diciembre de 2026. Qué demuestra la evidencia y qué pide la Resolución 2471 de 2022.',
+    description: 'Brasil evaluó sus programas de uso de antimicrobianos hasta el 20 de diciembre de 2026. Qué demuestra la evidencia y qué pide la Resolución 2471 de 2022.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-prohibe-producto-para-unas-con-indicacion-terapeutica': {
@@ -896,7 +896,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Registro de biológicos: tres nuevos modelos de Anvisa',
-    seoDescription: 'La Anvisa reemplazó su modelo único de dictamen de biológicos por tres: vacunas, biosimilares y otros biológicos. Qué cambia para regulatorio.',
+    seoDescription: 'Qué piden los nuevos modelos de Anvisa para vacunas, biosimilares y otros biológicos, y cómo aprovecharlos en Colombia. Para químicos farmacéuticos.',
     description: 'La Anvisa reemplazó su modelo único de dictamen de biológicos por tres: vacunas, biosimilares y otros biológicos. Qué cambia para regulatorio.',
     autor: 'Equipo editorial de Edvanta'
   },

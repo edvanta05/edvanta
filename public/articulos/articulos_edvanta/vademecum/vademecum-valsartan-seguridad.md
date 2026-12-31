@@ -38,15 +38,28 @@ La seguridad de Valsartán se lee junto a su clase (Antagonista del receptor de 
 
 La monografía desarrolla las advertencias en la sección de contraindicaciones y advertencias.
 
+- Contraindicado en hipersensibilidad, insuficiencia hepática grave, cirrosis biliar y colestasis, segundo y tercer trimestre del embarazo, y con aliskireno en diabetes o insuficiencia renal moderada o grave [1].
+- No se recomiendan suplementos de potasio, diuréticos ahorradores de potasio ni sustitutos de la sal con potasio; vigilar el potasio [1].
+- Combinar IECA, ARA-II o aliskireno aumenta la hipotensión, la hiperpotasemia y el daño renal [1].
+- Angioedema (hinchazón de cara, labios, lengua o garganta): suspender de inmediato, acudir a urgencias y no volver a usarlo [1].
+- Dolor abdominal con náuseas, vómito y diarrea puede ser angioedema intestinal: consultar y, si se confirma, suspender [1].
+- Corregir la falta de sodio o de líquidos antes de empezar: riesgo de hipotensión [1].
+- Vigilar la función renal en estenosis de la arteria renal e insuficiencia cardiaca; no se ha establecido su seguridad en la estenosis bilateral o de riñón único [1].
+- No usar en hiperaldosteronismo primario; precaución en estenosis aórtica o mitral y miocardiopatía hipertrófica obstructiva [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| IECA o aliskireno | Bloqueo doble del sistema renina-angiotensina | Evitar [1] |
-| Suplementos de potasio, espironolactona, heparina | Hiperpotasemia | Vigilar potasio [1] |
+| IECA o aliskireno | Bloqueo doble del sistema renina-angiotensina | Evitar. Aliskireno: contraindicado en diabetes o insuficiencia renal. IECA: no combinar en nefropatía diabética [1] |
+| IECA más betabloqueador, o más espironolactona (insuficiencia cardiaca) | Triple combinación con más eventos adversos | No se recomienda; solo con supervisión de un especialista [1] |
+| Suplementos de potasio, espironolactona, sal con potasio, heparina | Hiperpotasemia | No se recomienda; si es necesario, vigilar el potasio [1] |
 | Diuréticos | Más descenso de presión | Puede reducirse el diurético en la insuficiencia cardiaca [1] |
+| AINE, incluidos los inhibidores de la COX-2 | Menos efecto sobre la presión, daño renal e hiperpotasemia | Evitar la automedicación; vigilar la función renal e hidratar [1] |
+| Litio | Suben sus niveles y su toxicidad | Si es necesario, vigilar de cerca los niveles [1] |
+| Rifampicina, ciclosporina, ritonavir | Pueden subir el valsartán | Precaución al iniciar o suspender [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -60,6 +73,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 - Primer trimestre: no recomendado [1].
 - Segundo y tercer trimestre: contraindicado [1].
+- Si se confirma un embarazo, suspender de inmediato y cambiar a otro tratamiento; quien lo planea debe consultar antes [1].
+- Lactancia: no se recomienda; son preferibles otras opciones, sobre todo si el bebé es recién nacido o prematuro [1].
 
 ## Cómo documentar una señal de seguridad
 

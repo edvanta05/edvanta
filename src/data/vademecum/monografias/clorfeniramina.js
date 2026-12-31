@@ -31,7 +31,7 @@ export default crearMonografia({
   ],
   quimica: ['La actividad predominante de la clorfeniramina está en su dextro-isómero, la dexclorfeniramina. La presentación de referencia son comprimidos de 2 mg de dexclorfeniramina [FT].'],
   dinamia: [
-    'Antagonista de los receptores H1 de la histamina. Su ficha técnica describe somnolencia y contraindicaciones de tipo anticolinérgico, como el glaucoma de ángulo estrecho y la obstrucción urinaria [FT].',
+    'Antagonista de los receptores H1 de la histamina. Su ficha técnica describe somnolencia y precauciones de tipo anticolinérgico, como el glaucoma de ángulo estrecho y la obstrucción urinaria [FT].',
     { mapa: {
       centro: 'Clorfeniramina',
       ramas: [
@@ -54,13 +54,15 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicada en [FT]:',
-    L(['Menores de 2 años, recién nacidos y prematuros.', 'Uso de IMAO o en las 2 semanas siguientes a suspenderlos.', 'Glaucoma de ángulo estrecho o presión intraocular elevada.', 'Hipertrofia prostática u obstrucción del cuello de la vejiga.']),
+    L(['Hipersensibilidad al principio activo.', 'Recién nacidos y prematuros.', 'Uso de IMAO o en las 2 semanas siguientes a suspenderlos.']),
+    'En menores de 2 años se desaconseja: seguridad y eficacia no establecidas [FT]. Usar con precaución en [FT]:',
+    L(['Glaucoma de ángulo estrecho o presión intraocular elevada.', 'Hipertrofia prostática u obstrucción del cuello de la vejiga.', 'Hipertiroidismo, úlcera péptica estenosante u obstrucción piloroduodenal.', 'Enfermedad cardiovascular, incluida la hipertensión.']),
     { alerta: { tono: 'alto', titulo: 'Mayores de 60 años', texto: 'Son más sensibles a los efectos sobre el sistema nervioso: mareo, sedación e hipotensión [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['IMAO', 'Contraindicado', 'No combinar [FT]'],
+    ['IMAO', 'Hipotensión grave y más efectos anticolinérgicos', 'Contraindicado, también 2 semanas después de suspenderlos [FT]'],
     ['Alcohol, tricíclicos, barbitúricos, otros depresores', 'Suma de sedación', 'Evitar [FT]'],
-    ['Anticoagulantes orales', 'Interacción descrita', 'Vigilar [FT]'],
+    ['Anticoagulantes orales', 'Puede disminuir su efecto', 'Controlar y ajustar la dosis del anticoagulante si hace falta [FT]'],
     ['Pruebas cutáneas de alergia', 'Falsos negativos', 'Suspender 48 horas antes [FT]'],
   ])],
   adversas: ['La más frecuente es la somnolencia ligera o moderada. En niños puede producir excitación paradójica [FT].'],
@@ -73,7 +75,7 @@ export default crearMonografia({
       vertices: [
         { titulo: '¿Edad?', icono: 'Baby', texto: 'No en menores de 2 años; cuidado en mayores de 60 [FT].' },
         { titulo: '¿Maneja?', icono: 'Truck', texto: 'No conducir si produce sueño [FT].' },
-        { titulo: '¿Ojos o próstata?', icono: 'Eye', texto: 'Contraindicada en glaucoma y obstrucción urinaria [FT].' },
+        { titulo: '¿Ojos o próstata?', icono: 'Eye', texto: 'Precaución en glaucoma y obstrucción urinaria [FT].' },
       ],
     } },
   ],
@@ -110,6 +112,6 @@ export default crearMonografia({
   enlaces: [['Loratadina: farmacología', '/vademecum/loratadina'], ['Hidroxizina: farmacología', '/vademecum/hidroxizina'], ['Alergia y vías respiratorias', '/vademecum/alergia-y-vias-respiratorias']],
   seo: {
     titulo: 'Clorfeniramina y dexclorfeniramina: farmacología',
-    descripcion: 'Clorfeniramina y dexclorfeniramina: mecanismo, dosis, sedación, contraindicaciones en niños, glaucoma y próstata, antigripales y consejería.',
+    descripcion: 'Clorfeniramina y dexclorfeniramina: mecanismo, dosis, sedación, precauciones en niños, glaucoma y próstata, antigripales y consejería.',
   },
 });

@@ -46,6 +46,7 @@ Advertencias principales:
 - No debe emplearse en mujeres premenopáusicas [1].
 - Puede reducir la densidad mineral ósea y aumentar el riesgo de fractura: evaluar la densidad ósea al inicio y después de forma protocolizada en mujeres con osteoporosis o riesgo de padecerla [1].
 - Evitar la administración junto con tamoxifeno o con terapias que incluyan estrógenos [1].
+- Precaución en insuficiencia hepática moderada o grave y en insuficiencia renal grave [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

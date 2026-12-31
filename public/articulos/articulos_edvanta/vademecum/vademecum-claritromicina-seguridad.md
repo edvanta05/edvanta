@@ -41,7 +41,7 @@ Contraindicaciones principales [1]:
 - Hipersensibilidad a claritromicina o a otros macrólidos.
 - Prolongación congénita o adquirida del QT, arritmias ventriculares o antecedente de torsades de pointes.
 - Hipopotasemia o hipomagnesemia no corregidas.
-- Uso concomitante con astemizol, cisaprida, domperidona, pimozida, terfenadina, ergotamina, midazolam oral, lovastatina, simvastatina, colchicina, ticagrelor, ivabradina o ranolazina.
+- Uso concomitante con astemizol, cisaprida, domperidona, pimozida, terfenadina, ergotamina, dihidroergotamina, lomitapida, midazolam oral, lovastatina, simvastatina, colchicina, ticagrelor, ivabradina o ranolazina.
 - Insuficiencia hepática grave con insuficiencia renal.
 
 Advertencias: hepatotoxicidad, colitis por C. difficile, prolongación del QT, hipoglucemia con antidiabéticos, miopatía con estatinas y reacciones cutáneas graves [1].
@@ -52,11 +52,20 @@ Advertencias: hepatotoxicidad, colitis por C. difficile, prolongación del QT, h
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Simvastatina y lovastatina | Miopatía y rabdomiólisis | Suspender la estatina o cambiar el antibiótico [1] |
+| Simvastatina y lovastatina | Miopatía y rabdomiólisis | Contraindicadas: suspender la estatina durante el tratamiento o cambiar el antibiótico [1] |
+| Otras estatinas | Miopatía | Precaución: dosis más baja o una que no dependa del CYP3A, como fluvastatina [1] |
 | Warfarina y anticoagulantes directos | Mayor riesgo de sangrado | Monitorizar INR o vigilar sangrado [1] |
 | Digoxina | Aumento de niveles y toxicidad | Monitorizar digoxina [1] |
 | Colchicina | Toxicidad grave | Contraindicada [1] |
-| Midazolam oral y triazolam | Sedación prolongada | Evitar o ajustar [1] |
+| Midazolam oral | Sedación profunda y prolongada | Contraindicado [1] |
+| Triazolam, alprazolam y midazolam intravenoso | Somnolencia y confusión | Precaución, vigilar y ajustar la dosis [1] |
+| Ticagrelor, ivabradina, ranolazina, domperidona, pimozida, lomitapida y ergotamínicos | Sangrado, arritmias, daño hepático o isquemia, según el fármaco | Contraindicados [1] |
+| Verapamilo, amlodipino y diltiazem | Hipotensión, bradiarritmia y acidosis láctica | Precaución [1] |
+| Insulina e hipoglucemiantes orales | Hipoglucemia | Vigilar la glucemia [1] |
+| Quinidina y disopiramida | Torsades de pointes; hipoglucemia con disopiramida | Electrocardiograma, niveles y glucemia [1] |
+| Rifampicina, fenitoína, carbamazepina, fenobarbital e hipérico | Bajan la claritromicina y su eficacia | Vigilar la respuesta [1] |
+| Teofilina y carbamazepina | Suben sus niveles | Considerar reducir su dosis [1] |
+| Sildenafilo, tadalafilo y vardenafilo | Sube su exposición | Considerar reducir su dosis [1] |
 | Fármacos que prolongan el QT | Torsades de pointes | Evitar combinaciones de riesgo [1] |
 | Tacrolimus y ciclosporina | Aumento de niveles | Monitorizar concentraciones [1] |
 

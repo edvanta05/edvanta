@@ -45,15 +45,24 @@ Contraindicada en [1]:
 - Uso con fármacos que prolongan el QT o con inhibidores potentes del CYP3A4.
 - Feocromocitoma.
 
+Advertencias:
+
+- Riesgo cardiaco: se asocia con prolongación del QT, arritmias ventriculares graves y muerte súbita cardiaca; más en mayores de 60 años, con dosis por encima del máximo o con otros fármacos que alargan el QT o inhiben el CYP3A4 [1].
+- Palpitaciones, desmayo u otros síntomas de arritmia: suspender y consultar de inmediato [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Antiarrítmicos IA (disopiramida) y III (amiodarona) | Torsades de pointes y QT largo | Contraindicado [1] |
-| Haloperidol, eritromicina | QT largo | Contraindicado [1] |
-| Ritonavir y otros inhibidores potentes del CYP3A4 | Sube la domperidona | Contraindicado [1] |
+| Antiarrítmicos IA (disopiramida, quinidina) y III (amiodarona, dronedarona, sotalol) | Torsades de pointes y QT largo | Contraindicado [1] |
+| Haloperidol, pimozida, citalopram, escitalopram, eritromicina, levofloxacino, moxifloxacino, fluconazol, cisaprida, metadona | QT largo | Contraindicado [1] |
+| Inhibidores potentes del CYP3A4 (ritonavir, saquinavir, itraconazol, ketoconazol, posaconazol, voriconazol, claritromicina) | Sube la domperidona | Contraindicado [1] |
+| Diltiazem, verapamilo y otros inhibidores moderados del CYP3A4 | Sube la domperidona | No se recomienda [1] |
+| Azitromicina, roxitromicina y fármacos que bajan el potasio o el pulso | Más riesgo de arritmia | Precaución [1] |
+| Apomorfina | QT largo | Contraindicada, salvo que el beneficio supere el riesgo y con las precauciones de su ficha [1] |
+| Antiácidos y antisecretores | Menos absorción | No tomarlos a la vez: el antiácido, después de las comidas [1] |
 | Levodopa | Su concentración sube 30 % a 40 % | Vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

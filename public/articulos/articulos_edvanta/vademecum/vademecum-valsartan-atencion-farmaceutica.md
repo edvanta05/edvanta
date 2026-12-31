@@ -37,7 +37,7 @@ La atención farmacéutica de Valsartán se apoya en su clase (Antagonista del r
 ## Indicaciones y contexto
 
 - Hipertensión arterial esencial en adultos y en niños y adolescentes de 6 a menos de 18 años [1].
-- Insuficiencia cardiaca sintomática [1].
+- Insuficiencia cardiaca sintomática en adultos que no toleran un IECA, o como adición al IECA si no toleran un betabloqueador y no se puede usar un antagonista del receptor de mineralocorticoides [1].
 - Infarto de miocardio reciente en pacientes clínicamente estables con insuficiencia cardiaca o disfunción sistólica del ventrículo izquierdo [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.

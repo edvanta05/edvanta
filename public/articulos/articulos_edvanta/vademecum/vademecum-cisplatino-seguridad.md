@@ -49,9 +49,12 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Sin hidratación antes y después no se administra: la diuresis protege el riñón. También puede causar pérdida de audición y zumbidos, más graves en niños; se hace audiometría antes y durante el tratamiento [1].
 - Nefrotoxicidad: hidratación y función renal antes de cada ciclo [1].
 - Neuropatía; contraindicado con neuropatía previa causada por cisplatino [1].
 - Náuseas y vómitos intensos que requieren antiemético [1].
+- Reacciones alérgicas graves durante la perfusión, con reacción cruzada entre platinos [1].
+- Anticoncepción: al menos 7 meses después de la última dosis en mujeres y 4 meses en hombres. No amamantar durante el tratamiento ni en las 4 semanas siguientes [1].
 - Contraindicado con la vacuna de la fiebre amarilla [1].
 - Hay más, con cifras de dosis: léelas completas en la [monografía de Cisplatino](/vademecum/cisplatino).
 
@@ -64,6 +67,11 @@ Advertencias principales:
 | Nefrotóxicos (cefalosporinas, aminoglucósidos, anfotericina B, medios de contraste) | Potencian la toxicidad renal | Precaución durante y después del tratamiento [1] |
 | Ototóxicos (aminoglucósidos) | Potencian la ototoxicidad | Evitar o vigilar la audición [1] |
 | Vacuna de la fiebre amarilla | Riesgo de enfermedad vacunal grave | Contraindicada [1] |
+| Otras vacunas de virus vivos | Riesgo de infección generalizada | No administrarlas hasta 3 meses después del final del tratamiento [1] |
+| Anticoagulantes orales (warfarina) | Puede alterarse la anticoagulación | Controlar el INR con más frecuencia [1] |
+| Fenitoína y otros anticonvulsivantes | Pueden bajar a niveles subterapéuticos | Medir los niveles y ajustar la dosis [1] |
+| Diuréticos del asa (furosemida) | Suman daño del riñón y del oído | Evitar la diuresis forzada con ellos, salvo la excepción de la ficha técnica [1] |
+| Paclitaxel y docetaxel | Más neurotoxicidad; el cisplatino antes reduce la eliminación del paclitaxel | Vigilar la neuropatía y respetar el orden del protocolo [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

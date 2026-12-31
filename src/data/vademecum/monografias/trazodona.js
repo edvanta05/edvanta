@@ -44,10 +44,12 @@ export default crearMonografia({
   posologia: [
     T(['Fase', 'Dosis'], [
       ['Inicio', '100 a 150 mg al día, repartidos después de las comidas o en una toma al acostarse [FT]'],
+      ['Personas mayores o débiles', 'Iniciar con 50 a 100 mg al día; evitar tomas únicas de más de 100 mg; rara vez más de 300 mg al día [FT]'],
       ['Ajuste', 'Subir 50 mg cada 3 o 4 días, de preferencia al acostarse [FT]'],
       ['Máximo ambulatorio', '400 mg al día [FT]'],
       ['Máximo hospitalizado', '600 mg al día en dosis divididas [FT]'],
       ['Sin respuesta', 'Si no responde en 2 a 4 semanas con el máximo, suspender [FT]'],
+      ['Menores de 18 años', 'No debe utilizarse [FT]'],
     ]),
     { barras: {
       titulo: 'Escalera de dosis de trazodona',
@@ -63,6 +65,12 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicada en hipersensibilidad, intoxicación por alcohol o hipnóticos e infarto agudo de miocardio [FT].',
+    { lista: [
+      'No debe utilizarse en menores de 18 años [FT].',
+      'Suspender si aparece ictericia; con fiebre y dolor de garganta, pedir un hemograma [FT].',
+      'Mareo o desmayo por hipotensión, sobre todo en mayores: levantarse despacio [FT].',
+      'Precaución en epilepsia (sin cambios bruscos de dosis), glaucoma de ángulo cerrado, hipertiroidismo, trastorno bipolar y psicosis; suspender si aparece manía [FT].',
+    ] },
     { alerta: { tono: 'alto', titulo: 'Ideas suicidas', texto: 'La depresión se asocia con más riesgo de suicidio, que persiste hasta la remisión; hay que vigilar de cerca las primeras semanas [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Corazón y priapismo', texto: 'Precaución en enfermedad cardiaca y QT largo; se han notificado casos de prolongación del QT. Muy raramente, priapismo, que es una urgencia [FT].' } },
   ],
@@ -70,10 +78,20 @@ export default crearMonografia({
     ['Antipsicóticos, hipnóticos, sedantes, ansiolíticos, antihistamínicos', 'Más sedación', 'Reducir la dosis [FT]'],
     ['Anticonceptivos orales, fenitoína, carbamazepina, barbitúricos', 'Aceleran su metabolismo', 'Vigilar la respuesta [FT]'],
     ['Cimetidina y algunos antipsicóticos', 'Inhiben su metabolismo', 'Vigilar [FT]'],
-    ['Inhibidores del CYP3A4', 'Más concentración', 'Vigilar efectos adversos [FT]'],
+    ['Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, ritonavir, indinavir, eritromicina)', 'Más del doble de concentración: náuseas, síncope e hipotensión', 'Evitar; si no es posible, considerar una dosis más baja [FT]'],
+    ['IMAO', 'Riesgo de reacción grave', 'No se recomienda: esperar 2 semanas tras suspender el IMAO y 1 semana tras suspender la trazodona [FT]'],
+    ['Antidepresivos tricíclicos', 'Síndrome serotoninérgico y efectos cardiovasculares', 'Evitar [FT]'],
+    ['ISRS (fluoxetina), IRSN y triptanes', 'Síndrome serotoninérgico', 'Vigilar agitación, temblor y fiebre; si aparecen, suspender y acudir a urgencias [FT]'],
+    ['Alcohol', 'Más sedación', 'Evitar [FT]'],
+    ['Medicamentos que prolongan el QT', 'Arritmias ventriculares', 'Precaución [FT]'],
+    ['Antihipertensivos y fenotiazinas', 'Hipotensión, también al ponerse de pie', 'Vigilar la presión; puede requerir menos antihipertensivo [FT]'],
+    ['Warfarina y antiagregantes', 'Cambios en el tiempo de protrombina y sangrado', 'Controlar el INR [FT]'],
+    ['Digoxina y fenitoína', 'Suben sus niveles', 'Vigilar niveles [FT]'],
+    ['Levodopa', 'Puede acelerar su metabolismo', 'Control médico estricto [FT]'],
+    ['Anestésicos inhalatorios y relajantes musculares', 'Más efecto', 'Precaución [FT]'],
   ])],
   adversas: ['Puede producir sedación y mareo; se han notificado pensamientos y conductas suicidas durante el tratamiento o poco después de suspenderlo [FT].'],
-  embarazo: [L(['Embarazo: datos limitados (menos de 200 embarazos); como precaución es preferible evitarla [FT].'])],
+  embarazo: [L(['Embarazo: datos limitados (menos de 200 embarazos); como precaución es preferible evitarla [FT].', 'Lactancia: se desconoce si pasa a la leche y no se excluye un riesgo; decidir según el beneficio de la lactancia y del tratamiento [FT].', 'Si se usa hasta el parto, vigilar al recién nacido por síntomas de abstinencia [FT].'])],
   evidencia: [
     'Su ficha técnica marca un punto de corte claro: si no hay respuesta en 2 a 4 semanas con la dosis máxima, el tratamiento se suspende [FT].',
     { triangulo: {

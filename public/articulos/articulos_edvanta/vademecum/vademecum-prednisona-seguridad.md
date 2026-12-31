@@ -40,6 +40,14 @@ Contraindicada en hipersensibilidad. En tratamientos prolongados, además, en in
 
 La ficha técnica pide precaución, entre otras, en osteoporosis, diabetes grave, psicosis, úlcera péptica y tuberculosis activa [1].
 
+- Aumenta el riesgo de infecciones graves y puede ocultar sus síntomas [1].
+- No suspender de golpe un tratamiento prolongado: la retirada es escalonada y la define el médico [1].
+- Riesgo de osteoporosis, cataratas, glaucoma y rotura de tendón si se combina con fluoroquinolonas [1].
+- Pueden reactivarse infecciones latentes, como la tuberculosis o la hepatitis B, y diseminarse una infección por Strongyloides [1].
+- Quien no ha pasado la varicela ni el sarampión y está en contacto con un caso debe consultar pronto [1].
+- Visión borrosa u otra alteración visual: remitir a oftalmología [1].
+- Debilidad muscular en una persona con hipertiroidismo: sospechar parálisis periódica tirotóxica [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -49,9 +57,15 @@ La ficha técnica pide precaución, entre otras, en osteoporosis, diabetes grave
 | AINE | Más riesgo de úlcera y sangrado digestivo | Evitar o proteger el estómago [1] |
 | Insulina y antidiabéticos | Menor efecto hipoglucemiante | Vigilar la glucemia [1] |
 | Rifampicina, fenitoína, carbamazepina, barbitúricos | Inducen el CYP3A4 y reducen el efecto | Puede requerir más dosis [1] |
-| Ketoconazol, itraconazol | Inhiben el CYP3A y aumentan los efectos adversos | Vigilar [1] |
+| Ketoconazol, itraconazol, cobicistat | Inhiben el CYP3A y aumentan los efectos adversos | Evitar, salvo que el beneficio supere el riesgo y con seguimiento [1] |
 | Digoxina, diuréticos, laxantes | Más pérdida de potasio | Vigilar potasio [1] |
-| Antiácidos | Menor absorción | Separar las tomas [1] |
+| Antiácidos | Menor absorción | Separar 2 horas [1] |
+| Anticoagulantes cumarínicos (warfarina, acenocumarol) | Su efecto puede bajar o subir | Controlar el INR y ajustar su dosis [1] |
+| Fluoroquinolonas | Tendinitis y rotura de tendón | Precaución: suspender ante dolor en un tendón [1] |
+| Ciclosporina y otros inmunosupresores | Más infecciones; sube la ciclosporina y el riesgo de convulsiones | Vigilar [1] |
+| Cloroquina, hidroxicloroquina, mefloquina | Miopatía y cardiomiopatía | Vigilar [1] |
+| Estrógenos y anticonceptivos | Aumentan el efecto del corticoide | Vigilar efectos adversos [1] |
+| Praziquantel | Bajan sus niveles | Tenerlo en cuenta [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -71,7 +85,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: evaluar riesgo y beneficio; en tratamientos prolongados hay riesgo de retraso del crecimiento intrauterino y de atrofia suprarrenal fetal [1].
-- Lactancia: pasa a la leche; con dosis altas se recomienda interrumpir la lactancia [1].
+- Lactancia: pasa a la leche; usar solo si hay una necesidad clara y, con dosis altas, interrumpir la lactancia [1].
 
 ## Cómo documentar una señal de seguridad
 

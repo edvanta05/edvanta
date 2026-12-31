@@ -38,6 +38,9 @@ La seguridad de Simeticona se lee junto a su clase (Antiflatulento (silicona)) y
 
 Contraindicada en hipersensibilidad y en perforación u obstrucción intestinal conocida o sospechada [1].
 
+- Si los síntomas empeoran, persisten más de 10 días o hay estreñimiento prolongado, hay que evaluar al paciente [1].
+- No se recomienda para el cólico del lactante [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones

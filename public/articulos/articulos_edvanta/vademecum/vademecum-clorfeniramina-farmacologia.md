@@ -40,7 +40,7 @@ Dentro de Alergia y vías respiratorias, Clorfeniramina (dexclorfeniramina) se d
 
 La actividad predominante de la clorfeniramina está en su dextro-isómero, la dexclorfeniramina.
 
-Antagonista de los receptores H1 de la histamina. Su ficha técnica describe somnolencia y contraindicaciones de tipo anticolinérgico, como el glaucoma de ángulo estrecho y la obstrucción urinaria [1].
+Antagonista de los receptores H1 de la histamina. Su ficha técnica describe somnolencia y precauciones de tipo anticolinérgico, como el glaucoma de ángulo estrecho y la obstrucción urinaria [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

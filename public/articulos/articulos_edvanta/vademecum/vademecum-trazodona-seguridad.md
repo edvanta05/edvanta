@@ -38,6 +38,14 @@ La seguridad de Trazodona se lee junto a su clase (Antidepresivo sedante (inhibi
 
 Contraindicada en hipersensibilidad, intoxicación por alcohol o hipnóticos e infarto agudo de miocardio [1].
 
+- Ideas suicidas: vigilar de cerca las primeras semanas y los cambios de dosis; si aparecen, buscar ayuda de inmediato [1].
+- Precaución en enfermedad cardiaca y QT largo [1].
+- Priapismo (erección prolongada y dolorosa), muy raro: suspender y acudir a urgencias [1].
+- No debe utilizarse en menores de 18 años [1].
+- Suspender si aparece ictericia; con fiebre y dolor de garganta, pedir un hemograma [1].
+- Mareo o desmayo por hipotensión, sobre todo en mayores: levantarse despacio [1].
+- Precaución en epilepsia (sin cambios bruscos de dosis), glaucoma de ángulo cerrado, hipertiroidismo, trastorno bipolar y psicosis; suspender si aparece manía [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -47,7 +55,17 @@ Contraindicada en hipersensibilidad, intoxicación por alcohol o hipnóticos e i
 | Antipsicóticos, hipnóticos, sedantes, ansiolíticos, antihistamínicos | Más sedación | Reducir la dosis [1] |
 | Anticonceptivos orales, fenitoína, carbamazepina, barbitúricos | Aceleran su metabolismo | Vigilar la respuesta [1] |
 | Cimetidina y algunos antipsicóticos | Inhiben su metabolismo | Vigilar [1] |
-| Inhibidores del CYP3A4 | Más concentración | Vigilar efectos adversos [1] |
+| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, ritonavir, indinavir, eritromicina) | Más del doble de concentración: náuseas, síncope e hipotensión | Evitar; si no es posible, considerar una dosis más baja [1] |
+| IMAO | Riesgo de reacción grave | No se recomienda: esperar 2 semanas tras suspender el IMAO y 1 semana tras suspender la trazodona [1] |
+| Antidepresivos tricíclicos | Síndrome serotoninérgico y efectos cardiovasculares | Evitar [1] |
+| ISRS (fluoxetina), IRSN y triptanes | Síndrome serotoninérgico | Vigilar agitación, temblor y fiebre; si aparecen, suspender y acudir a urgencias [1] |
+| Alcohol | Más sedación | Evitar [1] |
+| Medicamentos que prolongan el QT | Arritmias ventriculares | Precaución [1] |
+| Antihipertensivos y fenotiazinas | Hipotensión, también al ponerse de pie | Vigilar la presión; puede requerir menos antihipertensivo [1] |
+| Warfarina y antiagregantes | Cambios en el tiempo de protrombina y sangrado | Controlar el INR [1] |
+| Digoxina y fenitoína | Suben sus niveles | Vigilar niveles [1] |
+| Levodopa | Puede acelerar su metabolismo | Control médico estricto [1] |
+| Anestésicos inhalatorios y relajantes musculares | Más efecto | Precaución [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -60,6 +78,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: datos limitados (menos de 200 embarazos); como precaución es preferible evitarla [1].
+- Lactancia: se desconoce si pasa a la leche y no se excluye un riesgo; decidir según el beneficio de la lactancia y del tratamiento [1].
+- Si se usa hasta el parto, vigilar al recién nacido por síntomas de abstinencia [1].
 
 ## Cómo documentar una señal de seguridad
 

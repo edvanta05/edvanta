@@ -41,7 +41,9 @@ Contraindicada con hipersensibilidad a la cefalexina u otras cefalosporinas [1].
 - Alergia cruzada: puede presentarse hasta en el 10 % de los pacientes con antecedente de alergia a la penicilina; preguntar siempre antes de iniciar [1].
 - Reacciones de hipersensibilidad: urticaria, angioedema, anafilaxia, eritema multiforme, Stevens-Johnson y necrólisis epidérmica tóxica [1].
 - Diarrea asociada a Clostridioides difficile [1].
-- Seroconversión de la prueba de Coombs directa, potencial convulsivo y tiempo de protrombina prolongado [1].
+- Convulsiones, sobre todo en insuficiencia renal sin ajuste de la dosis: si aparecen, suspender [1].
+- Prueba de Coombs directa positiva y anemia hemolítica: si aparece anemia durante o después del tratamiento, investigarla [1].
+- Tiempo de protrombina prolongado: controlarlo en enfermedad renal o hepática, desnutrición, tratamiento prolongado o uso de anticoagulantes [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -51,6 +53,7 @@ Contraindicada con hipersensibilidad a la cefalexina u otras cefalosporinas [1].
 | --- | --- | --- |
 | Metformina | Cmáx +34 % y AUC +24 %; aclaramiento renal de metformina −14 % (dosis únicas) | Vigilar y ajustar la metformina [1] |
 | Probenecid | Inhibe la excreción renal de cefalexina | No se recomienda combinarlos [1] |
+| Anticoagulantes | Puede prolongar el tiempo de protrombina | Controlar el tiempo de protrombina [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

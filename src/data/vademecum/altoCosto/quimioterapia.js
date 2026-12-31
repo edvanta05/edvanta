@@ -32,7 +32,7 @@ export const QUIMIOTERAPIA = [
     pos: [
       ['Colorrectal metastásico o mama, monoterapia', '1.250 mg/m² dos veces al día durante 14 días, seguidos de 7 días de descanso [FT]'],
       ['En combinación', 'Dosis inicial reducida a 800 a 1.000 mg/m² dos veces al día, según el esquema [FT]'],
-      ['Insuficiencia renal moderada', 'Reducir la dosis según la ficha técnica; contraindicada con aclaramiento menor de 30 ml/min [FT]'],
+      ['Insuficiencia renal moderada (aclaramiento de 30 a 50 ml/min)', 'Reducir al 75 % la dosis inicial de 1.250 mg/m²; con 1.000 mg/m² no hace falta reducir. Contraindicada con menos de 30 ml/min [FT]'],
     ],
     adm: [
       'Dentro de los 30 minutos siguientes a una comida, con agua; sin triturar ni dividir los comprimidos [FT].',
@@ -42,12 +42,18 @@ export const QUIMIOTERAPIA = [
       'Contraindicada con déficit completo de DPD, con brivudina reciente o concomitante, en el embarazo y la lactancia, con citopenias graves e insuficiencia hepática o renal grave [FT].',
       'Diarrea: monitorizar y reponer líquidos y electrolitos; prevenir la deshidratación desde el inicio [FT].',
       'Síndrome mano-pie [FT].',
+      'Cardiotoxicidad: infarto, angina y arritmias, más frecuentes con enfermedad coronaria previa [FT].',
+      'Déficit parcial de DPD: riesgo de toxicidad grave; considerar una dosis inicial reducida [FT].',
+      'Suspender ante una reacción grave de la piel, como el síndrome de Stevens-Johnson [FT].',
+      'Lactancia: no amamantar durante el tratamiento ni en las 2 semanas siguientes a la última dosis [FT].',
     ],
     alerta: { tono: 'alto', titulo: 'Brivudina', texto: 'Contraindicada con brivudina reciente o concomitante: la interacción con las fluoropirimidinas puede ser mortal [FT].' },
     int: [
-      ['Brivudina', 'Inhibe la DPD y aumenta la toxicidad de la fluoropirimidina, de forma potencialmente mortal', 'Contraindicada [FT]'],
+      ['Brivudina', 'Inhibe la DPD y aumenta la toxicidad de la fluoropirimidina, de forma potencialmente mortal', 'Contraindicada: esperar al menos 4 semanas entre el final de la brivudina y el inicio de la capecitabina [FT]'],
       ['Warfarina y otros cumarínicos', 'El AUC de la S-warfarina aumentó un 57 %', 'Controlar el INR con frecuencia [FT]'],
       ['Fenitoína y otros sustratos del CYP2C9', 'Posible aumento de sus concentraciones', 'Vigilar los niveles [FT]'],
+      ['Alopurinol', 'Puede disminuir la eficacia del 5-fluorouracilo', 'Evitar la combinación [FT]'],
+      ['Ácido folínico y suplementos de ácido fólico', 'Puede aumentar la toxicidad de la capecitabina', 'Vigilar la toxicidad; no agregarlo sin indicación de oncología [FT]'],
     ],
     evidencia: evidenciaDeFicha(
       'Lo que la ficha técnica establece sobre su uso [FT]:',
@@ -266,6 +272,7 @@ export const QUIMIOTERAPIA = [
       ['Monoterapia', '50 a 120 mg/m² en dosis única cada 3 a 4 semanas, o 15 a 20 mg/m² al día durante 5 días cada 3 a 4 semanas [FT]'],
       ['Combinación', 'Dosis reducida; típica de 20 mg/m² o más cada 3 a 4 semanas [FT]'],
       ['Cáncer de cuello uterino con radioterapia', '40 mg/m² por semana durante 6 semanas [FT]'],
+      ['Función renal', 'Contraindicado con aclaramiento de creatinina menor de 60 ml/min [FT]'],
     ],
     adm: [
       'Hidratación adecuada de 2 a 12 horas antes y al menos 6 horas después, para asegurar la diuresis [FT].',
@@ -277,6 +284,8 @@ export const QUIMIOTERAPIA = [
       'Ototoxicidad en hasta el 31 % de los pacientes con 50 mg/m², con tinnitus o pérdida auditiva [FT].',
       'Neuropatía; contraindicado con neuropatía previa causada por cisplatino [FT].',
       'Náuseas y vómitos intensos que requieren antiemético [FT].',
+      'Reacciones alérgicas graves durante la perfusión, con reacción cruzada entre platinos [FT].',
+      'Anticoncepción: al menos 7 meses después de la última dosis en mujeres y 4 meses en hombres. No amamantar durante el tratamiento ni en las 4 semanas siguientes [FT].',
       'Contraindicado con la vacuna de la fiebre amarilla [FT].',
     ],
     alerta: { tono: 'alto', titulo: 'Riñón', texto: 'Sin hidratación previa y posterior no se administra: la diuresis protege el riñón de la toxicidad del cisplatino [FT].' },
@@ -284,6 +293,11 @@ export const QUIMIOTERAPIA = [
       ['Nefrotóxicos (cefalosporinas, aminoglucósidos, anfotericina B, medios de contraste)', 'Potencian la toxicidad renal', 'Precaución durante y después del tratamiento [FT]'],
       ['Ototóxicos (aminoglucósidos)', 'Potencian la ototoxicidad', 'Evitar o vigilar la audición [FT]'],
       ['Vacuna de la fiebre amarilla', 'Riesgo de enfermedad vacunal grave', 'Contraindicada [FT]'],
+      ['Otras vacunas de virus vivos', 'Riesgo de infección generalizada', 'No administrarlas hasta 3 meses después del final del tratamiento [FT]'],
+      ['Anticoagulantes orales (warfarina)', 'Puede alterarse la anticoagulación', 'Controlar el INR con más frecuencia [FT]'],
+      ['Fenitoína y otros anticonvulsivantes', 'Pueden bajar a niveles subterapéuticos', 'Medir los niveles y ajustar la dosis [FT]'],
+      ['Diuréticos del asa (furosemida)', 'Suman daño del riñón y del oído', 'Evitar la diuresis forzada con ellos, salvo la excepción de la ficha técnica [FT]'],
+      ['Paclitaxel y docetaxel', 'Más neurotoxicidad; el cisplatino antes reduce la eliminación del paclitaxel', 'Vigilar la neuropatía y respetar el orden del protocolo [FT]'],
     ],
     evidencia: evidenciaDeFicha(
       'Lo que la ficha técnica establece sobre su uso [FT]:',
@@ -515,6 +529,10 @@ export const QUIMIOTERAPIA = [
     adv: [
       'Citopenias: hemograma antes de cada ciclo y ajuste según la toxicidad [FT].',
       'Neutropenia febril y anemia, entre las reacciones graves más frecuentes del ensayo pivotal [FT].',
+      'Función renal y bicarbonato: medirlos antes de cada ciclo; avisar de inmediato si se orina poco [FT].',
+      'Síndrome de diferenciación y fascitis necrosante, que pueden ser mortales: consultar de inmediato ante falta de aire, fiebre, hinchazón o una lesión de la piel que empeora rápido [FT].',
+      'La azacitidina inyectable y la oral no son intercambiables: las dosis y las pautas son diferentes [FT].',
+      'Anticoncepción durante el tratamiento y al menos 6 meses después en mujeres y 3 meses en hombres [FT].',
     ],
     int: [
       ['Inhibidores o inductores del citocromo P450', 'Su metabolismo no parece mediado por el CYP', 'Sin interacciones clínicamente relevantes esperadas [FT]'],
@@ -732,9 +750,10 @@ export const QUIMIOTERAPIA = [
     pos: [
       ['Dosis', '500 mg/m² en perfusión de 10 minutos el día 1 de ciclos de 21 días [FT]'],
       ['Con cisplatino', 'Cisplatino 75 mg/m² en 2 horas, unos 30 minutos después del pemetrexed [FT]'],
-      ['Ácido fólico', '350 a 1.000 microgramos al día; al menos 5 dosis en los 7 días previos y durante todo el tratamiento [FT]'],
+      ['Ácido fólico', '350 a 1.000 microgramos al día; al menos 5 dosis en los 7 días previos, durante todo el tratamiento y 21 días después de la última dosis [FT]'],
       ['Vitamina B12', '1.000 microgramos intramuscular la semana previa y luego cada tres ciclos [FT]'],
       ['Corticoide', 'Equivalente a dexametasona 4 mg dos veces al día el día antes, el día y el día después [FT]'],
+      ['Aclaramiento de creatinina menor de 45 ml/min', 'No se recomienda [FT]'],
     ],
     adm: [
       'No administrar hasta que los neutrófilos y las plaquetas alcancen los valores de la ficha técnica [FT].',
@@ -743,11 +762,16 @@ export const QUIMIOTERAPIA = [
     adv: [
       'Mielosupresión: vigilar los recuentos [FT].',
       'Toxicidad que se reduce con ácido fólico y vitamina B12 [FT].',
+      'No se recomienda con la función renal muy reducida; se han descrito fallos renales agudos, más con deshidratación, hipertensión o diabetes [FT].',
+      'Reacciones de la piel: se previenen con el corticoide antes, durante y después de cada dosis [FT].',
+      'Anticoncepción durante el tratamiento y 6 meses después en mujeres y 3 meses en hombres [FT].',
       'En insuficiencia renal leve o moderada, evitar AINE en dosis altas alrededor de cada dosis [FT].',
     ],
     int: [
-      ['AINE (ibuprofeno, ácido acetilsalicílico > 1,3 g/día)', 'Reducen su eliminación renal', 'En insuficiencia renal leve o moderada, evitar 2 días antes, el día y 2 días después [FT]'],
-      ['Nefrotóxicos y medicamentos con secreción tubular', 'Pueden retrasar su eliminación', 'Vigilar la toxicidad [FT]'],
+      ['AINE (ibuprofeno, ácido acetilsalicílico > 1,3 g/día)', 'Reducen su eliminación renal', 'En insuficiencia renal leve o moderada, evitar 2 días antes, el día y 2 días después; desde 5 días antes si es de acción larga, como el piroxicam. Con función renal normal, precaución con dosis altas [FT]'],
+      ['Nefrotóxicos (aminoglucósidos, diuréticos del asa, ciclosporina, platinos) y medicamentos con secreción tubular (probenecid, penicilina)', 'Pueden retrasar su eliminación', 'Vigilar la toxicidad [FT]'],
+      ['Vacuna de la fiebre amarilla y otras vacunas vivas', 'Riesgo de infección generalizada, posiblemente mortal', 'La de la fiebre amarilla está contraindicada; las demás vivas no se recomiendan [FT]'],
+      ['Anticoagulantes orales', 'Variabilidad de la coagulación con la quimioterapia', 'Controlar el INR con más frecuencia [FT]'],
     ],
     evidencia: evidenciaDeFicha(
       'Lo que la ficha técnica establece sobre su uso [FT]:',

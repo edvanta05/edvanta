@@ -43,11 +43,14 @@ export default crearMonografia({
   indicaciones: [L(['Sinusitis bacteriana aguda, otitis media aguda, amigdalitis y faringitis estreptocócica, exacerbaciones de bronquitis crónica y neumonía adquirida en la comunidad [FT].', 'Cistitis aguda, bacteriuria asintomática del embarazo y pielonefritis aguda [FT].', 'Fiebre tifoidea y paratifoidea, abscesos dentales con celulitis e infección protésica articular [FT].', 'Erradicación de Helicobacter pylori, enfermedad de Lyme y profilaxis de la endocarditis [FT].'])],
   posologia: [
     T(['Situación', 'Dosis'], [
-      ['Sinusitis, otitis, neumonía, infecciones urinarias (40 kg o más)', '250 a 500 mg cada 8 horas o 750 mg a 1 g cada 12 horas; graves, 750 mg a 1 g cada 8 horas [FT]'],
+      ['Sinusitis e infecciones urinarias (40 kg o más)', '250 a 500 mg cada 8 horas o 750 mg a 1 g cada 12 horas; graves, 750 mg a 1 g cada 8 horas [FT]'],
+      ['Otitis, faringoamigdalitis y bronquitis (40 kg o más)', '500 mg cada 8 horas o 750 mg a 1 g cada 12 horas; graves, 750 mg a 1 g cada 8 horas durante 10 días [FT]'],
+      ['Neumonía adquirida en la comunidad (40 kg o más)', '500 mg a 1 g cada 8 horas [FT]'],
       ['Cistitis aguda (40 kg o más)', 'Puede tratarse con 3 g dos veces en un solo día [FT]'],
       ['H. pylori (40 kg o más)', '750 mg a 1 g dos veces al día, con un IBP y otro antibiótico, 7 días [FT]'],
       ['Niños de menos de 40 kg', '20 a 90 mg/kg/día en dosis divididas; faringoamigdalitis, 40 a 90 mg/kg/día [FT]'],
       ['Profilaxis de endocarditis, niños', '50 mg/kg en dosis única 30 a 60 minutos antes del procedimiento [FT]'],
+      ['Profilaxis de endocarditis, 40 kg o más', '2 g en dosis única 30 a 60 minutos antes del procedimiento [FT]'],
     ]),
     T(['Filtración glomerular (ml/min)', 'Adultos y niños de 40 kg o más', 'Niños de menos de 40 kg'], [
       ['Más de 30', 'Sin ajuste [FT]', 'Sin ajuste [FT]'],
@@ -57,15 +60,24 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicada en hipersensibilidad a la amoxicilina o a cualquier penicilina, y si hubo una reacción inmediata grave (como anafilaxia) a otro betalactámico: cefalosporinas, carbapenémicos o monobactámicos [FT].',
+    { lista: [
+      'Convulsiones: más riesgo con función renal alterada, dosis altas o epilepsia [FT].',
+      'Eritema febril generalizado con pústulas al inicio: suspender y no volver a usarla [FT].',
+      'Evitar si se sospecha mononucleosis infecciosa: puede causar erupción [FT].',
+      'Diarrea intensa durante o después del tratamiento: suspender y consultar; no usar antidiarreicos que frenan el intestino [FT].',
+      'Con dosis altas, beber suficiente líquido para evitar la cristaluria [FT].',
+    ] },
     { alerta: { tono: 'alto', titulo: 'Alergia', texto: 'Se han notificado reacciones de hipersensibilidad graves y a veces mortales, incluido el síndrome de Kounis. Preguntar siempre por alergias previas a betalactámicos [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Probenecid', 'Aumenta y prolonga los niveles de amoxicilina', 'No recomendado [FT]'],
     ['Alopurinol', 'Más reacciones alérgicas en la piel', 'Vigilar [FT]'],
     ['Tetraciclinas y bacteriostáticos', 'Pueden interferir con su efecto bactericida', 'Evitar la combinación [FT]'],
+    ['Anticoagulantes orales (warfarina, acenocumarol)', 'Casos de aumento del INR', 'Controlar el INR al iniciar y al retirar; puede requerir ajuste [FT]'],
+    ['Metotrexato', 'Menos excreción y más toxicidad', 'Vigilar la toxicidad [FT]'],
   ])],
   adversas: ['Las más frecuentes son diarrea, náuseas y erupción cutánea [FT].'],
-  embarazo: [L(['Embarazo: los datos no indican más malformaciones; puede usarse si el beneficio supera el riesgo [FT].'])],
+  embarazo: [L(['Embarazo: los datos no indican más malformaciones; puede usarse si el beneficio supera el riesgo [FT].', 'Lactancia: pasa a la leche en pequeña cantidad; el bebé puede tener diarrea, hongos o sensibilizarse. Usar solo tras valorar beneficio y riesgo [FT].'])],
   evidencia: [
     { barras: {
       titulo: 'Rango de dosis en niños de menos de 40 kg (mg/kg/día)',

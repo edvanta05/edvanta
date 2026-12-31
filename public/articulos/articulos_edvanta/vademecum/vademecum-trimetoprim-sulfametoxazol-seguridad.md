@@ -38,9 +38,13 @@ La seguridad de Trimetoprim/sulfametoxazol se lee junto a su clase (Sulfonamida 
 
 - Contraindicado con hipersensibilidad a sulfonamidas o trimetoprim, en prematuros y menores de 6 semanas, en porfiria aguda y con dofetilida [1].
 - Reacciones cutáneas que amenazan la vida (Stevens-Johnson, necrólisis epidérmica tóxica), con mayor riesgo en las primeras semanas [1].
+- Suspender ante una erupción progresiva con ampollas o lesiones en las mucosas; quien tuvo Stevens-Johnson o necrólisis epidérmica tóxica con este medicamento no debe volver a tomarlo [1].
+- Tos, fiebre y falta de aire durante el tratamiento pueden ser el inicio de una toxicidad respiratoria grave: suspender y acudir a urgencias [1].
+- Discrasias sanguíneas y necrosis hepática graves, raras. Recuento sanguíneo mensual en tratamientos prolongados, déficit de folato o edad avanzada [1].
 - Hiperpotasemia e hiponatremia: vigilar en pacientes de riesgo [1].
 - Hemólisis en deficiencia de glucosa-6-fosfato deshidrogenasa [1].
 - Hidratación si la diuresis es baja; la cristaluria es rara [1].
+- No usar para la faringitis por estreptococo del grupo A [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -50,10 +54,15 @@ La seguridad de Trimetoprim/sulfametoxazol se lee junto a su clase (Sulfonamida 
 | --- | --- | --- |
 | Warfarina | Potencia el efecto anticoagulante por inhibición de su metabolismo | Vigilar el INR [1] |
 | Fenitoína | Prolonga su semivida | Vigilar niveles y clínica [1] |
-| Metotrexato | Más fracción libre y efecto antifolato aditivo | Vigilar mielosupresión [1] |
+| Metotrexato | Más fracción libre y efecto antifolato aditivo | Riesgo de mielosupresión: vigilar y considerar suplemento de folato [1] |
 | Digoxina | Puede subir sus niveles en ancianos | Vigilar [1] |
 | Tiazidas en ancianos | Más trombocitopenia e hiponatremia | Vigilar [1] |
 | Fármacos que elevan el potasio | Más hiperpotasemia | Vigilar el potasio [1] |
+| Sulfonilureas | Potencia su efecto: hipoglucemia | Vigilar la glucemia [1] |
+| Ciclosporina | Deterioro reversible de la función renal tras un trasplante renal | Vigilar la función renal [1] |
+| Pirimetamina en dosis altas | Anemia megaloblástica | Vigilar el hemograma [1] |
+| Zidovudina | Más reacciones hematológicas | Controlar el hemograma [1] |
+| Lamivudina | Sube su exposición un 40 % | Vigilancia clínica [1] |
 | Dofetilida | Contraindicado | No combinar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

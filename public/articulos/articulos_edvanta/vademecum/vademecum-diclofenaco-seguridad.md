@@ -46,6 +46,11 @@ Está contraindicado en [1]:
 
 Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento; aumento del riesgo trombótico arterial; retención de líquidos y edema; elevación de enzimas hepáticas; reacciones cutáneas graves muy raras; y exacerbación del asma [1].
 
+- No se recomienda en menores de 14 años [1].
+- Suspender de inmediato si hay hemorragia digestiva o úlcera [1].
+- Dolor de pecho, falta de aire, debilidad o dificultad para hablar: acudir de inmediato a urgencias [1].
+- En tratamientos prolongados, controlar la función hepática [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -56,9 +61,13 @@ Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento;
 | Otros AINE, corticoides | Más efectos digestivos | No combinar AINE [1] |
 | Diuréticos, betabloqueadores, IECA | Menos efecto antihipertensivo y más nefrotoxicidad | Controlar presión y función renal [1] |
 | Litio, digoxina, metotrexato, fenitoína | Aumentan sus concentraciones o su toxicidad | Vigilar niveles [1] |
+| Metotrexato en las 24 horas previas o posteriores | Sube el metotrexato y su toxicidad | Precaución: consultar al equipo tratante [1] |
 | Ahorradores de potasio, ciclosporina, tacrolimus, trimetoprim | Hiperpotasemia | Controlar el potasio [1] |
-| Voriconazol (inhibidor del CYP2C9) | Aumenta mucho el diclofenaco | Reducir la dosis [1] |
+| Ciclosporina | Más daño renal | Usar dosis menores de diclofenaco [1] |
+| Voriconazol (inhibidor del CYP2C9) | Aumenta mucho el diclofenaco | Precaución [1] |
 | Quinolonas | Casos aislados de convulsiones | Precaución [1] |
+| Antidiabéticos | Casos aislados de hipoglucemia e hiperglucemia | Controlar la glucemia [1] |
+| Colestiramina y colestipol | Menos absorción y menos efecto | Vigilar eficacia [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -75,7 +84,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 - Primer y segundo trimestre: solo si es estrictamente necesario, con la menor dosis y duración; desde la semana 20 puede causar oligohidramnios [1].
 - Tercer trimestre: contraindicado [1].
-- Lactancia: no se recomienda; pasa a la leche en pequeñas cantidades [1].
+- Lactancia: no debe administrarse; pasa a la leche en pequeñas cantidades [1].
+- Fertilidad: puede alterar la fertilidad femenina; no se recomienda en mujeres que intentan concebir [1].
 
 ## Cómo documentar una señal de seguridad
 

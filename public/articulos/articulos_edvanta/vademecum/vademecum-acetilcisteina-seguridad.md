@@ -38,16 +38,23 @@ La seguridad de Acetilcisteína se lee junto a su clase (Mucolítico) y su códi
 
 Contraindicada en hipersensibilidad y en menores de 2 años [1].
 
+- Precaución en asma, broncoespasmo o insuficiencia respiratoria grave, y en úlcera péptica [1].
+- La presentación para adultos no es para niños ni adolescentes [1].
+- Los comprimidos efervescentes aportan sodio: tenerlo en cuenta en dietas con poca sal [1].
+- Si aparece broncoespasmo, suspender y buscar atención de inmediato [1].
+- Contiene sulfitos (reacciones alérgicas y broncoespasmo) y aspartamo (perjudicial en fenilcetonuria) [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Antitusígenos e inhibidores de la secreción bronquial | Acumulan moco que no se puede expulsar | No combinar [1] |
+| Antitusígenos, anticolinérgicos y antihistamínicos | Acumulan moco que no se puede expulsar | No combinar [1] |
 | Algunos antibióticos | Pierden actividad | Separar 2 horas [1] |
-| Sales de oro, calcio o hierro | Interacción descrita | Separar 2 horas [1] |
-| Nitroglicerina | Interacción descrita | Vigilar [1] |
+| Sales de oro, calcio o hierro | Reduce su absorción | Separar 2 horas [1] |
+| Nitroglicerina | Hipotensión, que puede ser grave, y dolor de cabeza | Controlar la presión y advertir al paciente [1] |
+| Carbamazepina | Puede bajar sus niveles por debajo de lo útil | Vigilar niveles y convulsiones [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -60,7 +67,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: como precaución es preferible evitarla y usarla bajo supervisión médica [1].
-- Lactancia: se desconoce si pasa a la leche; usar bajo supervisión médica [1].
+- Lactancia: se desconoce si pasa a la leche y no se excluye un riesgo; el médico decide entre lactancia y tratamiento [1].
 
 ## Cómo documentar una señal de seguridad
 

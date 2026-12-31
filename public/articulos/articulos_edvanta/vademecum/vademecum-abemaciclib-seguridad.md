@@ -42,10 +42,14 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Evitar el uso con inhibidores potentes del CYP3A4, como claritromicina, itraconazol, ketoconazol o ritonavir, y con pomelo: aumentan la exposición. Si es inevitable, el especialista reduce la dosis [1].
 - Diarrea: antidiarreico como loperamida al primer signo y ajuste según el grado [1].
 - Neutropenia de grado 3 o 4: modificar la dosis; el paciente debe comunicar cualquier fiebre [1].
-- Eventos tromboembólicos venosos: interrumpir según la indicación y el grado [1].
+- Eventos tromboembólicos venosos y arteriales, incluidos infarto y accidente cerebrovascular: interrumpir según la indicación y el grado [1].
 - Infecciones: vigilancia estrecha y tratamiento oportuno [1].
+- Enfermedad pulmonar intersticial o neumonitis: suspender de forma definitiva si es de grado 3 o 4 [1].
+- Aumento de ALT y AST: controlarlas antes de iniciar y durante los primeros meses [1].
+- Anticoncepción muy eficaz durante el tratamiento y al menos 3 semanas después [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -53,7 +57,8 @@ Advertencias principales:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inductores del CYP3A4 | Riesgo de disminuir la eficacia | Evitar el uso concomitante [1] |
+| Inductores potentes del CYP3A4 (rifampicina, carbamazepina, fenitoína, hierba de San Juan) | Riesgo de disminuir la eficacia | Evitar el uso concomitante [1] |
+| Digoxina y dabigatrán (sustratos de la glicoproteína P) | Posible aumento de su concentración | Vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

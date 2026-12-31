@@ -45,7 +45,12 @@ Advertencias principales:
 - Hepatotoxicidad, con casos de insuficiencia hepática mortal [1].
 - Hipertensión, incluida la grave: controlar y tratar [1].
 - Eventos cardiovasculares: insuficiencia cardíaca, miocardiopatía y descenso de la FEVI [1].
-- Disfunción tiroidea [1].
+- Disfunción tiroidea: medir la función tiroidea antes de iniciar y cada 3 meses [1].
+- Hemorragias, perforación intestinal y trombosis venosa o arterial, algunas mortales [1].
+- Prolongación del QT: precaución con antiarrítmicos, bradicardia o alteraciones de electrolitos [1].
+- Alteración de la cicatrización: interrumpir de forma temporal ante una cirugía mayor [1].
+- Osteonecrosis del maxilar: revisión dental antes de iniciar y precaución con bifosfonatos intravenosos [1].
+- Hipoglucemia sintomática: vigilar la glucosa en personas con diabetes, por si hay que ajustar su tratamiento [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -54,7 +59,9 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Inductores potentes del CYP3A4 (rifampicina, carbamazepina, fenitoína, hierba de San Juan) | Reducen la concentración de sunitinib | Evitar la combinación [1] |
-| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir) | Aumentan la concentración de sunitinib | Evitar la combinación [1] |
+| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir) y pomelo | Aumentan la concentración de sunitinib | Evitar la combinación [1] |
+| Anticoagulantes (warfarina, acenocumarol) | Más riesgo de sangrado | Controlar plaquetas e INR [1] |
+| Medicamentos que prolongan el QT | Más riesgo de arritmia | Precaución [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

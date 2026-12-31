@@ -85,8 +85,12 @@ export const SOPORTE = [
     adv: [
       'Esplenomegalia y ruptura esplénica, incluso mortal [FT].',
       'Síndrome de fuga capilar [FT].',
+      'Síndrome de distrés respiratorio: suspender y consultar ante tos, fiebre y falta de aire [FT].',
+      'Crisis en personas con anemia o rasgo de células falciformes: precaución y vigilancia [FT].',
+      'Aortitis y glomerulonefritis: consultar ante fiebre con dolor de abdomen o de espalda [FT].',
+      'No volver a usarlo tras una alergia grave al pegfilgrastim o al filgrastim, ni tras un síndrome de Stevens-Johnson [FT].',
       'Dolor óseo muy frecuente y dolor musculoesquelético frecuente [FT].',
-      'En la leucemia mieloide aguda, usar con precaución [FT].',
+      'En la leucemia mieloide aguda, usar con precaución. No debe utilizarse en síndrome mielodisplásico, leucemia mieloide crónica ni leucemia mieloide aguda secundaria [FT].',
     ],
     int: [
       ['Quimioterapia citotóxica', 'Las células mieloides en división rápida son sensibles a la quimioterapia', 'Administrar a partir de 24 horas después; se administró de forma segura 14 días antes [FT]'],

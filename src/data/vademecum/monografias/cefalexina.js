@@ -53,7 +53,8 @@ export default {
       { lista: [
         'Adultos y mayores de 15 años: 250 mg cada 6 horas, o 500 mg cada 12 horas, durante 7 a 14 días; hasta 4 g al día en infecciones más graves [1].',
         'Niños mayores de 1 año: 25 a 50 mg/kg al día en dosis divididas, durante 7 a 14 días [1].',
-        'Insuficiencia renal: la etiqueta define ajustes según el aclaramiento de creatinina [1].',
+        'Niños con infección grave: 50 a 100 mg/kg al día; otitis media: 75 a 100 mg/kg al día; en infección por estreptococo betahemolítico, al menos 10 días [1].',
+        'Insuficiencia renal, según el aclaramiento de creatinina: 30 a 59 ml/min, máximo 1 g al día; 15 a 29, 250 mg cada 8 o 12 horas; 5 a 14, 250 mg cada 24 horas; 1 a 4, 250 mg cada 48 a 60 horas [1].',
       ] },
     ] },
     { id: 'contraindicaciones-y-advertencias', titulo: 'Contraindicaciones y advertencias', bloques: [
@@ -62,13 +63,16 @@ export default {
         'Alergia cruzada: puede presentarse hasta en el 10 % de los pacientes con antecedente de alergia a la penicilina; preguntar siempre antes de iniciar [1].',
         'Reacciones de hipersensibilidad: urticaria, angioedema, anafilaxia, eritema multiforme, Stevens-Johnson y necrólisis epidérmica tóxica [1].',
         'Diarrea asociada a Clostridioides difficile [1].',
-        'Seroconversión de la prueba de Coombs directa, potencial convulsivo y tiempo de protrombina prolongado [1].',
+        'Convulsiones, sobre todo en insuficiencia renal sin ajuste de la dosis: si aparecen, suspender [1].',
+        'Prueba de Coombs directa positiva y anemia hemolítica: si aparece anemia durante o después del tratamiento, investigarla [1].',
+        'Tiempo de protrombina prolongado: controlarlo en enfermedad renal o hepática, desnutrición, tratamiento prolongado o uso de anticoagulantes [1].',
       ] },
     ] },
     { id: 'interacciones', titulo: 'Interacciones', bloques: [
       { tabla: { columnas: ['Fármaco', 'Efecto', 'Manejo'], filas: [
         ['Metformina', 'Cmáx +34 % y AUC +24 %; aclaramiento renal de metformina −14 % (dosis únicas)', 'Vigilar y ajustar la metformina [1]'],
         ['Probenecid', 'Inhibe la excreción renal de cefalexina', 'No se recomienda combinarlos [1]'],
+        ['Anticoagulantes', 'Puede prolongar el tiempo de protrombina', 'Controlar el tiempo de protrombina [1]'],
       ] } },
     ] },
     { id: 'reacciones-adversas', titulo: 'Reacciones adversas', bloques: [

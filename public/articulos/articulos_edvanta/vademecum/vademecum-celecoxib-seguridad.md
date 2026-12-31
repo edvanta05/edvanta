@@ -40,9 +40,12 @@ Está contraindicado en [1]:
 - Úlcera péptica activa o hemorragia digestiva; enfermedad inflamatoria intestinal.
 - Asma, rinitis, pólipos nasales, angioedema o urticaria tras ácido acetilsalicílico u otros AINE.
 - Embarazo y mujeres que puedan quedar embarazadas sin anticoncepción eficaz; lactancia.
+- Insuficiencia hepática grave e insuficiencia renal grave.
 - Insuficiencia cardiaca NYHA II-IV, cardiopatía isquémica, enfermedad arterial periférica o cerebrovascular establecidas.
 
-Advertencias: complicaciones digestivas altas y bajas; eventos cardiovasculares graves; retención de líquidos, edema e hipertensión; toxicidad renal y reacciones hepáticas graves; reacciones cutáneas graves muy raras, incluido DRESS; puede enmascarar la fiebre; y hemorragias graves con warfarina [1].
+No está indicado en niños [1].
+
+Advertencias: complicaciones digestivas altas y bajas; eventos cardiovasculares graves; retención de líquidos, edema e hipertensión (controlar la presión al inicio y durante el tratamiento); toxicidad renal y reacciones hepáticas graves; reacciones cutáneas graves muy raras, incluido DRESS; puede enmascarar la fiebre; y hemorragias graves con warfarina [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -50,12 +53,16 @@ Advertencias: complicaciones digestivas altas y bajas; eventos cardiovasculares 
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Warfarina | INR más alto y hemorragias graves | Controlar el INR [1] |
-| Fluconazol (inhibidor del CYP2C9) | Celecoxib: Cmáx +60 % y AUC +130 % | Iniciar con la dosis más baja [1] |
+| Warfarina y otros anticoagulantes | INR más alto y hemorragias graves | Controlar el INR [1] |
+| Fluconazol (inhibidor del CYP2C9) | Celecoxib: Cmáx +60 % y AUC +130 % | Usar la mitad de la dosis recomendada; evitar en metabolizadores lentos del CYP2C9 [1] |
+| Ácido acetilsalicílico en dosis bajas | Más úlceras y complicaciones digestivas | El celecoxib no lo sustituye en la prevención cardiovascular [1] |
+| Otros AINE | Más efectos adversos | Evitar la combinación [1] |
 | Rifampicina, carbamazepina, barbitúricos | Bajan el celecoxib | Vigilar eficacia [1] |
 | Sustratos del CYP2D6 (metoprolol, dextrometorfano, antidepresivos) | Suben sus concentraciones | Puede requerir reducir su dosis [1] |
 | IECA, ARA-II, diuréticos, betabloqueadores | Menos efecto antihipertensivo y riesgo renal | Vigilar presión y función renal [1] |
 | Litio | Litio: Cmáx +16 % y AUC +18 % | Vigilar litemia [1] |
+| Ciclosporina y tacrolimus | Más daño renal | Vigilar la función renal [1] |
+| Metotrexato | Posible toxicidad | Vigilar la toxicidad del metotrexato [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

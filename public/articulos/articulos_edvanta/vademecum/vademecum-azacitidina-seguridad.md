@@ -46,6 +46,10 @@ Advertencias principales:
 
 - Citopenias: hemograma antes de cada ciclo y ajuste según la toxicidad [1].
 - Neutropenia febril y anemia, entre las reacciones graves más frecuentes del ensayo pivotal [1].
+- Función renal y bicarbonato: medirlos antes de cada ciclo; avisar de inmediato si se orina poco [1].
+- Síndrome de diferenciación y fascitis necrosante, que pueden ser mortales: consultar de inmediato ante falta de aire, fiebre, hinchazón o una lesión de la piel que empeora rápido [1].
+- La azacitidina inyectable y la oral no son intercambiables: las dosis y las pautas son diferentes [1].
+- Anticoncepción durante el tratamiento y al menos 6 meses después en mujeres y 3 meses en hombres [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

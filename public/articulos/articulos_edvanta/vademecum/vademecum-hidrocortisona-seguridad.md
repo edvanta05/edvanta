@@ -38,17 +38,28 @@ La seguridad de Hidrocortisona se lee junto a su clase (Glucocorticoide y minera
 
 Contraindicada en hipersensibilidad al principio activo o a los excipientes [1].
 
+- Riesgo de crisis suprarrenal: la dosis se ajusta ante el estrés físico o mental y las infecciones [1].
+- Con vómito, diarrea, fiebre alta o si empeora: urgencias; puede necesitar hidrocortisona inyectada [1].
+- No suspender de golpe tras más de tres semanas con dosis mayores que la fisiológica: la retirada es gradual [1].
+- Con dosis altas, quien no ha pasado la varicela o el sarampión debe evitar el contacto y consultar de inmediato si se expone [1].
+- Vigilar la función tiroidea; la debilidad muscular en una persona con hipertiroidismo hace sospechar parálisis periódica tirotóxica [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Fenitoína, rifampicina (inductores del CYP3A4) | Menos hidrocortisona disponible | Puede necesitar más dosis [1] |
-| Ketoconazol (inhibidor del CYP3A4) | Más hidrocortisona y más efectos | Vigilar [1] |
-| Estrógenos y anticonceptivos orales | Cambian la exposición | Vigilar la respuesta [1] |
-| Antidiabéticos, antihipertensivos, diuréticos, digitálicos, anticoagulantes | Se altera su efecto | Vigilar [1] |
-| Vacunas de virus vivos | Riesgo con dosis altas | Consultar [1] |
+| Fenitoína, rifampicina, rifabutina, carbamazepina, barbitúricos, hipérico, efavirenz, nevirapina (inductores del CYP3A4) | Menos hidrocortisona disponible | Puede necesitar más dosis [1] |
+| Ketoconazol, itraconazol, posaconazol, voriconazol, claritromicina, eritromicina, ritonavir, cobicistat, pomelo (inhibidores del CYP3A4) | Más hidrocortisona y más efectos adversos | Evitar, salvo que el beneficio supere el riesgo; si se usa, ajustar la dosis y vigilar [1] |
+| Estrógenos y anticonceptivos orales | Suben su concentración | Puede requerir ajustar la dosis [1] |
+| Antidiabéticos, antihipertensivos y diuréticos | Menos efecto; con diuréticos, más pérdida de potasio | Vigilar glucemia, presión y potasio [1] |
+| Digitálicos | Arritmias si baja el potasio | Vigilar el potasio [1] |
+| Anticoagulantes | Se altera su efecto | Vigilancia estrecha del INR [1] |
+| AINE y salicilatos | Más úlcera y sangrado digestivo | Vigilar; al retirar el corticoide sube el salicilato [1] |
+| Metotrexato | Más toxicidad en la sangre | Vigilar el hemograma [1] |
+| Mifepristona | Menos efecto del corticoide durante 3 a 4 días | Vigilar [1] |
+| Vacunas de virus vivos | Infección en personas con dosis altas | No administrar con dosis altas; con dosis de sustitución no se espera ese riesgo [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -60,8 +71,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: su uso es admisible como tratamiento de sustitución a dosis fisiológicas [1].
-- Lactancia: pasa a la leche; con dosis altas hay riesgo de supresión suprarrenal en el bebé [1].
+- Embarazo: se puede usar como sustitución a dosis fisiológicas y es importante no interrumpirla: la insuficiencia suprarrenal sin tratar daña a la madre y al feto [1].
+- Lactancia: pasa a la leche; se puede usar como sustitución; con dosis altas y prolongadas hay riesgo de supresión suprarrenal en el bebé [1].
 
 ## Cómo documentar una señal de seguridad
 

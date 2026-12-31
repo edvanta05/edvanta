@@ -38,6 +38,11 @@ La seguridad de Ketoconazol se lee junto a su clase (Antifúngico imidazólico) 
 
 Contraindicado en hipersensibilidad al ketoconazol [1].
 
+- Evitar los ojos. La crema no sirve para la tiña de la cabeza ni la de las uñas [1].
+- Si venía con un corticoide tópico, retirarlo de forma gradual para evitar un rebote [1].
+- No usar en heridas abiertas ni en grandes áreas de piel dañada, como quemaduras: contiene propilenglicol [1].
+- Seguridad y eficacia no establecidas en niños y adolescentes [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -54,7 +59,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo y lactancia: datos limitados; tras la aplicación tópica no se detectaron concentraciones plasmáticas en mujeres no embarazadas [1].
+- Embarazo y lactancia: datos limitados; como precaución, es preferible evitar su uso [1]. Tras la aplicación tópica no se detectaron concentraciones plasmáticas en mujeres no embarazadas [1].
 
 ## Cómo documentar una señal de seguridad
 

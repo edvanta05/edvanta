@@ -67,7 +67,7 @@ El celecoxib suele elegirse para «proteger el estómago». Esa elección es cor
 | Categoría | Situación típica | Intervención |
 | --- | --- | --- |
 | Seguridad | Alergia a las «sulfas» no preguntada | Confirmar antes de dispensar [1] |
-| Interacción | Celecoxib con fluconazol | Iniciar con la dosis más baja [1] |
+| Interacción | Celecoxib con fluconazol | Usar la mitad de la dosis recomendada [1] |
 | Interacción | Celecoxib con metoprolol o antidepresivos | Vigilar efecto del sustrato del CYP2D6 [1] |
 | Reacción adversa | Edema y aumento de la presión | Medir y comunicar [1] |
 

@@ -46,6 +46,9 @@ Advertencias principales:
 
 - Mielosupresión: vigilar los recuentos [1].
 - Toxicidad que se reduce con ácido fólico y vitamina B12 [1].
+- No se recomienda con la función renal muy reducida; se han descrito fallos renales agudos, más con deshidratación, hipertensión o diabetes [1].
+- Reacciones de la piel: se previenen con el corticoide antes, durante y después de cada dosis [1].
+- Anticoncepción durante el tratamiento y 6 meses después en mujeres y 3 meses en hombres [1].
 - En insuficiencia renal leve o moderada, evitar AINE en dosis altas alrededor de cada dosis [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -54,8 +57,10 @@ Advertencias principales:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| AINE (ibuprofeno, ácido acetilsalicílico > 1,3 g/día) | Reducen su eliminación renal | En insuficiencia renal leve o moderada, evitar 2 días antes, el día y 2 días después [1] |
-| Nefrotóxicos y medicamentos con secreción tubular | Pueden retrasar su eliminación | Vigilar la toxicidad [1] |
+| AINE (ibuprofeno, ácido acetilsalicílico > 1,3 g/día) | Reducen su eliminación renal | En insuficiencia renal leve o moderada, evitar 2 días antes, el día y 2 días después; desde 5 días antes si es de acción larga, como el piroxicam. Con función renal normal, precaución con dosis altas [1] |
+| Nefrotóxicos (aminoglucósidos, diuréticos del asa, ciclosporina, platinos) y medicamentos con secreción tubular (probenecid, penicilina) | Pueden retrasar su eliminación | Vigilar la toxicidad [1] |
+| Vacuna de la fiebre amarilla y otras vacunas vivas | Riesgo de infección generalizada, posiblemente mortal | La de la fiebre amarilla está contraindicada; las demás vivas no se recomiendan [1] |
+| Anticoagulantes orales | Variabilidad de la coagulación con la quimioterapia | Controlar el INR con más frecuencia [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

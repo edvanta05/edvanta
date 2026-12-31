@@ -42,9 +42,12 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- No se recomienda usar corticoides sistémicos ni inmunosupresores antes de iniciar, salvo en dosis fisiológicas; después sí se usan para tratar las reacciones inmunomediadas [1].
 - Reacciones adversas inmunomediadas: evaluar para confirmar la causa; según la gravedad, suspender e iniciar corticoides o terapia endocrina [1].
 - Tras mejorar a grado 1 o menos, reducir los corticoides de forma progresiva [1].
+- Vigilar pulmón, hígado, intestino, riñón, piel, corazón, tiroides, suprarrenales, hipófisis y glucosa: puede debutar una diabetes tipo 1 con cetoacidosis y la miocarditis puede ser mortal [1].
 - Reacciones relacionadas con la perfusión [1].
+- Anticoncepción eficaz durante el tratamiento y al menos 3 meses después de la última dosis; no se recomienda en el embarazo [1].
 - Trazabilidad: registrar la marca y el número de lote del producto administrado [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.

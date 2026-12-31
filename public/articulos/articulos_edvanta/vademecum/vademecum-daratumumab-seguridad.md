@@ -43,8 +43,10 @@ Contraindicaciones según la ficha técnica [1]:
 Advertencias principales:
 
 - Reacciones relacionadas con la perfusión: control durante toda la perfusión y después, hasta que remitan los síntomas [1].
-- Interferencia con la prueba de Coombs indirecta, que puede persistir tras la última dosis: tipificar y cribar al paciente antes de iniciar [1].
-- Reactivación del virus de la hepatitis B, algunos casos mortales [1].
+- Interferencia con la prueba de Coombs indirecta, que puede persistir hasta 6 meses tras la última dosis: tipificar y cribar al paciente antes de iniciar [1].
+- Reactivación del virus de la hepatitis B, algunos casos mortales: hacer la prueba a todos los pacientes antes de iniciar y vigilar durante el tratamiento y al menos 6 meses después si es positiva; suspender si se reactiva [1].
+- Neutropenia y trombocitopenia: hemogramas periódicos; considerar profilaxis contra el herpes zóster [1].
+- Anticoncepción eficaz durante el tratamiento y 3 meses después [1].
 - Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -55,6 +57,7 @@ Advertencias principales:
 | --- | --- | --- |
 | Interacciones farmacocinéticas | No se esperan: es un anticuerpo monoclonal y se elimina por catabolismo | Sin ajuste por esta vía [1] |
 | Pruebas de compatibilidad sanguínea | Coombs indirecta positiva por unión al CD38 de los eritrocitos | Avisar al banco de sangre antes de cualquier transfusión [1] |
+| Electroforesis e inmunofijación de proteínas | Puede dar un falso positivo de proteína monoclonal | Tenerlo en cuenta al valorar la respuesta completa [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

@@ -43,6 +43,7 @@ Contraindicaciones y precauciones [1,2]:
 - Menores de 8 años, salvo indicaciones graves.
 - Insuficiencia hepática o renal grave: valorar ajuste.
 - Miastenia grave: puede empeorar.
+- Lupus eritematoso sistémico: evitar las tetraciclinas.
 
 Advertencias: fotosensibilidad, esofagitis, hipertensión intracraneal, coloración dental, hepatotoxicidad y colitis por C. difficile [1,2].
 
@@ -52,11 +53,14 @@ Advertencias: fotosensibilidad, esofagitis, hipertensión intracraneal, coloraci
 
 | Medicamento o sustancia | Efecto | Qué hacer |
 | --- | --- | --- |
-| Antiácidos, hierro, calcio, zinc | Reducen la absorción | Separar al menos 2 horas [1] |
-| Warfarina | Aumento del INR | Controlar el INR [1] |
-| Fenitoína, carbamazepina, rifampicina | Reducen la concentración de doxiciclina | Vigilar eficacia [1] |
+| Antiácidos, hierro, calcio, magnesio, zinc y bismuto | Reducen la absorción | Separar 2 a 3 horas [1] |
+| Warfarina y otros anticoagulantes | Más efecto anticoagulante | Controlar el INR y reducir la dosis del anticoagulante si hace falta [1] |
+| Fenitoína, fenobarbital, carbamazepina, rifampicina y consumo crónico de alcohol | Reducen la concentración de doxiciclina | Vigilar eficacia [1] |
 | Isotretinoína | Mayor riesgo de hipertensión intracraneal | Evitar combinación [1] |
-| Penicilinas | Posible antagonismo | Evitar combinaciones innecesarias [2] |
+| Litio, digoxina y teofilina | Sube su concentración | Vigilar niveles y toxicidad [1] |
+| Metotrexato y ergotamínicos | Más efectos tóxicos | Vigilar toxicidad [1] |
+| Anticonceptivos orales | Pueden perder eficacia | Informar a la paciente [1] |
+| Penicilinas | Posible antagonismo | Evitar usarlas juntas [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -73,7 +77,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: se evita por el riesgo de afectación ósea y dental fetal; se usa solo en infecciones graves sin alternativa [1,2].
-- Lactancia: pasa en pequeñas cantidades; la decisión debe ser médica [1].
+- Lactancia: pasa a la leche; la ficha técnica indica evitarla [1].
 - Niños menores de 8 años: evitar salvo indicaciones graves [1,2].
 
 ## Cómo documentar una señal de seguridad
@@ -107,4 +111,4 @@ Lee [la monografía de Doxiciclina](/vademecum/doxiciclina), revisa el curso o l
 ## Referencias
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Doxiciclina Normon 100 mg comprimidos recubiertos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/47077/FT_47077.html](https://cima.aemps.es/cima/dochtml/ft/47077/FT_47077.html)
-2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/9789240080379](https://www.who.int/publications/i/item/9789240080379)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04)

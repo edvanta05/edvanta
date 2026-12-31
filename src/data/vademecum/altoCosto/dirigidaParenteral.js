@@ -321,6 +321,7 @@ export const DIRIGIDA_PARENTERAL = [
     int: [
       ANTICUERPO,
       ['Pruebas de compatibilidad sanguínea', 'Coombs indirecta positiva por unión al CD38 de los eritrocitos', 'Avisar al banco de sangre antes de cualquier transfusión [FT]'],
+      ['Electroforesis e inmunofijación de proteínas', 'Puede dar un falso positivo de proteína monoclonal', 'Tenerlo en cuenta al valorar la respuesta completa [FT]'],
     ],
     est: [
       ['MMY3008 (MAIA)', 'Mieloma de nuevo diagnóstico no candidato a trasplante', 'Fase III: con lenalidomida y dexametasona [FT]'],

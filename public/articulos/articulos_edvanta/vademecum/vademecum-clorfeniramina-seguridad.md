@@ -38,10 +38,19 @@ La seguridad de Clorfeniramina (dexclorfeniramina) se lee junto a su clase (Anti
 
 Contraindicada en [1]:
 
-- Menores de 2 años, recién nacidos y prematuros.
+- Hipersensibilidad al principio activo.
+- Recién nacidos y prematuros.
 - Uso de IMAO o en las 2 semanas siguientes a suspenderlos.
+
+En menores de 2 años se desaconseja: seguridad y eficacia no establecidas [1].
+
+Usar con precaución en [1]:
+
 - Glaucoma de ángulo estrecho o presión intraocular elevada.
 - Hipertrofia prostática u obstrucción del cuello de la vejiga.
+- Hipertiroidismo, úlcera péptica estenosante u obstrucción piloroduodenal.
+- Enfermedad cardiovascular, incluida la hipertensión.
+- Mayores de 60 años: más sensibles al mareo, la sedación y la hipotensión.
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -49,9 +58,9 @@ Contraindicada en [1]:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| IMAO | Contraindicado | No combinar [1] |
+| IMAO | Hipotensión grave y más efectos anticolinérgicos | Contraindicado, también 2 semanas después de suspenderlos [1] |
 | Alcohol, tricíclicos, barbitúricos, otros depresores | Suma de sedación | Evitar [1] |
-| Anticoagulantes orales | Interacción descrita | Vigilar [1] |
+| Anticoagulantes orales | Puede disminuir su efecto | Controlar y ajustar la dosis del anticoagulante si hace falta [1] |
 | Pruebas cutáneas de alergia | Falsos negativos | Suspender 48 horas antes [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
