@@ -650,7 +650,7 @@ for (const p of [...GRUPOS_VADEMECUM, ...MONOGRAFIAS]) {
     robots: robotsDePaginaDelVademecum(p),
     fecha: p.actualizado,
     mainEntity: entidad,
-    ...(p.revisor ? { reviewedBy: { '@type': 'Person', name: p.revisor, ...(p.revisorUrl ? { url: p.revisorUrl } : {}) } } : {}),
+    ...(p.revisor ? { reviewedBy: [{ '@type': 'Person', name: p.revisor, ...(p.revisorUrl ? { url: p.revisorUrl } : {}) }, ...(p.segundoRevisor ? [{ '@type': 'Person', name: p.segundoRevisor }] : [])] } : {}),
     enlaces: [['Vademécum', '/vademecum'], ...(grupo ? [[grupo.nombre, `/vademecum/${grupo.slug}`]] : [])],
     relatedLink: urlsAbsolutas([...clases.clases, ...clases.cursos]),
     // + los artículos de estudio de la monografía (src/lib/articulosRelacionados.js).

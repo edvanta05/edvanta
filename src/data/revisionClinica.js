@@ -1,4 +1,5 @@
 import { LINKEDIN_URL } from '../config/links.js';
+import { MONOGRAFIAS_FIN_DE_ANO, REVISION_FIN_DE_ANO } from './revisionFinDeAno2026.js';
 
 /**
  * ============================================================
@@ -847,4 +848,7 @@ export const REVISION_VADEMECUM = Object.fromEntries([
 ].map((slug) => [slug, KARLA_REVISORA_2026_11_22])).concat([
   // 3-dic-2026: monografía actualizada con la ficha AEMPS de octubre de 2026.
   'butilescopolamina',
-].map((slug) => [slug, KARLA_2026_12_03])));
+].map((slug) => [slug, KARLA_2026_12_03])).concat(
+  // 31-dic-2026: monografías corregidas, leídas por Karla y Juan Guillermo.
+  MONOGRAFIAS_FIN_DE_ANO.map((slug) => [slug, REVISION_FIN_DE_ANO]),
+));

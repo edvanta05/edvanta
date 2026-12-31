@@ -28,10 +28,13 @@ export function entidadAutor(articulo = {}) {
 export function entidadRevisor(articulo = {}) {
   if (!articulo.revisor) return null;
   const esKarla = String(articulo.revisor).toLowerCase().includes('karla');
-  return {
+  const primero = {
     '@type': 'Person',
     name: articulo.revisor,
     ...(esKarla ? { url: AUTORA_URL, sameAs: LINKEDIN_URL } : {}),
   };
+  return articulo.segundoRevisor
+    ? [primero, { '@type': 'Person', name: articulo.segundoRevisor }]
+    : primero;
 }
 

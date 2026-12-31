@@ -17,6 +17,7 @@ import { BLOG_EDVANTA } from './blogEdvanta.js';
 import { ARTICULOS_FST50 } from './articulosFst50.js';
 import { INDUSTRIA_CURSOS_50 } from './industriaCursos50.js';
 import { REVISION_CLINICA } from './revisionClinica.js';
+import { revisionFinDeAno } from './revisionFinDeAno2026.js';
 import { NOTICIAS_REESCRITAS } from './noticiasReescritas.js';
 import { BLOG_MEJORES_CURSOS } from './blogMejoresCursos.js';
 import { ARTICULOS_COMUNIDAD_WEBINARS } from './articulosComunidadWebinars.js';
@@ -1529,6 +1530,8 @@ export const articulos = [
   ...(REVISION_CLINICA[a.slug] || {}),
   // Noticias del INVIMA reescritas con contenido propio (noticiasReescritas.js).
   ...(NOTICIAS_REESCRITAS[a.slug] || {}),
+  // Correcciones del 31 de diciembre de 2026, leídas por Karla y Juan Guillermo.
+  ...revisionFinDeAno(a),
 // Cabecera por tema o comunidad en vez de la foto genérica (imagenDeArticulo.js).
 }));
 

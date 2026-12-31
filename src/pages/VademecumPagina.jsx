@@ -153,7 +153,7 @@ export default function VademecumPagina() {
           inLanguage: 'es-CO',
           audience: { '@type': 'MedicalAudience', audienceType: 'Profesionales de la salud' },
           dateModified: p.actualizado,
-          ...(revisada ? { lastReviewed: p.reviewedAt, reviewedBy: { '@type': 'Person', name: p.revisor, ...(p.revisorUrl ? { url: p.revisorUrl } : {}) } } : {}),
+          ...(revisada ? { lastReviewed: p.reviewedAt, reviewedBy: [{ '@type': 'Person', name: p.revisor, ...(p.revisorUrl ? { url: p.revisorUrl } : {}) }, ...(p.segundoRevisor ? [{ '@type': 'Person', name: p.segundoRevisor }] : [])] } : {}),
           ...(relatedLink.length ? { relatedLink } : {}),
           about: jsonLdDePagina(p, { hijos }),
         },
@@ -210,7 +210,7 @@ export default function VademecumPagina() {
           titulo={conBajada ? <>{nombre}<span className="es-oculto">: {resto.join(': ')}</span></> : p.titulo}
           texto={p.resumen}
           datos={p.tipo !== 'grupo' && p.clase ? [[Pill, p.clase]] : []}
-          nota={<>Para profesionales de la salud · Actualizado el {fecha(p.actualizado)} · {revisada ? <>Revisado por {p.revisor} el {fecha(p.reviewedAt)}</> : 'En revisión clínica'}{pacientes ? <> · Para pacientes: <Link to={pacientes.url}>{pacientes.titulo}</Link></> : null}</>}
+          nota={<>Para profesionales de la salud · Actualizado el {fecha(p.actualizado)} · {revisada ? <>Revisado por {p.revisor}{p.segundoRevisor ? `, y por ${p.segundoRevisor},` : ''} el {fecha(p.reviewedAt)}</> : 'En revisión clínica'}{pacientes ? <> · Para pacientes: <Link to={pacientes.url}>{pacientes.titulo}</Link></> : null}</>}
         >
           <BuscadorVademecum />
         </Encabezado>
