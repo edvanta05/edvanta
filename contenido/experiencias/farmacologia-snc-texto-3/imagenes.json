@@ -1,0 +1,182 @@
+{
+  "/img/clases/canal-de-sodio-con-carbamazepina-y-lacosamida.webp": {
+    "alto": 270,
+    "ancho": 700,
+    "archivo": "41467_2023_38942_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Wu Q, Huang J, Fan X, et al. Nat Commun. 2023;14:3224, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41467-023-38942-3"
+    },
+    "pmcid": "PMC10239435",
+    "recorte": "0,200,700,470"
+  },
+  "/img/clases/cenobamato-en-el-canal-de-sodio.webp": {
+    "alto": 318,
+    "ancho": 778,
+    "archivo": "ijms-26-00358-g002.jpg",
+    "credito": {
+      "fuente": "Şulea TA, Draga S, Mernea M, et al. Int J Mol Sci. 2025;26(1):358, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms26010358"
+    },
+    "pmcid": "PMC11720074",
+    "recorte": "0,0,778,318"
+  },
+  "/img/clases/cyp3a4-con-tres-moleculas-de-cafeina.webp": {
+    "alto": 355,
+    "ancho": 462,
+    "archivo": "gr3.jpg",
+    "credito": {
+      "fuente": "Sevrioukova IF. J Biol Chem. 2023;299(9):105117, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.jbc.2023.105117"
+    },
+    "pmcid": "PMC10470200",
+    "recorte": "0,0,462,355"
+  },
+  "/img/clases/electrocardiograma-con-fenitoina-alta.webp": {
+    "alto": 365,
+    "ancho": 750,
+    "archivo": "cureus-0013-00000014381-i02.jpg",
+    "credito": {
+      "fuente": "Iftikhar H, Bashir K. Cureus. 2021;13(4):e14381, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.14381"
+    },
+    "pmcid": "PMC8106893",
+    "recorte": null
+  },
+  "/img/clases/electroencefalograma-punta-onda-generalizada.webp": {
+    "alto": 258,
+    "ancho": 783,
+    "archivo": "neurolint-18-00122-g001.jpg",
+    "credito": {
+      "fuente": "Almarwani RAS, Alkalbi AMB, Perez JT. Neurol Int. 2026;18(7):122, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/neurolint18070122"
+    },
+    "pmcid": "PMC13415200",
+    "recorte": "2,40,785,298"
+  },
+  "/img/clases/esclerosis-mesial-temporal-resonancia.webp": {
+    "alto": 916,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000052380-i05.jpg",
+    "credito": {
+      "fuente": "Mengstu A, Chakko MN, Salisbury B, et al. Cureus. 2024;16(1):e52380, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.52380"
+    },
+    "pmcid": "PMC10868631",
+    "recorte": "0,0,750,916"
+  },
+  "/img/clases/fracturas-vertebrales-en-mujer-joven.webp": {
+    "alto": 345,
+    "ancho": 650,
+    "archivo": "CRIOG2020-8836583.001.jpg",
+    "credito": {
+      "fuente": "Bazgir N, Shafiei E, Hashemi N, et al. Case Rep Obstet Gynecol. 2020;2020:8836583, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2020/8836583"
+    },
+    "pmcid": "PMC7676963",
+    "recorte": null
+  },
+  "/img/clases/hla-b1502-modelo-con-epoxido.webp": {
+    "alto": 470,
+    "ancho": 724,
+    "archivo": "JIR2018-5086503.005.jpg",
+    "credito": {
+      "fuente": "Simper GS, Hò GGT, Celik AA, et al. J Immunol Res. 2018;2018:5086503, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2018/5086503"
+    },
+    "pmcid": "PMC6158965",
+    "recorte": null
+  },
+  "/img/clases/implante-anticonceptivo-radiografia-y-ecografia.webp": {
+    "alto": 394,
+    "ancho": 800,
+    "archivo": "cureus-0011-00000003835-i01.jpg",
+    "credito": {
+      "fuente": "Johnson TZ, Annis T, Kennedy A, et al. Cureus. 2019;11(1):e3835, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.3835"
+    },
+    "pmcid": "PMC6411344",
+    "recorte": null
+  },
+  "/img/clases/levetiracetam-dentro-de-sv2a.webp": {
+    "alto": 241,
+    "ancho": 530,
+    "archivo": "41467_2025_65781_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Pidathala S, Chen X, Dai Y, et al. Nat Commun. 2025;16:10748, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41467-025-65781-1"
+    },
+    "pmcid": "PMC12663137",
+    "recorte": "0,212,530,453"
+  },
+  "/img/clases/manos-moradas-tras-fenitoina-intravenosa.webp": {
+    "alto": 553,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000023958-i03.jpg",
+    "credito": {
+      "fuente": "Perez Del Nogal G, Rodaniche A, Saragadam SD. Cureus. 2022;14(4):e23958, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.23958"
+    },
+    "pmcid": "PMC9085657",
+    "recorte": "0,0,750,553"
+  },
+  "/img/clases/mielomeningocele-ecografia-prenatal.webp": {
+    "alto": 640,
+    "ancho": 610,
+    "archivo": "cureus-0018-00000117231-i01.webp",
+    "credito": {
+      "fuente": "Khadka A, Regmi P, Saroj Raj KC. Cureus. 2026;18(9):e117231, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.117231"
+    },
+    "pmcid": "PMC13722087",
+    "recorte": "990,0,1600,640"
+  },
+  "/img/clases/neurocisticercosis-resonancia-y-tomografia.webp": {
+    "alto": 513,
+    "ancho": 741,
+    "archivo": "pathogens-11-01212-g001.jpg",
+    "credito": {
+      "fuente": "Del Brutto OH. Pathogens. 2022;11(10):1212, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pathogens11101212"
+    },
+    "pmcid": "PMC9607454",
+    "recorte": null
+  },
+  "/img/clases/stevens-johnson-por-carbamazepina-antebrazo.webp": {
+    "alto": 369,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000028917-i01.jpg",
+    "credito": {
+      "fuente": "Batool S, Voloshyna D, Usama M, et al. Cureus. 2022;14(9):e28917, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.28917"
+    },
+    "pmcid": "PMC9547122",
+    "recorte": null
+  },
+  "/img/clases/taquicardia-por-sobredosis-de-lacosamida.webp": {
+    "alto": 497,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000029547-i02.jpg",
+    "credito": {
+      "fuente": "Marcellino C, Ransom CC, Wijdicks EF. Cureus. 2022;14(9):e29547, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.29547"
+    },
+    "pmcid": "PMC9594684",
+    "recorte": null
+  }
+}
