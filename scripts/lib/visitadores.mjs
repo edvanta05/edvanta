@@ -1,7 +1,8 @@
 /**
  * Junta y revisa las clases cortas para visitadores médicos. Cada cifra tiene
  * que estar en su clase larga, en un texto que cite la misma fuente, o en una
- * fuente propia del curso corto (FUENTES, con la cita y lo que dice).
+ * fuente propia del curso corto (FUENTES, con la cita y lo que dice). Los
+ * productos sin clases largas solo usan FUENTES.
  */
 import { existsSync } from 'node:fs';
 import path from 'node:path';
@@ -18,21 +19,21 @@ const textos = (x) => (typeof x === 'string' ? [x] : Array.isArray(x) ? x.flatMa
 const citas = (t) => [...String(t).matchAll(/\[([a-z]?\d+(?:,[a-z]?\d+)*)\]/g)].flatMap((m) => m[1].split(','));
 const cifras = (t) => [...String(t).replace(CITA, '').matchAll(/\d+(?:[.,]\d+)*/g)].map((m) => m[0].replace(/^(\d+)\.(\d{3})$/, '$1$2').replace(/,0$/, ''));
 const palabras = (t) => String(t).replace(CITA, '').trim().split(/\s+/).length;
-const cuenta = { uno: '1', dos: '2', tres: '3', cuatro: '4', cinco: '5', seis: '6', doce: '12' };
-const enLetras = (t) => String(t).replace(/\b(uno|dos|tres|cuatro|cinco|seis|doce)\b/gi, (w) => `${w} ${cuenta[w.toLowerCase()]}`);
+const cuenta = { uno: '1', dos: '2', tres: '3', cuatro: '4', cinco: '5', seis: '6', siete: '7', ocho: '8', nueve: '9', diez: '10', once: '11', doce: '12', quince: '15', noventa: '90' };
+const enLetras = (t) => String(t).replace(/\b(uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|noventa)\b/gi, (w) => `${w} ${cuenta[w.toLowerCase()]}`);
 
 export async function cargar(id) {
   const m = await import(`../../contenido/visitadores/${id}.mjs`);
   const largas = [];
-  for (const [u] of m.UNIDADES.entries()) largas.push((await import(`../../contenido/experiencias/${m.CURSO.fuente}-${u + 1}/index.mjs`)).CLASES);
+  if (m.CURSO.fuente) for (const [u] of m.UNIDADES.entries()) largas.push((await import(`../../contenido/experiencias/${m.CURSO.fuente}-${u + 1}/index.mjs`)).CLASES);
   let n = 0;
-  const unidades = m.UNIDADES.map((u, k) => ({ ...u, n: k + 1, clases: u.clases.map((c) => ({ ...c, n: (n += 1), larga: largas[c.de[0] - 1][c.de[1] - 1] })) }));
+  const unidades = m.UNIDADES.map((u, k) => ({ ...u, n: k + 1, clases: u.clases.map((c) => ({ ...c, n: (n += 1), larga: c.de ? largas[c.de[0] - 1][c.de[1] - 1] : { referencias: [] } })) }));
   return { curso: m.CURSO, unidades, derivadas: m.DERIVADAS || {}, propias: m.FUENTES || {} };
 }
 
 export function revisar({ curso, unidades, derivadas, propias }) {
   const f = [];
-  const bolsas = unidades.flatMap((u) => u.clases.map((c) => { const { referencias, presentaciones, keywords, ...resto } = c.larga; const t = [...textos(resto), ...Object.entries(propias).flatMap(([k, x]) => x.dice.map((d) => `${d} [${k}]`))].map(enLetras); return { t, n: new Set(t.flatMap(cifras)) }; }));
+  const bolsas = unidades.flatMap((u) => u.clases.map((c) => { const { referencias, presentaciones, keywords, ...resto } = c.larga; const t = [...textos(resto), ...Object.entries(propias).flatMap(([k, x]) => x.dice.map((d) => `${d.es || d} [${k}]`))].map(enLetras); return { t, n: new Set(t.flatMap(cifras)) }; }));
   const todas = new Set(bolsas.flatMap((b) => [...b.n]));
   const minutos = MOMENTOS.reduce((s, m) => s + m.min, 0);
   if (minutos !== 15) f.push(`Los momentos suman ${minutos} minutos y no 15.`);
