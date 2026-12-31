@@ -1,104 +1,136 @@
-## ¿Por qué importa la presión alta en el embarazo?
-La presión alta durante el embarazo puede afectar a la gestante y al bebé, y es una de las principales causas de complicaciones graves en el embarazo. La Organización Mundial de la Salud (OMS) estima que la preeclampsia afecta a entre el 3 % y el 8 % de quienes dan a luz en el mundo, y que los trastornos hipertensivos del embarazo causan alrededor del 16 % de las muertes maternas: unas 42.000 muertes en 2023.
+En el embarazo, la presión está alta desde 140/90 mmHg [1]. Si mide eso, consulte el mismo día aunque se sienta bien. **Si además tiene dolor de cabeza fuerte, visión borrosa, dolor en la parte alta del abdomen o falta de aire, o si la presión llega a 160/110, llame al 123 o vaya a urgencias:** puede ser preeclampsia.
 
-La buena noticia es que los controles prenatales permiten detectarla a tiempo. Medir la presión en cada control y conocer las señales de alarma salva vidas.
+> **En resumen**
+>
+> - La preeclampsia aparece después de la semana 20 y también después del parto [2].
+> - Muchas veces no se siente. Por eso se mide la presión en cada control.
+> - Losartán, enalapril y similares pueden dañar al bebé: si queda en embarazo, llame a su médico **hoy** para retirarlos y cambiarlos [3,4].
+> - El riesgo sigue hasta unas 6 semanas después del parto [1].
 
-## Tipos de presión alta en el embarazo
-Durante el embarazo se habla de presión alta cuando la presión es de 140/90 mmHg o más. Según MedlinePlus, de la Biblioteca Nacional de Medicina de Estados Unidos, hay cuatro situaciones:
+## Señales de alarma: vaya a urgencias
 
-| Tipo | Cuándo aparece | Qué la caracteriza |
-|---|---|---|
-| Hipertensión crónica | Antes del embarazo o antes de la semana 20 | La persona ya tenía presión alta, a veces sin saberlo |
-| Hipertensión gestacional | Después de la semana 20 | Presión alta sin signos de daño en órganos; suele desaparecer en las 12 semanas siguientes al parto |
-| Preeclampsia | Después de la semana 20, o después del parto | Presión alta con signos de daño en órganos como el hígado o los riñones, o proteína en la orina |
-| Eclampsia | Como complicación de la preeclampsia | Convulsiones o coma; es una emergencia |
+**Llame al 123 o vaya a urgencias, si puede a un hospital donde atiendan partos,** si durante el embarazo o en las 6 semanas siguientes al parto tiene [1,5]:
 
-La hipertensión crónica también puede complicarse con preeclampsia. Y existe una forma rara y muy grave, el síndrome HELLP, que afecta la sangre y el hígado.
+- presión de 160/110 mmHg o más, aunque no tenga síntomas;
+- dolor de cabeza fuerte que no se quita;
+- visión borrosa, luces o manchas en la vista;
+- dolor en la parte alta del abdomen o en el hombro derecho;
+- dificultad para respirar;
+- náuseas o vómito en la segunda mitad del embarazo;
+- hinchazón repentina de la cara o las manos, o aumento de peso en pocos días;
+- orinar mucho menos;
+- convulsiones, desmayo o confusión;
+- sangrado vaginal, o si siente que el bebé se mueve menos.
 
-## Preeclampsia: qué es y a quién le da
-La preeclampsia es un aumento de la presión después de la semana 20 del embarazo, acompañado de proteína en la orina o de signos de daño en otros órganos. Suele aparecer en el último trimestre, pero también puede presentarse después del parto, por lo general en las primeras 48 horas y hasta 6 semanas después: es la preeclampsia posparto.
+Diga desde la entrada que está embarazada o que tuvo un bebé hace poco. No espere al próximo control ni tome algo para el dolor de cabeza y se acueste a ver si pasa.
 
-Según la OMS y MedlinePlus, el riesgo es mayor en:
-- El primer embarazo.
-- Quienes tuvieron preeclampsia en un embarazo anterior.
-- Embarazos múltiples (gemelos o más).
-- Obesidad.
-- Edad mayor de 35 años.
-- Presión alta, diabetes o enfermedad renal antes del embarazo.
-- Antecedentes de preeclampsia en la familia.
-
-### Complicaciones
-Sin control, la preeclampsia puede causar eclampsia (convulsiones), síndrome HELLP, daño en los riñones, el hígado o el cerebro, desprendimiento de la placenta, parto prematuro, bajo peso al nacer y, en los casos más graves, la muerte de la gestante o del bebé.
-
-## Señales de alarma: consulte de inmediato
-Muchas veces la preeclampsia no da síntomas, por eso la presión se mide en cada control. Vaya a urgencias o comuníquese de inmediato con su equipo de salud si, durante el embarazo o en las semanas después del parto, tiene:
-- Dolor de cabeza intenso que no se quita o empeora.
-- Visión borrosa, ver luces o puntos.
-- Dolor en la parte alta del abdomen, sobre todo del lado derecho o debajo de las costillas.
-- Náuseas o vómito después del primer trimestre.
-- Hinchazón súbita de la cara o las manos, o aumento rápido de peso.
-- Dificultad para respirar.
-- Orinar menos de lo habitual.
-- Convulsiones.
+**Si una mujer embarazada convulsiona,** llame al 123, acuéstela de lado, quite los objetos cercanos y no le meta nada en la boca [6].
 
 ![Resonancia de un cerebro vista desde arriba. En la parte de atrás, a los dos lados, hay zonas más claras de lo normal.](/img/clases/cerebro-inflamado-en-eclampsia-resonancia.webp)
 
 *Resonancia de una mujer con preeclampsia grave que llegó a convulsionar. Las zonas claras de atrás son cerebro hinchado, un cambio que suele mejorar con tratamiento a tiempo. Por eso el dolor de cabeza con luces en la vista no espera. Imagen: [Trent AR, Parry JW, Yokley JE, et al. Cureus. 2022;14(3):e23659, figura 1](https://doi.org/10.7759/cureus.23659). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es). Se convirtió a formato web.*
 
+## Tipos de presión alta en el embarazo
+
+| Tipo | Cuándo aparece | Qué la caracteriza |
+|---|---|---|
+| Hipertensión crónica | Antes del embarazo o antes de la semana 20 | Ya estaba, a veces sin saberse |
+| Hipertensión gestacional | Después de la semana 20 | Sin daño en órganos; suele irse en las 12 semanas siguientes al parto |
+| Preeclampsia | Después de la semana 20 o después del parto | Presión alta con proteína en la orina o daño en órganos como el hígado o los riñones |
+| Eclampsia | Complica la preeclampsia | Convulsiones o coma |
+
+La hipertensión crónica también puede complicarse con preeclampsia. Y hay una forma rara y muy grave, el síndrome HELLP, que daña el hígado y las células de la sangre [7].
+
+La preeclampsia afecta a entre el 3 % y el 8 % de las mujeres que dan a luz en el mundo [2]. La mayoría se recupera, sobre todo si se descubre a tiempo.
+
+## Quién tiene más riesgo de preeclampsia
+
+El riesgo es mayor en [1,2]:
+
+- el primer embarazo;
+- quien ya tuvo preeclampsia o tiene una mamá o hermana que la tuvo;
+- embarazos de gemelos o más;
+- obesidad;
+- mujeres mayores de 35 años;
+- presión alta, diabetes, enfermedad de los riñones o lupus antes del embarazo.
+
+Tener un factor de riesgo no significa que le vaya a dar. Y puede aparecer sin ninguno.
+
 ## ¿Se puede prevenir?
-No existe una forma segura de prevenir la preeclampsia en todos los casos, pero hay medidas que reducen el riesgo en algunas personas:
-- **Aspirina en dosis baja.** La OMS la recomienda en quienes tienen riesgo alto, iniciada antes de la semana 20 o cuando empiezan los controles. **No la empiece por su cuenta:** solo con indicación de su médico, que decide si la necesita, la dosis y cuándo suspenderla.
-- **Calcio.** La OMS recomienda suplementos de calcio durante el embarazo donde la alimentación aporta poco calcio. Su médico le dirá si lo necesita.
-- **Controles prenatales desde el inicio,** con medición de la presión y examen de orina.
+
+No hay una forma segura de evitarla [2], pero esto baja el riesgo en algunas mujeres:
+
+- **Aspirina en dosis baja.** Se recomienda cuando el riesgo es alto [2]. En la guía británica se empieza desde la semana 12 [8]. **No la tome por su cuenta:** pregunte en el primer control si la necesita.
+- **Calcio,** si su alimentación aporta poco [2].
+- **Control prenatal desde el inicio,** con medición de la presión y examen de orina.
 
 ## Medicamentos para la presión en el embarazo
-Si usted tiene presión alta y planea un embarazo, hable con su médico **antes** de buscarlo, porque algunos medicamentos deben cambiarse:
-- **Losartán, valsartán y otros «sartanes», y enalapril, captopril y otros IECA:** no deben usarse en el embarazo, porque pueden dañar al bebé. Las fichas técnicas del [losartán](/articulos/losartan-para-que-sirve) y del [enalapril](/articulos/enalapril-para-que-sirve) los contraindican en el segundo y el tercer trimestre y no recomiendan iniciarlos durante el embarazo.
-- **Hidroclorotiazida:** según la ficha técnica consultada, está contraindicada en el embarazo. Lea más en [hidroclorotiazida: para qué sirve](/articulos/hidroclorotiazida-para-que-sirve).
-- **Amlodipino:** su seguridad en el embarazo no está establecida; se usa solo si no hay una alternativa más segura. Lea más en [amlodipino: para qué sirve](/articulos/amlodipino-para-que-sirve).
 
-Para tratar la presión alta durante el embarazo, la OMS considera opciones razonables la metildopa y los betabloqueadores; otras guías incluyen el labetalol y el nifedipino. El médico escoge según cada caso.
+| Medicamento | Qué dicen las fuentes |
+|---|---|
+| [Losartán](/articulos/losartan-para-que-sirve) y otros «sartanes»; [enalapril](/articulos/enalapril-para-que-sirve) y otros terminados en «pril» | No se usan. Hay que interrumpirlos de inmediato cuando se confirma el embarazo y pasar a otro [3,4] |
+| [Hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve) | Contraindicada en el embarazo [9] |
+| [Amlodipino](/articulos/amlodipino-para-que-sirve) | Su seguridad no está establecida; solo si no hay otra opción más segura [10] |
+| Labetalol, nifedipino, metildopa | Son las opciones de la guía británica; el médico elige [8] |
 
-**Si queda en embarazo mientras toma un medicamento para la presión, no lo suspenda por su cuenta:** consulte de inmediato para que lo cambien por uno adecuado. Suspenderlo de golpe también es un riesgo.
+**Si toma medicamentos para la presión y cree que está embarazada:**
+
+1. Hágase la prueba ya.
+2. Llame a su médico o a su EPS **el mismo día**, o vaya a atención prioritaria. Diga qué toma y cuántas semanas cree que tiene.
+3. El cambio se hace rápido: la guía británica pide retirar estos medicamentos en máximo 2 días hábiles y ofrecer otro [8]. Así ni el bebé sigue expuesto ni usted queda sin tratamiento.
+
+Si está planeando un embarazo, hable de esto antes de buscarlo.
 
 ## Medirse la presión en casa durante el embarazo
-Si su médico se lo indica, medir la presión en casa ayuda a detectar a tiempo una subida. Use un tensiómetro automático de brazo, con el brazalete de su talla, y siga la técnica de [cómo tomar la presión arterial en casa](/articulos/como-tomar-la-presion-arterial-en-casa). Pregunte a su médico a partir de qué cifra debe consultar de inmediato.
+
+Si se lo indican, use un tensiómetro de brazo con el brazalete de su talla y siga [esta técnica](/articulos/como-tomar-la-presion-arterial-en-casa). Con 140/90 o más, descanse unos minutos y repita. Si sigue igual, consulte ese día. Con 160/110 o más, o con cualquier señal de alarma, vaya a urgencias.
 
 ## Después del parto
-- La presión alta del embarazo suele normalizarse en las semanas siguientes al parto, pero la preeclampsia puede aparecer o empeorar después de dar a luz. Esté pendiente de las señales de alarma hasta 6 semanas después.
-- Si toma medicamentos para la presión y está lactando, el médico escogerá uno compatible con la lactancia.
-- Haber tenido hipertensión gestacional o preeclampsia aumenta el riesgo de presión alta y enfermedad del corazón en el futuro. Cuéntelo en sus controles y mida su presión con regularidad, incluso años después.
 
-Para conocer los valores de referencia fuera del embarazo, lea [presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad), y para el panorama completo, [presión alta: valores, síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla).
+- La presión suele subir en los primeros días o semanas después del parto. Siga midiéndola y no deje los medicamentos sin hablar con su médico [5].
+- La preeclampsia posparto casi siempre aparece en las primeras 48 horas, pero el riesgo dura hasta 6 semanas [1].
+- Si está lactando, pida un medicamento compatible con la lactancia.
+- Haber tenido preeclampsia aumenta el riesgo futuro de presión alta y de enfermedad del corazón y los riñones [1]. Cuéntelo en todas sus consultas y mídase la presión cada año.
+
+Para conocer los valores fuera del embarazo, lea [presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad).
 
 Este contenido es educativo y no reemplaza el control prenatal ni la consulta médica.
+
+## Para estudiantes y profesionales de la salud
+
+Practique con el [caso clínico de preeclampsia](/casos-clinicos/preeclampsia).
 
 ## Preguntas frecuentes
 
 ### ¿Cuál es la presión normal en el embarazo?
 
-Durante el embarazo se considera presión alta una cifra de 140/90 mmHg o más. Tu equipo de salud vigila la presión en cada control y te dirá cuál es tu meta si tienes hipertensión.
+Por debajo de 140/90 mmHg no se considera hipertensión. Una meta frecuente cuando ya hay tratamiento es 135/85 o menos [8]. Pregunte cuál es la suya.
 
 ### ¿Cuáles son los primeros síntomas de la preeclampsia?
 
-Con frecuencia no hay síntomas al comienzo; por eso se mide la presión y se hace examen de orina en cada control. Cuando aparecen, los más comunes son la hinchazón de la cara y las manos, el dolor de cabeza intenso, la visión borrosa y el dolor en la parte alta del abdomen.
+Con frecuencia no hay ninguno. Cuando aparecen, los más comunes son dolor de cabeza fuerte, cambios en la visión, dolor en la parte alta del abdomen e hinchazón de la cara y las manos [2].
 
-### ¿Puedo tomar losartán o enalapril en el embarazo?
+### ¿La hinchazón de los pies es preeclampsia?
 
-No. No deben usarse en el embarazo porque pueden dañar al bebé. Si los tomas y planeas un embarazo o quedas en embarazo, consulta pronto para cambiarlos, sin suspenderlos por tu cuenta.
+La hinchazón de pies y tobillos es normal en el embarazo [1]. Preocupa más la que sale de repente en la cara o las manos. Si duda, mídase la presión ese mismo día.
 
-### ¿La preeclampsia puede aparecer después del parto?
+### Tomé losartán o enalapril sin saber que estaba embarazada. ¿Qué hago?
 
-Sí. La preeclampsia posparto suele presentarse en las primeras 48 horas, pero el riesgo dura hasta unas 6 semanas. Si tienes dolor de cabeza intenso, visión borrosa, dificultad para respirar o hinchazón súbita, consulta de inmediato.
+Consulte hoy mismo para cambiarlo. El daño demostrado es en el segundo y el tercer trimestre; en el primero no se descarta un pequeño aumento del riesgo [3]. No significa que su bebé vaya a tener un problema, pero su médico debe saberlo para hacer los controles que hagan falta.
 
-### ¿Debo tomar aspirina para prevenir la preeclampsia?
+### ¿Con preeclampsia se puede tener un parto vaginal?
 
-Solo si tu médico te la indica. La aspirina en dosis baja se recomienda a quienes tienen riesgo alto de preeclampsia, y debe iniciarse en el momento adecuado del embarazo. No la tomes por tu cuenta.
+Muchas veces sí [5]. Cuándo y cómo nace el bebé depende de las semanas de embarazo, de la presión y de cómo estén los dos. Eso lo decide el equipo que la atiende.
 
-## Fuentes
+## Referencias
 
-- OMS. Pre-eclampsia (nota descriptiva). [Ver fuente](https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia)
-- OMS. WHO recommendations on drug treatment for non-severe hypertension in pregnancy (2020). [Ver fuente](https://www.who.int/publications/i/item/9789240008793)
-- MedlinePlus. Presión arterial alta en el embarazo. [Ver fuente](https://medlineplus.gov/spanish/highbloodpressureinpregnancy.html)
-- MedlinePlus. Preeclampsia. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000898.htm)
-- AEMPS-CIMA. Fichas técnicas de [losartán](https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html), [enalapril](https://cima.aemps.es/cima/dochtml/ft/63355/FT_63355.html), [hidroclorotiazida](https://cima.aemps.es/cima/dochtml/ft/82966/FT_82966.html) y [amlodipino](https://cima.aemps.es/cima/dochtml/ft/65082/FT_65082.html)
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Preeclampsia; [revisado el 29 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000898.htm)
+2. Organización Mundial de la Salud (OMS). Preeclampsia [Internet]. Ginebra: OMS; 6 oct 2026 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/pre-eclampsia)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)
+5. American College of Obstetricians and Gynecologists (ACOG). Preeclampsia and high blood pressure during pregnancy [Internet]. Washington (DC): ACOG [citado 31 dic 2026]. Disponible en: [acog.org](https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy)
+6. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Convulsiones; [revisado el 16 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003200.htm)
+7. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Presión arterial alta en el embarazo; [actualizado el 9 jul 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/highbloodpressureinpregnancy.html)
+8. National Institute for Health and Care Excellence (NICE). Hypertension in pregnancy: diagnosis and management. NICE guideline NG133 [Internet]. Londres: NICE; 2019, actualizada en 2023 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng133/chapter/Recommendations)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Hidroclorotiazida Vir 25 mg comprimidos (hidroclorotiazida) [Internet]. Madrid: AEMPS; actualizada en junio de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/82966/FT_82966.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: amlodipino cinfa 5 mg comprimidos [Internet]. Madrid: AEMPS; jul 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)

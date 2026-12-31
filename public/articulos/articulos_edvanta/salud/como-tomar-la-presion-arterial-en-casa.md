@@ -1,75 +1,103 @@
-## ¿Por qué medirse la presión en casa?
-Medir la presión en casa ayuda a confirmar si una persona tiene hipertensión y a saber si el tratamiento funciona. En el consultorio muchas personas tienen la presión más alta de lo habitual por los nervios («hipertensión de bata blanca»), y otras la tienen normal en la consulta pero alta en la vida diaria («hipertensión enmascarada»). Por eso las guías europeas de cardiología de 2024 dan tanto valor a las mediciones fuera del consultorio.
+Para tomarse bien la presión en casa, siéntese con la espalda apoyada, descanse 5 minutos, ponga el brazo sobre una mesa a la altura del corazón y mida dos veces, con un minuto de diferencia [1]. Hágalo en la mañana y en la noche, durante 4 a 7 días, y anote todo [2]. El promedio dice más que una sola cifra.
 
-Pero una medición mal hecha puede asustar sin razón o tranquilizar cuando no se debe. Esta guía explica cómo hacerlo bien, paso a paso.
+> **En resumen**
+>
+> - Use un tensiómetro automático de brazo, validado y con el brazalete de su talla [3].
+> - No tome café, no fume, no coma ni haga ejercicio en los 30 minutos anteriores [4].
+> - En casa, un promedio de 135/85 mmHg o más suele indicar presión alta [2].
+> - **Si marca 180/120 o más y tiene dolor en el pecho, falta de aire, debilidad o problemas para hablar o ver, llame al 123.**
+
+## ¿Por qué medirse la presión en casa?
+
+Hay personas a las que la presión les sube por los nervios de la consulta: es la «hipertensión de bata blanca» [5]. A otras les pasa lo contrario: sale normal en el consultorio y alta en la vida diaria, lo que se llama «hipertensión enmascarada». Medir en casa ayuda a descubrir las dos y a saber si el tratamiento funciona [3].
+
+Una medición mal hecha también puede asustar sin razón o tranquilizar cuando no se debe.
 
 ## Qué tensiómetro elegir
-- **Automático de brazo.** Las guías recomiendan un aparato validado que se pone en la parte superior del brazo. Es el más confiable para usar en casa.
-- **Validado clínicamente.** No todos los tensiómetros que se venden han pasado pruebas de exactitud. Pregunte en la farmacia o a su médico por un modelo validado.
-- **Con el brazalete de su talla.** Mida el contorno de su brazo, en la mitad entre el hombro y el codo, y escoja el brazalete que corresponda (los rangos vienen en centímetros). Un brazalete pequeño da cifras falsamente altas y uno grande, falsamente bajas.
-- **Los de muñeca, solo como alternativa.** La guía europea los acepta cuando el brazo es tan grande que no hay un brazalete que ajuste bien. En los demás casos, prefiera el de brazo.
-- **Relojes y pulseras sin brazalete.** Las guías de 2024 todavía no los recomiendan para el control de la presión.
-- **Revise su aparato.** La guía europea advierte que los tensiómetros de más de 4 años pueden perder exactitud. Llévelo a la consulta o a la farmacia y compárelo con una medición profesional.
 
-## Antes de medir: 30 minutos de preparación
-Según los Centros para el Control y la Prevención de Enfermedades (CDC) de Estados Unidos:
-- No coma ni beba nada durante los 30 minutos anteriores.
-- No fume, no tome café ni alcohol y no haga ejercicio en esos 30 minutos: todo eso sube la presión por un rato.
-- Vaya al baño antes: tener la vejiga llena también la sube.
+- **Automático y de brazo.** Para la mayoría de las personas, el digital es la mejor opción en casa [1].
+- **Validado.** No todos los aparatos que se venden pasaron pruebas de exactitud. Puede buscar el modelo en la lista gratuita de [STRIDE BP](https://www.stridebp.org/) o preguntar en la farmacia.
+- **Con el brazalete de su talla.** Mida el contorno del brazo, a mitad de camino entre el hombro y el codo, y compárelo con los centímetros que trae el brazalete. En un ensayo, usar el brazalete corriente en personas que necesitaban uno muy grande subió la cifra de arriba casi 20 puntos. En brazos delgados la bajó cerca de 4 [6].
+- **Relojes, anillos y pulseras sin brazalete:** la Sociedad Europea de Hipertensión no los recomienda para diagnosticar ni para controlar la presión [7].
+- **Los de muñeca** dependen mucho de la posición de la mano. Úselos solo si su médico se lo indica porque ningún brazalete le ajusta en el brazo.
+- **Llévelo a la consulta** de vez en cuando para compararlo con una medición profesional y revisar su técnica.
+
+**Si tiene fibrilación auricular u otra arritmia,** el aparato puede ser menos exacto [1,2]. Pregunte a su médico cómo controlar su presión.
+
+## Antes de medir
+
+Durante los 30 minutos anteriores no coma, no tome café, no fume ni haga ejercicio. Vaya al baño: la vejiga debe estar vacía. Si está muy alterado o con dolor, espere [4].
 
 ## Paso a paso para tomarse la presión
-1. **Siéntese en una silla con la espalda apoyada** y descanse 5 minutos en silencio.
+
+1. **Siéntese con la espalda apoyada** y descanse por lo menos 5 minutos.
 2. **Ponga los dos pies en el piso**, sin cruzar las piernas.
-3. **Apoye el brazo en una mesa**, de forma que el brazalete quede a la altura del corazón.
-4. **Coloque el brazalete sobre la piel**, no sobre la ropa, en la parte superior del brazo y bien ajustado. Si se remanga, cuide que la manga no apriete el brazo.
-5. **No hable ni mire el celular** mientras el aparato mide.
-6. **Tome dos mediciones con 1 o 2 minutos de diferencia** y anote las dos.
+3. **Descubra el brazo.** Si la manga aprieta al recogerla, mejor quítesela.
+4. **Ajuste el brazalete** en la parte alta del brazo, con el borde de abajo unos 2,5 cm por encima del doblez del codo.
+5. **Apoye el brazo en una mesa**, a la altura del corazón.
+6. **No hable, no se mueva ni mire el celular** mientras el aparato mide.
+7. **Repita al minuto** y anote las dos cifras con la hora.
+
+Estos pasos son los de MedlinePlus y el instituto del corazón de Estados Unidos [4,5].
 
 ## ¿Cuántas veces y durante cuántos días?
-La guía europea de 2024 propone este esquema para confirmar el diagnóstico o ajustar el tratamiento:
-- **Dos mediciones en la mañana y dos en la noche**, siempre a la misma hora.
-- **Durante al menos 3 días**, y mejor 7. Si después de 3 días el promedio está cerca del límite, se continúa hasta completar los 7.
-- **En la mañana, antes de tomar los medicamentos** y antes del desayuno, salvo que su médico le indique otra cosa.
 
-Después se calcula el promedio de todas las mediciones. No tiene que medirse todos los días del año: su médico le dirá cada cuánto repetir el registro.
+Para confirmar si hay hipertensión, la guía británica pide [2]:
+
+- **dos mediciones en la mañana y dos en la noche;**
+- **por lo menos 4 días,** mejor 7;
+- no contar las del primer día y promediar las demás.
+
+En la mañana, mida **antes de tomar los medicamentos**; en la noche, antes de comer [1]. No se salte la dosis para «ver cómo está» la presión.
+
+Después de eso no hace falta medirse todos los días, a menos que el médico se lo pida.
 
 ## Cómo interpretar el resultado
-Con el promedio de las mediciones en casa, la guía europea de 2024 considera:
-- **Presión elevada:** sistólica entre 120 y 134 mmHg o diastólica entre 70 y 84 mmHg.
-- **Hipertensión:** promedio de 135/85 mmHg o más.
+
+- **Promedio de 135/85 mmHg o más en casa:** equivale a tener 140/90 en el consultorio y apoya el diagnóstico de hipertensión [2]. Pida una cita.
+- **Promedio entre 130/80 y 134/84:** es una zona gris. En un estudio con 646 personas, una parte de quienes estaban ahí sí tenía hipertensión en el monitoreo de 24 horas [8]. Muéstrele el registro a su médico.
 
 ![Esquema con los valores equivalentes de presión en consultorio, en casa, de día, en 24 horas y de noche.](/img/clases/presion-segun-donde-se-mide.webp)
 
 *El mismo cuerpo da números distintos según dónde y cuándo se mida. En la guía estadounidense, 130/80 en el consultorio corresponde a 110/65 durante el sueño. Imagen: [Kanbay M, Copur S, Sarafidis P, et al. Nephrol Dial Transplant. 2026;41(10):1909–18, figura 2](https://doi.org/10.1093/ndt/gfag055). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
-Estos valores son más bajos que los del consultorio, porque la presión en casa suele ser menor. Si quiere ver todas las categorías, consulte [presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad). Una medición aislada alta no significa que tenga hipertensión, y una sola normal tampoco descarta el problema: lo que cuenta es el promedio.
+Su meta puede ser otra si está embarazada, es mayor o tiene diabetes o enfermedad de los riñones. Vea todas las categorías en [presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad).
 
 ## Un registro sencillo
-Anote en un cuaderno o en el celular, o imprima una tabla como esta:
+
+Anote en un cuaderno o en el celular, o copie esta tabla (los datos son un ejemplo):
 
 | Fecha | Hora | Medición 1 | Medición 2 | Notas |
 |---|---|---|---|---|
 | 12 de noviembre | 6:30 a. m. | 132/84 | 128/82 | Antes de los medicamentos |
 | 12 de noviembre | 8:00 p. m. | 126/80 | 124/79 | |
 
-En «Notas» escriba lo que pueda explicar un valor raro: dolor, una mala noche, olvido de una dosis o un medicamento nuevo. Lleve el registro completo a la consulta, no solo los mejores valores.
+En «Notas» escriba lo que pueda explicar un valor raro: dolor, una mala noche, una dosis olvidada o un medicamento nuevo. Lleve todo a la consulta, no solo los mejores valores.
 
-## Errores comunes que cambian el resultado
+## Errores que cambian el resultado
+
+- **Dejar el brazo colgando:** sube la cifra de arriba unos 6,5 puntos. Apoyarlo en las piernas la sube cerca de 4 [9].
 - Usar un brazalete que no es de su talla.
-- Medir sobre la ropa o con la manga apretando el brazo.
-- Dejar el brazo colgando o sobre las piernas, por debajo del corazón.
-- Hablar, reírse o mirar el celular durante la medición.
-- Medirse justo después de subir escaleras, de tomar café o de fumar.
-- Repetir la medición muchas veces seguidas hasta que «salga bien».
-- Medir en la muñeca con el brazo apoyado en cualquier posición.
+- Medir sobre la ropa.
+- Hablar o moverse.
+- Medirse después de subir escaleras, fumar o tomar café.
+- Repetir muchas veces hasta que «salga bien».
 
 ## ¿Y si sale muy alta?
-No se asuste con la primera cifra. Siéntese, descanse 5 minutos y vuelva a medir con la técnica correcta. Si la presión sigue muy alta (por ejemplo, 180/110 mmHg o más) y además tiene dolor en el pecho, dificultad para respirar, debilidad de un lado del cuerpo, dificultad para hablar o pérdida de visión, vaya a urgencias. Si no tiene síntomas, consulte a su médico ese mismo día. Le explicamos qué hacer en [crisis hipertensiva: qué hacer si la presión está muy alta](/articulos/crisis-hipertensiva-que-hacer).
+
+No se asuste con la primera cifra. Descanse 5 minutos y repita con buena técnica.
+
+- **180/120 mmHg o más, con dolor en el pecho, falta de aire, debilidad de un lado, dificultad para hablar, confusión o cambios en la visión: llame al 123 o vaya a urgencias** [10]. No conduzca. Si tiene esos síntomas, vaya aunque la cifra sea menor.
+- **180/120 mmHg o más, sin síntomas:** hable con su médico ese mismo día [10]. No tome dosis extra por su cuenta.
+- **En el embarazo o las semanas después del parto, 140/90 o más:** consulte el mismo día. Con dolor de cabeza fuerte, visión borrosa o dolor en la parte alta del abdomen, vaya a urgencias [11]. Lea [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+
+Le explicamos los pasos en [crisis hipertensiva: qué hacer](/articulos/crisis-hipertensiva-que-hacer).
 
 ## Cuándo consultar al médico o al químico farmacéutico
-Consulte si su promedio en casa supera lo que le indicó el médico, si los valores cambian mucho de un día a otro, si se marea al ponerse de pie o si tiene dudas con el tensiómetro. El químico farmacéutico puede enseñarle la técnica, revisar si su brazalete es de la talla correcta y comparar su aparato con una medición profesional.
 
-Para entender qué significan sus cifras y cómo bajar la presión, lea [presión alta: valores, síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla).
+Pida una cita si su promedio supera la meta que le dieron, si los valores cambian mucho de un día a otro o si se marea al ponerse de pie. El químico farmacéutico puede revisar su técnica y la talla del brazalete.
+
+Para saber cómo bajarla, lea [presión alta: síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla).
 
 Este contenido es educativo y no reemplaza la consulta médica.
 
@@ -77,25 +105,34 @@ Este contenido es educativo y no reemplaza la consulta médica.
 
 ### ¿En qué brazo se toma la presión?
 
-La primera vez, el médico suele medir en los dos brazos, porque puede haber diferencias. En casa usa el brazo que te indiquen y mide siempre en el mismo, para que los resultados se puedan comparar.
+La primera vez conviene medir en los dos, porque puede haber diferencias [3]. Después use siempre el brazo que dio la cifra más alta, o el que le indique su médico.
 
 ### ¿Sirven los tensiómetros de muñeca?
 
-Son menos confiables que los de brazo, porque el resultado cambia mucho con la posición de la mano. La guía europea los acepta como alternativa cuando no hay un brazalete de brazo que ajuste bien.
+Son una segunda opción. Las guías recomiendan un aparato validado con brazalete de brazo [3]. Si tiene que usar uno de muñeca, mantenga la mano quieta y a la altura del corazón.
 
 ### ¿Por qué cada medición da un valor diferente?
 
-La presión cambia de un latido a otro y con la respiración, la postura y las emociones. Por eso se toman dos mediciones y se calcula el promedio de varios días, en lugar de fijarse en una sola cifra.
+La presión cambia a cada momento con la postura, el movimiento y las emociones. Por eso se mide dos veces y se promedian varios días.
 
 ### ¿Debo tomarme la presión todos los días?
 
-No siempre. Para confirmar el diagnóstico o ajustar el tratamiento se mide durante 3 a 7 días seguidos, mañana y noche. Después, tu médico te dirá cada cuánto repetir el registro.
+No siempre. Hágalo 4 a 7 días seguidos cuando le estén confirmando el diagnóstico o ajustando el tratamiento. Medirse a toda hora solo aumenta la ansiedad.
 
 ### ¿Me tomo la presión antes o después del medicamento?
 
-En la mañana, normalmente antes de tomar los medicamentos para la presión, salvo que tu médico indique otra cosa. Así se ve si el efecto del medicamento dura las 24 horas.
+Antes, en la mañana [1]. Así se ve si el efecto le dura hasta la dosis siguiente.
 
-## Fuentes
+## Referencias
 
-- ESC. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. European Heart Journal 2024;45:3912-4018. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension)
-- CDC. Measuring Your Blood Pressure at Home. [Ver fuente](https://www.cdc.gov/high-blood-pressure/measure/index.html)
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Tensiómetros caseros; [revisado el 1 jul 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/007482.htm)
+2. National Institute for Health and Care Excellence (NICE). Hypertension in adults: diagnosis and management. NICE guideline NG136 [Internet]. Londres: NICE; 2019, actualizada [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng136/chapter/recommendations)
+3. Zeniodi ME, Tsaganos T, Menti A, Komnianou A, Kollias A, Stambolliu E. European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind. J Clin Med. 2026;15(2). doi: [10.3390/jcm15020859](https://doi.org/10.3390/jcm15020859). PMID: [41598796](https://pubmed.ncbi.nlm.nih.gov/41598796/).
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Medición de la presión arterial; [revisado el 23 jul 2024; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/007490.htm)
+5. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: diagnóstico [Internet]. Bethesda (MD): NHLBI [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/diagnostico)
+6. Ishigami J, Charleston J, Miller ER 3rd, Matsushita K, Appel LJ, Brady TM. Effects of Cuff Size on the Accuracy of Blood Pressure Readings: The Cuff(SZ) Randomized Crossover Trial. JAMA Intern Med. 2023;183(10):1061-1068. doi: [10.1001/jamainternmed.2023.3264](https://doi.org/10.1001/jamainternmed.2023.3264). PMID: [37548984](https://pubmed.ncbi.nlm.nih.gov/37548984/).
+7. Stergiou GS, Mukkamala R, Avolio A, Kyriakoulis KG, Mieke S, Murray A, et al. Cuffless blood pressure measuring devices: review and statement by the European Society of Hypertension Working Group on Blood Pressure Monitoring and Cardiovascular Variability. J Hypertens. 2022;40(8):1449-1460. doi: [10.1097/HJH.0000000000003224](https://doi.org/10.1097/HJH.0000000000003224). PMID: [35708294](https://pubmed.ncbi.nlm.nih.gov/35708294/).
+8. Chung J, Rhee MY, Kim KH, Jang JS, Kim HY. Reassessing home blood pressure thresholds: clinical implications of lowering the diagnostic criteria to 130/80 mmHg. J Hypertens. 2026;44(5):778-786. doi: [10.1097/HJH.0000000000004259](https://doi.org/10.1097/HJH.0000000000004259). PMID: [41669880](https://pubmed.ncbi.nlm.nih.gov/41669880/).
+9. Liu H, Zhao D, Sabit A, Pathiravasan CH, Ishigami J, Charleston J, et al. Arm Position and Blood Pressure Readings: The ARMS Crossover Randomized Clinical Trial. JAMA Intern Med. 2024;184(12):1436-1442. doi: [10.1001/jamainternmed.2024.5213](https://doi.org/10.1001/jamainternmed.2024.5213). PMID: [39373998](https://pubmed.ncbi.nlm.nih.gov/39373998/).
+10. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: síntomas [Internet]. Bethesda (MD): NHLBI; actualizado el 22 may 2024 [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/sintomas)
+11. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Preeclampsia; [revisado el 29 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000898.htm)
