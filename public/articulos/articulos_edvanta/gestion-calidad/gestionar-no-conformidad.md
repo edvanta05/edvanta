@@ -1,412 +1,301 @@
 ---
 title: "Cómo gestionar una no conformidad: causa raíz, acciones y eficacia"
-meta_title: "Cómo gestionar una no conformidad paso a paso"
-meta_description: "Aprende a documentar, investigar y cerrar una no conformidad con causa raíz, acciones correctivas y verificación de eficacia."
+meta_title: "No conformidad: cómo gestionarla paso a paso y cerrarla"
+meta_description: "No conformidad explicada para químicos farmacéuticos: corrección, causa raíz, acción correctiva, prueba de eficacia y un curso de CAPA con certificado."
 slug: "/articulos/gestionar-no-conformidad"
 canonical: "https://edvanta.co/articulos/gestionar-no-conformidad"
 category: "Gestión de Calidad"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-07"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "13 minutos"
 image: "https://edvanta.co/images/articulos/gestionar-no-conformidad.webp"
 image_alt: "Equipo de calidad analizando una no conformidad mediante causa raíz, plan de acción y verificación de eficacia"
-og_title: "Cómo gestionar una no conformidad correctamente"
-og_description: "Guía práctica para contener el problema, investigar causas, definir acciones y comprobar su eficacia."
+og_title: "No conformidad: cómo gestionarla paso a paso y cerrarla"
+og_description: "No conformidad explicada para químicos farmacéuticos: corrección, causa raíz, acción correctiva, prueba de eficacia y un curso de CAPA con certificado."
 og_image: "https://edvanta.co/images/articulos/gestionar-no-conformidad.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Gestión de Calidad](/articulos/gestion-de-calidad) > Cómo gestionar una no conformidad
-
 **Categoría:** Gestión de Calidad  
 **Autor:** Edvanta - Equipo editorial  
 **Publicación:** 7 de julio de 2026  
-**Última actualización:** 7 de julio de 2026  
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 13 minutos
 
 ![Equipo de calidad analizando una no conformidad mediante causa raíz, plan de acción y verificación de eficacia](/images/articulos/gestionar-no-conformidad.webp)
 
 # Cómo gestionar una no conformidad: causa raíz, acciones y eficacia
 
-Gestionar una no conformidad no consiste en llenar un formato ni en asignar culpables. El proceso debe demostrar qué requisito no se cumplió, qué ocurrió, cuál fue el impacto, por qué sucedió, qué se hizo para controlar el problema y cómo se comprobó que las acciones evitaron su recurrencia.
+**Para gestionar una no conformidad, contén el problema, corrígelo, evalúa hasta dónde llegó, investiga la causa con evidencia, define acciones que la eliminen y comprueba después que el problema no volvió. Solo entonces se cierra. Llenar el formato o repetir una capacitación no equivale a resolverla.**
 
-> **Aviso editorial:** Este artículo resume conceptos con fines educativos. Para implementar o auditar un sistema de gestión deben consultarse las normas oficiales y los requisitos regulatorios aplicables.
+Esta guía sirve para una empresa con ISO 9001 y para un laboratorio, un distribuidor o un servicio farmacéutico. Los ejemplos son ficticios y no reemplazan la norma ni la regulación que te aplique.
 
-## Tabla de contenido
+## En resumen
 
-1. [Qué es una no conformidad](#que-es-una-no-conformidad)
-2. [Cómo documentarla](#como-documentar-una-no-conformidad)
-3. [Corrección y acción correctiva](#correccion-y-accion-correctiva-no-son-lo-mismo)
-4. [Proceso paso a paso](#gestion-paso-a-paso)
-5. [Análisis de causa raíz](#como-realizar-el-analisis-de-causa-raiz)
-6. [Plan de acciones](#como-definir-un-plan-de-acciones)
-7. [Verificación de eficacia](#como-verificar-la-eficacia)
-8. [Ejemplos aplicados](#ejemplos-aplicados)
-9. [Errores frecuentes](#errores-frecuentes)
-10. [Preguntas frecuentes](#preguntas-frecuentes)
+| Pregunta | Respuesta corta |
+|---|---|
+| ¿Qué es? | El incumplimiento de un requisito, demostrado con evidencia |
+| ¿Qué tres partes tiene la respuesta? | Corrección, análisis de causa y acción correctiva |
+| ¿Corrección y acción correctiva son lo mismo? | No: una arregla el caso, la otra elimina la causa |
+| ¿Siempre hay que buscar la causa raíz? | Con una profundidad proporcional al riesgo |
+| ¿Cuándo se cierra? | Cuando hay evidencia de que la acción funcionó |
+
+## Para químicos farmacéuticos: dónde se usa
+
+En planta y en laboratorio la palabra más común es *desviación*, y el sistema que la resuelve se llama CAPA. Si investigas desviaciones, atiendes quejas o recibes auditorías, el [curso de gestión de desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) desarrolla este tema en 20 horas: contención, causa raíz, resultados fuera de especificación e indicadores. Cuesta COP 120.000 los primeros siete días y COP 171.000 después.
 
 ## Qué es una no conformidad
 
-Una no conformidad es el incumplimiento de un requisito. El requisito puede provenir de una norma, una regulación, una especificación, un contrato, un procedimiento interno, una orden de compra, un método aprobado o un compromiso definido por la organización [1].
+Es el incumplimiento de un requisito [1]. El requisito puede venir de una norma, una regulación, una especificación, un contrato o un procedimiento propio. Por eso, no todo problema es una no conformidad: si no puedes señalar qué debía cumplirse, todavía no la tienes.
 
-Por tanto, no todo problema es automáticamente una no conformidad. Para clasificarlo correctamente debe identificarse el requisito aplicable y la evidencia objetiva que demuestra que no se cumplió.
+Algunos ejemplos:
 
-### Ejemplos
+- el procedimiento pide registrar la temperatura al inicio y al final del turno, y falta un registro;
+- un producto terminado está fuera de la especificación aprobada;
+- un proveedor entrega después del plazo del contrato;
+- en un puesto de trabajo se usa una versión obsoleta del instructivo.
 
-- Un procedimiento exige registrar la temperatura al inicio y al final del turno, pero falta uno de los registros.
-- Un producto terminado se encuentra fuera de una especificación aprobada.
-- Un proveedor entrega después del plazo contractual.
-- Una auditoría identifica el uso de una versión obsoleta de un instructivo.
-- Un indicador incumple una meta interna formalmente establecida.
-
-### Observación, oportunidad de mejora y no conformidad
-
-Estas categorías no deben utilizarse como sinónimos.
+### No la confundas con una observación o un riesgo
 
 | Concepto | Qué representa | Ejemplo |
 |---|---|---|
-| No conformidad | Incumplimiento demostrado de un requisito | El procedimiento exige doble verificación y solo existe una firma |
-| Observación | Situación que merece atención, sin incumplimiento concluyente | Se observa dependencia excesiva de una sola persona |
-| Oportunidad de mejora | Posibilidad de elevar desempeño o simplificar un proceso | Automatizar una tarea manual que actualmente cumple el requisito |
-| Riesgo | Efecto de la incertidumbre sobre un objetivo | Posible pérdida de trazabilidad si falla el servidor |
+| No conformidad | Incumplimiento demostrado | Se exige doble verificación y hay una sola firma |
+| Oportunidad de mejora | El requisito se cumple, pero se puede hacer mejor | Automatizar un cálculo manual correcto |
+| Riesgo | Efecto de la incertidumbre [1] | Podría perderse la trazabilidad si falla el servidor |
 
-Un riesgo puede existir sin que el incumplimiento haya ocurrido. Una no conformidad describe un incumplimiento real y verificable.
+Algunas organizaciones usan además la palabra «observación». Si la tuya lo hace, define por escrito qué significa, para que no se convierta en una forma amable de esconder incumplimientos.
 
-## Cómo documentar una no conformidad
+## Cómo documentarla
 
-Una declaración sólida contiene tres elementos:
+El grupo de prácticas de auditoría de ISO 9001 pide tres partes en el enunciado: la evidencia, el requisito y la declaración del incumplimiento. También advierte que, si no hay evidencia o no hay requisito, no hay no conformidad que registrar [2].
 
-1. **Requisito:** qué debía cumplirse.
-2. **Evidencia:** qué se observó, revisó o comprobó.
-3. **Incumplimiento:** cómo la evidencia contradice el requisito.
+**Débil:** «El control documental es deficiente».
 
-La guía del ISO 9001 Auditing Practices Group resalta que la redacción debe vincular la evidencia con un requisito específico. Una descripción vaga dificulta el análisis y puede conducir a acciones inadecuadas [2].
+**Útil (ejemplo ficticio):**
 
-### Ejemplo débil
+> **Requisito:** el procedimiento PR-DC-01 establece que solo la versión vigente puede estar en el punto de uso.
+> **Evidencia:** en empaque había una copia impresa de la versión 2 del instructivo IT-EM-04; la lista maestra muestra vigente la versión 4.
+> **Incumplimiento:** un documento obsoleto estaba disponible para operar.
 
-> “El control documental es deficiente.”
-
-Esta frase no identifica el requisito, la evidencia ni el alcance.
-
-### Ejemplo mejorado
-
-> “El procedimiento PR-DC-01 establece que solo la versión vigente debe estar disponible en el punto de uso. Durante la revisión del área de empaque se encontró impresa la versión 2 del instructivo IT-EM-04, mientras la lista maestra identifica la versión 4 como vigente. El documento obsoleto estaba disponible para uso operativo.”
-
-La segunda redacción permite investigar el mecanismo de distribución, retiro, acceso y capacitación.
-
+El segundo texto permite investigar cómo se distribuyen y retiran los documentos. El primero solo inicia una discusión.
 
 ## Corrección y acción correctiva no son lo mismo
 
-La distinción es esencial.
+La **corrección** elimina la no conformidad detectada. La **acción correctiva** elimina su causa para que no se repita [1].
 
-### Corrección
+| Situación | Corrección | Acción correctiva |
+|---|---|---|
+| Documento obsoleto en uso | Retirarlo y entregar el vigente | Cambiar la forma de distribuir y retirar copias |
+| Certificado con el nombre mal escrito | Emitir uno nuevo | Eliminar la doble digitación |
+| Lote fuera de especificación | Separarlo e impedir su uso | Corregir la condición del proceso que lo produjo |
 
-Es la acción para eliminar la no conformidad detectada. Atiende el efecto inmediato.
+La **contención** es otra cosa: limita el daño mientras investigas. Bloquear producto en el sistema o suspender una actividad son ejemplos.
 
-Ejemplos:
-
-- reemplazar un documento obsoleto;
-- corregir un certificado con datos erróneos;
-- segregar un lote no conforme;
-- completar un registro cuando sea legítimo, trazable y permitido;
-- repetir una actividad bajo condiciones controladas cuando el procedimiento lo autorice.
-
-### Acción correctiva
-
-Es la acción orientada a eliminar la causa de la no conformidad y prevenir su recurrencia [1].
-
-Ejemplos:
-
-- modificar el flujo de aprobación y distribución documental;
-- instalar validaciones automáticas en un formulario;
-- rediseñar un punto de control;
-- revisar responsabilidades y competencias;
-- fortalecer el mantenimiento preventivo cuando una falla recurrente se relaciona con deterioro del equipo.
-
+¿Siempre hacen falta las tres partes? No. La guía reconoce que a veces basta la corrección, cuando el hecho fue accidental y es muy poco probable que se repita. También que el orden puede variar [3]. Lo que no se vale es usar esa excepción por costumbre: déjala justificada.
 
 ## Gestión paso a paso
 
-## 1. Detectar y registrar
+### 1. Detecta y registra
 
-El hallazgo puede provenir de auditorías, desviaciones, reclamos, indicadores, fallos de proveedor o revisión de registros. Debe documentarse oportunamente para preservar evidencia y permitir su trazabilidad.
+Puede aparecer en una auditoría, un reclamo, un indicador, una inspección o el trabajo diario. Regístrala pronto, mientras la evidencia está fresca.
 
-## 2. Aplicar contención y corrección inmediata
+### 2. Contén y corrige
 
-La contención limita el alcance mientras se investiga. No necesariamente resuelve la causa.
+Actúa en proporción al riesgo. Detener toda la operación por un error menor es excesivo; no actuar cuando un paciente o un usuario puede salir afectado es peor.
 
-Ejemplos:
+### 3. Evalúa el alcance
 
-- suspender temporalmente una actividad;
-- bloquear producto en el sistema;
-- retirar accesos;
-- preservar registros electrónicos;
-- identificar lotes o clientes potencialmente afectados;
-- emitir una comunicación controlada;
-- reemplazar una versión documental.
+Responde estas preguntas antes de buscar la causa:
 
-La respuesta debe ser proporcional. Detener toda una operación puede ser innecesario para un evento menor, pero no actuar frente a un riesgo para el paciente, usuario o conformidad también sería inadecuado.
+- ¿desde cuándo pudo ocurrir?
+- ¿qué productos, datos, lotes o clientes toca?
+- ¿pasó antes algo parecido?
+- ¿puede estar ocurriendo en otra área o sede?
+- ¿hay que avisar a un cliente o a una autoridad?
 
-## 3. Evaluar impacto y alcance
+En fabricación de principios activos, por ejemplo, la investigación de una desviación crítica debe extenderse a otros lotes que puedan estar relacionados [4].
 
-Antes de investigar la causa, determine:
+### 4. Investiga con evidencia
 
-- qué ocurrió;
-- desde cuándo pudo ocurrir;
-- qué productos, servicios, datos o clientes están afectados;
-- si existe impacto en seguridad, calidad, eficacia, legalidad o continuidad;
-- si el mismo mecanismo puede afectar otros procesos;
-- si se requiere notificación interna, contractual o regulatoria;
-- si hay eventos similares previos.
+Revisa registros originales, versiones, mantenimiento, datos del proceso y casos previos. Habla con quien hizo la tarea: conoce el trabajo real mejor que el procedimiento.
 
-ICH Q9(R1) propone que la evaluación, formalidad y documentación de la gestión de riesgos sean proporcionales al nivel de riesgo y se apoyen en conocimiento científico [4].
+¿Cuánto esfuerzo dedicar? En la industria farmacéutica, la guía ICH Q10 pide un enfoque estructurado para determinar la causa raíz, con un nivel de esfuerzo, formalidad y documentación acorde con el riesgo [5].
 
-## 4. Recolectar evidencia e investigar
+### 5. Define acciones y criterio de eficacia
 
-La investigación debe combinar conocimiento del proceso y calidad. Cuando aplique, puede incluir mantenimiento, sistemas, laboratorio, proveedores o asuntos regulatorios. Deben revisarse registros originales, procedimientos, versiones, capacitación, configuración, mantenimiento, datos de proceso y eventos similares. La persona que ejecutó la tarea aporta información, pero la investigación no debe reducirse a buscar culpables.
+Cada acción responde a una causa, y tiene responsable, plazo y evidencia. El criterio de eficacia se escribe aquí, no cuando ya viste el resultado.
 
-## 5. Determinar causa raíz y factores contribuyentes
+### 6. Verifica que se hizo
 
-La causa raíz es el factor fundamental que, al ser controlado o eliminado, reduce razonablemente la posibilidad de recurrencia. Un evento puede tener más de una causa y varios factores contribuyentes.
+Una mejora aprobada pero sin instalar no es una acción cumplida.
 
-## 6. Definir e implementar acciones
+### 7. Verifica que funcionó
 
-Cada acción debe relacionarse con una causa o riesgo identificado. Debe tener responsable, plazo, recursos, entregable y criterio de aceptación.
+ICH Q10 incluye evaluar la eficacia de las acciones durante la fabricación comercial [5]. En cualquier sector la pregunta es la misma: ¿volvió a pasar?
 
-## 7. Verificar implementación
+### 8. Cierra y comparte
 
-Antes de cerrar, compruebe que las acciones fueron ejecutadas como se aprobaron. Una capacitación programada pero no realizada no es una acción implementada.
+La guía de auditoría recomienda no cerrar hasta haber revisado la contención, la corrección, la causa, la acción correctiva y la evidencia de su eficacia [3]. Si la debilidad puede existir en otra área, cuéntalo allá.
 
-## 8. Evaluar eficacia
+## Cómo hacer el análisis de causa raíz
 
-La eficacia se verifica después de un periodo o número de ciclos suficiente para observar el resultado. ICH Q10 señala expresamente que la eficacia de las acciones debe evaluarse [3].
+### Los cinco porqués
 
-## 9. Cerrar y comunicar aprendizaje
+Preguntas «por qué» varias veces hasta llegar a algo que puedas cambiar. Con el ejemplo del documento obsoleto:
 
-El cierre debe documentar la justificación y los resultados. Cuando el evento revela una debilidad sistémica, el aprendizaje debe extenderse a procesos, sedes, productos o equipos comparables.
+1. ¿Por qué se usaba la versión 2? Porque seguía en el puesto.
+2. ¿Por qué seguía allí? Porque nadie la retiró.
+3. ¿Por qué nadie la retiró? Porque el proceso no pide confirmar el retiro.
+4. ¿Por qué no se detectó antes? Porque la ronda de calidad no revisa versiones.
 
-## Cómo realizar el análisis de causa raíz
+La causa no es «el operario se equivocó». Es un proceso de distribución sin confirmación ni control.
 
-Una herramienta no reemplaza el pensamiento crítico. Puede organizar preguntas, pero la causa debe ser respaldada por evidencia.
+### El diagrama de causa y efecto
 
-### Cinco porqués
+Agrupa hipótesis por categorías: personas, método, máquina, material, medición y entorno. La guía de auditoría menciona ambas herramientas y sugiere clasificar cada factor como confirmado, posible o no confirmable [3]. Es un buen hábito, porque una idea escrita en el diagrama aún no es una causa.
 
-Consiste en preguntar sucesivamente por qué ocurrió el evento. Por ejemplo, un procedimiento obsoleto permaneció en uso porque no fue retirado, el flujo no exigía confirmación y las verificaciones de punto de uso no estaban incluidas en las auditorías rutinarias. La causa no sería solo “el operario se equivocó”, sino una debilidad en distribución, retiro y verificación.
+### Las barreras que fallaron
 
-### Diagrama de Ishikawa
+Pregunta qué debía prevenir o detectar el hecho y por qué no lo hizo.
 
-Agrupa posibles causas en categorías. Las más utilizadas pueden incluir:
-
-- personas;
-- métodos;
-- equipos;
-- materiales;
-- medición;
-- ambiente;
-- gestión;
-- tecnología.
-
-Después de generar hipótesis, deben verificarse. Una espina escrita en el diagrama no constituye evidencia.
-
-
-### Análisis de barreras
-
-Pregunta qué controles debían prevenir o detectar el evento y por qué no funcionaron.
-
-Ejemplo:
-
-| Barrera esperada | Qué ocurrió | Posible debilidad |
+| Barrera esperada | Qué pasó | Debilidad posible |
 |---|---|---|
-| Acceso solo a versión vigente | Había copia local antigua | Permisos y sincronización inadecuados |
-| Revisión del supervisor | No se verificó la versión | Lista de verificación incompleta |
-| Capacitación | Personal no conocía el cambio | Comunicación sin evaluación de comprensión |
+| Acceso solo a la versión vigente | Había una copia local | Permisos y descargas sin control |
+| Revisión del supervisor | No miró la versión | La lista de verificación no la pide |
+| Aviso del cambio | El turno de noche no se enteró | Comunicación sin confirmación |
 
+### «Error humano» es el comienzo, no la conclusión
 
-### “Error humano” no suele ser una causa suficiente
+Si llegas a esa frase, sigue preguntando:
 
-La persona puede ejecutar una acción incorrecta, pero la investigación debe preguntar:
+- ¿la instrucción era clara y estaba a la mano?
+- ¿la carga de trabajo era razonable?
+- ¿el diseño se prestaba para confundirse?
+- ¿el sistema avisaba del error?
+- ¿había presión de tiempo?
 
-- ¿La instrucción era clara y accesible?
-- ¿La carga de trabajo era razonable?
-- ¿El diseño permitía confusión?
-- ¿Existía verificación?
-- ¿La persona tenía competencia demostrada?
-- ¿El sistema advertía el error?
-- ¿Había presión de tiempo o incentivos contradictorios?
+## Por qué capacitar otra vez suele quedarse corto
 
-Concluir “falta de atención” sin estudiar el contexto tiende a producir acciones débiles, como repetir una capacitación genérica.
+Repetir la capacitación es la salida más usada. La evidencia en hospitales invita a desconfiar de ella:
 
-## Cómo definir un plan de acciones
+- Un estudio en Victoria, Australia, revisó 227 análisis de causa raíz con 1.137 recomendaciones. Solo el 8 % se clasificó como fuerte, es decir, con más probabilidad de ser eficaz y sostenible. Entre las más frecuentes estaban revisar documentos y capacitar [6].
+- En un hospital universitario se estudiaron 302 análisis hechos en 8 años. La solución más propuesta fue la capacitación, con el 20 %, y varios tipos de eventos se repitieron pese a los análisis [7].
 
-Un plan robusto conecta cada acción con una causa confirmada.
+Son datos de seguridad del paciente, no de todas las industrias. Aun así, la lección sirve: prefiere acciones que cambien el sistema antes que las que dependen de que alguien se acuerde.
 
-| Causa o factor | Acción | Responsable | Plazo | Evidencia | Criterio de eficacia |
-|---|---|---|---|---|---|
-| Copias locales sin control | Restringir descarga y centralizar acceso | Sistemas | 30 días | Configuración aprobada | Cero copias no controladas en muestreo |
-| Retiro no confirmado | Añadir confirmación de retiro | Control documental | 20 días | Flujo actualizado | 100 % de confirmaciones en tres ciclos |
-| Revisión incompleta | Actualizar lista de auditoría | Calidad | 15 días | Formato vigente | Verificación en dos auditorías |
+| Fuerza | Tipo de acción | Ejemplo |
+|---|---|---|
+| Mayor | Eliminar o impedir el error | El sistema no deja imprimir versiones obsoletas |
+| Media | Simplificar o verificar | Lista corta con doble revisión |
+| Menor | Recordar | Capacitación, correo, cartel |
 
-Una acción adecuada debe ser específica, proporcional al riesgo, viable, medible y vinculada a una causa. Frases como “tener más cuidado”, “socializar” o “hacer seguimiento” son insuficientes si no definen responsable, evidencia y resultado esperado. La capacitación puede ser necesaria, pero no debe usarse como respuesta automática.
+La capacitación sí es la respuesta correcta cuando la causa comprobada es que la persona no sabía hacer la tarea. Compruébalo antes de programarla.
+
+## Cómo escribir el plan de acciones
+
+Ejemplo ficticio:
+
+| Causa | Acción | Responsable | Plazo | Criterio de eficacia |
+|---|---|---|---|---|
+| Copias locales sin control | Restringir la descarga | Sistemas | 30 días | Cero copias obsoletas en el muestreo |
+| Retiro sin confirmar | Exigir confirmación en el flujo | Control documental | 20 días | 100 % confirmado en tres cambios seguidos |
+| Ronda incompleta | Añadir la revisión de versiones | Calidad | 15 días | Dos rondas sin hallazgos iguales |
+
+Frases como «tener más cuidado», «socializar» o «hacer seguimiento» no son acciones si no dicen quién, cuándo y con qué resultado.
 
 ## Cómo verificar la eficacia
 
-La verificación de implementación responde: **¿se hizo la acción?**
+Hay dos preguntas distintas:
 
-La verificación de eficacia responde: **¿la acción produjo el resultado esperado y redujo la recurrencia o el riesgo?**
+- **Implementación:** ¿se hizo?
+- **Eficacia:** ¿dejó de ocurrir?
 
-### Diseñar el criterio antes de cerrar
+«El sistema fue instalado» responde la primera. «En los siguientes 500 certificados, menos del 0,5 % necesitó corrección del documento de identidad» responde la segunda. Esa cifra es solo un ejemplo: fija la tuya con tu historial y tu riesgo.
 
-El criterio debe establecerse durante el plan, no después de observar los resultados.
+El plazo depende de la frecuencia. Treinta días alcanzan para una tarea diaria y no dicen nada de una anual. A veces conviene contar lotes o ciclos en vez de días.
 
-Puede incluir:
+Si no funcionó, no la cierres. Vuelve a la causa: pudo estar incompleta o equivocada.
 
-- ausencia de recurrencia durante un número definido de lotes o meses;
-- reducción estadísticamente o operacionalmente relevante de la tasa de errores;
-- cumplimiento sostenido de un indicador;
-- auditoría dirigida sin hallazgos equivalentes;
-- simulación satisfactoria de una barrera;
-- revisión de audit trail;
-- muestreo de expedientes;
-- reducción del nivel de riesgo residual.
+## Ejemplo completo
 
-### Ejemplo
+Caso ficticio en una institución de formación:
 
-Acción: implementar validación automática de identificación del estudiante antes de emitir certificados.
-
-Criterio inadecuado:
-
-> “El sistema fue instalado.”
-
-Ese criterio solo confirma implementación.
-
-Criterio de eficacia:
-
-> “Durante los siguientes 500 certificados, la tasa de correcciones por identificación debe ser menor de 0,5 %, sin eventos originados por omisión de la validación.”
-
-La cifra debe definirse según desempeño histórico, riesgo y capacidad del proceso; no debe copiarse de este ejemplo sin justificación.
-
-### Plazo de verificación
-
-El plazo depende de la frecuencia del proceso. Esperar treinta días puede ser suficiente para una actividad diaria, pero insuficiente para una tarea anual. Puede utilizarse un número de ciclos, lotes, registros o auditorías en lugar de un tiempo fijo.
-
-### Cuando la acción no es eficaz
-
-No debe cerrarse artificialmente. Se debe:
-
-1. reabrir o ampliar la investigación;
-2. comprobar si la causa fue incorrecta o incompleta;
-3. identificar barreras no consideradas;
-4. redefinir acciones;
-5. evaluar impacto acumulado;
-6. escalar a la dirección cuando corresponda.
-
-## Ejemplos aplicados
-
-### Ejemplo 1. Documento obsoleto en producción
-
-**Requisito:** solo deben utilizarse instrucciones vigentes.
-
-**Evidencia:** se encontró una copia anterior en el punto de uso.
-
-**Contención:** retirar la copia, verificar otros puntos y confirmar qué lotes se procesaron durante el periodo.
-
-**Causa:** el sistema permitía impresiones locales y no existía confirmación de retiro.
-
-**Acciones:** restringir copias, implementar acceso controlado y añadir verificación en recorridos de calidad.
-
-**Eficacia:** muestreo mensual durante tres meses sin documentos obsoletos y cumplimiento total del retiro documentado.
-
-
-### Ejemplo 3. Error recurrente en certificados
-
-**Evento:** nombres incorrectos en certificados de formación.
-
-**Corrección:** emitir certificados corregidos.
-
-**Causa:** doble digitación manual sin validación.
-
-**Acción correctiva:** integrar los datos de matrícula con la emisión y solicitar confirmación previa del estudiante.
-
-**Eficacia:** comparar la tasa de reemisión antes y después durante un volumen suficiente.
-
+- **No conformidad:** en mayo, 14 de 400 certificados salieron con el nombre mal escrito. El procedimiento exige que coincida con el documento de identidad.
+- **Corrección:** se emitieron 14 certificados nuevos.
+- **Alcance:** se revisaron marzo y abril, y aparecieron 9 casos más.
+- **Causa comprobada:** el nombre se digitaba dos veces, en la matrícula y en el certificado.
+- **Acción correctiva:** el certificado toma el nombre de la matrícula y el estudiante lo confirma antes de emitirlo.
+- **Eficacia:** en los 1.200 certificados siguientes hubo 2 correcciones, ninguna por digitación.
 
 ## Errores frecuentes
 
-1. Redactar el hallazgo sin requisito.
-2. Confundir corrección con acción correctiva.
-3. Buscar culpables antes que causas.
-4. Concluir “error humano” sin analizar el sistema.
-5. Seleccionar una herramienta y forzar la conclusión.
-6. No evaluar alcance ni eventos similares.
-7. Capacitar por rutina sin demostrar necesidad.
-8. Definir acciones que no se relacionan con la causa.
-9. Cerrar por vencimiento administrativo.
-10. Verificar implementación, pero no eficacia.
-11. No controlar los cambios derivados de la CAPA.
-12. Ignorar productos, sedes o procesos equivalentes.
+1. Escribir el hallazgo sin decir qué requisito se incumplió.
+2. Buscar culpables antes que causas.
+3. Elegir la herramienta primero y acomodar la conclusión.
+4. Olvidar los casos parecidos en otras áreas.
+5. Cerrar porque venció el plazo.
+6. Confirmar que la acción se hizo y no mirar si sirvió.
+
+## Lista de verificación para el cierre
+
+- [ ] El requisito y la evidencia están claros.
+- [ ] Se contuvo y se corrigió el caso.
+- [ ] Se evaluó el alcance.
+- [ ] La causa tiene evidencia.
+- [ ] Cada acción responde a una causa.
+- [ ] La implementación está comprobada.
+- [ ] La eficacia se midió con el criterio definido antes.
+- [ ] Se revisaron otras áreas o productos.
 
 ## Preguntas frecuentes
 
-### ¿Toda no conformidad requiere análisis de causa raíz?
+### ¿Toda no conformidad necesita análisis de causa raíz?
 
-No necesariamente con el mismo nivel de formalidad. La profundidad debe ser proporcional al riesgo, impacto, recurrencia y complejidad. Una situación menor y aislada puede resolverse con corrección justificada; un evento crítico o recurrente exige investigación estructurada.
+No con la misma profundidad. Un caso aislado y menor puede resolverse con una corrección justificada. Uno crítico o repetido necesita una investigación completa.
 
-### ¿Quién debe cerrar una no conformidad?
+### ¿Dónde está este tema en la ISO 9001:2026?
 
-Depende del sistema de gobernanza. Habitualmente, el responsable implementa las acciones y una función con autoridad e independencia suficiente revisa evidencia, eficacia y justificación del cierre.
+En el numeral 10.2, no conformidad y acción correctiva. El control de las salidas no conformes está en el 8.7 [8].
+
+### ¿Desviación y no conformidad son lo mismo?
+
+Se parecen. En la industria farmacéutica, «desviación» suele nombrar el apartarse de una instrucción aprobada o de un estándar. Si con eso se incumple un requisito, también es una no conformidad. Usa los términos como los define tu sistema.
+
+### ¿Quién debe cerrarla?
+
+Alguien con autoridad para juzgar la evidencia y que no haya sido el único responsable de ejecutar la acción. Así se evita que cada quien se califique a sí mismo.
 
 ### ¿Se puede ampliar el plazo?
 
-Puede ser necesario, pero debe documentarse antes del vencimiento, explicar la causa del retraso y evaluar el riesgo de mantener la acción abierta. Prorrogar repetidamente sin control indica debilidad del sistema.
+Sí, si lo documentas antes del vencimiento, explicas la razón y evalúas el riesgo de esperar. Prorrogar una y otra vez es señal de que el plan no era realista.
 
+## Curso de CAPA para químicos farmacéuticos
 
-### ¿Qué diferencia existe entre desviación y no conformidad?
+| | [Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) | [Auditoría de calidad](/curso-de-auditoria-de-calidad-farmaceutica) |
+|---|---|---|
+| Te sirve si | Investigas y cierras casos | Los detectas y los redactas |
+| Duración | 20 horas | 20 horas |
+| Precio | COP 120.000; lista, COP 171.000 | COP 120.000; lista, COP 171.000 |
+| Certificado | Incluido, de educación informal | Incluido, de educación informal |
 
-Una desviación describe una separación respecto a una instrucción, condición o resultado esperado. Puede constituir una no conformidad cuando implica incumplimiento de un requisito. La terminología depende del sistema y sector.
+El precio menor rige los primeros siete días. Los dos son cursos propios de Edvanta y puedes estudiar la primera unidad sin pagar. Si prefieres leer, el ebook [Hallazgos, informe y seguimiento](/ebooks/auditoria-de-calidad-farmaceutica-guia-profesional-vol-4) cuesta COP 100.000.
 
+También puedes leer [ISO 9001 explicada de forma sencilla](/articulos/iso-9001-explicada) y [principios ALCOA+ para la integridad de datos](/articulos/principios-alcoa-integridad-datos).
 
-### ¿Cómo saber si la causa raíz es correcta?
+## Tu siguiente paso
 
-Debe explicar el mecanismo del evento, estar respaldada por evidencia y permitir diseñar una acción que reduzca razonablemente la recurrencia. Si la acción se implementa y el problema continúa, la causa pudo ser incompleta o equivocada.
-
-## Conclusión
-
-Una no conformidad bien gestionada convierte un incumplimiento en aprendizaje. El proceso comienza con una redacción precisa, continúa con contención, evaluación de impacto e investigación basada en evidencia, y termina solo cuando las acciones fueron implementadas y demostraron eficacia.
-
-La calidad del cierre no depende del número de páginas. Depende de la coherencia entre requisito, evidencia, causa, acción y resultado. Cuando esa cadena es débil, el problema puede repetirse aunque el formato figure como cerrado.
-
-## Lista de verificación para cierre
-
-Antes de aprobar el cierre, confirma:
-
-- [ ] El requisito incumplido está identificado.
-- [ ] La evidencia es objetiva y suficiente.
-- [ ] Se controló el producto, servicio o proceso afectado.
-- [ ] Se evaluaron impacto, alcance y recurrencia.
-- [ ] La causa está respaldada por evidencia.
-- [ ] Las acciones responden a las causas.
-- [ ] Los cambios fueron evaluados y controlados.
-- [ ] Los responsables y plazos están documentados.
-- [ ] La implementación fue verificada.
-- [ ] La eficacia se evaluó con un criterio definido.
-- [ ] Se revisó la posible extensión a otros procesos.
-- [ ] El cierre tiene aprobación y justificación.
-
-**CTA:** [Utiliza esta lista de verificación](#lista-de-verificacion-para-cierre) para revisar una no conformidad antes de aprobar su cierre.
-
-## Artículos relacionados
-
-- [ISO 9001 explicada de forma sencilla](/articulos/iso-9001-explicada)
-- [Principios ALCOA+: integridad de datos](/articulos/principios-alcoa-integridad-datos)
-- [Todos los artículos](/articulos)
+Toma la última no conformidad que cerró tu área y pásala por la lista de verificación. Si no encuentras la evidencia de eficacia, ya sabes por dónde empezar.
 
 ## Referencias
 
-1. ISO 9001 Auditing Practices Group. Guidance on: Review of Nonconformity. ISO e IAF. <a href="https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-ReviewNonconformity.pdf" target="_blank" rel="noopener noreferrer">Documento oficial</a>
-2. ISO 9001 Auditing Practices Group. Guidance on: Documenting a Nonconformity. ISO e IAF. <a href="https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-DocumentNonconformity.pdf" target="_blank" rel="noopener noreferrer">Documento oficial</a>
-3. International Council for Harmonisation. ICH Q10: Pharmaceutical Quality System. <a href="https://database.ich.org/sites/default/files/Q10%20Guideline.pdf" target="_blank" rel="noopener noreferrer">Guía oficial ICH</a>
-4. International Council for Harmonisation. ICH Q9(R1): Quality Risk Management. <a href="https://database.ich.org/sites/default/files/ICH_Q9%28R1%29_Guideline_Step4_2022_1219.pdf" target="_blank" rel="noopener noreferrer">Guía oficial ICH</a>
-5. U.S. Food and Drug Administration. Quality Systems Approach to Pharmaceutical Current Good Manufacturing Practice Regulations. 2006. <a href="https://www.fda.gov/media/71023/download" target="_blank" rel="noopener noreferrer">Guía oficial FDA</a>
-6. International Council for Harmonisation. ICH Q7: Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients. <a href="https://database.ich.org/sites/default/files/Q7%20Guideline.pdf" target="_blank" rel="noopener noreferrer">Guía oficial ICH</a>
+1. International Organization for Standardization. ISO 9000:2026: quality management systems — fundamentals and vocabulary. 5.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/iso/iso-9000-2026/df961175b7c849369d3c44caf4912781/iso-9000-2026.pdf)
+2. International Organization for Standardization; International Accreditation Forum. ISO 9001 Auditing Practices Group: guidance on nonconformity: documenting [Internet]. 2016 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-DocumentNonconformity.pdf)
+3. International Organization for Standardization; International Accreditation Forum. ISO 9001 Auditing Practices Group: guidance on nonconformity: review and closing [Internet]. 2016 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-ReviewNonconformity.pdf)
+4. International Council for Harmonisation. ICH harmonised tripartite guideline: good manufacturing practice guide for active pharmaceutical ingredients Q7 [Internet]. Ginebra: ICH; 2000 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/Q7%20Guideline.pdf)
+5. International Council for Harmonisation. ICH harmonised tripartite guideline: pharmaceutical quality system Q10 [Internet]. Ginebra: ICH; 2008 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/Q10%20Guideline.pdf)
+6. Hibbert PD, Thomas MJW, Deakin A, Runciman WB, Braithwaite J, Lomax S, et al. Are root cause analyses recommendations effective and sustainable? An observational study. Int J Qual Health Care. 2018;30(2):124-131. doi: [10.1093/intqhc/mzx181](https://doi.org/10.1093/intqhc/mzx181). PMID: [29346587](https://pubmed.ncbi.nlm.nih.gov/29346587/).
+7. Kellogg KM, Hettinger Z, Shah M, Wears RL, Sellers CR, Squires M, et al. Our current approach to root cause analysis: is it contributing to our failure to improve patient safety? BMJ Qual Saf. 2017;26(5):381-387. doi: [10.1136/bmjqs-2016-005991](https://doi.org/10.1136/bmjqs-2016-005991). PMID: [27940638](https://pubmed.ncbi.nlm.nih.gov/27940638/).
+8. International Organization for Standardization. ISO 9001:2026: quality management systems — requirements. 6.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/sist-preview/iso/iso-9001-2026/fcc8a937d6bf42e1a47101de14d8fe6b/iso-9001-2026.pdf)

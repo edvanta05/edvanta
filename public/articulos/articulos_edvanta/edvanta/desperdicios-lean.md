@@ -1,273 +1,232 @@
 ---
 title: "Desperdicios Lean: cómo identificarlos en un proceso"
-meta_title: "Desperdicios Lean: guía para identificarlos y eliminarlos"
-meta_description: "Guía práctica sobre los 8 desperdicios Lean: esperas, inventario, transporte, defectos, movimientos, sobreproducción, sobreprocesamiento y talento no utilizado."
+meta_title: "Desperdicios Lean: los 8 tipos y cómo identificarlos"
+meta_description: "Los 8 desperdicios Lean con ejemplos de oficina, planta y farmacia, un ejercicio de observación y qué controles de BPM no puede quitar un farmacéutico."
 slug: "/articulos/desperdicios-lean"
 canonical: "https://edvanta.co/articulos/desperdicios-lean"
 category: "Lean"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-08"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "10 minutos"
-og_title: "Desperdicios Lean: cómo identificarlos en un proceso"
-og_description: "Aprende a reconocer los 8 desperdicios Lean en procesos administrativos, productivos y de servicio, con ejemplos concretos y ejercicios prácticos."
+og_title: "Desperdicios Lean: los 8 tipos y cómo identificarlos"
+og_description: "Los 8 desperdicios Lean con ejemplos de oficina, planta y farmacia, un ejercicio de observación y qué controles de BPM no puede quitar un farmacéutico."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Lean](/articulos?categoria=lean) > Desperdicios Lean
-
 **Categoría:** Lean
 **Autor:** Edvanta - Equipo editorial
 **Publicación:** 8 de julio de 2026
-**Última actualización:** 14 de julio de 2026
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 10 minutos
 
 # Desperdicios Lean: cómo identificarlos en un proceso
 
-Identificar desperdicios es la habilidad más práctica del pensamiento Lean. No necesitas un cinturón negro ni software especializado: necesitas entrenar el ojo para ver lo que siempre estuvo ahí pero nunca notaste. Este artículo te da las claves para reconocer cada tipo de desperdicio en cualquier proceso, con ejemplos de oficina, fábrica y servicios de salud. El [curso de Lean](/curso-de-lean) te enseña a aplicar estas herramientas con ejercicios prácticos y casos reales.
+**Los desperdicios Lean son actividades que consumen recursos y no crean valor para el cliente. Hay siete clásicos: sobreproducción, espera, transporte, sobreprocesamiento, inventario, movimiento y defectos. Muchos equipos suman un octavo: el talento sin usar. Para identificarlos, ve al lugar de trabajo, observa y pregunta.**
 
-> **Aviso editorial:** Este artículo resume conceptos con fines educativos. La aplicación de herramientas Lean debe adaptarse al contexto de cada organización.
+## En resumen
 
-## Tabla de contenido
+| Desperdicio | Señal rápida |
+|---|---|
+| Sobreproducción | Se hace antes o más de lo pedido |
+| Espera | Algo o alguien está quieto |
+| Transporte | Las cosas viajan de más |
+| Sobreprocesamiento | Se hace más de lo que sirve |
+| Inventario | Se acumula sin usarse |
+| Movimiento | La gente busca, camina o se agacha |
+| Defectos | Hay que corregir o repetir |
+| Talento sin usar | Nadie pregunta a quien sabe |
 
-1. [Por qué identificar desperdicios es el primer paso](#por-que-identificar-desperdicios-es-el-primer-paso)
-2. [Los 8 desperdicios uno por uno](#los-8-desperdicios-uno-por-uno)
-3. [Ejercicio: camina y observa](#ejercicio-camina-y-observa)
-4. [Cómo priorizar cuál atacar primero](#como-priorizar-cual-atacar-primero)
-5. [Desperdicios ocultos que nadie ve](#desperdicios-ocultos-que-nadie-ve)
-6. [Ruta de aprendizaje](#ruta-de-aprendizaje)
-7. [Preguntas frecuentes](#preguntas-frecuentes)
+## Qué cuenta como desperdicio
 
-## Por qué identificar desperdicios es el primer paso
+El pensamiento Lean busca crear el valor que el cliente necesita con menos recursos y menos desperdicio. La primera pregunta es siempre qué valora el cliente [1].
 
-Antes de mejorar, hay que ver. Antes de implementar 5S, Kanban o cualquier herramienta, hay que desarrollar la capacidad de detectar lo que no agrega valor. La buena noticia es que los desperdicios están en todas partes. La mala noticia es que nos acostumbramos a ellos.
+Con esa pregunta en la mano, el trabajo se separa en tres [2]:
 
-Esa pila de documentos que lleva tres días esperando firma. Ese correo que rebota entre tres personas porque nadie sabe quién decide. Ese informe que se genera cada lunes y nadie lee. Ese operario que camina 200 metros cada vez que necesita una herramienta. Todo eso es desperdicio. Y todo eso se volvió invisible porque "siempre se ha hecho así".
+- **Trabajo que crea valor.** Soldar, mezclar, atender.
+- **Trabajo incidental.** No crea valor, pero hoy hace falta: tomar la herramienta, acomodar la pieza.
+- **Desperdicio.** No crea valor y se puede eliminar: caminar por algo que podría estar al lado.
 
-El primer paso del pensamiento Lean es recuperar la capacidad de asombro: mirar un proceso como si lo vieras por primera vez y preguntar "¿esto realmente es necesario?".
+La segunda categoría evita peleas. Firmar un registro obligatorio no le emociona a ningún cliente, pero no se quita porque sí.
+
+### ¿De verdad es tanto tiempo?
+
+En un hospital inglés observaron el trabajo de veinte farmacéuticos clínicos. De 1.440 observaciones, 23,8 % se clasificó como desperdicio, sobre todo defectos y movimientos innecesarios [3]. Es un solo hospital, así que no traslades ese número a tu empresa. La idea que queda es otra: gente muy preparada también gasta su día buscando cosas.
+
+### Lean en una planta farmacéutica: un límite
+
+Un químico farmacéutico no puede borrar un paso solo porque demora. Despejes de línea, controles en proceso y registros de lote protegen al paciente. Para distinguir un control necesario de una costumbre hay que conocer la norma. De eso trata el [curso de BPM en la industria farmacéutica](/curso-de-bpm-en-la-industria-farmaceutica): 18 horas, COP 120.000 los primeros siete días y COP 171.000 después.
 
 ## Los 8 desperdicios uno por uno
 
+Los siete primeros son la clasificación de Taiichi Ohno, de Toyota [2]. Todos los ejemplos son ficticios.
+
 ### 1. Sobreproducción
 
-**Qué es:** producir más de lo necesario, antes de lo necesario o más rápido de lo necesario.
+Producir antes o más de lo que pide el siguiente paso. Se considera el peor, porque alimenta a los otros seis [2].
 
-Es considerado el peor de los desperdicios porque genera todos los demás: el exceso de producción se acumula (inventario), necesita ser transportado, almacenado, puede dañarse (defectos) y consumió recursos que podrían haberse usado en otra cosa.
+- **Oficina:** un informe semanal que nadie abre.
+- **Planta:** lotes grandes «para aprovechar la máquina».
+- **Farmacia:** reempacar tabletas para tres semanas cuando se usan en tres días.
 
-**En oficina:**
-- Imprimir 50 copias de un documento "por si acaso" (se usan 10, 40 van a la basura).
-- Generar informes mensuales que nadie solicitó ni consulta.
-- Preparar presentaciones de 40 diapositivas para una reunión de 15 minutos.
-
-**En salud:**
-- Pedir exámenes de laboratorio "por si acaso" sin justificación clínica.
-- Programar citas de control más frecuentes de lo necesario.
-
-**Pregunta para detectarlo:** ¿Esto se produce porque alguien lo pidió o porque "siempre se hace"?
+**Pregunta:** ¿quién pidió esto y para cuándo?
 
 ### 2. Espera
 
-**Qué es:** tiempo muerto entre el fin de una actividad y el inicio de la siguiente. Personas, materiales o información detenidos esperando algo.
+Personas, equipos o información detenidos.
 
-**En oficina:**
-- Esperar que un jefe apruebe una solicitud (y el jefe está en reuniones todo el día).
-- Esperar que sistemas lentos carguen una pantalla.
-- Esperar que alguien responda un correo para poder continuar.
+- **Oficina:** una orden de compra que lleva tres días sin firma.
+- **Planta:** un lote terminado que aguarda la inspección.
+- **Farmacia:** la fórmula lista y el domiciliario sin llegar.
 
-**En fábrica:**
-- Operario esperando que llegue material de la bodega.
-- Máquina parada esperando que el setup termine.
-- Lote terminado esperando inspección de calidad.
-
-**En salud:**
-- Paciente esperando 45 minutos para una consulta de 10.
-- Resultados de laboratorio listos pero sin revisar por el médico.
-- Medicamento preparado esperando administración.
-
-**Pregunta para detectarlo:** ¿Entre este paso y el siguiente, hay un tiempo en que nada ocurre?
+**Pregunta:** entre este paso y el siguiente, ¿cuánto tiempo no pasa nada?
 
 ### 3. Transporte
 
-**Qué es:** mover materiales, productos, documentos o información más de lo necesario. Cada traslado consume tiempo, energía y expone el material a daños.
+Mover materiales o documentos sin necesidad.
 
-**En oficina:**
-- Documentos físicos que viajan entre pisos para firmas.
-- Enviar archivos por correo en lugar de usar una carpeta compartida.
-- Reuniones presenciales que podrían ser virtuales (transporte de personas).
+- **Oficina:** papeles que suben y bajan de piso por una firma.
+- **Planta:** producto que va a una bodega y vuelve.
+- **Hospital:** muestras que salen en cinco viajes en vez de uno.
 
-**En fábrica:**
-- Materia prima almacenada en bodega A, producción en edificio B.
-- Producto terminado que viaja a bodega externa y luego regresa para despacho.
-
-**En salud:**
-- Paciente que debe ir de un edificio a otro para exámenes y luego volver al consultorio.
-- Historias clínicas físicas transportadas entre archivo y consultorios.
-
-**Pregunta para detectarlo:** ¿Este material, documento o persona podría estar más cerca de donde se necesita?
+**Pregunta:** ¿podría estar más cerca de donde se usa?
 
 ### 4. Sobreprocesamiento
 
-**Qué es:** hacer más trabajo del que el cliente requiere o valora. Pasos innecesarios, revisiones redundantes, formatos que nadie usa.
+Hacer más de lo que se necesita, o hacerlo mal por diseño.
 
-**En oficina:**
-- Llenar un formato en Excel, luego pasarlo a Word y luego a PowerPoint (triple digitación).
-- Informes con 10 páginas de análisis cuando el cliente solo necesita la conclusión.
-- Múltiples niveles de aprobación para gastos menores.
+- **Oficina:** digitar el mismo dato en tres archivos.
+- **Planta:** pulir una cara que nadie ve.
+- **Farmacia:** dos listas de chequeo que revisan lo mismo.
 
-**En fábrica:**
-- Pulir una superficie que no es visible ni funcional.
-- Inspeccionar el 100% de las unidades cuando un muestreo estadístico bastaría.
-- Empaques excesivos que el cliente desecha inmediatamente.
-
-**En salud:**
-- Repetir la misma información en tres formatos distintos (historia clínica, formato de enfermería, reporte de turno).
-- Exámenes duplicados porque el sistema no comparte resultados entre servicios.
-
-**Pregunta para detectarlo:** ¿Si elimináramos este paso, el cliente notaría la diferencia?
+**Pregunta:** si quitamos este paso, ¿alguien lo nota?
 
 ### 5. Inventario
 
-**Qué es:** acumular materiales, productos en proceso, productos terminados o información más allá de lo necesario. El inventario esconde problemas: si tienes exceso de inventario, no ves que el proveedor entrega tarde, que la máquina falla o que la demanda es impredecible.
+Tener más de lo mínimo necesario. Oculta problemas: con la bodega llena no notas que el proveedor siempre llega tarde.
 
-**En oficina:**
-- Bandeja de entrada del correo con 2,000 mensajes sin leer.
-- Escritorio de la computadora lleno de archivos que "algún día" se organizarán.
-- Suministros de oficina comprados para un año (ocupan espacio y se deterioran).
+- **Oficina:** papelería para dos años.
+- **Planta:** producto a medio hacer entre dos estaciones.
+- **Farmacia:** cajas próximas a vencer detrás de las nuevas.
 
-**En fábrica:**
-- Materia prima para tres meses de producción (capital inmovilizado).
-- Producto en proceso acumulado entre estaciones (cuellos de botella).
-- Producto terminado que no se ha vendido.
-
-**En salud:**
-- Medicamentos almacenados en exceso que pueden vencerse.
-- Pacientes en lista de espera (inventario de personas).
-
-**Pregunta para detectarlo:** ¿Qué tenemos acumulado que no se está usando ahora mismo?
+**Pregunta:** ¿qué llevamos más de un mes sin tocar?
 
 ### 6. Movimiento
 
-**Qué es:** desplazamiento innecesario de personas dentro de su área de trabajo. A diferencia del transporte (que mueve materiales), el movimiento se refiere a las personas.
+Desplazamientos o esfuerzos de las personas que no ayudan. En transporte se mueve la cosa; aquí se mueve la gente.
 
-**En oficina:**
-- Caminar a la impresora 15 veces al día.
-- Buscar archivos en carpetas desorganizadas.
-- Estirarse, agacharse o girar para alcanzar suministros mal ubicados.
+- **Oficina:** ir a la impresora veinte veces al día.
+- **Planta:** agacharse por cada pieza.
+- **Farmacia:** estirarse para el medicamento más vendido.
 
-**En fábrica:**
-- Operario que camina 50 metros para buscar una herramienta que usa cada 10 minutos.
-- Agacharse repetidamente para recoger piezas de un contenedor en el piso.
-
-**En salud:**
-- Enfermera que camina al almacén tres veces por turno para buscar insumos.
-- Médico que se desplaza entre consultorios distantes entre pacientes.
-
-**Pregunta para detectarlo:** ¿La persona tiene todo lo que necesita al alcance de la mano?
+**Pregunta:** ¿lo que más usas está a la altura de tus manos?
 
 ### 7. Defectos
 
-**Qué es:** productos o servicios que no cumplen requisitos y requieren reproceso, corrección o descarte. Cada defecto consumió recursos que no generaron valor y ahora consume más recursos para arreglarse.
+Lo que hay que inspeccionar de más, corregir, repetir o botar.
 
-**En oficina:**
-- Facturas con errores que requieren nota crédito y refacturación.
-- Datos incorrectos en un informe que obligan a rehacerlo.
-- Correos enviados al destinatario equivocado.
+- **Oficina:** una factura con el NIT errado.
+- **Planta:** un lote rechazado.
+- **Farmacia:** una etiqueta que debe reimprimirse.
 
-**En fábrica:**
-- Piezas que no pasan control de calidad y requieren reproceso.
-- Productos devueltos por el cliente.
-- Lotes completos rechazados.
+**Pregunta:** ¿qué repetimos esta semana?
 
-**En salud:**
-- Errores de medicación (medicamento, dosis, paciente equivocado).
-- Diagnósticos que requieren rectificación.
-- Procedimientos que deben repetirse por falla técnica.
+### 8. Talento sin usar
 
-**Pregunta para detectarlo:** ¿Con qué frecuencia hay que rehacer, corregir o repetir algo?
+No está en la lista original; se agregó después. Es desaprovechar lo que sabe quien hace el trabajo.
 
-### 8. Talento no utilizado
+- Un buzón de sugerencias sin respuesta.
+- Una auxiliar que conoce la solución y a quien nadie consulta.
 
-**Qué es:** no aprovechar las ideas, habilidades y creatividad de las personas que ejecutan el trabajo. Es el único desperdicio que no identificó Ohno originalmente; se agregó después al reconocer que las personas son la fuente principal de mejora.
-
-**En cualquier entorno:**
-- No preguntar al que hace el trabajo cómo mejorarlo.
-- Tener un buzón de sugerencias que nadie lee.
-- Ignorar a quien señala un problema porque "siempre se ha hecho así".
-- No capacitar a las personas en habilidades que podrían aplicar.
-
-**Pregunta para detectarlo:** ¿Cuándo fue la última vez que le preguntaste a quien ejecuta este proceso cómo lo mejoraría?
+**Pregunta:** ¿cuándo fue la última vez que cambiamos algo por idea del equipo?
 
 ## Ejercicio: camina y observa
 
-Esta es la práctica más poderosa para desarrollar el ojo Lean. Se llama "Gemba Walk" (caminata al lugar donde ocurre el trabajo):
+Reserva una hora. El método se conoce como caminata *gemba*: ir al sitio donde ocurre el trabajo.
 
-1. **Elige un proceso.** Puede ser cualquiera: cómo se atiende un cliente, cómo se procesa una factura, cómo se despacha un pedido.
-2. **Ve al lugar físico donde ocurre.** No lo analices desde tu escritorio. Ve, párate y observa.
-3. **Observa en silencio durante 15 minutos.** No interrumpas, no preguntes, no juzgues. Solo observa.
-4. **Anota todo lo que veas que podría ser desperdicio.** Usa la lista de los 8 desperdicios como guía.
-5. **Pregunta a quien ejecuta:** "¿qué es lo que más te dificulta este proceso? ¿qué harías diferente?"
-6. **Clasifica tus hallazgos** por tipo de desperdicio y por facilidad de solución (fácil, medio, difícil).
+1. **Elige un solo proceso**, con un inicio y un final claros.
+2. **Avisa.** Explica que miras el proceso, no a la persona.
+3. **Observa quince minutos en silencio.** Anota hechos con tiempos: «buscó la llave dos minutos».
+4. **Pregunta:** «¿qué es lo que más te complica esto?».
+5. **Clasifica** cada hallazgo con la tabla del comienzo.
+6. **Devuelve los resultados** al equipo ese mismo día.
 
-Haz este ejercicio una vez por semana durante un mes. Al final del mes, habrás entrenado tu ojo para ver desperdicios que antes te pasaban desapercibidos.
+### Un registro de ejemplo
 
-## Cómo priorizar cuál atacar primero
+| Hora | Qué vi | Desperdicio | Minutos |
+|---|---|---|---|
+| 8:05 | Busca el sello en tres cajones | Movimiento | 3 |
+| 8:12 | Espera autorización por chat | Espera | 11 |
+| 8:30 | Vuelve a digitar la dirección | Sobreprocesamiento | 4 |
+| 8:41 | Corrige una cantidad | Defecto | 6 |
 
-No intentes eliminar todos los desperdicios a la vez. Prioriza con estos criterios:
+Son 24 minutos de un tramo de 45. Y la espera pesa casi la mitad. Ya sabes por dónde empezar.
 
-- **Impacto en el cliente:** ¿este desperdicio afecta directamente al cliente? (esperas, defectos, sobreprocesamiento visible). Atácalo primero.
-- **Facilidad de solución:** ¿puedes eliminarlo esta semana con los recursos que ya tienes? Empieza por ahí. Los triunfos rápidos generan impulso.
-- **Frecuencia:** ¿ocurre todos los días, varias veces al día? Un desperdicio pequeño pero muy frecuente puede sumar más que uno grande pero ocasional.
-- **Efecto dominó:** ¿eliminar este desperdicio reduce o elimina otros? La sobreproducción genera inventario, transporte y defectos. Atacar la causa raíz tiene más impacto que atacar los síntomas. Si quieres profundizar en el análisis de causas con datos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te da la metodología DMAIC para resolver problemas complejos de manera estructurada.
+## Cómo priorizar
 
-## Desperdicios ocultos que nadie ve
+Puntúa cada desperdicio de 1 a 3 en cuatro criterios y suma:
 
-Algunos desperdicios son tan familiares que se volvieron invisibles:
+- **Seguridad.** ¿Puede lastimar a alguien? Eso va primero, aunque sume poco.
+- **Cliente.** ¿Le afecta directamente?
+- **Frecuencia.** ¿Pasa cada hora o cada mes?
+- **Facilidad.** ¿Se arregla esta semana sin pedir presupuesto?
 
-- **La reunión que debería ser un correo.** Si asisten 8 personas durante 1 hora, esa reunión costó 8 horas-persona. ¿El resultado justifica la inversión?
-- **El "por si acaso".** "Por si acaso lo necesitamos" es el origen de inventarios, sobreproducción y sobreprocesamiento.
-- **La multitarea.** Cambiar de una tarea a otra constantemente reduce la productividad hasta en un 40%. Es el desperdicio del cambio de contexto.
-- **La aprobación redundante.** Si un gasto de $50 necesita tres firmas, el costo de las firmas supera el valor del gasto.
-- **El archivo que nadie encuentra.** El tiempo que las personas pasan buscando información (en correos, carpetas, sistemas) es desperdicio puro. Aprender a ver estos desperdicios es el primer paso; el [curso de Lean](/curso-de-lean) te enseña a identificarlos sistemáticamente y a eliminarlos con herramientas como 5S, VSM y Kaizen.
+Resuelve uno, mide y sigue con otro. Diez mejoras abiertas a la vez también son inventario.
 
-## Ruta de aprendizaje
+## Desperdicios que ya no vemos
 
-1. [Lean](/curso-de-lean) — Fundamentos, principios, los 8 desperdicios, 5S, VSM, Kaizen.
-2. [Lean Six Sigma](/curso-de-lean-six-sigma) — Complementa con DMAIC y análisis de datos para resolver problemas complejos.
-3. [Gestión de proyectos](/curso-de-gestion-de-proyectos) — Convierte tus hallazgos de desperdicios en proyectos de mejora estructurados.
-4. [Power BI](/curso-de-power-bi) — Mide el antes y después de tus mejoras con dashboards.
+- **El «por si acaso».** Origina copias, reservas y controles dobles.
+- **La reunión sin decisión.** Ocho personas durante una hora son ocho horas de trabajo.
+- **Saltar de tarea en tarea.** Justo después de cambiar, respondemos más despacio y con más errores. Prepararse reduce ese costo, pero no lo elimina [4].
+- **La aprobación heredada.** Tres firmas que alguien pidió hace diez años.
 
-También te recomendamos la [ruta de proyectos y mejora de procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) de Edvanta.
+## Con qué se atacan
+
+| Si ves mucho | Prueba con |
+|---|---|
+| Movimiento | 5S: seleccionar, ordenar, limpiar, estandarizar y sostener [5] |
+| Espera e inventario | Tablero kanban y lotes pequeños |
+| Defectos | [DMAIC](/articulos/metodologia-dmaic) o dispositivos a prueba de error |
+| Varios a la vez | Un evento *kaizen* con el equipo, de uno a siete días [6] |
+
+¿Funciona en salud? Una revisión de 39 estudios en hospitalización encontró mejoras frecuentes: en 16 de los 23 que midieron la estancia, esta bajó [7]. No todos lograron el cambio, y la mayoría eran experiencias locales.
 
 ## Preguntas frecuentes
 
-### ¿Todos los desperdicios se pueden eliminar?
+### ¿Se pueden eliminar todos?
 
-No completamente. Algunos desperdicios son necesarios: ciertas inspecciones regulatorias, aprobaciones legales, transporte inevitable por la distribución física. El objetivo no es eliminar el 100% del desperdicio, sino reducirlo al mínimo necesario y cuestionar constantemente si ese mínimo sigue siendo necesario.
+No del todo. Hay controles legales y distancias que no dependen de ti. La meta es reducirlos y revisar cada tanto si siguen haciendo falta.
 
-### ¿Cómo convenzo a mi jefe de que hay desperdicios que eliminar?
+### ¿Son 7 u 8 desperdicios?
 
-No hables de "desperdicios" ni de "Lean". Habla de tiempo y dinero. "Si eliminamos este paso, ahorramos 10 horas por semana, que equivalen a X pesos al mes." O "si reducimos el tiempo de espera del cliente de 45 a 15 minutos, podemos atender a Y pacientes más por día." Traduce el desperdicio a impacto económico o de servicio.
+Los dos números son correctos. Siete en la lista de Ohno, ocho si cuentas el talento.
 
-### ¿Cuál es el desperdicio más común en oficinas?
+### ¿Quitar desperdicio significa despedir gente?
 
-La espera, en sus múltiples formas: esperar aprobaciones, esperar respuestas, esperar que sistemas carguen, esperar que alguien se desocupe. Le sigue de cerca el sobreprocesamiento (informes que nadie lee, formatos redundantes, triple digitación).
+No debería. Si el equipo sospecha eso, dejará de mostrar los problemas. Usa el tiempo liberado en atender mejor o en capacitación.
 
----
+### ¿Cómo convenzo a mi jefe?
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
+Con minutos y pesos. «Perdemos 24 minutos por despacho y hacemos 20 al día» se entiende sin saber qué es Lean.
 
-**Referencias:**
+## Curso de BPM y otros para mejorar procesos
 
-[1] Ohno, T. (1988). *Toyota Production System: Beyond Large-Scale Production*. Productivity Press.
+- [Qué es Lean](/articulos/que-es-lean), para entender el enfoque completo.
+- [Curso de Lean](/curso-de-lean), de una plataforma ajena a Edvanta. Consulta allí precio y certificado; recibimos comisión de afiliado en algunos casos.
+- [Curso de BPM en la industria farmacéutica](/curso-de-bpm-en-la-industria-farmaceutica), propio de Edvanta. Está pensado para producción, calidad y regencia. El pago único cubre el certificado de educación informal; la unidad de entrada no se cobra.
 
-[2] Liker, J. K. (2004). *The Toyota Way*. McGraw-Hill.
+## Tu siguiente paso
 
-[3] Womack, J. P., & Jones, D. T. (2003). *Lean Thinking*. Free Press.
+Mañana lleva una hoja con los ocho desperdicios. Cada vez que busques, esperes o repitas algo, pon una raya. Al final del día tendrás tu primer diagnóstico, hecho con un lápiz.
 
-## Fuentes y recursos
+## Referencias
 
-- [Lean Enterprise Institute](https://www.lean.org/)
-
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+1. Lean Enterprise Institute. What is lean? [Internet]. Boston: Lean Enterprise Institute; 2026 [citado 31 dic 2026]. Disponible en: [lean.org](https://www.lean.org/explore-lean/what-is-lean/)
+2. Lean Enterprise Institute. 7 wastes [Internet]. Boston: Lean Enterprise Institute; 2026 [citado 31 dic 2026]. Disponible en: [lean.org](https://www.lean.org/lexicon-terms/seven-wastes/)
+3. Green CF, Crawford V, Bresnen G, Rowe PH. A waste walk through clinical pharmacy: how do the 'seven wastes' of Lean techniques apply to the practice of clinical pharmacists. Int J Pharm Pract. 2015;23(1):21-6. doi: [10.1111/ijpp.12106](https://doi.org/10.1111/ijpp.12106). PMID: [24661539](https://pubmed.ncbi.nlm.nih.gov/24661539/).
+4. Monsell S. Task switching. Trends Cogn Sci. 2003;7(3):134-140. doi: [10.1016/s1364-6613(03)00028-7](https://doi.org/10.1016/s1364-6613%2803%2900028-7). PMID: [12639695](https://pubmed.ncbi.nlm.nih.gov/12639695/).
+5. United States Environmental Protection Agency. Lean thinking and methods: 5S [Internet]. Washington (DC): EPA; 2026 [citado 31 dic 2026]. Disponible en: [epa.gov](https://www.epa.gov/sustainability/lean-thinking-and-methods-5s)
+6. United States Environmental Protection Agency. Lean thinking and methods: kaizen [Internet]. Washington (DC): EPA; 2026 [citado 31 dic 2026]. Disponible en: [epa.gov](https://www.epa.gov/sustainability/lean-thinking-and-methods-kaizen)
+7. Zepeda-Lugo C, Tlapa D, Baez-Lopez Y, Limon-Romero J, Ontiveros S, Perez-Sanchez A, et al. Assessing the Impact of Lean Healthcare on Inpatient Care: A Systematic Review. Int J Environ Res Public Health. 2020;17(15). doi: [10.3390/ijerph17155609](https://doi.org/10.3390/ijerph17155609). PMID: [32759705](https://pubmed.ncbi.nlm.nih.gov/32759705/).

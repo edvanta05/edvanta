@@ -1,220 +1,202 @@
 ---
 title: "Qué es Power BI y para qué sirve en el trabajo"
-meta_title: "Qué es Power BI, para qué sirve y cómo usarlo en el trabajo"
-meta_description: "Explicación sencilla de Power BI, sus componentes principales, usos profesionales y cómo puede ayudarte a crear dashboards e indicadores para tomar decisiones."
+meta_title: "Qué es Power BI y para qué sirve en el trabajo"
+meta_description: "Qué es Power BI, para qué sirve, cuánto cuesta cada licencia, cómo empezar y qué puede medir con él un químico farmacéutico en calidad o en farmacia."
 slug: "/articulos/que-es-power-bi-y-para-que-sirve"
 canonical: "https://edvanta.co/articulos/que-es-power-bi-y-para-que-sirve"
 category: "Power BI"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-08"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "10 minutos"
 og_title: "Qué es Power BI y para qué sirve en el trabajo"
-og_description: "Aprende qué es Power BI, sus componentes, cómo crear dashboards y por qué es una habilidad cada vez más solicitada en el mercado laboral."
+og_description: "Qué es Power BI, para qué sirve, cuánto cuesta cada licencia, cómo empezar y qué puede medir con él un químico farmacéutico en calidad o en farmacia."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Power BI](/articulos?categoria=power-bi) > Qué es Power BI y para qué sirve
-
 **Categoría:** Power BI
 **Autor:** Edvanta - Equipo editorial
 **Publicación:** 8 de julio de 2026
-**Última actualización:** 14 de julio de 2026
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 10 minutos
 
 # Qué es Power BI y para qué sirve en el trabajo
 
-Power BI es una plataforma de Microsoft para conectar datos, transformarlos, modelarlos y convertirlos en informes visuales interactivos. En palabras simples: toma datos que están dispersos en Excel, bases de datos, sistemas de gestión o páginas web, los organiza y los presenta como dashboards que cualquier persona puede entender. Si quieres dominar esta herramienta desde cero, el [curso de Power BI](/curso-de-power-bi) te ofrece una ruta estructurada con ejercicios prácticos.
+**Power BI es la plataforma de Microsoft para conectar datos, ordenarlos y convertirlos en informes interactivos. En el trabajo sirve para dejar de armar el mismo reporte a mano cada mes, seguir indicadores y mostrar a tu equipo una sola versión de los números. Puedes empezar sin pagar y sin programar.**
 
-> **Aviso editorial:** Este artículo tiene fines educativos. Las funcionalidades, precios y requisitos de Power BI pueden cambiar. Consulta la documentación oficial de Microsoft para información actualizada.
+Eso sí: aprender es gratis hasta cierto punto. Para compartir informes con otras personas casi siempre hace falta una licencia de pago, y conviene saberlo antes de proponerlo en tu empresa.
 
-## Tabla de contenido
+## En resumen
 
-1. [Qué es Power BI en palabras simples](#que-es-power-bi-en-palabras-simples)
-2. [Los tres componentes principales](#los-tres-componentes-principales)
-3. [Para qué sirve en el trabajo](#para-que-sirve-en-el-trabajo)
-4. [Ejemplos reales por área](#ejemplos-reales-por-area)
-5. [Qué necesitas para empezar](#que-necesitas-para-empezar)
-6. [Power BI vs Excel: ¿cuándo usar cada uno?](#power-bi-vs-excel)
-7. [Errores frecuentes al empezar](#errores-frecuentes-al-empezar)
-8. [Ruta de aprendizaje sugerida](#ruta-de-aprendizaje-sugerida)
-9. [Preguntas frecuentes](#preguntas-frecuentes)
+| Pregunta | Respuesta corta |
+|---|---|
+| ¿Qué hace? | Une datos, los transforma y los muestra en informes |
+| ¿Cuánto cuesta empezar? | Nada: Power BI Desktop se descarga gratis |
+| ¿Puedo compartir con la cuenta gratis? | No, solo trabajar para ti |
+| ¿Funciona en Mac? | Desktop necesita Windows; el servicio web abre en el navegador |
+| ¿Reemplaza a Excel? | No, se complementan |
 
-## Qué es Power BI en palabras simples
+## Qué es, con un ejemplo
 
-Imagina que trabajas en una empresa y cada mes recibes reportes de ventas en Excel, datos de producción en otro sistema, quejas de clientes en un correo y metas en un PowerPoint. Toda esa información está desconectada. Para saber si el mes fue bueno o malo, tienes que abrir cinco archivos, copiar, pegar, hacer fórmulas y rezar para no equivocarte.
+Cada mes recibes las ventas en Excel, el inventario en otro sistema y las quejas por correo. Para saber si fue un buen mes abres cinco archivos, copias, pegas y cruzas los dedos.
 
-Power BI resuelve ese problema. Conecta todas esas fuentes, las unifica en un solo modelo de datos y te permite crear informes que se actualizan solos. En lugar de pasar horas armando tablas, dedicas minutos a entender qué está pasando y qué decisión tomar.
+Con Power BI conectas esas fuentes una vez. Defines cómo se limpian y cómo se relacionan. El mes siguiente actualizas, y el informe se rehace con los datos nuevos. Microsoft lo describe como su plataforma de análisis empresarial, pensada para usuarios de negocio, creadores de informes y desarrolladores [1].
 
-Microsoft lanzó Power BI en 2015 y desde entonces ha crecido hasta convertirse en una de las herramientas de inteligencia de negocios más usadas del mundo. Según Gartner, Microsoft ha sido líder en el cuadrante mágico de plataformas de analítica e inteligencia de negocios durante varios años consecutivos [1].
+## Para qué le sirve a un químico farmacéutico
+
+Para ver tendencias de desviaciones, vencimientos, temperaturas o consumo sin armar el mismo cuadro cada mes. La herramienta es la mitad del trabajo; la otra es saber **qué indicador medir**. Eso se estudia en el [curso de gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) de Edvanta: 20 horas, con una unidad sobre procesos, indicadores y revisión por la dirección. Cuesta COP 120.000 durante siete días y COP 171.000 después.
 
 ## Los tres componentes principales
 
-Power BI no es un solo programa, sino un ecosistema de herramientas que trabajan juntas:
+### Power BI Desktop: donde se construye
 
-### Power BI Desktop
+Es el programa que instalas en el computador. Permite conectar y transformar datos, crear el modelo y diseñar informes. Es gratuito y se actualiza cada mes [2].
 
-Es la aplicación gratuita que instalas en tu computadora. Aquí ocurre el trabajo pesado: conectas fuentes de datos, limpias y transformas información con Power Query, creas relaciones entre tablas, escribes medidas con DAX y diseñas visualizaciones. Es el lienzo donde construyes tus reportes.
+### Servicio Power BI: donde se publica
 
-### Power BI Service
+Es la parte web. Allí se publican los informes, se comparten y se programan las actualizaciones. También se crean los paneles, que son páginas únicas con lo más importante y no existen en Desktop [3].
 
-Es la plataforma en la nube (app.powerbi.com) donde publicas, compartes y consumes reportes. Aquí puedes crear dashboards que combinan visualizaciones de distintos reportes, programar actualizaciones automáticas y colaborar con otras personas. La versión gratuita permite publicar y compartir; las funciones avanzadas requieren licencia Pro o Premium.
+Un detalle de vocabulario que ahorra confusiones: en Power BI, **informe** y **panel** (o *dashboard*) no son lo mismo. El informe puede tener varias páginas y se diseña en Desktop. El panel tiene una sola, y se arma en el servicio con piezas de los informes.
 
-### Power BI Mobile
+### Aplicaciones móviles: donde se consulta
 
-Son las aplicaciones para iOS y Android que permiten ver dashboards e informes desde el celular o la tableta. No creas contenido aquí, pero puedes monitorear indicadores en tiempo real desde cualquier lugar.
+Hay versiones para iOS y Android. Sirven para ver los informes y paneles e interactuar con ellos [4].
 
-Además, existen Power BI Report Builder (para informes paginados estilo PDF), Power BI Embedded (para integrar reportes en otras aplicaciones) y Power BI Report Server (para organizaciones que necesitan mantener los datos en servidores propios).
+## Cuánto cuesta y qué incluye cada licencia
+
+| Licencia | Qué permite | Precio publicado |
+|---|---|---|
+| Gratis | Crear informes y paneles para tu propio uso; no permite compartir ni colaborar | Sin costo |
+| Pro | Publicar, compartir y programar hasta ocho actualizaciones al día | USD 14 por usuario al mes |
+| Premium por usuario | Lo de Pro, con modelos más grandes y actualizaciones más frecuentes | USD 24 por usuario al mes |
+
+Las funciones vienen de la documentación de licencias [5]. Los precios son los de la página para Colombia, con pago anual y sin impuestos [6]. Pueden cambiar: verifícalos antes de presentar un presupuesto.
+
+Quien solo mira informes también suele necesitar licencia, salvo que la empresa tenga contratada una capacidad que lo permita [5]. Es la pregunta que más presupuestos corrige.
 
 ## Para qué sirve en el trabajo
 
-Power BI sirve para convertir datos en decisiones. Eso significa que su utilidad depende del tipo de decisiones que necesites tomar:
+### Seguir indicadores
 
-### Monitorear el desempeño
+Ventas contra la meta, pedidos entregados a tiempo o reclamos abiertos, en una sola pantalla y con filtros por mes, sede o producto.
 
-Un dashboard de Power BI puede mostrar, en una sola pantalla, cómo van las ventas este mes contra la meta, cuántos reclamos se recibieron, qué productos se están agotando y cuál es la tendencia de los últimos seis meses. Sin Power BI, esa información estaría en cinco archivos distintos.
+### Recibir avisos
 
-### Detectar problemas a tiempo
+En el servicio puedes crear alertas para que Power BI te avise cuando un número pase un límite. Funcionan en paneles, sobre indicadores, KPI y tarjetas, y solo cuando los datos se actualizan [7]. No es un sistema de alarma en tiempo real.
 
-Si configuras alertas, Power BI te avisa cuando un indicador cruza un umbral. Por ejemplo: cuando la tasa de devoluciones supera el 3%, cuando el inventario de un producto crítico baja del mínimo o cuando el tiempo de respuesta al cliente excede el límite establecido.
+### Trabajar con muchos datos
 
-### Presentar resultados con claridad
+Una hoja de Excel llega a 1.048.576 filas [8]. Si tus tablas se acercan a ese número, o necesitas cruzar varias, Power BI está mejor preparado.
 
-Un gráfico bien diseñado comunica más que una tabla de números. Power BI permite crear visualizaciones profesionales que puedes presentar en reuniones, incluir en informes ejecutivos o publicar en portales corporativos.
+### Contar lo mismo a todos
 
-### Hacer análisis que Excel no puede
+Cuando el equipo abre el mismo informe, la reunión deja de empezar con «a mí me da otro número».
 
-Power BI maneja millones de filas sin problemas, relaciona tablas de distintas fuentes, aplica transformaciones complejas con Power Query y crea medidas dinámicas con DAX. Son capacidades que Excel tiene de forma limitada o que requieren complementos. Si además quieres aplicar el análisis de datos a la mejora de procesos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te enseña a usar datos para reducir defectos y variabilidad.
+## Ejemplos por área
 
-### Colaborar con datos actualizados
+| Área | Preguntas que responde un buen informe |
+|---|---|
+| Ventas | ¿Qué productos crecen? ¿Quién va lejos de la meta? |
+| Calidad | ¿Qué no conformidades se repiten? ¿Cuánto tardan en cerrarse? |
+| Logística | ¿Qué rutas incumplen? ¿Qué inventario vence pronto? |
+| Recursos humanos | ¿Dónde se va más gente? ¿Quién tiene capacitación pendiente? |
+| Servicio farmacéutico | ¿Qué problemas de medicación se detectan? ¿En qué servicio? |
 
-Publicas un reporte en Power BI Service, configuras la actualización automática y todo tu equipo ve la misma información, actualizada, sin enviar archivos por correo ni preocuparse por versiones.
-
-## Ejemplos reales por área
-
-### Ventas
-
-Un dashboard de ventas puede mostrar: facturación por mes, comparación contra meta, top 10 de clientes, productos más vendidos, vendedores con mejor desempeño, tendencia de los últimos 12 meses y pronóstico para el siguiente trimestre.
-
-### Calidad
-
-Un dashboard de calidad puede incluir: tasa de defectos por línea de producción, no conformidades abiertas vs. cerradas, tiempo promedio de cierre de acciones correctivas, resultados de auditorías por área y quejas de clientes por categoría. Si trabajas en este ámbito, el [curso de gestión de calidad](/curso-de-gestion-de-calidad) te da las bases para entender qué indicadores monitorear y cómo interpretarlos.
-
-### Operaciones y logística
-
-Indicadores como: pedidos despachados a tiempo, nivel de inventario por bodega, rotación de productos, costo de transporte por ruta, tiempo de entrega promedio y devoluciones por motivo.
-
-### Recursos humanos
-
-Métricas como: rotación de personal por área, ausentismo mensual, horas de capacitación por empleado, cumplimiento de evaluaciones de desempeño y clima laboral por sede.
-
-### Salud y farmacia
-
-Un dashboard para servicios farmacéuticos puede monitorear: número de intervenciones farmacéuticas por mes, tipo de PRM detectados, adherencia terapéutica por paciente, reacciones adversas reportadas y consumo de medicamentos de alto riesgo.
+Si trabajas con pacientes, cuidado: los datos de salud son sensibles según la ley colombiana [9]. Usa datos anónimos para practicar y pide autorización antes de subir nada a la nube. Y evita la opción «publicar en la web», que deja el informe a la vista de cualquiera en internet [10].
 
 ## Qué necesitas para empezar
 
-### Requisitos técnicos
+- **Un computador con Windows 10 o posterior** [2].
+- **Una cuenta de trabajo o de estudio,** si quieres usar el servicio web. Con un correo personal no puedes registrarte directamente; Microsoft sugiere iniciar una prueba de Microsoft 365, que crea una cuenta profesional [11].
+- **Un archivo ordenado para practicar.** Una tabla con encabezados, sin celdas combinadas ni totales en la mitad.
 
-- **Computadora con Windows.** Power BI Desktop solo funciona en Windows. Si usas Mac, necesitarás una máquina virtual o una alternativa como Power BI Service desde el navegador.
-- **Cuenta de Microsoft.** Para publicar y compartir reportes necesitas una cuenta (gratuita) de Power BI Service.
-- **Datos para practicar.** Pueden ser archivos de Excel, CSV, bases de datos Access o cualquier fuente que tengas a mano.
+No necesitas programar. Ayuda manejar tablas, filtros y fórmulas de Excel.
 
-### Conocimientos previos recomendados
+## Power BI o Excel: cuándo usar cada uno
 
-No necesitas saber programar para empezar con Power BI, pero ayuda tener:
+| Situación | Mejor opción |
+|---|---|
+| Un cálculo rápido o una simulación | Excel |
+| Digitar o corregir datos a mano | Excel |
+| Un informe que se repite cada mes | Power BI |
+| Cruzar varias tablas grandes | Power BI |
+| Que varias personas filtren sin dañar la fórmula | Power BI, con licencia |
 
-- **Bases de Excel:** saber usar tablas, filtros y fórmulas básicas.
-- **Lógica de datos:** entender qué es una tabla, una fila, una columna y cómo se relacionan.
-- **Curiosidad analítica:** querer entender qué dicen los números, no solo mostrarlos.
+Muchas personas usan los dos: Excel para capturar y revisar, Power BI para mostrar.
 
-Si vienes de Excel, la transición es natural. Power Query de Power BI se parece a las transformaciones que haces con fórmulas; las tablas dinámicas de Excel tienen su equivalente en las visualizaciones de Power BI. Para quienes buscan una formación guiada en análisis de datos, la [ruta de datos y Power BI](/rutas/datos-para-la-industria-farmaceutica) ofrece un itinerario completo desde los fundamentos hasta dashboards profesionales.
+## Las tres piezas que debes aprender
 
-## Power BI vs Excel: ¿cuándo usar cada uno?
+1. **Power Query,** para conectar y limpiar. Guarda los pasos y los repite en cada actualización [12].
+2. **El modelo,** para relacionar tablas. Microsoft recomienda clasificarlas en hechos, lo que ocurre, y dimensiones, lo que lo describe [13].
+3. **DAX,** el lenguaje de fórmulas con que se crean las medidas [14].
 
-| Situación | Usa Excel | Usa Power BI |
-|---|---|---|
-| Menos de 100,000 filas | Sí | Sí |
-| Millones de filas | No (límite ~1M) | Sí |
-| Análisis rápido y personal | Sí | Puede ser excesivo |
-| Dashboard interactivo para equipo | Limitado | Ideal |
-| Actualización automática | Con macros o VBA | Nativo |
-| Compartir sin enviar archivos | No | Sí (Power BI Service) |
-| Modelo de datos complejo | Con Power Pivot | Nativo |
-| Informes paginados (PDF) | Sí | Con Report Builder |
-
-Excel y Power BI no son rivales: son complementos. Muchas personas preparan datos en Excel, los cargan en Power BI para crear dashboards y luego exportan tablas de vuelta a Excel para análisis puntuales.
+Ejemplo: en una droguería, cada venta es un hecho. El producto, la fecha y la sede son dimensiones.
 
 ## Errores frecuentes al empezar
 
-1. **Querer hacer un dashboard perfecto el primer día.** Empieza con una tabla y un gráfico simple. Agrega complejidad cuando entiendas lo básico.
+- **Empezar por los gráficos.** Si los datos están sucios, el informe miente con buena presentación.
+- **Poner veinte gráficos en una página.** Elige las preguntas primero y deja solo lo que las responde.
+- **Relacionar mal las tablas.** Los totales salen errados y nadie sabe por qué.
+- **No comparar con la fuente.** Antes de publicar, revisa que tres totales coincidan con el sistema original.
+- **Memorizar funciones DAX.** Aprende una, úsala con tus datos y sigue con la próxima.
 
-2. **No limpiar los datos antes de visualizar.** El 80% del trabajo en Power BI es preparar los datos: quitar duplicados, corregir formatos, manejar valores nulos, crear columnas calculadas. Si los datos están sucios, el dashboard será engañoso.
+## Cómo aprender paso a paso
 
-3. **Sobrecargar el dashboard.** Un dashboard con 20 gráficos no comunica nada. Elige 5 o 6 indicadores clave y preséntalos con claridad. Menos es más.
+1. Instala Desktop y carga un archivo de Excel.
+2. Haz una tabla, un gráfico de barras y una tarjeta.
+3. Limpia una columna con Power Query.
+4. Agrega una segunda tabla y relaciónala.
+5. Crea una medida simple, como el total de ventas.
+6. Muéstrale el informe a alguien y anota qué no entendió.
 
-4. **Ignorar el modelo de datos.** Si relacionas mal las tablas, las medidas darán resultados incorrectos. Dedica tiempo a entender las relaciones (uno a varios, varios a varios) y la dirección del filtro.
+### Curso de Power BI: cómo elegirlo
 
-5. **No validar los resultados.** Antes de publicar, compara tus números de Power BI con los datos originales. Si no coinciden, algo está mal en el modelo o en las medidas.
+Tienes el plan completo, con proyectos y tiempos, en la [ruta para aprender Power BI desde cero](/articulos/ruta-para-aprender-power-bi-desde-cero). Si prefieres una clase guiada, hay un [curso de Power BI](/curso-de-power-bi) de otra plataforma. Revisa allí el precio del certificado: Edvanta puede recibir una comisión de afiliado y no controla sus condiciones. Para el sector, mira la [ruta de datos para la industria farmacéutica](/rutas/datos-para-la-industria-farmaceutica).
 
-6. **Aprender DAX sin practicar.** DAX es el lenguaje de fórmulas de Power BI. Es potente pero tiene una curva de aprendizaje. Aprende una función, practícala con datos reales y luego pasa a la siguiente.
-
-## Ruta de aprendizaje sugerida
-
-Si estás empezando desde cero, este orden te ayudará a construir bases sólidas:
-
-1. **Instala Power BI Desktop y carga tu primer archivo de Excel.** Juega con las visualizaciones básicas: tabla, gráfico de barras, gráfico de líneas, tarjeta.
-
-2. **Aprende Power Query.** Importa datos desde distintas fuentes, limpia columnas, divide texto, cambia tipos de datos, combina tablas. Power Query es la base de todo lo demás.
-
-3. **Entiende el modelo de datos.** Aprende a crear relaciones entre tablas, a usar dimensiones y hechos, y a entender la diferencia entre una tabla de búsqueda y una tabla de transacciones.
-
-4. **Aprende DAX básico.** Empieza con SUM, COUNT, AVERAGE, CALCULATE, FILTER y las funciones de inteligencia de tiempo (TOTALYTD, SAMEPERIODLASTYEAR).
-
-5. **Diseña dashboards efectivos.** Aprende principios de visualización: elegir el gráfico correcto, usar colores con propósito, organizar la información por jerarquía, contar una historia con datos.
-
-6. **Publica y comparte.** Sube tu reporte a Power BI Service, configura la actualización programada, crea un dashboard y compártelo con alguien para recibir retroalimentación.
-
-Para seguir esta ruta con contenido guiado, ejercicios prácticos y un curso estructurado, puedes consultar el [curso de Power BI](/curso-de-power-bi) que Edvanta recomienda como parte de su ruta de aprendizaje en datos y analítica.
+Edvanta no tiene un curso propio de Power BI. Sí tiene el contenido de calidad que alimenta el tablero: el curso de gestión de calidad farmacéutica, con certificado de educación informal, y el ebook [Enfoque por procesos, indicadores y revisión por la dirección](/ebooks/gestion-de-calidad-farmaceutica-guia-profesional-vol-4), de COP 100.000.
 
 ## Preguntas frecuentes
 
 ### ¿Power BI es gratis?
 
-Power BI Desktop es completamente gratuito. Power BI Service tiene una versión gratuita que permite publicar reportes y crear dashboards personales. Para compartir reportes con otras personas, programar actualizaciones frecuentes o acceder a funciones avanzadas, necesitas una licencia Pro (de pago). Microsoft ofrece una versión de prueba gratuita de 60 días para Power BI Pro.
+Desktop sí. El servicio web tiene una licencia gratuita para trabajar solo para ti. Para compartir necesitas Pro, Premium por usuario o una capacidad contratada por la empresa.
 
-### ¿Necesito saber programar para usar Power BI?
+### ¿Hay prueba de la versión de pago?
 
-No para empezar. Las funciones básicas de importación, limpieza y visualización no requieren código. DAX (el lenguaje de fórmulas) se aprende progresivamente. Si ya usas fórmulas en Excel, DAX te resultará familiar. Para funciones muy avanzadas puedes necesitar M (lenguaje de Power Query) o Python, pero no son necesarias para el 90% de los casos de uso.
+Sí, Microsoft ofrece pruebas individuales si tu organización lo permite [11]. Mira la duración en pantalla antes de activarla.
 
-### ¿Power BI funciona en Mac?
+### ¿Funciona en Mac?
 
-Power BI Desktop no tiene versión nativa para Mac. Puedes usar Power BI Service desde el navegador para consumir reportes, pero para crearlos necesitarás una máquina virtual con Windows, Boot Camp o una alternativa en la nube.
+Desktop no tiene versión para Mac: pide Windows. En un Mac puedes usar el servicio desde el navegador o instalar Windows en una máquina virtual.
 
-### ¿Cuánto tiempo toma aprender Power BI?
+### ¿Cuánto tiempo toma aprender?
 
-Con dedicación de algunas horas por semana, en un mes puedes crear dashboards básicos funcionales. En tres meses puedes dominar Power Query, modelo de datos y DAX básico. La maestría en DAX avanzado y optimización de modelos puede tomar más tiempo, pero no es necesaria para empezar a generar valor.
+Depende de tu práctica con datos. Un primer informe útil puede salir en pocas semanas si trabajas con un problema tuyo. Dominar el modelo y DAX toma meses.
 
-### ¿Power BI reemplaza a Excel?
+### ¿Existe una certificación oficial?
 
-No. Son herramientas complementarias. Excel sigue siendo mejor para análisis ad-hoc, modelos financieros, simulaciones y trabajo individual con datos. Power BI es mejor para dashboards interactivos, colaboración, grandes volúmenes de datos y actualización automática. La mayoría de los profesionales usan ambos. Si tu objetivo es aplicar estas habilidades en la mejora de procesos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te enseña a usar datos para reducir defectos y variabilidad con metodología DMAIC.
+Sí. Es el examen PL-300, para analistas de datos de Power BI, y tiene costo [15]. El certificado de un curso no es lo mismo.
 
----
+## Tu siguiente paso
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
+Piensa en el reporte que más tiempo te quita cada mes. Escribe la pregunta que responde y consigue los datos de tres meses. Ese será tu primer proyecto.
 
-**Referencias:**
+## Referencias
 
-[1] Gartner Magic Quadrant for Analytics and Business Intelligence Platforms. Microsoft has been positioned as a Leader for multiple consecutive years.
-
-[2] Ferrari, A., & Russo, M. (2021). *The Definitive Guide to DAX*. Microsoft Press.
-
-[3] Documentación oficial de Microsoft Power BI: https://learn.microsoft.com/power-bi
-
-## Fuentes y recursos
-
-- [Microsoft Learn: documentación de Power BI](https://learn.microsoft.com/es-es/power-bi/)
-
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+1. Microsoft. ¿Qué es Power BI? [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-bi/fundamentals/power-bi-overview)
+2. Microsoft. Obtener Power BI Desktop [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-bi/fundamentals/desktop-get-the-desktop)
+3. Microsoft. Introducción a los paneles para los diseñadores de Power BI [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-bi/create-reports/service-dashboards)
+4. Microsoft. ¿Qué son las aplicaciones móviles de Power BI? [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-bi/explore-reports/mobile/mobile-apps-for-mobile-devices)
+5. Microsoft. Características del servicio Power BI por tipo de licencia [Internet]. Redmond: Microsoft; 2026 [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-bi/fundamentals/service-features-license-type)
+6. Microsoft. Precios de Power BI [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [microsoft.com](https://www.microsoft.com/es-co/power-platform/products/power-bi/pricing)
+7. Microsoft. Establecer alertas de datos en el servicio Power BI [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-bi/create-reports/service-set-data-alerts)
+8. Microsoft. Especificaciones y límites de Excel [Internet]. Redmond (WA): Microsoft Support; [citado 31 dic 2026]. Disponible en: [support.microsoft.com](https://support.microsoft.com/es-es/office/especificaciones-y-l%C3%ADmites-de-excel-1672b34d-7043-467e-8e27-269d656771c3)
+9. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
+10. Microsoft. Publicación en web desde Power BI [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-bi/collaborate-share/service-publish-to-web)
+11. Microsoft. Registro o compra de Power BI como individuo [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-bi/fundamentals/service-self-service-signup-purchase-for-power-bi)
+12. Microsoft. ¿Qué es Power Query? [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-query/power-query-what-is-power-query)
+13. Microsoft. Comprender el esquema de estrella y su importancia para Power BI [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/power-bi/guidance/star-schema)
+14. Microsoft. Información general sobre DAX [Internet]. Redmond: Microsoft; [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/dax/dax-overview)
+15. Microsoft. Microsoft Certified: Asociado Analista de Datos de Power BI [Internet]. Redmond: Microsoft; actualizado 20 abr 2026 [citado 31 dic 2026]. Disponible en: [learn.microsoft.com](https://learn.microsoft.com/es-es/credentials/certifications/data-analyst-associate/)

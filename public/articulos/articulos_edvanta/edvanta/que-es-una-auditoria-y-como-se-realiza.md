@@ -1,245 +1,214 @@
 ---
 title: "Qué es una auditoría y cómo se realiza paso a paso"
-meta_title: "Qué es una auditoría: proceso paso a paso, tipos y hallazgos"
-meta_description: "Conceptos básicos de auditoría, planificación, evidencias, hallazgos, informe y seguimiento de acciones. Guía completa para principiantes."
+meta_title: "Qué es una auditoría y cómo se hace: guía farmacéutica"
+meta_description: "Qué es una auditoría, sus tipos y los seis pasos para hacerla, con hallazgos bien escritos. Incluye un curso de auditoría para químicos farmacéuticos."
 slug: "/articulos/que-es-una-auditoria-y-como-se-realiza"
 canonical: "https://edvanta.co/articulos/que-es-una-auditoria-y-como-se-realiza"
 category: "Auditoría"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-08"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "11 minutos"
-og_title: "Qué es una auditoría y cómo se realiza paso a paso"
-og_description: "Aprende qué es una auditoría, sus tipos, el proceso completo desde la planificación hasta el seguimiento, y las habilidades necesarias para auditar."
+og_title: "Qué es una auditoría y cómo se hace: guía farmacéutica"
+og_description: "Qué es una auditoría, sus tipos y los seis pasos para hacerla, con hallazgos bien escritos. Incluye un curso de auditoría para químicos farmacéuticos."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Auditoría](/articulos?categoria=auditoria) > Qué es una auditoría
-
 **Categoría:** Auditoría
 **Autor:** Edvanta - Equipo editorial
 **Publicación:** 8 de julio de 2026
-**Última actualización:** 14 de julio de 2026
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 11 minutos
 
 # Qué es una auditoría y cómo se realiza paso a paso
 
-Una auditoría es un proceso sistemático, independiente y documentado para obtener evidencias y evaluarlas de manera objetiva con el fin de determinar el grado en que se cumplen los criterios de auditoría. Dicho en palabras simples: es una revisión estructurada para verificar que lo que una organización dice que hace realmente lo hace, y que funciona.
+**Una auditoría es una revisión planeada e independiente que compara evidencias con unos criterios definidos, para saber en qué medida se cumplen. Se realiza en seis pasos: planificar, abrir, reunir evidencia, analizar hallazgos, cerrar con un informe y hacer seguimiento. No busca culpables; busca saber si algo funciona como debería.**
 
-> **Aviso editorial:** Este artículo resume conceptos con fines educativos. La práctica de auditoría debe ajustarse a las normas aplicables (ISO 19011, requisitos sectoriales) y a las competencias requeridas en cada contexto.
+Aquí hablamos de auditorías de sistemas de gestión, como calidad, ambiente o seguridad en el trabajo. La auditoría financiera y la clínica comparten la lógica, pero tienen normas propias.
 
-## Tabla de contenido
+## En resumen
 
-1. [Definición y propósito](#definicion-y-proposito)
-2. [Tipos de auditoría](#tipos-de-auditoria)
-3. [El proceso paso a paso](#el-proceso-paso-a-paso)
-4. [Evidencias y hallazgos](#evidencias-y-hallazgos)
-5. [El informe de auditoría](#el-informe-de-auditoria)
-6. [Errores frecuentes al auditar](#errores-frecuentes-al-auditar)
-7. [Ruta de aprendizaje sugerida](#ruta-de-aprendizaje-sugerida)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+| Pregunta | Respuesta corta |
+|---|---|
+| ¿Qué se compara? | Evidencia contra criterios |
+| ¿Qué guía se usa? | ISO 19011:2026, cuarta edición |
+| ¿Quién puede auditar? | Alguien competente que no audite su propio trabajo |
+| ¿Qué resultado deja? | Hallazgos, conclusión e informe |
+| ¿Cuándo termina de servir? | Cuando nadie hace seguimiento |
 
-## Definición y propósito
+## Auditoría en la industria farmacéutica
 
-La norma ISO 19011, que establece las directrices para la auditoría de sistemas de gestión, define la auditoría como un proceso para obtener evidencia de auditoría y evaluarla objetivamente para determinar el grado en que se cumplen los criterios [1].
+Si eres químico farmacéutico, la encontrarás con tres nombres: autoinspección, auditoría a proveedores y visita de la autoridad. En Colombia, las buenas prácticas de manufactura se rigen por la Resolución 1160 de 2016, que incluye la autoinspección [1].
 
-Tres palabras clave en esta definición:
+¿Quieres dirigir una o defenderla? El [curso de auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) lo trabaja en 20 horas: programa, ejecución, hallazgos, informe y preparación para visitas del INVIMA. Cuesta COP 120.000 los primeros siete días; luego, COP 171.000.
 
-- **Sistemático:** la auditoría sigue un método, no es una inspección improvisada. Tiene un plan, criterios definidos, un alcance acordado y un proceso documentado.
-- **Independiente:** el auditor no debe auditar su propio trabajo. Si eres responsable de un proceso, otra persona debe auditarlo. La independencia protege la objetividad.
-- **Documentado:** todo se registra. El plan, las listas de verificación, las evidencias recolectadas, los hallazgos, el informe. Sin documentación, no hay auditoría.
+## Definición simple
 
-El propósito de una auditoría no es encontrar culpables ni castigar errores. Es verificar que el sistema de gestión funciona, identificar oportunidades de mejora y dar confianza a la organización y a sus partes interesadas de que los procesos están bajo control. Si quieres formarte en esta disciplina, el [curso de auditoría](/curso-de-auditoria) te enseña el proceso completo desde la planificación hasta el seguimiento.
+La ISO 19011 la define como un proceso sistemático, independiente y documentado para obtener evidencia objetiva y evaluarla con objetividad, con el fin de determinar hasta qué punto se cumplen los criterios de auditoría [2].
+
+En palabras de todos los días:
+
+- **Sistemático:** se planea; no es una visita de sorpresa para ver qué aparece.
+- **Independiente:** quien audita no revisa su propio trabajo.
+- **Documentado:** queda registro de lo revisado y de lo concluido.
+
+### Las cuatro palabras que debes distinguir
+
+| Término | Qué es | Ejemplo ficticio |
+|---|---|---|
+| Criterio | Lo que debía cumplirse | «Todo lote se libera con firma de calidad» |
+| Evidencia | Lo que se comprobó | El registro del lote A-14 no tiene firma |
+| Hallazgo | El resultado de comparar | No se cumplió el requisito |
+| Conclusión | El balance de toda la auditoría | El proceso de liberación necesita correcciones |
 
 ## Tipos de auditoría
 
-Las auditorías se clasifican según quién las realiza y qué auditan:
+### Según quién la realiza
 
-### Por quién las realiza
-
-| Tipo | Quién audita | Propósito principal |
+| Tipo | Quién audita | Para qué |
 |---|---|---|
-| Auditoría interna (primera parte) | Personal de la propia organización | Verificar el SGC, preparar auditorías externas, identificar mejoras |
-| Auditoría externa (segunda parte) | Cliente o alguien en su nombre | Evaluar proveedores, verificar capacidad de cumplir requisitos |
-| Auditoría externa (tercera parte) | Organismo certificador independiente | Certificar el sistema de gestión (ISO 9001, ISO 14001, etc.) |
+| Interna o de primera parte | La organización, o alguien en su nombre | Conocer su propio sistema |
+| De segunda parte | Un cliente u otra parte interesada | Evaluar a un proveedor |
+| De tercera parte | Un organismo independiente o una autoridad | Certificar o verificar el cumplimiento legal |
 
-### Por lo que auditan
+La clasificación viene de la ISO 19011 [2].
 
-- **Auditoría de sistema:** evalúa el sistema de gestión completo o una parte significativa. Verifica que el sistema esté implementado, sea eficaz y cumpla la norma de referencia.
-- **Auditoría de proceso:** evalúa un proceso específico (compras, producción, atención al cliente). Verifica que el proceso esté controlado y entregue los resultados esperados.
-- **Auditoría de producto o servicio:** evalúa si un producto o servicio cumple requisitos especificados. Puede incluir inspección, ensayos y revisión de registros.
+### Según lo que revisa
+
+- **De sistema:** mira el conjunto y si logra sus objetivos.
+- **De proceso:** sigue una actividad de principio a fin, por ejemplo compras.
+- **De producto o servicio:** revisa si un resultado concreto cumple lo especificado.
+
+### A distancia o en el sitio
+
+La edición de 2026 define los métodos de auditoría remota: los que se usan desde un lugar distinto al del auditado. Pueden combinarse con visitas presenciales [2]. Revisar documentos por pantalla funciona bien. Comprobar el orden de una bodega exige verla, en persona o con una cámara que te siga de verdad.
 
 ## El proceso paso a paso
 
-Una auditoría típica sigue seis etapas. Aunque los nombres pueden variar según la organización, la lógica es la misma. Antes de auditar, conviene entender el sistema que se va a evaluar; el [curso de gestión de calidad](/curso-de-gestion-de-calidad) te da las bases sobre procesos, indicadores y mejora continua.
+### 1. Planifica
 
-### 1. Planificación
+No confundas dos documentos. El **programa** reúne las auditorías de un periodo, como el año. El **plan** describe una sola: objetivo, alcance, criterios, fechas, equipo y personas por entrevistar.
 
-Antes de la auditoría, el auditor líder prepara:
+Antes de ir, lee los procedimientos, los hallazgos anteriores, las quejas y los indicadores. Prepara una lista de verificación corta. Es una guía, no un libreto.
 
-- **Programa de auditoría:** documento que establece las auditorías que se realizarán en un período (anual, semestral). Define frecuencias, alcances y responsables.
-- **Plan de auditoría:** documento específico para una auditoría concreta. Incluye: objetivo, alcance, criterios, fechas, horarios, auditores, áreas y personas a entrevistar.
-- **Lista de verificación (checklist):** preguntas preparadas que guían al auditor durante las entrevistas y la revisión documental. Se basa en los criterios de auditoría (norma, procedimientos, requisitos legales).
+### 2. Haz la reunión de apertura
 
-Una buena planificación revisa información previa: resultados de auditorías anteriores, no conformidades abiertas, cambios en procesos, quejas de clientes, indicadores de desempeño.
+Presenta al equipo, confirma el plan, explica cómo informarás los hallazgos y pregunta si hay restricciones de acceso o seguridad. Entre más pequeña la auditoría, más breve la reunión.
 
-### 2. Reunión de apertura
+### 3. Reúne evidencia
 
-Al inicio de la auditoría, el equipo auditor se reúne con los responsables del área auditada para:
+Hay tres caminos, y conviene cruzarlos:
 
-- Confirmar el plan de auditoría (objetivo, alcance, criterios, horarios).
-- Explicar cómo se comunicarán los hallazgos.
-- Resolver dudas logísticas (acceso a documentos, recorridos, disponibilidad de personas).
-- Reafirmar el carácter confidencial de la información.
+- **Entrevistar** a quien hace el trabajo, con preguntas abiertas: «muéstrame cómo recibes un pedido».
+- **Observar** la actividad mientras ocurre.
+- **Revisar** registros, elegidos por ti y no por el auditado.
 
-La reunión de apertura no debería tomar más de 15 a 30 minutos. Su propósito es alinear expectativas, no presentar la auditoría como una amenaza. Si estás construyendo tu perfil en esta área, la [ruta de calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) integra formación en sistemas de gestión y práctica de auditoría en un solo itinerario.
+La evidencia debe poder verificarse y se obtiene de muestras, porque el tiempo es limitado [2]. Por eso una auditoría sin hallazgos no prueba que todo esté bien.
 
-### 3. Recolección de evidencias
+### 4. Analiza los hallazgos
 
-Es el núcleo de la auditoría. El auditor recopila información mediante:
+Un hallazgo puede mostrar conformidad o no conformidad. También puede llevar a identificar riesgos, oportunidades de mejora o buenas prácticas [2].
 
-- **Entrevistas:** conversaciones estructuradas con las personas que ejecutan los procesos. No es un interrogatorio: es una conversación para entender cómo se hacen las cosas y por qué.
-- **Revisión documental:** procedimientos, registros, indicadores, actas, reportes. El auditor verifica que lo documentado coincida con lo declarado en las entrevistas.
-- **Observación directa:** recorrer las instalaciones, ver cómo se ejecutan las actividades, observar condiciones de trabajo, almacenamiento, orden y limpieza.
+En certificación, las no conformidades se separan en dos grupos [3]:
 
-La evidencia debe ser verificable. No basta con que alguien diga "siempre lo hacemos así": el auditor necesita ver registros, observar la práctica o contrastar fuentes.
+- **Mayor:** afecta la capacidad del sistema de lograr los resultados previstos. Varias menores sobre el mismo requisito pueden sumar una mayor.
+- **Menor:** no afecta esa capacidad.
 
-### 4. Análisis y clasificación de hallazgos
+Una oportunidad de mejora no es un incumplimiento pequeño. Si hay un requisito incumplido, es una no conformidad, aunque resulte incómodo escribirlo.
 
-Con las evidencias recolectadas, el auditor evalúa cada situación contra los criterios de auditoría. Los hallazgos se clasifican típicamente en:
+### 5. Cierra y entrega el informe
 
-- **Conformidad:** la evidencia muestra que se cumple el criterio.
-- **No conformidad:** incumplimiento de un requisito. Puede ser mayor (afecta la capacidad del sistema de lograr los resultados previstos) o menor (no afecta la capacidad del sistema, pero es un incumplimiento puntual).
-- **Observación:** situación que no es un incumplimiento hoy, pero podría convertirse en uno si no se atiende. También llamada "oportunidad de mejora".
+En la reunión de cierre presentas hallazgos y conclusiones. Nada debería ser una sorpresa: lo grave se comenta durante la auditoría.
 
-Un hallazgo bien redactado incluye: el criterio (qué se esperaba), la evidencia (qué se encontró) y la conclusión (por qué es una no conformidad u observación).
+Un informe útil incluye:
 
-### 5. Reunión de cierre
+- objetivo, alcance y criterios;
+- fechas, lugares y equipo;
+- hallazgos con su evidencia;
+- conclusiones;
+- lo que no se pudo revisar;
+- desacuerdos sin resolver, si los hubo.
 
-Al finalizar la auditoría, el equipo auditor presenta los hallazgos a los responsables del área auditada. Se debe:
+La ISO 19011 pide informar con veracidad y exactitud, incluidos los obstáculos importantes y las opiniones divergentes [2].
 
-- Resumir el alcance cubierto y las áreas auditadas.
-- Presentar cada hallazgo con claridad, sin ambigüedades.
-- Explicar las no conformidades y observaciones encontradas.
-- Destacar fortalezas y buenas prácticas identificadas.
-- Acordar plazos para la presentación de acciones correctivas.
-- Entregar o comprometer la entrega del informe escrito.
+### 6. Haz seguimiento
 
-La reunión de cierre no es para debatir hallazgos (eso se hace durante la auditoría). Es para presentar conclusiones y acordar siguientes pasos.
+Verifica que se corrigió el problema, que se atacó la causa y que no volvió. Sobre esto tenemos una guía completa: [cómo gestionar una no conformidad](/articulos/gestionar-no-conformidad).
 
-### 6. Seguimiento
+¿Vale la pena el esfuerzo? En la atención en salud, una revisión de 292 estudios encontró que auditar la práctica y devolver los resultados mejora el desempeño, con efectos variables. Ayuda acompañarlo de un plan de acción [4]. Es auditoría clínica, no de certificación, pero el mensaje se aplica: el informe solo no cambia nada.
 
-La auditoría no termina con el informe. El seguimiento verifica que:
+## Cómo redactar un hallazgo
 
-- Se definieron acciones correctivas para cada no conformidad.
-- Las acciones atacan la causa raíz, no solo el síntoma.
-- Las acciones se implementaron en el plazo acordado.
-- Las acciones fueron eficaces (el problema no se repitió).
+Tres partes, sin adjetivos. Caso ficticio:
 
-El seguimiento puede ser documental (revisar registros de la acción correctiva) o incluir una verificación en campo. Si la acción no fue eficaz, se abre una nueva no conformidad.
+> **Criterio:** el procedimiento PR-CAL-001 exige que calidad firme el registro antes de liberar un lote.
+> **Evidencia:** el lote L-047 se despachó el 3 de julio. Su registro no tiene firma ni fecha de aprobación.
+> **Conclusión:** no conformidad. El producto salió sin la verificación requerida.
 
-## Evidencias y hallazgos
+En la ISO 9001:2026, la liberación de productos y servicios está en el numeral 8.6 [5]. Cita el requisito exacto que se incumplió, no «toda la norma».
 
-### Tipos de evidencia
+Compáralo con «el área de despacho es desordenada». ¿Desordenada según qué? ¿Quién lo comprueba?
 
-- **Documental:** procedimientos, registros, actas, reportes, correos electrónicos, pantallazos de sistemas.
-- **Testimonial:** declaraciones de las personas entrevistadas. Debe corroborarse con otros tipos de evidencia siempre que sea posible.
-- **Física:** observación directa de instalaciones, equipos, condiciones, productos.
-- **Analítica:** resultados de mediciones, ensayos, indicadores, tendencias.
+## Los principios que protegen al auditor
 
-### Cómo redactar un hallazgo
+La ISO 19011 trabaja con siete: integridad, presentación imparcial, debido cuidado profesional, confidencialidad, independencia, enfoque basado en la evidencia y enfoque basado en riesgos [2].
 
-Un hallazgo bien redactado responde tres preguntas:
+Dos se ponen a prueba a diario:
 
-1. **¿Qué se esperaba?** (criterio). Ejemplo: "El procedimiento PR-CAL-001 establece que cada lote debe tener un registro de control de calidad firmado antes de su liberación."
-2. **¿Qué se encontró?** (evidencia). Ejemplo: "El lote L-2026-047 fue despachado el 3 de julio. El registro de control de calidad correspondiente no tiene firma de revisión ni fecha de aprobación."
-3. **¿Por qué es un hallazgo?** (conclusión). Ejemplo: "Esto incumple el requisito 8.6 de ISO 9001:2015 y el procedimiento interno PR-CAL-001, ya que el producto fue liberado sin la verificación documentada requerida."
-
-## El informe de auditoría
-
-El informe es el producto final de la auditoría. Debe ser claro, conciso y completo. La norma ISO 19011 recomienda incluir [1]:
-
-- Objetivo, alcance y criterios de la auditoría.
-- Identificación del equipo auditor y de los representantes del auditado.
-- Fechas y lugares donde se realizó.
-- Hallazgos de auditoría (conformidades, no conformidades, observaciones).
-- Conclusiones sobre el grado de cumplimiento.
-- Buenas prácticas identificadas.
-- Limitaciones encontradas (áreas no cubiertas, documentos no disponibles).
-- Anexos: plan de auditoría, listas de verificación, evidencias.
-
-Un buen informe permite que cualquier persona que no participó en la auditoría entienda qué se hizo, qué se encontró y qué debe hacerse después.
+- **Independencia.** En una empresa pequeña quizá no se logre del todo. La guía lo reconoce y pide hacer el esfuerzo de eliminar sesgos. Intercambiar auditores entre áreas suele bastar.
+- **Confidencialidad.** Lo que viste no es tema de pasillo ni de redes sociales.
 
 ## Errores frecuentes al auditar
 
-1. **No preparar la auditoría.** Llegar sin haber leído los procedimientos del área, sin lista de verificación y sin conocer los resultados de auditorías anteriores. La auditoría se improvisa y los hallazgos son superficiales.
-
-2. **Auditar el escritorio, no el proceso.** Revisar solo documentos sin observar la ejecución real. El procedimiento puede estar impecable en papel y no cumplirse en la práctica.
-
-3. **Convertir la auditoría en un interrogatorio.** El tono acusatorio pone a la defensiva al auditado y reduce la colaboración. La auditoría es una verificación profesional, no un juicio.
-
-4. **No registrar evidencias suficientes.** Un hallazgo sin evidencia documentada es una opinión. Cada hallazgo debe estar respaldado por registros, fotos, pantallazos o notas de entrevista.
-
-5. **Auditar el propio trabajo.** Si eres responsable de un proceso, no puedes auditarlo. La independencia es un principio fundamental. Si no hay otro auditor disponible, se debe declarar la limitación.
-
-6. **No hacer seguimiento.** El informe se entrega y se archiva. Seis meses después, las mismas no conformidades siguen abiertas. Sin seguimiento, la auditoría no genera mejora.
-
-7. **Confundir auditoría con inspección.** La inspección verifica características de un producto. La auditoría verifica que el sistema de gestión funcione. Son actividades complementarias pero distintas.
-
-## Ruta de aprendizaje sugerida
-
-Si quieres desarrollar competencias como auditor, este orden puede ayudarte:
-
-1. **Comprende los sistemas de gestión.** Antes de auditar, necesitas entender qué es un SGC, cómo se estructura y qué requisitos tiene. Lee sobre ISO 9001 y sus principios.
-
-2. **Estudia ISO 19011.** Es la norma que establece las directrices para auditar sistemas de gestión. No necesitas memorizarla, pero sí entender su estructura y recomendaciones.
-
-3. **Aprende a planificar.** Practica elaborando un plan de auditoría y una lista de verificación para un proceso que conozcas.
-
-4. **Desarrolla habilidades de entrevista.** Aprende a preguntar sin inducir respuestas, a escuchar activamente y a tomar notas sin perder el hilo de la conversación.
-
-5. **Practica redactando hallazgos.** Toma ejemplos de no conformidades (reales o simuladas) y redacta el hallazgo completo: criterio, evidencia, conclusión.
-
-6. **Acompaña a un auditor experimentado.** Observa cómo planifica, entrevista, analiza evidencias y presenta resultados. La formación práctica es insustituible.
-
-7. **Complementa con formación estructurada.** Un curso de auditoría te dará el marco conceptual y la práctica guiada que necesitas.
-
-Para desarrollar estas competencias con una ruta guiada, puedes consultar el [curso de auditoría](/curso-de-auditoria) recomendado por Edvanta. También te puede interesar complementar con el [curso de gestión de calidad](/curso-de-gestion-de-calidad) para entender mejor el sistema que vas a auditar.
+- **Llegar sin leer.** Se nota en la segunda pregunta.
+- **Quedarse en el escritorio.** El procedimiento puede ser perfecto y nadie seguirlo.
+- **Interrogar.** La gente deja de contar lo que pasa.
+- **Aceptar «siempre lo hacemos así».** Pide verlo.
+- **Dar la solución.** La causa y la acción son de quien maneja el proceso.
+- **Confundirla con una inspección.** La inspección revisa un producto o una condición; la auditoría revisa si el sistema lo garantiza.
 
 ## Preguntas frecuentes
 
 ### ¿Cualquier persona puede ser auditor?
 
-Técnicamente sí, pero un buen auditor necesita formación en la norma aplicable, conocimiento del sector, habilidades de comunicación y, sobre todo, criterio. La norma ISO 19011 recomienda que los auditores tengan educación, experiencia laboral, formación como auditor y experiencia en auditorías supervisadas.
+No basta con querer. Hace falta competencia: capacidad de aplicar conocimientos y habilidades para lograr el resultado [2]. Cada organización define cómo la demuestra. Mira las [competencias para trabajar como auditor](/articulos/competencias-para-trabajar-como-auditor).
 
 ### ¿Qué diferencia hay entre auditoría interna y externa?
 
-La auditoría interna la realiza personal de la organización (o contratado por ella) para verificar su propio sistema. La externa la realiza un organismo independiente (cliente o certificador). La interna es una herramienta de mejora; la externa, de verificación o certificación.
+La interna la hace la organización o alguien contratado por ella. La externa la hace un cliente, un organismo de certificación o una autoridad.
 
 ### ¿Cuánto dura una auditoría?
 
-Depende del alcance. Una auditoría interna de un proceso puede tomar de 2 a 4 horas. Una auditoría de certificación ISO 9001 para una empresa pequeña puede tomar 1 o 2 días. Para una organización grande y compleja, puede tomar varias semanas.
+La interna, lo que necesite su alcance. Para certificación hay tablas internacionales: una empresa de 11 a 15 personas parte de 2,5 días de auditor en la auditoría inicial de calidad, y una de 26 a 45, de 4 días. El organismo ajusta esa cifra según el caso [6].
 
-### ¿Qué pasa si encuentro una no conformidad grave?
+### ¿Qué pasa si aparece una no conformidad mayor?
 
-Se documenta, se presenta en la reunión de cierre y se acuerda un plazo para la acción correctiva. Si es una auditoría de certificación, una no conformidad mayor puede impedir la certificación hasta que se cierre. En una auditoría interna, es una oportunidad valiosa para mejorar antes de que el problema crezca. Para desarrollar un criterio sólido en la clasificación de hallazgos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te entrena en el análisis de causas con datos, una habilidad que complementa perfectamente el perfil de auditor.
+En una auditoría interna, se corrige y se investiga la causa con prioridad. En una de certificación, puede impedir o demorar el certificado hasta que se resuelva.
 
----
+### ¿ISO 19011 es una norma certificable?
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
+No. Es una guía. Una persona puede certificar que hizo un curso sobre ella, pero la norma no certifica empresas.
 
-**Referencias:**
+## Curso de auditoría para químicos farmacéuticos
 
-[1] ISO 19011:2018. Directrices para la auditoría de los sistemas de gestión.
+- [Curso de auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica), propio de Edvanta. Son 20 horas y un pago único de COP 120.000 (lista, COP 171.000). Incluye certificado de educación informal y puedes conocer la primera unidad sin pagar.
+- Ebook [Planificación y ejecución de la auditoría](/ebooks/auditoria-de-calidad-farmaceutica-guia-profesional-vol-3), COP 100.000, para tenerlo a la mano mientras preparas la visita.
+- [Curso de auditoría](/curso-de-auditoria) general, de otra plataforma con sus propias condiciones. Edvanta puede recibir una comisión de afiliado.
+- [Ruta de aseguramiento de calidad desde cero](/rutas/aseguramiento-de-calidad-desde-cero), para ordenar lo que vas a estudiar.
 
-[2] ISO 9001:2015. Sistemas de gestión de la calidad — Requisitos.
+¿Buscas el camino profesional? Lee [cómo ser auditor interno ISO 9001](/articulos/como-ser-auditor-interno-iso-9001).
 
-[3] ISO 9000:2015. Sistemas de gestión de la calidad — Fundamentos y vocabulario.
+## Tu siguiente paso
 
-## Fuentes y recursos
+Elige un procedimiento de tu trabajo y revisa cinco registros al azar. Escribe un hallazgo con criterio, evidencia y conclusión, aunque sea de conformidad. Ya hiciste tu primera auditoría de práctica.
 
-- [ISO 19011: directrices para auditar sistemas de gestión](https://www.iso.org/standard/70017.html)
+## Referencias
 
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+1. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)
+2. International Organization for Standardization. ISO 19011:2026: guidelines for auditing management systems. 4.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/iso/iso-19011-2026/1b0e8e8d678341e0b4a83d8a0e833ad9/redline-iso-19011-2026.pdf)
+3. International Organization for Standardization; International Electrotechnical Commission. ISO/IEC 17021-1:2015: conformity assessment — requirements for bodies providing audit and certification of management systems. Part 1: requirements [Internet]. Ginebra: ISO; 2015 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/61651/f50ddc48670c45a5a0835f3a8155b37e/ISO-IEC-17021-1-2015.pdf)
+4. Ivers N, Yogasingam S, Lacroix M, Brown KA, Antony J, Soobiah C, et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6(6):CD000259. doi: [10.1002/14651858.CD000259.pub5](https://doi.org/10.1002/14651858.CD000259.pub5). PMID: [42325158](https://pubmed.ncbi.nlm.nih.gov/42325158/).
+5. International Organization for Standardization. ISO 9001:2026: quality management systems — requirements. 6.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/sist-preview/iso/iso-9001-2026/fcc8a937d6bf42e1a47101de14d8fe6b/iso-9001-2026.pdf)
+6. International Accreditation Forum. IAF mandatory document for determination of audit time of quality, environmental, and occupational health & safety management systems: IAF MD 5:2023. 4.ª ed., versión 3 [Internet]. IAF; 2023 [citado 31 dic 2026]. Disponible en: [iaf.nu](https://iaf.nu/iaf_system/uploads/documents/IAF_MD5_Issue_4_Version_3_14062023.pdf)
