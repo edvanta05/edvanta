@@ -76,7 +76,7 @@ En ese caso se necesita un anticoagulante [6], como [apixabán](/articulos/apixa
 | Meta | Con qué | Qué vigilar |
 |---|---|---|
 | Presión, por lo general menos de 130/80 [4] | [Enalapril](/articulos/enalapril-para-que-sirve), [losartán](/articulos/losartan-para-que-sirve), [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve), [amlodipino](/articulos/amlodipino-para-que-sirve) | Mareo al pararte, potasio y creatinina |
-| Colesterol LDL | [Atorvastatina](/articulos/atorvastatina-para-que-sirve) o [rosuvastatina](/articulos/rosuvastatina-para-que-sirve), más otros si hace falta | Dolor o debilidad muscular [10] |
+| Colesterol LDL | [Atorvastatina](/articulos/atorvastatina-para-que-sirve) o [rosuvastatina](/articulos/rosuvastatina-para-que-sirve), más otros si hace falta | Dolor o debilidad muscular. Si tu ACV fue hemorrágico, el médico debe valorar primero si te conviene [10] |
 | Azúcar | Según tu caso, si hay diabetes | Hipoglucemia |
 
 Si tomas anticonceptivos con estrógenos o terapia hormonal, dilo pronto, sobre todo si fumas [1]. Y si piensas en un embarazo, avisa: varios de estos medicamentos deben cambiarse antes.

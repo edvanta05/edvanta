@@ -84,6 +84,8 @@ Los grupos completos y lo que no se debe mezclar están en [medicamentos para la
 
 **Si marca más de 180/120 y te sientes bien,** siéntate, espera y repite. Si sigue así, comunícate con tu médico ese mismo día. Se ajusta el tratamiento de forma ambulatoria [2]. No tomes pastillas de más para bajarla rápido. Mira qué hacer en una [crisis hipertensiva](/articulos/crisis-hipertensiva-que-hacer).
 
+**Si estás embarazada, el límite es más bajo.** Una presión de 160/110 o más que se repite a los 15 minutos es una urgencia, aunque te sientas bien [2].
+
 **Pide cita** si tus registros en casa siguen por encima de la meta, si te mareas al ponerte de pie o si un efecto secundario te molesta. Hay alternativas; no tienes que aguantarlo ni suspenderlo.
 
 ## Que no te falte el medicamento

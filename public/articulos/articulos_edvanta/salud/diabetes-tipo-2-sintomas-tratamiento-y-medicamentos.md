@@ -62,7 +62,7 @@ La metformina sigue siendo muy usada y suele combinarse con ellos [3]. Si el cos
 | Sulfonilureas | Glibenclamida | Pueden bajar demasiado el azúcar, sobre todo si te saltas comidas [11] |
 | Insulina | Glargina y otras | El riesgo principal es la hipoglucemia [12]. Se inyecta: el estómago la destruye [1] |
 
-**Si puedes quedar en embarazo, dilo antes de empezar.** La semaglutida se suspende al menos dos meses antes de un embarazo planeado [9] y la glibenclamida no debe tomarse en esa etapa [11]. El cambio lo hace tu médico.
+**Si puedes quedar en embarazo, dilo antes de empezar.** La semaglutida se suspende al menos dos meses antes de un embarazo planeado [9], la tirzepatida al menos un mes antes [10], y la glibenclamida no debe tomarse en esa etapa [11]. Al empezar tirzepatida o subir la dosis, las pastillas anticonceptivas pueden proteger menos: pregunta por un segundo método [3]. El cambio lo hace tu médico.
 
 **Si te van a operar, estás hospitalizado o llevas horas sin poder comer,** avisa que tomas un inhibidor de SGLT2: se suspende por un tiempo para evitar la cetoacidosis [3,8].
 

@@ -62,7 +62,7 @@ Si solo usas un inhalador de corticoide con LABA, pregunta si sigue siendo lo me
 
 ### Cuando las crisis siguen
 
-El especialista puede valorar azitromicina, en quienes ya no fuman, o roflumilast [2]. Con roflumilast se controla el peso, porque puede bajar [9]. Para algunas personas con eosinófilos altos existen biológicos: dupilumab o mepolizumab [2].
+El especialista puede valorar azitromicina, en quienes ya no fuman, o roflumilast [2]. Con roflumilast se controla el peso, porque puede bajar, y el ánimo: avisa de inmediato si hay insomnio, ansiedad, tristeza o ideas de hacerte daño [9]. No se recomienda si ya tuviste depresión con ideas suicidas [9]. Para algunas personas con eosinófilos altos existen biológicos: dupilumab o mepolizumab [2].
 
 La [prednisona](/articulos/prednisona-para-que-sirve) se usa por pocos días en una crisis. Tomarla todos los días es un último recurso por sus efectos [10]. No guardes la que sobró para usarla por tu cuenta.
 
@@ -137,7 +137,7 @@ Muchas personas con EPOC pueden. Si usas oxígeno o te ahogas en reposo, consult
 ## Referencias
 
 1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Enfermedad pulmonar obstructiva crónica (EPOC); [revisado el 10 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000091.htm)
-2. Global Initiative for Chronic Obstructive Lung Disease. Pocket guide to COPD diagnosis, management, and prevention: 2027 report [Internet]. GOLD; 2026 [citado 31 dic 2026]. Disponible en: [goldcopd.org](https://goldcopd.org/2027-gold-report-and-pocket-guide/)
+2. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD: 2027 report [Internet]. GOLD; 2026 [citado 31 dic 2026]. Disponible en: [goldcopd.org](https://goldcopd.org/2027-gold-report-and-pocket-guide/)
 3. Organización Mundial de la Salud. Enfermedad pulmonar obstructiva crónica (EPOC) [Internet]. Ginebra: OMS; 10 jun 2026 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd))
 4. Ministerio de Salud y Protección Social (Colombia). Lineamiento nacional de vacunación contra la influenza estacional, cepa sur 2026 [Internet]. Bogotá: MinSalud; 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/lineamiento-nal-vacunacion-influenza-estacional-cepa-sur-2026.pdf)
 5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Spiriva 18 microgramos polvo para inhalación (tiotropio) [Internet]. Madrid: AEMPS; actualizada en abril de 2023 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64796/FT_64796.html)

@@ -48,7 +48,7 @@ El riesgo se calcula con edad, sexo, presión, diabetes, función del riñón y 
 
 ### ¿Cuándo se agrega un medicamento?
 
-Suele recomendarse desde el principio si ya tuviste un infarto o un ACV, si tu LDL es de 190 o más, o si tienes diabetes [3]. En las demás personas se decide con el riesgo calculado. Si el riesgo a diez años es bajo, pero el LDL está entre 160 y 189, la guía de 2026 también abre la puerta a tratarlo [3].
+Suele recomendarse desde el principio si ya tuviste un infarto o un ACV, si tu LDL es de 190 o más, o si tienes entre 40 y 75 años y vives con diabetes, enfermedad renal desde la etapa 3 o VIH [3]. En las demás personas se decide con el riesgo calculado. Si el riesgo a diez años es bajo, pero el LDL está entre 160 y 189, la guía de 2026 también abre la puerta a tratarlo [3].
 
 Esto cambió hace poco. Dos médicos pueden proponerte caminos algo distintos; pide que te muestren tu riesgo y cuánto bajaría con el tratamiento.
 
@@ -68,7 +68,7 @@ Las inyecciones se reservan para personas de muy alto riesgo o con hipercolester
 
 ### Con la estatina, ten presente esto
 
-- **No la tomes si estás embarazada o lactando** sin hablarlo con tu médico. Lo usual es suspenderla uno o dos meses antes de buscar el embarazo, con excepciones en personas de riesgo muy alto [2]. Pide un plan anticonceptivo si puedes quedar en embarazo.
+- **Embarazo y lactancia.** Las fichas técnicas la contraindican en esas etapas [5,6]. Si ya estás embarazada, llama hoy a tu médico. Lo usual es suspenderla uno o dos meses antes de buscar el embarazo, con excepciones en personas de riesgo muy alto [2]. Pide un plan anticonceptivo si puedes quedar en embarazo.
 - **Avisa antes de tomar claritromicina, antimicóticos como el itraconazol u otros medicamentos nuevos.** Algunos suben la estatina en la sangre y aumentan el riesgo de daño muscular [5].
 - **¿Jugo de toronja?** Un vaso o una toronja no suelen ser problema [12]. Evita las cantidades grandes.
 - **Si te duelen los músculos,** no la dejes en silencio. Se puede cambiar de estatina, ajustar o combinar. Lee [efectos secundarios de las estatinas](/articulos/estatinas-efectos-secundarios).

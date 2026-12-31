@@ -55,8 +55,8 @@ La ablación destruye los puntos donde nace la arritmia. La guía europea la ace
 | Medicamento | Cuidados |
 |---|---|
 | [Apixabán](/articulos/apixaban-para-que-sirve) | No se recomienda en personas con válvula artificial [4] |
-| Rivaroxabán | Se toma con comida [5] |
-| Dabigatrán | La cápsula se traga entera, sin abrirla [6] |
+| Rivaroxabán | Se toma con comida. No se recomienda con válvula cardíaca artificial [5] |
+| Dabigatrán | La cápsula se traga entera, sin abrirla. No se usa con válvula cardíaca artificial [6] |
 | Edoxabán | No se recomienda con válvula mecánica ni estenosis mitral de moderada a grave [7] |
 | Warfarina | Es la que se usa con válvulas mecánicas [8]. Requiere el examen INR y comida estable. Lee [warfarina, dieta e INR](/articulos/warfarina-dieta-e-inr) |
 
@@ -71,7 +71,7 @@ En un estudio con 2.076 pacientes colombianos, los anticoagulantes directos y la
 ### Para mantener el ritmo
 
 - **Amiodarona.** Puede afectar tiroides, pulmón, hígado, piel y ojos, así que se piden controles [11]. Avisa si aparece tos o falta de aire.
-- **Flecainida.** No se usa después de un infarto reciente [12].
+- **Flecainida.** No se usa si hay insuficiencia cardíaca ni en personas que tuvieron un infarto y tienen ciertas arritmias [12].
 
 ## Reglas de seguridad con el anticoagulante
 
@@ -79,7 +79,7 @@ En un estudio con 2.076 pacientes colombianos, los anticoagulantes directos y la
 - Lleva una tarjeta que diga qué tomas.
 - No agregues aspirina, ibuprofeno ni naproxeno por tu cuenta.
 - Avisa antes de una cirugía o de ir al odontólogo. Quien te opera te dirá si se suspende y cuándo se retoma.
-- Si quieres un embarazo o puedes estar embarazada, llama. La warfarina no se recomienda en el embarazo porque puede causar malformaciones [8], y con los directos hay poca información de seguridad. No los suspendas sin un reemplazo.
+- Si quieres un embarazo o puedes estar embarazada, llama. La warfarina no se recomienda en el embarazo porque puede causar malformaciones [8], el rivaroxabán está contraindicado en el embarazo y la lactancia [5], y con los demás directos hay poca información de seguridad. No los suspendas sin un reemplazo.
 
 Más situaciones del día a día en [anticoagulantes: cuidados y riesgos](/articulos/anticoagulantes-cuidados-y-riesgos).
 
@@ -91,8 +91,10 @@ Más situaciones del día a día en [anticoagulantes: cuidados y riesgos](/artic
 - Dolor o presión en el pecho, desmayo o falta de aire intensa.
 - Un golpe fuerte en la cabeza tomando anticoagulante, aunque te sientas bien.
 - Vómito con sangre, heces negras o un sangrado que no para.
+- Dolor de cabeza intenso, visión borrosa o pérdida del equilibrio [13].
+- Pulso muy rápido o irregular con mareo [13].
 
-**Consulta el mismo día** si el pulso sigue muy rápido en reposo, si tienes mareo nuevo o sangrados pequeños que se repiten.
+**Consulta el mismo día** si el pulso sigue muy rápido en reposo aunque no tengas otra molestia, o si hay sangrados pequeños que se repiten.
 
 **Pide cita** si las palpitaciones te limitan aunque no sean peligrosas. Vivir incómodo no es la meta: hay más opciones.
 

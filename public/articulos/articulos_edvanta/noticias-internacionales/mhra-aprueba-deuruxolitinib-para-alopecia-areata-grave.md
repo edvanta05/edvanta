@@ -27,6 +27,7 @@ El inserto de Estados Unidos lleva un **recuadro de advertencia** por infeccione
 - **Antes de empezar:** se evalúan tuberculosis y vacunas, y se determina el genotipo CYP2C9 [3].
 - **Contraindicado** en metabolizadores lentos de CYP2C9 y con inhibidores moderados o fuertes de esa enzima [3]. **El fluconazol es uno de ellos:** más que duplicó la exposición al medicamento [3].
 - **Vacunas vivas:** se evitan [3].
+- **Embarazo y diabetes:** en animales causó daño al feto, y no se recomienda amamantar durante el tratamiento. En personas con diabetes se han reportado bajas graves de azúcar al empezar inhibidores de JAK: se vigila más la glucosa [3].
 - **Los más frecuentes:** dolor de cabeza y acné [1]. También puede subir los lípidos y bajar las defensas o la hemoglobina [3].
 
 ## Qué puede hacer el farmacéutico en Colombia

@@ -132,7 +132,7 @@ Porque la dapagliflozina y la empagliflozina también están indicadas para la i
 
 ### ¿Puedo tomar algo para la disfunción sexual?
 
-Pregúntalo sin pena. El sildenafil y similares están entre los medicamentos que debes consultar antes [18], sobre todo si usas nitratos.
+Pregúntalo sin pena. El sildenafil y similares no se toman si usas nitratos, como nitroglicerina o isosorbide [2]. En los demás casos, consúltalo antes [18].
 
 ### ¿Puedo viajar o ir a tierra caliente?
 

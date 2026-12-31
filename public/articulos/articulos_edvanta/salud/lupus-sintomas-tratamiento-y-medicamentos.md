@@ -56,7 +56,7 @@ Reduce la actividad de la enfermedad y se asocia con menos muertes [5]. La respu
 
 El miedo más común es la vista. Con la dosis que hoy se recomienda, el riesgo de daño en la retina es menor de 2 % en los primeros diez años [8]. Se vigila así: un examen de base al empezar y uno anual a más tardar desde el quinto año, o antes si hay más riesgo [8]. Avisa si ves borroso, con destellos o con manchas en el centro.
 
-También puede bajar el azúcar, incluso sin tener diabetes [7]. Sudor frío, temblor o confusión se consultan.
+También puede bajar el azúcar, incluso sin tener diabetes [7]. Sudor frío, temblor o confusión se consultan. También los cambios de ánimo o las ideas de hacerte daño, sobre todo en el primer mes [7].
 
 ### Corticoides
 
@@ -66,16 +66,16 @@ La [prednisona](/articulos/prednisona-para-que-sirve) actúa rápido, y por eso 
 
 | Medicamento | Para qué se suele usar | Alerta importante |
 |---|---|---|
-| Metotrexato | Piel y articulaciones | Prohibido en el embarazo [10]. Suele formularse **una vez por semana**: tomarlo a diario por error es grave |
+| Metotrexato | Piel y articulaciones | Prohibido en el embarazo y la lactancia; exige anticonceptivo durante el tratamiento y al menos seis meses después. Se toma **una vez por semana**: a diario, por error, puede causar la muerte [10] |
 | Azatioprina | Mantener el control | No combinar con alopurinol sin que el médico ajuste la dosis [11] |
-| Micofenolato | Nefritis y casos moderados a graves | Causa abortos y malformaciones [12] |
+| Micofenolato | Nefritis y casos moderados a graves | Causa abortos y malformaciones: si puedes quedar embarazada, exige un anticonceptivo muy eficaz. No se usa en la lactancia [12] |
 | [Ciclofosfamida](/articulos/ciclofosfamida-para-que-sirve) | Órganos en peligro | Puede causar esterilidad [13]: pregunta antes de empezar |
 
 Con todos se piden exámenes de sangre periódicos y se vigilan las infecciones. Varios se usan en lupus con respaldo de las guías aunque su ficha técnica no lo mencione. Es una práctica conocida; tu médico puede explicártela.
 
 ### Biológicos y otros
 
-- **[Belimumab](/articulos/belimumab-para-que-sirve)** y **anifrolumab,** cuando la enfermedad sigue activa con el tratamiento estándar [14,15]. El anifrolumab aumenta el riesgo de herpes zóster [15].
+- **[Belimumab](/articulos/belimumab-para-que-sirve)** y **anifrolumab,** cuando la enfermedad sigue activa con el tratamiento estándar [14,15]. Con belimumab, avisa de inmediato si aparecen depresión o ideas de hacerte daño [14]. El anifrolumab aumenta el riesgo de herpes zóster [15].
 - **[Rituximab](/articulos/rituximab-para-que-sirve),** en casos que no responden a otros [2].
 - **Voclosporina,** para la nefritis, junto con micofenolato [16].
 

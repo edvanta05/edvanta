@@ -2967,7 +2967,7 @@ export const NOTICIAS_FARMACEUTICAS = [
     "category": "Noticias farmacéuticas",
     "newsTopic": "Aprobaciones regulatorias",
     "title": "MHRA aprueba nuevo tratamiento oral para psoriasis en placas",
-    "description": "MHRA aprobó una nueva opción oral para adultos con psoriasis en placas de moderada a grave.",
+    "description": "MHRA aprobó una nueva opción oral para adultos y adolescentes desde 12 años con psoriasis en placas de moderada a grave.",
     "readingTime": "3 min",
     "date": "2026-10-23",
     "updated": "2026-12-31",
@@ -4016,7 +4016,7 @@ export const SEO_NOTICIAS = {
   },
   "mhra-aprueba-nuevo-tratamiento-oral-para-psoriasis-en-placas": {
     "seoTitle": "MHRA aprueba nuevo tratamiento oral para psoriasis en placas",
-    "seoDescription": "MHRA aprobó una nueva opción oral para adultos con psoriasis en placas de moderada a grave.",
+    "seoDescription": "MHRA aprobó una nueva opción oral para adultos y adolescentes desde 12 años con psoriasis en placas de moderada a grave.",
     "image": "/img/noticias/aprobaciones-regulatorias.webp?v=20261031",
     "imageAlt": "Imagen editorial sobre aprobaciones regulatorias: MHRA aprueba nuevo tratamiento oral para psoriasis en placas",
     "updated": "2026-10-31"

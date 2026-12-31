@@ -78,7 +78,7 @@ La aspirina más clopidogrel o ticagrelor se mantiene al menos doce meses despu�
 
 Úsala como te la formularon, sentado. **Llama al 123 si el dolor no mejora a los 5 minutos**, si empeora o si regresa después de aliviarse [2].
 
-Si tomaste sildenafil, vardenafil o tadalafil, no la uses y dilo en urgencias. La mezcla puede desplomar la presión [5].
+Si tomaste sildenafil, vardenafil o tadalafil, o si usas riociguat, no la uses y dilo en urgencias. La mezcla puede desplomar la presión [5].
 
 ## Cuándo consultar y cuándo ir a urgencias
 
@@ -90,7 +90,7 @@ Si tomaste sildenafil, vardenafil o tadalafil, no la uses y dilo en urgencias. L
 
 Mientras llega la ambulancia, siéntate, afloja la ropa y no te quedes solo. La aspirina durante un posible infarto la indica quien te atiende por teléfono o en la ambulancia.
 
-**Cita en los próximos días:** la angina aparece con menos esfuerzo que antes, es más frecuente o te despierta. Es un cambio importante. Si apareció de repente, ve a urgencias.
+**Ve a urgencias hoy mismo:** la angina aparece con menos esfuerzo que antes, es más frecuente o te despierta. Una angina que empeora no se deja para una cita [2].
 
 ## Volver a casa después de un infarto
 

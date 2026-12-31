@@ -55,6 +55,7 @@ Dos cosas que asustan y casi siempre tienen explicación:
 ### Lo que no debes tomar sin preguntar
 
 - **Ibuprofeno, naproxeno y similares.** Exigen precaución si el riñón falla y están contraindicados si la falla es grave [13].
+- **Metformina.** Está contraindicada si la filtración es menor de 30, y si baja de 45 el médico revisa si te sigue conviniendo [5]. Si la tomas, pregunta; no la dejes por tu cuenta.
 - **Sal «dietética» o de potasio.** Puede subir el potasio, sobre todo si tomas losartán o enalapril [7].
 - **Hierbas y suplementos «para limpiar el riñón».** Algunos lo lesionan. KDIGO recomienda revisar y limitar los productos de venta libre y herbales [1].
 

@@ -820,7 +820,7 @@ export const NOTICIAS_REESCRITAS = {
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/anvisa-ordena-interdiccion-cautelar-de-una-farmacia-magistral.md',
     updated: '2026-12-31',
     readingTime: '3 min',
-    seoTitle: 'Anvisa cierra preparaciones de una farmacia magistral',
+    seoTitle: 'Anvisa suspende preparados de una farmacia magistral',
     seoDescription: 'Anvisa frenó 90 días las fórmulas de una farmacia por riesgo de contaminación. Los cuatro hallazgos, la norma colombiana de BPE y una autoinspección.',
     description: 'Anvisa frenó 90 días las fórmulas de una farmacia por riesgo de contaminación. Los cuatro hallazgos, la norma colombiana de BPE y una autoinspección.',
     autor: 'Equipo editorial de Edvanta'

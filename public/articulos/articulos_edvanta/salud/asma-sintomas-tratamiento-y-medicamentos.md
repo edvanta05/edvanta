@@ -15,7 +15,7 @@ Si te trataron primero por una crisis, pregunta cuándo te harán la prueba. Cue
 
 ## Síntomas del asma
 
-Silbidos al respirar, falta de aire, opresión en el pecho y tos, a menudo de noche o con el ejercicio [1]. Los desencadenantes más comunes son virus respiratorios, ácaros, mascotas, polen, humo de cigarrillo, vapeo, ejercicio y estrés [2]. Están explicados uno por uno en [asma bronquial: síntomas y tratamiento](/articulos/asma-bronquial-sintomas-y-tratamiento).
+Silbidos al respirar, falta de aire, opresión en el pecho y tos, a menudo de noche o con el ejercicio [1]. Los desencadenantes más comunes son virus respiratorios, ácaros, mascotas, polen, humo de cigarrillo, vapeo, ejercicio y estrés [2]. Están explicados uno por uno en [asma bronquial: síntomas y tratamiento](/articulos/asma-bronquial-sintomas-y-tratamiento). Algunos medicamentos también causan síntomas o crisis: los betabloqueadores y, en algunas personas, la aspirina y los antiinflamatorios como el ibuprofeno [2]. Di siempre que tienes asma antes de tomarlos; si ya usas un betabloqueador, no lo suspendas sin hablarlo.
 
 No es algo raro. En un estudio en seis ciudades colombianas, 12 % de las personas tuvo síntomas de asma en el último año, y casi la mitad de ellas necesitó urgencias u hospitalización [3]. Muchas de esas visitas se pueden evitar con un buen control.
 
@@ -80,6 +80,7 @@ Los inhaladores de polvo seco no llevan espaciador [12]. Con ellos se inhala rá
 
 - Te cuesta caminar o hablar por la falta de aire.
 - Los labios o las uñas se ven morados o grises.
+- La piel del pecho o del cuello se hunde al respirar.
 - Hay confusión o somnolencia [13].
 - El inhalador de alivio no hace efecto o el alivio dura muy poco.
 
@@ -134,7 +135,7 @@ En dosis bajas la mayoría de las personas no nota efectos en el cuerpo [2]. Lo 
 
 ### ¿Sirven las nebulizaciones en casa?
 
-Para la mayoría de las crisis leves, el inhalador con espaciador es la forma habitual de tratarlas [2]. Consulta antes de comprar un nebulizador.
+Para la mayoría de las crisis leves, el inhalador con espaciador es la forma habitual de tratarlas [2]. Consulta antes de comprar un nebulizador: usar en casa salbutamol nebulizado se asocia con más riesgo de morir por asma [2]. Si ya te lo formularon, no lo dejes: pregunta en tu próxima cita y ve a urgencias si no te alivia.
 
 ## Referencias
 
