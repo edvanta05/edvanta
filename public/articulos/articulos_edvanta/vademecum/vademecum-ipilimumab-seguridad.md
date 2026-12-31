@@ -42,6 +42,16 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones adversas inmunorrelacionadas gastrointestinales, hepáticas, cutáneas, endocrinas y neurológicas: sin otra causa identificada, la diarrea, las heces con sangre o la elevación de pruebas hepáticas se consideran inmunorrelacionadas [1].
+- Pueden ser mortales: colitis con perforación gastrointestinal, insuficiencia hepática, síndrome de Guillain-Barré y, con nivolumab, neumonitis y miocarditis. Ante una reacción grave se suspende el tratamiento y se dan corticoides sistémicos en dosis altas [1].
+- Reacciones cutáneas graves: síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y DRESS [1].
+- Endocrinas: hipofisitis, insuficiencia suprarrenal, alteraciones de la tiroides y diabetes con cetoacidosis [1].
+- Riesgo de rechazo en receptores de un trasplante de órgano sólido [1].
+- Función hepática y tiroidea antes de iniciar y antes de cada dosis [1].
+- Vigilancia continuada al menos hasta 5 meses después de la última dosis [1].
+- Con nivolumab: vigilar reacciones cardíacas y pulmonares, e interrumpir si son graves o recurrentes [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +69,13 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, la erupción, el picor, el cansancio, las náuseas, el vómito, la pérdida del apetito y el dolor abdominal [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos nueva, dolor en el pecho o falta de aire
+- Diarrea, sangre en las heces o dolor abdominal fuerte
+- Piel u ojos amarillos, orina oscura o sangrado fácil
+- Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
+- Erupción extensa, ampollas o llagas en la boca
+- Más deposiciones de lo habitual, aunque sean pocas: la colitis puede avanzar rápido
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +110,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Ipilimumab](/vademecum/ipilimumab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Yervoy 5 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/11698001/FT_11698001.html](https://cima.aemps.es/cima/dochtml/ft/11698001/FT_11698001.html)

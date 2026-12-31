@@ -42,9 +42,10 @@ Contraindicaciones [1]:
 - Antecedente de hipersensibilidad grave a cualquier betalactámico.
 - Neonatos prematuros hasta las 41 semanas de edad posmenstrual.
 - Neonatos con hiperbilirrubinemia, hipoalbuminemia o acidosis.
-- Neonatos que reciben soluciones intravenosas con calcio.
+- Neonatos hasta los 28 días que reciben o van a recibir soluciones intravenosas con calcio: se han descrito muertes.
+- Solución preparada con lidocaína: nunca por vía intravenosa; antes de la inyección intramuscular se descartan las contraindicaciones de la lidocaína.
 
-Advertencias: reacciones anafilácticas, anemia hemolítica, encefalopatía, litiasis biliar y renal, pancreatitis, colitis por C. difficile y reacción de Jarisch-Herxheimer [1].
+Advertencias: reacciones anafilácticas, reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica tóxica, DRESS), anemia hemolítica que puede ser mortal, encefalopatía, litiasis biliar y renal, pancreatitis, colitis por C. difficile y reacción de Jarisch-Herxheimer [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,7 +53,7 @@ Advertencias: reacciones anafilácticas, anemia hemolítica, encefalopatía, lit
 
 | Medicamento o situación | Efecto | Qué hacer |
 | --- | --- | --- |
-| Soluciones con calcio | Precipitación de ceftriaxona cálcica | No mezclar; en neonatos evitar [1] |
+| Soluciones con calcio | Precipitación de ceftriaxona cálcica | Contraindicado en neonatos. A cualquier edad, no mezclar ni pasar al mismo tiempo, ni por otra línea [1] |
 | Warfarina | Aumento del INR | Controlar el INR [1] |
 | Aminoglucósidos | Posible mayor toxicidad renal | Vigilar función renal [1] |
 | Cloranfenicol | Antagonismo in vitro | Evitar si es posible [1] |
@@ -64,9 +65,9 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 Las más frecuentes son eosinofilia, leucopenia, trombocitopenia, diarrea, rash y elevación de enzimas hepáticas [1].
 
-- Frecuentes: diarrea, heces blandas, náuseas, vómito y reacciones en el sitio de inyección.
-- Poco frecuentes: candidiasis genital, cefalea, mareo, prurito y aumento de creatinina.
-- Raras: anafilaxia, anemia hemolítica, encefalopatía, pancreatitis, colelitiasis, precipitación renal y reacciones cutáneas graves.
+- Frecuentes: eosinofilia, leucopenia, trombocitopenia, diarrea, heces blandas, erupción y elevación de enzimas hepáticas.
+- Poco frecuentes: infección genital por hongos, anemia, coagulopatía, cefalea, mareo, náuseas, vómito, prurito, flebitis, reacciones en el sitio de inyección y aumento de creatinina.
+- Raras: colitis pseudomembranosa, encefalopatía, broncoespasmo y urticaria. De frecuencia no conocida: anafilaxia, anemia hemolítica, agranulocitosis, convulsiones, pancreatitis, colelitiasis, kernícterus, precipitación renal y reacciones cutáneas graves.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -103,3 +104,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Ceftriaxona](/vademecum/ceftriaxona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ceftriaxona Normon 1000 mg polvo y disolvente para solución inyectable y para perfusión EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62635/FT_62635.html](https://cima.aemps.es/cima/dochtml/ft/62635/FT_62635.html)

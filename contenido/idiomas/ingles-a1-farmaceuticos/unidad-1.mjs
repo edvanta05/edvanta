@@ -10,18 +10,6 @@
  * habla español, no una transcripción fonética; siempre van con el audio.
  */
 
-/** Los ocho momentos de toda clase. `parte`: la de Nation a la que suma. */
-export const MOMENTOS = [
-  { id: 'recuerda', nombre: 'Recuerda y prueba', min: 3, parte: 'fluidez' },
-  { id: 'escucha', nombre: 'Escucha para entender', min: 8, parte: 'escuchar' },
-  { id: 'frases', nombre: 'Mira las frases', min: 5, parte: 'lengua' },
-  { id: 'sonido', nombre: 'Afina el oído y la voz', min: 6, parte: 'lengua' },
-  { id: 'guiada', nombre: 'Practica con ayuda', min: 4, parte: 'hablar' },
-  { id: 'conversa', nombre: 'Conversa con la tutora', min: 8, parte: 'hablar' },
-  { id: 'vueltas', nombre: 'Tres vueltas', min: 8, parte: 'fluidez' },
-  { id: 'otra', nombre: 'Otra escena', min: 3, parte: 'escuchar' },
-];
-
 export const UNIDAD = {
   numero: 1,
   titulo: 'Nice to meet you',
@@ -161,8 +149,8 @@ export const CLASES = [
     vueltas: ['Presentas a Andrés, con sus datos a la vista.', 'Presentas a una compañera real (o inventada), solo con tres palabras clave.', 'Presentas a dos personas seguidas, sin ayuda y en menos de 30 segundos.'],
     otra: {
       escena: 'Un recorrido por la planta.',
-      dialogo: [['Guide', "This is Marta. She's a supervisor."], ['Guide', 'She works in production.'], ['Guide', "And this is Leo. He's a technician."], ['Guide', 'He works in quality assurance.']],
-      pregunta: ['¿Quién trabaja en producción?', 'Marta.'],
+      dialogo: [['Guide', "This is Julia. She's a supervisor."], ['Guide', 'She works in production.'], ['Guide', "And this is Tom. He's a technician."], ['Guide', 'He works in quality assurance.']],
+      pregunta: ['¿Quién trabaja en producción?', 'Julia.'],
     },
     tarea: 'Graba la presentación de dos compañeros (con nombres inventados si prefieres): quién es, qué hace y en qué área trabaja.',
     repaso: [['Él es mi colega.', 'This is my colleague.'], ['Ella es química farmacéutica.', "She's a pharmacist."], ['Él trabaja en el laboratorio.', 'He works in the lab.'], ['¿Dónde trabajas?', 'Where do you work?'], ['De la clase 2: ¿Puede repetirlo?', 'Can you repeat that, please?']],

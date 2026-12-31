@@ -45,6 +45,7 @@ export default crearMonografia({
       ['Ataque agudo', '1 mg al primer signo; si no alivia, 0,5 a 1 mg una o dos horas después [FT]'],
       ['Límite diario', 'No más de 2 mg en 24 horas [FT]'],
       ['Límite por ciclo', 'Hasta 4 días seguidos, máximo 6 mg; repetir solo tras 3 días sin tratamiento [FT]'],
+      ['Insuficiencia renal', 'No más de 3 mg en 4 días; en la moderada (30 a 50 ml/min), la mitad de la dosis o más tiempo entre tomas; en la grave está contraindicada [FT]'],
       ['Prevención al iniciar alopurinol', '0,5 a 1 mg cada 24 horas [FT]'],
     ]),
     { barras: {
@@ -65,11 +66,13 @@ export default crearMonografia({
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Claritromicina, eritromicina, telitromicina', 'Mayor toxicidad de la colchicina', 'Contraindicado durante y 14 días después [FT]'],
-    ['Itraconazol, ketoconazol y otros inhibidores del CYP3A4', 'Mayor toxicidad', 'Evitar [FT]'],
-    ['Inhibidores de la glicoproteína P', 'Mayor exposición', 'Evitar [FT]'],
+    ['Itraconazol, ketoconazol, ritonavir y otros inhibidores del CYP3A4', 'Mayor toxicidad', 'Contraindicado durante y 14 días después [FT]'],
+    ['Inhibidores de la glicoproteína P (azitromicina, verapamilo, diltiazem, ciclosporina)', 'Mayor exposición y riesgo de toxicidad', 'No usar en los 14 días posteriores a uno de ellos. Con azitromicina y ciclosporina, la ficha técnica pide además precaución si coinciden: consultar siempre antes de combinar [FT]'],
+    ['Estatinas, fibratos y digoxina', 'Pueden potenciar la miopatía', 'Vigilar dolor o debilidad muscular; suspender y consultar si aparecen [FT]'],
+    ['Jugo de toronja (pomelo)', 'Inhibe el CYP3A4 y puede aumentar la toxicidad', 'No tomarlo durante el tratamiento [FT]'],
   ])],
-  adversas: ['Frecuentes: náuseas, vómitos y dolor abdominal. Las dosis elevadas pueden causar diarrea profusa y hemorragia digestiva [FT].'],
-  embarazo: [L(['Embarazo: contraindicada; atraviesa la placenta [FT].'])],
+  adversas: ['Frecuentes: náuseas, vómitos y dolor abdominal. Las dosis elevadas pueden causar diarrea profusa y hemorragia digestiva. También se han descrito neuropatía, miopatía, rabdomiólisis e insuficiencia de la médula ósea. Ante las primeras náuseas, vómitos, dolor abdominal o diarrea se interrumpe el tratamiento y se acude a urgencias [FT].'],
+  embarazo: [L(['Embarazo: contraindicada; atraviesa la placenta [FT].', 'Lactancia: se recomienda no usarla; pasa a la leche materna [FT].'])],
   evidencia: [
     'Su ficha técnica establece que dosis superiores a 2 mg al día no han demostrado más eficacia, pero sí más efectos adversos [FT].',
     { triangulo: {

@@ -107,13 +107,13 @@ Ambos son GLP-1 en tableta diaria. Según la EMA, Foundayo se puede tomar a cual
 
 Los más frecuentes en los estudios fueron náuseas, vómitos y diarrea, sobre todo mientras se aumentaba la dosis, y disminuyeron con el tiempo. La lista completa de precauciones estará en la ficha técnica europea, que se publicará cuando la Comisión Europea otorgue la autorización.
 
-## Fuentes primarias
+## Referencias
 
-1. European Medicines Agency (EMA). New oral GLP-1 medicine for weight management and type 2 diabetes. 16 de octubre de 2026; consultado el 12 de diciembre de 2026. [ema.europa.eu](https://www.ema.europa.eu/en/news/new-oral-glp-1-medicine-weight-management-type-2-diabetes)
-2. EMA. Foundayo: opinión del CHMP (EMEA/H/C/006632). Opinión adoptada el 15 de octubre de 2026; consultado el 12 de diciembre de 2026. [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/foundayo)
-3. INVIMA, datos abiertos. Código Único de Medicamentos vigentes. Consultado el 12 de diciembre de 2026. [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
-4. INVIMA, datos abiertos. Código Único de Medicamentos en trámite de renovación o registro. Consultado el 12 de diciembre de 2026. [datos.gov.co](https://www.datos.gov.co/d/vgr4-gemg)
-5. EMA. First oral GLP-1 treatment for weight management. 22 de mayo de 2026; consultado el 12 de diciembre de 2026. [ema.europa.eu](https://www.ema.europa.eu/en/news/first-oral-glp-1-treatment-weight-management)
+1. European Medicines Agency (EMA). New oral GLP-1 medicine for weight management and type 2 diabetes. 16 de octubre de 2026 [Internet]. Ámsterdam: EMA; [citado 12 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/news/new-oral-glp-1-medicine-weight-management-type-2-diabetes)
+2. European Medicines Agency (EMA). Foundayo: opinión del CHMP (EMEA/H/C/006632). Opinión adoptada el 15 de octubre de 2026 [Internet]. Ámsterdam: EMA; [citado 12 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/foundayo)
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos en trámite de renovación o registro [Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/vgr4-gemg)
+5. European Medicines Agency (EMA). First oral GLP-1 treatment for weight management. 22 de mayo de 2026 [Internet]. Ámsterdam: EMA; [citado 12 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/news/first-oral-glp-1-treatment-weight-management)
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes oficiales el 12 de diciembre de 2026. Es información educativa: no reemplaza la indicación de tu médico.*
 

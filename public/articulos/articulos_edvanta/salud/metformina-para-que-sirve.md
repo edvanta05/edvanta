@@ -190,7 +190,7 @@ Es el nombre completo de la metformina en las cajas y fórmulas: la metformina u
 - [Medicamentos para la diabetes tipo 2: preguntas frecuentes](/articulos/medicamentos-diabetes-tipo-2-preguntas-frecuentes)
 - [Empagliflozina: para qué sirve](/articulos/empagliflozina-para-que-sirve)
 
-## Fuentes
+## Referencias
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metformina Cinfa 850 mg comprimidos recubiertos con película EFG (revisión de marzo de 2025) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
 2. American Diabetes Association Professional Practice Committee for Diabetes. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S183-S215. doi: [10.2337/dc26-S009](https://doi.org/10.2337/dc26-S009). PMID: [41358900](https://pubmed.ncbi.nlm.nih.gov/41358900/). [Texto completo en PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185).

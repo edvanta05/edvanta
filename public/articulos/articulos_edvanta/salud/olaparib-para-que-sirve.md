@@ -14,7 +14,7 @@ Según su ficha técnica, el olaparib está indicado para [1]:
 - Cáncer de ovario, de trompa de Falopio o peritoneal, como mantenimiento después de quimioterapia con platino
 - Cáncer de mama HER2 negativo con mutaciones BRCA
 - Adenocarcinoma de páncreas metastásico con mutaciones BRCA
-- Cáncer de próstata metastásico resistente a la castración con mutaciones en genes de reparación
+- Cáncer de próstata metastásico resistente a la castración: solo, con mutaciones BRCA, o con abiraterona y prednisona cuando la quimioterapia no está indicada
 - Cáncer de endometrio en combinación, según la ficha técnica
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
@@ -114,7 +114,7 @@ No. Es una terapia dirigida oral. Aun así, puede afectar la médula ósea y req
 
 Si la mutación es heredada, el asesoramiento genético puede recomendar estudios a familiares. Pregúntalo a tu oncólogo.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Lynparza 100 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/114959002/FT_114959002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Lynparza 100 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114959002/FT_114959002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

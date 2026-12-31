@@ -1,277 +1,243 @@
 ---
 title: "Farmacocinética clínica aplicada al ajuste de dosis"
-meta_title: "Farmacocinética clínica: ajuste de dosis en la práctica"
-meta_description: "Guía de farmacocinética clínica para el farmacéutico: volumen de distribución, aclaramiento, vida media, ajuste en insuficiencia renal y hepática, y monitorización de fármacos."
+meta_title: "Farmacocinética clínica: guía para el ajuste de dosis"
+meta_description: "Farmacocinética clínica para químicos farmacéuticos: aclaramiento, vida media, función renal, niveles y AUC de vancomicina, con casos y un curso."
 slug: "/articulos/farmacocinetica-clinica-ajuste-de-dosis"
 canonical: "https://edvanta.co/articulos/farmacocinetica-clinica-ajuste-de-dosis"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
+date_modified: "2026-12-31"
 reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico calculando parámetros farmacocinéticos para ajuste de dosis"
-og_title: "Farmacocinética clínica aplicada al ajuste de dosis"
-og_description: "Aprende a aplicar principios de farmacocinética clínica para individualizar la dosificación de medicamentos."
+og_title: "Farmacocinética clínica: guía para el ajuste de dosis"
+og_description: "Farmacocinética clínica para químicos farmacéuticos: aclaramiento, vida media, función renal, niveles y AUC de vancomicina, con casos y un curso."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Farmacocinética clínica
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico calculando parámetros farmacocinéticos para ajuste de dosis](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Farmacocinética clínica aplicada al ajuste de dosis
 
-La farmacocinética clínica es la disciplina que aplica los principios de absorción, distribución, metabolismo y eliminación (ADME) para individualizar la dosificación de medicamentos. Su objetivo es maximizar la efectividad y minimizar la toxicidad, especialmente en pacientes con función renal o hepática alterada, edades extremas o polimedicación [1].
+La farmacocinética clínica usa cuatro datos del medicamento (biodisponibilidad, volumen de distribución, aclaramiento y vida media) para individualizar la dosis de una persona. El volumen orienta la dosis de carga; el aclaramiento, la de mantenimiento; y la vida media, cuánto esperar antes de medir un nivel [1,2].
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- decir qué parámetro cambió en tu paciente y qué parte de la pauta afecta;
+- estimar la función renal y saber cuándo esa cifra engaña;
+- interpretar un nivel con su hora de toma, y no solo con el rango del laboratorio;
+- calcular un AUC de vancomicina con dos niveles.
 
-1. [Parámetros farmacocinéticos fundamentales](#parámetros-fundamentales)
-2. [Volumen de distribución (Vd)](#volumen-de-distribución)
-3. [Aclaramiento (CL)](#aclaramiento)
-4. [Vida media (t½)](#vida-media)
-5. [Biodisponibilidad (F)](#biodisponibilidad)
-6. [Ajuste en insuficiencia renal](#ajuste-en-insuficiencia-renal)
-7. [Ajuste en insuficiencia hepática](#ajuste-en-insuficiencia-hepática)
-8. [Monitorización de fármacos](#monitorización-de-fármacos)
-9. [Casos clínicos](#casos-clínicos)
-10. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Hacen falta unas cinco vidas medias para llegar al estado estable [2].
+> - KDIGO 2024 acepta las ecuaciones de TFG con creatinina para ajustar dosis en la mayoría de los casos [3].
+> - En infecciones graves por SARM, buscar un valle de vancomicina de 15 a 20 mg/L ya no se recomienda: la meta es un AUC de 400 a 600 [4,5].
+> - En insuficiencia cardíaca, los niveles de digoxina de 1,2 ng/mL o más se asociaron con mayor mortalidad [6].
 
-## Parámetros fundamentales
+## ¿Qué significa cada parámetro?
 
-| Parámetro | Símbolo | Unidad | Significado clínico |
-|---|---|---|---|
-| Volumen de distribución | Vd | L o L/kg | Determina la dosis de carga |
-| Aclaramiento | CL | mL/min o L/h | Determina la dosis de mantenimiento |
-| Vida media | t½ | horas | Determina el intervalo de dosificación y tiempo hasta estado estacionario |
-| Biodisponibilidad | F | % o fracción | Determina el ajuste al cambiar de vía |
-| Concentración máxima | Cmax | mg/L | Relacionada con eficacia y toxicidad |
-| Concentración mínima | Cmin | mg/L | Relacionada con eficacia en el valle |
-| Área bajo la curva | AUC | mg·h/L | Exposición total al fármaco |
-| Estado estacionario | SS | - | Se alcanza tras 4-5 vidas medias |
+**Tabla 1.** Los cuatro parámetros y la decisión que mueven [1].
 
-## Volumen de distribución (Vd)
-
-El Vd relaciona la cantidad de fármaco en el organismo con su concentración plasmática. No es un volumen anatómico real, sino un parámetro que refleja la distribución del fármaco en tejidos.
-
-**Fórmula:** Vd = Dosis / C0 (donde C0 es la concentración en tiempo 0)
-
-**Implicaciones clínicas:**
-
-| Vd | Significado | Implicación |
+| Parámetro | Fórmula | Qué decide |
 |---|---|---|
-| Vd bajo (<0.3 L/kg) | Fármaco retenido en plasma | Dosis de carga pequeña; riesgo de toxicidad en hipoalbuminemia |
-| Vd medio (0.3-1 L/kg) | Distribución equilibrada | Ajuste estándar |
-| Vd alto (>1 L/kg) | Fármaco secuestrado en tejidos | Dosis de carga alta; diálisis poco efectiva |
+| Biodisponibilidad (F) | Fármaco absorbido ÷ dosis | El cambio entre vía oral e intravenosa |
+| Volumen de distribución (Vd) | Cantidad en el cuerpo ÷ concentración plasmática | La dosis de carga |
+| Aclaramiento (CL) | Velocidad de eliminación ÷ concentración plasmática | La dosis de mantenimiento |
+| Vida media (t½) | 0,693 × Vd ÷ CL | El intervalo y el tiempo hasta el estado estable |
 
-**Ejemplos:**
-- Digoxina: Vd 7 L/kg (alto, se acumula en músculo)
-- Gentamicina: Vd 0.25 L/kg (bajo, hidrosoluble)
-- Amiodarona: Vd 60 L/kg (muy alto, lipofílica)
+De esas definiciones salen las dos fórmulas de trabajo:
 
-## Aclaramiento (CL)
+- **Dosis de carga** = Vd × concentración deseada ÷ F
+- **Dosis de mantenimiento por intervalo** = CL × concentración promedio deseada × intervalo ÷ F
 
-El aclaramiento es el volumen de plasma que queda libre de fármaco por unidad de tiempo. Es el parámetro más importante para determinar la dosis de mantenimiento.
+La vida media depende de los otros dos parámetros. Por eso puede alargarse aunque el riñón esté igual: basta con que aumente el volumen.
 
-**Fórmula:** Dosis de mantenimiento = (CL × Css × τ) / F
+### Volumen de distribución: no es un volumen real
 
-Donde Css es la concentración en estado estacionario deseada y τ es el intervalo de dosificación.
+Es el volumen teórico en el que tendría que diluirse la dosis para dar la concentración medida. Si un fármaco se fija mucho a los tejidos, queda poco en la sangre y el volumen sale enorme [7].
 
-**Factores que afectan el aclaramiento:**
+- **Vancomicina:** 0,3 a 0,43 L/kg [8].
+- **Digoxina:** 475 a 500 L en total. Por eso la diálisis no la retira de forma eficaz [9].
+- **Amiodarona:** cerca de 60 L/kg, con una vida media terminal promedio de 58 días [10].
 
-| Factor | Efecto | Ejemplo |
+### Aclaramiento: el que manda en el mantenimiento
+
+Es el volumen de plasma que queda limpio de fármaco por unidad de tiempo, sumando riñón, hígado y otros tejidos [11]. Con la edad disminuye la parte renal: a los 80 años suele ser la mitad de la que había a los 30 [12].
+
+La mayoría de los fármacos sigue una cinética de primer orden: se elimina una fracción constante. Cuando las enzimas se saturan, se elimina una *cantidad* fija y un aumento pequeño de dosis dispara el nivel [13]. La fenitoína es el ejemplo clásico de la farmacia.
+
+### Biodisponibilidad: lo que de verdad llega
+
+La reducen el primer paso por intestino e hígado, la mala disolución, la cirugía bariátrica y la unión con otras sustancias, como las tetraciclinas con iones metálicos [14]. Antes de subir una dosis oral que «no funciona», pregunta con qué la toma.
+
+> **Si ajustas dosis en la ronda o en la central.** El [curso de farmacología renal](/curso-de-farmacologia-renal) de Edvanta trabaja los cambios farmacocinéticos de la enfermedad renal, los fármacos que dañan el riñón y casos clínicos. Son 20 horas; cuesta COP 100.000 si te decides en los primeros 7 días y COP 143.000 después. Incluye certificado de educación informal. La primera unidad es gratis: mírala antes de comprar.
+
+## ¿Cuándo se alcanza el estado estable?
+
+Cuando la cantidad que entra iguala a la que sale. Tras cinco vidas medias se ha acumulado más del 95 % [2]. El tiempo depende solo de la vida media, y la vida media depende del paciente.
+
+La digoxina lo muestra bien. Con función renal normal, su vida media es de 1,5 a 2 días. En personas sin función renal llega a entre 3,5 y 5 días [9]. Medirla a la semana puede servir en el primer caso y engañar en el segundo.
+
+## ¿Cómo se ajusta la dosis en insuficiencia renal?
+
+### ¿Cockcroft-Gault o CKD-EPI?
+
+Durante años se enseñó que para medicamentos solo servía Cockcroft-Gault. KDIGO 2024 cambió el mensaje: las ecuaciones validadas de TFG con creatinina son apropiadas para dosificar en la mayoría de las personas [3]. La guía recuerda los defectos de Cockcroft-Gault: nació antes de estandarizar la creatinina, no incluyó mujeres y depende de un peso que se altera con edema u obesidad.
+
+Sigue siendo útil conocerla, porque muchas fichas técnicas se escribieron con ella [15]:
+
+**ClCr (mL/min) = (140 − edad) × peso ÷ (72 × creatinina)**, multiplicado por 0,85 en mujeres.
+
+**Tabla 2.** Cuándo desconfiar de la cifra [3].
+
+| Situación | Qué propone KDIGO |
+|---|---|
+| Fármaco de margen estrecho o resultado dudoso | Ecuación con creatinina y cistatina C, o TFG medida |
+| Peso muy alto o muy bajo | Usar la TFG sin indexar a 1,73 m² |
+| Creatinina que sube o baja de un día a otro | No confiar en la ecuación; guiarse por niveles cuando se pueda |
+
+### Ejemplos con cifras de ficha técnica
+
+**Tabla 3.** Tres ajustes frecuentes. Confirma siempre con el inserto vigente en Colombia.
+
+| Medicamento | Punto de corte | Qué dice la ficha |
 |---|---|---|
-| Insuficiencia renal | Reduce CL de fármacos de eliminación renal | Vancomicina, aminoglucósidos, digoxina |
-| Insuficiencia hepática | Reduce CL de fármacos de metabolismo hepático | Diazepam, warfarina |
-| Edad avanzada | Reduce CL renal y hepático | La mayoría de fármacos |
-| Interacciones | Inducción o inhibición enzimática | Rifampicina (inductor), ketoconazol (inhibidor) |
-| Insuficiencia cardíaca | Reduce flujo hepático y renal | Fármacos de alto coeficiente de extracción |
+| Metformina | TFG 45 a 59 / 30 a 44 / menos de 30 mL/min | Máximo 2.000 mg al día / máximo 1.000 mg al día / contraindicada [16] |
+| Enoxaparina, dosis de tratamiento | ClCr menor de 30 mL/min | 1 mg/kg una vez al día, en lugar de cada 12 horas [17] |
+| Digoxina | Cualquier descenso | La dosis se calcula con peso magro, función renal, edad y otros medicamentos [9] |
 
-## Vida media (t½)
+La lista ampliada está en [ajuste de fármacos en insuficiencia renal](/articulos/insuficiencia-renal-ajuste-farmacos). Para el hígado no hay una ecuación equivalente: el método está en [ajuste en insuficiencia hepática](/articulos/insuficiencia-hepatica-ajuste-farmacos).
 
-La vida media es el tiempo necesario para que la concentración plasmática se reduzca a la mitad. Depende del Vd y del CL.
+## ¿Cuándo vale la pena medir un nivel?
 
-**Fórmula:** t½ = (0.693 × Vd) / CL
+Cuando la respuesta clínica no basta para saber si la dosis es correcta: falta de efecto, sospecha de toxicidad o de mala adherencia, una interacción o un cambio de función renal o hepática [2]. Un nivel sin la hora de la última dosis no se puede interpretar.
 
-**Implicaciones clínicas:**
+**Tabla 4.** Metas y hora de la muestra.
 
-- **Tiempo hasta estado estacionario:** 4-5 vidas medias
-- **Intervalo de dosificación:** generalmente 1 vida media
-- **Tiempo hasta eliminación completa:** 4-5 vidas medias
-
-| t½ | Ejemplo | Implicación |
+| Medicamento | Meta | Cuándo tomar la muestra |
 |---|---|---|
-| Corta (<4 h) | Amoxicilina (1 h) | Dosis frecuentes; poca acumulación |
-| Media (4-12 h) | Metformina (6 h) | 2-3 dosis/día |
-| Larga (12-48 h) | Digoxina (40 h) | 1 dosis/día; acumulación significativa |
-| Muy larga (>48 h) | Amiodarona (50 días) | Dosis de carga necesaria; acumulación prolongada |
+| Vancomicina (SARM grave) | AUC/CMI de 400 a 600 [4] | Uno o dos niveles en las primeras 24 a 48 horas [5] |
+| Digoxina en insuficiencia cardíaca | 0,5 a 0,8 ng/mL: rango con menor mortalidad en un análisis posterior del ensayo DIG, en hombres [6] | Justo antes de la dosis o al menos 6 horas después [9] |
+| Litio, mantenimiento en adultos | 0,60 a 0,80 mmol/L; en mayores suele preferirse 0,40 a 0,60 [18] | 12 horas después de la última toma [19] |
+| Fenitoína | Total 10 a 20 µg/mL; libre 1 a 2 µg/mL [20] | Antes de la dosis; medir la fracción libre si la albúmina es baja o hay daño renal o hepático [20] |
+| Gentamicina, pauta convencional | Evitar valles mayores de 2 µg/mL y picos sostenidos por encima de 12 [21] | Pico y valle; la dosis única diaria usa otros métodos |
+| Tacrolimus | Depende del órgano y del tiempo desde el trasplante [22] | Valle, antes de la dosis [22] |
 
-## Biodisponibilidad (F)
+**Error frecuente:** aceptar una fenitoína «baja» en una persona con albúmina baja y subir la dosis. El nivel total puede verse bajo mientras la fracción libre, que es la que actúa, está en meta o por encima.
 
-La biodisponibilidad es la fracción de la dosis administrada que alcanza la circulación sistémica.
+## Caso docente 1: el valle que parecía perfecto
 
-**Fórmula:** F = AUC oral / AUC IV
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-**Factores que afectan la biodisponibilidad:**
+**Situación.** Hombre de 70 años y 80 kg, con creatinina de 1,8 mg/dL y bacteriemia por SARM (CMI de 1 mg/L). Recibe 1 g de vancomicina cada 12 horas, en infusión de 1 hora. Una hora después de terminar la infusión el nivel es de 32 mg/L; media hora antes de la dosis siguiente, 20 mg/L.
 
-- Efecto de primer paso hepático
-- Alimentos (aumentan, disminuyen o no afectan)
-- Forma farmacéutica (liberación inmediata vs. modificada)
-- Interacciones (quelación, alteración del pH)
+**La trampa.** Un valle de 20 cabía en la meta antigua. Muchos dirían «está en rango».
 
-## Ajuste en insuficiencia renal
+**Paso 1. Constante de eliminación.** ke = ln(32 ÷ 20) ÷ 9,5 h = 0,0495 por hora.
 
-La función renal se estima mediante la tasa de filtrado glomerular (TFG). La fórmula más utilizada es CKD-EPI, aunque Cockcroft-Gault sigue siendo la referencia para ajuste de fármacos en muchas guías.
+**Paso 2. Vida media.** 0,693 ÷ 0,0495 = 14 horas.
 
-### Fórmula de Cockcroft-Gault
+**Paso 3. Concentraciones extremas.** Al final de la infusión: 33,6 mg/L. Justo antes de la dosis: 19,5 mg/L.
 
-**Hombres:** ClCr = [(140 - edad) × peso] / (72 × Cr sérica)
-**Mujeres:** ClCr = [(140 - edad) × peso] / (72 × Cr sérica) × 0.85
+**Paso 4. AUC del intervalo.** Durante la infusión: (33,6 + 19,5) ÷ 2 × 1 h = 26,6. Durante la eliminación: (33,6 − 19,5) ÷ 0,0495 = 285. Suma: 312 mg·h/L.
 
-### Clasificación de la ERC (KDIGO)
+**Paso 5. AUC de 24 horas.** 312 × 2 = **624 mg·h/L**. Está por encima de 600.
 
-| Estadio | TFG (mL/min/1.73 m²) | Ajuste |
-|---|---|---|
-| 1 | ≥90 | No requiere ajuste (si no hay daño renal) |
-| 2 | 60-89 | Revisar fármacos nefrotóxicos |
-| 3a | 45-59 | Ajuste de fármacos de eliminación renal |
-| 3b | 30-44 | Ajuste significativo |
-| 4 | 15-29 | Ajuste mayor; evitar nefrotóxicos |
-| 5 | <15 o diálisis | Ajuste según diálisis |
+**Qué se propone.** Con aclaramiento estable, el AUC es proporcional a la dosis diaria. Bajar de 2.000 a 1.500 mg al día llevaría el AUC a unos 468. El farmacéutico se lo plantea al equipo, con nuevo control de creatinina y niveles.
 
-### Fármacos que requieren ajuste renal
+**Qué enseña el caso.** El valle no mostraba el exceso de exposición. La guía admite este cálculo con dos niveles y prefiere los programas bayesianos cuando están disponibles [5].
 
-| Fármaco | TFG para ajuste | Tipo de ajuste |
-|---|---|---|
-| Metformina | <45 mL/min | Reducir dosis; contraindicada si <30 |
-| Enoxaparina | <30 mL/min | Reducir a 1 mg/kg/24 h |
-| Digoxina | <50 mL/min | Reducir dosis; monitorizar niveles |
-| Vancomicina | <60 mL/min | Aumentar intervalo según TFG |
-| Aminoglucósidos | <60 mL/min | Aumentar intervalo; monitorizar niveles |
-| AINE | <60 mL/min | Evitar si es posible |
-| IECA/ARA-II | Monitorizar | Reducir si descenso >30% de TFG |
+## Caso docente 2: la digoxina de siempre
 
-## Ajuste en insuficiencia hepática
+*Caso ficticio.*
 
-La clasificación de Child-Pugh es la más utilizada para evaluar la gravedad de la hepatopatía y guiar el ajuste de fármacos.
+**Situación.** Mujer de 78 años, 55 kg de peso magro, creatinina de 1,4 mg/dL. Le formularon digoxina, 0,25 mg al día. Tiene náuseas y pocas ganas de comer.
 
-### Clasificación de Child-Pugh
+**Paso 1. Función renal.** ClCr = (140 − 78) × 55 ÷ (72 × 1,4) × 0,85 = 28,8 mL/min.
 
-| Parámetro | 1 punto | 2 puntos | 3 puntos |
-|---|---|---|---|
-| Bilirrubina (mg/dL) | <2 | 2-3 | >3 |
-| Albúmina (g/dL) | >3.5 | 2.8-3.5 | <2.8 |
-| INR | <1.7 | 1.7-2.3 | >2.3 |
-| Ascitis | No | Leve | Moderada-grave |
-| Encefalopatía | No | Grado I-II | Grado III-IV |
+**Paso 2. Comparar con la ficha.** Para un aclaramiento de 30 mL/min y un peso magro de 50 a 60 kg, la tabla del inserto propone entre 100 y 120 µg al día por vía intravenosa [9]. La dosis oral no equivale exactamente, porque no toda se absorbe, pero 250 µg es mucho más.
 
-**Interpretación:**
-- Child-Pugh A (5-6 puntos): hepatopatía compensada
-- Child-Pugh B (7-9 puntos): disfunción significativa
-- Child-Pugh C (10-15 puntos): hepatopatía descompensada
+**Paso 3. Decidir qué hacer hoy.** Náuseas e inapetencia pueden ser intoxicación digitálica. No se espera al control de la otra semana: se avisa al médico el mismo día y se solicitan nivel, potasio, magnesio y electrocardiograma.
 
-## Monitorización de fármacos
+**Paso 4. Interpretar el control.** Con esa función renal, la ficha calcula 14 días hasta el estado estable [9]. Un nivel tomado antes, tras cambiar la dosis, todavía no muestra el resultado final.
 
-La monitorización terapéutica de fármacos (TDM) está indicada en medicamentos con estrecho margen terapéutico, alta variabilidad interindividual o consecuencias graves de la infra o sobredosificación.
+**Qué enseña el caso.** La dosis era común; la paciente, no.
 
-| Fármaco | Rango terapéutico | Muestra | Estabilidad |
-|---|---|---|---|
-| Digoxina | 0.8-2.0 ng/mL | Valle (6-8 h post-dosis) | Estado estacionario: 7-10 días |
-| Vancomicina | Valle 10-20 mcg/mL | Valle (antes de siguiente dosis) | Estado estacionario: 4.ª dosis |
-| Fenitoína | 10-20 mcg/mL | Valle | Estado estacionario: variable |
-| Litio | 0.6-1.2 mEq/L | Valle (12 h post-dosis) | Estado estacionario: 5 días |
-| Tacrolimus | 5-15 ng/mL | Valle | Estado estacionario: 2-3 días |
-| Ciclosporina | Variable según indicación | Valle o C2 | Estado estacionario: 3-5 días |
+## Autoevaluación
 
-## Casos clínicos
+**1.** Un paciente con edema tiene más volumen de distribución y el mismo aclaramiento. ¿Qué le pasa a la vida media?
 
-### Caso 1: Ajuste de vancomicina
+**2.** ¿Qué parámetro usas para la dosis de carga en insuficiencia renal: Vd o CL?
 
-**Paciente:** Hombre de 70 años, 80 kg, Cr sérica 1.8 mg/dL. Infección por MRSA. Se inicia vancomicina 1 g/12 h.
+**3.** Llega un nivel de digoxina de 2,4 ng/mL tomado dos horas después de la tableta. ¿Qué haces primero?
 
-**Cálculo de ClCr (Cockcroft-Gault):**
-ClCr = [(140 - 70) × 80] / (72 × 1.8) = 43.2 mL/min
-
-**Análisis:** Con ClCr 43 mL/min, la dosis de 1 g/12 h es excesiva. Se recomienda 1 g/24 h o 750 mg/12 h.
-
-**Monitorización:** Valle antes de la 4.ª dosis. Objetivo: 15-20 mcg/mL.
-
-### Caso 2: Ajuste de digoxina
-
-**Paciente:** Mujer de 78 años, 55 kg, Cr sérica 1.4 mg/dL. Fibrilación auricular. Se prescribe digoxina 0.25 mg/día.
-
-**Cálculo de ClCr:**
-ClCr = [(140 - 78) × 55] / (72 × 1.4) × 0.85 = 28.7 mL/min
-
-**Análisis:** Con ClCr 29 mL/min y peso bajo, la dosis de 0.25 mg/día es excesiva. Riesgo de toxicidad digitálica. Se recomienda 0.125 mg/día o 0.0625 mg/día.
-
-**Monitorización:** Nivel valle a los 7-10 días. Objetivo: 0.8-2.0 ng/mL (FA: 0.8-1.5 ng/mL en ancianos).
+**Respuestas.** 1: Se alarga, porque t½ = 0,693 × Vd ÷ CL. 2: Vd. La carga no se reduce solo porque el riñón falle, salvo que el volumen también cambie. 3: Evaluar síntomas y repetir la muestra en el momento correcto: antes de 6 horas el fármaco aún se está distribuyendo.
 
 ## Preguntas frecuentes
 
-### ¿Cockcroft-Gault o CKD-EPI para ajuste de fármacos?
+### ¿La dosis de carga hace llegar antes al estado estable?
 
-La mayoría de las guías de dosificación de fármacos se desarrollaron utilizando Cockcroft-Gault. Aunque CKD-EPI es más precisa para estimar la TFG, se recomienda usar Cockcroft-Gault para ajuste de fármacos a menos que la ficha técnica especifique otra fórmula.
+No exactamente. La carga acerca antes la concentración a la meta, pero el equilibrio real de la dosis de mantenimiento sigue dependiendo de la vida media. Si la carga y el mantenimiento no están bien calculados entre sí, el nivel subirá o bajará hasta el punto que impone la dosis de mantenimiento.
 
-### ¿Cuándo solicitar niveles plasmáticos?
+### ¿Se ajusta la dosis o el intervalo?
 
-Cuando el fármaco tiene estrecho margen terapéutico, alta variabilidad farmacocinética, sospecha de toxicidad, falta de respuesta, cambio de función renal, interacción potencial o para verificar estado estacionario tras ajuste de dosis.
+Depende de qué se busca. Reducir la dosis conserva una concentración más pareja. Alargar el intervalo conserva el pico, algo útil cuando la eficacia depende de él, como con los aminoglucósidos. La ficha técnica suele indicar cuál de las dos opciones se estudió; esa es la primera referencia.
 
-### ¿Qué es más importante: el pico o el valle?
+### ¿Qué peso uso en la fórmula de Cockcroft-Gault?
 
-Depende del fármaco. Para aminoglucósidos, el pico se relaciona con eficacia y el valle con toxicidad. Para vancomicina, el valle es el parámetro de monitorización estándar (aunque la guía 2020 recomienda AUC/MIC).
+No hay una respuesta única, y esa es una de sus debilidades: el edema y la obesidad la distorsionan [3]. Anota siempre qué peso usaste. En pesos extremos conviene una TFG no indexada o, si el fármaco tiene margen estrecho, creatinina con cistatina C.
 
-## Video recomendado
+### ¿Qué curso me sirve para practicar estos cálculos?
 
-**"Farmacocinética clínica: de los parámetros al ajuste de dosis"** — Video didáctico que explica Vd, CL y t½ con animaciones y ejemplos clínicos de ajuste de vancomicina, aminoglucósidos y digoxina.
+Busca una capacitación que use casos con niveles reales y te haga defender el ajuste, no solo memorizar fórmulas. Para químicos farmacéuticos hospitalarios rinde estudiar juntos riñón, antibióticos y fármacos cardiovasculares, porque ahí se concentra buena parte de los ajustes de la ronda.
 
-**"Monitorización terapéutica de fármacos en la práctica"** — Tutorial sobre cuándo y cómo solicitar niveles plasmáticos, interpretar resultados y ajustar dosis basándose en la farmacocinética.
+## Lista de verificación
 
-## Conclusión
+- [ ] Peso, talla, edad y creatinina de hoy, y su tendencia
+- [ ] Ecuación usada, anotada junto al resultado
+- [ ] Medicamentos de eliminación renal identificados en la lista completa
+- [ ] Ficha técnica consultada para cada ajuste
+- [ ] Hora de la última dosis y hora de la muestra
+- [ ] Estado estable confirmado, o su ausencia anotada
+- [ ] Albúmina revisada si el fármaco se une mucho a proteínas
+- [ ] Próximo control con fecha y responsable
 
-La farmacocinética clínica es una herramienta esencial para individualizar la dosificación y optimizar la farmacoterapia. El farmacéutico clínico debe dominar los parámetros fundamentales (Vd, CL, t½, F) y saber aplicarlos al ajuste en situaciones especiales como insuficiencia renal, hepática o edades extremas.
+## Para seguir aprendiendo
 
-El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) profundiza en los principios farmacocinéticos de los principales grupos terapéuticos. El curso de [Farmacología cardiovascular de Edutin](https://edutin.com/sh-20799) aborda el ajuste de fármacos cardiovasculares, donde la monitorización es especialmente relevante.
+- Para repasar las bases está el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin.
+- Relaciona estos conceptos con las [interacciones medicamentosas](/articulos/interacciones-medicamentosas-deteccion-manejo) y con la [PK/PD de los antibióticos](/articulos/farmacocinetica-pkpd-antibioticos).
+- Cursos externos: [farmacología clínica de Edutin](https://edutin.com/sh-7429) y [farmacología cardiovascular de Edutin](https://edutin.com/sh-20799).
 
-## Checklist de ajuste farmacocinético
-
-- [ ] Calcular TFG (Cockcroft-Gault o CKD-EPI)
-- [ ] Identificar fármacos de eliminación renal en el perfil del paciente
-- [ ] Verificar ajuste según TFG para cada fármaco
-- [ ] Evaluar función hepática (Child-Pugh si es relevante)
-- [ ] Identificar fármacos que requieren monitorización de niveles
-- [ ] Verificar tiempo en estado estacionario antes de medir niveles
-- [ ] Obtener muestra en el momento adecuado (pico, valle)
-- [ ] Interpretar niveles en contexto clínico
-- [ ] Calcular dosis ajustada
-- [ ] Programar siguiente monitorización
-
-## Artículos relacionados
-
-- [Ajuste de fármacos en insuficiencia renal](/articulos/insuficiencia-renal-ajuste-farmacos)
-- [Ajuste de fármacos en insuficiencia hepática](/articulos/insuficiencia-hepatica-ajuste-farmacos)
-- [Interacciones medicamentosas: cómo detectarlas y manejarlas](/articulos/interacciones-medicamentosas-deteccion-manejo)
-
-## Referencias
-
-1. Rowland M, Tozer TN. Clinical Pharmacokinetics and Pharmacodynamics: Concepts and Applications. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2011.
-2. Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16(1):31-41. doi: [10.1159/000180580](https://doi.org/10.1159/000180580). PMID: [1244564](https://pubmed.ncbi.nlm.nih.gov/1244564/).
-3. Levey AS, Stevens LA, Schmid CH, Zhang YL, Castro AF 3rd, Feldman HI, et al. A new equation to estimate glomerular filtration rate. Ann Intern Med. 2009;150(9):604-12. doi: [10.7326/0003-4819-150-9-200905050-00006](https://doi.org/10.7326/0003-4819-150-9-200905050-00006). PMID: [19414839](https://pubmed.ncbi.nlm.nih.gov/19414839/).
-4. Pugh RN, Murray-Lyon IM, Dawson JL, Pietroni MC, Williams R. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg. 1973;60(8):646-9. doi: [10.1002/bjs.1800600817](https://doi.org/10.1002/bjs.1800600817). PMID: [4541913](https://pubmed.ncbi.nlm.nih.gov/4541913/).
-5. Rybak MJ, Le J, Lodise TP, Levine DP, Bradley JS, Liu C, et al. Therapeutic monitoring of vancomycin for serious methicillin-resistant Staphylococcus aureus infections: A revised consensus guideline and review by the American Society of Health-System Pharmacists, the Infectious Diseases Society of America, the Pediatric Infectious Diseases Society, and the Society of Infectious Diseases Pharmacists. Am J Health Syst Pharm. 2020;77(11):835-864. doi: [10.1093/ajhp/zxaa036](https://doi.org/10.1093/ajhp/zxaa036). PMID: [32191793](https://pubmed.ncbi.nlm.nih.gov/32191793/).
-6. Winter ME. Basic Clinical Pharmacokinetics. 5th ed. Philadelphia: Lippincott Williams & Wilkins; 2010.
+> **Del cálculo al caso.** Practica con el [curso de farmacología renal](/curso-de-farmacologia-renal) (20 horas, COP 100.000 en los primeros 7 días, con certificado de educación informal). Si prefieres un libro de consulta, el ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos) cubre riñón, hígado, embarazo y pediatría por COP 100.000. Compara los dos índices antes de comprar.
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. El ajuste de dosis debe realizarse en el contexto de la práctica profesional, considerando la ficha técnica del medicamento y la situación clínica individual.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la ficha técnica, los protocolos de la institución ni la decisión del equipo tratante. Ningún paciente debe cambiar o suspender un medicamento a partir de esta lectura.
+
+## Referencias
+
+1. Le J. Overview of Pharmacokinetics [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/overview-of-pharmacokinetics)
+2. Kang JS, Lee MH. Overview of therapeutic drug monitoring. Korean J Intern Med. 2009;24(1):1-10. doi: [10.3904/kjim.2009.24.1.1](https://doi.org/10.3904/kjim.2009.24.1.1). PMID: [19270474](https://pubmed.ncbi.nlm.nih.gov/19270474/).
+3. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117-S314. doi: [10.1016/j.kint.2023.10.018](https://doi.org/10.1016/j.kint.2023.10.018). PMID: [38490803](https://pubmed.ncbi.nlm.nih.gov/38490803/).
+4. Rybak MJ, Le J, Lodise TP, Levine DP, Bradley JS, Liu C, et al. Therapeutic Monitoring of Vancomycin for Serious Methicillin-resistant Staphylococcus aureus Infections: A Revised Consensus Guideline and Review by the American Society of Health-system Pharmacists, the Infectious Diseases Society of America, the Pediatric Infectious Diseases Society, and the Society of Infectious Diseases Pharmacists. Clin Infect Dis. 2020;71(6):1361-1364. doi: [10.1093/cid/ciaa303](https://doi.org/10.1093/cid/ciaa303). PMID: [32658968](https://pubmed.ncbi.nlm.nih.gov/32658968/).
+5. Rybak MJ, Le J, Lodise TP, Levine DP, Bradley JS, Liu C, et al. Therapeutic monitoring of vancomycin for serious methicillin-resistant Staphylococcus aureus infections: A revised consensus guideline and review by the American Society of Health-System Pharmacists, the Infectious Diseases Society of America, the Pediatric Infectious Diseases Society, and the Society of Infectious Diseases Pharmacists. Am J Health Syst Pharm. 2020;77(11):835-864. doi: [10.1093/ajhp/zxaa036](https://doi.org/10.1093/ajhp/zxaa036). PMID: [32191793](https://pubmed.ncbi.nlm.nih.gov/32191793/).
+6. Rathore SS, Curtis JP, Wang Y, Bristow MR, Krumholz HM. Association of serum digoxin concentration and outcomes in patients with heart failure. JAMA. 2003;289(7):871-8. doi: [10.1001/jama.289.7.871](https://doi.org/10.1001/jama.289.7.871). PMID: [12588271](https://pubmed.ncbi.nlm.nih.gov/12588271/).
+7. Le J. Drug Distribution to Tissues [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; actualizado en noviembre de 2026 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-distribution-to-tissues)
+8. Vancomycin hydrochloride for injection: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; versión de enero de 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00946db3-d6c5-4534-a870-1ec6e63eda43)
+9. Lanoxin (digoxin) tablets and injection: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; versión de octubre de 2025 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707)
+10. Pacerone (amiodarone hydrochloride) tablets: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; versión de febrero de 2024 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02f4a736-63ed-4ad4-a1f1-b21a71e928bd)
+11. Horde GW, Gupta V. Drug Clearance. In: StatPearls. Treasure Island (FL): StatPearls Publishing; 2023. PMID: [32491690](https://pubmed.ncbi.nlm.nih.gov/32491690/).
+12. Le J. Drug Excretion [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; 2026 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-excretion)
+13. Le J. Drug Metabolism [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; 2026 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-metabolism)
+14. Le J. Drug Bioavailability [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; 2026 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-bioavailability)
+15. Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16(1):31-41. doi: [10.1159/000180580](https://doi.org/10.1159/000180580). PMID: [1244564](https://pubmed.ncbi.nlm.nih.gov/1244564/).
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metformina Cinfa 850 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
+17. Lovenox (enoxaparin sodium) injection: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; versión de abril de 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d263380-4f44-4fd8-aa2a-e69702ab258f)
+18. Nolen WA, Licht RW, Young AH, Malhi GS, Tohen M, Vieta E, et al. What is the optimal serum level for lithium in the maintenance treatment of bipolar disorder? A systematic review and recommendations from the ISBD/IGSLI Task Force on treatment with lithium. Bipolar Disord. 2019;21(5):394-409. doi: [10.1111/bdi.12805](https://doi.org/10.1111/bdi.12805). PMID: [31112628](https://pubmed.ncbi.nlm.nih.gov/31112628/).
+19. Lithium carbonate capsules: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; versión de abril de 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01c4facd-ed79-4078-ba33-2044de372d0f)
+20. Dilantin (phenytoin sodium): prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; versión de agosto de 2023 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86dd27d1-9cee-48ae-b55d-e2d2f7dbc593)
+21. Gentamicin injection: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; versión de noviembre de 2023 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09cf88af-59da-f147-e063-6294a90aac99)
+22. Brunet M, van Gelder T, Åsberg A, Haufroid V, Hesselink DA, Langman L, et al. Therapeutic Drug Monitoring of Tacrolimus-Personalized Therapy: Second Consensus Report. Ther Drug Monit. 2019;41(3):261-307. doi: [10.1097/FTD.0000000000000640](https://doi.org/10.1097/FTD.0000000000000640). PMID: [31045868](https://pubmed.ncbi.nlm.nih.gov/31045868/).

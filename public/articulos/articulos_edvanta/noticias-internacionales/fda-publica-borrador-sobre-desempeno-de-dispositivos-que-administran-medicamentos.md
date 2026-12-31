@@ -1,52 +1,83 @@
-**En octubre de 2026, la FDA de Estados Unidos publicó un borrador de guía sobre las características esenciales de desempeño de los dispositivos que administran medicamentos y productos biológicos, y sobre los productos combinados que los incluyen.** Recibe comentarios hasta el 28 de enero de 2027.
+Una jeringa prellenada, un autoinyector o un inhalador solo sirven si entregan la dosis correcta en el lugar correcto. El borrador de guía que la FDA publicó en octubre de 2026 explica cómo identificar y controlar las características del dispositivo que lo garantizan, llamadas EDDC [1].
 
-## Lo que propone el borrador
+> **En resumen**
+> - Es un borrador: recibe comentarios hasta el 28 de enero de 2027 y no obliga.
+> - Revisa el borrador de junio de 2024, que usaba otro término.
+> - Se dirige a fabricantes de productos combinados, no a pacientes.
+> - En Colombia manda la norma del INVIMA, pero el enfoque sirve para evaluar proveedores y quejas.
 
-- **Documento:** *Essential Drug Delivery Performance Characteristics for Devices Intended to Deliver Drugs and Biological Products*.
-- **Estado:** borrador para comentarios; todavía no es aplicable.
-- **Alcance:** la información sobre el desempeño en la administración del medicamento de los dispositivos y de los productos combinados que incluyen un componente de dispositivo.
-- **Qué pide:** orienta qué información y qué datos presentar en las solicitudes de investigación, de comercialización y de cambios después de la comercialización.
-- **Quién la emitió:** la oficina de productos combinados de la FDA, con los centros de medicamentos, biológicos y dispositivos.
+## ¿Qué es una característica esencial de administración?
 
-## Qué es un producto combinado
+Las EDDC (*essential drug delivery performance characteristics*) son los aspectos del dispositivo que aseguran que la dosis prevista llegue al sitio previsto. El fabricante debe definirlas según el producto y demostrar que se cumplen [1].
 
-Es un producto que une un medicamento o un biológico con un dispositivo médico. Ejemplos conocidos son las plumas de insulina, las jeringas prellenadas, los autoinyectores y los inhaladores. En ellos, que el medicamento sea bueno no basta: el dispositivo tiene que entregar la dosis correcta, de la forma correcta, cada vez.
+Un ejemplo del propio documento: en un autoinyector, la longitud de aguja que queda expuesta. Si es corta, un medicamento subcutáneo puede quedar en la piel. Si es larga, puede llegar al músculo. El volumen puede ser exacto y la administración, equivocada.
 
-## Por qué importa el desempeño del dispositivo
+## ¿Qué dispositivos cubre y cuáles no?
 
-Si un autoinyector no dispara bien, si una pluma entrega menos dosis o si un inhalador no libera el medicamento de forma constante, el paciente recibe una dosis distinta a la indicada aunque el medicamento esté perfecto. Por eso las agencias piden demostrar con datos características como la dosis entregada, la exactitud y la confiabilidad del dispositivo.
+| Incluye [1] | No aborda [1] |
+|---|---|
+| Jeringas, autoinyectores e inyectores corporales | Compatibilidad entre el medicamento y el dispositivo |
+| Bombas de infusión | Biocompatibilidad y esterilidad |
+| Aerosoles nasales, inhaladores y nebulizadores | Factores humanos |
+| Sistemas vaginales | Ciberseguridad |
 
-## Lecciones para la práctica
+Que un tema no esté aquí no quiere decir que no se exija. La FDA lo trata en otras guías.
 
-- **La técnica de uso importa:** muchos errores con inhaladores y plumas son de uso, no del producto. Educar al paciente es parte del tratamiento.
-- **Los cambios en el dispositivo son cambios del producto:** en la industria, un cambio en el diseño de un autoinyector requiere evaluación y, a menudo, un trámite regulatorio.
-- **La tecnovigilancia y la farmacovigilancia se cruzan:** una falla del dispositivo puede verse como un fallo terapéutico del medicamento.
+## ¿Qué espera la FDA del fabricante?
 
-## Qué significa para Colombia
+El borrador sigue el ciclo de vida completo [1]:
 
-El borrador es de la FDA. En Colombia, los dispositivos médicos se regulan con el Decreto 4725 de 2005, los medicamentos con su propio régimen, y los problemas con productos combinados pueden reportarse a la tecnovigilancia o a la farmacovigilancia del INVIMA, según el caso.
+1. **Definir** las características esenciales a partir del uso previsto.
+2. **Verificar** que el diseño cumple cada especificación.
+3. **Validar** que el producto funciona en condiciones reales de uso.
+4. **Controlar** la fabricación para que cada lote conserve ese desempeño.
+5. **Evaluar los cambios** después de la comercialización: un nuevo proveedor o molde puede alterar la entrega.
+
+Este hilo entre especificación, control y cambio es el mismo que recorre un [curso de aseguramiento de la calidad farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica) para químicos farmacéuticos de planta.
+
+## ¿Qué significa para Colombia?
+
+Los dispositivos médicos se rigen por el Decreto 4725 de 2005, que regula su registro sanitario, vigilancia y comercialización [2]. Los incidentes con dispositivos se reportan al Programa Nacional de Tecnovigilancia, reglamentado por la Resolución 4816 de 2008 [3].
+
+Desde el servicio farmacéutico, el enfoque EDDC ayuda a describir mejor un problema. «El autoinyector no sirvió» dice poco. Un reporte útil registra:
+
+- Nombre, presentación, registro sanitario y lote.
+- Qué falló: no disparó, quedó líquido, goteó, la aguja no salió.
+- Paso exacto en que ocurrió y si el paciente había recibido instrucción.
+- Efecto en el paciente y dosis que pudo haber recibido.
+- Si se guardó la unidad para investigarla.
+
+Cuando el dispositivo viene unido al medicamento, puede haber duda entre farmacovigilancia y tecnovigilancia. Repórtalo por la vía de tu institución y describe ambos componentes.
+
+## Capacitación en calidad para químicos farmacéuticos
+
+El curso de Aseguramiento de la Calidad Farmacéutica cubre liberación de lotes, revisión del registro de lote y manejo de desviaciones. Tiene 20 horas virtuales y cuesta COP 120.000 en los primeros 7 días; después, COP 171.000. El certificado es de educación informal. No es un curso de dispositivos médicos: para ese tema consulta la [guía de cursos de dispositivos y tecnovigilancia](/articulos/cursos-gratis-dispositivos-medicos).
 
 ## Preguntas frecuentes
 
-### ¿Qué es un producto combinado?
+### ¿La guía ya está vigente?
 
-Un producto que une un medicamento o biológico con un dispositivo médico, como una pluma de insulina o un inhalador.
+No. Es un borrador para comentarios, abierto hasta el 28 de enero de 2027 [4].
 
-### ¿Hasta cuándo se reciben comentarios?
+### ¿Significa que los autoinyectores actuales fallan?
 
-Hasta el 28 de enero de 2027.
+No. El documento propone cómo demostrar y mantener el desempeño. No anuncia un defecto ni un retiro.
 
-### ¿Por qué importa el dispositivo si el medicamento es bueno?
+### ¿Qué hago si mi inhalador o autoinyector no funciona?
 
-Porque el dispositivo determina si el paciente recibe la dosis correcta.
+Usa tu plan de emergencia si lo necesitas en ese momento y pide atención. Después guarda el dispositivo y avisa a la farmacia.
 
-## Fuentes primarias
-
-- **Essential Drug Delivery Performance Characteristics for Devices Intended to Deliver Drugs and Biological Products (borrador).** U.S. Food and Drug Administration (FDA). Octubre de 2026. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/essential-drug-delivery-performance-characteristics-devices-intended-deliver-drugs-and-biological (consultado el 12 de noviembre de 2026).
-
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
 
 ## Contenido relacionado
 
+- [Curso de Aseguramiento de la Calidad Farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica)
+- [Curso de Farmacoterapia del Asma y la EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc)
 - [Guía: dispositivos médicos y tecnovigilancia](/articulos/cursos-gratis-dispositivos-medicos)
-- [Curso gratuito de Farmacoterapia del Asma y la EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc)
+
+## Referencias
+
+1. U.S. Food and Drug Administration (FDA). Essential drug delivery performance characteristics for devices intended to deliver drugs and biological products: draft guidance for industry [Internet]. Silver Spring (MD): FDA; oct 2026 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/media/179545/download)
+2. Colombia. Ministerio de la Protección Social. Decreto 4725 de 2005, por el cual se reglamenta el régimen de registros sanitarios, permiso de comercialización y vigilancia sanitaria de los dispositivos médicos para uso humano [Internet]. Bogotá: Ministerio de la Protección Social; 2005 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_4725_2005.htm)
+3. Colombia. Ministerio de la Protección Social. Resolución 4816 de 2008, por la cual se reglamenta el Programa Nacional de Tecnovigilancia [Internet]. Bogotá: Ministerio de la Protección Social; 2008 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_4816_2008.htm)
+4. U.S. Food and Drug Administration (FDA). Essential drug delivery performance characteristics for devices intended to deliver drugs and biological products: ficha de la guía y plazo de comentarios [Internet]. Silver Spring (MD): FDA; 29 oct 2026 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/essential-drug-delivery-performance-characteristics-devices-intended-deliver-drugs-and-biological)

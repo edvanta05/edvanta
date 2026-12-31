@@ -42,6 +42,11 @@ La DPP-4 es la enzima que degrada el GLP-1 y el GIP, dos hormonas incretinas que
 
 Según la ficha técnica europea, la sitagliptina está indicada en adultos con diabetes tipo 2 para mejorar el control glucémico [1]:
 
+- En monoterapia, cuando la metformina no es adecuada por contraindicación o intolerancia y la dieta y el ejercicio no bastan.
+- En terapia dual con metformina, con una sulfonilurea o con una tiazolidindiona (PPARγ), cuando el tratamiento previo no logra el control.
+- En terapia triple con sulfonilurea y metformina, o con una tiazolidindiona y metformina.
+- Como complemento de la insulina, con o sin metformina, cuando la dosis estable de insulina no logra el control.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -88,3 +93,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Sitagliptina](/vademecum/sitagliptina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Sitagliptina Cinfamed 100 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/86323/FT_86323.html](https://cima.aemps.es/cima/dochtml/ft/86323/FT_86323.html)

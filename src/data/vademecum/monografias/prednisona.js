@@ -63,7 +63,9 @@ export default crearMonografia({
     T(['Fase', 'Dosis en adultos'], [
       ['Inicio (según la enfermedad)', '20 a 90 mg al día [FT]'],
       ['Mantenimiento', '5 a 10 mg al día [FT]'],
+      ['Niños', '0,5 a 2 mg/kg al día al inicio; 0,25 a 0,5 mg/kg al día de mantenimiento [FT]'],
       ['Horario', 'Dosis única por la mañana o repartida después de las comidas [FT]'],
+      ['Estrés físico intenso (fiebre, accidente, cirugía)', 'Puede hacer falta aumentar la dosis por un tiempo [FT]'],
     ]),
     'Esquema de retirada orientativo de la ficha técnica [FT]:',
     T(['Dosis actual', 'Cómo reducir'], [
@@ -87,6 +89,12 @@ export default crearMonografia({
   contraindicaciones: [
     'Contraindicada en hipersensibilidad. En tratamientos prolongados, además, en infecciones víricas agudas (herpes, varicela) y desde 8 semanas antes hasta 2 semanas después de una vacuna profiláctica [FT].',
     'La ficha técnica pide precaución, entre otras, en osteoporosis, diabetes grave, psicosis, úlcera péptica y tuberculosis activa [FT].',
+    { lista: [
+      'Pueden reactivarse infecciones latentes, como la tuberculosis o la hepatitis B, y diseminarse una infección por Strongyloides [FT].',
+      'Quien no ha pasado la varicela ni el sarampión y está en contacto con un caso debe consultar pronto [FT].',
+      'Visión borrosa u otra alteración visual: remitir a oftalmología [FT].',
+      'Debilidad muscular en una persona con hipertiroidismo: sospechar parálisis periódica tirotóxica [FT].',
+    ] },
     { alerta: { tono: 'alto', titulo: 'Infecciones enmascaradas', texto: 'Aumenta el riesgo de infecciones graves y puede ocultar sus síntomas. Con 15 mg al día o más hay riesgo de crisis renal esclerodérmica en pacientes con esclerodermia [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Hueso, ojos y tendones', texto: 'Riesgo de osteoporosis (conviene asegurar calcio y vitamina D), de cataratas y glaucoma, y de rotura tendinosa si se combina con fluoroquinolonas [FT].' } },
   ],
@@ -95,9 +103,15 @@ export default crearMonografia({
       ['AINE', 'Más riesgo de úlcera y sangrado digestivo', 'Evitar o proteger el estómago [FT]'],
       ['Insulina y antidiabéticos', 'Menor efecto hipoglucemiante', 'Vigilar la glucemia [FT]'],
       ['Rifampicina, fenitoína, carbamazepina, barbitúricos', 'Inducen el CYP3A4 y reducen el efecto', 'Puede requerir más dosis [FT]'],
-      ['Ketoconazol, itraconazol', 'Inhiben el CYP3A y aumentan los efectos adversos', 'Vigilar [FT]'],
+      ['Ketoconazol, itraconazol, cobicistat', 'Inhiben el CYP3A y aumentan los efectos adversos', 'Evitar, salvo que el beneficio supere el riesgo y con seguimiento [FT]'],
       ['Digoxina, diuréticos, laxantes', 'Más pérdida de potasio', 'Vigilar potasio [FT]'],
-      ['Antiácidos', 'Menor absorción', 'Separar las tomas [FT]'],
+      ['Antiácidos', 'Menor absorción', 'Separar 2 horas [FT]'],
+      ['Anticoagulantes cumarínicos (warfarina, acenocumarol)', 'Su efecto puede bajar o subir', 'Controlar el INR y ajustar su dosis [FT]'],
+      ['Fluoroquinolonas', 'Tendinitis y rotura de tendón', 'Precaución: suspender ante dolor en un tendón [FT]'],
+      ['Ciclosporina y otros inmunosupresores', 'Más infecciones; sube la ciclosporina y el riesgo de convulsiones', 'Vigilar [FT]'],
+      ['Cloroquina, hidroxicloroquina, mefloquina', 'Miopatía y cardiomiopatía', 'Vigilar [FT]'],
+      ['Estrógenos y anticonceptivos', 'Aumentan el efecto del corticoide', 'Vigilar efectos adversos [FT]'],
+      ['Praziquantel', 'Bajan sus niveles', 'Tenerlo en cuenta [FT]'],
     ]),
   ],
   adversas: [
@@ -113,7 +127,7 @@ export default crearMonografia({
   ],
   embarazo: [L([
     'Embarazo: evaluar riesgo y beneficio; en tratamientos prolongados hay riesgo de retraso del crecimiento intrauterino y de atrofia suprarrenal fetal [FT].',
-    'Lactancia: pasa a la leche; con dosis altas se recomienda interrumpir la lactancia [FT].',
+    'Lactancia: pasa a la leche; usar solo si hay una necesidad clara y, con dosis altas, interrumpir la lactancia [FT].',
   ])],
   evidencia: [
     'La ficha técnica respalda su uso en un abanico amplio de enfermedades inflamatorias y autoinmunes, y como sustitución en la insuficiencia suprarrenal. El reto clínico no es la eficacia sino usar la menor dosis por el menor tiempo [FT].',

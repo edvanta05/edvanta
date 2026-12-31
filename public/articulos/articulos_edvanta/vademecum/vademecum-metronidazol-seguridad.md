@@ -39,10 +39,12 @@ La seguridad de Metronidazol se lee junto a su clase (Nitroimidazol (antibacteri
 Contraindicado con hipersensibilidad a nitroimidazoles y en el primer trimestre del embarazo [1].
 
 - Duración no mayor de 10 días, salvo casos justificados con seguimiento: no puede excluirse actividad mutagénica [1].
-- Neurotoxicidad: neuropatía periférica, convulsiones, encefalopatía y síndrome cerebeloso [1].
+- Neurotoxicidad: neuropatía periférica, convulsiones, encefalopatía y síndrome cerebeloso. Precaución en enfermedades neurológicas; hormigueo, falta de equilibrio o convulsiones exigen revaluar el tratamiento [1].
+- Hígado: en insuficiencia hepática grave o encefalopatía hepática se acumula y puede empeorarla: precaución y dosis diaria reducida [1].
 - Reacciones cutáneas graves: Stevens-Johnson, necrólisis epidérmica tóxica y pustulosis exantemática generalizada aguda [1].
-- Hepatotoxicidad grave, a veces mortal, en el síndrome de Cockayne [1].
+- Síndrome de Cockayne: hepatotoxicidad grave, a veces mortal. No se usa salvo que no haya otra opción, con pruebas hepáticas antes, durante y después [1].
 - Hemograma en dosis altas, tratamientos prolongados o antecedentes de discrasias [1].
+- Diarrea grave y persistente durante el tratamiento o semanas después: puede ser colitis seudomembranosa; no dar antidiarreicos que frenen el intestino [1].
 - Orina oscura por metabolitos [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -58,6 +60,11 @@ Contraindicado con hipersensibilidad a nitroimidazoles y en el primer trimestre 
 | Amiodarona | QT prolongado y torsade de pointes | Considerar ECG [1] |
 | Busulfán | Toxicidad grave por niveles altos | Evitar [1] |
 | Carbamazepina | Sube su concentración | Vigilar [1] |
+| Fluorouracilo | Sube su concentración | Consultar a oncología antes de combinar [1] |
+| Fenitoína | Sube la fenitoína y baja la eficacia del metronidazol | Vigilar [1] |
+| Ciclosporina, tacrolimus | Suben sus concentraciones | Controlar niveles y creatinina con frecuencia [1] |
+| Micofenolato | Puede bajar el ácido micofenólico | Vigilancia clínica y de laboratorio [1] |
+| Fenobarbital | Acelera su metabolismo y acorta su semivida | Vigilar la respuesta [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -100,3 +107,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Metronidazol](/vademecum/metronidazol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metronidazol Normon 250 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html](https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html)

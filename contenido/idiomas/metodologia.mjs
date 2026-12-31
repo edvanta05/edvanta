@@ -31,7 +31,7 @@ export const PROMESA = {
 
 export const HORAS = 'Cambridge calcula entre 90 y 100 horas guiadas para llegar a A1 [15]. El curso completo suma unas 90: cerca de 54 de clase y 36 de tarea y repasos, en 12 unidades de 6 clases. Es una cuenta aproximada; el nivel de cada persona se comprueba con la prueba final.';
 export const NIVEL = 'En A1 la persona se presenta, presenta a otros y hace y responde preguntas sobre datos personales, si el otro habla despacio y ayuda [15].';
-export const NECESIDAD = 'Dos estudios de necesidades con estudiantes y auxiliares de farmacia en Indonesia señalan que hablar es lo que más necesitan y lo que más les cuesta [16,17]. Falta preguntarles a los nuestros: propongo una encuesta corta a los químicos farmacéuticos inscritos antes de escribir la Unidad 2.';
+export const NECESIDAD = 'Dos estudios de necesidades con estudiantes y auxiliares de farmacia en Indonesia señalan que hablar es lo que más necesitan y lo que más les cuesta [16,17]. Falta preguntarles a los nuestros: propongo una encuesta corta a los químicos farmacéuticos inscritos antes de grabar las clases, para ajustar los temas.';
 
 export const MAPA = [
   ['Nice to meet you', 'Recibir a una visita de otro país.'],

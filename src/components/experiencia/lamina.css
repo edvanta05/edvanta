@@ -107,12 +107,36 @@
 .lm-comp li{padding-left:14px;border-left:3px solid color-mix(in srgb,var(--c) 35%,#fff);font-size:16.5px;line-height:1.4}
 @container (min-width:680px){.lm-comp{grid-template-columns:1fr 1fr;gap:20px}}
 
+/* Conversación con la IA */
+.lm .lm-chat{display:grid;border-radius:20px;border:2px solid #c9d2f0;background:#f6f8ff;overflow:hidden}
+.lm-chat figcaption{display:flex;align-items:center;gap:7px;padding:11px 18px;border-bottom:1.5px solid #d6dbee;background:#fff}
+.lm-chat figcaption i{width:11px;height:11px;border-radius:50%;background:#c6203c}
+.lm-chat figcaption i:nth-of-type(2){background:#ffd935}
+.lm-chat figcaption i:nth-of-type(3){background:#0b7f87}
+.lm-chat figcaption b{margin-left:9px;color:#3c4468;font:700 14.5px/1.2 Manrope,sans-serif}
+.lm-chat ol{display:grid;gap:14px;padding:18px 18px 16px}
+.lm-chat li{display:grid;gap:5px;justify-items:start;max-width:88%}
+.lm-chat li[data-de=tu]{justify-self:end;justify-items:end}
+.lm-chat__de{display:inline-flex;align-items:center;gap:5px;color:#6a3fd0;font:800 13.5px/1.2 Manrope,sans-serif}
+.lm-chat li[data-de=tu] .lm-chat__de{color:#1138a8}
+.lm-chat__de svg{width:16px;height:16px}
+.lm.lm .lm-chat li p{padding:12px 17px 13px;border-radius:4px 18px 18px;border:1.5px solid #cfc3f1;background:#fff;color:#14214a;font-size:17px;line-height:1.45}
+.lm.lm .lm-chat li[data-de=tu] p{border-color:#1138a8;border-radius:18px 4px 18px 18px;background:#1138a8;color:#fff}
+.lm.lm .lm-chat li[data-de=tu] p strong{color:#ffe477}
+.lm.lm .lm-chat .lm-chat__pie{padding:0 18px 13px;color:#3c4468;font-size:13.5px;line-height:1.4}
+
 /* Pasos en orden */
 .lm-pasos{display:grid;gap:10px}
 .lm-pasos li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:11px;align-items:center;padding:12px 14px;border-radius:16px;background:var(--c);color:#fff;font-weight:600;font-size:15.5px;line-height:1.32}
 .lm-pasos i{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--c);font:800 20px/36px Manrope,sans-serif;text-align:center}
 @container (min-width:680px){.lm-dicho .lm-pasos{--n:1!important}.lm-pasos{grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px}}
 
+/* Dibujo a un lado y los seis pasos al otro */
+@container (min-width:760px){
+  .lm-dos.lm-dos-pasos{grid-template-columns:minmax(0,48fr) minmax(0,52fr)}
+  .lm-dos.lm-ancha{grid-template-columns:minmax(0,1fr);gap:18px}
+  .lm-ancha .lm-puntos{grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);grid-template-columns:none;gap:18px}
+}
 .lm-pie{display:flex;justify-content:space-between;align-items:flex-end;gap:8px 24px;flex-wrap:wrap;font-size:12.5px;line-height:1.42;color:#3c4468}
 .lm-pie>div{flex:1 1 300px;min-width:0;overflow-wrap:anywhere}
 .lm.lm .lm-pie p{font-size:inherit;line-height:inherit;color:inherit}
@@ -127,3 +151,6 @@
 .lm-hoja .lm-pie{flex-wrap:nowrap;align-items:flex-start;padding-top:8px;border-top:1.5px solid #d6dbee;font-size:10.5px;line-height:1.38}
 .lm-hoja .lm-pie>p{text-align:right}
 .lm-hoja .lm-pie a{text-decoration:none}
+
+/* La figura se llama como la lámina: el título queda para los lectores de pantalla. */
+.lm-sin-titulo figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

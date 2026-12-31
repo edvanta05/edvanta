@@ -41,7 +41,7 @@ Para una comunidad, lo importante es explicar qué es Montelukast, a qué clase 
 Se une con gran afinidad y selectividad al receptor CysLT1 y bloquea la acción de los leucotrienos cisteinílicos en la vía aérea [1].
 
 - Asma persistente leve a moderada como tratamiento adicional [1].
-- Alivio de los síntomas de la rinitis alérgica estacional [1].
+- Alivio de los síntomas de la rinitis alérgica estacional en personas que lo toman por el asma [1].
 - Prevención de la broncoconstricción inducida por el ejercicio [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -90,3 +90,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Montelukast](/vademecum/montelukast), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Singulair 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/61980/FT_61980.html](https://cima.aemps.es/cima/dochtml/ft/61980/FT_61980.html)

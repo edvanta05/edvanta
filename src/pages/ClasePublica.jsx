@@ -305,8 +305,8 @@ function Clase({ d, ruta }) {
     ...indiceDeExperiencia(clase.experiencia, idBase),
     clase.apoyo?.length > 0 && { id: 'clase-en-texto', nombre: 'La clase en texto' },
     lecturas.length > 0 && { id: 'para-profundizar', nombre: TITULOS_DE_LECTURAS.seccion },
-    { id: 'preguntas', nombre: 'Preguntas' },
-  ].filter(Boolean), [clase, idBase, lecturas]);
+    { id: 'preguntas', nombre: d.cierre ? 'Minicaso y comentarios' : 'Preguntas' },
+  ].filter(Boolean), [clase, idBase, lecturas, d.cierre]);
   const minutosDe = (r) => d.indice.find((c) => c.ruta === r)?.minutos;
   const minutos = clase.experiencia.duracion || clase.minutos;
   const parcial = curso.clases && d.total < curso.clases;
@@ -421,8 +421,8 @@ function Clase({ d, ruta }) {
               </section>
             )}
             {estudio.inscrito
-              ? <ParticipacionDeClase cursoId={curso.id} claseId={clase.id} />
-              : <div className="pg"><PreguntaSinCuenta cursoId={curso.id} claseId={clase.id} onPublicar={() => setVentana('preguntar')} /></div>}
+              ? <ParticipacionDeClase cursoId={curso.id} claseId={clase.id} cierre={d.cierre} />
+              : <div className="pg"><PreguntaSinCuenta cursoId={curso.id} claseId={clase.id} cierre={d.cierre} onPublicar={() => setVentana('preguntar')} /></div>}
           </article>
 
           <aside className="pg c-ce" aria-label="Certificado del curso">
@@ -499,7 +499,7 @@ function Clase({ d, ruta }) {
       {ventana && (estudio.sesion ? (
         <Ventana titulo="Inscríbete para guardar tu avance" onCerrar={() => { setVentana(null); setAviso(null); }}>
           <p>
-            {ventana === 'preguntar' ? 'Para publicar tu pregunta necesitas estar en el curso. La guardamos en este navegador para que la publiques al entrar.' : 'Así marcas tus clases, guardas tus apuntes y preguntas en el foro. Inscribirte es gratis.'}
+            {ventana === 'preguntar' ? 'Para publicar tu comentario necesitas estar en el curso. Lo guardamos en este navegador para que lo publiques al entrar.' : 'Así marcas tus clases, guardas tus apuntes y comentas con tus compañeros. Inscribirte es gratis.'}
           </p>
           {aviso && <p className="dl-e" role="alert">{aviso}</p>}
           <button type="button" className="bt p" onClick={inscribirse} disabled={ocupado}>{ocupado ? 'Inscribiéndote…' : 'Inscribirme gratis'}<Flecha /></button>
@@ -507,13 +507,13 @@ function Clase({ d, ruta }) {
         </Ventana>
       ) : (
         <Ventana
-          titulo={{ marcar: 'Guarda tu avance', preguntar: 'Publica tu pregunta', cuenta: 'Crea tu cuenta gratis' }[ventana]}
+          titulo={{ marcar: 'Guarda tu avance', preguntar: 'Publica tu comentario', cuenta: 'Crea tu cuenta gratis' }[ventana]}
           onCerrar={() => setVentana(null)}
         >
           <p>
             {ventana === 'preguntar'
-              ? 'Crea tu cuenta gratis e inscríbete en el curso para publicarla. Lo que escribiste queda guardado en este navegador.'
-              : 'Con tu cuenta marcas las clases que completas, guardas apuntes y preguntas en el foro. La clase la sigues leyendo sin cuenta.'}
+              ? 'Crea tu cuenta gratis e inscríbete en el curso para publicarlo y conversar con tus compañeros. Lo que escribiste queda guardado en este navegador.'
+              : 'Con tu cuenta marcas las clases que completas, guardas apuntes y comentas con tus compañeros. La clase la sigues leyendo sin cuenta.'}
           </p>
           <Link className="bt p" to={cuenta}>Crear cuenta gratis<Flecha /></Link>
           <Link className="dl-y" to={`/cuenta?next=${encodeURIComponent(ruta)}`}>Ya tengo cuenta</Link>

@@ -46,6 +46,15 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Neuropatía periférica: ajustar según la duración y la intensidad de las parestesias y disestesias [1].
+- Contraindicado con neuropatía sensorial con deterioro funcional antes del primer ciclo, o con insuficiencia renal grave [1].
+- Reacciones alérgicas y anafilácticas: interrumpir la infusión de inmediato y no volver a administrarlo. Hay reacciones cruzadas con otros platinos, a veces mortales [1].
+- Mielosupresión: hemograma antes de iniciar y de cada ciclo; no administrar hasta que los recuentos se recuperen [1].
+- Prolongación del QT, con riesgo de arritmia mortal: controlar el electrocardiograma y corregir potasio, calcio y magnesio [1].
+- Suspender ante síntomas respiratorios sin explicación (hasta descartar enfermedad pulmonar intersticial), dolor muscular con debilidad u orina oscura (rabdomiólisis), anemia hemolítica, isquemia intestinal o úlcera digestiva [1].
+- Embarazo: no se recomienda. Anticoncepción durante el tratamiento y hasta 15 meses después en mujeres y 12 meses en hombres. Lactancia contraindicada [1].
+- Usar solo en departamentos especializados de oncología [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -54,6 +63,9 @@ Advertencias principales:
 | --- | --- | --- |
 | Soluciones con cloruro sódico o cloro | Incompatibles | Usar glucosa al 5 % [1] |
 | Soluciones o fármacos alcalinos | Incompatibles | No mezclar [1] |
+| Medicamentos que prolongan el QT | Suman riesgo de arritmia grave | Precaución y control estrecho del electrocardiograma [1] |
+| Medicamentos asociados a rabdomiólisis | Suman riesgo de daño muscular | Precaución [1] |
+| Vacunas de virus vivos | Infecciones graves o mortales | Evitar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -62,6 +74,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, las náuseas, el vómito, las llagas en la boca, la disminución de defensas y plaquetas, y la neuropatía: hormigueo y sensibilidad al frío en manos, pies, boca y garganta [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Sensación de no poder respirar o tragar al tomar algo frío
+- Hormigueo o dolor en manos y pies que dificulta abotonarte o escribir
+- Diarrea o vómito que no te dejan tomar líquidos
+- Ronchas, enrojecimiento o dificultad para respirar durante la infusión
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -96,3 +114,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Oxaliplatino](/vademecum/oxaliplatino), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Oxaliplatino Accord 5 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/72386/FT_72386.html](https://cima.aemps.es/cima/dochtml/ft/72386/FT_72386.html)

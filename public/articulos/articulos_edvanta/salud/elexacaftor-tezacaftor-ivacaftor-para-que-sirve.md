@@ -5,7 +5,7 @@ La combinación de elexacaftor, tezacaftor e ivacaftor es un tratamiento modulad
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en neumología.
 > - Los más frecuentes son el dolor de cabeza, la diarrea, las infecciones respiratorias altas y el aumento de las enzimas del hígado.
-> - Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, se valora con el especialista.
+> - Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, es preferible evitarlo en el embarazo y se valora con el especialista.
 
 ## Para qué sirve la combinación de elexacaftor, tezacaftor e ivacaftor
 
@@ -57,10 +57,12 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Evita la toronja (pomelo) y sus jugos [1].
 - Te harán controles de las enzimas del hígado y, en niños, exámenes de los ojos por el riesgo de cataratas [1].
 - Consulta antes de tomar otros medicamentos: algunos antibióticos y antimicóticos cambian su dosis [1].
+- Avisa si tienes una enfermedad del hígado: si es grave, no se debe usar, y se han descrito casos de falla del hígado que llegaron a trasplante [1].
+- No lo combines con hierba de San Juan, y avisa si tomas rifampicina, carbamazepina o fenitoína: le quitan efecto [1].
 
 ## Embarazo y lactancia
 
-Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, se valora con el especialista. Pasa a la leche y se ha detectado en bebés amamantados: la decisión se toma con el médico [1].
+Datos de entre 300 y 1.000 embarazos no muestran malformaciones; como precaución, es preferible evitarlo en el embarazo y se valora con el especialista. Pasa a la leche y se ha detectado en bebés amamantados: la decisión se toma con el médico [1].
 
 ## Cómo se guarda
 
@@ -85,7 +87,7 @@ En [Edvanta Contigo](/contigo) encuentras rutas educativas para pacientes y cuid
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Atención farmacéutica en fibrosis quística](/guia/atencion-farmaceutica-fibrosis-quistica).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Atención farmacéutica en fibrosis quística](/guia/atencion-farmaceutica-fibrosis-quistica) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -101,7 +103,7 @@ No la cura, pero corrige en parte el defecto de la proteína CFTR y puede mejora
 
 No. Sirve en personas con al menos una mutación que responde al tratamiento; el especialista lo confirma con el estudio genético.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Kaftrio 37,5 mg/25 mg/50 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1201468002/FT_1201468002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Kaftrio 37,5 mg/25 mg/50 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1201468002/FT_1201468002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

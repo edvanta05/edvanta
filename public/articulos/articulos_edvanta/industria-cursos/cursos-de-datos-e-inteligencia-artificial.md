@@ -1,120 +1,136 @@
 # Cursos de datos e inteligencia artificial para químicos farmacéuticos: online y con certificado
 
-Un químico farmacéutico que sabe Excel avanzado, Power BI o un poco de Python resuelve en una tarde lo que a otros les toma una semana: tendencias de lotes, indicadores del servicio, revisión anual de producto, consumo de medicamentos o seguimiento de desviaciones. Y con la inteligencia artificial generativa, el que sabe pedir, verificar y documentar se vuelve todavía más valioso.
-
-Esta guía te muestra qué aprender de datos e IA si trabajas en farmacia o en la industria, qué cursos existen y cómo aplicarlos con control humano y respeto por los datos.
+El primer curso de análisis de datos que le conviene a un químico farmacéutico es el de Excel, y después Power BI. Programar puede esperar. La inteligencia artificial ayuda desde el primer día, siempre que sepas comprobar lo que responde. Aquí comparas ocho certificados y resuelves un ejercicio donde todos los lotes cumplen y aun así hay un problema.
 
 > **En resumen**
 >
-> - El orden recomendado: Excel → Power BI → SQL → Python. La IA generativa se suma desde el principio, siempre con verificación.
-> - En el catálogo de Edvanta encuentras cursos curados de Power BI y Python, y certificados profesionales de Google y Microsoft.
-> - Las guías de Claude de Edvanta enseñan a usar IA en calidad, farmacia asistencial y automatización de tareas, con datos ficticios o desidentificados.
+> - Orden recomendado: Excel, Power BI, SQL y Python. Detente cuando resuelvas tu problema.
+> - De los ocho programas de Coursera, seis se enseñan en inglés. Los dos de Excel tienen doblaje automático al español.
+> - Nunca pongas datos de pacientes ni confidenciales en una herramienta de inteligencia artificial sin autorización.
+> - Para practicar cálculos farmacéuticos con respuestas verificadas hay un ebook de Edvanta de COP 34.900.
 
-## Para qué sirven los datos en el trabajo farmacéutico
+## Cursos de análisis de datos comparados
 
-- **Aseguramiento de calidad:** tendencias de desviaciones, revisión anual de producto e indicadores del sistema de calidad.
-- **Control de calidad:** cartas de control, capacidad de proceso y comparación de resultados entre analistas.
-- **Servicio farmacéutico:** consumo, rotación, vencimientos e indicadores de dispensación.
-- **Farmacovigilancia y farmacoepidemiología:** análisis de reportes y de uso de medicamentos.
-- **Comercial y mercadeo farmacéutico:** desempeño por región, producto y canal.
-- **Evidencia del mundo real (RWE):** datos de la práctica clínica que complementan los ensayos, un campo en el que agencias como la FDA han publicado marcos de trabajo.
+| Programa | Para quién | Idioma y duración | Inscribirte |
+|---|---|---|---|
+| [Excel Skills for Data Analytics](/curso-de-especializacion-en-excel-data-analytics-and-visualization), Macquarie | **Empieza aquí** si ya usas fórmulas | Inglés, con doblaje por IA al español. 4 semanas | [Ver en Coursera](https://imp.i384100.net/4aKnkn) |
+| [Especialización en Excel](/curso-de-especializacion-en-excel), Macquarie | Empiezas desde cero | Inglés, con doblaje por IA al español. 3 meses | [Ver en Coursera](https://imp.i384100.net/B5AdWy) |
+| [Microsoft Power BI Data Analyst](/curso-de-certificado-profesional-de-microsoft-power-bi-data-analyst) | Harás tableros para tu área | Inglés, 5 meses | [Ver en Coursera](https://imp.i384100.net/zzqmQr) |
+| [Google Data Analytics](/curso-de-certificado-profesional-de-google-data-analytics) | Quieres una base general | Inglés, 6 meses | [Ver en Coursera](https://imp.i384100.net/VOVDrO) |
+| [IBM Data Analyst](/curso-de-certificado-profesional-de-ibm-data-analyst) | Buscas un programa largo, de 11 cursos | Inglés, 4 meses | [Ver en Coursera](https://imp.i384100.net/NGPydV) |
+| [Google Business Intelligence](/curso-de-certificado-profesional-de-google-business-intelligence) | Ya analizas datos y quieres tableros | Inglés, avanzado, 2 meses | [Ver en Coursera](https://imp.i384100.net/E0Vdn2) |
+| [Google Advanced Data Analytics](/curso-de-certificado-profesional-de-analisis-avanzado-de-datos) | Ya terminaste uno básico | Inglés, avanzado, 6 meses | [Ver en Coursera](https://imp.i384100.net/WOKQjA) |
+| [Microsoft Business Analyst](/curso-de-certificado-profesional-de-microsoft-business-analyst) | Vas a procesos y proyectos, no a laboratorio | Inglés, 3 meses | [Ver en Coursera](https://imp.i384100.net/bky1Zv) |
 
-## La ruta de herramientas, de la más simple a la más avanzada
+**¿Prefieres estudiar en español?** En Edutin están [Análisis de Datos](/curso-de-analisis-de-datos), de unas 4 semanas, [Power BI](/curso-de-power-bi), [Python](/curso-de-python), de unas 5, y [SQL Server](/curso-de-sql-server). Se ven sin costo y se paga el certificado. [Power BI avanzado](/curso-de-power-bi-avanzado) hoy abre el mismo curso de Power BI.
 
-1. **Excel avanzado:** tablas dinámicas, funciones de búsqueda y gráficos. Sigue siendo la herramienta más usada en los laboratorios.
-2. **Power BI:** tableros que se actualizan solos y se comparten con todo el equipo.
-3. **SQL:** consultar bases de datos sin depender de otra área.
-4. **Python:** automatizar tareas repetitivas, limpiar datos y hacer estadística más allá de Excel.
-5. **IA generativa:** redactar borradores, revisar documentos, explicar código y proponer análisis, con control humano.
+**¿Cuál comprar según tu trabajo?**
 
-No necesitas llegar al final para notar el cambio: Power BI bien usado ya transforma un área.
+- **Control o aseguramiento de calidad:** Excel para análisis y luego Power BI.
+- **Servicio farmacéutico:** Excel desde cero. Con consumos, rotación y vencimientos ya tienes trabajo de sobra.
+- **Farmacovigilancia o estudios:** Google Data Analytics y después Python.
+- **Quieres cambiar de carrera:** uno de los certificados largos, más un proyecto propio.
 
-## IA en la industria farmacéutica: oportunidades y límites
+Ninguno enseña temas farmacéuticos. Esa parte la pones tú, y por eso vales más que alguien que solo sabe la herramienta.
 
-La inteligencia artificial generativa ahorra horas en redacción y análisis, pero en un entorno regulado exige reglas claras:
+## Ejercicio: doce lotes que cumplen y un problema
 
-- **Nunca compartas datos confidenciales o de pacientes** sin autorización de tu institución. Usa datos ficticios o desidentificados.
-- **Verifica cada resultado.** Un cálculo o una cita producida por IA se comprueba antes de usarla; ningún resultado oficial se reporta solo con IA.
-- **Documenta quién revisa y aprueba** cada salida antes de usarla.
-- **Sigue la evolución regulatoria.** Agencias como la EMA y la FDA han publicado documentos de reflexión y discusión sobre el uso de IA en el ciclo de vida de los medicamentos.
+Datos ficticios. La especificación de valoración es de 95,0 a 105,0 %. Estos son los ocho lotes de referencia:
 
-## Guías de IA de Edvanta para químicos farmacéuticos
+99,8 · 100,1 · 99,6 · 100,0 · 99,9 · 100,2 · 99,7 · 99,9
 
-Estas guías prácticas enseñan a usar Claude con instrucciones listas para copiar y con lo que debes verificar en cada caso:
+Y los cuatro más recientes:
 
-- [Claude para control de calidad farmacéutica · 20 ejercicios](/guia/claude-control-de-calidad-farmaceutica): cálculos farmacopeicos, estadística e investigaciones, con clave de respuestas.
-- [Claude para químicos farmacéuticos en aseguramiento de la calidad](/guia/claude-aseguramiento-de-calidad-farmaceutica): documentos, auditorías, desviaciones y CAPA.
-- [20 prompts de Claude para químicos farmacéuticos asistenciales](/guia/claude-farmacia-asistencial): seguimiento farmacoterapéutico, seguridad del paciente y educación.
-- [Automatización de tareas para químicos farmacéuticos](/guia/claude-automatizacion-de-tareas-farmaceuticas): diez flujos con control humano, del boletín de alertas al informe mensual de indicadores.
+99,5 · 99,3 · 99,2 · 98,9
 
-## Cursos de datos en el catálogo de Edvanta
+Todos cumplen con holgura. ¿Hay algo que mirar?
 
-En el catálogo de Edvanta hay cursos curados de [Power BI](/curso-de-power-bi), [Power BI avanzado](/curso-de-power-bi-avanzado), [Python](/curso-de-python), [SQL Server](/curso-de-sql-server) y [análisis de datos](/curso-de-analisis-de-datos), que se estudian en Edutin Academy. Edvanta los seleccionó; no los imparte.
+**Paso 1. Promedio de referencia:** 99,9 %.
 
-## Certificados profesionales de datos en Coursera
+**Paso 2. Rango móvil.** Es la diferencia entre cada lote y el anterior: 0,3; 0,5; 0,4; 0,1; 0,3; 0,5; 0,2. Promedio: 0,33.
 
-Si buscas una certificación reconocida internacionalmente, esta selección es un buen punto de partida. Edvanta no dicta estos cursos.
+**Paso 3. Límites de control.** Se calcula promedio ± 3 × (rango móvil ÷ 1,128) [1]. Da **99,0 a 100,8 %**.
 
-| Curso | Plataforma | Enlace |
-|---|---|---|
-| Google Data Analytics Professional Certificate | Coursera | [Ver curso](https://imp.i384100.net/VOVDrO) |
-| Excel Specialization | Coursera | [Ver curso](https://imp.i384100.net/B5AdWy) |
-| Microsoft Power BI Data Analyst Professional Certificate | Coursera | [Ver curso](https://imp.i384100.net/zzqmQr) |
-| Google Advanced Data Analytics Professional Certificate | Coursera | [Ver curso](https://imp.i384100.net/WOKQjA) |
-| Google Business Intelligence Professional Certificate | Coursera | [Ver curso](https://imp.i384100.net/E0Vdn2) |
-| Microsoft Business Analyst Professional Certificate | Coursera | [Ver curso](https://imp.i384100.net/bky1Zv) |
-| Excel Skills for Data Analytics and Visualization | Coursera | [Ver curso](https://imp.i384100.net/4aKnkn) |
-| IBM Data Analyst Professional Certificate | Coursera | [Ver curso](https://imp.i384100.net/NGPydV) |
+**Paso 4. Compara.** El último lote, 98,9 %, está por fuera del límite inferior de control. Además, los cuatro nuevos bajan en fila.
 
-> **Contenido editorial:** algunos enlaces pueden ser de afiliado. El acceso, el precio y el certificado los define cada plataforma; verifícalos antes de inscribirte.
+**Conclusión:** el producto cumple la especificación, pero el proceso cambió. Se busca la causa ahora, cuando no hay nada que rechazar. ¿Cambió un proveedor, una balanza, un patrón de referencia? ¿Bajaron también la disolución o el peso? Anota la fecha del primer lote que bajó y mira qué pasó esa semana.
 
-## Cómo elegir un curso de datos o IA
+Eso es analizar datos en farmacia. Cualquier programa dibuja la gráfica. Lo valioso es saber que la especificación y el límite de control responden preguntas distintas.
 
-1. **Empieza por tu problema, no por la herramienta.** ¿Qué reporte haces cada semana? Ese es tu primer proyecto.
-2. **Busca cursos con proyectos,** no solo con videos.
-3. **Elige datos parecidos a los tuyos:** indicadores, inventarios o resultados de laboratorio.
-4. **En IA, prefiere cursos que enseñen a verificar,** no solo a generar.
-5. **Si buscas empleo en datos,** un certificado profesional reconocido suma, pero un tablero propio en tu portafolio suma más.
+## Cómo usar la inteligencia artificial en ese mismo ejercicio
 
-## Ruta de 90 días para aplicar datos e IA en tu trabajo
+Prueba esta instrucción, con datos ficticios o sin identificar:
 
-1. **Mes 1: Excel y Power BI.** Construye un tablero con un indicador real de tu área, con datos anonimizados.
-2. **Mes 2: IA con método.** Usa una guía de Claude para automatizar un documento que repites cada semana, con la verificación y la aprobación documentadas.
-3. **Mes 3: SQL o Python.** Automatiza la preparación de los datos de tu tablero y preséntalo a tu jefe como una mejora medible.
+> «Actúa como analista de control de calidad. Con estos ocho valores de referencia, calcula promedio, rango móvil promedio y límites de control para una carta de individuales. Muestra la fórmula y cada paso. Luego dime cuáles de estos cuatro valores quedan fuera. No supongas datos que no te di».
 
-## Salidas laborales
+Después **verifica**: rehaz el promedio y un límite en Excel. Si te da los límites sin mostrar los pasos, no los uses.
 
-- **Analista de datos** en laboratorios, distribuidoras y servicios farmacéuticos.
-- **Especialista en inteligencia de negocios (BI)** para áreas comerciales o de operaciones.
-- **Analista de evidencia del mundo real** en industria y consultoría.
-- **Consultor de IA aplicada** en procesos farmacéuticos.
-- **Químico farmacéutico con perfil de datos,** cada vez más buscado en calidad y servicio farmacéutico.
+¿Por qué tanta desconfianza? Porque la respuesta suele sonar segura, esté bien o mal. En un estudio con preguntas de farmacología del dolor, la mayoría de los evaluadores consideró correctas las respuestas de GPT-4, pero solo el 63 % las consideró completas, con vacíos en farmacocinética e interacciones [2].
+
+Con conocimiento del dominio y controles, el resultado mejora. Un sistema que combinó un modelo de lenguaje con reglas de farmacia redujo un 33 % los casi errores en las indicaciones de una farmacia en línea [3]. Las reglas las pusieron personas que conocían el trabajo.
+
+## Qué dicen las autoridades sobre la inteligencia artificial
+
+- **EMA y FDA** publicaron en enero de 2026 diez principios comunes. Entre ellos: definir para qué se usa la herramienta, ajustar los controles al riesgo y vigilarla durante todo su uso [4].
+- **En manufactura,** Europa prepara un anexo específico, el 22. El borrador decía que los modelos generativos no debían usarse en aplicaciones críticas; tras la consulta, la EMA sigue estudiando si se podrían permitir con controles [5]. No des por hecho que ya está permitido.
+- **En Colombia,** la Ley 1581 de 2012 trata los datos de salud como datos sensibles [6]. Un nombre, una cédula o una historia clínica no se copian en un chat.
+
+Tu propia regla puede ser de cuatro líneas: datos sin identificar, cálculo verificado, fuente abierta y nombre de quien aprobó.
+
+Para ver usos en la industria y cómo evaluar un modelo, sigue con [inteligencia artificial en la industria farmacéutica](/articulos/cursos-gratis-ia-industria-farmaceutica).
+
+## Ebooks para practicar con casos farmacéuticos
+
+Son ebooks de pago, de COP 34.900 cada uno, con ejercicios o instrucciones listas para usar en Claude:
+
+- [Claude para control de calidad farmacéutica](/guia/claude-control-de-calidad-farmaceutica): 20 ejercicios de cálculo, estadística e investigaciones, con clave de respuestas.
+- [Claude en aseguramiento de la calidad](/guia/claude-aseguramiento-de-calidad-farmaceutica): documentos, auditorías y CAPA.
+- [Claude para farmacia asistencial](/guia/claude-farmacia-asistencial): 20 instrucciones de seguimiento y educación al paciente.
+- [Automatización de tareas farmacéuticas](/guia/claude-automatizacion-de-tareas-farmaceuticas): diez flujos con control humano.
+
+Si dudas, empieza por el de control de calidad: puedes comprobar cada resultado.
+
+## Plan de 90 días
+
+- **Mes 1.** Elige un informe que repites cada semana y hazlo completo en Excel, con datos sin identificar.
+- **Mes 2.** Pásalo a un tablero. Te sirve la guía de [Power BI para la industria farmacéutica](/articulos/cursos-gratis-power-bi-farmacia).
+- **Mes 3.** Suma inteligencia artificial en un solo paso y mide cuánto tiempo ahorras. Si el paso repetitivo es de programación, mira [Python para farmacia](/articulos/cursos-gratis-python-para-farmacia).
+
+Al final tendrás un antes y un después con números. Eso pesa más en una entrevista que otro certificado.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Coursera ni de Edutin. Confirma idioma, precio y certificado en cada plataforma.
 
 ## Preguntas frecuentes
 
-### ¿Qué curso de datos debe tomar un químico farmacéutico primero?
+### ¿Qué curso de datos debe tomar primero un químico farmacéutico?
 
-Excel avanzado y luego Power BI. Son las herramientas que más rápido mejoran el trabajo diario en calidad, laboratorio y servicio farmacéutico.
+Uno de Excel para análisis. Luego, Power BI si tienes que mostrar indicadores a otras personas.
 
-### ¿Hay cursos de Power BI gratis?
+### ¿Necesito saber programar?
 
-En el catálogo de Edvanta hay cursos curados de Power BI en Edutin Academy; el acceso y el certificado los define esa plataforma. Microsoft Learn también ofrece rutas de aprendizaje gratuitas.
+No para empezar. Python vale la pena cuando repites la misma limpieza de datos muchas veces.
 
-### ¿Se puede usar inteligencia artificial en un laboratorio farmacéutico?
+### ¿Puedo usar inteligencia artificial en un laboratorio farmacéutico?
 
-Sí, con reglas: sin datos confidenciales o de pacientes sin autorización, verificando cada resultado y documentando quién revisa y aprueba. Ningún resultado oficial debe reportarse calculado solo con IA.
+Para borradores y para revisar cálculos, sí, si la empresa lo permite y una persona verifica. No para decidir la liberación de un lote.
 
-### ¿Necesito saber programar para trabajar con datos?
+### ¿Los certificados de Google sirven en Colombia?
 
-No para empezar. Excel y Power BI cubren gran parte de las necesidades; SQL y Python son el siguiente paso cuando quieras automatizar.
+Demuestran que terminaste un programa. No son un título ni garantizan empleo. Acompáñalos con un proyecto propio.
 
-### ¿Qué es la evidencia del mundo real?
+### ¿Hay cursos de datos gratis?
 
-Es la evidencia que se obtiene de datos de la práctica clínica habitual, como historias clínicas o registros, y que complementa la de los ensayos clínicos.
+En Edutin se puede estudiar sin costo y pagar solo el certificado. En Coursera revisa si el curso ofrece prueba o ayuda económica.
 
-## Fuentes
+## Siguiente paso
 
-- [Microsoft Learn — Power BI](https://learn.microsoft.com/power-bi/)
-- [Python](https://www.python.org)
-- [FDA — Real-World Evidence](https://www.fda.gov/science-research/science-and-research-special-topics/real-world-evidence)
-- [EMA — Inteligencia artificial](https://www.ema.europa.eu/en/about-us/how-we-work/data-regulation-big-data-other-sources/artificial-intelligence)
+Haz hoy el ejercicio de los doce lotes en Excel. Si quieres veinte más, con respuestas para comprobar, está el ebook [Claude para control de calidad farmacéutica](/guia/claude-control-de-calidad-farmaceutica), por COP 34.900.
+
+## Referencias
+
+1. National Institute of Standards and Technology. Individuals control charts. En: NIST/SEMATECH e-handbook of statistical methods [Internet]. Gaithersburg: NIST; [citado 31 dic 2026]. Disponible en: [itl.nist.gov](https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc322.htm)
+2. Stroop A, Stroop T, Zawy Alsofy S, Wegner M, Nakamura M, Stroop R. Assessing GPT-4's accuracy in answering clinical pharmacological questions on pain therapy. Br J Clin Pharmacol. 2025;91(8):2294-2303. doi: [10.1002/bcp.70036](https://doi.org/10.1002/bcp.70036). PMID: [40066678](https://pubmed.ncbi.nlm.nih.gov/40066678/).
+3. Pais C, Liu J, Voigt R, Gupta V, Wade E, Bayati M. Large language models for preventing medication direction errors in online pharmacies. Nat Med. 2024;30(6):1574-1582. doi: [10.1038/s41591-024-02933-8](https://doi.org/10.1038/s41591-024-02933-8). PMID: [38664535](https://pubmed.ncbi.nlm.nih.gov/38664535/).
+4. European Medicines Agency; US Food and Drug Administration. Guiding principles of good AI practice in drug development [Internet]. Ámsterdam: EMA; ene 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/documents/other/guiding-principles-good-ai-practice-drug-development_en.pdf)
+5. European Medicines Agency. Good manufacturing practice: multistakeholder workshop on expert contributions to artificial intelligence guidance development (Annex 22) [Internet]. Ámsterdam: EMA; 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/events/good-manufacturing-practice-multistakeholder-workshop-expert-contributions-artificial-intelligence-guidance-development-annex-22)
+6. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)

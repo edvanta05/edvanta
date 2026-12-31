@@ -47,6 +47,14 @@ Contraindicaciones de la ficha técnica [1]:
 
 Advertencias principales [1]:
 
+- Acidosis láctica: muy rara pero grave; puede aparecer con empeoramiento agudo de la función renal, enfermedad cardiorrespiratoria o sepsis. Síntomas como disnea, dolor abdominal, calambres, astenia e hipotermia obligan a suspender y buscar atención inmediata.
+- Deshidratación (diarrea o vómitos intensos, fiebre, poca ingesta de líquidos): interrumpir la metformina de forma temporal y consultar.
+- Función renal: evaluar la TFG antes de iniciar y al menos una vez al año; con mayor frecuencia en personas mayores o con riesgo de progresión renal.
+- Insuficiencia cardíaca: se puede usar en la insuficiencia cardíaca crónica estable con monitorización; está contraindicada en la insuficiencia cardíaca aguda o inestable.
+- Déficit de vitamina B12: el riesgo aumenta con la dosis y la duración; medir los niveles si hay anemia o neuropatía.
+- Enfermedades mitocondriales: no se recomienda por el riesgo de acidosis láctica y complicaciones neurológicas.
+- Población pediátrica: confirmar el diagnóstico de diabetes tipo 2 antes de iniciar y vigilar el crecimiento y la pubertad.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -68,8 +76,8 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Las reacciones adversas más frecuentes son gastrointestinales y aparecen al inicio del tratamiento: náuseas, vómitos, diarrea, dolor abdominal y pérdida de apetito. Suelen mejorar con el tiempo, con tomas más frecuentes y con un aumento lento de la dosis [1].
 
 - Muy frecuentes: trastornos gastrointestinales como náuseas, vómitos, diarrea, dolor abdominal y pérdida de apetito.
-- Frecuentes: alteraciones del gusto.
-- Muy raras: acidosis láctica, reducción de la absorción de vitamina B12, alteración de las pruebas hepáticas o hepatitis, eritema, prurito y urticaria.
+- Frecuentes: alteraciones del gusto y, con el uso prolongado, disminución o déficit de vitamina B12.
+- Muy raras: acidosis láctica, alteración de las pruebas hepáticas o hepatitis, eritema, prurito y urticaria.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -105,3 +113,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Metformina](/vademecum/metformina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metformina Cinfa 850 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)

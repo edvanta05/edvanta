@@ -45,6 +45,19 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+Solo se usa dentro del Programa de Prevención de Embarazo: anticoncepción eficaz desde 4 semanas antes hasta 4 semanas después, incluso si hay amenorrea, con prueba de embarazo negativa antes de iniciar y cada 4 semanas. Los hombres usan preservativo hasta 7 días después, aun con vasectomía [1].
+
+- Teratogenicidad: no debe tomarse durante el embarazo [1].
+- Tromboembolismo venoso y arterial, incluidos infarto y accidente cerebrovascular: valorar la anticoagulación profiláctica. No se recomiendan los anticonceptivos orales combinados [1].
+- Neutropenia, trombocitopenia y anemia [1].
+- Hepatitis B: hacer la prueba antes de iniciar; se ha reactivado, con casos de falla hepática aguda [1].
+- Segundos tumores primarios, como cáncer de piel no melanoma: evaluar antes y durante el tratamiento [1].
+- Reacciones graves de la piel (Stevens-Johnson, necrólisis epidérmica tóxica, DRESS), angioedema y anafilaxia: suspender y no reanudar. No debe tomarla quien tuvo una alergia grave a la talidomida o la lenalidomida [1].
+- Leucoencefalopatía multifocal progresiva, a veces mortal: interrumpir ante síntomas neurológicos nuevos hasta descartarla [1].
+- Enfermedad pulmonar intersticial, insuficiencia cardiaca y fibrilación auricular: evaluar de inmediato la falta de aire [1].
+- Hígado y tiroides: hepatitis e hipotiroidismo; controlar la función hepática los primeros 6 meses y la tiroidea durante el tratamiento [1].
+- Lisis tumoral, neuropatía, mareo y confusión: precaución al conducir y con otros medicamentos que los causen [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -52,6 +65,8 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Inhibidores potentes del CYP1A2 (ciprofloxacino, enoxacino, fluvoxamina) | Aumentan la exposición | Reducir la dosis de pomalidomida un 50 % [1] |
+| Anticonceptivos orales combinados | Más riesgo de trombosis | No recomendados; usar otro método eficaz [1] |
+| Warfarina, cuando se usa con dexametasona | Efecto desconocido | Vigilar la anticoagulación de cerca [1] |
 | Otros medicamentos | No se esperan interacciones farmacocinéticas clínicamente relevantes causadas por la pomalidomida | Sin ajuste [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -61,6 +76,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la disminución de neutrófilos, plaquetas y glóbulos rojos, las infecciones, el cansancio, el estreñimiento, la diarrea y el hormigueo en manos y pies [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Sangrados o moretones sin causa
+- Erupción extensa con ampollas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -95,3 +115,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Pomalidomida](/vademecum/pomalidomida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Imnovid 3 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/113850003/FT_113850003.html](https://cima.aemps.es/cima/dochtml/ft/113850003/FT_113850003.html)

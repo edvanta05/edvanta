@@ -55,22 +55,27 @@ export default {
         'Con 875/125 mg: dos veces al día como dosis estándar; tres veces al día en otitis, sinusitis, vías respiratorias bajas e infecciones urinarias [1].',
         'Niños de menos de 40 kg: según peso; los menores de 25 kg no deben tratarse con comprimidos, que no se pueden partir [1].',
         'No pasar de 14 días sin revisión [1].',
+        'Insuficiencia renal: sin ajuste por encima de 30 ml/min. Con 500/125 mg, una tableta cada 12 horas entre 10 y 30 ml/min y una al día por debajo de 10. La de 875/125 mg no se recomienda por debajo de 30 ml/min [1].',
       ] },
       'Elegir la presentación evita dosis innecesariamente altas de ácido clavulánico cuando se requiere más amoxicilina [1].',
     ] },
     { id: 'contraindicaciones-y-advertencias', titulo: 'Contraindicaciones y advertencias', bloques: [
       { lista: [
         'Contraindicada con hipersensibilidad a penicilinas, reacción inmediata grave a otro betalactámico, o ictericia o daño hepático previos por esta combinación [1].',
-        'Hepatotoxicidad: precaución en insuficiencia hepática y control de la función hepática; casi siempre en pacientes con enfermedades graves o fármacos hepatotóxicos [1].',
-        'Colitis asociada a antibióticos: suspender si aparece [1].',
+        'Hepatotoxicidad: precaución en insuficiencia hepática y control de la función hepática. Afecta sobre todo a hombres, personas mayores y tratamientos largos, y puede aparecer semanas después de terminar. Las muertes, muy raras, casi siempre fueron en pacientes con enfermedades graves o fármacos hepatotóxicos [1].',
+        'Mononucleosis infecciosa sospechada: evitar, por el riesgo de erupción [1].',
+        'Reacciones alérgicas a veces mortales y reacciones cutáneas graves. Una erupción febril con pústulas al inicio obliga a suspender y contraindica volver a usar amoxicilina [1].',
+        'Insuficiencia renal: hay que ajustar la dosis, y las tabletas con más amoxicilina no se recomiendan en la insuficiencia moderada o grave. Con la función renal alterada o dosis altas puede causar convulsiones [1].',
+        'Colitis asociada a antibióticos: suspender si aparece y no dar antidiarreicos que frenen el intestino [1].',
         'Cristaluria con dosis altas: mantener hidratación y diuresis [1].',
       ] },
     ] },
     { id: 'interacciones', titulo: 'Interacciones', bloques: [
       { tabla: { columnas: ['Fármaco', 'Efecto', 'Manejo'], filas: [
-        ['Anticoagulantes orales', 'Puede alterar el INR', 'Ajustar la dosis si hace falta [1]'],
+        ['Anticoagulantes orales', 'Casos de aumento del INR', 'Controlar el INR al iniciar y al suspender; ajustar la dosis si hace falta [1]'],
         ['Alopurinol', 'Más reacciones alérgicas cutáneas', 'Vigilar [1]'],
         ['Metotrexato', 'Menor excreción y más toxicidad', 'Vigilar [1]'],
+        ['Probenecid', 'Sube y prolonga la amoxicilina', 'No se recomienda [1]'],
         ['Micofenolato de mofetilo', 'Ácido micofenólico −50 % aproximadamente', 'Vigilar la respuesta [1]'],
       ] } },
     ] },
@@ -78,7 +83,7 @@ export default {
       'Las más notificadas son diarrea, náuseas y vómito; también es frecuente la candidiasis mucocutánea. Son posibles las reacciones alérgicas, la hepatitis colestásica y la colitis asociada a antibióticos [1].',
     ] },
     { id: 'embarazo-y-lactancia', titulo: 'Embarazo y lactancia', bloques: [
-      'Debe evitarse en el embarazo salvo que el médico lo considere esencial, por un estudio que asoció su uso en rotura prematura de membranas con más enterocolitis necrosante neonatal. Ambos componentes pasan a la leche y pueden causar diarrea o candidiasis en el lactante [1].',
+      'Debe evitarse en el embarazo salvo que el médico lo considere esencial, por un estudio que asoció su uso en rotura prematura de membranas con más enterocolitis necrosante neonatal. Ambos componentes pasan a la leche y pueden causar diarrea o candidiasis en el lactante, que obligaría a interrumpir la lactancia; se usa solo tras valorar riesgo y beneficio [1].',
     ] },
     { id: 'evidencia', titulo: 'Evidencia: espectro y resistencia', bloques: [
       'El valor del clavulánico es inhibir betalactamasas: frente a bacterias cuya resistencia se debe a otros mecanismos, la combinación no aporta [1]. Por eso la ficha técnica pide tener en cuenta las recomendaciones oficiales de uso de antibacterianos y la sensibilidad esperada [1].',

@@ -40,6 +40,11 @@ La vitamina K reducida es un cofactor de la γ-glutamil carboxilasa que activa l
 
 Según la ficha técnica europea, la warfarina está indicada en [1]:
 
+- Profilaxis y tratamiento del tromboembolismo venoso, incluida la trombosis venosa profunda y la embolia pulmonar.
+- Prevención del ictus y de la embolia sistémica en pacientes con fibrilación auricular y riesgo elevado.
+- Profilaxis y tratamiento de la trombosis en prótesis valvulares cardiacas mecánicas.
+- Prevención de eventos tromboembólicos después de un infarto de miocardio, como complemento de otros tratamientos.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -86,3 +91,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Warfarina](/vademecum/warfarina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Aldocumar 5 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html](https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html)

@@ -42,6 +42,15 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Esplenomegalia y ruptura esplénica, incluso mortal [1].
+- Síndrome de fuga capilar [1].
+- Síndrome de distrés respiratorio: suspender y consultar ante tos, fiebre y falta de aire [1].
+- Crisis en personas con anemia o rasgo de células falciformes: precaución y vigilancia [1].
+- Aortitis y glomerulonefritis: consultar ante fiebre con dolor de abdomen o de espalda [1].
+- No volver a usarlo tras una alergia grave al pegfilgrastim o al filgrastim, ni tras un síndrome de Stevens-Johnson [1].
+- Dolor óseo muy frecuente y dolor musculoesquelético frecuente [1].
+- En la leucemia mieloide aguda, usar con precaución. No debe utilizarse en síndrome mielodisplásico, leucemia mieloide crónica ni leucemia mieloide aguda secundaria [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -57,6 +66,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 El más frecuente es el dolor en los huesos, por lo general leve a moderado y pasajero, que se controla con analgésicos comunes. También es frecuente el dolor muscular [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor en la parte alta izquierda del abdomen o en el hombro izquierdo: puede indicar problemas del bazo
+- Tos, fiebre y falta de aire
+- Hinchazón generalizada, orina escasa o mareo
+- Fiebre con dolor abdominal o de espalda
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -91,3 +105,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Pegfilgrastim](/vademecum/pegfilgrastim), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Neulasta 6 mg solución inyectable [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/02227004/FT_02227004.html](https://cima.aemps.es/cima/dochtml/ft/02227004/FT_02227004.html)

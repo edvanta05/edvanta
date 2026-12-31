@@ -26,6 +26,7 @@
  */
 import { nombreDeCurso, resolverSlug } from './slugs-publicos.js';
 import { bloquesVisibles } from './plantilla-clase.js';
+import { cierreDeClase } from './aula/cierres.js';
 import { caracteresDeExperiencia, faqDeExperiencia, htmlDeExperiencia, textoDeExperiencia } from './experiencia.js';
 import { videosDeClase } from './videos-youtube.js';
 import { REVISION_DE_CLASES, fechaDelTexto, fechaLarga, personaRevisora, revisionDeCurso } from './revision-de-clases.js';
@@ -182,6 +183,8 @@ export async function clasePublica(db, slugCurso, slugClase) {
       minutos: Number(curso.duration_minutes) || null,
     },
     clase: clases[i],
+    // El minicaso para responder en los comentarios (lib/aula/cierres.js).
+    cierre: await cierreDeClase(db, curso.id, clases[i].id),
     numero: i + 1,
     total: clases.length,
     revision: revisionDeCurso(vigente),
@@ -482,6 +485,7 @@ export function cuerpoDeClase(datos) {
     (clase.videos || []).length ? `<section id="video"><h2>Video de la clase</h2>${clase.videos.map(htmlDeVideo).join('')}</section>` : '',
     htmlDeExperiencia(clase.experiencia),
     htmlDeApoyo(clase.apoyo),
+    datos.cierre ? `<section id="preguntas"><h2>${esc(datos.cierre.saludo)}</h2><p>${esc(datos.cierre.situacion)}</p><p><strong>${esc(datos.cierre.pregunta)}</strong></p><p>${esc(datos.cierre.invitacion)}</p></section>` : '',
     `<nav aria-label="Otras clases">${datos.anterior ? `<a href="${esc(datos.anterior.ruta)}" rel="prev">Clase anterior: ${esc(datos.anterior.titulo)}</a>` : ''} ${datos.siguiente ? `<a href="${esc(datos.siguiente.ruta)}" rel="next">Clase siguiente: ${esc(datos.siguiente.titulo)}</a>` : ''}</nav>`,
     htmlDeLecturasDeClase(lecturasDe(datos)),
     htmlDeQueSigue(queSigueDeClase(datos), curso),
@@ -499,6 +503,7 @@ export function resumenDeClase(datos, urls = null) {
       unidadNumero: datos.clase.unidadNumero, experiencia: datos.clase.experiencia, videos: datos.clase.videos || [],
       apoyo: datos.clase.apoyo || [],
     },
+    cierre: datos.cierre || null,
     numero: datos.numero,
     total: datos.total,
     revision: datos.revision,

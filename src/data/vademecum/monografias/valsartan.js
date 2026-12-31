@@ -39,12 +39,15 @@ export default crearMonografia({
     ['Biodisponibilidad', '23 % con comprimidos; 39 % con solución [FT]'],
     ['Semivida', 'Unas 6 horas [FT]'],
   ])],
-  indicaciones: [L(['Hipertensión arterial esencial en adultos y en niños y adolescentes de 6 a menos de 18 años [FT].', 'Insuficiencia cardiaca sintomática [FT].', 'Infarto de miocardio reciente en pacientes clínicamente estables con insuficiencia cardiaca o disfunción sistólica del ventrículo izquierdo [FT].'])],
+  indicaciones: [L(['Hipertensión arterial esencial en adultos y en niños y adolescentes de 6 a menos de 18 años [FT].', 'Insuficiencia cardiaca sintomática en adultos que no toleran un IECA, o como adición al IECA si no toleran un betabloqueador y no se puede usar un antagonista del receptor de mineralocorticoides [FT].', 'Infarto de miocardio reciente en pacientes clínicamente estables con insuficiencia cardiaca o disfunción sistólica del ventrículo izquierdo [FT].'])],
   posologia: [
     T(['Indicación', 'Inicio', 'Ajuste'], [
       ['Hipertensión', '80 mg una vez al día [FT]', '160 mg y hasta 320 mg si no se controla [FT]'],
       ['Insuficiencia cardiaca', '40 mg dos veces al día [FT]', '80 y 160 mg dos veces al día, cada 2 semanas como mínimo [FT]'],
       ['Postinfarto', '20 mg dos veces al día desde las 12 horas [FT]', '40, 80 y 160 mg dos veces al día [FT]'],
+      ['Niños de 6 a menos de 18 años con hipertensión', '40 mg una vez al día si pesan menos de 35 kg; 80 mg si pesan 35 kg o más [FT]', 'Máximo estudiado: 80 mg (menos de 35 kg), 160 mg (35 a menos de 80 kg), 320 mg (80 kg o más) [FT]'],
+      ['Función renal', 'Sin ajuste en adultos con aclaramiento mayor de 10 ml/min [FT]', 'Por debajo o en diálisis, precaución: no hay experiencia [FT]'],
+      ['Insuficiencia hepática leve o moderada sin colestasis', 'Con precaución [FT]', 'Máximo 80 mg al día [FT]'],
     ]),
     { barras: {
       titulo: 'Escalones de dosis en hipertensión (mg al día)',
@@ -59,16 +62,27 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicado en hipersensibilidad, insuficiencia hepática grave, cirrosis biliar y colestasis, segundo y tercer trimestre del embarazo, y con aliskireno en diabetes o filtración glomerular menor de 60 ml/min/1,73 m² [FT].',
+    { lista: [
+      'Angioedema (hinchazón de cara, labios, lengua o garganta): suspender de inmediato, acudir a urgencias y no volver a usarlo [FT].',
+      'Dolor abdominal con náuseas, vómito y diarrea puede ser angioedema intestinal: consultar y, si se confirma, suspender [FT].',
+      'Corregir la falta de sodio o de líquidos antes de empezar: riesgo de hipotensión [FT].',
+      'Vigilar la función renal en estenosis de la arteria renal e insuficiencia cardiaca; no se ha establecido su seguridad en la estenosis bilateral o de riñón único [FT].',
+      'No usar en hiperaldosteronismo primario; precaución en estenosis aórtica o mitral y miocardiopatía hipertrófica obstructiva [FT].',
+    ] },
     { alerta: { tono: 'alto', titulo: 'Potasio', texto: 'No se recomiendan suplementos de potasio, diuréticos ahorradores de potasio ni sustitutos de la sal con potasio; vigilar el potasio [FT].' } },
     { alerta: { tono: 'alto', titulo: 'Bloqueo doble', texto: 'Combinar IECA, ARA-II o aliskireno aumenta la hipotensión, la hiperpotasemia y el daño renal [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['IECA o aliskireno', 'Bloqueo doble del sistema renina-angiotensina', 'Evitar [FT]'],
-    ['Suplementos de potasio, espironolactona, heparina', 'Hiperpotasemia', 'Vigilar potasio [FT]'],
+    ['IECA o aliskireno', 'Bloqueo doble del sistema renina-angiotensina', 'Evitar. Aliskireno: contraindicado en diabetes o insuficiencia renal. IECA: no combinar en nefropatía diabética [FT]'],
+    ['IECA más betabloqueador, o más espironolactona (insuficiencia cardiaca)', 'Triple combinación con más eventos adversos', 'No se recomienda; solo con supervisión de un especialista [FT]'],
+    ['Suplementos de potasio, espironolactona, sal con potasio, heparina', 'Hiperpotasemia', 'No se recomienda; si es necesario, vigilar el potasio [FT]'],
     ['Diuréticos', 'Más descenso de presión', 'Puede reducirse el diurético en la insuficiencia cardiaca [FT]'],
+    ['AINE, incluidos los inhibidores de la COX-2', 'Menos efecto sobre la presión, daño renal e hiperpotasemia', 'Evitar la automedicación; vigilar la función renal e hidratar [FT]'],
+    ['Litio', 'Suben sus niveles y su toxicidad', 'Si es necesario, vigilar de cerca los niveles [FT]'],
+    ['Rifampicina, ciclosporina, ritonavir', 'Pueden subir el valsartán', 'Precaución al iniciar o suspender [FT]'],
   ])],
   adversas: ['En los ensayos en hipertensión, la incidencia total de reacciones adversas fue comparable a la del placebo y no se relacionó con la dosis ni la duración [FT].'],
-  embarazo: [L(['Primer trimestre: no recomendado [FT].', 'Segundo y tercer trimestre: contraindicado [FT].'])],
+  embarazo: [L(['Primer trimestre: no recomendado [FT].', 'Segundo y tercer trimestre: contraindicado [FT].', 'Si se confirma un embarazo, suspender de inmediato y cambiar a otro tratamiento; quien lo planea debe consultar antes [FT].', 'Lactancia: no se recomienda; son preferibles otras opciones, sobre todo si el bebé es recién nacido o prematuro [FT].'])],
   evidencia: [
     'Su ficha técnica respalda tres usos con esquemas distintos; en la hipertensión, la combinación con un diurético como la hidroclorotiazida baja aún más la presión [FT].',
     { triangulo: {

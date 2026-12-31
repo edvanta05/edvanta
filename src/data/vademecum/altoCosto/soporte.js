@@ -21,8 +21,11 @@ export const SOPORTE = [
     ],
     pos: [
       ['Quimioterapia citotóxica convencional', '0,5 MU (5 µg)/kg/día [FT]'],
-      ['Inicio', 'Al menos 24 horas después de la quimioterapia citotóxica [FT]'],
+      ['Inicio', 'Al menos 24 horas después de la quimioterapia citotóxica; no usar en las 24 horas previas a ella [FT]'],
       ['Tras trasplante de médula ósea', 'Dosis inicial de 1,0 MU (10 µg)/kg/día [FT]'],
+      ['Movilización de células madre, solo', '1,0 MU (10 µg)/kg/día, de 5 a 7 días; tras quimioterapia, 0,5 MU (5 µg)/kg/día. En donantes sanos, 4 a 5 días [FT]'],
+      ['Neutropenia crónica grave', 'Congénita: 1,2 MU (12 µg)/kg/día; idiopática o cíclica: 0,5 MU (5 µg)/kg/día, y ajustar [FT]'],
+      ['Neutropenia en VIH avanzado', '0,1 MU (1 µg)/kg/día, hasta 0,4 MU (4 µg)/kg/día [FT]'],
     ],
     adm: [
       'Inyección subcutánea diaria hasta que los neutrófilos se recuperen según la ficha técnica [FT].',
@@ -31,11 +34,18 @@ export const SOPORTE = [
     adv: [
       'Esplenomegalia y ruptura esplénica: evaluar el dolor en la parte superior izquierda del abdomen o en el hombro [FT].',
       'Síndrome de fuga capilar, potencialmente mortal si se retrasa el tratamiento [FT].',
+      'Alergia grave, incluida la anafilaxia: suspender de forma definitiva; tampoco se usa si hubo alergia a pegfilgrastim [FT].',
+      'Tos, fiebre o falta de aire con infiltrados: posible distrés respiratorio agudo; suspender y tratar [FT].',
+      'Crisis de células falciformes, a veces mortal: precaución si hay rasgo o enfermedad [FT].',
       'Dolor musculoesquelético, incluido el dolor óseo, entre las reacciones más frecuentes [FT].',
       'Glomerulonefritis: se recomienda el análisis de orina [FT].',
+      'No está indicado en leucemia mieloide crónica ni en síndromes mielodisplásicos, y no se usa en neutropenia congénita grave que evoluciona a leucemia [FT].',
+      'Controlar plaquetas y leucocitos. Fiebre con dolor abdominal o de espalda puede ser aortitis [FT].',
+      'Embarazo: no se recomienda. Se desconoce si pasa a la leche: decidir según el beneficio [FT].',
     ],
     int: [
-      ['Quimioterapia citotóxica el mismo día', 'No se ha establecido su seguridad ni su eficacia', 'Respetar al menos 24 horas tras la quimioterapia [FT]'],
+      ['Quimioterapia citotóxica', 'Las células mieloides en división rápida son sensibles a ella', 'No usar desde 24 horas antes hasta 24 horas después [FT]'],
+      ['Litio', 'Es probable que potencie el efecto del filgrastim', 'Vigilar los leucocitos [FT]'],
     ],
     evidencia: [
       'La ficha técnica respalda su uso para reducir la duración de la neutropenia y la incidencia de neutropenia febril en la quimioterapia citotóxica, además de la movilización de progenitores y la neutropenia crónica [FT].',
@@ -75,8 +85,12 @@ export const SOPORTE = [
     adv: [
       'Esplenomegalia y ruptura esplénica, incluso mortal [FT].',
       'Síndrome de fuga capilar [FT].',
+      'Síndrome de distrés respiratorio: suspender y consultar ante tos, fiebre y falta de aire [FT].',
+      'Crisis en personas con anemia o rasgo de células falciformes: precaución y vigilancia [FT].',
+      'Aortitis y glomerulonefritis: consultar ante fiebre con dolor de abdomen o de espalda [FT].',
+      'No volver a usarlo tras una alergia grave al pegfilgrastim o al filgrastim, ni tras un síndrome de Stevens-Johnson [FT].',
       'Dolor óseo muy frecuente y dolor musculoesquelético frecuente [FT].',
-      'En la leucemia mieloide aguda, usar con precaución [FT].',
+      'En la leucemia mieloide aguda, usar con precaución. No debe utilizarse en síndrome mielodisplásico, leucemia mieloide crónica ni leucemia mieloide aguda secundaria [FT].',
     ],
     int: [
       ['Quimioterapia citotóxica', 'Las células mieloides en división rápida son sensibles a la quimioterapia', 'Administrar a partir de 24 horas después; se administró de forma segura 14 días antes [FT]'],

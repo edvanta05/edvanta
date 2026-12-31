@@ -215,7 +215,7 @@ export default function MarcoEscuela({ id, escuela = ESCUELA_MARKETING, children
 
   useEffect(() => {
     updatePageSeo({
-      title: id === 'escuela' ? `${escuela.nombre} | Edvanta` : pagina.seoTitulo,
+      title: pagina.seoTitulo,
       description: pagina.descripcion,
       canonical: `https://edvanta.co${pagina.ruta}`,
       image: `https://edvanta.co${id === 'escuela' ? escuela.imagen : fotoMarketing(pagina.foto).src}`,

@@ -40,6 +40,10 @@ El factor Xa es la enzima que convierte la protrombina en trombina. El apixabán
 
 Según la ficha técnica europea, el apixabán está indicado en [1]:
 
+- Prevención del ictus y de la embolia sistémica en adultos con fibrilación auricular no valvular y uno o más factores de riesgo.
+- Tratamiento de la trombosis venosa profunda y de la embolia pulmonar, y prevención de la recurrencia.
+- Profilaxis del tromboembolismo venoso en adultos sometidos a cirugía electiva de reemplazo de cadera o de rodilla.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -86,3 +90,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Apixabán](/vademecum/apixaban), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Eliquis 5 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/111691009/FT_111691009.html](https://cima.aemps.es/cima/dochtml/ft/111691009/FT_111691009.html)

@@ -88,3 +88,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Simeticona](/vademecum/simeticona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Aero Red 40 mg comprimidos masticables [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/36658/FT_36658.html](https://cima.aemps.es/cima/dochtml/ft/36658/FT_36658.html)

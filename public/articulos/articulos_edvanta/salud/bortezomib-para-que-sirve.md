@@ -5,7 +5,7 @@ El bortezomib es un inhibidor del proteasoma, la «planta de reciclaje» de prot
 > - Se aplica con una inyección en un centro de salud.
 > - Lo formula y lo vigila un especialista en hematología.
 > - Los más frecuentes son las náuseas, la diarrea y el estreñimiento, entre otros.
-> - Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el médico.
+> - Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después.
 
 ## Para qué sirve el bortezomib
 
@@ -55,6 +55,7 @@ Busca atención de inmediato si tienes [1]:
 - Falta de aire o hinchazón de piernas
 - Ampollas dolorosas en una franja de la piel
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Convulsiones
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -63,10 +64,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te pueden indicar un antiviral para prevenir el herpes zóster [1].
 - Bebe suficientes líquidos y levántate despacio para evitar mareos [1].
 - Avisa pronto de cualquier hormigueo: ajustar la dosis a tiempo evita que la neuropatía avance [1].
+- No uses hierba de San Juan, y si tomas medicamentos para la diabetes vigila la glucosa [1].
 
 ## Embarazo y lactancia
 
-Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el médico. La lactancia debe suspenderse durante el tratamiento [1].
+Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. La lactancia debe suspenderse durante el tratamiento [1].
 
 ## Bortezomib en Colombia
 
@@ -109,7 +111,7 @@ Porque puede dañar los nervios periféricos. Avísalo apenas aparezca: ajustar 
 
 Para prevenir la reactivación del herpes zóster, que es frecuente con este tratamiento.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Velcade 3,5 mg polvo para solución inyectable, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/04274001/FT_04274001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Velcade 3,5 mg polvo para solución inyectable [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/04274001/FT_04274001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -46,6 +46,18 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Diarrea tardía, que puede ser grave: educar al paciente antes del primer ciclo [1].
+- Neutropenia, mayor en metabolizadores lentos de la UGT1A1 [1].
+- Seguimiento hospitalario estricto en pacientes de riesgo [1].
+- También está contraindicado con insuficiencia grave de la médula ósea, con mal estado general (OMS mayor de 2) y con vacunas vivas atenuadas [1].
+- Metabolizadores lentos de la UGT1A1 (síndrome de Gilbert, variantes *28 o *6): más riesgo de neutropenia y diarrea graves; considerar una dosis inicial menor [1].
+- Hospitalizar si la diarrea se acompaña de fiebre, es grave o dura más de 48 horas con el antidiarreico. La loperamida no se usa como prevención ni más de 48 horas seguidas en dosis altas, por riesgo de íleo paralítico [1].
+- Enfermedad pulmonar intersticial, que puede ser mortal: vigilar tos y falta de aire [1].
+- Isquemia cardiaca y tromboembolia, sobre todo con factores de riesgo [1].
+- Asma: precaución por el síndrome colinérgico [1].
+- Contiene sorbitol: no usar en intolerancia hereditaria a la fructosa salvo necesidad estricta [1].
+- Descartar el embarazo antes de iniciar. Anticoncepción durante el tratamiento y 6 meses después en mujeres, 3 meses en hombres [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -53,7 +65,11 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Hierba de San Juan | Disminuye los niveles del metabolito activo SN-38 | Contraindicada [1] |
-| Inductores e inhibidores del CYP3A4 y de la UGT1A1 | Cambian la exposición al SN-38 | Revisar la combinación [1] |
+| Vacunas vivas atenuadas (fiebre amarilla) | Reacción a la vacuna, posiblemente mortal | Contraindicadas durante el tratamiento y 6 meses después [1] |
+| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, inhibidores de la proteasa) o de la UGT1A1 (atazanavir, regorafenib) | Aumentan el SN-38 y la toxicidad | No se recomienda: evitar la combinación [1] |
+| Rifampicina, carbamazepina, fenobarbital, fenitoína | Reducen la exposición y la eficacia | No se recomienda: evitar la combinación [1] |
+| Warfarina y otros antagonistas de la vitamina K | Más riesgo de sangrado y de trombos | Controlar el INR con más frecuencia [1] |
+| Bloqueantes neuromusculares | Puede prolongar el efecto del suxametonio y antagonizar el de los no despolarizantes | Avisar al anestesiólogo [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -62,6 +78,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea (temprana o tardía), las náuseas, el vómito, la disminución de las defensas, la anemia, la caída del cabello y el cansancio [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Diarrea que empieza más de 24 horas después de la infusión: inicia el tratamiento indicado y avisa
+- Diarrea con fiebre o vómito
+- Durante la infusión: sudoración, cólicos, lagrimeo o salivación excesiva (síndrome colinérgico)
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -96,3 +117,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Irinotecán](/vademecum/irinotecan), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Irinotecán Glenmark 20 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/88929/FT_88929.html](https://cima.aemps.es/cima/dochtml/ft/88929/FT_88929.html)

@@ -106,3 +106,7 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Pembrolizumab](/vademecum/pembrolizumab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Keytruda 25 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1151024002/FT_1151024002.html](https://cima.aemps.es/cima/dochtml/ft/1151024002/FT_1151024002.html)

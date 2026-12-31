@@ -42,6 +42,10 @@ Como antiemético antagoniza los receptores D2 y 5-HT3 y tiene agonismo 5-HT4; c
 
 En adultos, la ficha técnica la indica para [1]:
 
+- Prevención de náuseas y vómitos retardados por quimioterapia.
+- Prevención de náuseas y vómitos por radioterapia.
+- Tratamiento sintomático de náuseas y vómitos, incluidos los de la migraña aguda.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -88,3 +92,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Metoclopramida](/vademecum/metoclopramida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Primperan 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/41446/FT_41446.html](https://cima.aemps.es/cima/dochtml/ft/41446/FT_41446.html)

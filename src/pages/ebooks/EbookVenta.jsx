@@ -32,6 +32,7 @@ import {
   PUBLICO_CORTO, SITIO, WHATSAPP, ebookParaCarrito, ebooksDisponibles, nombreDeEbook, pesos,
 } from '../../lib/ebooks';
 import { trackEvent } from '../../utils/analytics';
+import { descripcionSeoDeEbook, tituloSeoDeEbook } from '../../lib/nombreDeEbook';
 import { updatePageSeo } from '../../utils/seo';
 import { useFicha } from '../../lib/contenidoStudio';
 import '../../styles/edvanta-ebooks.css';
@@ -117,8 +118,8 @@ export default function EbookVenta() {
     if (!e) return;
     const url = `${SITIO}/ebooks/${e.slug}`;
     updatePageSeo({
-      title: `${nombreDeEbook(e, col)} | Ebook Edvanta`,
-      description: e.descripcion,
+      title: tituloSeoDeEbook(e, col),
+      description: descripcionSeoDeEbook(e),
       canonical: url,
       image: new URL(portadaVisible(e.portada), SITIO).href,
       imageAlt: `Portada de ${e.titulo}`,

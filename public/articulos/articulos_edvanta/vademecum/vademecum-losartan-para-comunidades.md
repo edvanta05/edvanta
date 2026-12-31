@@ -42,6 +42,11 @@ La angiotensina II es un vasoconstrictor potente y un estimulante de la secreci�
 
 Según la ficha técnica europea, el losartán está indicado en [1]:
 
+- Hipertensión esencial en adultos y en niños y adolescentes de 6 a 18 años.
+- Insuficiencia cardíaca crónica en adultos cuando un IECA no se considera adecuado por intolerancia, especialmente tos, o por contraindicación; los pacientes deben tener una fracción de eyección del ventrículo izquierdo de 40 % o menos y estar estabilizados.
+- Reducción del riesgo de accidente cerebrovascular en adultos hipertensos con hipertrofia ventricular izquierda confirmada por electrocardiograma.
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Losartán](/vademecum/losartan).
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -88,3 +93,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Losartán](/vademecum/losartan), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Losartán Cinfa 50 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html](https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html)

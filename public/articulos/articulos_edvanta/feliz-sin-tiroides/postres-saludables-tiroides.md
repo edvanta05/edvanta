@@ -1,19 +1,19 @@
 ---
 title: "Postres saludables compatibles con tu tratamiento tiroideo"
-meta_title: "Postres saludables para la tiroides: recetas sin azúcar refinada"
-meta_description: "Recetas de postres sin azúcar refinada, con ingredientes que no interfieren con la levotiroxina. Incluye opciones sin gluten y sin lácteos."
+meta_title: "Postres saludables para la tiroides: 5 recetas"
+meta_description: "Cinco postres con fruta si tienes hipotiroidismo: ingredientes, porciones y azúcar calculada, y a qué hora comerlos si tomas levotiroxina en ayunas."
 slug: "/articulos/postres-saludables-tiroides"
 canonical: "https://edvanta.co/articulos/postres-saludables-tiroides"
 category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
-reading_time: "9 minutos"
+date_modified: "2026-12-31"
+reading_time: "7 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Postres saludables: mousse de chocolate, frutas con yogur y galletas de avena"
-og_title: "Postres saludables compatibles con tu tratamiento tiroideo"
-og_description: "Recetas de postres sin azúcar refinada, con ingredientes que no interfieren con la levotiroxina. Sin gluten y sin lácteos."
+og_title: "Postres saludables para la tiroides: 5 recetas"
+og_description: "Cinco postres con fruta si tienes hipotiroidismo: ingredientes, porciones y azúcar calculada, y a qué hora comerlos si tomas levotiroxina en ayunas."
 og_image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -24,258 +24,185 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 9 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 7 minutos
 
 ![Postres saludables: mousse de chocolate, frutas con yogur y galletas de avena](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # Postres saludables compatibles con tu tratamiento tiroideo
 
-Tener una enfermedad tiroidea no significa renunciar al placer de un postre. Significa elegir ingredientes que nutran tu cuerpo, que no interfieran con tu medicación y que satisfagan tu paladar sin recurrir a azúcares refinados, harinas blancas o grasas de baja calidad. Aquí te presentamos recetas de postres diseñados para ser compatibles con tu tratamiento.
+**Sí puedes comer postre si tienes hipotiroidismo o vives sin tiroides: ninguno está prohibido por la tiroides.** Cuidas lo mismo que cualquier persona, la cantidad de azúcar y de grasa, y además lo comes lejos de la levotiroxina, que se toma en ayunas [1]. Aquí tienes cinco recetas con fruta, con sus cifras calculadas y dónde está el azúcar en cada una.
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. Ningún alimento sustituye la levotiroxina ni ningún otro medicamento prescrito. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta médica ni de nutrición. Ningún postre trata la tiroides. Si tienes diabetes, pregunta qué porción te conviene.
 
-## Tabla de contenido
+## En resumen
 
-1. [Principios de un postre compatible](#principios-de-un-postre-compatible)
-2. [Endulzantes recomendados](#endulzantes-recomendados)
-3. [Mousse de chocolate y aguacate](#mousse-de-chocolate-y-aguacate)
-4. [Galletas de avena, plátano y almendras](#galletas-de-avena-plátano-y-almendras)
-5. [Helado cremoso de mango y coco](#helado-cremoso-de-mango-y-coco)
-6. [Trufas de dátiles y cacao](#trufas-de-dátiles-y-cacao)
-7. [Compota de manzana y canela con granola](#compota-de-manzana-y-canela-con-granola)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+- No hay un postre que trate la tiroides, ni hace falta eliminarlos todos.
+- La OMS aconseja menos de 50 gramos de azúcares libres al día en una dieta de 2.000 calorías. **La miel y el jugo de fruta también cuentan** [2].
+- El aceite y la crema de coco tienen mucha grasa saturada, la que conviene limitar [2].
+- La soya, las nueces de nogal y la fibra pueden cambiar el efecto de la levotiroxina: cómelas con regularidad y coméntalo en el control [1].
+- El postre va después del almuerzo o de merienda, no junto a la tableta.
 
-## Principios de un postre compatible
+## ¿Qué hace «saludable» a un postre?
 
-| Principio | Por qué |
+No la etiqueta. Un postre «sin azúcar refinada» puede tener tanta azúcar como una torta. Estas preguntas ayudan más:
+
+| Pregunta | Mejor opción |
 |---|---|
-| Sin azúcar refinada | Evita picos de glucemia e inflamación |
-| Sin harinas refinadas | Mejor respuesta glucémica, más fibra |
-| Sin lácteos (opcional) | Evita calcio cerca de la dosis; muchos toleran lácteos lejos de la levotiroxina |
-| Con grasas saludables | Aguacate, coco, almendras, cacao |
-| Con fibra | Avena, fruta, semillas |
-| Con magnesio | Chocolate oscuro, almendras, plátano |
-| Separado de la levotiroxina | Como cualquier alimento, no junto con la dosis |
+| ¿Qué lo endulza? | Fruta entera, en vez de azúcar, panela, miel, sirope o jugo |
+| ¿Trae fibra? | Fruta con cáscara, avena, frutos secos |
+| ¿Qué grasa usa? | Aguacate o frutos secos, en vez de mantequilla, crema de leche o de coco |
+| ¿Cuánto es una porción? | Un vasito o dos galletas, servidas en un plato |
 
-## Endulzantes recomendados
+### ¿Miel, panela, azúcar de coco o stevia?
 
-| Endulzante | Poder endulzante | Notas |
-|---|---|---|
-| Plátano maduro | Medio | Aporta potasio y fibra |
-| Dátiles | Alto | Ricos en fibra y minerales |
-| Miel cruda | Alto | Antioxidantes; usar con moderación |
-| Stevia natural | Muy alto | No afecta la glucemia |
-| Fruta fresca (mango, pera, manzana) | Medio | Aporta fibra, vitaminas y agua |
-| Canela | Medio (percibido) | Engaña al paladar; reduce necesidad de azúcar |
+La miel y los siropes son azúcares libres, igual que el azúcar que agregas a una preparación [2]. Ninguno es mejor para la tiroides: escoge por gusto y usa poco.
 
-## Mousse de chocolate y aguacate
+Los edulcorantes tampoco son la salida ideal. La OMS recomienda bajar el azúcar **sin** reemplazarla por ellos, y en esa lista incluye la stevia [2]. Un camino más fácil: reduce el dulce poco a poco, hasta que tu paladar se acostumbre.
 
-**Tiempo de preparación:** 10 minutos  
-**Rinde:** 2-3 porciones
+## Cinco postres para hacer en casa
 
-### Ingredientes
+Las cifras son **estimaciones por porción**. Se calcularon con la tabla de alimentos del Departamento de Agricultura de Estados Unidos [3] y cambian con las marcas y los tamaños.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Aguacate maduro | 1 unidad grande |
-| Cacao en polvo sin azúcar | 3 cucharadas |
-| Miel o stevia | 2 cucharadas de miel (o 5-8 gotas de stevia) |
-| Esencia de vainilla | 1 cucharadita |
-| Leche de coco (solo la crema) | 2 cucharadas |
-| Pizca de sal marina | 1 pizca |
-| Frutos rojos | Para decorar |
+| Postre | Calorías | Azúcares totales | Fibra |
+|---|---|---|---|
+| Mousse de aguacate y cacao | 125 | 7 g | 5 g |
+| Galletas de avena y banano (2) | 115 | 5 g | 3 g |
+| Helado de mango y yogur | 85 | 16 g | 2 g |
+| Bolitas de dátil y cacao (2) | 100 | 14 g | 3 g |
+| Compota de manzana y canela | 145 | 18 g | 3 g |
 
-### Preparación
+En las galletas, el azúcar es la natural del banano. En el helado, la de la fruta y el yogur. Solo la mousse lleva miel.
 
-1. Licúa el aguacate, cacao, miel, vainilla, crema de coco y sal hasta obtener una crema suave y sin grumos.
-2. Prueba y ajusta el dulzor.
-3. Refrigera al menos 1 hora antes de servir.
-4. Decora con frutos rojos.
+### 1. Mousse de aguacate y cacao
 
-### Valor nutricional (1 porción)
+**10 minutos · 3 porciones**
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 200 kcal |
-| Magnesio | 60 mg |
-| Grasas saludables | 15 g |
-| Fibra | 7 g |
-| Antioxidantes | Alto (cacao) |
+- 1 aguacate maduro mediano (150 g de pulpa)
+- 3 cucharadas de cacao en polvo sin azúcar (15 g)
+- 1 cucharada de miel (21 g)
+- 4 cucharadas de leche o bebida vegetal
+- 1 cucharadita de vainilla y una pizca de sal
 
-### ¿Por qué es compatible?
+1. Licúa todo hasta que no queden grumos.
+2. Prueba. Si quedó amargo, agrega medio banano antes que más miel.
+3. Enfría una hora en la nevera y sirve con fresas.
 
-El aguacate aporta magnesio y grasas saludables. El cacao puro es rico en magnesio y antioxidantes. Sin lácteos, sin gluten, sin azúcar refinada.
+Cómela el mismo día: el aguacate se oscurece.
 
-## Galletas de avena, plátano y almendras
+### 2. Galletas de avena, banano y almendras
 
-**Tiempo de preparación:** 20 minutos  
-**Rinde:** 10-12 galletas
+**25 minutos · 12 galletas**
 
-### Ingredientes
-
-| Ingrediente | Cantidad |
-|---|---|
-| Avena en hojuelas | 1 taza (80 g) |
-| Plátano maduro | 2 unidades |
-| Almendras picadas | 1/4 taza (30 g) |
-| Canela en polvo | 1 cucharadita |
-| Esencia de vainilla | 1 cucharadita |
-| Pizca de sal | 1 pizca |
-| Chispas de chocolate oscuro (opcional) | 2 cucharadas |
-
-### Preparación
+- 1 taza de avena en hojuelas (80 g)
+- 2 bananos muy maduros
+- 1/4 de taza de almendras picadas (30 g)
+- 1 cucharadita de canela, vainilla y una pizca de sal
 
 1. Precalienta el horno a 180 °C.
-2. Aplasta los plátanos con un tenedor hasta obtener un puré.
-3. Mezcla con la avena, almendras, canela, vainilla y sal.
-4. Incorpora las chispas de chocolate si las usas.
-5. Forma galletas sobre una bandeja con papel para hornear.
-6. Hornea 12-15 minutos hasta que estén doradas.
+2. Aplasta los bananos y mezcla con lo demás.
+3. Forma 12 galletas delgadas sobre papel de hornear.
+4. Hornea de 12 a 15 minutos, hasta que doren por debajo.
 
-### Valor nutricional (2 galletas)
+Quedan blandas, no crocantes. Sin horno, puedes hacerlas en sartén tapada a fuego bajo, 5 minutos por lado. **Si tienes celiaquía**, usa avena certificada sin gluten.
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 160 kcal |
-| Fibra | 4 g |
-| Magnesio | 50 mg |
-| Potasio | 300 mg |
-| Proteína | 4 g |
+### 3. Helado de mango y yogur
 
-## Helado cremoso de mango y coco
+**5 minutos · 3 porciones**
 
-**Tiempo de preparación:** 5 minutos (+ 2 horas de congelación)  
-**Rinde:** 2-3 porciones
+- 2 tazas de mango en cubos, congelado (300 g)
+- 1/2 taza de yogur natural sin azúcar (125 g)
+- 1 cucharada de jugo de limón
 
-### Ingredientes
+1. Deja el mango 5 minutos fuera del congelador.
+2. Procésalo con el yogur y el limón hasta que esté cremoso.
+3. Sirve enseguida, o congela una hora para que quede más firme.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Mango maduro congelado en cubos | 2 tazas (300 g) |
-| Leche de coco (solo la crema) | 1/2 taza (125 ml) |
-| Jugo de limón | 1 cucharada |
-| Miel (opcional) | 1 cucharada |
+La versión con media taza de crema de coco sube a más de 200 calorías y unos 12 gramos de grasa saturada por porción [3]. Está bien para un día especial. Si no tomas leche, usa bebida vegetal y menos cantidad.
 
-### Preparación
+### 4. Bolitas de dátil y cacao
 
-1. Coloca el mango congelado, la crema de coco y el jugo de limón en un procesador de alimentos.
-2. Procesa hasta obtener una textura cremosa, similar a un helado suave.
-3. Prueba y añade miel si deseas más dulzor.
-4. Sirve inmediatamente como helado suave, o vierte en un recipiente y congela 2 horas para una textura más firme.
+**15 minutos · 14 bolitas**
 
-### Valor nutricional (1 porción)
+- 1 taza de dátiles sin hueso (150 g)
+- 2 cucharadas de cacao en polvo (10 g)
+- 1/4 de taza de almendras molidas (30 g)
+- 2 cucharadas de coco rallado sin azúcar (10 g)
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 180 kcal |
-| Vitamina C | 45 mg |
-| Vitamina A | Alto (mango) |
-| Fibra | 3 g |
-| Magnesio | 30 mg |
+1. Remoja los dátiles 10 minutos en agua tibia y escúrrelos.
+2. Procesa todo hasta formar una masa.
+3. Haz bolitas con las manos húmedas y enfríalas media hora.
 
-## Trufas de dátiles y cacao
+No llevan azúcar añadida, pero el dátil es muy dulce: dos bolitas tienen 14 gramos de azúcar. Sirve dos y guarda el resto.
 
-**Tiempo de preparación:** 15 minutos  
-**Rinde:** 12-15 trufas
+### 5. Compota de manzana y canela
 
-### Ingredientes
+**20 minutos · 2 porciones**
 
-| Ingrediente | Cantidad |
-|---|---|
-| Dátiles sin hueso | 1 taza (150 g) |
-| Cacao en polvo sin azúcar | 2 cucharadas |
-| Almendras molidas | 1/4 taza (30 g) |
-| Coco rallado sin azúcar | 2 cucharadas |
-| Pizca de sal | 1 pizca |
-| Cacao en polvo extra | Para rebozar |
+- 2 manzanas en cubos (300 g)
+- 1 astilla de canela
+- 1/4 de taza de agua y un chorrito de limón
+- 1/4 de taza de granola sin azúcar (30 g)
 
-### Preparación
+1. Cocina la manzana con la canela, el agua y el limón, tapada y a fuego bajo, unos 15 minutos.
+2. Saca la canela y aplasta con un tenedor.
+3. Sirve con la granola por encima.
 
-1. Remoja los dátiles en agua tibia por 10 minutos. Escúrrelos.
-2. Procesa los dátiles, cacao, almendras molidas, coco rallado y sal hasta obtener una pasta homogénea.
-3. Forma bolitas con las manos ligeramente húmedas.
-4. Rebózalas en cacao en polvo.
-5. Refrigera al menos 30 minutos antes de servir.
+Si dejas la cáscara, tendrá más fibra. También queda rica con pera o guayaba.
 
-### Valor nutricional (2 trufas)
+## ¿A qué hora como el postre si tomo levotiroxina?
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 120 kcal |
-| Fibra | 4 g |
-| Magnesio | 40 mg |
-| Hierro | 1.5 mg |
-| Potasio | 250 mg |
+La levotiroxina va con el estómago vacío, entre 30 minutos y 1 hora antes del desayuno [1]. Un postre después del almuerzo ya está lejos.
 
-## Compota de manzana y canela con granola
+- **¿La tomas al acostarte?** Deja al menos 3 horas después de comer [4]. El postre de la cena cuenta como comida.
+- **¿Tu postre lleva leche o yogur?** No pasa nada al mediodía. Solo evita tomarlo junto a la tableta: un vaso de leche a la misma hora redujo su absorción en un estudio con 10 personas sanas [5].
+- **¿Tomas calcio, hierro o fibra en suplemento?** Esos sí van al menos 4 horas después [6].
 
-**Tiempo de preparación:** 20 minutos  
-**Rinde:** 2 porciones
+## Cuándo consultar
 
-### Ingredientes
+**Habla con tu equipo de salud** si vas a cambiar mucho tu alimentación, si tienes diabetes o prediabetes, si has tenido un trastorno de la alimentación o si los antojos te generan culpa o ansiedad. Pide cita pronto si tienes mucha sed, orinas mucho o bajas de peso sin querer.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Manzanas peladas y en cubos | 2 unidades |
-| Canela en rama | 1 rama |
-| Agua | 1/4 taza (60 ml) |
-| Jugo de limón | 1 cucharadita |
-| Granola casera sin azúcar | 1/4 taza (30 g) |
-| Yogur de coco (opcional) | 2 cucharadas |
+**Busca urgencias o llama al 123** si después de comer un fruto seco u otro alimento se te hinchan los labios o la lengua, o te cuesta respirar.
 
-### Preparación
-
-1. Coloca las manzanas, canela, agua y limón en una olla pequeña.
-2. Cocina a fuego medio-bajo, tapado, por 15 minutos, removiendo ocasionalmente.
-3. Cuando las manzanas estén tiernas, retira la canela y aplasta ligeramente con un tenedor.
-4. Sirve la compota tibia o fría, con granola y yogur de coco.
-
-### Valor nutricional (1 porción)
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 180 kcal |
-| Fibra | 6 g |
-| Magnesio | 25 mg |
-| Vitamina C | 8 mg |
-| Antioxidantes | Canela, manzana |
+> **Guía relacionada — Guía digital de pago**  
+> **Cómo Comer con Hipotiroidismo** reúne recetas y horarios para organizar tu semana.  
+> [Conocer la guía](/guia/aprende-a-comer-con-hipotiroidismo)
 
 ## Preguntas frecuentes
 
 ### ¿Puedo comer chocolate si tengo hipotiroidismo?
 
-Sí. El chocolate oscuro (70-85% cacao) es rico en magnesio y antioxidantes. Consumido con moderación (20-30 g al día) y separado de la levotiroxina, es un placer compatible con tu tratamiento. Evita el chocolate con leche por su contenido de calcio y azúcar.
+Sí, en porciones pequeñas y lejos de la tableta. No esperes que mejore tu salud: una revisión de ensayos con chocolate y cacao, casi todos de 4 a 6 semanas, no encontró diferencias claras en presión, azúcar en sangre ni memoria [7]. Cómelo porque te gusta.
 
-### ¿Los postres con lácteos interfieren con la levotiroxina?
+### ¿El azúcar daña la tiroides?
 
-Si consumes un postre con lácteos al menos 4-5 horas después de tu dosis matutina, el calcio no interfiere significativamente. El problema es consumir lácteos junto con la tableta o dentro de la primera hora.
+No encontramos pruebas de que un dulce ocasional la dañe. El límite de azúcares libres es un consejo de la OMS para toda la población, tenga o no una enfermedad tiroidea [2].
 
-### ¿Puedo usar harina de almendra en mis postres?
+### ¿Me conviene comer postres sin gluten?
 
-Sí. La harina de almendra es rica en magnesio, vitamina E y grasas saludables. Es una excelente alternativa a las harinas refinadas. No interfiere con la levotiroxina.
+Solo si tienes celiaquía o te lo indicaron. Antes de quitar el gluten, lee [Hashimoto y gluten](/articulos/hashimoto-y-gluten): hacerlo sin examen puede ocultar el diagnóstico.
 
-### ¿El azúcar de coco es mejor que el azúcar blanco?
+### ¿Con qué frecuencia puedo comer postre?
 
-El azúcar de coco tiene un índice glucémico ligeramente menor y conserva algunos minerales, pero sigue siendo azúcar. Úsalo con moderación. La fruta entera y los dátiles son opciones más nutritivas para endulzar.
+No hay un número que sirva para todos. Una idea práctica: fruta la mayoría de los días y un postre preparado cuando de verdad lo quieras disfrutar.
 
-## Conclusión
+### ¿La harina de almendra es mejor que la de trigo?
 
-Disfrutar de un postre no está reñido con cuidar tu salud tiroidea. La clave está en elegir ingredientes reales —fruta, cacao puro, frutos secos, avena, coco— y evitar los azúcares refinados, las harinas blancas y los lácteos cerca de la dosis de levotiroxina.
-
-Estos postres no solo son seguros para tu tratamiento: son nutritivos, saciantes y deliciosos. Porque el autocuidado también incluye darte gustos que te hagan bien.
-
-Para más recetas compatibles con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
+Tiene más grasa y más calorías, y no lleva gluten. Es una opción, no una obligación. Las galletas de avena de esta página salen más económicas.
 
 ## Artículos relacionados
 
 - [Snacks saludables para la tiroides](/articulos/snacks-saludables-tiroides)
-- [7 desayunos compatibles con la levotiroxina](/articulos/desayunos-compatibles-levotiroxina)
-- [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
-- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Menú semanal para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
+- [Desayunos compatibles con la levotiroxina](/articulos/desayunos-compatibles-levotiroxina)
 - [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 
-1. Katz DL, Doughty K, Ali A. Cocoa and chocolate in human health and disease. Antioxid Redox Signal. 2011;15(10):2779-811. doi: [10.1089/ars.2010.3697](https://doi.org/10.1089/ars.2010.3697). PMID: [21470061](https://pubmed.ncbi.nlm.nih.gov/21470061/).
-2. Ihnatowicz P, Drywień M, Wątor P, Wojsiat J. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. Ann Agric Environ Med. 2020;27(2):184-193. doi: [10.26444/aaem/112331](https://doi.org/10.26444/aaem/112331). PMID: [32588591](https://pubmed.ncbi.nlm.nih.gov/32588591/).
+1. MedlinePlus Drug Information [Internet]. Bethesda (MD): National Library of Medicine (US). Levothyroxine; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/druginfo/meds/a682461.html)
+2. Organización Mundial de la Salud. Healthy diet [Internet]. Ginebra: OMS; [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)
+3. U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy [base de datos en Internet]. Washington (DC): USDA; abril de 2018 [citado 31 dic 2026]. Disponible en: [fdc.nal.usda.gov](https://fdc.nal.usda.gov/download-datasets/)
+4. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+5. Chon DA, Reisman T, Weinreb JE, Hershman JM, Leung AM. Concurrent Milk Ingestion Decreases Absorption of Levothyroxine. Thyroid. 2018;28(4):454-457. doi: [10.1089/thy.2017.0428](https://doi.org/10.1089/thy.2017.0428). PMID: [29589994](https://pubmed.ncbi.nlm.nih.gov/29589994/).
+6. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Hypothyroidism; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/article/000353.htm)
+7. Tan TYC, Lim XY, Yeo JHH, Lee SWH, Lai NM. The Health Effects of Chocolate and Cocoa: A Systematic Review. Nutrients. 2021;13(9). doi: [10.3390/nu13092909](https://doi.org/10.3390/nu13092909). PMID: [34578786](https://pubmed.ncbi.nlm.nih.gov/34578786/).

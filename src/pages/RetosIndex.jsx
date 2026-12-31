@@ -187,7 +187,7 @@ export default function RetosIndex() {
           </section>
 
           <AvisoSalud titulo="Descargo">
-            los Retos FST tienen fines educativos y de bienestar general. No sustituyen valoración, diagnóstico ni tratamiento individual por profesionales de salud.{' '}
+            los Retos FST tienen fines educativos y de bienestar general. No sustituyen valoración, diagnóstico ni tratamiento individual por profesionales de salud. Si estás en embarazo, te operaron hace poco, tienes una enfermedad del corazón, hipertiroidismo sin controlar o usas insulina, habla con tu médico antes de empezar. Detente si sientes mareo o palpitaciones. Con dolor en el pecho, desmayo o falta de aire que no pasa, llama a la línea 123.{' '}
             <Link to="/descargo-medico">Ver descargo médico</Link>
           </AvisoSalud>
         </Pg>

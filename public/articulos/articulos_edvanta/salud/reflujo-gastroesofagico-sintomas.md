@@ -1,100 +1,126 @@
-## ¿Qué es el reflujo gastroesofágico?
+El reflujo gastroesofágico ocurre cuando lo que hay en el estómago se devuelve al esófago. Sus síntomas más comunes son ardor detrás del esternón y sabor ácido en la boca [1]. Mejora si cenas 2 a 3 horas antes de acostarte, bajas de peso si te sobra y elevas la cabecera de la cama [2]. A veces también se necesitan medicamentos.
 
-El reflujo ocurre cuando el contenido del estómago vuelve hacia el esófago. Casi todo el mundo tiene reflujo ocasional después de una comida abundante; se habla de enfermedad por reflujo gastroesofágico (ERGE) cuando los síntomas son frecuentes, molestos o producen complicaciones.
+> **En resumen**
+>
+> - Un ardor de vez en cuando es común. Si se repite o te despierta, consulta.
+> - **Dolor u opresión en el pecho con sudor, falta de aire o que pasa al brazo o la mandíbula: llama al 123.** Puede ser un infarto [3].
+> - Vómito con sangre o heces negras: ve a urgencias.
+> - El omeprazol se usa por un tiempo definido y se revisa. No es para tomar siempre sin control.
 
-El esfínter esofágico inferior es la válvula que separa el estómago del esófago. Cuando se relaja de más o pierde fuerza, el ácido sube. El esófago no tiene la misma protección que el estómago y se irrita.
+## Síntomas del reflujo
 
-## Síntomas típicos
+- Ardor que sube desde el pecho hacia la garganta.
+- Comida o líquido ácido que se devuelve a la boca.
+- Tos que no se quita o ronquera.
+- Dolor o dificultad para tragar. Este último **siempre se consulta** [1].
 
-- Ardor o quemazón detrás del esternón, sobre todo después de comer o al acostarse.
-- Regurgitación ácida o amarga.
-- Sabor amargo en la boca.
-- Tos o carraspera por la noche.
-- Ronquera o sensación de nudo en la garganta.
+No todas las personas con reflujo sienten ardor [1]. Y no todo ardor es reflujo.
 
-No todo reflujo da ardor. Algunas personas consultan por tos crónica, dolor de garganta o problemas dentales. Y no todo ardor es reflujo: hay que descartar otras causas, sobre todo si hay señales de alarma.
+## ¿Reflujo o infarto?
 
-## Señales de alarma
+Un infarto también puede sentirse como una indigestión o un ardor en el pecho [3]. No trates de adivinar.
 
-Estas señales no se explican por un reflujo simple y requieren valoración:
+**Llama al 123 o ve a urgencias** si el dolor:
 
-- Dificultad para tragar o sensación de que la comida se atora.
-- Dolor al tragar.
-- Vómito con sangre o heces negras.
-- Pérdida de peso sin explicación.
-- Anemia.
-- Dolor en el pecho con esfuerzo o que no cede (descartar causa cardíaca primero).
-- Síntomas que empiezan después de los 60 años.
+- aprieta o pesa;
+- pasa al brazo, el cuello o la mandíbula;
+- viene con sudor, náuseas, mareo o falta de aire;
+- aparece con el esfuerzo;
+- es distinto del ardor que ya conoces.
+
+No tomes un antiácido para esperar a ver si pasa. No manejes tú.
+
+## Cuándo consultar
+
+**Ve a urgencias** si:
+
+- vomitas sangre o algo parecido al cuncho del café;
+- tus heces son negras y pegajosas;
+- la comida se quedó atorada y no puedes tragar ni la saliva.
+
+**Pide una cita en los próximos días** si:
+
+- te cuesta o te duele tragar;
+- bajas de peso sin buscarlo, tienes anemia o vomitas con frecuencia. En estos casos la endoscopia se hace lo antes posible [2];
+- los síntomas no mejoran con los cambios de hábitos o con lo que compras en la farmacia [1];
+- llevas meses con omeprazol y nadie ha revisado si lo necesitas.
 
 ## Por qué ocurre
 
-- Obesidad y grasa abdominal.
-- Comidas abundantes y tardías.
-- Alcohol, tabaco y café en personas sensibles.
-- Embarazo.
-- Hernia hiatal.
-- Algunos medicamentos: antiinflamatorios, calcioantagonistas, nitratos, anticolinérgicos.
-- Estrés y falta de sueño, que pueden aumentar la percepción del ardor.
+Entre el esófago y el estómago hay una válvula. Cuando se debilita o se abre a destiempo, el contenido se devuelve [1]. Lo favorecen:
 
-## Cómo se diagnostica
+- el sobrepeso y el embarazo [4];
+- fumar o respirar humo de otros [1];
+- acostarse antes de tres horas después de comer [4];
+- una hernia de hiato [1];
+- algunos medicamentos: calmantes como el ibuprofeno, benzodiacepinas y ciertos remedios para la presión [1]. **No suspendas los que te formularon:** pregunta si hay otra opción.
 
-En la mayoría de los casos, el médico hace un diagnóstico clínico y prueba un tratamiento con un inhibidor de la bomba de protones durante 8 semanas. Si los síntomas mejoran y no hay señales de alarma, no siempre hace falta endoscopia.
+## Qué hacer en casa
+
+1. **Cena temprano.** Lo que importa no es la hora del reloj, sino dejar 2 a 3 horas antes de acostarte [2].
+2. **Baja de peso si te sobra.** Es la medida con mejor respaldo [2].
+3. **Eleva la cabecera de la cama** entre 15 y 20 centímetros, con bloques bajo las patas o una cuña que levante la espalda [5]. En los estudios ayudó a aliviar los síntomas, aunque son pocos y pequeños [6].
+4. **Deja el cigarrillo** [2].
+5. **Descubre qué te cae mal.** Los más nombrados son el café, el tomate y los cítricos [7]. Quita solo lo que te da síntomas, uno a la vez.
+6. **Come porciones más pequeñas** si te llenas mucho.
+
+## Tratamiento
+
+| Medicamento | Para qué sirve |
+| --- | --- |
+| Antiácidos | Alivio rápido de un ardor leve. No para todos los días sin consultar [5] |
+| Famotidina | Reduce el ácido. Es menos eficaz que el omeprazol [5] |
+| Omeprazol, esomeprazol, lansoprazol | Los más eficaces. Ayudan a sanar el esófago [5] |
+
+Si tienes los síntomas típicos y ninguna señal de alarma, el médico puede probar uno de los últimos por 8 semanas, una vez al día, 30 a 60 minutos antes de comer [2]. Si funciona, la guía recomienda intentar dejarlo o tomarlo solo cuando haya síntomas [2].
+
+**No lo dejes por tu cuenta** si tienes esófago de Barrett, esofagitis grave o si te lo dieron para proteger el estómago de otro medicamento. Más detalles en [omeprazol: para qué sirve](/articulos/omeprazol-para-que-sirve).
+
+Si nada funciona, existe la cirugía, pero tiene más complicaciones que los medicamentos [5].
+
+## ¿Necesito una endoscopia?
+
+No siempre. Se recomienda si hay señales de alarma, si no mejoras tras 8 semanas de tratamiento, si los síntomas vuelven al dejarlo o si tienes varios riesgos de esófago de Barrett, un cambio del esófago que puede aumentar el riesgo de cáncer [2,4].
 
 ![Endoscopia del final del esófago: sobre la mucosa rosada se ven líneas rojas alargadas que suben desde la unión con el estómago.](/img/clases/esofagitis-leve-en-endoscopia.webp)
 
 *Erosiones del esófago vistas por endoscopia (grado B). Muchas personas con las mismas molestias no las tienen: el ardor por sí solo no dice cuánto daño hay. Imagen: [Takeda T, Asaoka D, Abe D, et al. BMC Gastroenterol. 2020;20:356, figura 3](https://doi.org/10.1186/s12876-020-01511-9). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: se muestra solo el panel a, con luz blanca.*
 
-La endoscopia se indica cuando hay señales de alarma, síntomas persistentes a pesar del tratamiento, o para vigilar el esófago de Barrett. La pH-metría y la manometría se reservan para casos difíciles o antes de cirugía.
-
-## Qué hacer en casa
-
-1. **Comer antes de las 7 u 8 de la noche** y evitar acostarse en las 2 a 3 horas siguientes.
-2. **Reducir el volumen de las comidas.** Mejor varias comidas pequeñas que una muy abundante.
-3. **Bajar de peso** si hay sobrepeso; es una de las medidas con más efecto.
-4. **Elevar la cabecera de la cama** 15 a 20 cm, no solo con almohadas.
-5. **Evitar el tabaco y moderar el alcohol.**
-6. **Identificar tus desencadenantes.** Café, chocolate, menta, fritos, tomate o cítricos no afectan a todos por igual.
-7. **No tomar antiinflamatorios sin revisión**, sobre todo si hay gastritis o úlcera.
-
-## Tratamiento
-
-Los inhibidores de la bomba de protones (omeprazol, esomeprazol, lansoprazol) son el tratamiento más eficaz para la ERGE. Se toman antes del desayuno, durante 8 semanas, y luego se evalúa si se necesitan a largo plazo. No se deben usar de por vida sin una indicación clara.
-
-Los antiácidos y alginatos alivian de forma rápida pero breve. Los antagonistas H2 (famotidina) son una alternativa en síntomas leves. La cirugía antirreflujo se considera en casos seleccionados.
-
-Si tienes dudas sobre el omeprazol, en [omeprazol: para qué sirve](/articulos/omeprazol-para-que-sirve) explicamos cómo se toma y cuánto tiempo.
-
-## Cuándo consultar
-
-- Si el ardor ocurre más de dos veces por semana o interfiere con el sueño.
-- Si necesitas antiácidos casi todos los días.
-- Si tienes dificultad para tragar, sangrado, anemia o pérdida de peso.
-- Si el dolor de pecho es nuevo, opresivo o aparece con esfuerzo: busca urgencias para descartar el corazón.
-- Si tomas omeprazol desde hace meses sin revisión.
-
 Este contenido es educativo y no reemplaza la consulta médica.
 
 ## Preguntas frecuentes
 
+### ¿El omeprazol hace daño si lo tomo mucho tiempo?
+
+En un ensayo con más de 17.000 personas durante tres años, un medicamento de este grupo no causó más fracturas, demencia ni daño de riñón que el placebo. Sí hubo algo más de infecciones intestinales [8]. Aun así, solo vale la pena tomarlo si lo necesitas.
+
+### ¿Me puede dar rebote al suspenderlo?
+
+Puede volver el ardor. No está demostrado con claridad que suspenderlo de golpe lo empeore [2]. Acuerda con tu médico cómo hacerlo.
+
 ### ¿La leche calma el reflujo?
 
-Puede aliviar por unos minutos, pero no cura y en algunas personas aumenta la distensión o el reflujo. No es un tratamiento.
+No es un tratamiento. Si te alivia y te cae bien, puedes tomarla, pero no la uses para aplazar la consulta.
 
-### ¿El reflujo puede dañar el esófago?
+### ¿El reflujo se quita?
 
-Sí, en algunas personas produce esofagitis, estrechez o esófago de Barrett. El riesgo aumenta con síntomas crónicos, obesidad y tabaquismo. Por eso la ERGE persistente se evalúa.
+A muchas personas se les controla con cambios y tratamiento. Puede volver si regresan las causas, como el aumento de peso o las cenas tarde.
 
-### ¿Puedo tomar omeprazol todos los días?
+### ¿Es lo mismo que la gastritis?
 
-Durante el tiempo indicado, sí. A largo plazo se revisa la indicación y la dosis mínima eficaz. No se suspende de golpe si se usó durante meses, porque puede haber rebote ácido.
+No. El reflujo irrita el esófago y la gastritis inflama el estómago. Puedes tener las dos. Mira los [síntomas de la gastritis](/articulos/gastritis-sintomas-causas-tratamiento).
 
-### ¿El estrés causa reflujo?
+## Para seguir
 
-No es la causa directa, pero puede aumentar la sensibilidad al ácido y empeorar los síntomas. Dormir mal y comer por ansiedad también influyen.
+Puedes hacer preguntas en la [comunidad de gastritis y reflujo](/comunidades/gastritis-y-reflujo). Si estudias o trabajas en salud, prueba el [caso clínico de reflujo](/casos-clinicos/reflujo-gastroesofagico).
 
-## Fuentes
+## Referencias
 
-- American College of Gastroenterology. Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. Am J Gastroenterol 2022;117:27-56. [Ver fuente](https://gi.org/guideline/gerd/)
-- National Institute of Diabetes and Digestive and Kidney Diseases. Acid Reflux (GER & GERD) in Adults. [Ver fuente](https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults)
-- International Foundation for Gastrointestinal Disorders. GERD. [Ver fuente](https://iffgd.org/gi-disorders/upper-gi-disorders/gerd/)
-- U.S. Food and Drug Administration. Proton Pump Inhibitors: Information. [Ver fuente](https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/proton-pump-inhibitors-information)
+1. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Symptoms & causes of GER & GERD [Internet]. Bethesda (MD): NIDDK; [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes)
+2. Katz PO, Dunbar KB, Schnoll-Sussman FH, Greer KB, Yadlapati R, Spechler SJ. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. Am J Gastroenterol. 2022;117(1):27-56. doi: [10.14309/ajg.0000000000001538](https://doi.org/10.14309/ajg.0000000000001538). PMID: [34807007](https://pubmed.ncbi.nlm.nih.gov/34807007/).
+3. National Health Service (NHS). Heart attack [Internet]. Londres: NHS; revisado el 31 mar 2026 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/heart-attack/)
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Enfermedad por reflujo gastroesofágico; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000265.htm)
+5. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Treatment for GER & GERD [Internet]. Bethesda (MD): NIDDK; [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment)
+6. Albarqouni L, Moynihan R, Clark J, Scott AM, Duggan A, Del Mar C. Head of bed elevation to relieve gastroesophageal reflux symptoms: a systematic review. BMC Fam Pract. 2021;22(1):24. doi: [10.1186/s12875-021-01369-0](https://doi.org/10.1186/s12875-021-01369-0). PMID: [33468060](https://pubmed.ncbi.nlm.nih.gov/33468060/).
+7. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Eating, diet, & nutrition for GER & GERD [Internet]. Bethesda (MD): NIDDK; [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition)
+8. Moayyedi P, Eikelboom JW, Bosch J, Connolly SJ, Dyal L, Shestakovska O, et al. Safety of Proton Pump Inhibitors Based on a Large, Multi-Year, Randomized Trial of Patients Receiving Rivaroxaban or Aspirin. Gastroenterology. 2019;157(3):682-691.e2. doi: [10.1053/j.gastro.2019.05.056](https://doi.org/10.1053/j.gastro.2019.05.056). PMID: [31152740](https://pubmed.ncbi.nlm.nih.gov/31152740/).

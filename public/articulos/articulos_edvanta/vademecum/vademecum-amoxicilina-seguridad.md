@@ -38,6 +38,13 @@ La seguridad de Amoxicilina se lee junto a su clase (Penicilina de amplio espect
 
 Contraindicada en hipersensibilidad a la amoxicilina o a cualquier penicilina, y si hubo una reacción inmediata grave (como anafilaxia) a otro betalactámico: cefalosporinas, carbapenémicos o monobactámicos [1].
 
+- Reacciones de hipersensibilidad graves y a veces mortales, incluido el síndrome de Kounis: preguntar siempre por alergias previas a betalactámicos [1].
+- Convulsiones: más riesgo con función renal alterada, dosis altas o epilepsia [1].
+- Eritema febril generalizado con pústulas al inicio: suspender y no volver a usarla [1].
+- Evitar si se sospecha mononucleosis infecciosa: puede causar erupción [1].
+- Diarrea intensa durante o después del tratamiento: suspender y consultar; no usar antidiarreicos que frenan el intestino [1].
+- Con dosis altas, beber suficiente líquido para evitar la cristaluria [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -47,6 +54,8 @@ Contraindicada en hipersensibilidad a la amoxicilina o a cualquier penicilina, y
 | Probenecid | Aumenta y prolonga los niveles de amoxicilina | No recomendado [1] |
 | Alopurinol | Más reacciones alérgicas en la piel | Vigilar [1] |
 | Tetraciclinas y bacteriostáticos | Pueden interferir con su efecto bactericida | Evitar la combinación [1] |
+| Anticoagulantes orales (warfarina, acenocumarol) | Casos de aumento del INR | Controlar el INR al iniciar y al retirar; puede requerir ajuste [1] |
+| Metotrexato | Menos excreción y más toxicidad | Vigilar la toxicidad [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,6 +68,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: los datos no indican más malformaciones; puede usarse si el beneficio supera el riesgo [1].
+- Lactancia: pasa a la leche en pequeña cantidad; el bebé puede tener diarrea, hongos o sensibilizarse. Usar solo tras valorar beneficio y riesgo [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -87,3 +97,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Amoxicilina](/vademecum/amoxicilina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Clamoxyl 500 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/50239/FT_50239.html](https://cima.aemps.es/cima/dochtml/ft/50239/FT_50239.html)

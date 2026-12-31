@@ -43,6 +43,15 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Enfermedad pulmonar intersticial o neumonitis graves, a veces mortales: interrumpir ante disnea, tos o fiebre nuevas y suspender de forma definitiva si se confirma [1].
+- Prolongación del QTc: si supera 500 ms en al menos 2 ECG, interrumpir hasta que baje de 481 ms [1].
+- Disminución de la fracción de eyección del ventrículo izquierdo [1].
+- Síndrome de Stevens-Johnson, necrólisis epidérmica tóxica o anemia aplásica: suspender de forma definitiva [1].
+- Queratitis: derivar pronto al oftalmólogo si hay ojo rojo, dolor o visión borrosa [1].
+- Miositis y rabdomiólisis: preguntar por dolor o debilidad muscular [1].
+- Reactivación de la hepatitis B, con riesgo de insuficiencia hepática [1].
+- Evitar en el síndrome de QT largo congénito; electrocardiograma y electrolitos si hay insuficiencia cardíaca u otros medicamentos que prolongan el QT [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -51,6 +60,9 @@ Advertencias principales:
 | --- | --- | --- |
 | Inductores potentes del CYP3A4 (rifampicina, carbamazepina, fenitoína, hierba de San Juan) | Disminuyen la exposición al osimertinib | Evitar el uso concomitante [1] |
 | Sustratos de BCRP y de la glicoproteína P (por ejemplo, rosuvastatina) | El osimertinib puede aumentar su exposición | Vigilar la toxicidad del otro medicamento [1] |
+| Hierba de San Juan | Disminuye la exposición al osimertinib | Contraindicada [1] |
+| Inductores moderados del CYP3A4 (bosentán, efavirenz, modafinilo) | También pueden disminuir la exposición | Evitar si es posible o usar con precaución [1] |
+| Digoxina, dabigatrán y aliskireno | Puede aumentar su exposición (glicoproteína P) | Vigilar de cerca los signos de toxicidad [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,6 +71,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, la erupción, la piel seca, la inflamación alrededor de las uñas, las llagas en la boca, el picor y la disminución del apetito [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos nueva, falta de aire o fiebre: puede ser inflamación del pulmón
+- Palpitaciones, mareo o desmayo
+- Ojo rojo, doloroso o visión borrosa
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +110,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Osimertinib](/vademecum/osimertinib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tagrisso 40 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1161086001/FT_1161086001.html](https://cima.aemps.es/cima/dochtml/ft/1161086001/FT_1161086001.html)

@@ -41,8 +41,18 @@ Contraindicaciones según la ficha técnica [1]:
 - Alergia a la abiraterona
 - Mujeres embarazadas o que puedan estarlo
 - Enfermedad grave del hígado (clase C de Child-Pugh)
+- Uso junto con radio-223, por más fracturas y tendencia a más mortalidad [1]
 
 Advertencias principales:
+
+- Hipertensión, hipopotasemia y retención de líquidos por exceso de mineralocorticoides: monitorizar la presión arterial, el potasio y los líquidos [1].
+- Precaución en enfermedad cardiovascular; en riesgo de insuficiencia cardíaca, control cada 2 semanas los primeros tres meses y luego mensual [1].
+- Hepatotoxicidad: transaminasas al menos cada dos semanas durante tres meses y luego una vez al mes [1].
+- Hígado: hepatitis fulminante rara, a veces mortal. En insuficiencia hepática moderada solo si el beneficio supera claramente el riesgo [1].
+- Insuficiencia suprarrenal si se suspende la prednisona; en situaciones de estrés puede hacer falta más corticoide [1].
+- Miopatía y rabdomiólisis, sobre todo en los primeros 6 meses: precaución con medicamentos que las causan [1].
+- Hipoglucemia en diabéticos tratados con pioglitazona o repaglinida, e hiperglucemia por el corticoide: medir la glucosa con frecuencia [1].
+- Contraindicada junto con radio-223, por más fracturas y tendencia a más mortalidad. El radio-223 no se inicia hasta al menos 5 días después de la última dosis de abiraterona con prednisona [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -53,6 +63,10 @@ Advertencias principales:
 | Alimentos | Aumentan significativamente la absorción | Tomar en ayunas según la pauta de la ficha [1] |
 | Inductores potentes del CYP3A4 | Reducen la exposición a abiraterona | Evitar salvo que no exista alternativa [1] |
 | Sustratos del CYP2D6 (dextrometorfano) | El AUC del dextrometorfano aumentó unas 2,9 veces | Precaución con sustratos de margen estrecho [1] |
+| Radio-223 | Más fracturas y tendencia a más mortalidad | Contraindicado [1] |
+| Espironolactona | Se une al receptor de andrógenos y puede subir el PSA | No recomendada [1] |
+| Pioglitazona, repaglinida | Sube su exposición (CYP2C8), con riesgo de hipoglucemia | Vigilar la glucosa [1] |
+| Medicamentos que prolongan el QT | La deprivación de andrógenos prolonga el QT | Precaución [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -61,6 +75,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la hinchazón de las piernas, el potasio bajo, la presión alta, la infección urinaria y la elevación de las enzimas del hígado [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Debilidad muscular, calambres o palpitaciones: pueden indicar potasio bajo
+- Piel u ojos amarillos, orina oscura o dolor en el lado derecho del abdomen
+- Falta de aire o hinchazón que aumenta
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -95,3 +113,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Abiraterona](/vademecum/abiraterona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Zytiga 500 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/111714003/FT_111714003.html](https://cima.aemps.es/cima/dochtml/ft/111714003/FT_111714003.html)

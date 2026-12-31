@@ -38,20 +38,20 @@ Dentro de Antibióticos de uso ambulatorio y hospitalario, Ciprofloxacino se dis
 
 ## Farmacoquímica y farmacodinamia
 
-El ciprofloxacino es el ácido 1-ciclopropil-6-fluoro-1,4-dihidro-4-oxo-7-(1-piperazinil)-3-quinolincarboxílico (C17H18FN3O3, peso molecular 331,4); en las tabletas se usa como clorhidrato monohidrato [2,3].
+El ciprofloxacino es el ácido 1-ciclopropil-6-fluoro-1,4-dihidro-4-oxo-7-(1-piperazinil)-3-quinolincarboxílico (C17H18FN3O3, peso molecular 331,4); en las tabletas se usa como clorhidrato monohidrato [1,2].
 
-Su nombre químico describe la estructura: un núcleo de 4-quinolona con ácido carboxílico en la posición 3, flúor en la posición 6, ciclopropilo en el nitrógeno 1 y piperazina en la posición 7 [2].
+Su nombre químico describe la estructura: un núcleo de 4-quinolona con ácido carboxílico en la posición 3, flúor en la posición 6, ciclopropilo en el nitrógeno 1 y piperazina en la posición 7 [1].
 
-Es bactericida: inhibe la topoisomerasa de tipo II (ADN girasa) y la topoisomerasa de tipo IV, enzimas necesarias para la replicación, la transcripción, la reparación y la recombinación del ADN bacteriano [1].
+Es bactericida: inhibe la topoisomerasa de tipo II (ADN girasa) y la topoisomerasa de tipo IV, enzimas necesarias para la replicación, la transcripción, la reparación y la recombinación del ADN bacteriano [3].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Farmacocinética
 
-- Biodisponibilidad absoluta de 70 a 80 % [1].
-- Semivida de 4 a 7 horas con función renal normal, y de hasta 12 horas en la insuficiencia renal grave [1].
-- Los cationes multivalentes, el sevelamer, el sucralfato y los antiácidos reducen su absorción; el calcio de una comida normal no la afecta de forma significativa [1].
-- Inhibe la CYP1A2 [1].
+- Biodisponibilidad absoluta de 70 a 80 % [3].
+- Semivida de 4 a 7 horas con función renal normal, y de hasta 12 horas en la insuficiencia renal grave [3].
+- Los cationes multivalentes, el sevelamer, el sucralfato y los antiácidos reducen su absorción; el calcio de una comida normal no la afecta de forma significativa [3].
+- Inhibe la CYP1A2 [3].
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 
@@ -91,3 +91,9 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Ciprofloxacino](/vademecum/ciprofloxacino), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Ciprofloxacin tablet, film coated [Internet]. Bethesda (MD): NLM; [actualizado 9 nov 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74e2dd24-5c6e-4dde-a2ab-f2d2e61734d8](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74e2dd24-5c6e-4dde-a2ab-f2d2e61734d8)
+2. National Center for Biotechnology Information. PubChem Compound Summary for CID 2764, Ciprofloxacin [Internet]. Bethesda (MD): National Library of Medicine (US); [citado 12 nov 2026]. Disponible en: [https://pubchem.ncbi.nlm.nih.gov/compound/2764](https://pubchem.ncbi.nlm.nih.gov/compound/2764)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ciprofloxacino Normon comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62300/FT_62300.html](https://cima.aemps.es/cima/dochtml/ft/62300/FT_62300.html)

@@ -8,7 +8,7 @@ Generado por `npm run auditar:pacientes -- --informe` sobre el sitio construido.
 | ficha | 301 | 1 | 301 | 0 |
 | herramienta | 3 | 0 | 3 | 0 |
 | reto | 14 | 3 | 14 | 0 |
-| articulo | 401 | 379 | 401 | 35 |
+| articulo | 401 | 379 | 401 | 17 |
 | comunidad | 23 | 23 | 23 | 0 |
 | ebook | 24 | 24 | 24 | 0 |
 | enfermedad | 9 | 9 | 9 | 3 |
@@ -35,39 +35,23 @@ Nada.
 
 Frases de artículos, enfermedades y fichas que hablan de curar, revertir o tomar una dosis. Muchas son correctas porque citan un estudio o una ficha técnica. Se revisan cuando cada página pasa por su reescritura con fuentes.
 
-- `/articulos/aceites-esenciales-tiroides-mitos`: «ínicos que lo respalden "El aceite de incienso revierte el hipotiroidismo" No hay evidencia de efecto so» · «iroideas "Aplicar aceite de clavo en el cuello cura la tiroides" Peligroso; el clavo es irritante dérmi» · «an la tiroides", "revierten el hipotiroidismo" o "desintoxican la glándula". Estas afirmaciones no están respald»
 - `/articulos/alimentacion-e-hipotiroidismo`: «ya no la tienes, la comida no puede fabricarla. Curar la tiroiditis de Hashimoto. La ATA aclara que no»
-- `/articulos/alimentos-para-bajar-la-presion-alta`: «a y señala que lo mejor es evitarlo. Productos «milagrosos»: ninguna infusión, cápsula o remedio reemplaza e»
-- `/articulos/amoxicilina-para-que-sirve`: «cuando el antibiótico altera la flora normal. Suspende el medicamento y consulta de urgencia si aparece hinchazón de la»
-- `/articulos/batido-antiinflamatorio-tiroides`: «arla. Variaciones de la receta Batido verde detox (más fibra) Añade 1/2 tallo de apio y 1/4 de pe»
+- `/articulos/aminoglucosidos-antibioticos`: «d: riñón, oído y músculo Riñón. El daño suele revertir si se detecta pronto y se ajusta la dosis 1 . O»
+- `/articulos/antibioticos-para-que-sirven-tipos`: «ven, tipos y cuándo no usarlos Qué infecciones curan los antibióticos y cuáles no, qué tipos hay con e»
 - `/articulos/caida-del-cabello-despues-de-tiroidectomia`: «enar» la caída. Comprar suplementos o productos milagrosos sin evaluación, sobre todo los de biotina en dosi»
-- `/articulos/caida-del-cabello-y-tiroides`: «tratamiento de la causa. Los aceites y champús milagrosos no curan la alopecia. Guía relacionada — Guí»
-- `/articulos/calcio-y-vitamina-d-osteoporosis`: «ndada. El exceso sí es riesgoso. «La vitamina D cura la osteoporosis»: ayuda a absorber calcio y reduce c»
-- `/articulos/cambios-de-peso-e-hipotiroidismo`: «ayunos extremos sin evaluación; suplementos “quema grasa”; comparar tu cuerpo con redes sociales; culp»
-- `/articulos/colesterol-alto-sintomas-y-causas`: «sica y, cuando está indicado, medicamentos. Si se suspende el tratamiento sin indicación, el LDL suele volver a subir. ¿P»
-- `/articulos/como-bajar-de-peso-de-forma-saludable`: «fuerza ayudan a no perder músculo. Las «dietas milagro» y los productos sin registro sanitario son un ri»
+- `/articulos/cambio-de-marca-levotiroxina`: «arlo bien (Caso inventado para ilustrar.) Marta toma 112 mcg y en marzo le entregaron otra marca. Al mes estab»
 - `/articulos/como-consultar-registro-sanitario-invima`: «erta, aunque el producto tenga número Promete curar enfermedades. Un suplemento no puede hacerlo. S» · «egistro sanitario . Antes de comprar un producto «milagroso», búscalo en las alertas. Qué hacer si el produ»
-- `/articulos/como-evaluar-consejos-de-alimentacion-para-hashimoto`: «suplementos de yodo o selenio en dosis altas; “detox”; dietas basadas solo en jugos; productos que»
-- `/articulos/curso-entrevista-farmaceutica-avanzada-comunicacion-clinica`: «que sabe entrevistar es un farmacéutico que sabe curar. También te puede interesar: Entrevista f»
-- `/articulos/deficit-calorico-como-calcularlo`: «rmulas tienen un margen de error. Tu peso real es la mejor guía. Sobrestimar lo que quema el ejercicio: los rel»
-- `/articulos/dieta-antiinflamatoria-hashimoto`: «o para Hashimoto. Señales de alarma promete curar Hashimoto; elimina muchos grupos de alimentos s» · «evotiroxina; vende suplementos costosos; usa “detox” o “intolerancia” sin pruebas; no incluye segui»
-- `/articulos/dieta-para-enfermedad-renal-cronica`: «tación deportiva y bebidas energizantes. Dietas milagro, ayunos prolongados y planes muy restrictivos.»
+- `/articulos/conciliacion-medicamentosa`: «es intencional y queda escrita. Hay que recordar revertirla al egreso para que el paciente no duplique. 3: No»
 - `/articulos/dieta-para-la-gastritis`: «a y calabacín. Mitos frecuentes «La leche cura la gastritis.» No es un tratamiento, y ninguna de la»
 - `/articulos/eculizumab-para-que-sirve`: «Orina oscura, cansancio o dolor abdominal si se suspende el tratamiento Ronchas o dificultad para respirar durante la i»
-- `/articulos/fibromialgia-sintomas-y-tratamiento`: «poso prolongado. Dietas extremas o suplementos «milagro». Mensajes del tipo «es solo estrés» o «tienes»
-- `/articulos/hepatitis-c-sintomas-tratamiento-y-medicamentos`: «máquinas de afeitar ni cepillos de dientes [1]. Curarte no da inmunidad: evita las situaciones de riesgo»
-- `/articulos/homeopatia-funciona-evidencia`: «ustancia que produce síntomas en una persona sana curaría síntomas parecidos en una enferma. Las diluci» · «ización. Que un producto tenga registro sanitario garantiza aspectos de calidad, pero no que sea eficaz para»
-- `/articulos/invima-alerta-14-suplementos-sin-registro`: «patrón que se repite Los productos que prometen curar enfermedades crónicas y se venden por redes socia»
-- `/articulos/leer-etiqueta-suplemento-hashimoto`: «lda la promesa? Señales de alarma promete curar Hashimoto; pide suspender la levotiroxina; no» · «explicar; usa testimonios sin permiso; vende “resultados garantizados”. Guía relacionada — Guía digital de pago N» · «esas: “equilibra la tiroides”, “cura Hashimoto”, “detox”. Ingredientes que requieren atención Ing»
-- `/articulos/linfoma-no-hodgkin-sintomas-tratamiento-y-medicamentos`: «a no Hodgkin tiene cura? La quimioterapia puede curar muchos tipos de linfoma de alto grado. Los de baj»
-- `/articulos/lista-de-compras-hipotiroidismo`: «special”; suplementos de yodo sin indicación; detox; dietas de eliminación; productos con promesa»
-- `/articulos/medicamentos-genericos-vs-de-marca`: «n iguales? Qué es un medicamento genérico, qué garantiza la bioequivalencia, qué exige la norma colombiana»
-- `/articulos/pastillas-para-adelgazar-riesgos`: «sultados rápidos «sin dieta ni ejercicio». Dice curar varias enfermedades a la vez: diabetes, presión,» · «el número no aparece en el INVIMA. Afirma ser «100 % natural, sin efectos secundarios». Qué se ha encontra» · «parece en el INVIMA. Afirma ser «100 % natural, sin efectos secundarios». Qué se ha encontrado escondido en estos pro»
-- `/articulos/plantas-medicinales-interacciones-medicamentos`: «las promesas de curación. Los productos que dicen curar diabetes, artritis o cáncer suelen ser fraudulent»
-- `/articulos/preguntas-control-cancer-de-tiroides`: «áncer no volverá. Que una dieta o un suplemento reemplaza el tratamiento. Que puedes suspender la levotiroxina. Que un»
-- `/articulos/que-guia-de-feliz-sin-tiroides-elegir`: «ctualizado el 6 de noviembre de 2026 Elige la guía por la pregunta que tienes hoy, no por el título que suena más completo. Si acabas de recibir el diagnóstico, la priorida»
-- `/articulos/sintomas-de-diabetes-tipo-2`: «das), indican diabetes. La prediabetes se puede revertir con cambios de hábitos. Síntomas más frecuen»
-- `/articulos/vinagre-de-manzana-tiroides`: «edades que van desde la pérdida de peso hasta la "desintoxicación" del organismo, y en el contexto tiroideo circu» · «lera el metabolismo", "equilibra las hormonas" o "desintoxica la tiroides" carecen de respaldo científico. Si»
+- `/articulos/gestion-integral-farmacoterapia-fundamentos`: «oglucemia prolongada 9 Metformina Seguridad Toma 1.700 mg; con filtración entre 30 y 44, la dosis máxima di»
+- `/articulos/homeopatia-funciona-evidencia`: «lar». Algo que causa síntomas en una persona sana curaría síntomas parecidos en una enferma. «Entre men»
+- `/articulos/leer-etiqueta-suplemento-hashimoto`: «bes parar. Frases que son una bandera roja «Cura el Hashimoto» o «revierte la tiroiditis». «Deja la» · «e son una bandera roja «Cura el Hashimoto» o «revierte la tiroiditis». «Deja la levotiroxina en 30 día» · «30 días». «Regula la tiroides», «desintoxica», «sin efectos secundarios». «Mezcla exclusiva» sin decir cuánto trae de c»
+- `/articulos/linfoma-no-hodgkin-sintomas-tratamiento-y-medicamentos`: «iempre de un ganglio 1 . La quimioterapia puede curar muchos linfomas de crecimiento rápido 1 . Los d»
+- `/articulos/moringa-beneficios-y-riesgos`: «el colesterol o el peso Sin efecto claro 3 . Cura el cáncer Solo hay pruebas de laboratorio y en anim» · «hay pruebas de laboratorio y en animales 1 . «Desintoxica» No hay estudios que lo muestren. De eso se enca»
+- `/articulos/plantas-medicinales-interacciones-medicamentos`: «cambia, sabrás por qué. Huye de lo que promete curar la diabetes, la artritis o el cáncer. Si algo r»
+- `/articulos/reflujo-gastroesofagico-sintomas`: «meprazol, lansoprazol Los más eficaces. Ayudan a sanar el esófago 5 Si tienes los síntomas típicos y n»
+- `/articulos/sulfonamidas-antibioticos`: «e cubra y protector solar. Cuándo pedir ayuda Suspende el medicamento y ve a urgencias, o llama al 123, si aparecen amp»
 - `/enfermedades/hashimoto`: «s pacientes Creer que una dieta especial puede "curar" la autoinmunidad. Gastar dinero en suplementos» · «nidad. Gastar dinero en suplementos que prometen revertir el Hashimoto sin evidencia científica. No tratar»
 - `/enfermedades/nutricion-tiroidea`: «eer que un "licuado verde" o un "jugo detox" va a curar la tiroides. Gastar en suplementos costosos sin» · «bolismo. Creer que un "licuado verde" o un "jugo detox" va a curar la tiroides. Gastar en suplementos c»
 - `/enfermedades/salud-metabolica`: «on resistencia a la insulina). Usar suplementos "quemagrasa" o "aceleradores metabólicos" sin evidencia ni su»

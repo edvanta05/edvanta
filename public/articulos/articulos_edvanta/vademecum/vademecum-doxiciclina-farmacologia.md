@@ -56,7 +56,7 @@ Cubre rickettsias, Mycoplasma, Chlamydia, espiroquetas, Helicobacter pylori y al
 | Concentración máxima | 2 a 3 horas [1] |
 | Unión a proteínas | Alta [1] |
 | Metabolismo | Hepático parcial [1] |
-| Semivida | 16 a 22 horas [1] |
+| Semivida | 12 a 22 horas [1] |
 | Eliminación | Biliar y renal [1] |
 | Insuficiencia renal | No requiere ajuste en la mayoría de los casos [1] |
 
@@ -98,3 +98,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Doxiciclina](/vademecum/doxiciclina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Doxiciclina Normon 100 mg comprimidos recubiertos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/47077/FT_47077.html](https://cima.aemps.es/cima/dochtml/ft/47077/FT_47077.html)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04)

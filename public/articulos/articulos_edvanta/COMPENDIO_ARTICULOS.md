@@ -912,7 +912,7 @@ Antes de aumentar la dosis ante una TSH elevada, conviene revisar cómo se toma 
 <!-- ARTÍCULO 4: que-es-atencion-farmaceutica.md -->
 
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Qué es la atención farmacéutica
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/categoria/atencion-farmaceutica) > Qué es la atención farmacéutica
 
 **Categoría:** Atención Farmacéutica  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
@@ -1308,7 +1308,7 @@ Utiliza esta secuencia en cada revisión:
 <!-- ARTÍCULO 5: diferencia-prm-rnm.md -->
 
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > PRM y RNM
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/categoria/atencion-farmaceutica) > PRM y RNM
 
 **Categoría:** Atención Farmacéutica  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
@@ -1714,7 +1714,7 @@ Para cada caso, completa:
 <!-- ARTÍCULO 6: conciliacion-medicamentosa.md -->
 
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Conciliación medicamentosa
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/categoria/atencion-farmaceutica) > Conciliación medicamentosa
 
 **Categoría:** Atención Farmacéutica  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  

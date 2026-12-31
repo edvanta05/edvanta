@@ -205,11 +205,11 @@ El NHLBI considera crónico el insomnio que ocurre 3 o más noches por semana, d
 - [Despertares nocturnos y tiroides: qué contar en consulta](/articulos/despertares-nocturnos-tiroides)
 - [Niebla mental e hipotiroidismo: qué observaciones pueden ayudar](/articulos/niebla-mental-e-hipotiroidismo)
 
-## Fuentes
+## Referencias
 
-1. American Thyroid Association. Hyperthyroidism. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/hyperthyroidism/)
-2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos, sección 4.8. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
-3. National Heart, Lung, and Blood Institute (NHLBI). Insomnio: ¿qué es el insomnio? Consultada el 12 de diciembre de 2026. [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/insomnio)
-4. NHLBI. Insomnia: Causes and Risk Factors. Consultada el 12 de diciembre de 2026. [nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/insomnia/causes)
-5. NHLBI. Insomnio: tratamiento. Consultada el 12 de diciembre de 2026. [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/insomnio/tratamiento)
-6. American Thyroid Association. Adult Hypothyroidism. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/hypothyroidism/)
+1. American Thyroid Association. Hyperthyroidism [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/hyperthyroidism/)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos, sección 4.8 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+3. National Heart, Lung, and Blood Institute (NHLBI). Insomnio: ¿qué es el insomnio? [Internet]. [citado 12 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/insomnio)
+4. NHLBI. Insomnia: Causes and Risk Factors [Internet]. [citado 12 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/insomnia/causes)
+5. NHLBI. Insomnio: tratamiento [Internet]. [citado 12 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/insomnio/tratamiento)
+6. American Thyroid Association. Adult Hypothyroidism [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/hypothyroidism/)

@@ -1,53 +1,78 @@
-**En su reunión del 12 al 15 de octubre de 2026, el comité de medicamentos humanos de la EMA (CHMP) recomendó autorizar Kizfizo (temozolomida), de Orphelia Pharma, un medicamento híbrido y huérfano para adultos con glioblastoma multiforme y niños con glioma maligno.**
+**Kizfizo es temozolomida en suspensión oral de 40 mg/mL, para tumores cerebrales, y fue autorizada en Europa el 17 de diciembre de 2026 [1].** Su ventaja es práctica: permite medir dosis pequeñas en niños desde 1 año y en personas que no pueden tragar cápsulas. En Colombia solo encontramos cápsulas con registro [2].
 
-## Lo que recomendó el CHMP
-
-- **Medicamento:** Kizfizo (temozolomida), de Orphelia Pharma.
-- **Para quién:** adultos con glioblastoma multiforme y niños con glioma maligno.
-- **Tipo:** medicamento híbrido y huérfano.
-- **Próximo paso:** la Comisión Europea decide sobre la autorización.
+Abrir una cápsula de quimioterapia para dársela a un niño expone a quien la prepara y hace incierta la dosis. Los cálculos por superficie corporal y la validación de estas fórmulas son parte del [curso de Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica).
 
 ## Qué es un medicamento híbrido
 
-Es un medicamento cuya solicitud se apoya en parte en los estudios de un medicamento de referencia ya autorizado y en parte en datos nuevos. Se usa cuando el producto se parece a uno existente pero tiene una diferencia relevante, como otra concentración, otra forma farmacéutica u otra vía de administración. La EMA no detalla en su resumen cuál es la diferencia en este caso.
+Es una solicitud que se apoya en parte en los estudios de un producto ya autorizado, aquí Temodal, y en parte en datos nuevos. La EMA sí explica las dos diferencias [3]:
 
-## Qué es la temozolomida
+- **Forma y concentración:** suspensión de 40 mg/mL en lugar de cápsulas.
+- **Edad:** también cubre niños de 1 a menos de 3 años.
 
-Es un agente alquilante oral que daña el ADN de las células tumorales. Es uno de los pilares del tratamiento del glioblastoma, el tumor cerebral maligno primario más frecuente en adultos, junto con la cirugía y la radioterapia.
+No es un genérico, porque cambia la forma farmacéutica. Tampoco es un medicamento nuevo: el principio activo es el de siempre.
 
-## Por qué importa en los niños
+## Para quién está indicada
 
-Muchos medicamentos oncológicos se desarrollan para adultos y luego se adaptan a los niños con dificultad: las dosis se calculan por superficie corporal y no siempre hay presentaciones adecuadas. Las empresas que trabajan en formulaciones pediátricas buscan resolver ese vacío, y las autorizaciones de medicamentos huérfanos e híbridos facilitan ese camino.
+| Situación | Edad |
+|---|---|
+| Glioblastoma recién diagnosticado, con radioterapia y después sola | Adultos |
+| Glioma maligno que reaparece o avanza | Desde 1 año |
 
-## El papel del químico farmacéutico
+Fuente de la tabla: EMA [3].
 
-La temozolomida es un citotóxico: su manipulación requiere precauciones para quien la prepara y la administra, y su dosis exige una verificación cuidadosa, sobre todo en pediatría. El seguimiento de los hemogramas y de las náuseas es parte del cuidado del paciente.
+## Cómo se demostró que equivale a la cápsula
+
+Se comparó en 36 adultos con tumores cerebrales. La cantidad total que llegó a la sangre fue el 97 % de la obtenida con la cápsula, y el pico, el 108 % [4]. Ambos valores están dentro de lo que se acepta como bioequivalente.
+
+Ese estudio responde si llega la misma cantidad de medicamento. No vuelve a probar que el tratamiento funciona: eso ya se sabía de la temozolomida.
+
+## Cinco puntos que evitan errores
+
+1. **Escriba la dosis en miligramos y en mililitros.** 40 mg son 1 mL. Confundirlos multiplica la dosis por 40.
+2. **Agite 60 segundos con fuerza.** Si queda depósito, otros 30 segundos. Si no, las primeras dosis salen débiles y las últimas concentradas [1].
+3. **En ayunas**, despacio y hacia la mejilla. No se repite la dosis si el paciente vomita [1].
+4. **Nevera, entre 2 y 8 °C.** Una vez abierto, el frasco dura 9 días [1].
+5. **Jeringa correcta.** Trae dos: la de 5 mL y la de 10 mL. Muéstrele al cuidador cuál usar. La ficha pide que el farmacéutico escriba la dosis en mL en la caja [1].
+
+También puede pasar por sonda de alimentación de calibre 6 French o mayor, con lavado de 15 mL de agua antes y después [1].
+
+La temozolomida baja las defensas y las plaquetas. Los controles de sangre no se saltan, y fiebre o sangrado obligan a ir a urgencias.
 
 ## Qué significa para Colombia
 
-La recomendación del CHMP aplica en la Unión Europea. En Colombia, el registro sanitario de cada producto se consulta en la [base del INVIMA](https://www.invima.gov.co/consulta-registros-sanitarios).
+Hay registros vigentes de cápsulas de 5, 20, 100, 140 y 250 mg de varios fabricantes [2]. Con esas presentaciones se cubren muchas dosis, pero no todas las de un niño pequeño.
+
+**Si recibe una fórmula pediátrica:**
+
+- Recalcule la superficie corporal con el peso y la talla de esa semana.
+- Revise qué combinación de cápsulas se acerca a la dosis y confírmela con el oncólogo.
+- No abra cápsulas en la farmacia ni le pida a la familia que lo haga en casa.
+- Si no hay forma segura de dar la dosis, lleve el caso a la central de mezclas o a la institución que trata al niño.
+- Entregue por escrito cuántas cápsulas de cada color se toman por día. Mezclar concentraciones es una fuente conocida de error.
 
 ## Preguntas frecuentes
 
-### ¿Qué es Kizfizo?
+### ¿Kizfizo cura el glioblastoma?
 
-Un medicamento híbrido de temozolomida recomendado en Europa para adultos con glioblastoma y niños con glioma maligno.
+No. Con radioterapia, la temozolomida prolonga la supervivencia [3].
 
-### ¿Qué es un medicamento híbrido?
+### ¿Puede manipularla una mujer embarazada?
 
-Uno cuya autorización se apoya en parte en los estudios de un medicamento de referencia y en parte en datos nuevos.
+No debe. Tampoco quien amamanta o planea un embarazo. Los demás cuidadores usan guantes desechables y se lavan las manos antes y después [1].
 
-### ¿Cómo actúa la temozolomida?
+### ¿Se puede cambiar de cápsula a suspensión?
 
-Es un agente alquilante que daña el ADN de las células tumorales.
+Solo con nueva fórmula y con la dosis recalculada en mililitros.
 
-## Fuentes primarias
+### ¿Qué curso enseña a validar quimioterapia?
 
-- **Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 October 2026.** European Medicines Agency (EMA). https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2026 (consultado el 12 de noviembre de 2026).
+El [curso de Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica): validación de la fórmula, superficie corporal, mielosupresión y quimioterapia oral. Son 20 horas en línea, COP 100.000 durante los primeros 7 días y COP 143.000 después, con certificado de educación informal. Como apoyo de consulta está el [vademécum de quimioterapia y soporte](/ebooks/vademecum-oncologia-quimioterapia-y-soporte).
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Curso gratuito de Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica)
-- [Curso gratuito de Farmacología Oncológica](/curso-de-farmacologia-oncologica)
+1. European Commission. Commission implementing decision C(2026) 9636 of 17 December 2026 granting marketing authorisation for Kizfizo (temozolomide): annex I, summary of product characteristics [Internet]. Bruselas: Union Register of medicinal products; 2026 [citado 31 dic 2026]. Disponible en: [ec.europa.eu](https://ec.europa.eu/health/documents/community-register/2026/20261217171465/anx_171465_en.pdf)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+3. European Medicines Agency (EMA). Kizfizo (temozolomida): EPAR [Internet]. Ámsterdam: EMA; 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/kizfizo)
+4. Ducray F, Ramirez C, Robert M, Fontanilles M, Bronnimann C, Chinot O, et al. A Multicenter Randomized Bioequivalence Study of a Novel Ready-to-Use Temozolomide Oral Suspension vs. Temozolomide Capsules. Pharmaceutics. 2023;15(12). doi: [10.3390/pharmaceutics15122664](https://doi.org/10.3390/pharmaceutics15122664). PMID: [38140005](https://pubmed.ncbi.nlm.nih.gov/38140005/).

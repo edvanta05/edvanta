@@ -12,9 +12,13 @@
  * cálculo y redondeados. LEADER se hizo con hasta 1,8 mg en diabetes tipo 2: la
  * clase no lo extiende a la dosis de 3,0 mg para manejo del peso.
  *
+ * La indicación colombiana sale del concepto del INVIMA de 2026: reducir el
+ * riesgo de muerte cardiovascular, no el infarto ni el ataque cerebrovascular
+ * no fatales.
+ *
  * Camilo y los profesionales de esta clase son ficticios.
  */
-import { GIUGLIANO, EMA_DIABETES, EMA_PESO, SATTAR, BADVE, SHAMAN } from './fuentes.mjs';
+import { GIUGLIANO, EMA_DIABETES, EMA_PESO, SATTAR, BADVE, SHAMAN, INVIMA_DIABETES_2026 } from './fuentes.mjs';
 import { CARDIOVASCULAR } from './presentaciones.mjs';
 
 export default {
@@ -73,7 +77,7 @@ export default {
       { titulo: 'Resultados', icono: 'BarChart3', nodos: ['Eventos mayores: 0,87', 'Muerte cardiovascular: 0,78', 'Muerte por cualquier causa: 0,85'] },
       { titulo: 'Para quién', icono: 'Users', nodos: ['Enfermedad cardiovascular establecida', 'Sin enfermedad previa: no demostrado', 'Metaanálisis de la clase'] },
       { titulo: 'Riñón y otros', icono: 'Droplets', nodos: ['Menos albuminuria', 'Retinopatía sin diferencia', 'Más 2 a 3 latidos por minuto'] },
-      { titulo: 'Límites del mensaje', icono: 'ShieldCheck', nodos: ['No es el producto para el peso', 'Infarto solo: sin diferencia', 'Manda el registro sanitario'] },
+      { titulo: 'Límites del mensaje', icono: 'ShieldCheck', nodos: ['No es el producto para el peso', 'Infarto y ataque cerebrovascular solos: no demostrado', 'Manda el registro sanitario'] },
     ],
   },
   secciones: [
@@ -126,10 +130,10 @@ export default {
     {
       titulo: 'Lo que puedes afirmar en la visita',
       parrafos: [
-        'Puedes decir que, en adultos con diabetes tipo 2 y alto riesgo cardiovascular, la liraglutida redujo un 13 % los eventos cardiovasculares mayores. También que redujo la muerte cardiovascular y la muerte por cualquier causa [2]. Siempre con la población, la dosis de hasta 1,8 mg y el tiempo de seguimiento.',
-        'No puedes decir que reduce los infartos por sí solos, porque ese componente no fue significativo [2]. Tampoco que el beneficio aplica igual a todo paciente con diabetes. En quienes no tenían enfermedad previa no se demostró [1].',
+        'Puedes decir que, en adultos con diabetes tipo 2 y alto riesgo cardiovascular, la liraglutida redujo un 13 % los eventos cardiovasculares mayores. También que redujo la muerte cardiovascular y la muerte por cualquier causa [2]. Siempre con la población, la dosis de hasta 1,8 mg y el tiempo de seguimiento. La indicación en Colombia es más estrecha que el estudio. El INVIMA la aprobó para reducir el riesgo de muerte cardiovascular en esos pacientes, junto con otras medidas [7].',
+        'No puedes decir que reduce los infartos ni los ataques cerebrovasculares no fatales. Por separado, ninguno fue significativo [2]. El INVIMA lo escribió en la misma indicación: esa eficacia no se ha demostrado [7]. Tampoco que el beneficio aplica igual a todo paciente con diabetes. En quienes no tenían enfermedad previa no se demostró [1].',
         'Y no puedes llevar LEADER al producto de 3,0 mg para manejo del peso. En los estudios de ese programa hubo 6 eventos mayores con liraglutida y 10 con placebo [3]. Son tan pocos eventos que el dato es exploratorio y no sostiene un mensaje de protección cardiovascular.',
-        'Queda una regla para toda la unidad. Las fichas que cita esta clase son las europeas del producto de referencia. En Colombia, lo que se puede afirmar de cada producto depende de su registro sanitario. Vuelve a la internista de Bucaramanga: Camilo responde que el infarto por sí solo no bajó, pero sí la muerte cardiovascular, y le muestra el número.',
+        'Queda una regla para toda la unidad. Las fichas que cita esta clase son las europeas del producto de referencia. En Colombia, lo que se puede afirmar de cada producto depende de su registro sanitario. Vuelve a la internista de Bucaramanga: Camilo responde que en el infarto por sí solo la diferencia no fue significativa, pero en la muerte cardiovascular sí, y le muestra el número.',
       ],
     },
   ],
@@ -151,15 +155,14 @@ export default {
     },
     {
       tipo: 'grafico', despuesDe: 3, titulo: 'Eventos evitados por cada 1000 pacientes tratados',
-      alt: 'Barras horizontales: eventos cardiovasculares mayores, 19; muerte por cualquier causa, 14; muerte cardiovascular, 13; infarto no fatal, 8, sin diferencia significativa.',
+      alt: 'Barras horizontales: eventos cardiovasculares mayores, 19; muerte por cualquier causa, 14; muerte cardiovascular, 13.',
       eje: 'Eventos menos por cada 1000 pacientes durante el seguimiento',
       barras: [
         { etiqueta: 'Eventos cardiovasculares mayores', valor: 19, rotulo: '19', tono: 'bien' },
         { etiqueta: 'Muerte por cualquier causa', valor: 14, rotulo: '14', tono: 'bien' },
         { etiqueta: 'Muerte cardiovascular', valor: 13, rotulo: '13', tono: 'bien' },
-        { etiqueta: 'Infarto no fatal, sin diferencia significativa', valor: 8, rotulo: '8', tono: 'alerta' },
       ],
-      nota: 'Cálculo propio: diferencia entre los porcentajes de la ficha multiplicada por 10. El seguimiento fue de 3,5 a 5 años.',
+      nota: 'Cálculo propio: diferencia entre los porcentajes de la ficha multiplicada por 10. El seguimiento fue de 3,5 a 5 años. El infarto y el ataque cerebrovascular no fatales no están: su diferencia no fue significativa.',
       fuente: 'Ficha técnica europea de la liraglutida para diabetes tipo 2 [2].',
     },
     {
@@ -181,7 +184,7 @@ export default {
           pregunta: '¿Nombra un desenlace que fue significativo?',
           respuestas: [
             { cuando: 'Combinado o mortalidad', hacer: 'Puedes decirlo con su cociente de riesgo [2].', tono: 'bien' },
-            { cuando: 'Infarto o ataque cerebrovascular solos', hacer: 'No fueron significativos: no los afirmes [2].', tono: 'alerta' },
+            { cuando: 'Infarto o ataque cerebrovascular solos', hacer: 'No fueron significativos y el INVIMA lo aclara en la indicación: no los afirmes [2,7].', tono: 'alerta' },
           ],
         },
         {
@@ -270,7 +273,7 @@ export default {
     ],
   },
   errores: [
-    { error: 'Decir que la liraglutida reduce los infartos.', correccion: 'En LEADER, el infarto no fatal tuvo un cociente de 0,88, con un intervalo que cruza el 1. Lo que bajó fue el desenlace combinado y la muerte cardiovascular [2].' },
+    { error: 'Decir que la liraglutida reduce los infartos o los ataques cerebrovasculares.', correccion: 'En LEADER, el infarto no fatal tuvo un cociente de 0,88 y el ataque cerebrovascular no fatal, de 0,89, con intervalos que cruzan el 1. Lo que bajó fue el desenlace combinado y la muerte cardiovascular [2]. El INVIMA lo aclara en la indicación [7].' },
     { error: 'Dar solo el 13 % de reducción relativa.', correccion: 'Acompáñalo de la diferencia absoluta: 1,9 puntos durante un seguimiento de 3,5 a 5 años [2].' },
     { error: 'Usar LEADER para promover el producto de 3,0 mg para el peso.', correccion: 'LEADER usó hasta 1,8 mg en diabetes tipo 2. En el programa de peso hubo apenas 16 eventos mayores en total [3].' },
     { error: 'Afirmar que el beneficio es igual en todo paciente con diabetes.', correccion: 'Quedó demostrado con enfermedad cardiovascular previa. Sin ella, el cociente fue de 1,20 y no fue significativo [1].' },
@@ -284,16 +287,16 @@ export default {
     { objetivo: 3, pregunta: '¿Qué cociente tuvo LEADER en pacientes sin enfermedad cardiovascular previa?', respuesta: '1,20, con un intervalo de 0,86 a 1,67: no significativo.' },
     { objetivo: 3, pregunta: '¿Cuánto redujeron los agonistas de la clase los eventos mayores en el metaanálisis de 2021?', respuesta: 'Un 14 %, en ocho estudios.' },
     { objetivo: 4, pregunta: '¿Cuántos eventos mayores hubo en el programa de manejo del peso?', respuesta: '6 con liraglutida y 10 con placebo: un dato exploratorio.' },
-    { objetivo: 4, pregunta: '¿Qué decide lo que se puede afirmar de un producto en Colombia?', respuesta: 'La información aprobada en su registro sanitario.' },
+    { objetivo: 4, pregunta: '¿Qué decide lo que se puede afirmar de un producto en Colombia?', respuesta: 'La información aprobada en su registro sanitario. Para el corazón, el INVIMA aprobó reducir el riesgo de muerte cardiovascular en adultos con diabetes tipo 2 y alto riesgo.' },
   ],
   resumen: [
     'LEADER comparó liraglutida de hasta 1,8 mg con placebo en 9340 adultos con diabetes tipo 2 de alto riesgo, sumada al cuidado estándar [2].',
     'Redujo los eventos cardiovasculares mayores con un cociente de 0,87, la muerte cardiovascular con 0,78 y la muerte por cualquier causa con 0,85 [2].',
     'En absoluto fueron 1,9 puntos menos de eventos mayores: unas 53 personas tratadas para evitar uno durante el seguimiento [2].',
-    'El beneficio quedó demostrado en enfermedad cardiovascular establecida; el infarto solo, el ataque cerebrovascular y la retinopatía no mostraron diferencia [1,2].',
-    'LEADER no se traslada al producto de 3,0 mg para el peso, y en Colombia manda el registro sanitario de cada producto [3].',
+    'El beneficio quedó demostrado en enfermedad cardiovascular establecida; el infarto no fatal, el ataque cerebrovascular no fatal y la retinopatía, por separado, no mostraron diferencia [1,2].',
+    'LEADER no se traslada al producto de 3,0 mg para el peso [3]. En Colombia, la indicación es reducir el riesgo de muerte cardiovascular, sin eficacia demostrada para el infarto ni el ataque cerebrovascular no fatales [7].',
   ],
   presentaciones: CARDIOVASCULAR,
-  referencias: [GIUGLIANO, EMA_DIABETES, EMA_PESO, SATTAR, BADVE, SHAMAN],
+  referencias: [GIUGLIANO, EMA_DIABETES, EMA_PESO, SATTAR, BADVE, SHAMAN, INVIMA_DIABETES_2026],
   keywords: ['liraglutida y riesgo cardiovascular', 'estudio LEADER', 'LEADER liraglutida resultados', 'muerte cardiovascular', 'eventos cardiovasculares mayores', 'liraglutida diabetes tipo 2', 'agonistas del receptor de GLP-1', 'cociente de riesgo', 'reducción absoluta del riesgo', 'liraglutida y riñón', 'visita médica basada en evidencia'],
 };

@@ -36,7 +36,7 @@ La atención farmacéutica de Nitrofurantoína se apoya en su clase (Nitrofurano
 
 ## Indicaciones y contexto
 
-Tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años [1]. No está indicada en la pielonefritis ni en la profilaxis de infecciones urinarias recurrentes [1].
+Tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años [1]. No está indicada en hombres, en la pielonefritis ni en la profilaxis de infecciones urinarias recurrentes [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -46,7 +46,7 @@ Su principal valor clínico es conservar actividad frente a uropatógenos multir
 
 ## Situación regulatoria
 
-En Estados Unidos existe como macrocristales y monohidrato (Macrobid) [4].
+En Estados Unidos existe como macrocristales y monohidrato (Macrobid) [2].
 
 ## Atención farmacéutica
 
@@ -56,11 +56,11 @@ En Estados Unidos existe como macrocristales y monohidrato (Macrobid) [4].
 | Seguridad | Duración no mayor de 7 días; síntomas respiratorios, hepáticos o neurológicos; embarazo a término [1] |
 | Adherencia | Tomas con comida, con la frecuencia que indique la fórmula [1] |
 
-Problemas típicos: uso como profilaxis de meses (seguridad, contraindicado), indicación en sospecha de pielonefritis (indicación) y paciente mayor con función renal no evaluada (seguridad). Cada problema se registra según el modelo [5].
+Problemas típicos: uso como profilaxis de meses (seguridad, contraindicado), indicación en sospecha de pielonefritis (indicación) y paciente mayor con función renal no evaluada (seguridad). Cada problema se registra según el modelo [3].
 
 ## Experiencia farmacoterapéutica
 
-La experiencia del paciente orienta la educación [5,6]. Conviene explorar:
+La experiencia del paciente orienta la educación [3,4]. Conviene explorar:
 
 - Si ha tenido infecciones urinarias repetidas y espera «tomar algo para prevenirlas».
 - La alarma por el color de la orina, que es esperable [1].
@@ -93,3 +93,10 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Nitrofurantoína](/vademecum/nitrofurantoina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Furantoína 50 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html](https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html)
+2. National Library of Medicine (US). DailyMed: Macrobid (nitrofurantoin monohydrate/macrocrystalline) capsule [Internet]. Bethesda (MD): NLM; [actualizado 12 oct 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f270a9f-12a1-44d4-bc7e-873613555801](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f270a9f-12a1-44d4-bc7e-873613555801)
+3. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+4. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

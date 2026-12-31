@@ -1,109 +1,123 @@
-Los nitroimidazoles son una familia de antibióticos y antiparasitarios que incluye el metronidazol, el secnidazol y el tinidazol. Se usan en infecciones por bacterias anaerobias, vaginosis bacteriana, tricomoniasis, amebiasis y giardiasis. Su regla más famosa es evitar el alcohol durante el tratamiento y los días siguientes.
+Los nitroimidazoles son medicamentos que tratan a la vez bacterias que viven sin oxígeno y algunos parásitos. Los más usados son metronidazol, secnidazol y tinidazol. Se recetan en vaginosis bacteriana, tricomoniasis, amebiasis y giardiasis. Se diferencian en cuánto duran en el cuerpo y, por eso, en cuántas tomas necesitan.
 
 > **En resumen**
-> - Actúan sobre microorganismos que viven sin oxígeno y sobre algunos parásitos.
-> - El metronidazol es el más usado; el secnidazol tiene vida media más larga y permite dosis única.
-> - Se usan en vaginosis bacteriana, tricomoniasis, amebiasis, giardiasis, infecciones anaerobias y *H. pylori*.
-> - El alcohol produce una reacción tipo disulfiram.
-> - No se recomiendan en el primer trimestre del embarazo.
+> - Dañan el ADN de bacterias anaerobias y de ciertos parásitos.
+> - Metronidazol suele tomarse varios días; secnidazol, muchas veces en una sola toma.
+> - No tomes alcohol: espera 48 horas después de metronidazol [1] y 2 días después de secnidazol [2].
+> - Metronidazol está contraindicado en el primer trimestre del embarazo [1].
+> - Los tres están en el grupo de Acceso de la OMS [3].
 
 ## Qué son y cómo actúan
 
-Los nitroimidazoles son profármacos que se activan en microorganismos anaerobios y en protozoos. Dentro de la célula, el grupo nitro se reduce y forma radicales reactivos que dañan el ADN, las proteínas y otras moléculas esenciales. Por eso funcionan en ambientes con poco oxígeno y no en bacterias aerobias [1,2].
+Entran inactivos a la célula. En un ambiente sin oxígeno, el microbio les entrega electrones, los activa y quedan sustancias que rompen su ADN. Por eso no tienen acción directa sobre las bacterias que necesitan oxígeno [1], que son las que causan la mayoría de las cistitis y las faringitis.
 
-El metronidazol, el secnidazol y el tinidazol comparten el mecanismo, pero difieren en su farmacocinética. El secnidazol y el tinidazol tienen una vida media más larga, lo que permite esquemas de dosis única en algunas indicaciones [1,2].
+## Diferencias entre metronidazol, secnidazol y tinidazol
 
-## Clasificación y ejemplos
-
-| Fármaco | Vida media | Características | Usos típicos |
+| | [Metronidazol](/articulos/metronidazol-para-que-sirve) | [Secnidazol](/articulos/secnidazol-para-que-sirve) | Tinidazol |
 |---|---|---|---|
-| Metronidazol | 6 a 8 horas | Amplia experiencia; presentaciones orales, intravenosas y tópicas | Vaginosis, tricomoniasis, amebiasis, giardiasis, anaerobios, *H. pylori* |
-| Secnidazol | 17 a 29 horas | Dosis única en varias indicaciones; buena tolerancia | Vaginosis bacteriana, tricomoniasis, amebiasis, giardiasis |
-| Tinidazol | 12 a 14 horas | Dosis única; usado en parasitosis y vaginosis | Giardiasis, amebiasis, tricomoniasis, vaginosis bacteriana |
+| Duración | La más corta: vida media de 8 a 10 horas [1] | La más larga: 17 a 29 horas [4] | Más larga que la de metronidazol [5] |
+| Esquema | Varias tomas al día, por varios días | Dosis única en muchas indicaciones [4] | Una toma, o pocos días |
+| Vaginosis bacteriana | Primera opción de los CDC [5] | Alternativa [5] | Alternativa [5] |
+| Tricomoniasis | Primera opción de los CDC [5] | Dosis única: curó al 92 % de las mujeres en un ensayo [6] | Alternativa [5] |
+| Infecciones graves por anaerobios | Sí, también por vena | No es su uso | No es su uso habitual |
 
-## Espectro e indicaciones
+En la vaginosis bacteriana, una dosis de secnidazol curó igual que metronidazol en un metaanálisis de seis ensayos [7].
 
-Los nitroimidazoles cubren bacterias anaerobias como *Bacteroides*, *Clostridium*, *Fusobacterium* y *Peptostreptococcus*, y parásitos como *Trichomonas vaginalis*, *Entamoeba histolytica* y *Giardia lamblia* [1,2].
+## Para qué se usan
 
-Indicaciones frecuentes:
+- **Vaginosis bacteriana**, cuando hay síntomas.
+- **Tricomoniasis**, una infección de transmisión sexual.
+- **Amebiasis y giardiasis** [1].
+- **Infecciones por anaerobios:** abscesos, peritonitis e infecciones pélvicas. En las del abdomen se une a otro antibiótico, como ceftriaxona [8].
+- **Cirugía:** prevención de infección, junto con cefazolina [8].
+- **Diarrea por *Clostridioides difficile*:** la OMS lo incluye entre las primeras opciones [8].
+- ***Helicobacter pylori***, siempre combinado con otros medicamentos [1].
 
-- Vaginosis bacteriana.
-- Tricomoniasis urogenital, con tratamiento de la pareja.
-- Amebiasis intestinal y hepática.
-- Giardiasis.
-- Infecciones por anaerobios: peritonitis, abscesos, infecciones pélvicas y de heridas.
-- Profilaxis quirúrgica en cirugía colorrectal y ginecológica.
-- Erradicación de *Helicobacter pylori*, en combinación.
+No sirven para virus ni para hongos. De hecho, después de tomarlos puede aparecer una candidiasis vaginal.
 
-No sirven para infecciones virales, faringitis ni infecciones urinarias comunes.
+## Resistencia y fallas del tratamiento
 
-## Resistencia
+Que los síntomas sigan no siempre es resistencia: puede haber una reinfección u otro diagnóstico. En la giardiasis, una revisión de 2026 encontró que el primer tratamiento falló en cerca de 18 de cada 100 personas: 25 % con metronidazol y 9 % con secnidazol [9]. Son comparaciones entre estudios distintos, así que no prueban que uno sea mejor.
 
-La resistencia a nitroimidazoles es menos frecuente que en otras familias, pero se describe en *Bacteroides*, *Giardia* y *Trichomonas*. Se debe a una menor activación del profármaco, a bombas de expulsión o a cambios en el metabolismo del microorganismo [1,2]. El uso repetido e innecesario favorece la selección de cepas resistentes.
+Si no mejoras, vuelve a consulta. No repitas la dosis por tu cuenta: la ficha de metronidazol pide limitar la duración y los tratamientos repetidos [1].
 
 ## Efectos adversos
 
-- Náuseas, sabor metálico, dolor abdominal, diarrea y estreñimiento [1,2].
+- Náuseas, sabor metálico, dolor abdominal y diarrea.
 - Dolor de cabeza y mareo.
-- Orina oscura, un efecto esperado.
-- Candidiasis como sobreinfección.
-- Neuropatía periférica con tratamientos prolongados.
-- Raros pero graves: convulsiones, encefalopatía, pancreatitis, reacciones cutáneas graves y colitis por *C. difficile*.
+- Orina más oscura con metronidazol: asusta, pero no es grave [1].
+- Candidiasis vaginal, el efecto más frecuente con secnidazol [2].
+- Hormigueo o adormecimiento de manos y pies, sobre todo en tratamientos largos.
+- Raros y graves: convulsiones, confusión, ampollas en la piel y diarrea grave por *C. difficile* [1].
+- **Síndrome de Cockayne**, una enfermedad genética rara: secnidazol está contraindicado [2] y con metronidazol hubo daño del hígado mortal [1].
 
-## Alcohol y otras interacciones
+## Alcohol: qué dicen las fichas y qué dice la evidencia
 
-El alcohol puede producir una reacción tipo disulfiram: rubor, náuseas, vómito, dolor de cabeza y taquicardia. Se recomienda evitarlo durante el tratamiento y al menos 48 horas después; con secnidazol y tinidazol, algunos textos amplían el margen a 72 horas [1,2].
+Las fichas piden evitarlo: con metronidazol, durante el tratamiento y 48 horas más [1]; con secnidazol, 2 días más [2]. Se han descrito náuseas, vómito, mareo y dolor de cabeza.
 
-| Medicamento o sustancia | Qué puede pasar |
+La evidencia es débil. Los CDC revisaron el tema y no encontraron pruebas convincentes de esa reacción con metronidazol [5]. Otra revisión concluye que su frecuencia es incierta [10]. Mientras las fichas lo adviertan, lo prudente es esperar. Si ya tomaste un trago, no suspendas el tratamiento: observa cómo te sientes y consulta si tienes vómito repetido.
+
+## Otras interacciones de metronidazol
+
+| Con | Qué puede pasar |
 |---|---|
-| Alcohol | Reacción tipo disulfiram [1,2] |
-| Warfarina | Aumento del INR y del riesgo de sangrado [1] |
-| Litio | Aumento de sus concentraciones [1] |
-| Disulfiram | Confusión o reacciones psicóticas [1] |
-| Amiodarona y fármacos que prolongan el QT | Mayor riesgo de arritmias [1] |
-| Carbamazepina y busulfán | Aumento de sus concentraciones [1] |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) | Más efecto anticoagulante y riesgo de sangrado |
+| Litio | Suben sus niveles; se vigilan |
+| Disulfiram | Confusión o psicosis; no se combinan |
+| Busulfán | Suben mucho sus niveles; se evita |
+| Fluorouracilo | Suben sus niveles; avisar a oncología |
+| Carbamazepina, fenitoína, ciclosporina, tacrolimus | Suben sus niveles; se vigilan |
+| Amiodarona | Riesgo de arritmia |
+| Fenobarbital y fenitoína | Bajan el metronidazol |
+
+Todas vienen de la ficha técnica [1].
 
 ## Embarazo y lactancia
 
-El metronidazol y el secnidazol se evitan en el primer trimestre. En el segundo y el tercero se usan solo si el beneficio supera el riesgo. Pasan a la leche materna; con metronidazol se recomienda suspender la lactancia durante el tratamiento y unas horas después, según la ficha técnica [1,2]. Consulta siempre antes de usarlos.
+**Metronidazol.** Contraindicado en el primer trimestre. Después se usa solo si el beneficio supera el riesgo [1]. Otras guías son menos estrictas y lo aceptan cuando hay síntomas [5]; por eso la decisión es de tu médico.
 
-## Cómo estudiar los nitroimidazoles
+**Secnidazol.** Consulta antes de usarlo en el embarazo: hay menos datos.
 
-Recuerda tres puntos:
-
-1. **Anaerobios y parásitos:** es su espectro.
-2. **Alcohol:** la interacción que más se pregunta.
-3. **Metronidazol vs. secnidazol:** misma familia, distinta vida media y esquemas.
+**Lactancia.** La ficha de metronidazol pide interrumpirla durante el tratamiento [1]. Con secnidazol se suspende por 96 horas después de la dosis [2]. Pide ayuda para extraerte la leche y mantener la producción.
 
 ## Preguntas frecuentes
 
-### ¿Puedo tomar alcohol con metronidazol?
-
-No. Evítalo durante el tratamiento y al menos 48 horas después, por la reacción tipo disulfiram.
-
 ### ¿Secnidazol y metronidazol son lo mismo?
 
-No son el mismo fármaco, pero comparten familia, indicaciones y efectos adversos. La elección depende de la infección y del criterio médico.
-
-### ¿Sirven para la infección urinaria?
-
-No son el tratamiento habitual de la cistitis. Para ese tema, revisa la guía de [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento).
+No. Son de la misma familia y tratan infecciones parecidas, pero secnidazol dura más y suele darse en una toma. No los cambies ni los sumes por tu cuenta.
 
 ### ¿Mi pareja debe tratarse?
 
-En la tricomoniasis sí. En la vaginosis bacteriana, sigue la indicación del médico.
+- **Tricomoniasis:** sí, al mismo tiempo [2].
+- **Vaginosis bacteriana:** depende. Un ensayo de 2025 con parejas estables logró menos recaídas al tratar también al hombre: 35 % frente a 63 % [11]. Un metaanálisis de ocho ensayos no encontró un efecto claro en conjunto [12]. Pregúntalo si la infección se repite.
 
-## Términos clave
+### ¿Sirven para la infección urinaria?
 
-- Anaerobio, disulfiram, tricomoniasis, vaginosis, amebiasis, secnidazol.
+No son el tratamiento de la cistitis. Revisa la guía de [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento).
+
+### ¿Puedo tomar uno que me sobró?
+
+No. El flujo vaginal y la diarrea tienen varias causas, y cada una se trata distinto. Usar el medicamento equivocado retrasa el diagnóstico.
+
+## Cuándo consultar
+
+Llama al 123 o ve a urgencias si tienes dificultad para respirar, convulsiones, confusión o ampollas en la piel. Consulta pronto si hay fiebre, dolor fuerte en la parte baja del abdomen, sangre en las heces, hormigueo en manos o pies, o si estás en embarazo y tienes flujo. Este contenido es educativo y no reemplaza la consulta.
 
 ## Fichas relacionadas
 
-- [Metronidazol: para qué sirve](/articulos/metronidazol-para-que-sirve)
-- [Secnidazol: para qué sirve](/articulos/secnidazol-para-que-sirve)
-- [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
+- [Antibióticos: para qué sirven y tipos](/articulos/antibioticos-para-que-sirven-tipos)
 
-## Fuentes
+## Referencias
 
-1. AEMPS-CIMA. Ficha técnica de Metronidazol Normon 250 mg comprimidos. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html)
-2. DailyMed. Solosec (secnidazole) granule, for oral solution. [Ver fuente](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=056485b6-8bba-4a21-ae00-cdb4e7ae4bfa)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metronidazol Normon 250 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en enero de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html)
+2. National Library of Medicine (US). DailyMed: Solosec (secnidazole) granules [Internet]. Bethesda (MD): NLM; revisada en octubre de 2024 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=056485b6-8bba-4a21-ae00-cdb4e7ae4bfa)
+3. Organización Mundial de la Salud. The selection and use of essential medicines, 2025: WHO AWaRe (Access, Watch, Reserve) classification of antibiotics for evaluation and monitoring of use [Internet]. Ginebra: OMS; 5 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/publications/i/item/B09489)
+4. Gillis JC, Wiseman LR. Secnidazole. A review of its antimicrobial activity, pharmacokinetic properties and therapeutic use in the management of protozoal infections and bacterial vaginosis. Drugs. 1996;51(4):621-38. doi: [10.2165/00003495-199651040-00007](https://doi.org/10.2165/00003495-199651040-00007). PMID: [8706597](https://pubmed.ncbi.nlm.nih.gov/8706597/).
+5. Workowski KA, Bachmann LH, Chan PA, Johnston CM, Muzny CA, Park I, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187. doi: [10.15585/mmwr.rr7004a1](https://doi.org/10.15585/mmwr.rr7004a1). PMID: [34292926](https://pubmed.ncbi.nlm.nih.gov/34292926/).
+6. Muzny CA, Schwebke JR, Nyirjesy P, Kaufman G, Mena LA, Lazenby GB, et al. Efficacy and Safety of Single Oral Dosing of Secnidazole for Trichomoniasis in Women: Results of a Phase 3, Randomized, Double-Blind, Placebo-Controlled, Delayed-Treatment Study. Clin Infect Dis. 2021;73(6):e1282-e1289. doi: [10.1093/cid/ciab242](https://doi.org/10.1093/cid/ciab242). PMID: [33768237](https://pubmed.ncbi.nlm.nih.gov/33768237/).
+7. Elghazaly SM, Hamam KM, Badawy MM, Yakoub Agha NA, Samy A, Abbas AM. Efficacy and safety of single dose of oral secnidazole 2 g in treatment of bacterial vaginosis: A systematic review and meta-analysis. Eur J Obstet Gynecol Reprod Biol. 2019;238:125-131. doi: [10.1016/j.ejogrb.2019.05.013](https://doi.org/10.1016/j.ejogrb.2019.05.013). PMID: [31129560](https://pubmed.ncbi.nlm.nih.gov/31129560/).
+8. Organización Mundial de la Salud. Electronic Essential Medicines List (eEML) [base de datos en Internet]. Ginebra: OMS; edición de 2025 [citado 31 dic 2026]. Disponible en: [list.essentialmeds.org](https://list.essentialmeds.org/)
+9. Asghari A, Maleki F, Shamsi L, Mahdavi F, Ghajarbeygi P, Cheraqi Z. Frequency of treatment failure after 5-nitroimidazole therapy for human giardiasis: a systematic review and meta-analysis. Trop Dis Travel Med Vaccines. 2026;12(1). doi: [10.1186/s40794-026-00334-y](https://doi.org/10.1186/s40794-026-00334-y). PMID: [43224581](https://pubmed.ncbi.nlm.nih.gov/43224581/).
+10. Mergenhagen KA, Wattengel BA, Skelly MK, Clark CM, Russo TA. Fact versus Fiction: a Review of the Evidence behind Alcohol and Antibiotic Interactions. Antimicrob Agents Chemother. 2020;64(3). doi: [10.1128/AAC.02167-19](https://doi.org/10.1128/AAC.02167-19). PMID: [31871085](https://pubmed.ncbi.nlm.nih.gov/31871085/).
+11. Vodstrcil LA, Plummer EL, Fairley CK, Hocking JS, Law MG, Petoumenos K, et al. Male-Partner Treatment to Prevent Recurrence of Bacterial Vaginosis. N Engl J Med. 2025;392(10):947-957. doi: [10.1056/NEJMoa2405404](https://doi.org/10.1056/NEJMoa2405404). PMID: [40043236](https://pubmed.ncbi.nlm.nih.gov/40043236/).
+12. Aliyu Attahir Z, Chaithongwongwatthana S, Ibrahim A, Lawal B. Male Partner Treatment for Bacterial Vaginosis: A Systematic Review and Meta-Analysis of Randomized Trials. Sex Transm Dis. 2026;53(11):846-852. doi: [10.1097/OLQ.0000000000002368](https://doi.org/10.1097/OLQ.0000000000002368). PMID: [42861563](https://pubmed.ncbi.nlm.nih.gov/42861563/).

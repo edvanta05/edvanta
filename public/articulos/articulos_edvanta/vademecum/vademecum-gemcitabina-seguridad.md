@@ -43,13 +43,24 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Mielosupresión: recuentos antes de cada dosis [1].
+- Síndrome de fuga capilar: suspender y dar soporte [1].
+- Toxicidad pulmonar, insuficiencia renal aguda y edema pulmonar [1].
+- Síndrome urémico hemolítico: suspender ante el primer signo de anemia hemolítica; el daño renal puede ser irreversible [1].
+- Reacciones cutáneas graves (síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, DRESS, pustulosis exantemática): no reanudar nunca [1].
+- Síndrome de encefalopatía posterior reversible [1].
+- Precaución en insuficiencia renal o hepática, metástasis hepáticas, hepatitis, alcoholismo o cirrosis [1].
+- Alargar la perfusión o aumentar la frecuencia de las dosis aumenta la toxicidad [1].
+- Daño fetal: anticoncepción hasta 7 meses después en mujeres y 4 meses después en hombres [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Radioterapia | Radiosensibilización y toxicidad grave según el momento de administración | Coordinar con radioterapia según la ficha técnica [1] |
+| Radioterapia simultánea o con 7 días o menos de diferencia | Radiosensibilización, con mucositis, esofagitis y neumonitis que pueden ser mortales | Coordinar los tiempos con radioterapia [1] |
+| Vacunas vivas atenuadas, incluida la de fiebre amarilla | Enfermedad sistémica, posiblemente mortal | No se recomiendan [1] |
 | Otros medicamentos | No se han realizado estudios de interacciones específicos | Revisar cada combinación [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -59,6 +70,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las náuseas con o sin vómito, el aumento de las enzimas del hígado, la proteína y la sangre en la orina, la falta de aire, la erupción, los síntomas parecidos a la gripe, la hinchazón y la disminución de glóbulos y plaquetas [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Falta de aire que empeora o tos nueva
+- Hinchazón, orina escasa o con sangre
+- Erupción extensa con ampollas
+- Dolor de cabeza intenso, confusión o cambios de visión
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +110,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Gemcitabina](/vademecum/gemcitabina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Gemcitabina Hospira 1000 mg concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/74082/FT_74082.html](https://cima.aemps.es/cima/dochtml/ft/74082/FT_74082.html)

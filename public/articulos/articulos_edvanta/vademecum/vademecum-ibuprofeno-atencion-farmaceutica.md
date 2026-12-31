@@ -47,18 +47,18 @@ En adultos y adolescentes mayores de 12 años con más de 40 kg, la ficha técni
 
 ## Evidencia clínica
 
-En el metaanálisis CNT, el ibuprofeno en dosis altas aumentó los eventos coronarios mayores (razón de tasas 2,22) y las complicaciones digestivas altas (3,97) frente a placebo [3].
+En el metaanálisis CNT, el ibuprofeno en dosis altas aumentó los eventos coronarios mayores (razón de tasas 2,22) y las complicaciones digestivas altas (3,97) frente a placebo [2].
 
-A dosis analgésicas bajas y por pocos días, el riesgo es menor; el problema aparece con dosis plenas y uso prolongado [1,3].
+A dosis analgésicas bajas y por pocos días, el riesgo es menor; el problema aparece con dosis plenas y uso prolongado [1,2].
 
 ## Situación regulatoria
 
-- Colombia: el CUM del INVIMA registra 169 registros sanitarios vigentes que contienen ibuprofeno, solo o en combinación (código ATC M01AE01 para el ibuprofeno solo). Hay tabletas, suspensión oral, cápsulas blandas y solución inyectable. Consulta del 16-nov-2026 [2].
+- Colombia: el CUM del INVIMA registra 169 registros sanitarios vigentes que contienen ibuprofeno, solo o en combinación (código ATC M01AE01 para el ibuprofeno solo). Hay tabletas, suspensión oral, cápsulas blandas y solución inyectable. Consulta del 16-nov-2026 [3].
 - España: autorizado en adultos y adolescentes para las indicaciones descritas [1].
 
 ## Atención farmacéutica
 
-El ibuprofeno está en muchos productos combinados para la gripa, el dolor muscular o el cólico menstrual. La duplicidad es el problema más frecuente [1,5].
+El ibuprofeno está en muchos productos combinados para la gripa, el dolor muscular o el cólico menstrual. La duplicidad es el problema más frecuente [1,4].
 
 | Necesidad | Qué revisar |
 | --- | --- |
@@ -74,7 +74,7 @@ El ibuprofeno está en muchos productos combinados para la gripa, el dolor muscu
 
 ## Experiencia farmacoterapéutica
 
-El ibuprofeno se vive como un medicamento «de casa», seguro por conocido. Esa familiaridad explica que se tome con otros productos que también lo contienen [6].
+El ibuprofeno se vive como un medicamento «de casa», seguro por conocido. Esa familiaridad explica que se tome con otros productos que también lo contienen [5].
 
 - ¿Qué otros productos para el dolor o la gripa está tomando?
 - ¿Toma aspirina todos los días por indicación médica?
@@ -107,3 +107,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Ibuprofeno](/vademecum/ibuprofeno), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ibuprofeno Cinfamed 400 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html](https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

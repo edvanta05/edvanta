@@ -48,6 +48,10 @@ Contraindicada en insuficiencia renal moderada a grave, insuficiencia renal agud
 | IECA, ARA-II | Hiperpotasemia | Vigilar potasio [1] |
 | AINE | Hiperpotasemia y menos efecto | Evitar o vigilar [1] |
 | Eplerenona | Doble bloqueo de la aldosterona | Contraindicado [1] |
+| Trimetoprim-sulfametoxazol | Hiperpotasemia que puede ser grave | Evitar o controlar el potasio de cerca; consultar otra opción [1] |
+| Mitotano | Puede reducir los niveles de mitotano | No usar juntos [1] |
+| Abiraterona | Puede aumentar el antígeno prostático en cáncer de próstata | No se recomienda [1] |
+| Litio y digoxina | Aumenta el riesgo de toxicidad por litio y la semivida de la digoxina | Controlar los niveles [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,7 +63,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: datos limitados; toxicidad reproductiva en animales por su efecto antiandrogénico [1].
+- Embarazo: no debe usarse, salvo que el beneficio justifique el riesgo; hay datos limitados y toxicidad reproductiva en animales por su efecto antiandrogénico [1].
+- Lactancia: no debe usarse; su metabolito activo, la canrenona, pasa a la leche materna. Se decide entre interrumpir la lactancia o el tratamiento [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -88,3 +93,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Espironolactona](/vademecum/espironolactona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Aldactone 25 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/39059/FT_39059.html](https://cima.aemps.es/cima/dochtml/ft/39059/FT_39059.html)

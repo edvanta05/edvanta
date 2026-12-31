@@ -28,7 +28,7 @@ Bloquea una enzima que la célula necesita para fabricar ADN y frena la producci
 Según la ficha técnica [1]:
 
 - Se toma por boca, con la dosis que ajusta el hematólogo según los hemogramas
-- Las cápsulas no se abren; lávate las manos después de manipularlas
+- No abras las cápsulas por tu cuenta: si no puedes tragarlas, pregunta a tu equipo cómo tomarlas. Lávate las manos antes y después de manipularlas [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -39,6 +39,7 @@ No se usa en caso de [1]:
 - Alergia a la hidroxicarbamida
 - Embarazo y lactancia
 - Úlceras de la piel previas causadas por hidroxicarbamida o interferón, entre otras situaciones de la ficha técnica
+- Médula ósea deprimida: glóbulos blancos o plaquetas muy bajos, o anemia grave
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
@@ -56,6 +57,7 @@ Busca atención de inmediato si tienes [1]:
 - Úlceras o heridas en las piernas que no cierran
 - Sangrados o moretones sin causa
 - Lesiones nuevas en la piel
+- Fiebre con tos o falta de aire
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -64,10 +66,12 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te harán hemogramas antes de cada ciclo o con la frecuencia que indique el especialista [1].
 - Protégete del sol y revisa tu piel: en tratamientos largos aumenta el riesgo de cáncer de piel [1].
 - Mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento [1].
+- No te apliques vacunas vivas durante el tratamiento sin consultar al hematólogo: pueden causar infecciones graves [1].
+- Si usas un sensor continuo de glucosa, avisa: puede mostrar valores más altos de los reales. Confirma con glucómetro antes de aplicarte insulina [1].
 
 ## Embarazo y lactancia
 
-Puede dañar al feto: está contraindicada en el embarazo y la lactancia, porque pasa a la leche [1].
+Puede dañar al feto: está contraindicada en el embarazo y la lactancia, porque pasa a la leche. Se debe usar anticoncepción eficaz durante el tratamiento y después: al menos 6 meses las mujeres y al menos 3 meses los hombres [1].
 
 ## Hidroxicarbamida (hidroxiurea) en Colombia
 
@@ -110,7 +114,7 @@ Es un efecto de los tratamientos largos. Avísalo: puede ser necesario suspender
 
 Sí, aunque en dosis y usos distintos a los de la quimioterapia intensiva.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Hydrea 500 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/61633/FT_61633.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Hydrea 500 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/61633/FT_61633.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

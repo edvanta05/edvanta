@@ -59,7 +59,7 @@ export default {
   mapa: {
     centro: 'Preguntas frecuentes del oftalmólogo',
     ramas: [
-      { titulo: 'Tiempo', icono: 'Timer', nodos: ['Unos cuatro meses', 'Uno a tres meses más', 'Crecimiento temprano'] },
+      { titulo: 'Tiempo', icono: 'Timer', nodos: ['Unos cuatro meses', 'Uno a tres meses más', 'Sin respuesta, reevaluar'] },
       { titulo: 'Indicación', icono: 'Target', nodos: ['Lesiones superficiales', 'Biopsia de referencia', 'Defensas bajas'] },
       { titulo: 'Frente a la cirugía', icono: 'Scale', nodos: ['Sin diferencias', 'Evidencia baja', 'Uso adyuvante'] },
       { titulo: 'Uso diario', icono: 'Snowflake', nodos: ['Ojo rojo leve', 'Nevera sin congelar', 'Costo alto'] },
@@ -71,10 +71,10 @@ export default {
       titulo: '¿Cuánto tarda en hacer efecto?',
       parrafos: [
         'Es casi siempre la primera pregunta. En la serie más grande, de Miami, la lesión desapareció en ocho de cada diez pacientes [2]. Tardó en promedio algo más de cuatro meses [2]. En el ensayo mexicano, el interferón tardó unos 144 días y la mitomicina, unos 59 [1].',
-        'La imagen del inicio muestra por qué la espera inquieta. Con interferón, el tamaño de la lesión casi no cambia en los primeros tres meses [1]. La primera diferencia significativa frente al inicio apareció en la semana 16 [1]. Después, la caída es rápida.',
-        'Una forma útil de decirlo es esta: «Según la literatura, la lesión tarda en promedio algo más de cuatro meses, y al principio casi no se ve cambio».',
+        'La imagen del inicio muestra por qué la espera inquieta. Con interferón, el tamaño de la lesión casi no cambia en los primeros tres meses [1]. La primera diferencia significativa frente al inicio apareció en la semana 16 [1]. Después, la caída es rápida. Pero una lesión que no responde es una alarma, no una espera. En ese mismo ensayo, un paciente que no respondía al interferón tenía un carcinoma invasor [1].',
+        'Una forma útil de decirlo es esta: «Según la literatura, la lesión tarda en promedio algo más de cuatro meses, y si no hay respuesta puede tratarse de una lesión invasora». Reevaluarla y decidir es del oftalmólogo.',
         'Luego viene la pregunta de cuándo parar. Los esquemas publicados siguen entre uno y tres meses después de que la lesión desaparece [6,8]. La razón es que el examen puede no ver células anormales que quedan en la superficie del ojo [8].',
-        'A veces el oftalmólogo pregunta si debe suspender porque la lesión creció al principio. En una serie española, dos lesiones crecieron a los quince días y luego desaparecieron por completo [9]. Ese dato no decide por él. Le da un elemento más para valorar a su paciente.',
+        'A veces el oftalmólogo pregunta si debe suspender porque la lesión creció al principio. En una serie española, dos lesiones crecieron a los quince días y luego desaparecieron por completo [9]. Ese dato no decide por él ni descarta una invasión. Le da un elemento más para reevaluar a su paciente.',
       ],
     },
     {
@@ -91,7 +91,7 @@ export default {
       parrafos: [
         'Un metaanálisis de 2022 comparó las gotas con la cirugía [3]. No encontró diferencias significativas en la resolución ni en la recurrencia [3]. Pero reunió pocos pacientes, en estudios retrospectivos, y calificó la evidencia como de baja calidad [3].',
         'Por eso la respuesta honesta tiene dos partes. Según la literatura disponible, las gotas pueden ser tan eficaces como la cirugía [3]. Y faltan ensayos aleatorizados para confirmarlo [3]. Decir solo la primera mitad es exagerar.',
-        'También cambian las molestias. En el metaanálisis, el ojo seco fue más frecuente después de la cirugía, en 59 de cada 100 pacientes [3]. A cambio, el colirio exige meses de constancia y visitas de control.',
+        'También cambian las molestias. En el metaanálisis hubo ojo seco en 59 de cada 100 pacientes después de la cirugía, dato de un solo estudio, y en 34 de cada 100 con interferón [3]. A cambio, el colirio exige meses de constancia y visitas de control.',
         'La otra pregunta es qué pasa después de operar. Cuando los bordes de la pieza tienen células tumorales, el riesgo de que la lesión vuelva es mayor [6]. En un estudio citado por una revisión, dos meses de gotas bajaron la recurrencia de 13 a 4 de cada 100 [6]. En Madrid, el interferón y el fluorouracilo fueron eficaces y bien tolerados como adyuvantes [10].',
         'En la práctica, muchos especialistas ya empiezan por las gotas. En una encuesta publicada en 2024, 73 de cada 100 especialistas en córnea usaban un medicamento tópico como primer tratamiento [11]. El interferón era el preferido por 55 de cada 100 [11].',
       ],
@@ -132,14 +132,15 @@ export default {
     },
     {
       tipo: 'tabla', despuesDe: 5, titulo: 'Respuestas cortas a las preguntas frecuentes',
-      alt: 'Tabla de seis preguntas frecuentes con la respuesta según la literatura y la frase que no se debe decir.',
+      alt: 'Tabla de siete preguntas frecuentes con la respuesta según la literatura y la frase que no se debe decir.',
       columnas: ['Pregunta', 'Respuesta según la literatura', 'Lo que no se dice'],
       filas: [
         ['¿Cuánto tarda?', 'Algo más de cuatro meses en promedio; más que la mitomicina [1,2]', '«En un mes está curado»'],
         ['¿Cuándo se suspende?', 'Los esquemas siguen uno a tres meses tras la resolución [6,8]', '«Suspéndalo cuando no la vea»'],
+        ['¿Y si no responde?', 'La lesión puede ser invasora; el oftalmólogo la reevalúa [1]', '«Espere, eso es normal»'],
         ['¿Sirve en un carcinoma invasor?', 'Solas suelen no bastar; se combinan con otros tratamientos [4]', '«Sirve para cualquier tumor»'],
         ['¿Es igual que operar?', 'Sin diferencias en un metaanálisis de evidencia baja [3]', '«Reemplaza a la cirugía»'],
-        ['¿Qué molestias tiene?', 'Ojo rojo leve y dolor en una minoría; nada grave en el ensayo [1,2]', '«No tiene efectos adversos»'],
+        ['¿Qué molestias tiene?', 'Ojo seco, ojo rojo leve y dolor; nada grave en el ensayo mexicano [1,2,3]', '«No tiene efectos adversos»'],
         ['¿Cuánto cuesta?', 'Solo hay datos de otros países [8,10]', 'Un precio inventado'],
       ],
       nota: 'La decisión para cada paciente es del oftalmólogo.',
@@ -212,7 +213,7 @@ export default {
     pasos: [
       { titulo: 'Entender la pregunta', accion: 'Pregunta si le preocupa algún paciente o si quiere el dato general.', porque: 'Si es un paciente concreto, la decisión es del médico.' },
       { titulo: 'Dar el dato', accion: 'Cuenta que en la serie más grande la lesión tardó algo más de cuatro meses [2].', porque: 'Es el estudio más grande y con seguimiento más largo.' },
-      { titulo: 'Dar el contexto', accion: 'Explica que el interferón es más lento que la mitomicina y que los primeros meses casi no se ve cambio [1].', porque: 'Así el residente no confunde la lentitud con un fracaso.' },
+      { titulo: 'Dar el contexto', accion: 'Explica que el interferón es más lento que la mitomicina, y que una lesión que no responde puede ser invasora y hay que reevaluarla [1].', porque: 'Así el residente no confunde la falta de respuesta con lentitud.' },
       { titulo: 'Cerrar con la fuente', accion: 'Añade que los esquemas siguen uno a tres meses más y ofrece los artículos [6].', porque: 'El residente puede verificar todo lo que oyó.' },
     ],
     conclusion: 'Andrés no dijo «úselo cuatro meses». Dijo qué observaron los estudios y dejó la decisión donde corresponde.',
@@ -266,7 +267,7 @@ export default {
   ],
   resumen: [
     'Con el colirio, la lesión tarda en promedio algo más de cuatro meses, y los esquemas siguen uno a tres meses más [2,6].',
-    'Las gotas se han estudiado sobre todo en lesiones superficiales; en los casos invasores, solas suelen no bastar [4].',
+    'Las gotas se han estudiado sobre todo en lesiones superficiales; en los casos invasores, solas suelen no bastar, y una lesión que no responde se reevalúa [1,4].',
     'Frente a la cirugía no hubo diferencias en un metaanálisis, pero la evidencia es de baja calidad [3].',
     'Las molestias más comunes son leves, el colirio va en nevera y los costos publicados son de otros países [2,8,12].',
     'Ante lo que no sabes, lo reconoces, lo buscas y lo envías por escrito [7].',

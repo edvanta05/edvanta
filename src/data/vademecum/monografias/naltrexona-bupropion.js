@@ -110,6 +110,7 @@ export default {
         { lista: [
           'Ideación y comportamiento suicidas: se han notificado después de la comercialización; vigilancia estrecha al inicio y tras cambios de dosis, y aviso a pacientes y cuidadores.',
           'Convulsiones: el bupropión tiene un riesgo dependiente de la dosis (alrededor del 0,1 % con 300 mg de liberación prolongada).',
+          'Opioides: intentar vencer el bloqueo con dosis altas es muy peligroso y puede causar una sobredosis mortal.',
           'Presión arterial y frecuencia cardiaca: con otros productos con bupropión se han descrito casos de hipertensión, algunos graves; se suspende si la presión aumenta.',
           'Aumentos reversibles de las enzimas hepáticas con dosis terapéuticas y superiores.',
           'La seguridad y la tolerabilidad deben evaluarse de forma periódica.',
@@ -125,6 +126,11 @@ export default {
           filas: [
             ['IMAO', 'Potencian las vías catecolaminérgicas', 'Contraindicado; esperar al menos 14 días [1]'],
             ['Analgésicos, antitusivos y antidiarreicos opioides', 'La naltrexona bloquea su efecto', 'Suspender temporalmente la combinación si se necesita un opioide; precaución tras 7 a 10 días sin opioides crónicos [1]'],
+            ['ISRS, IRSN y otros serotoninérgicos', 'Síndrome serotoninérgico notificado, que puede ser mortal', 'Vigilar agitación, fiebre, temblor y taquicardia; si se sospecha, valorar suspender [1]'],
+            ['Tramadol, antipsicóticos, antidepresivos, antipalúdicos, teofilina, corticoides sistémicos, quinolonas, antihistamínicos sedantes', 'Bajan el umbral convulsivo', 'Extremar la precaución [1]'],
+            ['Insulina y antidiabéticos orales', 'Puede bajar la glucosa y favorecer convulsiones', 'Ajustar su dosis [1]'],
+            ['Tamoxifeno', 'Puede perder eficacia por inhibición de la CYP2D6', 'Evitar o consultar antes de combinar [1]'],
+            ['Alcohol', 'Efectos neuropsiquiátricos y menor tolerancia', 'Reducir al mínimo o evitar [1]'],
             ['Sustratos de la CYP2D6: ISRS, tricíclicos, haloperidol, risperidona, metoprolol, propafenona, flecainida', 'Mayor exposición: el metoprolol aumentó 4 veces su AUC y 2 veces su Cmáx', 'Iniciar el medicamento concomitante en la dosis más baja de su intervalo [1]'],
             ['Inductores o inhibidores de la CYP2B6', 'Cambian la conversión del bupropión en hidroxibupropión', 'Vigilar la respuesta y los efectos adversos [1]'],
           ],
@@ -150,7 +156,7 @@ export default {
       bloques: [
         { lista: [
           'Embarazo: no debe usarse, ni en mujeres que intentan quedar en embarazo; los datos son limitados y los estudios en animales mostraron toxicidad para la reproducción [1].',
-          'Lactancia: la naltrexona, el bupropión y sus metabolitos pasan a la leche materna [1].',
+          'Lactancia: la naltrexona, el bupropión y sus metabolitos pasan a la leche materna; no debe usarse durante la lactancia [1].',
         ] },
       ],
     },

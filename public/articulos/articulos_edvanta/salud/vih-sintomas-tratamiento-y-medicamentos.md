@@ -1,157 +1,175 @@
-El VIH es el virus de la inmunodeficiencia humana, que dañal sistema de defensa. Con el tratamiento antirretroviral, las personas con VIH pueden controlar el virus y llevar una vida larga y activa. Esta guía explica qué es el VIH, cómo funciona el tratamiento, qué medicamentos existen y cómo acceder a ellos en Colombia.
+El VIH es un virus que debilita las defensas. Hoy se controla con medicamentos: con tratamiento, la mayoría de las personas viven una vida larga y saludable. Si acabas de recibir el diagnóstico, respira: hay un camino claro y empieza pronto. Y si crees que tuviste una exposición hace menos de 72 horas, ve ya a urgencias.
 
 > **En resumen**
-> - El VIH destruye un tipo de glóbulo blanco que defiende al cuerpo de las infecciones [1].
-> - El sida es la etapa final de la infección no tratada; no todas las personas con VIH llegan a él [1].
-> - El tratamiento antirretroviral se toma todos los días y controla el virus.
-> - La carga viral mide la cantidad de virus en la sangre y muestra si el tratamiento funciona.
-> - En Colombia, el tratamiento se recibe por la EPS.
+> - Solo una prueba confirma si tienes VIH; los síntomas no bastan [1].
+> - El tratamiento antirretroviral no elimina el virus, pero lo controla [1].
+> - Con carga viral indetectable **no lo transmites** a tus parejas sexuales [2].
+> - Tras una posible exposición, la profilaxis (PEP) se empieza en las primeras 72 horas [1,3].
+> - No suspendas los medicamentos por tu cuenta ni por una demora en la entrega: pide ayuda antes.
 
-## Qué es el VIH
+## Qué es el VIH y en qué se diferencia del sida
 
-VIH significa virus de inmunodeficiencia humana. Dañal sistema de defensa al destruir un tipo de glóbulo blanco que ayuda a combatir las infecciones [1].
-
-El sida es la etapa final de la infección por VIH, cuando el sistema de defensa está muy dañado. No todas las personas con VIH desarrollan sida [1].
+VIH significa virus de inmunodeficiencia humana. Destruye un tipo de glóbulo blanco que ayuda a combatir las infecciones. El sida es la última etapa de la infección, cuando las defensas están muy dañadas. No todas las personas con VIH llegan a tener sida [1].
 
 ## Síntomas del VIH
 
-Los primeros signos pueden parecerse a una gripe y aparecer y desaparecer en 2 a 4 semanas [1]:
+Al comienzo puede parecer una gripa que aparece y desaparece en 2 a 4 semanas [1]:
 
-- Fiebre, escalofríos y sudores nocturnos [1]
-- Erupción en la piel [1]
-- Dolor de garganta, dolor muscular y cansancio [1]
-- Ganglios inflamados y llagas en la boca [1]
+- Fiebre, escalofríos y sudores nocturnos.
+- Brote en la piel.
+- Dolor de garganta y de músculos, cansancio.
+- Ganglios inflamados y llagas en la boca.
 
-Después puede pasar mucho tiempo sin síntomas. Por eso la única forma de saber con certeza si tienes VIH es hacerte la prueba [1].
+Después la infección puede pasar años en silencio: sin tratamiento, los signos pueden tardar entre 5 y 10 años en aparecer [2]. Por eso no conviene esperar a sentirse mal para hacerse la prueba.
 
-## Señales de alarma: cuándo consultar
+## Cuándo consultar y cuándo ir a urgencias
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Ve hoy mismo a urgencias** si en las últimas 72 horas se rompió el condón, tuviste sexo sin protección con riesgo de VIH, te pinchaste con una aguja usada o sufriste violencia sexual. Pide la **profilaxis posexposición (PEP)**. Dura entre 28 y 30 días [3].
 
-- Fiebre que no cede, pérdida de peso o diarrea persistente
-- Tos o falta de aire nuevas
-- Dolor de cabeza intenso, confusión o cambios en la visión
-- Efectos del tratamiento que te impiden tomarlo todos los días
+**Ve a urgencias o llama a la línea 123** si tienes VIH y presentas:
 
-Si es una emergencia, llama a la línea 123.
+- Dolor de cabeza fuerte, confusión, convulsiones o cambios en la visión.
+- Falta de aire, o tos con fiebre.
+- Brote con fiebre, vómito, dolor abdominal o dificultad para respirar mientras tomas abacavir, sobre todo en las primeras 6 semanas. Puede ser una alergia mortal si se demora la suspensión: ve de inmediato, antes de tomar la siguiente dosis. Si se sospecha que fue la causa, no se debe volver a tomar nunca [4].
+- Tristeza profunda o ideas de hacerte daño, sobre todo si tomas efavirenz [5]. También puedes llamar a la línea 106, donde esté disponible [6].
 
-## Causas y factores de riesgo
+**Pide cita pronto** si los efectos del tratamiento te hacen saltar dosis. Casi siempre hay otra opción.
 
-- El VIH se transmite por ciertos fluidos corporales: relaciones sexuales sin protección, agujas compartidas, contacto con sangre y de la madre al bebé en el embarazo, el parto o la lactancia [1]
-- Tener otra infección de transmisión sexual aumenta el riesgo [1]
+## Cómo se transmite y cómo no
 
-## Cómo se diagnostica
+Se transmite por sexo vaginal o anal sin protección, por compartir agujas, por contacto con sangre infectada, y de la madre al bebé durante el embarazo, el parto o la lactancia [1].
 
-- Un análisis de sangre indica si hay infección por VIH [1]
-- Después del diagnóstico se miden la carga viral y los linfocitos CD4 para planear el tratamiento y seguir su efecto
+No se transmite por besos, abrazos o apretones de manos, ni por compartir objetos personales, comida o agua [7].
+
+### Cómo prevenirlo
+
+- **Condón** en cada relación sexual [1].
+- **PrEP:** medicamento que toman personas sin VIH para no adquirirlo. Es muy eficaz cuando se usa como se recomienda [2].
+- **PEP:** para emergencias, antes de 72 horas [1].
+- **Tratamiento:** quien tiene VIH y mantiene la carga viral indetectable no lo transmite por vía sexual [2].
+
+## Prueba de VIH en Colombia
+
+La prueba rápida hace parte de la ruta de promoción y mantenimiento de la salud. Se ofrece según la exposición al riesgo, con asesoría antes y después [8]. No tienes que dar explicaciones largas: basta con decir «quiero hacerme la prueba de VIH».
+
+También hay pruebas para hacer en casa. Si te da positiva, siempre se debe confirmar en un centro de salud [2].
+
+## Después del diagnóstico: qué exámenes siguen
+
+- **Carga viral:** cuánto virus hay en la sangre. La meta es que sea indetectable.
+- **Linfocitos CD4:** cómo están tus defensas.
+- **Hepatitis B y C, tuberculosis y otras infecciones de transmisión sexual.** La hepatitis B influye en qué medicamentos escoger y en el cuidado al suspenderlos [9].
+- **HLA-B\*5701:** examen que se hace antes de usar abacavir. Si es positivo, no se debe usar [4].
 
 ## Tratamiento del VIH
 
-El tratamiento antirretroviral combina varios medicamentos que bloquean la multiplicación del virus. Lo decide el equipo de infectología:
+Se combinan varios medicamentos que impiden que el virus se multiplique. Muchas combinaciones vienen en una sola tableta al día. Se empieza lo antes posible y se mantiene [1].
 
-**Tratamiento antirretroviral.** Se toma todos los días y de por vida. Muchos esquemas actuales vienen en un solo comprimido diario.
+El dolutegravir es la primera opción que recomiendan la Organización Mundial de la Salud y los documentos clínicos colombianos [10]. Si te formulan otra cosa, puede haber una buena razón: embarazo, otros medicamentos, otras enfermedades o resistencia del virus.
 
-**Tratamiento inyectable de acción prolongada.** Para algunas personas con el virus ya controlado existe una alternativa con inyecciones cada uno o dos meses.
-
-**Seguimiento.** La carga viral y los CD4 muestran si el tratamiento funciona; los controles detectan efectos secundarios a tiempo.
+Hay además un tratamiento inyectable que se aplica cada mes o cada dos meses, para personas que ya tienen el virus controlado [11].
 
 ## Medicamentos para el VIH
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+Resumen según la ficha técnica europea; en Colombia aplica lo autorizado por el INVIMA.
 
-### Esquemas en un solo comprimido
+| Medicamento | Qué debes saber |
+|---|---|
+| [Bictegravir, emtricitabina y tenofovir](/articulos/bictegravir-emtricitabina-tenofovir-para-que-sirve) | Tratamiento completo en una tableta [9] |
+| [Dolutegravir](/articulos/dolutegravir-para-que-sirve) | Se combina con otros. Antiácidos, calcio y hierro pueden bajar su efecto [12] |
+| [Raltegravir](/articulos/raltegravir-para-que-sirve) | Se combina con otros. No se recomienda junto con antiácidos de aluminio o magnesio [13] |
+| [Tenofovir disoproxilo](/articulos/tenofovir-para-que-sirve) | También trata la hepatitis B. Se vigilan los riñones [14] |
+| [Lamivudina](/articulos/lamivudina-para-que-sirve) | Parte de muchas combinaciones [15] |
+| [Abacavir](/articulos/abacavir-para-que-sirve) | Solo con la prueba HLA-B\*5701 negativa [4] |
+| [Efavirenz](/articulos/efavirenz-para-que-sirve) | Puede causar síntomas psiquiátricos; avisa si has tenido depresión [5] |
+| [Darunavir](/articulos/darunavir-para-que-sirve) | Se toma con ritonavir o cobicistat [16] |
+| [Cabotegravir y rilpivirina inyectables](/articulos/cabotegravir-rilpivirina-para-que-sirve) | Con carga viral menor de 50 copias, desde los 12 años y 35 kg [11] |
 
-- [Bictegravir/emtricitabina/tenofovir alafenamida: para qué sirve, cómo se toma y efectos secundarios](/articulos/bictegravir-emtricitabina-tenofovir-para-que-sirve)
+### Mezclas que debes consultar
 
-### Inhibidores de la integrasa
+- **Hierba de San Juan (hipérico):** está contraindicada con varios antirretrovirales, como el darunavir y el bictegravir, porque les puede quitar el efecto [9,16].
+- **Antiácidos, calcio, hierro y multivitamínicos:** pregunta cómo separarlos del dolutegravir [12].
+- **Metformina:** el dolutegravir aumenta su cantidad en la sangre y puede hacer falta un ajuste [12].
+- **Rifampicina**, usada en la tuberculosis: está contraindicada con el bictegravir y el darunavir [9,16], y cambia el efecto de otros antirretrovirales. Avisa siempre a los dos equipos.
 
-- [Dolutegravir: para qué sirve, cómo se toma y efectos secundarios](/articulos/dolutegravir-para-que-sirve)
-- [Raltegravir: para qué sirve, cómo se toma y efectos secundarios](/articulos/raltegravir-para-que-sirve)
+### Si también tienes hepatitis B
 
-### Inhibidores de la transcriptasa inversa
+No dejes el tratamiento de un día para otro. Suspender medicamentos como el Biktarvy, que contienen tenofovir, se puede asociar con un empeoramiento grave de la hepatitis [9].
 
-- [Tenofovir disoproxilo: para qué sirve, cómo se toma y efectos secundarios](/articulos/tenofovir-para-que-sirve)
-- [Lamivudina: para qué sirve, cómo se toma y efectos secundarios](/articulos/lamivudina-para-que-sirve)
-- [Abacavir: para qué sirve, cómo se toma y efectos secundarios](/articulos/abacavir-para-que-sirve)
-- [Efavirenz: para qué sirve, cómo se toma y efectos secundarios](/articulos/efavirenz-para-que-sirve)
+## Tus derechos en Colombia
 
-### Inhibidores de la proteasa
+- El sistema de salud financia los antirretrovirales disponibles en el país, en su mayoría con la UPC [10].
+- El Ministerio compra de forma centralizada una tableta con tenofovir, lamivudina y dolutegravir. Es para personas recién diagnosticadas, con falla del tratamiento, para migrantes venezolanos con estatus regular y para la PEP [3].
+- Esa tableta debe entregarse completa y de inmediato, en la institución o a domicilio [3].
+- En 2026 el Ministerio volvió a pedir que se evitaran barreras e interrupciones del tratamiento [17].
 
-- [Darunavir: para qué sirve, cómo se toma y efectos secundarios](/articulos/darunavir-para-que-sirve)
+Si te dicen «no hay», pide la negativa por escrito y reclama ese mismo día en la EPS y en la Supersalud, 01 8000 513 700 [18]. Tu diagnóstico es confidencial. No tienes que contarlo en voz alta en una ventanilla: puedes pedir que te atiendan en privado.
 
-### Tratamiento inyectable
+## Vivir con VIH
 
-- [Cabotegravir y rilpivirina inyectables: para qué sirve, cómo se aplica y efectos secundarios](/articulos/cabotegravir-rilpivirina-para-que-sirve)
+- **Ponle una rutina a la tableta.** Une la toma a algo que ya haces, como cepillarte los dientes, y guarda una reserva para los viajes.
+- **Pide tu próxima entrega con tiempo.** Una semana antes evita sustos.
+- **Mantén tus vacunas al día**, según la indicación de tu equipo.
+- **Si quieres tener hijos**, cuéntalo. El tratamiento de la madre, junto con uno corto para el bebé, puede prevenir la transmisión [2]. El efavirenz se evita en el embarazo, salvo que sea necesario: pide que revisen tu combinación antes de buscarlo [5].
+- **Tú decides a quién contarle.** Buscar un grupo de pares o apoyo psicológico alivia mucho, sobre todo al inicio.
 
-## VIH: el tratamiento en Colombia
-
-En Colombia, el VIH se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Si un medicamento no está en el plan de beneficios, el médico lo formula por MIPRES, la herramienta del Ministerio de Salud para lo que no se financia con la UPC.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con el VIH
-
-- Toma el tratamiento todos los días, a una hora parecida: los olvidos frecuentes permiten que el virus se vuelva resistente.
-- Consulta antes de tomar cualquier otro medicamento, suplemento o producto natural: muchos interactúan con los antirretrovirales.
-- Mantén tus vacunas al día según te indique tu equipo.
-- Una alimentación equilibrada, el ejercicio y no fumar cuidan tu corazón, que también se vigila en los controles.
-- Si planeas un embarazo, hazlo con tu infectólogo: con tratamiento se reduce mucho el riesgo de transmisión al bebé.
-
-## Si cuidas a alguien con VIH
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
+Si alguien te contó que tiene VIH, agradécele la confianza y no lo compartas con nadie. Puedes abrazarlo y comer con él sin riesgo.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Conozco mi última carga viral y mi recuento de CD4.
-- [ ] Tengo medicamento suficiente hasta la próxima entrega.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿Cuáles son mis resultados de carga viral y CD4?
+- [ ] ¿Tengo hepatitis B?
+- [ ] ¿Qué hago si olvido una dosis?
+- [ ] ¿Puedo tomar mis otros medicamentos y suplementos?
+- [ ] ¿Mi pareja puede usar PrEP mientras soy indetectable?
+- [ ] ¿Qué día debo reclamar la próxima entrega?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Contigo Alto Costo](/contigo/alto-costo): químicos farmacéuticos que orientan sobre medicamentos y trámites.
+- [Comunidad de salud mental](/comunidades/salud-mental): para la ansiedad, el miedo o la tristeza después del diagnóstico.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con VIH? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Problemas farmacoterapéuticos](/guia/problemas-farmacoterapeuticos) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta con tu equipo de salud. No cambies ni suspendas tus medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
 ### ¿El VIH tiene cura?
 
-Todavía no hay cura, pero el tratamiento antirretroviral controla el virus y permite una vida larga y activa.
+Todavía no. El tratamiento lo convierte en una enfermedad crónica que se puede manejar, y permite una vida larga y saludable si se empieza pronto y se mantiene [1].
 
-### ¿Qué diferencia hay entre VIH y sida?
+### ¿Qué significa «indetectable es igual a intransmisible»?
 
-El VIH es el virus; el sida es la etapa final de la infección no tratada. No todas las personas con VIH desarrollan sida [1].
+Que si tus medicamentos bajan el virus hasta que la prueba no lo detecta, no lo transmites a tus parejas sexuales [2]. El condón sigue siendo útil contra otras infecciones.
 
-### ¿Qué es la carga viral?
+### ¿Cuál es la diferencia entre PrEP y PEP?
 
-Es la cantidad de virus en la sangre. Mide si el tratamiento funciona: el objetivo es que sea indetectable.
+La PrEP se toma antes de una posible exposición, para prevenir. La PEP se toma después, como emergencia, y debe empezar en las primeras 72 horas [1].
 
-### ¿Qué pasa si olvido una dosis?
+### ¿Qué hago si olvidé una dosis?
 
-Pregunta a tu equipo la pauta para tu medicamento. Lo importante es no tener olvidos frecuentes y no tomar dosis dobles.
+No tomes doble dosis sin preguntar. La indicación cambia según el medicamento, así que llama a tu equipo o a tu químico farmacéutico. Pide que te la dejen escrita.
 
-## Fuentes
+### ¿Puedo tener relaciones y pareja estable?
 
-1. MedlinePlus en español. VIH y sida, consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/hivaids.html)
-2. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Sí. Con el virus indetectable, no lo transmites por vía sexual [2]. Tu pareja puede hacerse la prueba y preguntar por la PrEP.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). VIH y sida; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/hivaids.html)
+2. Organización Mundial de la Salud. VIH y sida: preguntas y respuestas [Internet]. Ginebra: OMS; [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/questions-and-answers/item/hiv-aids)
+3. Colombia. Ministerio de Salud y Protección Social. Resolución 2164 de 2024, por la cual se establecen los criterios para la compra centralizada, distribución y suministro de los medicamentos antirretrovirales para VIH [Internet]. Bogotá: Minsalud; 5 nov 2024 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202164%20de%202024.pdf)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ziagen 20 mg/ml solución oral (abacavir) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99112002/FT_99112002.html)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Efavirenz Aurovitas 600 mg comprimidos recubiertos con película EFG (efavirenz) [Internet]. Madrid: AEMPS; actualizada en abril de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/79191/FT_79191.html)
+6. Ministerio de Salud y Protección Social (Colombia). Línea 106 [Internet]. Bogotá: Minsalud; [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx)
+7. Organización Mundial de la Salud. VIH y sida: nota descriptiva [Internet]. Ginebra: OMS; 15 jul 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/hiv-aids)
+8. Colombia. Ministerio de Salud y Protección Social. Resolución 3280 de 2018, por medio de la cual se adoptan los lineamientos técnicos y operativos de la Ruta Integral de Atención para la Promoción y Mantenimiento de la Salud [Internet]. Bogotá: Minsalud; 2 ago 2018 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3280-de-2018.pdf)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Biktarvy 50 mg/200 mg/25 mg comprimidos recubiertos con película (bictegravir, emtricitabina y tenofovir alafenamida) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1181289001/FT_1181289001.html)
+10. Colombia. Ministerio de Salud y Protección Social. Circular Externa 6 de 2025: instrucciones para el reporte de prescripción y monitoreo en MIPRES de medicamentos antirretrovirales [Internet]. Bogotá: Minsalud; 24 feb 2025 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Circular%20Externa%20No%20006%20de%202025.pdf)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Vocabria 600 mg suspensión inyectable de liberación prolongada (cabotegravir) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1201481003/FT_1201481003.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tivicay 50 mg comprimidos recubiertos con película (dolutegravir) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/113892001/FT_113892001.html)
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Isentress 100 mg comprimidos masticables (raltegravir) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/107436004/FT_107436004.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Viread 245 mg comprimidos recubiertos con película (tenofovir disoproxilo) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/01200001/FT_01200001.html)
+15. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Epivir 10 mg/ml solución oral (lamivudina) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/96015002/FT_96015002.html)
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Prezista 800 mg comprimidos recubiertos con película (darunavir) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/106380007/FT_106380007.html)
+17. Colombia. Ministerio de Salud y Protección Social. Circular Externa 5 de 2026: precisiones acerca de la distribución, suministro, seguimiento y continuidad del tratamiento con dolutegravir, lamivudina y tenofovir [Internet]. Bogotá: Minsalud; 2 mar 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Circular%20Externa%20No%20005%20de%202026.pdf)
+18. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)

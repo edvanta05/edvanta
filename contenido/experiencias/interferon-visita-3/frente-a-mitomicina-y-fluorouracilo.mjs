@@ -36,7 +36,7 @@ export default {
       tipo: 'revista', despuesDe: 2, src: '/img/clases/tiempo-hasta-la-resolucion-con-mitomicina-c-e-interferon.webp', ancho: 669, alto: 470,
       credito: { fuente: 'Alvarado-Castillo B, Santa Cruz-Pavlovich FJ, Gonzalez-Castillo C, et al. BMC Ophthalmol. 2023;23:335, figura 3', url: 'https://doi.org/10.1186/s12886-023-03092-z', licencia: 'CC BY 4.0' },
       alt: 'Gráfico con dos curvas escalonadas que bajan desde cien hasta cero. La de rayas baja entre las semanas 4 y 14. La punteada baja entre las semanas 16 y 34.',
-      pie: 'Cada curva muestra cuántos pacientes seguían con la lesión, semana a semana. El eje vertical, en inglés, dice porcentaje de pacientes con neoplasia; el horizontal, semanas. La línea de rayas es la mitomicina C y la punteada, el interferón. Con mitomicina, la mitad había resuelto hacia la semana 10; con interferón, hacia la semana 20. Las dos curvas llegan a cero: al final, todos los pacientes resolvieron [1].',
+      pie: 'Cada curva muestra cuántos pacientes seguían con la lesión, semana a semana. El eje vertical, en inglés, dice porcentaje de pacientes con neoplasia; el horizontal, semanas. La línea de rayas es la mitomicina C y la punteada, el interferón. Con mitomicina, la mitad había resuelto hacia la semana 10; con interferón, hacia la semana 20. Las dos curvas llegan a cero: al final, todos los pacientes analizados resolvieron [1].',
     },
   ],
   activacion: [
@@ -89,7 +89,7 @@ export default {
       parrafos: [
         'El dato de la oftalmóloga de Envigado es cierto. En el ensayo mexicano, la mitomicina resolvió la lesión en unos 59 días en promedio y el interferón, en unos 144 [1]. La mitad de los pacientes con mitomicina había resuelto hacia la semana 10; con interferón, hacia la semana 20 [1]. Es una diferencia real y significativa.',
         'Las revisiones muestran lo mismo. La mitomicina responde en unas cuatro a seis semanas, el fluorouracilo en cuatro a ocho y el interferón en ocho a dieciséis [2]. Para un paciente con una lesión extensa o agresiva, esa rapidez puede pesar mucho [2].',
-        'Pero rápido no significa mejor en todo. En el mismo ensayo, todos los pacientes resolvieron con ambos medicamentos [1]. Hubo una recurrencia con mitomicina y ninguna con interferón en dos años de seguimiento [1]. Con 17 pacientes, ninguna de esas diferencias permite sacar conclusiones firmes.',
+        'Pero rápido no significa mejor en todo. En el mismo ensayo, todos los pacientes analizados resolvieron con ambos medicamentos [1]. Eran lesiones intraepiteliales localizadas; uno que no respondía al interferón tenía un carcinoma invasor y se excluyó [1]. Hubo una recurrencia con mitomicina y ninguna con interferón en dos años de seguimiento [1]. Con 17 pacientes, ninguna de esas diferencias permite sacar conclusiones firmes.',
         'Hay una forma de acelerar el interferón. Las inyecciones bajo la conjuntiva pueden lograr una resolución más rápida en algunos pacientes, a costa de más síntomas parecidos a la gripe y más molestias [2].',
       ],
     },
@@ -141,7 +141,7 @@ export default {
     },
     {
       tipo: 'clave', despuesDe: 3, variante: 'alerta', titulo: 'Más lento no es lo mismo que menos eficaz',
-      texto: 'El interferón tarda más en resolver la lesión, pero en el ensayo mexicano todos los pacientes resolvieron con ambos medicamentos [1].',
+      texto: 'El interferón tarda más en resolver la lesión, pero en el ensayo mexicano todas las lesiones analizadas, intraepiteliales y localizadas, resolvieron con ambos medicamentos [1].',
     },
     {
       tipo: 'flujo', despuesDe: 5, titulo: 'Qué destacar según lo que pregunta el oftalmólogo',
@@ -209,7 +209,7 @@ export default {
     enunciado: 'La oftalmóloga de Envigado insiste: «La mitomicina tarda la mitad. ¿Qué me dices?». Andrés organiza su respuesta en cuatro pasos [1,2].',
     pasos: [
       { titulo: 'Reconocer el dato', accion: 'Le da la razón: en el ensayo mexicano, la mitomicina tardó unos 59 días y el interferón, unos 144.', porque: 'Negar un dato correcto destruye la confianza [1].' },
-      { titulo: 'Completar el cuadro', accion: 'Añade que todos los pacientes resolvieron con ambos y que hubo una recurrencia con mitomicina y ninguna con interferón.', porque: 'La rapidez es solo una parte del resultado [1].' },
+      { titulo: 'Completar el cuadro', accion: 'Añade que todos los pacientes analizados, con lesiones localizadas, resolvieron con ambos y que hubo una recurrencia con mitomicina y ninguna con interferón.', porque: 'La rapidez es solo una parte del resultado [1].' },
       { titulo: 'Hablar de tolerancia', accion: 'Explica que, según las revisiones, el interferón es el mejor tolerado de los tres.', porque: 'La mitomicina puede dañar el punto lagrimal y el limbo [2].' },
       { titulo: 'Devolver la decisión', accion: 'Cierra diciendo que cada opción tiene su lugar según la lesión y el ojo del paciente.', porque: 'La elección es de la médica, no del visitador [2,3].' },
     ],
@@ -249,7 +249,7 @@ export default {
   errores: [
     { error: 'Negar que la mitomicina es más rápida.', correccion: 'Es un dato real: unos 59 días frente a unos 144 en el ensayo mexicano [1].' },
     { error: 'Decir que el interferón resuelve muchas más lesiones que las otras gotas.', correccion: 'Los rangos de resolución de las tres son muy parecidos [2].' },
-    { error: 'Esconder que el interferón es el más caro.', correccion: 'Los estudios lo muestran como el más costoso; reconocerlo da credibilidad [4,5].' },
+    { error: 'Esconder que el interferón es el más caro.', correccion: 'Los estudios lo muestran como el más costoso; callarlo es dar información incompleta [4,5].' },
     { error: 'Desacreditar a la mitomicina o al fluorouracilo con frases exageradas.', correccion: 'Cada una tiene su lugar según la lesión, el ojo y el acceso [2].' },
     { error: 'Citar precios de otros países como si fueran colombianos.', correccion: 'Los costos publicados son de Estados Unidos y España [5,8].' },
   ],

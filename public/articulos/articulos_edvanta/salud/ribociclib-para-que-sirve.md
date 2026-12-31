@@ -24,7 +24,7 @@ Bloquea las proteínas CDK4 y CDK6 y frena la división de las células tumorale
 
 Según la ficha técnica [1]:
 
-- Se toma por boca una vez al día; en enfermedad avanzada, en ciclos de 21 días de toma y 7 de descanso
+- Se toma por boca una vez al día, en ciclos de 21 días de toma y 7 de descanso [1]
 - Se toma a la misma hora, con o sin comida, y se traga entero
 - Antes y durante el tratamiento se hacen hemogramas, pruebas del hígado y electrocardiogramas [1]
 
@@ -61,10 +61,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Evita la toronja (pomelo) y su jugo [1].
 - Antes de tomar cualquier otro medicamento, suplemento o producto natural, pregunta a tu equipo de oncología o al químico farmacéutico.
 - Asiste a los electrocardiogramas y controles programados [1].
+- No se recomienda combinarlo con tamoxifeno, y se evitan los medicamentos que alteran el ritmo del corazón, como algunos antibióticos y antiarrítmicos [1].
 
 ## Embarazo y lactancia
 
-Puede causar daño al feto y no se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unas semanas después. No se debe amamantar durante el tratamiento ni poco después, según indique el médico [1].
+Puede causar daño al feto y no se recomienda en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 21 días después. No se debe amamantar durante el tratamiento ni en los 21 días siguientes a la última dosis [1].
 
 ## Cómo se guarda
 
@@ -111,7 +112,7 @@ No. La alergia al maní o a la soya es una contraindicación, por los componente
 
 Sí, en cáncer de mama precoz RH positivo y HER2 negativo con alto riesgo de recaída, junto con un inhibidor de la aromatasa.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Kisqali 200 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1171221001/FT_1171221001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Kisqali 200 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171221001/FT_1171221001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

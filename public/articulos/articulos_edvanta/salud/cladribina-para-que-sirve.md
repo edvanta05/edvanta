@@ -66,10 +66,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Antes de empezar se descartan tuberculosis, hepatitis y VIH, y se revisan las defensas contra la varicela [1].
 - Si necesitas una transfusión, avisa: la sangre debe irradiarse [1].
 - Mantén al día los controles de cáncer que te correspondan [1].
+- No te apliques vacunas vivas durante el tratamiento ni después, hasta que el neurólogo confirme que tus defensas se recuperaron [1].
 
 ## Embarazo y lactancia
 
-Podría causar malformaciones: está contraindicada en el embarazo y la lactancia. Mujeres y hombres deben usar anticoncepción eficaz durante cada curso y al menos 6 meses después de la última dosis del curso [1].
+Podría causar malformaciones: está contraindicada en el embarazo y la lactancia. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 6 meses las mujeres y al menos 3 meses los hombres. No se debe amamantar durante el tratamiento ni hasta una semana después de la última dosis [1].
 
 ## Cómo se guarda
 
@@ -114,9 +115,9 @@ Es el efecto buscado. Se recuperan con el tiempo, y por eso se controla el hemog
 
 ### ¿Los hombres deben usar anticonceptivos con cladribina?
 
-Sí. Hombres y mujeres deben usar anticoncepción eficaz durante cada curso y al menos 6 meses después.
+Sí. Hombres y mujeres deben usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 3 meses los hombres y al menos 6 meses las mujeres.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Mavenclad 10 mg comprimidos, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1171212001/FT_1171212001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Mavenclad 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171212001/FT_1171212001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

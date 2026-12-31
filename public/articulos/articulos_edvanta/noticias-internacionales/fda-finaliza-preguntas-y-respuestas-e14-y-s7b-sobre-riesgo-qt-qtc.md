@@ -1,51 +1,74 @@
-**En octubre de 2026, la FDA de Estados Unidos publicó como guía final la revisión R1 del documento de preguntas y respuestas de las guías ICH E14 y S7B, que orientan cómo se evalúa el riesgo de que un medicamento prolongue el intervalo QT del electrocardiograma y cause arritmias.** La revisión modifica preguntas de la E14 y agrega y revisa preguntas de la S7B.
+Las preguntas y respuestas E14 y S7B de la ICH, que explican cómo estudiar si un medicamento prolonga el intervalo QT, ya son guía final de la FDA desde octubre de 2026. La novedad es que permiten combinar datos de laboratorio y de humanos cuando el estudio clásico no se puede hacer [1].
 
-## Lo que publicó la FDA
+> **En resumen**
+> - El análisis de concentración y respuesta puede ser la base principal de la decisión.
+> - El umbral clave es que el límite superior del intervalo de confianza del 90 % quede por debajo de 10 ms.
+> - Los anticuerpos monoclonales y las proteínas grandes dirigidas no suelen necesitar un estudio exhaustivo de QT.
+> - Nada de esto cambia la vigilancia de un paciente que ya toma varios medicamentos que prolongan el QT.
 
-- **Documento:** *E14 and S7B Clinical and Nonclinical Evaluation of QT/QTc Interval Prolongation and Proarrhythmic Potential — Questions and Answers (R1)*.
-- **Tipo:** guía final para la industria, emitida por los centros de medicamentos (CDER) y de biológicos (CBER).
-- **Qué hace:** aclara aspectos clave para aplicar las guías ICH E14 y S7B. Revisa las preguntas 5.1, 6.1 y 6.3 de la E14 y revisa y agrega preguntas en las secciones 1 y 3 de la S7B.
+## ¿Qué son E14 y S7B?
 
-## Qué son la E14 y la S7B
+Son dos guías de la ICH que se complementan. **S7B** cubre lo no clínico: canales iónicos como hERG y estudios en animales. **E14** cubre lo clínico: cómo medir el QTc en personas. La Asamblea de la ICH adoptó la versión actual en agosto de 2026 y la FDA la publicó en octubre [1].
 
-- **ICH E14 (2005):** la evaluación clínica de la prolongación del intervalo QT/QTc y del potencial proarrítmico de los medicamentos que no son antiarrítmicos.
-- **ICH S7B (2005):** la evaluación no clínica (en laboratorio y en animales) del potencial de un medicamento para retrasar la repolarización ventricular.
+El QT importa porque su prolongación puede terminar en *torsades de pointes*, una arritmia que puede ser mortal. Entre los medicamentos implicados hay antiarrítmicos, antimicrobianos, psicotrópicos y metadona [2].
 
-Las dos se complementan: los estudios no clínicos anticipan el riesgo y los clínicos lo miden en personas.
+## ¿Qué cambia para quien desarrolla un medicamento?
 
-## Por qué importa el intervalo QT
+| Situación | Qué permite el documento [1] |
+|---|---|
+| Hay buenos datos de concentración y respuesta | Pueden ser la base principal, si a la mayor exposición clínica relevante el límite superior del IC del 90 % es menor de 10 ms |
+| No se incluyó un control positivo | Puede aceptarse si se alcanzó un múltiplo suficiente de la exposición clínica alta, por lo común dos veces, o si la evaluación no clínica integrada muestra bajo riesgo |
+| No es posible usar placebo o voluntarios sanos | Una evaluación integrada, no clínica y clínica, puede sustentar una baja probabilidad de efecto |
+| Anticuerpo monoclonal o proteína grande dirigida | No requiere estudio exhaustivo de QT, salvo que el mecanismo o los datos sugieran riesgo |
 
-El intervalo QT mide en el electrocardiograma el tiempo que tarda el corazón en recargarse eléctricamente después de cada latido. Si un medicamento lo alarga demasiado, aumenta el riesgo de una arritmia ventricular grave, la *torsade de pointes*, que puede ser mortal. Varios medicamentos se retiraron del mercado en el pasado por este riesgo, y desde entonces todo medicamento nuevo se evalúa con cuidado.
+El tercer caso es el más práctico para oncología, donde muchos medicamentos no se pueden dar a personas sanas.
 
-## Lo que significa para la práctica
+Estas decisiones pasan al dossier y luego al inserto. Entender ese recorrido es útil para el químico farmacéutico que se forma con un [curso de farmacología cardiovascular](/curso-de-farmacologia-cardiovascular) o trabaja en asuntos regulatorios.
 
-En la farmacia y en la clínica, el riesgo de QT largo es una de las interacciones más importantes: aumenta al combinar varios medicamentos que lo prolongan, en personas con potasio o magnesio bajos y en quienes tienen enfermedades cardíacas. Conocer qué medicamentos lo afectan permite detectar combinaciones de riesgo.
+## ¿Qué no cambia en la farmacia clínica?
 
-## Qué significa para Colombia
+Un medicamento con estudio de QT negativo puede causar problemas si se junta con otro que sube su concentración. La Asociación Americana del Corazón señala que los factores de riesgo de *torsades* están bien definidos y que corregir los modificables es parte de la prevención [2]. Antes de validar, busca:
 
-La guía es de la FDA, pero las guías ICH son una referencia internacional para el desarrollo de medicamentos. En Colombia, la información de seguridad de cada medicamento, incluidas las advertencias sobre el QT, hace parte de su registro sanitario ante el INVIMA.
+- Dos o más medicamentos que prolonguen el QT en la misma orden.
+- Potasio o magnesio bajos, o un diurético que los reduzca.
+- Bradicardia, falla cardíaca o QT largo conocido.
+- Un inhibidor enzimático agregado hace poco, como un azol o un macrólido.
+- Falla renal o hepática sin ajuste.
+
+Si aparece más de uno, lo razonable es hablar con el prescriptor sobre el electrocardiograma, los electrolitos o una alternativa. No es motivo para que el paciente suspenda su tratamiento por su cuenta.
+
+## ¿Qué significa para Colombia?
+
+El INVIMA participa en la ICH [3], así que estas guías son una referencia frecuente en los expedientes. Eso no las convierte por sí solas en norma colombiana: el requisito exigible es el que esté en la regulación nacional vigente. Quien prepara un dossier puede usar la guía para justificar por qué no presenta un estudio exhaustivo de QT.
+
+## Formación en farmacología cardiovascular
+
+El curso de Farmacología Cardiovascular de Edvanta es para químicos farmacéuticos de servicios hospitalarios y programas de riesgo cardiovascular. Son 20 horas virtuales, a COP 100.000 en los primeros 7 días y COP 143.000 después. El certificado es de educación informal.
 
 ## Preguntas frecuentes
 
-### ¿Qué es el intervalo QT?
+### ¿Qué es un estudio exhaustivo de QT?
 
-El tiempo que tarda el corazón en recargarse eléctricamente después de cada latido, medido en el electrocardiograma.
+Es un ensayo diseñado para detectar si un medicamento alarga el intervalo QTc en el electrocardiograma, con placebo y, en general, con un control positivo.
 
-### ¿Por qué se evalúa en los medicamentos nuevos?
+### ¿Menos de 10 ms significa riesgo cero?
 
-Porque si un medicamento lo prolonga demasiado puede causar una arritmia grave.
+No. Es un criterio regulatorio sobre el efecto promedio. El riesgo de una persona depende además de sus enfermedades, sus electrolitos y sus otros medicamentos.
 
-### ¿Qué cambió con esta revisión?
+### ¿Es obligatoria la guía?
 
-Se revisaron preguntas de la guía E14 y se revisaron y agregaron preguntas de la S7B para facilitar su aplicación.
+La FDA la publica como recomendación, no como ley. En Colombia sirve de referencia técnica.
 
-## Fuentes primarias
-
-- **E14 and S7B Clinical and Nonclinical Evaluation of QT/QTc Interval Prolongation and Proarrhythmic Potential — Questions and Answers (R1).** U.S. Food and Drug Administration (FDA). Octubre de 2026. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e14-and-s7b-clinical-and-nonclinical-evaluation-qtqtc-interval-prolongation-and-proarrhythmic (consultado el 12 de noviembre de 2026).
-
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
 
 ## Contenido relacionado
 
-- [Curso gratuito de Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular)
+- [Curso de Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular)
 - [Guía: estudios preclínicos](/articulos/cursos-gratis-estudios-preclinicos)
+- [Interacciones medicamentosas: detección y manejo](/articulos/interacciones-medicamentosas-deteccion-manejo)
+
+## Referencias
+
+1. U.S. Food and Drug Administration (FDA). E14 and S7B clinical and nonclinical evaluation of QT/QTc interval prolongation and proarrhythmic potential. Questions and answers (R1): guidance for industry [Internet]. Silver Spring (MD): FDA; oct 2026 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/media/161198/download)
+2. Tisdale JE, Chung MK, Campbell KB, Hammadah M, Joglar JA, Leclerc J, et al. Drug-Induced Arrhythmias: A Scientific Statement From the American Heart Association. Circulation. 2020;142(15):e214-e233. doi: [10.1161/CIR.0000000000000905](https://doi.org/10.1161/CIR.0000000000000905). PMID: [32929996](https://pubmed.ncbi.nlm.nih.gov/32929996/).
+3. International Council for Harmonisation. Members and observers: INVIMA, Colombia [Internet]. Ginebra: ICH; 2026 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/members-observers/)

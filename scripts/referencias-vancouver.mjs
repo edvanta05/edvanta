@@ -105,7 +105,7 @@ export function vancouver(f) {
       `${autores(f)}.`, `${titulo}.`,
       `In: ${escapar(sinEtiquetas(f.booktitle))}.${f.edition ? ` ${f.edition}.` : ''} ${[f.publisherlocation, f.publishername].filter(Boolean).join(': ')}; ${anio}.`,
       `PMID: [${f.uid}](https://pubmed.ncbi.nlm.nih.gov/${f.uid}/).`,
-    ].join(' ');
+    ].join(' ').replace(/^\. /, '');
   }
   return [
     `${autores(f)}.`,

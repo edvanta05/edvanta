@@ -172,7 +172,7 @@ describe('página de inicio', () => {
     expect(enOrden.slice(0, 4)).toEqual(['inicio', 'cursos-calidad', 'cursos-farmacologia', 'cursos-regulatorios']);
     expect(container.querySelectorAll('.hs .ha')).toHaveLength(1);
     expect(enOrden).toContain('cursos-marketing');
-    expect(document.title).toBe('Edvanta | Cursos de farmacia online con certificado');
+    expect(document.title).toBe('Cursos gratis con certificados para químicos farmacéuticos');
   });
 
   it('con sesión abre con el inicio del estudiante, sin portada', async () => {

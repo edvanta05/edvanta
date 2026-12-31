@@ -1,285 +1,254 @@
 ---
 title: "Medicamentos de alto riesgo: estrategias para reducir errores"
-meta_title: "Medicamentos de alto riesgo: estrategias para reducir errores"
-meta_description: "Identifica los medicamentos de alto riesgo según el ISMP y aplica estrategias efectivas para prevenir errores: doble verificación, protocolos, barreras y formación."
+meta_title: "Medicamentos de alto riesgo: lista y barreras"
+meta_description: "Medicamentos de alto riesgo para químicos farmacéuticos: insulina, potasio, metotrexato, vincristina y anticoagulantes, barreras y doble verificación."
 slug: "/articulos/medicamentos-alto-riesgo-estrategias-seguridad"
 canonical: "https://edvanta.co/articulos/medicamentos-alto-riesgo-estrategias-seguridad"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico revisando medicamentos de alto riesgo con protocolos de doble verificación"
-og_title: "Medicamentos de alto riesgo: estrategias para reducir errores"
-og_description: "Guía completa sobre medicamentos de alto riesgo: identificación, estrategias de prevención y protocolos de seguridad."
+og_title: "Medicamentos de alto riesgo: lista y barreras"
+og_description: "Medicamentos de alto riesgo para químicos farmacéuticos: insulina, potasio, metotrexato, vincristina y anticoagulantes, barreras y doble verificación."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Medicamentos de alto riesgo
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico revisando medicamentos de alto riesgo con protocolos de doble verificación](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Medicamentos de alto riesgo: estrategias para reducir errores
 
-Los medicamentos de alto riesgo son aquellos que, cuando se utilizan incorrectamente, tienen una probabilidad elevada de causar daños graves o incluso mortales al paciente. El Institute for Safe Medication Practices (ISMP) mantiene una lista de referencia que todo farmacéutico debe conocer [1].
+Un medicamento de alto riesgo es el que puede causar daño grave o la muerte si se usa mal, aunque el error sea poco frecuente. Insulina, anticoagulantes, opioides, potasio concentrado y metotrexato encabezan la lista. Las barreras que más protegen no dependen de la memoria de nadie.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Reconocer los grupos que pide priorizar el Instituto para el Uso Seguro de los Medicamentos.
+- Escoger una barrera fuerte en lugar de otro cartel.
+- Hacer una doble verificación que de verdad sea independiente.
+- Revisar cinco medicamentos con preguntas concretas.
+- Saber qué puede hacer una droguería, no solo un hospital.
 
-1. [Definición y listas ISMP](#definición-y-listas-ismp)
-2. [Clasificación por grupos](#clasificación-por-grupos)
-3. [Estrategias generales de prevención](#estrategias-generales)
-4. [Estrategias específicas por grupo](#estrategias-específicas)
-5. [Doble verificación](#doble-verificación)
-6. [Protocolo de actuación](#protocolo-de-actuación)
-7. [Caso clínico](#caso-clínico)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Cerca de uno de cada 30 pacientes sufre un daño prevenible por medicamentos, y más de la cuarta parte de esos daños es grave o amenaza la vida [1].
+> - La doble verificación ayuda, pero no es una red segura: en un ensayo detectó el 77,7 % de los errores, frente al 66,3 % con una sola persona [2].
+> - Las mayúsculas resaltadas en los nombres tienen un efecto pequeño o nulo [3,4].
+> - Una intervención en la droguería con respaldo es sencilla: hablar con el paciente antes de entregar.
 
-## Definición y listas ISMP
+## ¿Qué es un medicamento de alto riesgo?
 
-El ISMP define los medicamentos de alto riesgo como "aquellos que tienen un riesgo muy elevado de causar daños graves o incluso mortales cuando se produce un error en el curso de su utilización" [1]. La lista se actualiza periódicamente e incluye:
+No son los que más errores tienen. Son aquellos en los que el error sale más caro [5]. Por eso merecen barreras distintas, y no se pueden poner para todo el inventario.
 
-### Lista ISMP de medicamentos de alto riesgo en hospitales
+El Instituto para el Uso Seguro de los Medicamentos (ISMP) publica la lista de referencia, actualizada en 2024 [5]. Su adaptación española recomienda empezar por siete grupos [6]:
 
-| Grupo/Medicamento | Riesgo principal |
+1. Bloqueantes neuromusculares.
+2. Potasio intravenoso.
+3. Insulinas.
+4. Metotrexato de uso no oncológico.
+5. Medicamentos contra el cáncer, orales y parenterales.
+6. Anticoagulantes.
+7. Opioides.
+
+La lista completa incluye más, como sedantes, trombolíticos, agentes inotrópicos y nutrición parenteral [7]. Cada institución arma la suya con lo que realmente usa.
+
+> **Priorizar es más útil que poner etiquetas rojas en todo.** El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) de Edvanta enseña a químicos farmacéuticos a evaluar un riesgo, escoger el control y revisar si funcionó. Tiene 20 horas y cuesta COP 120.000 en los primeros 7 días; pasado ese plazo, COP 171.000. Da certificado de educación informal. Entre gratis a la primera unidad antes de comprar.
+
+## ¿Qué barreras funcionan mejor?
+
+Hay barreras que hacen imposible el error y otras que solo piden cuidado. **Tenga siempre al menos una de las primeras.**
+
+**Tabla 1.** De la más fuerte a la más débil. El orden es una guía docente
+
+| Fuerza | Tipo de barrera | Ejemplo |
+|---|---|---|
+| Alta | Quitar el peligro | Ampollas de potasio concentrado fuera de las salas |
+| Alta | Hacerlo imposible | Peso obligatorio antes de formular lo que se dosifica por kilo |
+| Media | Estandarizar | Una sola concentración de heparina en la sala |
+| Media | Tecnología que avisa | Código de barras, bomba con límites |
+| Baja | Verificar entre dos | Doble chequeo independiente |
+| Baja | Recordar | Carteles, circulares, «tenga cuidado» |
+
+Los ejemplos de las tres primeras filas están entre las prácticas del cuestionario de 2024 [6].
+
+### ¿Y las bombas inteligentes?
+
+Reducen los errores de programación, no los eliminan. Los límites que bloquean funcionan mejor que los que solo avisan, porque la gente salta los avisos [8]. Si en su servicio se ignoran nueve de cada diez alertas, el problema es la biblioteca de la bomba, no el personal.
+
+## ¿Cómo se hace una doble verificación que sirva?
+
+Es independiente cuando la segunda persona calcula desde cero, sin ver el primer resultado, y al final comparan [6]. Decir «¿me firmas esto? Son 15 unidades» no es una verificación: ya le dio la respuesta.
+
+La evidencia pide moderación. Una revisión de 2020 concluyó que no había pruebas suficientes de que reduzca errores o daño [9]. El ensayo de simulación de 2026 encontró 11 % más detección, y el beneficio se limitó al personal con experiencia [2].
+
+Conclusión práctica: **resérvela para pocos pasos críticos.** Si se pide para todo, se vuelve una firma.
+
+**Tabla 2.** Dónde ponerla y dónde no
+
+| Sí | No hace falta |
 |---|---|
-| Agonistas adrenérgicos IV (adrenalina, noradrenalina) | Error de dosis, vía, velocidad |
-| Antagonistas adrenérgicos IV (propranolol, esmolol) | Bradicardia severa, hipotensión |
-| Anestésicos generales inhalados e IV | Depresión respiratoria, sobredosis |
-| Antiarrítmicos IV (amiodarona, lidocaína) | Proarritmia, hipotensión |
-| Anticoagulantes (warfarina, heparinas, ACOD) | Hemorragia |
-| Antidiabéticos (insulinas, sulfonilureas) | Hipoglucemia |
-| Bloqueantes neuromusculares | Parálisis respiratoria |
-| Citostáticos (quimioterapia) | Toxicidad sistémica |
-| Electrolitos concentrados (KCl, NaCl hipertónico) | Parada cardíaca |
-| Inotrópicos IV (digoxina, milrinona) | Arritmias, toxicidad |
-| Insulinas IV y subcutáneas | Hipoglucemia severa |
-| Medicamentos de liberación modificada | Sobredosis por manipulación |
-| Opiáceos IV y epidurales | Depresión respiratoria |
-| Sedantes IV (midazolam, propofol) | Depresión respiratoria |
-| Trombolíticos | Hemorragia cerebral |
+| Cálculo de una mezcla de quimioterapia | Una tableta en dosis unitaria |
+| Programación de una bomba con insulina o heparina | Todo lo que sale de la farmacia |
+| Dilución para un recién nacido | Lo que ya bloquea el sistema |
 
-## Clasificación por grupos
+## ¿Qué revisar en cinco medicamentos críticos?
 
-### Grupo 1: Medicamentos con estrecho margen terapéutico
+### Potasio concentrado
 
-| Medicamento | Rango terapéutico | Consecuencia de error |
-|---|---|---|
-| Digoxina | 0.8-2.0 ng/mL | Arritmias, toxicidad digitálica |
-| Warfarina | INR 2.0-3.5 | Hemorragia o trombosis |
-| Fenitoína | 10-20 mcg/mL | Crisis convulsivas o neurotoxicidad |
-| Teofilina | 10-20 mcg/mL | Convulsiones, arritmias |
-| Litio | 0.6-1.2 mEq/L | Neurotoxicidad, nefrotoxicidad |
-| Aminoglucósidos | Pico y valle definidos | Nefrotoxicidad, ototoxicidad |
-| Inmunosupresores (tacrolimus, ciclosporina) | Niveles variables | Rechazo o toxicidad |
+La inyección directa por accidente suele causar la muerte. En los países que retiraron las ampollas de las salas, esas muertes bajaron, aunque quitarlas no basta por sí solo [10].
 
-### Grupo 2: Medicamentos con riesgo de error de dosis
+- ¿Hay ampollas fuera de la farmacia? Búsquelas en persona, no pregunte.
+- ¿Se compran bolsas ya diluidas?
+- ¿Alguien escribe «bolo» de potasio? Esa palabra se debe eliminar [6].
 
-| Medicamento | Riesgo | Estrategia |
-|---|---|---|
-| Insulina | Confusión de tipo, concentración, unidad | Prescripción estandarizada, doble verificación |
-| Heparina | Confusión de concentración, bomba | Protocolos de dosificación, bombas inteligentes |
-| Opiáceos | Conversión entre opiáceos, dosis en naïve | Tablas de equivalencia, naloxona disponible |
-| Quimioterapia | Cálculo de dosis por superficie corporal | Doble verificación por dos profesionales |
+### Insulina
 
-### Grupo 3: Medicamentos con nombres o presentaciones similares
+- Escriba **unidades** completa. La «U» sola nunca se usa [6]: a mano parece un cero.
+- Nombre comercial y genérico juntos. Muchas suenan parecido.
+- Cada pluma es de un solo paciente [6].
 
-| Par de confusión | Riesgo | Estrategia |
-|---|---|---|
-| Adrenalina / Atropina | Parada cardíaca | Almacenamiento separado, etiquetado diferenciado |
-| Dopamina / Dobutamina | Error hemodinámico | Letras mayúsculas diferenciadoras (DOPamina, DOBUTamina) |
-| Morfina / Hidromorfona | Sobredosis de opiáceo | Etiquetado claro, almacenamiento separado |
-| Vincristina / Vinblastina | Neurotoxicidad vs. mielosupresión | Nunca almacenar juntos |
+### Metotrexato para artritis o psoriasis
 
-## Estrategias generales
+Se toma **una vez por semana** [11]. En una serie de 54 casos de error, 50 personas lo tomaron todos los días. Más de la mitad tuvo daño en algún órgano y dos murieron [12].
 
-### Jerarquía de efectividad de las estrategias de seguridad
+- El día de la semana debe estar escrito en la fórmula y en la etiqueta.
+- Pida que el paciente lo repita.
+- Pregunte si también le formularon ácido fólico.
 
-| Nivel | Estrategia | Efectividad | Ejemplo |
-|---|---|---|---|
-| 1 | Barreras físicas y forzado de funciones | Alta | Conectores exclusivos para vía epidural |
-| 2 | Estandarización y simplificación | Alta | Concentraciones únicas de heparina |
-| 3 | Automatización y tecnología | Media-Alta | Bombas inteligentes con biblioteca de fármacos |
-| 4 | Recordatorios y listas de verificación | Media | Checklist pre-quimioterapia |
-| 5 | Protocolos y procedimientos | Media | Protocolo de anticoagulación |
-| 6 | Formación e información | Baja-Media | Sesiones clínicas, pósteres |
-| 7 | Apelar a la atención y memoria | Baja | "Tenga cuidado con este medicamento" |
+### Vincristina
 
-### Estrategias de alta efectividad
-
-1. **Estandarización de concentraciones:** una única concentración de heparina, morfina, insulina en la institución
-2. **Prescripción electrónica con alertas:** límites de dosis, verificación de alergias, cálculo automático
-3. **Bombas de infusión inteligentes:** bibliotecas de fármacos con límites de seguridad
-4. **Códigos de barras:** verificación en dispensación y administración
-5. **Doble verificación independiente:** dos profesionales calculan y verifican por separado
-
-## Estrategias específicas por grupo
+Por vía intratecal es letal [13]. La práctica recomendada es prepararla en una bolsa pequeña y no en jeringa, para que nadie pueda conectarla a una aguja de punción lumbar [6].
 
 ### Anticoagulantes
 
-- Protocolo institucional de anticoagulación
-- Prescripción estandarizada con indicación, INR objetivo y duración
-- Doble verificación de dosis en cambios de pauta
-- Educación al paciente con material escrito
-- Seguimiento farmacoterapéutico de todos los pacientes anticoagulados
+- Peso real y función renal del día, no los del ingreso.
+- Una sola concentración de heparina en cada sala [6].
+- En warfarina, el seguimiento por farmacéuticos se comparó con otros modelos en ocho ensayos. Los pacientes quedaron más satisfechos; la ventaja en control, seguridad y muerte no quedó clara [14].
 
-### Insulinas
+El detalle de dosis e interacciones se estudia en el [curso de anticoagulantes y antiagregantes](/curso-de-anticoagulantes-y-antiagregantes).
 
-- Prescripción estandarizada (nunca "según glucemia" sin pauta)
-- Identificación clara de tipo y concentración
-- Doble verificación en administración
-- Protocolo de hipoglucemia disponible
-- Educación estructurada al paciente
+## ¿Y en la droguería?
 
-### Quimioterapia
+Los medicamentos de alto riesgo también se entregan en el mostrador: warfarina, insulina, metotrexato oral, parches de fentanilo.
 
-- Doble verificación por dos farmacéuticos (cálculo independiente)
-- Protocolo de extravasación
-- Límites de dosis en prescripción electrónica
-- Checklist de verificación pre-administración
-- Formación específica y actualización periódica
+Un estudio con 22 farmacias comunitarias modeló qué reduciría más el riesgo [15]:
 
-### Electrolitos concentrados
+- Hablar con el paciente al entregar: 27 a 68 % menos.
+- Verificar por segunda vez la digitación: 50 a 87 % menos.
+- Abrir la bolsa frente al paciente y mirar juntos: 56 % menos.
 
-- Retirada de electrolitos concentrados de las unidades de hospitalización
-- Disponibles solo en farmacia y unidades de críticos
-- Etiquetado de advertencia ("DEBE DILUIRSE")
-- Preparación centralizada en farmacia
+Son cálculos de un modelo, no resultados medidos. Aun así, cuestan muy poco.
 
-## Doble verificación
+En Colombia, el dispensador debe exigir la fórmula cuando corresponde y, si sospecha un error, consultar antes de entregar [16].
 
-La doble verificación es una estrategia clave para medicamentos de alto riesgo. Debe ser:
+## ¿Sirven las etiquetas y las mayúsculas?
 
-- **Independiente:** el segundo profesional calcula desde cero, sin ver el resultado del primero
-- **Documentada:** ambos firman o registran electrónicamente
-- **Selectiva:** aplicada a medicamentos y situaciones de mayor riesgo
+Escribir DOPamina y DOBUTamina se recomienda hace años. Una revisión solo halló estudios de laboratorio, con eficacia limitada [3]. En 42 hospitales pediátricos de Estados Unidos, la medida no redujo los errores posibles [4].
 
-### Cuándo aplicar doble verificación
+Úselas si quiere, pero no las cuente como protección. Separar los productos en el estante y leer el código de barras depende menos del ojo.
 
-| Situación | Medicamentos |
-|---|---|
-| Cálculo de dosis | Quimioterapia, nutrición parenteral, inotrópicos en pediatría |
-| Cambio de concentración | Heparina, insulina, opiáceos en bomba |
-| Preparación | Mezclas IV, nutrición parenteral |
-| Administración | Quimioterapia, bloqueantes neuromusculares |
-| Alta de paciente anticoagulado | Warfarina, ACOD |
+## Caso docente: «una diaria», decía la fórmula
 
-## Protocolo de actuación
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-### Paso 1. Identificar
+**Situación.** Mujer de 64 años con artritis reumatoide. La fórmula dice: metotrexato 2,5 mg, cuatro tabletas, una vez al día. La regente la recibe un viernes a las seis de la tarde.
 
-- Lista institucional de medicamentos de alto riesgo
-- Etiquetado visible en almacenamiento y dispensación
-- Alertas en prescripción electrónica
+**Paso 1. La alarma.** Metotrexato, artritis y «día» no van juntos. No se entrega.
 
-### Paso 2. Estandarizar
+**Paso 2. Preguntar sin asustar.** «¿Cómo le explicó el médico que lo tomara?». La paciente dice: «Los lunes, creo».
 
-- Concentraciones únicas
-- Protocolos de prescripción
-- Tablas de dosificación
-- Instrucciones de administración
+**Paso 3. Llamar.** El médico confirma: una vez por semana. El sistema puso «diario» por defecto. Se corrige la fórmula. La droguería no la cambia por su cuenta: la norma prohíbe al dispensador modificar la frecuencia [16].
 
-### Paso 3. Verificar
+**Paso 4. Entregar.** Etiqueta: «SOLO LOS LUNES». La paciente lo repite y sabe qué síntomas consultar: llagas en la boca, fiebre, morados.
 
-- Doble verificación en puntos críticos
-- Código de barras
-- Conciliación en transiciones
+**Paso 5. Que no se repita.** Se reporta el casi error y se pide al prestador cambiar la frecuencia por defecto.
 
-### Paso 4. Monitorizar
+**Qué enseña el caso.** Fue la conversación la que lo detuvo. Pero la solución duradera es que el sistema no permita escribir «diario».
 
-- Seguimiento de pacientes con medicamentos de alto riesgo
-- Indicadores de seguridad
-- Análisis de errores y cuasi-errores
+## ¿Cómo empezar un programa?
 
-### Paso 5. Formar
+1. **Semana 1.** Escoja dos grupos. No siete.
+2. **Semana 2.** Camine el proceso completo, con quien lo hace cada día.
+3. **Semana 3.** Ponga una barrera fuerte en el punto más débil.
+4. **Mes 2.** Mida una sola cosa, por ejemplo: ampollas de potasio encontradas fuera de su sitio.
+5. **Mes 3.** Muestre el resultado y pase al siguiente.
 
-- Capacitación inicial y periódica
-- Simulacros de eventos adversos
-- Difusión de alertas de seguridad
+Para analizar un error ya ocurrido, vea [errores de medicación](/articulos/errores-medicacion-prevencion-sistemas). Para anticiparlos, [seguridad del medicamento y gestión de riesgos](/articulos/seguridad-medicamento-prevencion-errores-gestion-riesgos).
 
-## Caso clínico
+## ¿Cuándo consultar con el médico?
 
-**Evento:** Paciente de 72 años, 50 kg, con fibrilación auricular. Prescripción de heparina no fraccionada: bolo de 5000 UI + infusión de 1000 UI/h.
+Ante un posible error con estos medicamentos, no espere síntomas:
 
-**Error:** La dosis de infusión corresponde a 20 UI/kg/h, adecuada para 50 kg. Pero el protocolo institucional establece 18 UI/kg/h para ancianos. La enfermera administra según prescripción sin verificar protocolo. A las 6 horas, el paciente presenta hematuria y TTPa >150 segundos.
-
-**Análisis de causas:**
-1. Prescripción sin adherencia al protocolo institucional
-2. No se aplicó doble verificación farmacéutica
-3. La bomba de infusión no tenía configurado el límite de dosis para este peso
-
-**Medidas correctoras:**
-1. Protocolo de heparina integrado en prescripción electrónica (cálculo automático por peso y edad)
-2. Doble verificación farmacéutica de todas las perfusiones de heparina
-3. Límites de dosis en bombas de infusión
-4. Sesión formativa sobre el caso
+- **Urgencia inmediata:** potasio concentrado, vincristina por vía equivocada, bloqueante neuromuscular, somnolencia con opioide, hipoglucemia con confusión, sangrado con anticoagulante.
+- **El mismo día:** metotrexato tomado más de una vez en la semana, aunque el paciente se sienta bien.
 
 ## Preguntas frecuentes
 
-### ¿Todos los medicamentos de la lista ISMP requieren doble verificación?
+### ¿Todos los medicamentos de la lista necesitan doble verificación?
 
-No necesariamente. La doble verificación debe aplicarse de forma selectiva a los medicamentos y situaciones de mayor riesgo, según el análisis de cada institución. La lista ISMP es una guía, no un mandato universal.
+No. La lista señala dónde poner salvaguardas; la institución escoge cuáles. Muchas veces una barrera física protege más que dos firmas.
 
-### ¿La doble verificación elimina todos los errores?
+### ¿Medicamento de alto riesgo es lo mismo que margen terapéutico estrecho?
 
-No. Reduce el riesgo, pero no es infalible. Debe combinarse con otras estrategias como estandarización, tecnología y formación. La fatiga, las interrupciones y la falsa seguridad pueden reducir su efectividad.
+No. El margen estrecho describe la distancia entre la dosis que sirve y la que daña, como en la digoxina. El alto riesgo describe la gravedad de un error. Se cruzan, pero la insulina o el potasio están por lo segundo. Para el primero, vea [farmacocinética clínica y ajuste de dosis](/articulos/farmacocinetica-clinica-ajuste-de-dosis).
 
-### ¿Qué hago si mi institución no tiene protocolos?
+### ¿Con qué frecuencia causan daño los errores con estos medicamentos?
 
-Proponer la elaboración de protocolos basados en evidencia. Empezar por los medicamentos de mayor riesgo (anticoagulantes, insulinas, electrolitos concentrados). Documentar los cuasi-errores para justificar la necesidad de protocolos.
+Varía mucho. Una revisión de cinco estudios calculó 16,3 % en conjunto, con cifras desde 3,8 % hasta 100 % [17]. Con tanta diferencia, no use ese promedio como meta.
 
-## Video recomendado
+### ¿Qué hago si mi institución no tiene protocolo?
 
-**"Medicamentos de alto riesgo: estrategias ISMP en la práctica"** — Video formativo que revisa la lista ISMP y muestra ejemplos de implementación de estrategias de seguridad en hospitales.
+Empiece por uno: potasio. Es concreto, se comprueba caminando y nadie discute su gravedad.
 
-**"Doble verificación en farmacia: cuándo y cómo aplicarla"** — Tutorial práctico sobre la técnica de doble verificación independiente, con ejemplos de cálculo de dosis de quimioterapia y nutrición parenteral.
+### ¿Qué curso o capacitación necesita el equipo?
 
-## Conclusión
+La formación es una barrera débil si va sola, y necesaria para que funcionen las demás. En Edvanta están el [curso de central de mezclas](/curso-de-central-de-mezclas), el [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) y el [curso en vivo de operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico), que aún no tiene fecha y solo recibe registro de interés. Son capacitaciones pensadas para químicos farmacéuticos, regentes y auxiliares.
 
-Los medicamentos de alto riesgo requieren un abordaje sistemático que combine identificación, estandarización, verificación, monitorización y formación. Ninguna estrategia aislada es suficiente; la seguridad se construye con múltiples capas de protección.
+## Lista de verificación
 
-El farmacéutico clínico es el profesional clave para liderar estas estrategias. El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) proporciona el conocimiento necesario sobre los perfiles de seguridad de estos medicamentos. El curso de [Gestión del riesgo de Edutin](https://edutin.com/sh-15970) ofrece metodologías para el análisis de riesgos y el diseño de barreras de seguridad.
+- [ ] Lista propia, revisada este año.
+- [ ] Cero ampollas de potasio concentrado en salas no autorizadas.
+- [ ] «Unidades» escrita completa.
+- [ ] Metotrexato semanal por defecto y con día escrito.
+- [ ] Vincristina siempre en bolsa.
+- [ ] Una concentración de heparina por sala.
+- [ ] Doble verificación solo en pasos definidos.
+- [ ] Casi errores reportados y con respuesta.
 
-## Checklist de seguridad
+## Límites de esta guía
 
-- [ ] Lista institucional de medicamentos de alto riesgo actualizada
-- [ ] Etiquetado diferenciado en almacenamiento
-- [ ] Concentraciones estandarizadas
-- [ ] Protocolos de prescripción y administración
-- [ ] Doble verificación en puntos críticos
-- [ ] Bombas de infusión con bibliotecas de fármacos
-- [ ] Prescripción electrónica con alertas de seguridad
-- [ ] Formación inicial y periódica del personal
-- [ ] Indicadores de seguridad monitorizados
-- [ ] Análisis de errores y cuasi-errores
-- [ ] Plan de acción ante eventos adversos
+Las prácticas citadas vienen de Estados Unidos y España. No se encontró una lista colombiana oficial durante esta revisión. No se incluyen dosis ni protocolos de anticoagulación: use los de su institución.
 
-## Artículos relacionados
+## Para seguir aprendiendo
 
-- [Errores de medicación: sistemas de prevención y notificación](/articulos/errores-medicacion-prevencion-sistemas)
-- [Conciliación medicamentosa: guía práctica](/articulos/conciliacion-medicamentosa-guia-practica)
-- [Farmacovigilancia: cómo reportar una RAM paso a paso](/articulos/farmacovigilancia-reporte-ram-paso-a-paso)
+- [Conciliación medicamentosa](/articulos/conciliacion-medicamentosa)
+- [Cómo reportar una reacción adversa](/articulos/farmacovigilancia-reporte-ram-paso-a-paso)
+- [Todos los cursos](/cursos)
 
-## Referencias
-
-1. Institute for Safe Medication Practices. ISMP List of High-Alert Medications in Acute Care Settings. 2018.
-2. Cohen MR, editor. Medication Errors. 2nd ed. Washington, DC: American Pharmacists Association; 2007.
-3. National Coordinating Council for Medication Error Reporting and Prevention. Recommendations to Enhance Accuracy of Prescription Writing. 2005.
-4. World Health Organization. Medication Without Harm: WHO Global Patient Safety Challenge. Geneva: WHO; 2017.
-5. Otero López MJ, Alonso Hernández P, Maderuelo Fernández JA, Ceruelo Bermejo J, Domínguez-Gil Hurlé A, Sánchez Rodríguez A. \[Prevalence and factors associated with preventable adverse drug events leading to hospital admission\]. Farm Hosp. 2006;30(3):161-70. doi: [10.1016/s1130-6343(06)73967-8](https://doi.org/10.1016/s1130-6343%2806%2973967-8). PMID: [16999563](https://pubmed.ncbi.nlm.nih.gov/16999563/).
-6. Institute for Healthcare Improvement. How-to Guide: Prevent Harm from High-Alert Medications. Cambridge, MA: IHI; 2012.
+> **Por grupo de medicamentos.** Anticoagulantes: [curso de anticoagulantes y antiagregantes](/curso-de-anticoagulantes-y-antiagregantes), 20 horas, COP 100.000. Citostáticos y potasio en la central: [central de mezclas](/curso-de-central-de-mezclas), COP 120.000. Son precios de los primeros 7 días y ambos dan certificado de educación informal. El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento), COP 100.000, reúne las estrategias generales. Identifique su punto débil antes de comprar.
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. Las estrategias de seguridad deben adaptarse al contexto institucional y a la normativa aplicable en cada país.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
+
+## Referencias
+
+1. Hodkinson A, Tyler N, Ashcroft DM, Keers RN, Khan K, Phipps D, et al. Preventable medication harm across health care settings: a systematic review and meta-analysis. BMC Med. 2020;18(1):313. doi: [10.1186/s12916-020-01774-9](https://doi.org/10.1186/s12916-020-01774-9). PMID: [33153451](https://pubmed.ncbi.nlm.nih.gov/33153451/).
+2. Westbrook JI, McMullan RD, Fitzpatrick E, Merchant A, Wiggins M, Aryal N, et al. Is independent double-checking superior to single-checking in medication administration error detection? A randomised controlled simulation trial. BMJ Qual Saf. 2026. doi: [10.1136/bmjqs-2025-019743](https://doi.org/10.1136/bmjqs-2025-019743). PMID: [41825963](https://pubmed.ncbi.nlm.nih.gov/41825963/).
+3. Bryan R, Aronson JK, Williams AJ, Jordan S. A systematic literature review of LASA error interventions. Br J Clin Pharmacol. 2021;87(2):336-351. doi: [10.1111/bcp.14644](https://doi.org/10.1111/bcp.14644). PMID: [33197079](https://pubmed.ncbi.nlm.nih.gov/33197079/).
+4. Zhong W, Feinstein JA, Patel NS, Dai D, Feudtner C. Tall Man lettering and potential prescription errors: a time series analysis of 42 children's hospitals in the USA over 9 years. BMJ Qual Saf. 2016;25(4):233-40. doi: [10.1136/bmjqs-2015-004562](https://doi.org/10.1136/bmjqs-2015-004562). PMID: [26534995](https://pubmed.ncbi.nlm.nih.gov/26534995/).
+5. Institute for Safe Medication Practices (ISMP). High-alert medications in acute care settings [Internet]. Plymouth Meeting (PA): ECRI; 2024 [citado 31 dic 2026]. Disponible en: [home.ecri.org](https://home.ecri.org/blogs/ismp-resources/high-alert-medications-in-acute-care-settings)
+6. Instituto para el Uso Seguro de los Medicamentos (ISMP-España). Cuestionario de autoevaluación de la seguridad de los medicamentos de alto riesgo [Internet]. Madrid: Ministerio de Sanidad; 2024 [citado 31 dic 2026]. Disponible en: [seguridaddelpaciente.sanidad.gob.es](https://seguridaddelpaciente.sanidad.gob.es/practicasSeguras/usoSeguroMedicamentos/docs/CUESTIONARIO_MAR_DEFINITIVO_17.12.24_2024._ACCESIBLE.pdf)
+7. Instituto para el Uso Seguro de los Medicamentos (ISMP-España). Lista de medicamentos de alto riesgo [Internet]. Salamanca: ISMP-España; 2012 [citado 31 dic 2026]. Disponible en: [ismp-espana.org](https://www.ismp-espana.org/ficheros/Medicamentos%20alto%20riesgo%202012.pdf)
+8. Ohashi K, Dalleur O, Dykes PC, Bates DW. Benefits and risks of using smart pumps to reduce medication error rates: a systematic review. Drug Saf. 2014;37(12):1011-20. doi: [10.1007/s40264-014-0232-1](https://doi.org/10.1007/s40264-014-0232-1). PMID: [25294653](https://pubmed.ncbi.nlm.nih.gov/25294653/).
+9. Koyama AK, Maddox CS, Li L, Bucknall T, Westbrook JI. Effectiveness of double checking to reduce medication administration errors: a systematic review. BMJ Qual Saf. 2020;29(7):595-603. doi: [10.1136/bmjqs-2019-009552](https://doi.org/10.1136/bmjqs-2019-009552). PMID: [31391315](https://pubmed.ncbi.nlm.nih.gov/31391315/).
+10. Charpiat B, Magdinier C, Leboucher G, Aubrun F. \[Medication errors with concentrated potassium intravenous solutions: Data of the literature, context and prevention\]. Ann Pharm Fr. 2016;74(1):3-11. doi: [10.1016/j.pharma.2015.07.004](https://doi.org/10.1016/j.pharma.2015.07.004). PMID: [26298848](https://pubmed.ncbi.nlm.nih.gov/26298848/).
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imeth 10 mg/0,4 ml solución inyectable en jeringa precargada (metotrexato) [Internet]. Madrid: AEMPS; actualizada en junio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/79580/FT_79580.html)
+12. Moss M, Liss DB, Chambers AJ, Cumpston KL, Oakland C, Cole J, et al. Methotrexate toxicity in the setting of oral therapeutic errors: a multicenter retrospective study. Clin Toxicol (Phila). 2026;64(9):801-807. doi: [10.1080/15563650.2026.2649907](https://doi.org/10.1080/15563650.2026.2649907). PMID: [42007941](https://pubmed.ncbi.nlm.nih.gov/42007941/).
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Vincristina Pfizer 1 mg/ml solución inyectable (vincristina) [Internet]. Madrid: AEMPS; actualizada en mayo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62378/FT_62378.html)
+14. Zhou S, Sheng XY, Xiang Q, Wang ZN, Zhou Y, Cui YM. Comparing the effectiveness of pharmacist-managed warfarin anticoagulation with other models: a systematic review and meta-analysis. J Clin Pharm Ther. 2016;41(6):602-611. doi: [10.1111/jcpt.12438](https://doi.org/10.1111/jcpt.12438). PMID: [27677651](https://pubmed.ncbi.nlm.nih.gov/27677651/).
+15. Cohen MR, Smetzer JL, Westphal JE, Comden SC, Horn DM. Risk models to improve safety of dispensing high-alert medications in community pharmacies. J Am Pharm Assoc (2003). 2012;52(5):584-602. doi: [10.1331/JAPhA.2012.10145](https://doi.org/10.1331/JAPhA.2012.10145). PMID: [23023839](https://pubmed.ncbi.nlm.nih.gov/23023839/).
+16. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+17. Sodré Alves BMC, de Andrade TNG, Cerqueira Santos S, Goes AS, Santos ADS, Lyra Júnior DP, et al. Harm Prevalence Due to Medication Errors Involving High-Alert Medications: A Systematic Review. J Patient Saf. 2021;17(1):e1-e9. doi: [10.1097/PTS.0000000000000649](https://doi.org/10.1097/PTS.0000000000000649). PMID: [32217932](https://pubmed.ncbi.nlm.nih.gov/32217932/).

@@ -44,6 +44,16 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Mielosupresión: está contraindicada con menos de 2.500 leucocitos o menos de 100.000 plaquetas por mm³, o con anemia grave [1].
+- Úlceras cutáneas y vasculíticas: contraindicada si existen o las hubo con hidroxicarbamida o interferón alfa [1].
+- Leucemia secundaria tras terapia prolongada en síndromes mieloproliferativos [1].
+- Cáncer de piel en tratamientos prolongados: protegerse del sol y examinar la piel durante el tratamiento y después de suspenderlo [1].
+- Enfermedad pulmonar intersticial y fibrosis: consultar por fiebre, tos o falta de aire [1].
+- Anemia hemolítica: estudiar la anemia persistente y suspender si se confirma [1].
+- Insuficiencia renal: se elimina por el riñón, por lo que debe reducirse la dosis [1].
+- Puede elevar en falso los sensores continuos de glucosa, con riesgo de hipoglucemia si la insulina se ajusta con ellos [1].
+- Anticoncepción durante el tratamiento y al menos 6 meses después en mujeres, 3 meses en hombres [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -51,7 +61,10 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Antigotosos | La hidroxicarbamida puede elevar el ácido úrico | Ajustar la dosis del uricosúrico o el alopurinol [1] |
-| Interferón alfa | Úlceras cutáneas y vasculíticas | Vigilar la piel [1] |
+| Interferón alfa | Úlceras cutáneas y vasculíticas, y gangrena | Vigilar la piel; contraindicada si ya hubo úlceras [1] |
+| Didanosina y estavudina | Pancreatitis, falla hepática y neuropatía, a veces mortales | Evitar la combinación [1] |
+| Otros mielosupresores y radioterapia | Más depresión de la médula ósea | Vigilar el hemograma; puede requerir ajuste de dosis [1] |
+| Vacunas vivas | Infección grave por la vacuna, a veces mortal | Evitar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -60,6 +73,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Lo más frecuente es la disminución de glóbulos, plaquetas y defensas. En tratamientos largos pueden aparecer cambios en la piel y las uñas, llagas en la boca, molestias digestivas y úlceras en las piernas [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Úlceras o heridas en las piernas que no cierran
+- Sangrados o moretones sin causa
+- Lesiones nuevas en la piel
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -94,3 +112,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Hidroxicarbamida (hidroxiurea)](/vademecum/hidroxicarbamida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Hydrea 500 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/61633/FT_61633.html](https://cima.aemps.es/cima/dochtml/ft/61633/FT_61633.html)

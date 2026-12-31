@@ -44,6 +44,13 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Solo en mujeres en estado posmenopáusico; si no está claro, se evalúan las hormonas antes de iniciar [1].
+- Densidad mineral ósea: evaluación formal antes del tratamiento adyuvante y controles durante y después [1].
+- Insuficiencia hepática grave: valorar el beneficio y el riesgo y supervisar de cerca [1].
+- Tendinitis y rotura de tendón: vigilar e inmovilizar si hay síntomas [1].
+- Embarazo: contraindicado; puede causar malformaciones. Algunas mujeres recuperan la función ovárica durante el tratamiento: hablar de anticoncepción cuando sea necesario [1].
+- Aclaramiento de creatinina muy bajo: faltan datos; valorar beneficio y riesgo [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -51,6 +58,7 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Tamoxifeno, otros antiestrógenos o tratamientos con estrógenos | Pueden disminuir su acción farmacológica | Evitar la combinación [1] |
+| Fenitoína, clopidogrel y otros sustratos del CYP2A6 o del CYP2C19 | El letrozol inhibe estas enzimas; relevancia clínica desconocida | Precaución [1] |
 | Inhibidores e inductores del CYP3A4 y del CYP2A6 | Su metabolismo está mediado en parte por estas enzimas | Precaución [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -60,6 +68,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son los sofocos, el dolor en las articulaciones, el aumento del colesterol, el cansancio, la sudoración y la disminución de la densidad de los huesos [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor en un tendón o dolor súbito al moverte: puede haber tendinitis o ruptura [1]
+- Dolor en el pecho o síntomas de derrame cerebral
+- Fractura con un golpe leve
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -94,3 +106,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Letrozol](/vademecum/letrozol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Femara 2,5 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/61628/FT_61628.html](https://cima.aemps.es/cima/dochtml/ft/61628/FT_61628.html)

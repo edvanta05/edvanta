@@ -12,9 +12,13 @@
  * una retractación por errores de datos. La clase lo usa para la clase de
  * medicamentos y para la semaglutida, que es lo que su resumen sostiene.
  *
+ * Lo aprobado en Colombia sale del concepto del INVIMA de 2025: la dosis de
+ * 3,0 mg es solo para mayores de 18 años. La evidencia en menores se cuenta
+ * como lo que es: un uso de la ficha europea que aquí no está aprobado.
+ *
  * Daniela y los profesionales de esta clase son ficticios.
  */
-import { YIN, EMA_PESO, FOX, RUBINO_STEP8, SHI, OMS_GLP1, CELLETTI, WEST, BUDINI } from './fuentes.mjs';
+import { YIN, EMA_PESO, INVIMA_PESO_2025, FOX, RUBINO_STEP8, SHI, OMS_GLP1, CELLETTI, WEST, BUDINI } from './fuentes.mjs';
 import { PESO } from './presentaciones.mjs';
 
 export default {
@@ -40,7 +44,7 @@ export default {
       tipo: 'revista', despuesDe: 6, src: '/img/clases/recuperacion-de-peso-al-suspender-agonistas-de-glp-1.webp', ancho: 777, alto: 586,
       credito: { fuente: 'Budini B, Luo S, Tam M, et al. eClinicalMedicine. 2026;93:103796, figura 2', url: 'https://doi.org/10.1016/j.eclinm.2026.103796', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
       alt: 'Curvas de seis estudios con el porcentaje del peso perdido que se recupera en las 60 semanas después de suspender. Todas suben rápido al inicio y luego se aplanan. La de SCALE Obesity, de liraglutida, pasa por cerca del 26 % a las 12 semanas. La curva negra del modelo llega a cerca del 63 % a las 60 semanas.',
-      pie: 'Peso recuperado después de suspender agonistas del receptor de GLP-1, en seis ensayos. Al año se recupera el 60 % de lo perdido, y la trayectoria es parecida con liraglutida, semaglutida y tirzepatida [9].',
+      pie: 'Peso recuperado después de suspender agonistas del receptor de GLP-1, en seis ensayos. Al año se recupera el 60 % de lo perdido, y la trayectoria es parecida con liraglutida, semaglutida y tirzepatida [10].',
     },
   ],
   activacion: [
@@ -50,7 +54,7 @@ export default {
   objetivos: [
     'Describir los resultados de pérdida de peso del programa SCALE en adultos.',
     'Aplicar el criterio de las 12 semanas para continuar o suspender el tratamiento.',
-    'Explicar la evidencia en niños y adolescentes y la comparación con otras opciones.',
+    'Explicar por qué la dosis de 3,0 mg no se ofrece para menores de edad en Colombia y cómo se compara con otras opciones.',
     'Explicar qué ocurre con el peso cuando el tratamiento se suspende.',
   ],
   conceptos: [
@@ -64,8 +68,8 @@ export default {
     centro: 'Evidencia de la liraglutida en el peso',
     ramas: [
       { titulo: 'Adultos', icono: 'Users', nodos: ['Menos 8,0 % frente a menos 2,6 %', '63,5 % bajó 5 % o más', 'Menos diabetes en prediabetes'] },
-      { titulo: 'Regla de las 12 semanas', icono: 'Timer', nodos: ['Menos del 5 %: suspender', 'Respondedores: 11,2 % al año', '4 % del índice en menores'] },
-      { titulo: 'Niños y adolescentes', icono: 'GraduationCap', nodos: ['Adolescentes desde 12 años', 'Niños de 6 a 11 años', 'Recuperan al suspender'] },
+      { titulo: 'Regla de las 12 semanas', icono: 'Timer', nodos: ['Menos del 5 %: suspender', 'Respondedores: 11,2 % al año', 'Igual en la ficha y en el INVIMA'] },
+      { titulo: 'Menores de edad', icono: 'GraduationCap', nodos: ['En Colombia: no aprobada', 'Ficha europea: sí los incluye', 'Recuperan al suspender'] },
       { titulo: 'Comparación', icono: 'BarChart3', nodos: ['Semaglutida: menos 15,8 %', 'Liraglutida: menos 6,4 %', 'Guía de la OMS'] },
       { titulo: 'Al suspender', icono: 'RefreshCw', nodos: ['0,4 kilos al mes', '60 % recuperado al año', 'Tratamiento a largo plazo'] },
     ],
@@ -96,36 +100,37 @@ export default {
         'La ficha define a los respondedores tempranos con un plazo preciso. Son quienes pierden el 5 % o más tras 12 semanas en la dosis de 3,0 mg. Antes vienen cuatro semanas de escalada [2].',
         'En el estudio principal, el 67,5 % fue respondedor temprano. En el de diabetes tipo 2, el 50,4 % [2]. Es coherente con lo visto: en el ensayo de diabetes también se perdió menos peso.',
         'Lo que pasa después explica la regla. De los respondedores tempranos, se estima que el 86,2 % llega al 5 % al año, y el 51 % al 10 %. Su pérdida media prevista al año es del 11,2 % [2]. En cambio, entre quienes no llegaron al 5 % a las 12 semanas, el 93,4 % no alcanza el 10 % al año [2].',
-        'Por eso la ficha dice que en adultos se suspende si no hay al menos un 5 % de pérdida a las 12 semanas en 3,0 mg. En adolescentes y niños, el umbral es una reducción del 4 % del índice de masa corporal o de su puntaje z [2]. La regla protege al paciente de seguir un tratamiento que no le está sirviendo.',
+        'Por eso la ficha dice que en adultos se suspende si no hay al menos un 5 % de pérdida a las 12 semanas en 3,0 mg [2]. El INVIMA fija la misma regla en Colombia [3]. La regla protege al paciente de seguir un tratamiento que no le está sirviendo.',
         'El papel del visitador es dar la regla completa, no aplicarla. Dice cuándo se cuenta, qué umbral corresponde y qué predice. La decisión de seguir o suspender es del médico tratante.',
       ],
     },
     {
-      titulo: 'Niños y adolescentes',
+      titulo: 'Menores de edad: estudiada, pero no aprobada en Colombia',
       parrafos: [
+        'Empieza por lo aprobado. En Colombia, el INVIMA limitó la dosis de 3,0 mg a mayores de 18 años. En 2025 revisó de nuevo la petición de incluir adolescentes y mantuvo la negativa. Dijo que persiste un margen importante de incertidumbre sobre la eficacia a largo plazo y la seguridad en una población especialmente vulnerable [3]. La ficha europea sí incluye menores [2]. Lo que sigue te sirve para entender la pregunta de un médico, no para ofrecer ese uso.',
         'En adolescentes de 12 a 17 años con obesidad, un ensayo de 56 semanas incluyó 251 participantes. El puntaje z del índice de masa corporal bajó 0,22 más que con placebo. El 43,25 % redujo su índice al menos un 5 %, frente al 18,73 % con placebo [2].',
         'En peso, el grupo con liraglutida bajó 2,65 % y el grupo con placebo subió 2,37 %. No se vieron efectos sobre el crecimiento ni sobre la pubertad [2]. Pero al suspender, durante 26 semanas, el puntaje z volvió a subir más que en el grupo de placebo [2].',
-        'En niños de 6 a 11 años, el ensayo SCALE Kids asignó 82 participantes en proporción de dos a uno. A las 56 semanas, el índice de masa corporal bajó 5,8 % con liraglutida y subió 1,6 % con placebo [3].',
-        'El peso subió en los dos grupos, porque los niños crecen. Subió 1,6 % con liraglutida y 10,0 % con placebo. El 46 % redujo su índice al menos un 5 %, frente al 9 % [3]. Los efectos digestivos fueron más frecuentes: 80 % frente a 54 %. Los eventos adversos serios fueron 12 % frente a 8 % [3].',
+        'En niños de 6 a 11 años, el ensayo SCALE Kids asignó 82 participantes en proporción de dos a uno. A las 56 semanas, el índice de masa corporal bajó 5,8 % con liraglutida y subió 1,6 % con placebo [4].',
+        'El peso subió en los dos grupos, porque los niños crecen. Subió 1,6 % con liraglutida y 10,0 % con placebo. El 46 % redujo su índice al menos un 5 %, frente al 9 % [4]. Los efectos digestivos fueron más frecuentes: 80 % frente a 54 %. Los eventos adversos serios fueron 12 % frente a 8 % [4].',
       ],
     },
     {
       titulo: 'Dónde queda frente a otras opciones',
       parrafos: [
-        'El ensayo STEP 8 comparó cara a cara dos medicamentos en 338 adultos sin diabetes. A las 68 semanas, el peso bajó 15,8 % con semaglutida semanal de 2,4 mg y 6,4 % con liraglutida diaria de 3,0 mg [4]. El 70,9 % perdió el 10 % o más con semaglutida, frente al 25,6 % con liraglutida.',
-        'En ese mismo estudio, los efectos digestivos fueron parecidos: 84,1 % con semaglutida y 82,7 % con liraglutida. Abandonaron el tratamiento por cualquier causa el 13,5 % con semaglutida y el 27,6 % con liraglutida [4].',
-        'Un metaanálisis en red reunió 132 ensayos con 48 209 adultos. Frente a solo cambios de estilo de vida, los agonistas del receptor de GLP-1 tuvieron una razón de momios de 6,33 para bajar el 5 % o más. La razón de momios de abandonar por efectos adversos fue de 2,22. Dentro de la clase, la semaglutida mostró el mayor beneficio [5]. Su búsqueda llega a marzo de 2021.',
+        'El ensayo STEP 8 comparó cara a cara dos medicamentos en 338 adultos sin diabetes. A las 68 semanas, el peso bajó 15,8 % con semaglutida semanal de 2,4 mg y 6,4 % con liraglutida diaria de 3,0 mg [5]. El 70,9 % perdió el 10 % o más con semaglutida, frente al 25,6 % con liraglutida.',
+        'En ese mismo estudio, los efectos digestivos fueron parecidos: 84,1 % con semaglutida y 82,7 % con liraglutida. Abandonaron el tratamiento por cualquier causa el 13,5 % con semaglutida y el 27,6 % con liraglutida [5].',
+        'Un metaanálisis en red reunió 132 ensayos con 48 209 adultos. Frente a solo cambios de estilo de vida, los agonistas del receptor de GLP-1 tuvieron una razón de momios de 6,33 para bajar el 5 % o más. La razón de momios de abandonar por efectos adversos fue de 2,22. Dentro de la clase, la semaglutida mostró el mayor beneficio [6]. Su búsqueda llega a marzo de 2021.',
         'Otro metaanálisis en adultos sin diabetes da el mismo orden. Frente a placebo, la liraglutida bajó 2,00 puntos de índice de masa corporal; la semaglutida, 4,20, y la tirzepatida, 6,50 [1].',
-        'La OMS publicó en diciembre de 2025 su primera guía sobre estos medicamentos. Recomienda, de forma condicional, que los adultos los usen a largo plazo para tratar la obesidad, excepto en el embarazo. Y sugiere sumarlos a intervenciones conductuales intensivas [6]. La guía incluye la liraglutida, la semaglutida y la tirzepatida [7]. Un visitador que reconoce el lugar real de la liraglutida gana algo que ningún folleto da: credibilidad.',
+        'La OMS publicó en diciembre de 2025 su primera guía sobre estos medicamentos. Recomienda, de forma condicional, que los adultos los usen a largo plazo para tratar la obesidad, excepto en el embarazo. Y sugiere sumarlos a intervenciones conductuales intensivas [7]. La guía incluye la liraglutida, la semaglutida y la tirzepatida [8]. Un visitador que reconoce el lugar real de la liraglutida gana algo que ningún folleto da: credibilidad.',
       ],
     },
     {
       titulo: 'Qué pasa cuando se suspende',
       parrafos: [
-        'Una revisión de 2026 reunió 37 estudios con 9341 participantes que dejaron un medicamento para el peso. En promedio, recuperaron 0,4 kilos al mes. Los marcadores cardiometabólicos volverían a su valor inicial en unos 1,4 años [8].',
-        'La recuperación fue más rápida que tras dejar un programa conductual: 0,3 kilos más al mes, sin importar cuánto se había perdido [8]. Ese dato no dice que el medicamento falle. Dice que su efecto depende de seguir usándolo.',
-        'Otra revisión de 2026 modeló la curva con seis ensayos y 3236 participantes. Al año de suspender se recupera el 60 % del peso perdido. La curva se va aplanando y se estima que se estabiliza en el 75,3 %. La mitad de esa recuperación ocurre en unas 23 semanas [9].',
-        'La curva fue parecida con liraglutida, semaglutida y tirzepatida [9]. Vuelve a Cali: el médico tiene razón en que el peso vuelve. Daniela responde que pasa con toda la clase, porque la obesidad es crónica. Por eso la OMS habla de tratamiento a largo plazo [6].',
+        'Una revisión de 2026 reunió 37 estudios con 9341 participantes que dejaron un medicamento para el peso. En promedio, recuperaron 0,4 kilos al mes. Los marcadores cardiometabólicos volverían a su valor inicial en unos 1,4 años [9].',
+        'La recuperación fue más rápida que tras dejar un programa conductual: 0,3 kilos más al mes, sin importar cuánto se había perdido [9]. Ese dato no dice que el medicamento falle. Dice que su efecto depende de seguir usándolo.',
+        'Otra revisión de 2026 modeló la curva con seis ensayos y 3236 participantes. Al año de suspender se recupera el 60 % del peso perdido. La curva se va aplanando y se estima que se estabiliza en el 75,3 %. La mitad de esa recuperación ocurre en unas 23 semanas [10].',
+        'La curva fue parecida con liraglutida, semaglutida y tirzepatida [10]. Vuelve a Cali: el médico tiene razón en que el peso vuelve. Daniela responde que pasa con toda la clase, porque la obesidad es crónica. Por eso la OMS habla de tratamiento a largo plazo [7].',
       ],
     },
   ],
@@ -144,20 +149,20 @@ export default {
     },
     {
       tipo: 'flujo', despuesDe: 3, titulo: 'La decisión a las 12 semanas en 3,0 mg',
-      alt: 'Flujo de dos preguntas: si el paciente es adulto o menor de edad, y si alcanzó el umbral de su grupo. Si no lo alcanzó, la ficha indica suspender.',
+      alt: 'Flujo de dos preguntas: si el paciente es adulto o menor de edad, y si alcanzó el umbral. En menores de edad, la dosis de 3,0 mg no está aprobada en Colombia. Si un adulto no lo alcanzó, la ficha y el INVIMA indican suspender.',
       preguntas: [
         {
           pregunta: '¿El paciente es adulto o menor de edad?',
           respuestas: [
             { cuando: 'Adulto', hacer: 'El umbral es perder al menos el 5 % del peso inicial [2].', tono: 'normal' },
-            { cuando: 'Niño o adolescente', hacer: 'El umbral es bajar al menos el 4 % del índice o de su puntaje z [2].', tono: 'normal' },
+            { cuando: 'Menor de 18 años', hacer: 'La dosis de 3,0 mg no está aprobada en Colombia a esa edad [3].', tono: 'alerta' },
           ],
         },
         {
-          pregunta: '¿Alcanzó el umbral tras 12 semanas en 3,0 mg o en la dosis máxima tolerada?',
+          pregunta: '¿El adulto alcanzó el umbral tras 12 semanas en 3,0 mg?',
           respuestas: [
             { cuando: 'Sí', hacer: 'Respondedor temprano: el médico puede continuar [2].', tono: 'bien' },
-            { cuando: 'No', hacer: 'La ficha indica suspender; en menores, suspender y reevaluar [2].', tono: 'alerta' },
+            { cuando: 'No', hacer: 'La ficha y el INVIMA indican suspender [2,3].', tono: 'alerta' },
           ],
         },
       ],
@@ -172,11 +177,11 @@ export default {
         { etiqueta: 'Placebo', valor: 1.9, rotulo: '1,9 %', tono: 'alerta' },
       ],
       nota: 'Adultos sin diabetes, todos con consejería de dieta y actividad física. El placebo es el de los dos grupos juntos.',
-      fuente: 'Rubino y otros, 2022 [4].',
+      fuente: 'Rubino y otros, 2022 [5].',
     },
     {
       tipo: 'clave', despuesDe: 6, variante: 'alerta', titulo: 'El efecto dura mientras dura el tratamiento',
-      texto: 'Al suspender, el peso vuelve: unos 0,4 kilos al mes y el 60 % de lo perdido al año. Pasa con toda la clase de agonistas del receptor de GLP-1 [8,9].',
+      texto: 'Al suspender, el peso vuelve: unos 0,4 kilos al mes y el 60 % de lo perdido al año. Pasa con toda la clase de agonistas del receptor de GLP-1 [9,10].',
     },
   ],
   pausas: [
@@ -202,9 +207,9 @@ export default {
       despuesDe: 6, objetivo: 4,
       pregunta: 'Según la revisión que modeló seis ensayos, ¿cuánto del peso perdido se recupera al año de suspender?',
       opciones: [
-        { texto: 'Cerca del 10 %.', correcta: false, retro: 'La recuperación es mucho mayor: el 60 % al año [9].' },
-        { texto: 'El 60 %.', correcta: true, retro: 'Correcto. Y se estima que se estabiliza en el 75,3 % [9].' },
-        { texto: 'Todo, en los primeros tres meses.', correcta: false, retro: 'La curva sube rápido al inicio y luego se aplana; al año va en el 60 % [9].' },
+        { texto: 'Cerca del 10 %.', correcta: false, retro: 'La recuperación es mucho mayor: el 60 % al año [10].' },
+        { texto: 'El 60 %.', correcta: true, retro: 'Correcto. Y se estima que se estabiliza en el 75,3 % [10].' },
+        { texto: 'Todo, en los primeros tres meses.', correcta: false, retro: 'La curva sube rápido al inicio y luego se aplana; al año va en el 60 % [10].' },
       ],
     },
   ],
@@ -224,23 +229,23 @@ export default {
     conclusion: 'La médica recibe el cálculo, el umbral y lo que predice. Daniela no promete que la paciente vaya a responder si sigue.',
   },
   practica: {
-    titulo: 'Tres pacientes en la semana 12',
+    titulo: 'Tres casos sobre la dosis de 3,0 mg',
     objetivo: [2, 3],
-    enunciado: 'Un endocrinólogo le muestra a Daniela tres casos tras 12 semanas en 3,0 mg y le pide que le recuerde qué dice la ficha en cada uno.',
+    enunciado: 'Un endocrinólogo le muestra a Daniela tres casos: dos adultos que llevan 12 semanas en 3,0 mg y un adolescente que no la usa. Le pide que le recuerde qué está aprobado en cada uno.',
     preguntas: [
       'Adulto que pasó de 120 a 112 kilos.',
       'Adulta que pasó de 90 a 87 kilos.',
-      'Adolescente cuyo índice de masa corporal pasó de 35 a 34.',
+      'Adolescente de 15 años con obesidad: el médico pregunta si puede usar 3,0 mg.',
     ],
     pistas: [
       'Calcula el porcentaje frente al valor inicial.',
       'En adultos el umbral es el 5 % del peso.',
-      'En menores de edad el umbral es el 4 % del índice.',
+      'En menores de edad, empieza por lo que aprobó el INVIMA.',
     ],
     solucion: [
       'Perdió 8 kilos, el 6,7 %: es respondedor temprano y el médico puede continuar [2].',
       'Perdió 3 kilos, el 3,3 %: la ficha indica suspender [2].',
-      'Bajó 1 punto, el 2,9 %: la ficha indica suspender y reevaluar [2].',
+      'En Colombia no está aprobada en menores de 18 años. Daniela lo dice así y tramita la pregunta por el canal científico de su empresa [3].',
     ],
   },
   caso: {
@@ -249,36 +254,36 @@ export default {
     contexto: 'El médico de la clínica de obesidad insiste: si el peso vuelve al suspender, la liraglutida no sirve. Daniela tiene que responder.',
     pregunta: '¿Qué respuesta es la más sólida?',
     opciones: [
-      { texto: 'Con liraglutida el peso no vuelve si el paciente sigue la dieta.', correcta: false, retro: 'La evidencia muestra recuperación al suspender con toda la clase, también con dieta [8,9].' },
-      { texto: 'Pasa con toda la clase: el efecto depende de seguirla, como dice la OMS.', correcta: true, retro: 'Correcto. Acepta el dato y lo explica: la obesidad es crónica y la OMS habla de uso a largo plazo [6,9].' },
-      { texto: 'Mejor cambie a semaglutida, que no tiene ese problema.', correcta: false, retro: 'La recuperación fue parecida con liraglutida, semaglutida y tirzepatida [9].' },
+      { texto: 'Con liraglutida el peso no vuelve si el paciente sigue la dieta.', correcta: false, retro: 'La evidencia muestra recuperación al suspender con toda la clase, también con dieta [9,10].' },
+      { texto: 'Pasa con toda la clase: el efecto depende de seguirla, como dice la OMS.', correcta: true, retro: 'Correcto. Acepta el dato y lo explica: la obesidad es crónica y la OMS habla de uso a largo plazo [7,10].' },
+      { texto: 'Mejor cambie a semaglutida, que no tiene ese problema.', correcta: false, retro: 'La recuperación fue parecida con liraglutida, semaglutida y tirzepatida [10].' },
     ],
   },
   errores: [
     { error: 'Decir que con liraglutida todos bajan más del 10 %.', correccion: 'En el estudio principal, el 32,8 % bajó más del 10 %. Dos de cada tres no lo lograron [2].' },
     { error: 'Sugerir subir la dosis si no hay respuesta a las 12 semanas.', correccion: 'El techo es 3,0 mg. Sin el 5 % de pérdida, la ficha indica suspender [2].' },
-    { error: 'Usar el umbral del 5 % del peso en adolescentes.', correccion: 'En niños y adolescentes el umbral es el 4 % del índice de masa corporal o de su puntaje z [2].' },
-    { error: 'Presentar la liraglutida como igual de potente que la semaglutida.', correccion: 'En STEP 8, la semaglutida bajó 15,8 % y la liraglutida 6,4 % a las 68 semanas [4].' },
-    { error: 'Prometer que el peso perdido se mantiene al suspender.', correccion: 'Se recuperan unos 0,4 kilos al mes y el 60 % de lo perdido al año [8,9].' },
+    { error: 'Ofrecer la dosis de 3,0 mg para adolescentes.', correccion: 'El INVIMA la limitó a mayores de 18 años. La ficha europea sí incluye menores, pero ese uso no está aprobado en Colombia [2,3].' },
+    { error: 'Presentar la liraglutida como igual de potente que la semaglutida.', correccion: 'En STEP 8, la semaglutida bajó 15,8 % y la liraglutida 6,4 % a las 68 semanas [5].' },
+    { error: 'Prometer que el peso perdido se mantiene al suspender.', correccion: 'Se recuperan unos 0,4 kilos al mes y el 60 % de lo perdido al año [9,10].' },
   ],
   comprueba: [
     { objetivo: 1, pregunta: '¿Cuánto bajó el peso a las 56 semanas en el estudio principal?', respuesta: '8,0 % con liraglutida y 2,6 % con placebo.' },
     { objetivo: 1, pregunta: '¿Qué pasó con la diabetes en personas con prediabetes a las 160 semanas?', respuesta: 'La tuvo el 3 % con liraglutida y el 11 % con placebo.' },
     { objetivo: 2, pregunta: '¿Qué es un respondedor temprano?', respuesta: 'Quien pierde el 5 % o más del peso tras 12 semanas en 3,0 mg.' },
     { objetivo: 2, pregunta: '¿Qué pérdida media se predice al año en los respondedores tempranos?', respuesta: 'El 11,2 % del peso inicial.' },
-    { objetivo: 3, pregunta: '¿Cuánto bajó el índice de masa corporal en SCALE Kids?', respuesta: '5,8 % con liraglutida; con placebo subió 1,6 %.' },
+    { objetivo: 3, pregunta: '¿A qué edades limitó el INVIMA la dosis de 3,0 mg?', respuesta: 'A mayores de 18 años, aunque la ficha europea incluya menores.' },
     { objetivo: 3, pregunta: '¿Qué medicamento bajó más de peso en STEP 8?', respuesta: 'La semaglutida semanal de 2,4 mg: 15,8 % frente a 6,4 % con liraglutida.' },
     { objetivo: 4, pregunta: '¿Cuántos kilos al mes se recuperan en promedio al suspender?', respuesta: 'Unos 0,4 kilos al mes.' },
     { objetivo: 4, pregunta: '¿En qué valor se estima que se estabiliza la recuperación?', respuesta: 'En el 75,3 % del peso perdido.' },
   ],
   resumen: [
     'En el estudio principal, la liraglutida de 3,0 mg bajó el peso 8,0 % frente a 2,6 % con placebo a las 56 semanas; el 63,5 % perdió al menos el 5 % [2].',
-    'En adultos se suspende si no hay al menos 5 % de pérdida tras 12 semanas en 3,0 mg; en menores, el umbral es el 4 % del índice [2].',
-    'En niños de 6 a 11 años, el índice bajó 5,8 % frente a una subida de 1,6 % con placebo, con más efectos digestivos [3].',
-    'La semaglutida y la tirzepatida bajan más peso; reconocerlo da credibilidad, y la OMS respalda el uso a largo plazo de estas terapias [1,4,6].',
-    'Al suspender se recupera el 60 % del peso perdido al año, con toda la clase de agonistas [9].',
+    'En adultos se suspende si no hay al menos 5 % de pérdida tras 12 semanas en 3,0 mg: lo dicen la ficha europea y el INVIMA [2,3].',
+    'En Colombia, la dosis de 3,0 mg es solo para mayores de 18 años. La ficha europea incluye menores, pero aquí ese uso no está aprobado ni se ofrece [2,3].',
+    'La semaglutida y la tirzepatida bajan más peso; reconocerlo da credibilidad, y la OMS respalda el uso a largo plazo de estas terapias [1,5,7].',
+    'Al suspender se recupera el 60 % del peso perdido al año, con toda la clase de agonistas [10].',
   ],
   presentaciones: PESO,
-  referencias: [YIN, EMA_PESO, FOX, RUBINO_STEP8, SHI, OMS_GLP1, CELLETTI, WEST, BUDINI],
-  keywords: ['liraglutida para bajar de peso', 'liraglutida 3 mg', 'estudios SCALE', 'regla de las 12 semanas', 'respondedor temprano', 'liraglutida en adolescentes', 'SCALE Kids', 'liraglutida frente a semaglutida', 'STEP 8', 'recuperación de peso al suspender', 'guía de la OMS sobre GLP-1', 'manejo del peso'],
+  referencias: [YIN, EMA_PESO, INVIMA_PESO_2025, FOX, RUBINO_STEP8, SHI, OMS_GLP1, CELLETTI, WEST, BUDINI],
+  keywords: ['liraglutida para bajar de peso', 'liraglutida 3 mg', 'estudios SCALE', 'regla de las 12 semanas', 'respondedor temprano', 'liraglutida frente a semaglutida', 'STEP 8', 'recuperación de peso al suspender', 'guía de la OMS sobre GLP-1', 'manejo del peso'],
 };

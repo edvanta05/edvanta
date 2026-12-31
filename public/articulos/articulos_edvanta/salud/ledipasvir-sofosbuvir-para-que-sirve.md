@@ -5,7 +5,7 @@ La combinación de ledipasvir y sofosbuvir es un tratamiento oral contra la hepa
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en hepatología o infectología.
 > - Los más frecuentes son el cansancio y el dolor de cabeza.
-> - Hay pocos datos en el embarazo; planea el tratamiento con tu médico.
+> - Hay pocos datos en el embarazo; como precaución, es preferible evitarlo y planear el tratamiento con tu médico.
 
 ## Para qué sirve la combinación de ledipasvir y sofosbuvir
 
@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay pocos datos en el embarazo; planea el tratamiento con tu médico. Si se combina con ribavirina, el embarazo debe evitarse con métodos eficaces. La decisión sobre la lactancia se toma con el médico [1].
+Hay pocos datos en el embarazo; como precaución, es preferible evitarlo y planear el tratamiento con tu médico. Si se combina con ribavirina, el embarazo debe evitarse con métodos eficaces. No se debe usar durante la lactancia [1].
 
 ## Cómo se guarda
 
@@ -93,7 +93,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -109,7 +109,7 @@ La rosuvastatina está contraindicada. Otras estatinas pueden requerir ajuste o 
 
 Con una prueba de carga viral que muestre el virus indetectable unas semanas después de terminar.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Harvoni 90 mg/400 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/114958001/FT_114958001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Harvoni 90 mg/400 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114958001/FT_114958001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

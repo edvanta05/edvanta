@@ -38,9 +38,11 @@ Para una comunidad, lo importante es explicar qué es Semaglutida, a qué clase 
 
 ## Qué puedes explicar
 
-La semaglutida se une de forma selectiva al receptor de GLP-1 y lo activa [1]. El GLP-1 regula de forma fisiológica el apetito y la ingesta, y su receptor está en el hipotálamo y el tronco encefálico, que controlan la ingesta homeostática [1,4].
+La semaglutida se une de forma selectiva al receptor de GLP-1 y lo activa [1]. El GLP-1 regula de forma fisiológica el apetito y la ingesta, y su receptor está en el hipotálamo y el tronco encefálico, que controlan la ingesta homeostática [1,2].
 
 Según la ficha técnica europea, la semaglutida (Wegovy) está indicada como complemento de una dieta baja en calorías y de más actividad física para el control del peso, incluida la pérdida y el mantenimiento [1]:
+
+- Llevan cifras de dosis: léelas completas en la [monografía de Semaglutida](/vademecum/semaglutida).
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -88,3 +90,8 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Semaglutida](/vademecum/semaglutida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Wegovy 0,25 mg FlexTouch solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1211608006/FT_1211608006.html](https://cima.aemps.es/cima/dochtml/ft/1211608006/FT_1211608006.html)
+2. Drucker DJ. Mechanisms of Action and Therapeutic Application of Glucagon-like Peptide-1. Cell Metab. 2018;27(4):740-756. doi: [10.1016/j.cmet.2018.03.001](https://doi.org/10.1016/j.cmet.2018.03.001). PMID: [29617641](https://pubmed.ncbi.nlm.nih.gov/29617641/).

@@ -1,282 +1,215 @@
 ---
 title: "Servicios profesionales farmacéuticos en farmacia comunitaria"
-meta_title: "Servicios profesionales farmacéuticos en farmacia comunitaria"
-meta_description: "Guía de servicios profesionales farmacéuticos en farmacia comunitaria: SFT, SPD, cribados, educación sanitaria, cesación tabáquica y otros servicios asistenciales."
+meta_title: "Servicios de farmacia comunitaria en Colombia"
+meta_description: "Servicios de farmacia comunitaria para químicos farmacéuticos y regentes: norma en Colombia, inyectología, glucometría, evidencia y piloto de 90 días."
 slug: "/articulos/farmacia-comunitaria-servicios-profesionales"
 canonical: "https://edvanta.co/articulos/farmacia-comunitaria-servicios-profesionales"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "7 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico comunitario prestando servicios profesionales en la farmacia"
-og_title: "Servicios profesionales farmacéuticos en farmacia comunitaria"
-og_description: "Guía de servicios asistenciales que el farmacéutico puede ofrecer en la farmacia comunitaria."
+og_title: "Servicios de farmacia comunitaria en Colombia"
+og_description: "Servicios de farmacia comunitaria para químicos farmacéuticos y regentes: norma en Colombia, inyectología, glucometría, evidencia y piloto de 90 días."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Farmacia comunitaria
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico comunitario prestando servicios profesionales en la farmacia](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Servicios profesionales farmacéuticos en farmacia comunitaria
 
-La farmacia comunitaria está evolucionando de un modelo centrado en el producto a un modelo centrado en el paciente. Los servicios profesionales farmacéuticos asistenciales representan esta transformación: actividades sanitarias prestadas por el farmacéutico que van más allá de la dispensación y que aportan valor clínico al paciente y al sistema de salud [1].
+Los servicios profesionales de la farmacia comunitaria son los que van más allá de vender: dispensación con información, atención farmacéutica, inyectología, glucometría y educación. En Colombia no todos se pueden ofrecer en cualquier droguería. Depende de quién la dirige, del espacio disponible y de lo que permite la Resolución 1403 de 2007.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Saber qué servicio puede ofrecer su establecimiento y cuál no.
+- Distinguir lo que tiene buena evidencia de lo que solo suena bien.
+- Montar inyectología y glucometría sin faltar a la norma.
+- Escoger el primer servicio y medirlo en 90 días.
 
-1. [Cartera de servicios](#cartera)
-2. [Seguimiento farmacoterapéutico (SFT)](#sft)
-3. [Sistemas personalizados de dosificación (SPD)](#spd)
-4. [Cribados y detección precoz](#cribados)
-5. [Educación sanitaria](#educación)
-6. [Cesación tabáquica](#cesación)
-7. [Implementación práctica](#implementación)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Una droguería puede ofrecer dos procedimientos al público: inyectología y glicemia por punción [1].
+> - La atención farmacéutica exige que dirija un químico farmacéutico; el regente apoya [1].
+> - El resultado de la glucometría se entrega por escrito y **sin interpretarlo** [1].
+> - El seguimiento por farmacéuticos bajó la presión sistólica cerca de 7,6 mmHg en 39 ensayos [2].
 
-## Cartera de servicios
+## ¿Qué servicios se pueden ofrecer en Colombia?
 
-### Servicios asistenciales
+**Tabla 1.** Según la Resolución 1403 de 2007 y el Decreto 780 de 2016
 
-| Servicio | Descripción | Población diana |
+| Servicio | ¿Se puede? | Condición |
 |---|---|---|
-| Seguimiento farmacoterapéutico (SFT) | Evaluación integral y continuada de la farmacoterapia | Pacientes crónicos, polimedicados |
-| Conciliación medicamentosa | Revisión de medicación en transiciones | Pacientes tras alta hospitalaria |
-| SPD | Preparación de blísteres semanales personalizados | Pacientes polimedicados con baja adherencia |
-| Revisión de botiquín | Revisión de medicación domiciliaria | Ancianos, pacientes dependientes |
-| Adherencia terapéutica | Evaluación e intervención estructurada | Pacientes con sospecha de baja adherencia |
+| Dispensación con información | Sí, y es obligación | Informar el uso y no entregar si hay posible error sin consultar [3] |
+| Inyectología | Sí | Área privada, personal con formación y fórmula para la vía intramuscular [1] |
+| Glicemia por punción | Sí | Solo si ya ofrece inyectología y dirige un químico farmacéutico o un tecnólogo en regencia [1] |
+| Atención farmacéutica | Sí | Solo si dirige un químico farmacéutico [1] |
+| Preparaciones magistrales | Farmacia-droguería sí; droguería no | [1] |
+| Reempacar medicamentos por días y tomas | No está entre los procesos de una droguería | Es del servicio farmacéutico con dosis unitaria, con certificado del INVIMA [1] |
+| Toma de presión, perfil lipídico o vacunación | No aparecen entre los procedimientos permitidos al público | Consulte a su Secretaría de Salud antes de anunciarlos |
 
-### Servicios de salud pública
+La última fila sorprende, porque muchas guías extranjeras los recomiendan. **Lo que hace una farmacia en España no se copia sin leer la norma de aquí.**
 
-| Servicio | Descripción |
-|---|---|
-| Cribado de HTA | Medición de PA; derivación si está elevada |
-| Cribado de diabetes | Glucemia capilar; derivación si está alterada |
-| Cribado de dislipidemia | Perfil lipídico capilar; derivación |
-| Cesación tabáquica | Programa estructurado de deshabituación |
-| Vacunación | Administración de vacunas (según regulación) |
-| Educación sanitaria | Programas educativos individuales o grupales |
+> **Un servicio nuevo también hay que saber ofrecerlo.** El [curso de marketing en droguerías y farmacias](/curso-de-marketing-en-droguerias-y-farmacias) de Edvanta trata surtido, precio, exhibición, servicios y domicilios sin perder la confianza del paciente. Son 6 horas y cuesta COP 60.000 en los primeros 7 días (COP 86.000 después), con certificado de educación informal. Revise gratis la primera unidad antes de comprar.
 
-### Servicios de prevención
+## ¿Cómo se monta inyectología?
 
-| Servicio | Descripción |
-|---|---|
-| Detección de PRM | Identificación de problemas en la dispensación |
-| Farmacovigilancia | Detección y notificación de RAM |
-| Prevención de errores | Verificación de prescripciones; alertas |
-| Consejo nutricional | Orientación dietética básica |
+La norma pide [1]:
 
-## Seguimiento farmacoterapéutico (SFT)
+- Sección independiente y privada, con camilla, escalerilla, mesa auxiliar y lavamanos en el sitio o cerca.
+- Jeringas desechables, algodonero, cubetas y toallas desechables.
+- Una persona con formación y entrenamiento que la autorice.
+- Procedimientos escritos de limpieza, bioseguridad y residuos.
+- **Fórmula médica siempre** para la vía intramuscular.
 
-El SFT es el servicio asistencial más completo que puede ofrecer la farmacia comunitaria. Consiste en la evaluación integral y continuada de la farmacoterapia del paciente para identificar, prevenir y resolver PRM.
+**Dos prohibiciones sin excepción:** no se aplica nada por vía intravenosa y no se hacen pruebas de sensibilidad [1]. Si la fórmula pide cualquiera de las dos, remita a una institución de salud.
 
-### Proceso de SFT en farmacia comunitaria
+## ¿Cómo se ofrece la glucometría?
 
-1. **Captación:** identificar pacientes candidatos (polimedicados, crónicos, tras alta hospitalaria)
-2. **Oferta del servicio:** explicar en qué consiste, beneficios y compromiso
-3. **Primera entrevista:** recopilar información completa (Método Dáder)
-4. **Estado de situación:** organizar la información
-5. **Fase de estudio:** identificar PRM y RNM
-6. **Plan de actuación:** diseñar intervenciones
-7. **Seguimiento:** citas programadas; evaluación de resultados
+Puede compartir el espacio de inyectología. Además necesita [1]:
 
-### Requisitos para SFT en farmacia comunitaria
+- Equipo con registro sanitario, calibrado, y tiras vigentes.
+- Libro diario con pacientes, resultados y calibraciones.
+- Resultado por escrito, con el nombre de quien hizo la prueba.
+- Área entre 15 y 25 °C.
 
-- Zona de atención personalizada (ZAP) con privacidad
-- Tiempo dedicado (30-45 min primera visita; 15-20 min seguimiento)
-- Formación en SFT (Método Dáder o equivalente)
-- Sistema de registro y documentación
-- Protocolos de derivación al médico
+La prueba no sirve para diagnosticar, no reemplaza el laboratorio y no permite cambiar el tratamiento sin el médico tratante [1].
 
-## Sistemas personalizados de dosificación (SPD)
+**¿Qué puede decir, entonces?** «Este es su resultado, escrito. No lo puedo interpretar. Llévelo a su médico». Si la persona está temblorosa, sudando o confundida, eso no es interpretar un número: es una urgencia.
 
-Los SPD son dispositivos (blísteres, pastilleros) que organizan la medicación del paciente por días y tomas, preparados por el farmacéutico.
+## ¿Qué servicios tienen mejor evidencia?
 
-### Beneficios
+Una revisión de 29 revisiones encontró mejores resultados clínicos y de conducta con la atención en farmacias comunitarias. Lo económico y la calidad de vida son menos claros [4].
 
-| Para el paciente | Para el sistema |
-|---|---|
-| Reduce olvidos y errores | Mejora adherencia |
-| Simplifica el manejo | Reduce ingresos por PRM |
-| Aporta seguridad al cuidador | Facilita la conciliación |
-| Identifica cambios de tratamiento | Optimiza el uso de medicamentos |
+**Tabla 2.** Lo que dicen los estudios
 
-### Proceso de preparación de SPD
-
-1. **Evaluación inicial:** revisar toda la medicación; verificar indicación, dosis, estabilidad
-2. **Consentimiento informado:** explicar el servicio y obtener autorización
-3. **Preparación:** rellenar el blíster según la pauta prescrita
-4. **Verificación:** doble comprobación antes de la entrega
-5. **Entrega y educación:** explicar el uso del SPD al paciente o cuidador
-6. **Seguimiento:** actualizar el SPD ante cualquier cambio de tratamiento
-
-### Medicamentos no aptos para SPD
-
-- Medicamentos que requieren protección de la luz o humedad
-- Formas efervescentes o dispersables
-- Medicamentos "a demanda" (rescate)
-- Fármacos inestables fuera del blíster original
-- Citostáticos orales (manipulación de riesgo)
-
-## Cribados y detección precoz
-
-### Cribado de hipertensión arterial
-
-| Parámetro | Protocolo |
-|---|---|
-| Dispositivo | Tensiómetro de brazo validado |
-| Técnica | Paciente sentado, 5 min reposo, 2-3 mediciones |
-| Interpretación | PAS ≥140 o PAD ≥90: derivar al médico |
-| Frecuencia | Anual en >40 años; cada 2 años en <40 sin factores de riesgo |
-
-### Cribado de diabetes
-
-| Parámetro | Protocolo |
-|---|---|
-| Prueba | Glucemia capilar en ayunas |
-| Interpretación | ≥126 mg/dL en 2 ocasiones: derivar |
-| Población diana | >45 años, IMC >25, antecedentes familiares, HTA |
-
-### Cribado de dislipidemia
-
-| Parámetro | Protocolo |
-|---|---|
-| Prueba | Perfil lipídico capilar (colesterol total, HDL, LDL, TG) |
-| Interpretación | CT >200, LDL >130: derivar |
-| Población diana | >40 años, factores de riesgo CV |
-
-## Educación sanitaria
-
-### Programa de educación en diabetes
-
-| Sesión | Contenido |
-|---|---|
-| 1 | ¿Qué es la diabetes? Objetivos de control |
-| 2 | Alimentación y ejercicio |
-| 3 | Medicamentos: cómo actúan, cómo tomarlos |
-| 4 | Automonitorización: uso del glucómetro |
-| 5 | Hipoglucemias: reconocimiento y manejo |
-| 6 | Complicaciones y prevención |
-
-### Educación en uso de inhaladores
-
-- Evaluar la técnica del paciente (la mayoría la realiza incorrectamente)
-- Enseñar la técnica correcta con dispositivos de demostración
-- Verificar la comprensión (teach-back)
-- Revisar en cada dispensación
-
-## Cesación tabáquica
-
-El farmacéutico comunitario es un recurso accesible para ayudar a los pacientes a dejar de fumar.
-
-### Intervención breve (5 A)
-
-| Paso | Acción |
-|---|---|
-| Ask (Preguntar) | ¿Fuma? ¿Cuánto? ¿Quiere dejarlo? |
-| Advise (Aconsejar) | Dejar de fumar es la mejor decisión para su salud |
-| Assess (Evaluar) | ¿Está dispuesto a intentarlo ahora? |
-| Assist (Ayudar) | Ofrecer tratamiento (TSN, bupropión, vareniclina) y apoyo |
-| Arrange (Organizar) | Programar seguimiento |
-
-### Tratamiento farmacológico
-
-| Fármaco | Dosis | Duración |
+| Servicio | Resultado | Confianza |
 |---|---|---|
-| Parches de nicotina | 21 mg/24 h (4 sem) → 14 mg (2 sem) → 7 mg (2 sem) | 8-12 semanas |
-| Chicles de nicotina | 2-4 mg cada 1-2 h | 12 semanas |
-| Bupropión | 150 mg/día (3 días) → 150 mg/12 h | 7-12 semanas |
-| Vareniclina | 0.5 mg/día (3 días) → 0.5 mg/12 h (4 días) → 1 mg/12 h | 12 semanas |
+| Seguimiento en hipertensión | 7,6 mmHg menos de sistólica y 3,9 de diastólica [2] | Alta en el promedio; varía mucho entre programas |
+| Técnica de inhalación | Mejora en asma y enfermedad pulmonar obstructiva crónica [5] | Moderada |
+| Apoyo para dejar de fumar | Más del doble de abandono con apoyo intensivo que con apoyo mínimo [6] | Baja |
+| Promoción de la salud | Efecto pequeño, pero probable [7] | Moderada |
+| Visitas a la casa | Sin menos hospitalizaciones ni muertes [8] | Hay ocho ensayos |
 
-## Implementación práctica
+La columna de confianza resume nuestra lectura. La lección es práctica: **empiece por hipertensión o inhaladores, no por visitas domiciliarias.**
 
-### Pasos para implementar servicios profesionales
+### ¿Y los pastilleros semanales?
 
-1. **Evaluar la demanda:** ¿qué necesidades tienen los pacientes de la farmacia?
-2. **Formar al equipo:** capacitación en SFT, SPD, cribados
-3. **Adecuar el espacio:** zona de atención personalizada con privacidad
-4. **Desarrollar protocolos:** procedimientos normalizados para cada servicio
-5. **Establecer precios:** valorar el costo del servicio y la disposición a pagar
-6. **Comunicar:** informar a los pacientes y a los médicos de la zona
-7. **Iniciar con un piloto:** empezar con un servicio y ampliar progresivamente
-8. **Medir resultados:** indicadores de proceso y resultado
+Organizar las tomas puede ayudar a algunas personas. Pero hay muy pocos datos de cuánto dura estable un medicamento fuera de su empaque [9]. En una droguería, lo prudente es que el paciente o su cuidador llene el pastillero con usted al lado, una semana a la vez, y deje en su empaque lo sensible a la luz o la humedad.
 
-### Barreras y soluciones
+## ¿Cómo empezar la atención farmacéutica?
 
-| Barrera | Solución |
-|---|---|
-| Falta de tiempo | Organizar agenda; delegar tareas administrativas |
-| Falta de formación | Cursos como [Farmacología clínica de Edutin](https://edutin.com/sh-7429) y [Prácticas clínicas de Edutin](https://edutin.com/sh-20798) |
-| Resistencia de médicos | Comunicar resultados; empezar con pacientes compartidos |
-| Falta de rentabilidad | Demostrar valor; diversificar servicios; negociar con aseguradoras |
-| Espacio inadecuado | Adaptar zona existente; usar horarios de menor afluencia |
+La norma sugiere a quién ofrecerla primero: medicamentos de margen estrecho, personas con diabetes o hipertensión, crónicos con muchos medicamentos, esquemas complejos, inhaladores y quienes antes no cumplieron un tratamiento [1].
+
+**Tabla 3.** Un piloto de 90 días
+
+| Semana | Tarea | Producto |
+|---|---|---|
+| 1 | Escoger un solo grupo, por ejemplo hipertensión | Criterio escrito en una línea |
+| 2 | Definir espacio privado y horario | Dos citas al día |
+| 3 | Practicar la entrevista con el equipo | Guion de una página |
+| 4 a 10 | Atender a 15 personas | Ficha y nota al médico |
+| 11 a 12 | Medir | Tres números |
+| 13 | Decidir si sigue, cambia o para | Acta corta |
+
+**Los tres números:** personas que volvieron, problemas encontrados y propuestas que el médico aceptó. Más ideas en [indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico).
+
+El método para revisar cada caso está en el [método Dáder](/articulos/metodo-dader-seguimiento-farmacoterapeutico).
+
+### ¿Qué registrar y cómo cuidarlo?
+
+La información de salud es un dato sensible y requiere autorización del titular [10]. Pida la autorización por escrito, guarde bajo llave o con clave y no use el WhatsApp personal del empleado.
+
+## Caso docente: la glucometría de 243
+
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
+
+**Situación.** Un hombre de 58 años pide una glucometría. El resultado es 243 mg/dL. Pregunta: «¿Eso está alto? ¿Me vende algo?».
+
+**Lo que haría daño.** Decirle «usted es diabético», venderle metformina o decirle que no se preocupe.
+
+**Lo que se hace.**
+
+1. Preguntar cómo se siente: sed intensa, vómito, respiración rápida, confusión. No tiene nada de eso.
+2. Entregar el resultado escrito, con fecha, hora y nombre de quien hizo la prueba.
+3. Decir: «No lo puedo interpretar ni venderle un medicamento. Sí le recomiendo que un médico vea este papel esta semana. ¿Le ayudo a pedir la cita?».
+4. Anotar en el libro.
+5. Llamarlo a los cinco días, si lo autorizó.
+
+**Qué pasó después en el caso.** Asistió a la cita con el papel. El diagnóstico lo hace el médico con pruebas de laboratorio.
+
+**Qué enseña el caso.** El valor del servicio no estuvo en el número. Estuvo en que la persona llegó a la consulta.
+
+## ¿Cuándo consultar con el médico?
+
+**A urgencias:**
+
+- Dolor en el pecho, debilidad de un lado del cuerpo o dificultad para hablar.
+- Glucometría con vómito, confusión o respiración agitada.
+- Hinchazón de cara o dificultad para respirar después de una inyección.
+
+**Cita en la semana:** resultado que preocupa al paciente, efecto adverso, dosis que no coincide con la fórmula o tratamiento abandonado.
 
 ## Preguntas frecuentes
 
-### ¿Puedo cobrar por los servicios profesionales?
+### ¿Puede un regente ofrecer atención farmacéutica en su droguería?
 
-Depende de la regulación de cada país. En muchos lugares, los servicios de SFT, SPD y cribados pueden facturarse al paciente, a aseguradoras o al sistema público de salud. La tendencia internacional es hacia la remuneración de los servicios asistenciales.
+Puede apoyarla, pero el establecimiento debe estar dirigido por un químico farmacéutico [1]. Un regente que dirige una droguería sí puede ofrecer inyectología y glucometría, y siempre debe informar sobre el uso.
 
-### ¿Necesito un título adicional para hacer SFT?
+### ¿Se puede cobrar por estos servicios?
 
-No necesariamente un título, pero sí formación específica. El Método Dáder, los cursos de farmacología clínica y la práctica supervisada son el camino habitual. Lo importante es la competencia, no el título.
+No encontramos una tarifa oficial para atención farmacéutica en droguerías. Antes de cobrar, confirme con su asesor contable y con la Secretaría de Salud. Si cobra, informe el precio antes de empezar.
 
-### ¿Cómo convenzo a los pacientes de que necesitan SFT?
+### ¿Puedo recomendar un medicamento después de la glucometría?
 
-No se trata de convencer, sino de ofrecer. Identificar pacientes que podrían beneficiarse (polimedicados, con problemas de adherencia, tras un ingreso) y explicar el servicio de forma clara: "Revisamos juntos su medicación para asegurarnos de que es segura y efectiva para usted".
+No. El dispensador no puede recomendar medicamentos ni cambiar lo formulado [3].
 
-## Video recomendado
+### ¿Se pueden aplicar vacunas en una droguería?
 
-**"Servicios profesionales en farmacia comunitaria: de la teoría a la práctica"** — Video que muestra experiencias reales de farmacias comunitarias que han implementado SFT, SPD y cribados.
+No están entre los dos procedimientos que la Resolución 1403 permite ofrecer al público. Remita a un punto de vacunación.
 
-**"SPD: cómo implementar un servicio de sistemas personalizados de dosificación"** — Tutorial práctico sobre la preparación de SPD, desde la evaluación inicial hasta la entrega al paciente.
+### ¿Qué curso o capacitación necesita el equipo?
 
-## Conclusión
+Quien dispensa tiene la obligación de capacitarse de forma continua [3]. El [curso en vivo de operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico) está pensado para auxiliares y regentes; por ahora solo registra interés, sin fecha. El [curso de servicio al cliente](/curso-de-servicio-al-cliente) y el de [farmacoterapia de la hipertensión](/curso-de-farmacoterapia-de-la-hipertension-arterial) ayudan a montar el primer servicio. Estas capacitaciones no reemplazan la formación que exige la inyectología.
 
-La farmacia comunitaria tiene un potencial asistencial enorme que va mucho más allá de la dispensación. Los servicios profesionales farmacéuticos —SFT, SPD, cribados, educación sanitaria, cesación tabáquica— mejoran los resultados en salud de los pacientes y posicionan al farmacéutico como un profesional sanitario de referencia en la comunidad.
+## Lista de verificación
 
-El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) y el de [Prácticas clínicas de Edutin](https://edutin.com/sh-20798) proporcionan la formación necesaria para implementar estos servicios con rigor clínico.
+- [ ] Director técnico con el título que pide cada servicio.
+- [ ] Área privada lista.
+- [ ] Procedimientos escritos y firmados.
+- [ ] Fórmula exigida antes de cada inyección intramuscular.
+- [ ] Libro de glucometrías al día.
+- [ ] Autorización de datos firmada.
+- [ ] Tres indicadores definidos antes de empezar.
 
-## Checklist de implementación
+## Límites de esta guía
 
-- [ ] Formar al equipo en SFT y servicios asistenciales
-- [ ] Adecuar zona de atención personalizada
-- [ ] Desarrollar protocolos de cada servicio
-- [ ] Adquirir equipos (tensiómetro, glucómetro, perfil lipídico)
-- [ ] Implementar sistema de registro
-- [ ] Definir precios y modelo de facturación
-- [ ] Comunicar servicios a pacientes y médicos
-- [ ] Iniciar con proyecto piloto
-- [ ] Medir indicadores
-- [ ] Ampliar cartera de servicios progresivamente
+Leímos la compilación de la Resolución 1403 que publica el INVIMA. Las secretarías departamentales y distritales pueden pedir requisitos adicionales. La mayoría de los estudios se hicieron en países de ingresos altos.
 
-## Artículos relacionados
+## Para seguir aprendiendo
 
-- [Método Dáder: seguimiento farmacoterapéutico paso a paso](/articulos/metodo-dader-seguimiento-farmacoterapeutico)
+- [Entrevista farmacéutica: técnicas de comunicación](/articulos/entrevista-farmaceutica-tecnicas-comunicacion)
 - [Adherencia terapéutica: intervenciones que funcionan](/articulos/adherencia-terapeutica-intervenciones-efectivas)
-- [Indicadores de calidad para servicios farmacéuticos](/articulos/indicadores-servicio-farmaceutico)
+- [Todos los cursos](/cursos)
 
-## Referencias
-
-1. International Pharmaceutical Federation. FIP Statement of Policy on Good Pharmacy Practice. The Hague: FIP; 2011.
-2. Grupo de Investigación en Atención Farmacéutica, Universidad de Granada. Método Dáder. Guía de Seguimiento Farmacoterapéutico. 3.ª ed. 2007.
-3. Armando P, Semería N, Tenllado M, Sola N. Seguimiento farmacoterapéutico en pacientes ambulatorios. Seguim Farmacoter. 2005;3(2):58-64.
-4. Foro de Atención Farmacéutica en Farmacia Comunitaria. Guía Práctica para los Servicios Profesionales Farmacéuticos Asistenciales en Farmacia Comunitaria. Madrid: Consejo General de Colegios Oficiales de Farmacéuticos; 2019.
-5. Santschi V, Chiolero A, Burnand B, Colosimo AL, Paradis G. Impact of pharmacist care in the management of cardiovascular disease risk factors: a systematic review and meta-analysis of randomized trials. Arch Intern Med. 2011;171(16):1441-53. doi: [10.1001/archinternmed.2011.399](https://doi.org/10.1001/archinternmed.2011.399). PMID: [21911628](https://pubmed.ncbi.nlm.nih.gov/21911628/).
-6. Cranor CW, Bunting BA, Christensen DB. The Asheville Project: long-term clinical and economic outcomes of a community pharmacy diabetes care program. J Am Pharm Assoc (Wash). 2003;43(2):173-84. doi: [10.1331/108658003321480713](https://doi.org/10.1331/108658003321480713). PMID: [12688435](https://pubmed.ncbi.nlm.nih.gov/12688435/).
+> **Para el piloto de 90 días.** Atención: [servicio al cliente y comunicación con el paciente](/curso-de-servicio-al-cliente), 14 horas, COP 60.000. Primer servicio clínico: [farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial), 20 horas, COP 100.000. Son precios de los primeros 7 días, con certificado de educación informal. Si prefiere leer, el ebook [Marketing en droguerías y farmacias](/ebooks/marketing-en-droguerias-y-farmacias-guia-profesional) cuesta COP 100.000. Escoja el servicio antes de comprar.
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. Los servicios profesionales farmacéuticos deben prestarse conforme a la regulación de cada país.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura. Tampoco reemplaza la asesoría jurídica ni las indicaciones de la autoridad sanitaria.
+
+## Referencias
+
+1. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)
+2. Santschi V, Chiolero A, Colosimo AL, Platt RW, Taffé P, Burnier M, et al. Improving blood pressure control through pharmacist interventions: a meta-analysis of randomized controlled trials. J Am Heart Assoc. 2014;3(2):e000718. doi: [10.1161/JAHA.113.000718](https://doi.org/10.1161/JAHA.113.000718). PMID: [24721801](https://pubmed.ncbi.nlm.nih.gov/24721801/).
+3. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+4. Fares R, Marjorie B, Chaballe C, Crunenberg R. The outcomes of pharmacist-led pharmaceutical care within community pharmacies: An overview of systematic reviews. Res Social Adm Pharm. 2025;21(5):332-339. doi: [10.1016/j.sapharm.2025.01.015](https://doi.org/10.1016/j.sapharm.2025.01.015). PMID: [39956726](https://pubmed.ncbi.nlm.nih.gov/39956726/).
+5. Jia X, Zhou S, Luo D, Zhao X, Zhou Y, Cui YM. Effect of pharmacist-led interventions on medication adherence and inhalation technique in adult patients with asthma or COPD: A systematic review and meta-analysis. J Clin Pharm Ther. 2020;45(5):904-917. doi: [10.1111/jcpt.13126](https://doi.org/10.1111/jcpt.13126). PMID: [32107837](https://pubmed.ncbi.nlm.nih.gov/32107837/).
+6. Carson-Chahhoud KV, Livingstone-Banks J, Sharrad KJ, Kopsaftis Z, Brinn MP, To-A-Nan R, et al. Community pharmacy personnel interventions for smoking cessation. Cochrane Database Syst Rev. 2019;2019(10). doi: [10.1002/14651858.CD003698.pub3](https://doi.org/10.1002/14651858.CD003698.pub3). PMID: [31684695](https://pubmed.ncbi.nlm.nih.gov/31684695/).
+7. Steed L, Sohanpal R, Todd A, Madurasinghe VW, Rivas C, Edwards EA, et al. Community pharmacy interventions for health promotion: effects on professional practice and health outcomes. Cochrane Database Syst Rev. 2019;12(12):CD011207. doi: [10.1002/14651858.CD011207.pub2](https://doi.org/10.1002/14651858.CD011207.pub2). PMID: [31808563](https://pubmed.ncbi.nlm.nih.gov/31808563/).
+8. Abbott RA, Moore DA, Rogers M, Bethel A, Stein K, Coon JT. Effectiveness of pharmacist home visits for individuals at risk of medication-related problems: a systematic review and meta-analysis of randomised controlled trials. BMC Health Serv Res. 2020;20(1):39. doi: [10.1186/s12913-019-4728-3](https://doi.org/10.1186/s12913-019-4728-3). PMID: [31941489](https://pubmed.ncbi.nlm.nih.gov/31941489/).
+9. Lim CX, Aliakbari M, Gokulanathan VR, Noah S, Taskin R, Stupans I, et al. Stability implications of repackaged medications in dose administration aids: a systematic review. Int J Pharm Pract. 2022;30(2):93-107. doi: [10.1093/ijpp/riac001](https://doi.org/10.1093/ijpp/riac001). PMID: [35435960](https://pubmed.ncbi.nlm.nih.gov/35435960/).
+10. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)

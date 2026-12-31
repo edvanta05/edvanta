@@ -125,10 +125,10 @@ Depende de la causa. Una gastritis aguda por alcohol o antiinflamatorios puede m
 
 Una cena ligera y temprana: pescado o pollo al horno, verduras cocidas y una porción de papa, arroz o arepa. Evita los fritos, las comidas muy abundantes y acostarte justo después de comer. Deja dos o tres horas entre la cena y la hora de dormir.
 
-## Fuentes
+## Referencias
 
-1. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). [Alimentación, dieta y nutrición para la gastritis y la gastropatía](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/gastritis-gastropatia/alimentacion-dieta-nutricion). Consultada el 12 de diciembre de 2026.
-2. NIDDK. [Síntomas y causas de la gastritis y la gastropatía](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/gastritis-gastropatia/sintomas-causas). Consultada el 12 de diciembre de 2026.
-3. NIDDK. [Eating, Diet, & Nutrition for Indigestion](https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/eating-diet-nutrition) (revisada en marzo de 2025). Consultada el 12 de diciembre de 2026.
-4. NIDDK. [Tratamiento de la gastritis y la gastropatía](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/gastritis-gastropatia/tratamiento). Consultada el 12 de diciembre de 2026.
-5. NIDDK. [Treatment of Indigestion](https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/treatment) (revisada en marzo de 2025). Consultada el 12 de diciembre de 2026.
+1. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Alimentación, dieta y nutrición para la gastritis y la gastropatía [Internet]. Bethesda (MD): NIDDK; [citado 12 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/gastritis-gastropatia/alimentacion-dieta-nutricion)
+2. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Síntomas y causas de la gastritis y la gastropatía [Internet]. Bethesda (MD): NIDDK; [citado 12 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/gastritis-gastropatia/sintomas-causas)
+3. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Eating, Diet, & Nutrition for Indigestion (revisada en marzo de 2025) [Internet]. Bethesda (MD): NIDDK; [citado 12 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/eating-diet-nutrition)
+4. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Tratamiento de la gastritis y la gastropatía [Internet]. Bethesda (MD): NIDDK; [citado 12 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/gastritis-gastropatia/tratamiento)
+5. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Treatment of Indigestion (revisada en marzo de 2025) [Internet]. Bethesda (MD): NIDDK; [citado 12 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/treatment)

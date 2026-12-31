@@ -1,6 +1,6 @@
 /**
  * ============================================================
- *  ParticipacionDeClase.jsx — Preguntas y nota de UNA clase
+ *  ParticipacionDeClase.jsx — Minicaso, comentarios y nota de UNA clase
  *
  *  Debajo del contenido de la clase, no en la barra lateral: se
  *  pregunta cuando ya se leyó o se vio el video, no antes.
@@ -58,7 +58,9 @@ function NotaDeLaClase({ cursoId, claseId, nota, onGuardada }) {
   );
 }
 
-export default function ParticipacionDeClase({ cursoId, claseId }) {
+export default function ParticipacionDeClase({ cursoId, claseId, cierre: cierreInicial = null }) {
+  const [cierre, setCierre] = useState(cierreInicial);
+  const [yaRespondi, setYaRespondi] = useState(false);
   const [nota, setNota] = useState(null);
   const [puedo, setPuedo] = useState({ comentar: false, opinar: false, moderar: false });
   const [fallo, setFallo] = useState('');
@@ -68,20 +70,27 @@ export default function ParticipacionDeClase({ cursoId, claseId }) {
   useEffect(() => {
     let vivo = true;
     setNota(null);
+    setCierre(cierreInicial);
+    setYaRespondi(false);
     participacionDeClase(cursoId, claseId).then((r) => {
       if (!vivo) return;
       if (!r.ok) { setFallo(r.error); return; }
       setFallo('');
       setNota(r.datos.nota);
       setPuedo(r.datos.puedo);
+      if (r.datos.cierre) setCierre(r.datos.cierre);
+      setYaRespondi(Boolean(r.datos.yaRespondi));
+      // Quien llega desde el aviso «Te respondieron» cae en la conversación.
+      if (window.location.hash === '#preguntas') setTimeout(() => document.getElementById('preguntas')?.scrollIntoView?.(), 0);
     });
     return () => { vivo = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [cursoId, claseId]);
 
   if (fallo) return <p className="text-sm text-[#4a5a73]">{fallo}</p>;
 
   return (
-    <ForoDeClase cursoId={cursoId} claseId={claseId} puedo={puedo}>
+    <ForoDeClase cursoId={cursoId} claseId={claseId} puedo={puedo} cierre={cierre} yaRespondi={yaRespondi}>
       {nota && <NotaDeLaClase cursoId={cursoId} claseId={claseId} nota={nota} onGuardada={setNota} />}
     </ForoDeClase>
   );

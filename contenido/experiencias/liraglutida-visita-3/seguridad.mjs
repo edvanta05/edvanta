@@ -86,7 +86,7 @@ export default {
       parrafos: [
         'Las dos fichas de la liraglutida tienen una sola contraindicación. Es la hipersensibilidad al principio activo o a alguno de sus excipientes [2,3]. Todo lo demás son advertencias y poblaciones en las que no se recomienda.',
         'La ficha de diabetes dice que no se usa en diabetes tipo 1 ni para tratar la cetoacidosis. Tampoco reemplaza a la insulina. Se ha reportado cetoacidosis cuando se retiró o se bajó rápido la insulina en pacientes que dependían de ella [2].',
-        'Las dos fichas coinciden en otros límites. No hay experiencia en insuficiencia cardíaca clase IV, así que no se recomienda. Tampoco se recomienda en enfermedad inflamatoria intestinal ni en gastroparesia diabética [2,3]. La de manejo del peso agrega más grupos. No se recomienda desde los 75 años, con otros productos para el peso, ni en obesidad secundaria a otra enfermedad o a medicamentos [3].',
+        'Las dos fichas coinciden en otros límites. No hay experiencia en insuficiencia cardíaca clase IV, así que no se recomienda. Tampoco se recomienda en enfermedad inflamatoria intestinal ni en gastroparesia diabética [2,3]. La ficha europea de manejo del peso agrega más grupos. No se recomienda desde los 75 años, con otros productos para el peso, ni en obesidad secundaria a otra enfermedad o a medicamentos [3].',
         'El embarazo merece una frase clara. Las dos fichas dicen que la liraglutida no debe usarse en el embarazo ni en la lactancia. Si la paciente quiere quedar embarazada o queda embarazada, se suspende [2,3].',
         'La razón es la falta de datos, no un daño demostrado en humanos. En animales, estos medicamentos se asociaron con menor peso y crecimiento fetal. En una sola placenta humana estudiada, la liraglutida no pasó en forma significativa al feto [4]. Con tan poca información, la regla de la ficha es la que manda.',
       ],
@@ -221,7 +221,7 @@ export default {
       opciones: [
         { texto: 'La insuficiencia cardíaca de clase IV.', correcta: false, retro: 'Ahí no se recomienda por falta de experiencia, pero es una advertencia [2].' },
         { texto: 'La hipersensibilidad a ella o a sus excipientes.', correcta: true, retro: 'Correcto. Es la única contraindicación de las dos fichas [2,3].' },
-        { texto: 'Tener 75 años o más al iniciar el tratamiento.', correcta: false, retro: 'En manejo del peso no se recomienda a esa edad, pero no es una contraindicación [3].' },
+        { texto: 'Tener 75 años o más al iniciar el tratamiento.', correcta: false, retro: 'En manejo del peso, la ficha europea no la recomienda a esa edad, pero no es una contraindicación [3].' },
       ],
     },
     {

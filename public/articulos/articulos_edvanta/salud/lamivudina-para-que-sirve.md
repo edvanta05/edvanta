@@ -58,6 +58,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Si también tienes hepatitis B, no lo suspendas sin indicación: la hepatitis puede empeorar al dejarlo [1].
 - Si tus riñones funcionan menos, la dosis se ajusta [1].
 - Puede aumentar el peso, los lípidos o la glucosa: te harán controles periódicos [1].
+- No se toma junto con emtricitabina ni con otro medicamento que ya contenga lamivudina: revisa los nombres con tu farmacéutico [1].
 
 ## Embarazo y lactancia
 
@@ -88,7 +89,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -104,7 +105,7 @@ Tiene actividad contra la hepatitis B, pero las presentaciones y dosis para esa 
 
 Sí, existe solución oral para niños o personas que no pueden tragar comprimidos.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Epivir 10 mg/ml solución oral, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/96015002/FT_96015002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Epivir 10 mg/ml solución oral [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/96015002/FT_96015002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

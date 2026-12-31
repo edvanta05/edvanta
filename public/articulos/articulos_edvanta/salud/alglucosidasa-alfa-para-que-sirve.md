@@ -1,4 +1,4 @@
-La alglucosidasa alfa es una terapia de reemplazo enzimático para la enfermedad de Pompe. Sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades. En la forma infantil, empezar temprano marca una gran diferencia.
+La alglucosidasa alfa es una terapia de reemplazo enzimático para la enfermedad de Pompe. Sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades. En la forma infantil, consulta sin demora: el especialista define cuándo empezar.
 
 > **En resumen**
 > - Sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades.
@@ -80,7 +80,7 @@ En [Edvanta Contigo](/contigo) encuentras rutas educativas para pacientes y cuid
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Terapia de reemplazo enzimático](/guia/terapia-de-reemplazo-enzimatico).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Terapia de reemplazo enzimático](/guia/terapia-de-reemplazo-enzimatico) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -96,7 +96,7 @@ Por lo general cada dos semanas, por la vena.
 
 Son síntomas como fiebre, erupción o cambios en la presión durante o poco después de la infusión. Se previenen y manejan con el equipo.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Myozyme 50 mg polvo para concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/06333001/FT_06333001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Myozyme 50 mg polvo para concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/06333001/FT_06333001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

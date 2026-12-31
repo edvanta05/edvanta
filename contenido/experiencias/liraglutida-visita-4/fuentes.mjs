@@ -11,7 +11,7 @@ const web = (cita, url) => ({ cita, url });
 const norma = (cita, archivo) => ({ cita, url: `https://normograma.invima.gov.co/normograma/compilacion/docs/${archivo}.htm` });
 
 /* Ya citadas en las unidades 2 y 3. */
-export { EMA_DIABETES, EMA_PESO } from '../liraglutida-visita-2/fuentes.mjs';
+export { EMA_DIABETES, EMA_PESO, INVIMA_DIABETES_2026, INVIMA_PESO_2025 } from '../liraglutida-visita-2/fuentes.mjs';
 export { INVIMA_RES_2024015321 } from '../liraglutida-visita-3/fuentes.mjs';
 
 /* Biosimilares: marco regulatorio. */

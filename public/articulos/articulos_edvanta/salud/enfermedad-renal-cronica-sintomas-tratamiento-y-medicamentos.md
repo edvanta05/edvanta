@@ -1,194 +1,142 @@
-La enfermedad renal crónica es la pérdida lenta de la función de los riñones, cuyo trabajo principal es eliminar los desechos y el exceso de agua del cuerpo. Empeora durante meses o años y muchas veces no da síntomas hasta que los riñones casi han dejado de trabajar. La diabetes y la presión arterial alta son sus dos causas más comunes. Esta guía explica cómo se detecta, qué protege a los riñones y en qué momento se habla de diálisis o de trasplante.
+La enfermedad renal crónica es un daño del riñón, o una pérdida de su función, que dura más de tres meses [1]. No tiene cura, pero se puede frenar. Controlar la presión y el azúcar, tomar los medicamentos que protegen el riñón y evitar los que lo dañan son los tres pasos que más cuentan al inicio.
 
 > **En resumen**
-> - Es la pérdida lenta de la función de los riñones a lo largo de meses o años [1].
-> - Muchas veces no da síntomas: la pérdida puede ser tan lenta que no se nota hasta que los riñones casi han dejado de trabajar [1].
-> - La diabetes y la presión arterial alta son sus dos causas más comunes y explican la mayoría de los casos [1].
-> - Controlar la presión arterial retrasa el daño al riñón [1].
-> - Su última etapa es la enfermedad renal terminal, que se trata con diálisis o con un trasplante de riñón [1][2].
+> - Al principio no suele dar síntomas; se descubre con creatinina en sangre y albúmina en orina [2,3].
+> - Diabetes y presión alta causan la mayoría de los casos [2].
+> - Hay medicamentos que protegen el riñón, no solo la presión. Pregunta si te corresponden.
+> - Ibuprofeno, naproxeno y remedios herbales pueden empeorarlo: consulta antes de tomarlos.
+> - Tener este diagnóstico no significa que vayas a necesitar diálisis.
 
-## Qué es la enfermedad renal crónica
+## Qué significa el diagnóstico
 
-El principal trabajo de los riñones es eliminar los desechos y el exceso de agua del cuerpo. En la enfermedad renal crónica esa función se pierde poco a poco, durante meses o años [1].
+Tus riñones limpian la sangre y sacan el exceso de líquido. Cuando se dañan, los desechos se acumulan poco a poco. A veces la pérdida es tan lenta que no hay señales hasta que casi han dejado de trabajar [2].
 
-La etapa final se llama enfermedad renal terminal: los riñones ya no tienen la capacidad de eliminar suficientes desechos ni líquido, y en ese momento se necesita diálisis o un trasplante de riñón [1]. Los riñones pueden ir dejando de funcionar durante 10 a 20 años antes de llegar a esa etapa [2].
+En Colombia se identificaron 1.502.681 personas con enfermedad renal crónica en 2025 [4]. Solo el 2,33 % está registrado en las etapas 4 y 5, las más avanzadas, y en más de un tercio la etapa ni siquiera aparece anotada [4]. Por eso vale la pena preguntar la tuya.
 
-La enfermedad afecta a la mayoría de las funciones del cuerpo: puede causar presión arterial alta, hemogramas bajos y problemas con la vitamina D y la salud de los huesos [1].
+Tu informe debería traer dos datos: la **tasa de filtración**, que va de G1 a G5, y la **albúmina en la orina**, de A1 a A3 [1]. Los dos juntos dicen cuánto riesgo tienes. Aprende a leerlos en [síntomas y etapas de la enfermedad renal crónica](/articulos/enfermedad-renal-cronica-sintomas-y-etapas) y en [creatinina alta: qué significa](/articulos/creatinina-alta-que-significa).
 
 ## Síntomas de la enfermedad renal crónica
 
-Los primeros síntomas son los mismos de muchas otras enfermedades y a veces son la única señal de un problema en las etapas iniciales [1]. Pueden incluir:
+Los primeros se confunden con cualquier otra cosa: cansancio, poco apetito, náuseas, dolor de cabeza, piel seca con picazón [2].
 
-- Falta de apetito [1]
-- Sensación de malestar general y fatiga [1]
-- Dolores de cabeza [1]
-- Picazón y resequedad de la piel [1]
-- Náuseas [1]
-- Pérdida de peso sin proponérselo [1]
+Cuando la función baja mucho pueden aparecer hinchazón en pies y manos, calambres, vómito, sueño alterado, dificultad para concentrarse y falta de aire [2]. Que no tengas síntomas no quiere decir que puedas dejar el control.
 
-A muchas personas no se les diagnostica la enfermedad renal crónica sino hasta que han perdido gran parte de su función renal [1].
+## Qué daña el riñón
 
-## Señales de alarma: cuándo consultar
-
-Consulta pronto, o ve a urgencias si es intenso, ante:
-
-- Dificultad para respirar, o hinchazón en las manos y en los pies [1]
-- Vómitos, con frecuencia en la mañana, o hipo frecuente [1][2]
-- Somnolencia, confusión o problemas para concentrarse o pensar [1][2]
-- Entumecimiento en las manos y los pies, calambres o fasciculaciones musculares [1]
-- Moretones con facilidad, sangrado nasal o sangre en las heces [1][2]
-
-Si es una emergencia, llama a la línea 123.
-
-## Causas y factores de riesgo
-
-- La diabetes y la presión arterial alta son las 2 causas más comunes y son responsables de la mayoría de los casos [1]
-- Trastornos autoinmunitarios, como el lupus eritematoso sistémico y la esclerodermia [1]
-- Defectos de nacimiento de los riñones, como la poliquistosis renal [1]
-- Infecciones, cálculos renales, lesiones del riñón y problemas con las arterias que lo irrigan [1]
-- Algunos medicamentos, como ciertos antibióticos, analgésicos y medicamentos para el cáncer, y ciertos productos químicos tóxicos [1]
-
-## Cómo se diagnostica
-
-- Un análisis de orina puede revelar proteína u otros cambios, que pueden surgir de meses a años antes de que aparezcan los síntomas [1]
-- Creatinina en la sangre, depuración de creatinina y nitrógeno ureico en la sangre (BUN) para ver qué tan bien funcionan los riñones [1]
-- Exámenes de sangre de seguimiento, incluso cada 2 a 3 meses si la enfermedad empeora: albúmina, calcio, colesterol, hemograma completo, electrólitos (sodio y potasio), magnesio y fósforo [1]
-- Ecografía, tomografía o resonancia del abdomen, gammagrafía renal y, en algunos casos, biopsia del riñón, para buscar la causa o el tipo de enfermedad [1]
-- La enfermedad también cambia los resultados de la eritropoyetina, la hormona paratiroidea, la vitamina D y el examen de densidad ósea [1]
+Además de la diabetes y la hipertensión, están el lupus, los riñones poliquísticos, las infecciones y cálculos repetidos, los problemas de las arterias renales y algunos medicamentos [2]. Saber la causa importa: cambia el tratamiento. Si no te la han explicado, pregúntala.
 
 ## Tratamiento de la enfermedad renal crónica
 
-El tratamiento busca retrasar el daño, controlar sus consecuencias y preparar lo que viene. Lo define tu equipo de nefrología contigo:
+El objetivo es que el riñón que tienes dure lo más posible y cuidar el corazón.
 
-**Controlar la presión arterial.** Es lo que más retrasa el daño al riñón. Se emplean con mayor frecuencia los inhibidores de la enzima convertidora de angiotensina (IECA) o los bloqueadores de los receptores de angiotensina (BRA). El objetivo es mantener la presión en 130/80 mm Hg o por debajo; tu médico te dirá cuál es tu objetivo [1].
+1. **Presión arterial.** La guía internacional KDIGO propone una sistólica (el número de arriba) menor de 120, medida con técnica estandarizada en consultorio y si la persona la tolera. En personas frágiles, con caídas o mareo al levantarse se busca una meta menos estricta [1]. Pregunta cuál es la tuya.
+2. **Azúcar.** Si tienes diabetes, controlarla protege el riñón [5].
+3. **Menos sal.** Se sugiere no pasar de 5 g de sal al día en total, contando la que traen los alimentos [1]. Mira ideas en [dieta para la enfermedad renal crónica](/articulos/dieta-para-enfermedad-renal-cronica).
+4. **No fumar, moverte y tener las vacunas al día,** entre ellas las de hepatitis B, influenza y neumococo [2].
 
-**Controlar la diabetes, el colesterol y el estilo de vida.** Mantener controlado el azúcar en la sangre, no fumar, comer con bajo contenido de grasa y colesterol, hacer ejercicio con orientación de tu equipo, tomar medicamentos para bajar el colesterol si hacen falta y evitar el exceso de sal y de potasio protegen el riñón y previenen la enfermedad del corazón y el accidente cerebrovascular [1].
-
-**Cuidado con los medicamentos que dañan el riñón.** Habla siempre con tu médico antes de tomar cualquier medicamento de venta libre, vitamina, hierba o suplemento, y asegúrate de que todos los profesionales que te atienden sepan que tienes enfermedad renal crónica [1]. Algunos medicamentos, como ciertos antibióticos y analgésicos, pueden dañar los riñones [1].
-
-**Tratar las consecuencias.** Fijadores de fosfato para evitar los niveles altos de fósforo; hierro en la alimentación, en comprimidos o por vena, eritropoyetina y transfusiones para la anemia; y calcio y vitamina D adicionales, siempre consultados antes con tu médico. Puede indicarse una dieta especial que limita los líquidos, la proteína, el fósforo y otros electrólitos [1].
-
-**Diálisis y trasplante.** Cuando los riñones ya no alcanzan, la diálisis hace parte de su trabajo: hemodiálisis con un filtro o diálisis peritoneal con una solución en el abdomen, en un centro o en casa [2]. El trasplante es la cirugía que coloca un riñón sano, y un equipo de trasplantes evalúa si eres buen candidato [2]. Generalmente la diálisis empieza cuando queda solo del 10 % al 15 % de la función renal [1][2].
+No quites proteínas, frutas ni verduras por tu cuenta. Las restricciones dependen de la etapa y de tus exámenes, y conviene hacerlas con nutrición renal [1].
 
 ## Medicamentos para la enfermedad renal crónica
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+| Para qué | Ejemplos | Qué vigilar |
+|---|---|---|
+| Bajar la presión y la pérdida de albúmina | [Enalapril](/articulos/enalapril-para-que-sirve) o [losartán](/articulos/losartan-para-que-sirve) | Potasio y creatinina en sangre. No se usan en el embarazo [6,7] |
+| Frenar el daño, con o sin diabetes en casos definidos | [Dapagliflozina](/articulos/dapagliflozina-para-que-sirve), [empagliflozina](/articulos/empagliflozina-para-que-sirve) [8,9] | Se pausan en ayunos largos, cirugías o enfermedad grave [1] |
+| Proteger riñón y corazón en diabetes tipo 2 con albúmina | Finerenona [10] | Potasio antes y durante el tratamiento [10] |
+| Reducir el riesgo de infarto | [Atorvastatina](/articulos/atorvastatina-para-que-sirve), [rosuvastatina](/articulos/rosuvastatina-para-que-sirve) | Se recomiendan desde los 50 años en esta enfermedad [1] |
+| Tratar la anemia | Hierro, darbepoetina | La presión: no se usa si está mal controlada [11] |
+| Bajar el fósforo | Sevelámero [12] | Fósforo y calcio en sangre |
 
-### Para la presión arterial: IECA y BRA
+Dos cosas que asustan y casi siempre tienen explicación:
 
-Son los que se emplean con mayor frecuencia para retrasar el daño al riñón [1].
+- **«Me subió la creatinina al empezar el enalapril».** Un aumento pequeño es esperable. La guía solo pide revisar el tratamiento si sube más de 30 % en las primeras cuatro semanas [1]. Por eso te repiten el examen.
+- **«Me formularon algo para la diabetes y no soy diabético».** Los inhibidores de SGLT2 también se usan para el riñón en personas sin diabetes [1,8].
 
-- [Enalapril: para qué sirve y por qué produce tos](/articulos/enalapril-para-que-sirve)
-- Lisinopril
-- [Losartán para qué sirve, cómo se toma y efectos secundarios](/articulos/losartan-para-que-sirve)
+### Lo que no debes tomar sin preguntar
 
-### Para proteger el riñón en casos seleccionados
+- **Ibuprofeno, naproxeno y similares.** Exigen precaución si el riñón falla y están contraindicados si la falla es grave [13].
+- **Metformina.** Está contraindicada si la filtración es menor de 30, y si baja de 45 el médico revisa si te sigue conviniendo [5]. Si la tomas, pregunta; no la dejes por tu cuenta.
+- **Sal «dietética» o de potasio.** Puede subir el potasio, sobre todo si tomas losartán o enalapril [7].
+- **Hierbas y suplementos «para limpiar el riñón».** Algunos lo lesionan. KDIGO recomienda revisar y limitar los productos de venta libre y herbales [1].
 
-La dapagliflozina se usa para reducir el riesgo de progresión de la enfermedad renal en ciertos adultos, y la finerenona, en adultos con enfermedad renal crónica debida a diabetes tipo 2. Quién los recibe lo decide el nefrólogo.
+Di siempre «tengo enfermedad renal» en la droguería, en odontología y antes de un examen con contraste.
 
-- [Dapagliflozina: para qué sirve y efectos secundarios](/articulos/dapagliflozina-para-que-sirve)
-- Finerenona
+### Si te enfermas del estómago o tienes fiebre
 
-### Para el colesterol
+Con vómito, diarrea o poca ingesta de líquidos, llama a tu equipo ese mismo día. Puede que debas pausar algunos medicamentos y, igual de importante, saber cuándo reiniciarlos [1]. Pide ese plan por escrito desde ahora.
 
-Se usan si hacen falta, para bajar el colesterol y el riesgo cardiovascular [1].
+## Cuándo consultar y cuándo ir a urgencias
 
-- [Atorvastatina: para qué sirve, efectos secundarios y dolor muscular](/articulos/atorvastatina-para-que-sirve)
-- [Rosuvastatina: para qué sirve y efectos secundarios](/articulos/rosuvastatina-para-que-sirve)
+**Ve a urgencias o llama al 123** si tienes:
 
-### Para la anemia
+- Dificultad para respirar, dolor en el pecho, desmayo o pulso irregular. Pueden ser signos de potasio muy alto o de líquido en los pulmones [14,15].
+- Convulsión, confusión o mucha somnolencia.
+- Muy poca orina, o ninguna, de un momento a otro [16].
 
-La anemia es una complicación frecuente de la enfermedad renal crónica [1].
+**Pide cita prioritaria** si aumenta la hinchazón, subes de peso en pocos días, la presión está por encima de tu meta o tienes náuseas que no te dejan comer.
 
-- Eritropoyetina
-- Hierro
+## ¿Y si llega la diálisis?
 
-### Para el fósforo, el calcio y los huesos
+No empieza por un número exacto. La decisión reúne síntomas, estado de nutrición, control de líquidos, exámenes y lo que tú prefieres. Muchas veces ocurre cuando la filtración está entre 5 y 10 [1].
 
-Siempre habla con tu médico antes de tomar calcio o vitamina D [1].
+Se puede hacer en un centro o en casa, y el trasplante es otra opción [17]. Conviene planear antes: la guía sugiere hacerlo cuando la filtración baja de 15 a 20 [1]. Pregunta con tiempo por la valoración para trasplante.
 
-- Fijadores de fosfato
-- Calcio
-- Vitamina d
+## Conseguir el tratamiento en Colombia
 
-## Enfermedad renal crónica: el tratamiento en Colombia
-
-En Colombia, la enfermedad renal crónica se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con la enfermedad renal crónica
-
-- No fumes: dejar el tabaco protege el riñón y el corazón [1].
-- Habla con tu médico antes de tomar cualquier medicamento de venta libre, vitamina, hierba o suplemento, y dile a cada profesional que te atiende que tienes enfermedad renal crónica [1].
-- Evita ingerir demasiada sal o potasio y sigue la dieta que te indique tu equipo: puede limitar los líquidos, la proteína y el fósforo, y asegurar suficientes calorías para no bajar de peso [1].
-- Haz ejercicio con regularidad, pero habla antes con tu médico o tu enfermera para saber cómo empezar [1].
-- Mantén al día tus vacunas: hepatitis A, hepatitis B, influenza, neumococo y COVID-19 [1].
-
-## Si cuidas a alguien con enfermedad renal crónica
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Ayuda a revisar la lista de medicamentos, vitaminas, hierbas y suplementos antes de cada cita: en la enfermedad renal crónica varios pueden dañar el riñón [1].
-
-## Prevención y detección temprana
-
-- Tratar la enfermedad que está causando el problema puede ayudar a prevenir o retardar la enfermedad renal crónica [1].
-- Las personas con diabetes deben controlar el azúcar en la sangre y la presión arterial, y abstenerse de fumar [1].
+- Pide por escrito tu etapa (por ejemplo, G3a A2). Con ella la EPS define a qué programa entras.
+- Pregunta desde qué punto te remiten a nefrología. Suele hacerse si la filtración es menor de 30, si cae rápido o si la albúmina sube [5].
+- Si un medicamento se formula por MIPRES y tu tratamiento es definitivo, la prescripción puede cubrir hasta doce meses [18].
+- Si te entregan una parte, el resto debe llegar en 48 horas a donde autorices [19]. Si no se cumple, reclama en la Supersalud: 01 8000 513 700 [20].
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
+- [ ] ¿En qué etapa estoy, con filtración y con albúmina?
+- [ ] ¿Cuál es la causa de mi daño renal?
+- [ ] ¿Me sirve un medicamento que proteja el riñón, además de la presión?
+- [ ] ¿Qué analgésico puedo usar si algo me duele?
+- [ ] Si planeo un embarazo, ¿qué medicamentos hay que cambiar antes?
 
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Sé cuál fue mi última creatinina y qué mostró mi análisis de orina.
-- [ ] Llevé la lista completa de medicamentos, vitaminas, hierbas y suplementos, incluidos los de venta libre.
-- [ ] Pregunté en qué etapa está mi enfermedad y si ya debemos hablar de diálisis o de trasplante.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+Hay más personas en lo mismo en la [comunidad de enfermedad renal crónica](/comunidades/enfermedad-renal-cronica). Si cuidas a alguien, guarda una foto de sus fórmulas y de sus últimos exámenes: en urgencias ahorran tiempo.
 
-## Acompañamiento de Edvanta Contigo
-
-No tienes que entender todo esto en soledad.
-
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de enfermedad renal crónica](/comunidades/enfermedad-renal-cronica).** Para entender tus exámenes y sostener el plan entre consultas: presión, glucosa, sal, dieta y medicamentos, con moderación profesional.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con enfermedad renal crónica? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) y el [vademécum de Edvanta](/vademecum/medicamentos-para-la-enfermedad-renal-cronica) te ayudan a revisar interacciones, efectos y seguimiento.
+Este contenido es educativo y no reemplaza la consulta con tu equipo de salud. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
 ### ¿La enfermedad renal crónica tiene cura?
 
-No hay una cura. Que la enfermedad empeore hasta la etapa terminal, y qué tan rápido lo haga, depende de la causa del daño renal y de qué tan bien te cuides [1].
+No. Lo que sí se logra es que avance más despacio. Depende de la causa y del cuidado de la presión, el azúcar y los medicamentos [2].
 
-### ¿Por qué no siento nada si tengo enfermedad renal?
+### ¿Por qué no siento nada si mis exámenes salieron mal?
 
-Porque la pérdida de función puede ser tan lenta que no hay síntomas hasta que los riñones casi han dejado de trabajar. Los cambios en la orina, en cambio, pueden aparecer de meses a años antes [1].
+Porque el riñón compensa durante mucho tiempo. La proteína en la orina puede aparecer meses o años antes que los síntomas [2].
 
-### ¿Cuándo se empieza la diálisis?
+### ¿Debo tomar mucha agua?
 
-En la mayoría de los casos, cuando queda solo del 10 % al 15 % de la función renal. Tu médico habla contigo sobre la diálisis antes de que la necesites, y quienes esperan un trasplante también pueden necesitarla mientras tanto [1][2].
+No como regla general. En etapas avanzadas incluso puede hacer falta limitar los líquidos [2]. Pregunta cuánto te conviene a ti.
 
-### ¿Qué medicamentos pueden dañar el riñón?
+### ¿Puedo tener hijos?
 
-MedlinePlus menciona algunos antibióticos, analgésicos y medicamentos para el cáncer [1]. Por eso no tomes nada de venta libre, ni vitaminas, hierbas o suplementos, sin consultarlo antes con tu médico [1].
+Es posible, pero se planea. Varios medicamentos que protegen el riñón deben cambiarse antes de la concepción [5]. Habla con nefrología y ginecología antes de buscarlo.
 
-## Fuentes
+## Referencias
 
-1. MedlinePlus en español. Enfermedad renal crónica (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000471.htm)
-2. MedlinePlus en español. Enfermedad renal terminal (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000500.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+1. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117-S314. doi: [10.1016/j.kint.2023.10.018](https://doi.org/10.1016/j.kint.2023.10.018). PMID: [38490803](https://pubmed.ncbi.nlm.nih.gov/38490803/).
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Enfermedad renal crónica; [revisado el 2 sep 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000471.htm)
+3. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Pruebas y diagnóstico de la enfermedad de los riñones [Internet]. Bethesda (MD): NIDDK; 2017 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-rinones/informacion-general/diagnostico)
+4. Cuenta de Alto Costo. Día mundial del riñón 2026 [Internet]. Bogotá: Cuenta de Alto Costo; 2026 [citado 31 dic 2026]. Disponible en: [cuentadealtocosto.org](https://cuentadealtocosto.org/noticias/dia-mundial-del-rinon-2026/)
+5. American Diabetes Association Professional Practice Committee for Diabetes. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S279-S295. doi: [10.2337/dc27-S011](https://doi.org/10.2337/dc27-S011). PMID: [43182996](https://pubmed.ncbi.nlm.nih.gov/43182996/).
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Forxiga 10 mg comprimidos recubiertos con película (dapagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Jardiance 10 mg comprimidos recubiertos con película (empagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Kerendia 10 mg comprimidos recubiertos con película (finerenona) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1211616002/FT_1211616002.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aranesp 10 microgramos solución inyectable en jeringa precargada (darbepoetina alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/01185002/FT_01185002.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Renvela 800 mg comprimidos recubiertos con película (sevelámero) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/09521003/FT_09521003.html)
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ibuprofeno Cinfamed 400 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en noviembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html)
+14. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Nivel alto de potasio; [revisado el 1 oct 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/001179.htm)
+15. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Edema pulmonar; [revisado el 27 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000140.htm)
+16. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Insuficiencia aguda del riñón; [revisado el 30 abr 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000501.htm)
+17. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Enfermedad renal terminal; [revisado el 5 feb 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000500.htm)
+18. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)
+19. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+20. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)

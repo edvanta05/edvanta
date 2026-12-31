@@ -169,10 +169,10 @@ Consulta de inmediato si viene con sangrado por el recto o sangre en las heces, 
 - [Qué preguntar sobre tus resultados en un control de hipotiroidismo](/articulos/preguntas-control-hipotiroidismo)
 - [Qué revisar si tomas levotiroxina junto con hierro o calcio](/articulos/levotiroxina-hierro-calcio)
 
-## Fuentes
+## Referencias
 
-1. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Symptoms & Causes of Constipation. Consultada el 12 de diciembre de 2026. [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes)
-2. American Thyroid Association. Adult Hypothyroidism. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/hypothyroidism/)
-3. American Thyroid Association. Post Operative Expectations. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/post-operative-expectations/)
-4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos, sección 4.5. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
-5. NIDDK. Eating, Diet, & Nutrition for Constipation. Consultada el 12 de diciembre de 2026. [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition)
+1. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Symptoms & Causes of Constipation [Internet]. Bethesda (MD): NIDDK; [citado 12 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes)
+2. American Thyroid Association. Adult Hypothyroidism [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/hypothyroidism/)
+3. American Thyroid Association. Post Operative Expectations [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/post-operative-expectations/)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos, sección 4.5 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+5. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Eating, Diet, & Nutrition for Constipation [Internet]. Bethesda (MD): NIDDK; [citado 12 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition)

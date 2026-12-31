@@ -38,6 +38,8 @@ La seguridad de Ivermectina se lee junto a su clase (Antiparasitario (avermectin
 
 Contraindicada solo en hipersensibilidad [1].
 
+No se ha establecido su seguridad en niños muy pequeños o de bajo peso. En personas con muchas microfilarias de Loa loa se han descrito encefalopatías; también hay casos de coma sin esa infección. Se han notificado reacciones graves de la piel: suspender y no volver a usarla. No previene la filariasis ni la estrongiloidosis, y en inmunodeprimidos puede persistir la infección [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -55,6 +57,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: en unas 300 embarazadas tratadas en campañas contra la oncocercosis no se observaron anomalías congénitas ni abortos asociados, pero los datos son limitados [1].
+- Embarazo: es tóxica para la reproducción en animales; usarla solo si está estrictamente indicada [1].
+- Lactancia: pasa a la leche en pequeña cantidad; solo si el beneficio supera el riesgo, y esperar 1 semana después del parto [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -83,3 +87,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Ivermectina](/vademecum/ivermectina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ivergalen 3 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/85728/FT_85728.html](https://cima.aemps.es/cima/dochtml/ft/85728/FT_85728.html)

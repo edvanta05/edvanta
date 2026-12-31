@@ -42,6 +42,11 @@ Inhibe la enzima MurA (UDP-N-acetilglucosamina enolpiruvil transferasa), que cat
 
 La fosfomicina trometamol está indicada en [1,2]:
 
+- Cistitis aguda no complicada en mujeres adultas y adolescentes desde los 12 años.
+- Bacteriuria asintomática en el embarazo: no figura en la ficha técnica; solo con antibiograma y criterio médico.
+- Profilaxis de infecciones urinarias: no figura en la ficha técnica; la decide el especialista.
+- No está autorizada en niñas menores de 12 años ni está estudiada en hombres con esta indicación.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -87,3 +92,8 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Fosfomicina](/vademecum/fosfomicina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Fosfomicina Abamed 3 g granulado para solución oral en sobres EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/80903/FT_80903.html](https://cima.aemps.es/cima/dochtml/ft/80903/FT_80903.html)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04)

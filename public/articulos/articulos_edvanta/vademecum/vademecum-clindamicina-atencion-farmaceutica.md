@@ -51,7 +51,7 @@ El principal mecanismo de resistencia es la mutación o la metilación del ARN 2
 
 ## Situación regulatoria
 
-Colombia: 61 registros sanitarios vigentes que contienen clindamicina, sola o combinada (por ejemplo, con clotrimazol), en crema vaginal, óvulos, cápsulas, solución inyectable y gel tópico [4]. En Estados Unidos se comercializa como Cleocin [2].
+Colombia: 61 registros sanitarios vigentes que contienen clindamicina, sola o combinada (por ejemplo, con clotrimazol), en crema vaginal, óvulos, cápsulas, solución inyectable y gel tópico [2]. En Estados Unidos se comercializa como Cleocin [3].
 
 ## Atención farmacéutica
 
@@ -62,11 +62,11 @@ Colombia: 61 registros sanitarios vigentes que contienen clindamicina, sola o co
 | Seguridad | Diarrea, esofagitis, piel; enfermedad inflamatoria intestinal; cirugía con relajantes musculares [1] |
 | Adherencia | Técnica de toma con agua y sin acostarse; dosis repartidas en el día [1] |
 
-Problemas típicos: esofagitis por tomar la cápsula antes de dormir (seguridad), diarrea que se trata con antidiarreicos sin consultar (seguridad) e indicación en un paciente con antecedente de colitis (indicación). Cada problema se registra según el modelo [5].
+Problemas típicos: esofagitis por tomar la cápsula antes de dormir (seguridad), diarrea que se trata con antidiarreicos sin consultar (seguridad) e indicación en un paciente con antecedente de colitis (indicación). Cada problema se registra según el modelo [4].
 
 ## Experiencia farmacoterapéutica
 
-Lo que el paciente hace en casa con su medicamento define buena parte de los riesgos [5,6]. Conviene explorar:
+Lo que el paciente hace en casa con su medicamento define buena parte de los riesgos [4,5]. Conviene explorar:
 
 - A qué hora toma las cápsulas y si lo hace justo antes de acostarse.
 - Qué haría si le da diarrea, y si pensaría en un antidiarreico de venta libre.
@@ -99,3 +99,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Clindamicina](/vademecum/clindamicina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Dalacin 150 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/49152/FT_49152.html](https://cima.aemps.es/cima/dochtml/ft/49152/FT_49152.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+3. National Library of Medicine (US). DailyMed: Cleocin Phosphate (clindamycin phosphate) injection, solution [Internet]. Bethesda (MD): NLM; [actualizado 29 oct 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=184acaee-6129-479e-850f-d89575b8b391](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=184acaee-6129-479e-850f-d89575b8b391)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

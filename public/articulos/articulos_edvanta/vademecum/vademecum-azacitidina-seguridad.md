@@ -44,6 +44,13 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Citopenias: hemograma antes de cada ciclo y ajuste según la toxicidad [1].
+- Neutropenia febril y anemia, entre las reacciones graves más frecuentes del ensayo pivotal [1].
+- Función renal y bicarbonato: medirlos antes de cada ciclo; avisar de inmediato si se orina poco [1].
+- Síndrome de diferenciación y fascitis necrosante, que pueden ser mortales: consultar de inmediato ante falta de aire, fiebre, hinchazón o una lesión de la piel que empeora rápido [1].
+- La azacitidina inyectable y la oral no son intercambiables: las dosis y las pautas son diferentes [1].
+- Anticoncepción durante el tratamiento y al menos 6 meses después en mujeres y 3 meses en hombres [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +66,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la disminución de plaquetas, defensas y glóbulos rojos, las náuseas, el vómito, las reacciones en el sitio de la inyección, el estreñimiento, la fiebre, el cansancio y la diarrea [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Sangrados o moretones sin causa
+- Enrojecimiento, dolor intenso o piel oscura en una zona que empeora rápido
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +104,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Azacitidina](/vademecum/azacitidina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Vidaza 25 mg/ml polvo para suspensión inyectable [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/08488001/FT_08488001.html](https://cima.aemps.es/cima/dochtml/ft/08488001/FT_08488001.html)

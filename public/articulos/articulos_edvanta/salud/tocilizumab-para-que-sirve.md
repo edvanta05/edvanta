@@ -64,10 +64,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te harán controles de enzimas del hígado, glóbulos blancos, plaquetas y colesterol [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Como puede ocultar la fiebre, consulta ante cualquier malestar aunque no tengas temperatura alta.
+- Avisa si tomas warfarina, atorvastatina, fenitoína u otros medicamentos de uso continuo: puede cambiar su efecto y necesitar un ajuste [1].
 
 ## Embarazo y lactancia
 
-No hay datos suficientes en embarazadas y no se debe usar durante el embarazo salvo que sea claramente necesario. Se desconoce si pasa a la leche; la decisión entre lactar o seguir el tratamiento se toma con el médico [1].
+No hay datos suficientes en embarazadas y no se debe usar durante el embarazo salvo que sea claramente necesario. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. Se desconoce si pasa a la leche; la decisión entre lactar o seguir el tratamiento se toma con el médico [1].
 
 ## Cómo se guarda
 
@@ -98,7 +99,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -114,7 +115,7 @@ Puede aumentarlo. Por eso se controla en sangre y, si sube, el médico decide c�
 
 Es una inflamación de arterias grandes que afecta sobre todo a mayores de 50 años y puede causar dolor de cabeza y pérdida de visión.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de RoActemra 162 mg solución inyectable en jeringa precargada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/108492007/FT_108492007.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: RoActemra 162 mg solución inyectable en jeringa precargada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/108492007/FT_108492007.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

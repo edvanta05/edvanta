@@ -15,6 +15,7 @@ Según su ficha técnica, el cisplatino está indicado para [1]:
 - Cáncer de ovario metastásico o avanzado
 - Carcinoma de vejiga metastásico o avanzado
 - Carcinoma de pulmón no microcítico y microcítico, metastásico o avanzado
+- Carcinoma de cabeza y cuello, y cáncer de cuello uterino junto con radioterapia
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -70,11 +71,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Bebe los líquidos que te indiquen en los días siguientes a la aplicación [1].
 - Te harán controles del riñón, de los electrolitos y, si es necesario, de la audición [1].
 - Antes de cada ciclo te harán un hemograma para confirmar que tus defensas y plaquetas se han recuperado [1].
-- No te apliques la vacuna de la fiebre amarilla [1].
+- No te apliques la vacuna de la fiebre amarilla ni otras vacunas de virus vivos durante el tratamiento ni en los 3 meses siguientes [1].
 
 ## Embarazo y lactancia
 
-Solo se usa en el embarazo si no hay alternativa más segura y el tratamiento no puede esperar. Pasa a la leche: no se debe amamantar durante el tratamiento [1].
+Solo se usa en el embarazo si no hay alternativa más segura y el tratamiento no puede esperar. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. Pasa a la leche: no se debe amamantar durante el tratamiento [1].
 
 ## Cisplatino en Colombia
 
@@ -117,7 +118,7 @@ Sí, puede producir zumbidos o pérdida de audición, sobre todo en tonos altos.
 
 Los dos son platinos. El cisplatino afecta más el riñón, el oído y produce más náuseas; el carboplatino afecta más las plaquetas.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Cisplatino Pharmacia 1 mg/ml concentrado para solución para perfusión EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/62107/FT_62107.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cisplatino Pharmacia 1 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62107/FT_62107.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -5,7 +5,7 @@ El belimumab es un medicamento biológico: un anticuerpo monoclonal que bloquea 
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en reumatología o nefrología.
 > - Los más frecuentes son las infecciones (bronquitis, infecciones urinarias y respiratorias), la diarrea, las náuseas y las reacciones a la infusión o a la inyección.
-> - Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y un tiempo después, según indique el especialista.
+> - Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después.
 
 ## Para qué sirve el belimumab
 
@@ -51,6 +51,7 @@ Busca atención de inmediato si tienes [1]:
 - Erupción extensa con ampollas o descamación
 - Fiebre o signos de infección
 - Confusión, pérdida de memoria o cambios en la visión que empeoran
+- Ronchas, hinchazón de la cara, dificultad para respirar o mareo, incluso varios días después de la aplicación
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -62,7 +63,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y un tiempo después, según indique el especialista. La decisión sobre la lactancia se toma con el médico [1].
+Hay pocos datos en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después. La decisión sobre la lactancia se toma con el médico [1].
 
 ## Belimumab en Colombia
 
@@ -83,7 +84,7 @@ En [Edvanta Contigo](/contigo) encuentras rutas educativas para pacientes y cuid
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -99,7 +100,7 @@ Sí, en adultos con nefritis lúpica activa, junto con los inmunosupresores de b
 
 La presentación bajo la piel puede aplicarse en casa con entrenamiento; la de la vena, en un centro de salud.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Benlysta 120 mg polvo para concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/11700001/FT_11700001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Benlysta 120 mg polvo para concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/11700001/FT_11700001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

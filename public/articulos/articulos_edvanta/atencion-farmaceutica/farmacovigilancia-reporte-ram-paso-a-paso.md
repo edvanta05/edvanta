@@ -1,291 +1,251 @@
 ---
 title: "Farmacovigilancia: cómo reportar una sospecha de RAM paso a paso"
-meta_title: "Farmacovigilancia: guía para reportar reacciones adversas a medicamentos"
-meta_description: "Guía práctica de farmacovigilancia: aprende a detectar, evaluar y reportar sospechas de reacciones adversas a medicamentos (RAM) siguiendo el algoritmo de causalidad."
+meta_title: "Cómo reportar una sospecha de RAM en Colombia"
+meta_description: "Reporte de RAM en Colombia para químicos farmacéuticos: datos que reunir, plazo de 72 horas, formulario del INVIMA, escala de Naranjo y un caso."
 slug: "/articulos/farmacovigilancia-reporte-ram-paso-a-paso"
 canonical: "https://edvanta.co/articulos/farmacovigilancia-reporte-ram-paso-a-paso"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico reportando una sospecha de reacción adversa a medicamento en el sistema de farmacovigilancia"
-og_title: "Farmacovigilancia: cómo reportar una RAM paso a paso"
-og_description: "Aprende el proceso completo de farmacovigilancia: detección, evaluación de causalidad y notificación de RAM."
+og_title: "Cómo reportar una sospecha de RAM en Colombia"
+og_description: "Reporte de RAM en Colombia para químicos farmacéuticos: datos que reunir, plazo de 72 horas, formulario del INVIMA, escala de Naranjo y un caso."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Farmacovigilancia
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico reportando una sospecha de reacción adversa a medicamento en el sistema de farmacovigilancia](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Farmacovigilancia: cómo reportar una sospecha de RAM paso a paso
 
-La farmacovigilancia es la ciencia y las actividades relacionadas con la detección, evaluación, comprensión y prevención de los efectos adversos de los medicamentos o cualquier otro problema relacionado con ellos. El farmacéutico, por su posición estratégica en el sistema de salud, es un actor clave en la notificación de sospechas de reacciones adversas a medicamentos (RAM) [1].
+Para reportar una sospecha de reacción adversa a medicamentos (RAM) en Colombia, reúne cuatro datos mínimos: paciente, medicamento sospechoso, evento y quién reporta. Decide si es seria, llena el formulario en línea del INVIMA y guarda la constancia. No necesitas estar seguro de la causa. Los casos serios van en 72 horas.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Decidir si un caso es serio y qué plazo tiene.
+- Llenar cada campo con datos que sirvan para analizar.
+- Aplicar la escala de Naranjo sin los errores más comunes.
+- Reportar el seguimiento cuando aparezca información nueva.
 
-1. [Fundamentos de farmacovigilancia](#fundamentos)
-2. [Tipos de RAM](#tipos-de-ram)
-3. [Algoritmos de causalidad](#algoritmos-de-causalidad)
-4. [Proceso de notificación paso a paso](#proceso-de-notificación)
-5. [Qué notificar](#qué-notificar)
-6. [Caso clínico](#caso-clínico)
-7. [Sistemas de notificación por país](#sistemas-de-notificación)
-8. [El rol del farmacéutico](#rol-del-farmacéutico)
-9. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Se reporta *toda sospecha*, no solo lo comprobado. Incluye medicamentos, vacunas, medios de contraste, pruebas diagnósticas y fitoterapéuticos [1].
+> - Evento serio: 72 horas desde que aparece. Los demás: en los cinco días siguientes al cierre del mes [1].
+> - «Serio» no es lo mismo que «intenso». Lo define el desenlace [2].
+> - Los reportes en Colombia pasaron de 5.447 en 2013 a 95.658 en 2017 [3].
 
-## Fundamentos
+Si estás leyendo esto por un síntoma tuyo y tienes dificultad para respirar, hinchazón de la cara o ampollas en la piel, ve a urgencias. El reporte puede esperar.
 
-La farmacovigilancia tiene cuatro objetivos principales:
+## ¿Qué se reporta y quién debe hacerlo?
 
-1. **Detectar** reacciones adversas nuevas o cambios en la frecuencia de las conocidas
-2. **Evaluar** la relación de causalidad entre el medicamento y el evento
-3. **Cuantificar** el riesgo y los factores que lo modifican
-4. **Prevenir** daños en la población mediante acciones reguladoras y educativas
+La norma reparte la responsabilidad entre fabricantes, instituciones, establecimientos farmacéuticos, profesionales y también pacientes. Las clínicas, hospitales y EPS deben tener un programa institucional, con procedimiento, formato, capacitación y un grupo que analice los casos [1].
 
-La OMS define la RAM como "una respuesta nociva y no intencionada a un medicamento que se produce a dosis utilizadas normalmente en el ser humano para la profilaxis, el diagnóstico o el tratamiento de una enfermedad, o para la modificación de una función fisiológica" [2].
+Se reporta aunque:
 
-## Tipos de RAM
+- la reacción ya esté descrita en la ficha técnica;
+- el paciente tome varios medicamentos y no sepas cuál fue;
+- el paciente ya esté bien;
+- te falte algún dato que no sea de los cuatro mínimos.
 
-La clasificación clásica de Rawlins y Thompson distingue dos grandes tipos:
+Una revisión de 45 artículos encontró qué frena a los profesionales. En el 95 % de los estudios apareció la idea de que solo se reporta lo grave; en el 72 %, el miedo a quedar en ridículo por una simple sospecha [4]. Ninguna de las dos razones coincide con la norma colombiana.
 
-### Tipo A (Augmented — dosis-dependiente)
+> **Reportar es más fácil cuando el servicio está ordenado.** El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento) dedica un capítulo al reporte de reacciones adversas y otros a errores, alto riesgo e interacciones. Lo aprovecha el químico farmacéutico que responde por el programa. Cuesta COP 100.000: mira los doce capítulos antes de comprar.
 
-- Relacionadas con la acción farmacológica del medicamento
-- Predecibles y dosis-dependientes
-- Alta morbilidad, baja mortalidad
-- **Ejemplos:** hipoglucemia por insulina, hemorragia por anticoagulantes, bradicardia por betabloqueantes
+## ¿Cómo sé si es un evento serio?
 
-### Tipo B (Bizarre — dosis-independiente)
+Es serio si se cumple *al menos una* de estas condiciones [2]:
 
-- No relacionadas con la acción farmacológica conocida
-- Impredecibles y no dosis-dependientes
-- Baja incidencia, alta mortalidad
-- **Ejemplos:** anafilaxia por penicilina, síndrome de Stevens-Johnson, hepatitis idiosincrásica
+- Causó la muerte.
+- Puso en peligro la vida en ese momento.
+- Obligó a hospitalizar o prolongó la hospitalización.
+- Dejó una discapacidad importante o persistente.
+- Es una anomalía congénita.
+- Es un evento médico importante que requirió intervenir para evitar lo anterior.
 
-### Otras categorías
+La diferencia con «intenso» se entiende con dos ejemplos. Un dolor de cabeza muy fuerte que pasa en dos horas es intenso, pero no serio. Un broncoespasmo tratado en urgencias, aunque el paciente vuelva a casa esa noche, sí suele considerarse serio [2].
 
-| Tipo | Descripción | Ejemplo |
+## ¿Cuáles son los plazos en Colombia?
+
+**Tabla 1.** Plazos para instituciones y droguerías
+
+| Quién reporta | Caso serio | Los demás casos |
 |---|---|---|
-| C (Chronic) | Relacionadas con uso prolongado | Nefropatía por analgésicos |
-| D (Delayed) | Efectos diferidos | Teratogenicidad, carcinogenicidad |
-| E (End of use) | Síndrome de retirada | Hipertensión de rebote por clonidina |
-| F (Failure) | Fallo terapéutico inesperado | Resistencia a antibióticos |
+| Clínica, hospital, EPS | 72 horas desde la aparición | Cinco días siguientes al fin del mes |
+| Farmacia-droguería, droguería | 72 horas desde la aparición | Primeros cinco días de cada mes |
 
-## Algoritmos de causalidad
+*Los reportes van al INVIMA y a la secretaría de salud de tu territorio [1].*
 
-Para evaluar si un evento adverso está relacionado con un medicamento, se utilizan algoritmos estandarizados. El más difundido es el algoritmo de Naranjo [3]:
+Los laboratorios titulares tienen otras reglas. Están en [farmacovigilancia industrial](/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321).
 
-### Algoritmo de Naranjo
+## Paso 1. ¿Qué hago antes de escribir?
 
-| Pregunta | Sí | No | Desconocido |
+Primero el paciente. Si hay riesgo, se remite. La decisión de detener el medicamento es del médico, salvo que tu institución tenga un protocolo. Después:
+
+1. Pide que guarden el empaque. Allí están el lote y el fabricante.
+2. Pregunta la fecha y hora de inicio del medicamento y del evento.
+3. Haz la lista de *todo* lo que tomaba, también lo natural y lo que ya había dejado.
+4. Busca los exámenes de antes y después.
+
+## Paso 2. ¿Cómo lleno cada campo?
+
+**Tabla 2.** Qué pide la norma y cómo se llena bien
+
+| Campo | Se queda corto | Sirve para analizar |
+|---|---|---|
+| Paciente | «Señora adulta» | Mujer, 63 años, iniciales o código |
+| Medicamento sospechoso | «Alopurinol» | Alopurinol 300 mg, tableta, laboratorio y lote, una al día, por gota, del 2 al 23 de marzo |
+| Otros medicamentos | «Varios» | Cada uno con dosis, vía, inicio y motivo |
+| Evento | «Alergia» | Fiebre de 39 °C, brote en tronco y brazos, cara hinchada desde el 22 de marzo |
+| Exámenes | «Alterados» | ALT 412 U/L el 23 de marzo; 28 U/L en febrero |
+| Desenlace | En blanco | En recuperación al 2 de abril |
+| Notificador | Solo un nombre | Nombre, profesión y contacto |
+
+*Campos según la Resolución 1403 de 2007 [1]. Los datos son ficticios.*
+
+Regla para redactar: escribe *lo que viste*, y después tu interpretación. «Brote, fiebre y eosinófilos altos» permite que otro revise. «Alergia» cierra la discusión antes de empezar.
+
+No escribas el nombre completo ni la cédula en correos ni en grupos de mensajería. Los datos de salud son sensibles para la ley colombiana [5]. El INVIMA informa que maneja los reportes de forma confidencial [6].
+
+## Paso 3. ¿Cómo se valora la causalidad?
+
+La valoración ordena las ideas. No es un requisito para reportar. La escala de Naranjo usa diez preguntas que suman o restan [7].
+
+**Tabla 3.** Escala de Naranjo, en palabras sencillas
+
+| Pregunta | Sí | No | No se sabe |
 |---|---|---|---|
-| 1. ¿Existen informes previos concluyentes? | +1 | 0 | 0 |
-| 2. ¿El evento apareció tras administrar el fármaco? | +2 | -1 | 0 |
-| 3. ¿Mejoró al suspender el fármaco? | +1 | 0 | 0 |
-| 4. ¿Reapareció al readministrar? | +2 | -1 | 0 |
-| 5. ¿Existen causas alternativas? | -1 | +2 | 0 |
-| 6. ¿Reapareció con placebo? | -1 | +1 | 0 |
-| 7. ¿Niveles tóxicos en sangre? | +1 | 0 | 0 |
-| 8. ¿La reacción fue más severa al aumentar dosis? | +1 | 0 | 0 |
-| 9. ¿Reacción similar con fármacos del mismo grupo? | +1 | 0 | 0 |
-| 10. ¿Confirmación con evidencia objetiva? | +1 | 0 | 0 |
+| 1. ¿Ya hay informes concluyentes de esta reacción? | +1 | 0 | 0 |
+| 2. ¿Apareció después de dar el medicamento? | +2 | −1 | 0 |
+| 3. ¿Mejoró al suspenderlo o con un antagonista? | +1 | 0 | 0 |
+| 4. ¿Volvió al darlo otra vez? | +2 | −1 | 0 |
+| 5. ¿Hay otras causas que por sí solas la expliquen? | −1 | +2 | 0 |
+| 6. ¿Volvió con un placebo? | −1 | +1 | 0 |
+| 7. ¿Se midió una concentración tóxica? | +1 | 0 | 0 |
+| 8. ¿Fue peor con más dosis o más leve con menos? | +1 | 0 | 0 |
+| 9. ¿El paciente ya había tenido algo similar con ese medicamento u otro parecido? | +1 | 0 | 0 |
+| 10. ¿Se confirmó con una prueba objetiva? | +1 | 0 | 0 |
 
-**Interpretación:**
-- ≥9: Definitiva
-- 5-8: Probable
-- 1-4: Posible
-- ≤0: Dudosa
+*Total: 9 o más, definida; 5 a 8, probable; 1 a 4, posible; 0 o menos, dudosa. Puntajes verificados en un artículo de acceso abierto que reproduce la escala [7].*
 
-### Algoritmo de la OMS (UMC)
+**Tres errores frecuentes**
 
-| Categoría | Criterios |
-|---|---|
-| Definitiva (Certain) | Relación temporal plausible, no explicada por otra causa, mejora al retirar, reaparece al readministrar |
-| Probable (Probable) | Relación temporal razonable, improbable otra causa, mejora al retirar, no requiere readministración |
-| Posible (Possible) | Relación temporal razonable, pero puede explicarse por otra causa |
-| Improbable (Unlikely) | Relación temporal improbable, otra causa más plausible |
-| No clasificada | Se necesita más información |
+- **Pregunta 5 al revés.** Si *no* hay otra causa, suma dos. Si nadie la buscó, la respuesta es «no se sabe»: cero.
+- **Pregunta 9 mal entendida.** Pregunta por *este* paciente, no por lo que pasa con ese grupo de medicamentos.
+- **Repetir el medicamento para sumar puntos.** Nunca se vuelve a dar un medicamento sospechoso de una reacción grave solo para completar la escala.
 
-## Proceso de notificación paso a paso
+### ¿Y el sistema OMS-UMC?
 
-### Paso 1. Detectar la sospecha
+Usa seis categorías: cierta, probable, posible, improbable, condicional o no clasificada, y no clasificable [7]. Las dos últimas se olvidan mucho. «Condicional» significa que faltan datos y se pueden buscar. «No clasificable», que faltan y ya no se conseguirán.
 
-El farmacéutico debe estar atento a:
+Las dos herramientas no son intercambiables. En un estudio con 842 reportes no hubo acuerdo entre ellas [7]. En otro, cinco evaluadores coincidieron poco al usar la *misma* escala [8]. Por eso, en el reporte escribe siempre cuál usaste y con qué datos.
 
-- Síntomas nuevos tras iniciar un medicamento
-- Cambios en parámetros de laboratorio
-- Consultas del paciente sobre efectos que atribuye a su medicación
-- Eventos centinela (Stevens-Johnson, agranulocitosis, fallo hepático agudo)
-- Falta de eficacia inesperada
+## Paso 4. ¿Dónde se envía?
 
-### Paso 2. Recopilar información mínima
+El INVIMA tiene en su página de [farmacovigilancia](https://www.invima.gov.co/farmacovigilancia) estas opciones [6]:
 
-Para que una notificación sea válida, se requiere:
+- **VigiFlow**, para profesionales de la salud.
+- **VigiFlow eForms**, el formulario electrónico para reacciones a medicamentos en Colombia.
+- **Industry Reporting**, para la industria farmacéutica.
+- **Red Nacional de Farmacovigilancia**, donde se inscribe la institución.
 
-1. **Datos del paciente:** edad, sexo, peso (si es relevante), antecedentes
-2. **Medicamento sospechoso:** nombre, dosis, vía, fecha de inicio y fin, lote si está disponible
-3. **Reacción adversa:** descripción, fecha de inicio, evolución, gravedad, desenlace
-4. **Medicación concomitante:** todos los medicamentos que toma el paciente
-5. **Datos del notificador:** nombre, profesión, contacto
+Si trabajas en una clínica, reporta por el canal interno. El referente del programa hace el envío y evita duplicados. Pregunta hoy quién es; no esperes al primer caso.
 
-### Paso 3. Evaluar la causalidad
+## Paso 5. ¿Qué sigue después de enviar?
 
-Aplicar el algoritmo de Naranjo o el de la OMS para establecer la probabilidad de que el medicamento haya causado la reacción.
+1. Guarda el número o la constancia.
+2. Registra el evento en la historia clínica, con la alergia o reacción visible para todos.
+3. Dale al paciente una nota con el nombre del *principio activo*.
+4. Envía el seguimiento si cambia el desenlace o llega un examen.
+5. Lleva el caso al grupo de análisis. Pregunta si se podía prevenir.
 
-### Paso 4. Clasificar la gravedad
+La quinta tarea es la más útil para la institución. En Montería, el 7,4 % de los eventos reportados se asoció a la práctica profesional, sobre todo a la prescripción [9]. Esos casos se consideran evitables. Si hubo un error, sigue la ruta de [errores de medicación](/articulos/errores-medicacion-prevencion-sistemas).
 
-| Gravedad | Definición |
-|---|---|
-| Leve | No interfiere con la actividad habitual; no requiere tratamiento |
-| Moderada | Interfiere con la actividad habitual; puede requerir tratamiento |
-| Grave | Amenaza la vida, causa hospitalización o la prolonga, causa discapacidad, anomalía congénita o muerte |
+## Caso docente: del mostrador al reporte
 
-### Paso 5. Completar el formulario de notificación
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-Cada país tiene su formulario oficial (tarjeta amarilla, VigiFlow, etc.). Debe completarse con la mayor precisión posible.
+Mujer de 63 años que empezó alopurinol hace tres semanas. Llega a la farmacia a comprar un antialérgico. Tiene fiebre de 39 °C, brote en el tronco y la cara hinchada.
 
-### Paso 6. Enviar al centro de farmacovigilancia
+**Lo que hace la farmacéutica.** No vende el antialérgico y ya. Reconoce una alarma: fiebre, brote y cara hinchada con un medicamento reciente. La remite a urgencias con una nota que incluye el alopurinol y la fecha de inicio.
 
-La notificación se envía al centro nacional o regional de farmacovigilancia según el procedimiento establecido en cada país.
+**Lo que encuentra el hospital.** Eosinófilos altos y ALT de 412 U/L. El diagnóstico es un síndrome de hipersensibilidad (DRESS). La ficha del alopurinol lo describe con fiebre, brote, eosinofilia y pruebas hepáticas alteradas, y ordena retirarlo de inmediato y no reanudarlo [10]. El equipo lo suspende y descarta infección viral.
 
-## Qué notificar
+**Naranjo.** Pregunta 1: +1. Pregunta 2: +2. Pregunta 3, mejoró al suspender: +1. Pregunta 5, se buscaron otras causas y no se hallaron: +2. Pregunta 10, exámenes: +1. El resto, cero. **Total: 7, probable.**
 
-La OMS recomienda notificar **todas** las sospechas de RAM, pero especialmente:
+¿Y si nadie hubiera descartado la infección? La pregunta 5 sería «no se sabe» y el total bajaría a 5. Seguiría en «probable», pero con menos respaldo. La calidad del estudio cambia el puntaje.
 
-- RAM graves (mortales, que amenazan la vida, causan hospitalización, discapacidad o anomalía congénita)
-- RAM no descritas (desconocidas en la ficha técnica)
-- RAM de medicamentos nuevos (comercializados en los últimos 5 años)
-- RAM de medicamentos biológicos y vacunas
-- RAM en poblaciones especiales (niños, embarazadas, ancianos)
-- Fallos terapéuticos inesperados
-- Errores de medicación con daño
-- Sobredosis y abuso
+**Reporte.** Es serio porque requirió hospitalización. Se envía en 72 horas, sin esperar a que salga del hospital. Al egreso se manda el seguimiento con el desenlace.
 
-## Caso clínico
+**La nota para la paciente.** «Usted tuvo una reacción grave al alopurinol. No lo vuelva a tomar. Muestre este papel en cada consulta».
 
-**Paciente:** Hombre de 45 años, sin antecedentes de interés.
+## Autoevaluación
 
-**Evento:** Inicia tratamiento con alopurinol 300 mg/día para hiperuricemia. A las 3 semanas desarrolla erupción cutánea generalizada, fiebre y eosinofilia. Ingresa con diagnóstico de síndrome de DRESS (Drug Reaction with Eosinophilia and Systemic Symptoms).
+1. Una persona vomita una vez después de un antibiótico y se recupera. ¿Es serio? ¿Se reporta?
+2. Un paciente toma ocho medicamentos y no sabes cuál causó el brote. ¿Qué haces?
+3. Alguien responde «sí» a la pregunta 9 porque «eso les pasa a muchos con ese grupo». ¿Está bien?
 
-**Evaluación de causalidad (Naranjo):**
-
-| Pregunta | Respuesta | Puntuación |
-|---|---|---|
-| 1. Informes previos | Sí (DRESS descrito con alopurinol) | +1 |
-| 2. Relación temporal | Sí (3 semanas, típico) | +2 |
-| 3. Mejoría al suspender | Sí (mejoría progresiva) | +1 |
-| 4. Reexposición | No realizada (contraindicada) | 0 |
-| 5. Causas alternativas | Descartadas | +2 |
-| 6. Placebo | No aplica | 0 |
-| 7. Niveles tóxicos | No aplica | 0 |
-| 8. Relación con dosis | No | 0 |
-| 9. Reacción similar previa | No conocida | 0 |
-| 10. Evidencia objetiva | Sí (biopsia compatible) | +1 |
-| **Total** | | **7 (Probable)** |
-
-**Notificación:**
-- RAM grave (amenaza la vida, requiere hospitalización)
-- Medicamento: alopurinol
-- Causalidad: Probable (Naranjo 7)
-- Desenlace: recuperación tras suspensión y corticoterapia
-
-## Sistemas de notificación por país
-
-| País | Sistema | Formulario |
-|---|---|---|
-| España | Sistema Español de Farmacovigilancia (SEFV-H) | Tarjeta amarilla (online: notificaRAM) |
-| México | Centro Nacional de Farmacovigilancia (CNFV) | Formato COFEPRIS |
-| Colombia | Programa Nacional de Farmacovigilancia (INVIMA) | Formato FOREAM |
-| Argentina | Sistema Nacional de Farmacovigilancia (ANMAT) | Formulario online |
-| Chile | Centro Nacional de Farmacovigilancia (ISP) | Formulario online |
-| Perú | Dirección General de Medicamentos (DIGEMID) | Formato de notificación |
-| Internacional | WHO Programme for International Drug Monitoring | VigiFlow / VigiBase |
-
-## Rol del farmacéutico
-
-El farmacéutico ocupa una posición privilegiada para la farmacovigilancia por varias razones:
-
-1. **Accesibilidad:** es el profesional sanitario más accesible para el paciente
-2. **Conocimiento del perfil farmacoterapéutico:** conoce todos los medicamentos del paciente
-3. **Detección de interacciones:** puede identificar RAM causadas por interacciones
-4. **Seguimiento:** puede monitorizar la evolución tras la suspensión o ajuste
-5. **Educación:** puede formar al paciente en la detección precoz de signos de alarma
-
-Para fortalecer estas competencias, se recomienda el curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429), que profundiza en los mecanismos de acción y perfiles de seguridad de los principales grupos farmacológicos.
+**Respuestas.** 1: No es serio. Sí se reporta, en el corte mensual. 2: Reportas marcando los más sospechosos según las fechas, y los demás como concomitantes. 3: No. La pregunta es sobre reacciones previas de ese mismo paciente.
 
 ## Preguntas frecuentes
 
-### ¿Es obligatorio notificar?
+### ¿Es obligatorio reportar en Colombia?
 
-La obligatoriedad depende de la legislación de cada país. En muchos, los profesionales sanitarios tienen la obligación legal de notificar sospechas de RAM graves o inesperadas. Más allá de la obligación, es una responsabilidad ética y profesional.
+Sí. La Resolución 1403 de 2007 dice que se deberá reportar toda sospecha de eventos adversos, y asigna la responsabilidad a instituciones, establecimientos y profesionales [1].
 
-### ¿Puede notificar un paciente?
+### ¿Un paciente puede reportar?
 
-En muchos países sí. Los sistemas de notificación directa de pacientes complementan la notificación profesional y aportan información valiosa sobre el impacto de las RAM en la calidad de vida.
+Sí. La norma lo incluye entre los responsables [1]. También puede pedirle ayuda a su farmacéutico o a su médico. Reportar no reemplaza la consulta.
 
-### ¿Qué pasa después de notificar?
+### ¿Me pueden sancionar por reportar algo que no era?
 
-La notificación se incorpora a la base de datos nacional y, a través del programa internacional de la OMS, a VigiBase. Los centros de farmacovigilancia analizan las notificaciones para detectar señales que puedan requerir acciones reguladoras.
+El reporte es de una *sospecha* y no declara culpables. Escribe hechos y no señales a un colega en el formulario. Si te preocupa un caso con proceso legal, consulta al área jurídica de tu institución.
 
-### ¿Puedo notificar sin tener todos los datos?
+### ¿Se reporta que un medicamento no hizo efecto?
 
-Sí. La notificación es válida aunque falte algún dato. Es preferible una notificación incompleta a la ausencia de notificación. El centro de farmacovigilancia puede solicitar información adicional si es necesario.
+Sí, cuando sospechas un fracaso terapéutico que no se explica por la dosis o la adherencia. Anota laboratorio y lote. Puede ser un [problema de calidad o una interacción](/articulos/interacciones-medicamentosas-deteccion-manejo).
 
-## Video recomendado
+### ¿Hay un curso de farmacovigilancia?
 
-**"Farmacovigilancia en la práctica diaria: el algoritmo de Naranjo"** — Video didáctico que explica cómo aplicar el algoritmo de Naranjo paso a paso, con múltiples ejemplos clínicos y ejercicios prácticos.
+Hay varias opciones y conviene comparar temario y horas. Reunimos criterios en [cursos de farmacovigilancia](/articulos/cursos-de-farmacovigilancia). En Edvanta, la capacitación en [gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) ayuda a analizar los casos, y el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin, a reconocerlos.
 
-**"Señales en farmacovigilancia: de la notificación a la acción reguladora"** — Documental formativo que recorre el camino de una notificación de RAM desde la tarjeta amarilla hasta la posible retirada de un medicamento del mercado.
+## Lista de verificación antes de enviar
 
-## Conclusión
+- [ ] El paciente ya está atendido.
+- [ ] Están los cuatro datos mínimos.
+- [ ] Hay fecha de inicio del medicamento *y* del evento.
+- [ ] Están todos los medicamentos, con dosis y motivo.
+- [ ] El evento está descrito con hechos.
+- [ ] Marcaste si es serio y por qué criterio.
+- [ ] Lote y laboratorio, si los tienes.
+- [ ] Constancia guardada y seguimiento programado.
 
-La farmacovigilancia es una responsabilidad compartida de todos los profesionales sanitarios. El farmacéutico, por su conocimiento del medicamento y su cercanía al paciente, es un eslabón fundamental en la cadena de detección y notificación de RAM.
+## Límites de esta guía
 
-Una notificación de calidad —con datos completos, evaluación de causalidad y descripción precisa— contribuye a generar señales que protegen la salud pública. El curso de [Gestión del riesgo de Edutin](https://edutin.com/sh-15970) complementa la formación en farmacovigilancia con herramientas para la evaluación y gestión de riesgos en el ámbito sanitario.
+Los plazos son los de la Resolución 1403 de 2007. Los formularios en línea cambian: revisa la página del INVIMA antes de enviar. La definición de evento serio viene de una guía internacional de 1994 que usan las agencias. No pudimos abrir el documento original del centro de Uppsala; sus categorías se tomaron de un estudio que las reproduce.
 
-## Checklist de notificación de RAM
+## Para seguir aprendiendo
 
-- [ ] Detectar evento adverso potencialmente relacionado con medicamento
-- [ ] Recopilar datos del paciente (edad, sexo, peso, antecedentes)
-- [ ] Identificar medicamento sospechoso (nombre, dosis, vía, fechas, lote)
-- [ ] Describir la reacción (síntomas, fecha de inicio, evolución, gravedad)
-- [ ] Listar medicación concomitante
-- [ ] Aplicar algoritmo de causalidad (Naranjo o OMS)
-- [ ] Clasificar gravedad (leve, moderada, grave)
-- [ ] Completar formulario oficial de notificación
-- [ ] Enviar al centro de farmacovigilancia
-- [ ] Documentar en la historia clínica del paciente
-- [ ] Realizar seguimiento del desenlace
+- Lecturas: [seguridad del medicamento](/articulos/seguridad-medicamento-prevencion-errores-gestion-riesgos), [medicamentos de alto riesgo](/articulos/medicamentos-alto-riesgo-estrategias-seguridad) y [diferencia entre PRM y RNM](/articulos/diferencia-prm-rnm).
+- Cursos externos, en Edutin: [farmacología clínica](https://edutin.com/sh-7429) y [gestión del riesgo](https://edutin.com/sh-15970).
 
-## Artículos relacionados
-
-- [Interacciones medicamentosas: cómo detectarlas y manejarlas](/articulos/interacciones-medicamentosas-deteccion-manejo)
-- [Errores de medicación: sistemas de prevención y notificación](/articulos/errores-medicacion-prevencion-sistemas)
-- [Medicamentos de alto riesgo: estrategias para reducir errores](/articulos/medicamentos-alto-riesgo-estrategias-seguridad)
-
-## Referencias
-
-1. World Health Organization. The Importance of Pharmacovigilance: Safety Monitoring of Medicinal Products. Geneva: WHO; 2002.
-2. World Health Organization. International Drug Monitoring: The Role of National Centres. WHO Technical Report Series No. 498. Geneva: WHO; 1972.
-3. Naranjo CA, Busto U, Sellers EM, Sandor P, Ruiz I, Roberts EA, et al. A method for estimating the probability of adverse drug reactions. Clin Pharmacol Ther. 1981;30(2):239-45. doi: [10.1038/clpt.1981.154](https://doi.org/10.1038/clpt.1981.154). PMID: [7249508](https://pubmed.ncbi.nlm.nih.gov/7249508/).
-4. Edwards IR, Aronson JK. Adverse drug reactions: definitions, diagnosis, and management. Lancet. 2000;356(9237):1255-9. doi: [10.1016/S0140-6736(00)02799-9](https://doi.org/10.1016/S0140-6736%2800%2902799-9). PMID: [11072960](https://pubmed.ncbi.nlm.nih.gov/11072960/).
-5. Uppsala Monitoring Centre. The Use of the WHO-UMC System for Standardised Case Causality Assessment. Uppsala: UMC; 2018.
-6. Meyboom RH, Hekster YA, Egberts AC, Gribnau FW, Edwards IR. Causal or casual? The role of causality assessment in pharmacovigilance. Drug Saf. 1997;17(6):374-89. doi: [10.2165/00002018-199717060-00004](https://doi.org/10.2165/00002018-199717060-00004). PMID: [9429837](https://pubmed.ncbi.nlm.nih.gov/9429837/).
+> **Después del reporte viene la decisión.** El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) de Edvanta enseña a evaluar el riesgo, controlarlo, comunicarlo y revisarlo. No es un curso de farmacovigilancia: la complementa. Son 20 horas, COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal. La primera unidad es gratis: pruébala antes de comprar.
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. La notificación de sospechas de RAM debe realizarse a través de los canales oficiales de farmacovigilancia de cada país. Consulte la normativa local aplicable.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura. Si presentas una reacción, busca atención médica.
+
+## Referencias
+
+1. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)
+2. International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). E2A: clinical safety data management: definitions and standards for expedited reporting [Internet]. Ginebra: ICH; 27 oct 1994 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/E2A_Guideline.pdf)
+3. Moreno-Mattar O, Ramírez R, Alvarado A, Sierra F, Guzmán J. Report of Adverse Events in Colombia: A Successful Case. Curr Drug Saf. 2019;14(1):53-56. doi: [10.2174/1574886313666181109150648](https://doi.org/10.2174/1574886313666181109150648). PMID: [30411692](https://pubmed.ncbi.nlm.nih.gov/30411692/).
+4. Lopez-Gonzalez E, Herdeiro MT, Figueiras A. Determinants of under-reporting of adverse drug reactions: a systematic review. Drug Saf. 2009;32(1):19-31. doi: [10.2165/00002018-200932010-00002](https://doi.org/10.2165/00002018-200932010-00002). PMID: [19132802](https://pubmed.ncbi.nlm.nih.gov/19132802/).
+5. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Farmacovigilancia: servicios en línea [Internet]. Bogotá: INVIMA; [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/farmacovigilancia)
+7. Shukla AK, Jhaj R, Misra S, Ahmed SN, Nanda M, Chaudhary D. Agreement between WHO-UMC causality scale and the Naranjo algorithm for causality assessment of adverse drug reactions. J Family Med Prim Care. 2021;10(9):3303-3308. doi: [10.4103/jfmpc.jfmpc_831_21](https://doi.org/10.4103/jfmpc.jfmpc_831_21). PMID: [34760748](https://pubmed.ncbi.nlm.nih.gov/34760748/).
+8. Pandit S, Soni D, Krishnamurthy B, Belhekar MN. Comparison of WHO-UMC and Naranjo Scales for Causality Assessment of Reported Adverse Drug Reactions. J Patient Saf. 2024;20(4):236-239. doi: [10.1097/PTS.0000000000001213](https://doi.org/10.1097/PTS.0000000000001213). PMID: [38345209](https://pubmed.ncbi.nlm.nih.gov/38345209/).
+9. Martínez M, Villa-Dangond HS, López EM, Guzmán C. Adverse Drug Events Presented in Health Institutions in Monteria, Colombia, 2018-2021. J Multidiscip Healthc. 2023;16:3887-3895. doi: [10.2147/JMDH.S426626](https://doi.org/10.2147/JMDH.S426626). PMID: [38084121](https://pubmed.ncbi.nlm.nih.gov/38084121/).
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Alopurinol Cinfamed 100 mg (alopurinol) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/84085/FT_84085.html)

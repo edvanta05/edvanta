@@ -5,7 +5,7 @@ El rituximab es un medicamento biológico: un anticuerpo monoclonal que elimina 
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en hematología, oncología o reumatología.
 > - Los más frecuentes son las reacciones durante la infusión (fiebre, escalofríos, temblor, picor), las infecciones bacterianas y virales, la disminución de glóbulos blancos y el dolor de cabeza.
-> - Atraviesa la placenta y puede bajar los linfocitos B del bebé.
+> - Atraviesa la placenta y puede bajar los linfocitos B del bebé: no debe usarse en el embarazo salvo que el beneficio supere el riesgo.
 
 ## Para qué sirve el rituximab
 
@@ -70,7 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Atraviesa la placenta y puede bajar los linfocitos B del bebé. Las mujeres en edad fértil deben usar anticonceptivos eficaces durante el tratamiento y hasta 12 meses después. En la lactancia pasa en cantidades muy bajas; la decisión se toma con el médico [1].
+Atraviesa la placenta y puede bajar los linfocitos B del bebé: no debe usarse en el embarazo salvo que el beneficio supere el riesgo. Las mujeres en edad fértil deben usar anticonceptivos eficaces durante el tratamiento y hasta 12 meses después. No se recomienda amamantar durante el tratamiento ni, idealmente, en los 6 meses siguientes [1].
 
 ## Rituximab en Colombia
 
@@ -98,7 +98,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta la [monografía de rituximab](/vademecum/rituximab) del vademécum de Edvanta, con farmacocinética, evidencia y atención farmacéutica, y el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta la [monografía de rituximab](/vademecum/rituximab) del vademécum de Edvanta, con farmacocinética, evidencia y atención farmacéutica, y el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -114,7 +114,7 @@ Para prevenir las reacciones de la infusión, que son frecuentes sobre todo en l
 
 Los linfocitos B pueden tardar meses en recuperarse. Por eso las precauciones con infecciones y vacunas se mantienen después de la última dosis.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de MabThera 100 mg concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/98067001/FT_98067001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: MabThera 100 mg concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/98067001/FT_98067001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

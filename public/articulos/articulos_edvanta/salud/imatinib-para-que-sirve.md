@@ -1,4 +1,4 @@
-El imatinib es una terapia dirigida oral: un inhibidor de la tirosina cinasa BCR-ABL y de otras cinasas. Sirve para tratar la leucemia mieloide crónica, la leucemia linfoblástica aguda Filadelfia positiva, los tumores del estroma gastrointestinal (GIST) y otras enfermedades poco frecuentes. Cambió el pronóstico de la leucemia mieloide crónica: muchas personas la controlan durante años con este tratamiento.
+El imatinib es una terapia dirigida oral: un inhibidor de la tirosina cinasa BCR-ABL y de otras cinasas. Sirve para tratar la leucemia mieloide crónica, la leucemia linfoblástica aguda Filadelfia positiva, los tumores del estroma gastrointestinal (GIST) y otras enfermedades poco frecuentes. En la leucemia mieloide crónica se toma a largo plazo y la respuesta se mide con exámenes periódicos.
 
 > **En resumen**
 > - Sirve para tratar la leucemia mieloide crónica, la leucemia linfoblástica aguda Filadelfia positiva, los tumores del estroma gastrointestinal (GIST) y otras enfermedades poco frecuentes.
@@ -65,14 +65,17 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Pésate con regularidad y avisa si subes de peso rápido [1].
 - Antes de empezar te harán pruebas de hepatitis B [1].
 - Usa protector solar: puede dar reacciones con el sol [1].
+- Si necesitas un anticoagulante, avisa: la ficha técnica pide usar heparina en lugar de warfarina, por el riesgo de sangrado [1].
+- Si te quitaron la tiroides y tomas levotiroxina, te deben controlar la TSH de cerca [1].
+- En niños se vigila el crecimiento durante el tratamiento [1].
 
 ## Embarazo y lactancia
 
-No debe usarse en el embarazo salvo que sea claramente necesario: hay reportes de abortos y malformaciones. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 15 días después. Pasa a la leche, por lo que no se debe amamantar durante el tratamiento [1].
+No debe usarse en el embarazo salvo que sea claramente necesario: hay reportes de abortos y malformaciones. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 15 días después. Pasa a la leche, por lo que no se debe amamantar durante el tratamiento ni hasta 15 días después [1].
 
 ## Cómo se guarda
 
-No conservar por encima de 30 °C y guardar en el empaque original para protegerlo de la humedad [1].
+Los comprimidos de 100 mg no se conservan por encima de 30 °C y los de 400 mg, por debajo de 25 °C. Guardar en el empaque original para protegerlos de la humedad [1].
 
 ## Imatinib en Colombia
 
@@ -115,7 +118,7 @@ La retención de líquidos es frecuente. Coméntalo; si es leve se maneja, pero 
 
 No es lo indicado: se toma con alimentos y un vaso grande de agua para reducir la irritación del estómago.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Glivec 100 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/01198008/FT_01198008.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Glivec 100 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/01198008/FT_01198008.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

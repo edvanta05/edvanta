@@ -1,182 +1,201 @@
 ---
 title: "Qué es seguridad y salud en el trabajo"
-meta_title: "Seguridad y salud en el trabajo: definición, peligros y prevención"
-meta_description: "Base conceptual de SST: peligros, riesgos, prevención, cultura de seguridad y bienestar laboral. Guía introductoria con ejemplos prácticos."
+meta_title: "Qué es seguridad y salud en el trabajo (SST)"
+meta_description: "Qué es la SST, qué exige el SG-SST en Colombia, cómo controlar peligros y qué cursos ayudan a químicos farmacéuticos en laboratorio y planta."
 slug: "/articulos/que-es-seguridad-y-salud-en-el-trabajo"
 canonical: "https://edvanta.co/articulos/que-es-seguridad-y-salud-en-el-trabajo"
 category: "Seguridad y salud en el trabajo"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-08"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "10 minutos"
-og_title: "Qué es seguridad y salud en el trabajo"
-og_description: "Aprende los fundamentos de la seguridad y salud en el trabajo: peligros, riesgos, prevención, cultura de seguridad y bienestar laboral."
+og_title: "Qué es seguridad y salud en el trabajo (SST)"
+og_description: "Qué es la SST, qué exige el SG-SST en Colombia, cómo controlar peligros y qué cursos ayudan a químicos farmacéuticos en laboratorio y planta."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Seguridad y salud en el trabajo](/articulos?categoria=seguridad-y-salud-en-el-trabajo) > Qué es SST
-
 **Categoría:** Seguridad y salud en el trabajo
 **Autor:** Edvanta - Equipo editorial
 **Publicación:** 8 de julio de 2026
-**Última actualización:** 14 de julio de 2026
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 10 minutos
 
 # Qué es seguridad y salud en el trabajo
 
-La seguridad y salud en el trabajo (SST) es la disciplina que busca prevenir lesiones, enfermedades y daños a la salud de los trabajadores, promoviendo condiciones laborales seguras y saludables. No es un conjunto de carteleras ni una charla anual: es una función sistemática que identifica peligros, evalúa riesgos, implementa controles y verifica que funcionen. El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) te da las bases para comprender y aplicar estos conceptos en cualquier organización.
+**La seguridad y salud en el trabajo (SST) es la disciplina que previene las lesiones y enfermedades causadas por las condiciones de trabajo, y protege la salud de quienes trabajan. En Colombia, toda empresa con trabajadores debe organizarla en un sistema de gestión: el SG-SST.**
 
-> **Aviso editorial:** Este artículo resume conceptos con fines educativos. La implementación de SST debe ajustarse a la legislación de cada país y a las condiciones específicas de cada organización.
+> **Aviso editorial:** este contenido es educativo y se revisó con normas colombianas vigentes el 31 de diciembre de 2026. No reemplaza a un profesional con licencia en SST ni a tu ARL.
 
-## Tabla de contenido
+## En resumen
 
-1. [Definición y propósito](#definicion-y-proposito)
-2. [Peligro vs. riesgo: la diferencia clave](#peligro-vs-riesgo-la-diferencia-clave)
-3. [Tipos de peligros](#tipos-de-peligros)
-4. [Jerarquía de controles](#jerarquia-de-controles)
-5. [Componentes de un sistema de SST](#componentes-de-un-sistema-de-sst)
-6. [Cultura de seguridad](#cultura-de-seguridad)
-7. [Errores frecuentes](#errores-frecuentes)
-8. [Ruta de aprendizaje sugerida](#ruta-de-aprendizaje-sugerida)
-9. [Preguntas frecuentes](#preguntas-frecuentes)
+| Pregunta | Respuesta corta |
+|---|---|
+| ¿Qué busca? | Prevenir lesiones y enfermedades del trabajo |
+| ¿Es obligatoria? | Sí, para empleadores públicos y privados |
+| ¿Dónde están las reglas? | Decreto 1072 de 2015 y Resolución 312 de 2019 |
+| ¿Qué se hace primero? | Identificar peligros y valorar riesgos |
+| ¿Cuál es el mejor control? | Quitar el peligro; los guantes van al final |
 
-## Definición y propósito
+## Definición de SST
 
-La Organización Internacional del Trabajo (OIT) define la SST como la ciencia de la anticipación, el reconocimiento, la evaluación y el control de los peligros que surgen en o del lugar de trabajo y que podrían perjudicar la salud y el bienestar de los trabajadores [1].
+La definición legal la trae el Decreto 1072. Además de prevenir lesiones y enfermedades, la SST busca mejorar las condiciones y el ambiente de trabajo, y mantener el bienestar físico, mental y social en todas las ocupaciones [1].
 
-La norma ISO 45001:2018, que establece los requisitos para un sistema de gestión de SST, añade que el propósito es proporcionar lugares de trabajo seguros y saludables, prevenir lesiones y deterioro de la salud, y mejorar el desempeño de la SST de manera proactiva [2].
+La norma internacional ISO 45001 va en la misma línea: lugares de trabajo seguros y saludables, y mejora proactiva del desempeño. Aclara algo honesto: adoptar la norma no garantiza por sí solo la prevención [2].
 
-Tres ideas fuerza:
+### Por qué importa
 
-- **Prevención, no reacción.** La SST no espera a que ocurra un accidente para actuar. Identifica peligros antes de que causen daño.
-- **Sistemática, no improvisada.** La SST sigue un método: identificar, evaluar, controlar, verificar. No depende de la buena voluntad de cada persona.
-- **Participativa, no impuesta.** La SST efectiva involucra a los trabajadores en la identificación de peligros y la propuesta de soluciones. Ellos conocen los riesgos de su trabajo mejor que nadie.
+La Organización Internacional del Trabajo calcula que cerca de tres millones de personas mueren cada año por causas ligadas al trabajo. De ellas, 2,6 millones se relacionan con enfermedades y 330.000 con accidentes [3].
 
-## Peligro vs. riesgo: la diferencia clave
+El dato cambia la mirada. Pensamos en la caída o la máquina, pero la mayoría de esas muertes llegan despacio.
 
-Confundir peligro con riesgo es uno de los errores más comunes y más costosos en SST:
+### Si trabajas en un laboratorio o una farmacia
 
-- **Peligro:** fuente, situación o acto con potencial de causar daño en términos de lesión o enfermedad. Ejemplos: un piso mojado, una sustancia química tóxica, un cable eléctrico pelado, una escalera sin baranda, una carga excesiva de trabajo.
-- **Riesgo:** combinación de la probabilidad de que ocurra un evento peligroso y la severidad del daño que puede causar. Ejemplo: el riesgo de resbalar en un piso mojado es alto si hay mucho tránsito y el piso no tiene señalización; es bajo si el área está restringida y señalizada.
+Solventes, citostáticos, material biológico, autoclaves, turnos de noche. Un químico farmacéutico convive con casi todos los tipos de peligro. Dos cursos de Edvanta complementan lo que verás aquí:
 
-La evaluación del riesgo responde dos preguntas: ¿qué tan probable es que ocurra? y si ocurre, ¿qué tan grave sería? La combinación de ambas determina la prioridad de intervención.
+- [Buenas prácticas de laboratorio](/curso-de-buenas-practicas-de-laboratorio-bpl), con una unidad de bioseguridad y residuos peligrosos.
+- [Buenas prácticas de manufactura](/curso-de-buenas-practicas-de-manufactura-bpm), con personal, instalaciones y contaminación cruzada.
+
+Cada uno dura 20 horas y cuesta COP 120.000 los primeros siete días; después, COP 171.000.
+
+## Peligro y riesgo no son lo mismo
+
+Las dos definiciones vienen del Decreto 1072 [1]:
+
+- **Peligro:** fuente, situación o acto que puede causar daño a la salud, los equipos o las instalaciones.
+- **Riesgo:** combinación de la probabilidad de que ocurra y la gravedad del daño.
+
+Un piso mojado es un peligro. Si está en la entrada a la hora del almuerzo, el riesgo es alto. Si está en un depósito cerrado y señalizado, es bajo. El charco es el mismo.
 
 ## Tipos de peligros
 
-La Guía Técnica Colombiana GTC 45 clasifica los peligros en estas categorías [3]:
+Esta clasificación es una ayuda para no olvidar ninguno:
 
-| Tipo de peligro | Ejemplos |
+| Tipo | Ejemplos |
 |---|---|
-| Físico | Ruido, vibración, temperaturas extremas, radiación, iluminación deficiente |
-| Químico | Gases, vapores, polvos, humos, líquidos inflamables, sustancias corrosivas |
-| Biológico | Virus, bacterias, hongos, parásitos, fluidos corporales |
-| Biomecánico | Posturas forzadas, movimientos repetitivos, levantamiento de cargas, trabajo sentado prolongado |
-| Condiciones de seguridad | Pisos irregulares, trabajo en alturas, espacios confinados, máquinas sin guardas, riesgo eléctrico |
-| Psicosocial | Carga mental, jornadas extensas, acoso laboral, falta de control sobre el trabajo, ambigüedad de rol |
-| Fenómenos naturales | Sismos, inundaciones, tormentas eléctricas |
+| Físico | Ruido, vibración, calor, radiación |
+| Químico | Gases, polvos, líquidos inflamables |
+| Biológico | Virus, bacterias, fluidos corporales |
+| Biomecánico | Posturas forzadas, cargas, movimientos repetidos |
+| De seguridad | Alturas, máquinas sin guarda, electricidad |
+| Psicosocial | Exceso de carga, acoso, jornadas largas |
+| Natural | Sismos, inundaciones, tormentas |
 
-Una organización no necesita controlar todos los peligros con la misma intensidad. La evaluación de riesgos permite priorizar: los peligros con riesgo alto se controlan primero y con mayor rigor.
+El decreto pide una metodología sistemática que cubra todos los procesos, rutinarios o no, y a todos los trabajadores, sin importar su contrato [1]. Incluye al contratista que viene una vez al mes.
 
-## Jerarquía de controles
+## La jerarquía de controles
 
-Cuando se identifica un riesgo que debe controlarse, la norma ISO 45001 establece una jerarquía de controles, del más efectivo al menos efectivo [2]:
+El artículo 2.2.4.6.24 del Decreto 1072 ordena las medidas de mayor a menor preferencia [1]:
 
-1. **Eliminación:** quitar el peligro por completo. Ejemplo: automatizar una tarea que exponía al trabajador a una sustancia tóxica. Es el control más efectivo y el que debería buscarse siempre primero.
+| Orden | Medida | Ejemplo |
+|---|---|---|
+| 1 | Eliminar | Dejar de usar la sustancia peligrosa |
+| 2 | Sustituir | Cambiar un solvente por uno menos tóxico |
+| 3 | Controles de ingeniería | Poner guarda o ventilación |
+| 4 | Controles administrativos | Rotar turnos, señalizar, dar permiso de trabajo |
+| 5 | Elementos de protección personal | Guantes, casco, respirador |
 
-2. **Sustitución:** reemplazar el peligro por algo menos peligroso. Ejemplo: cambiar un solvente tóxico por uno de base acuosa. Menos efectivo que eliminar, pero sigue siendo un control fuerte.
+¿Por qué los guantes van de últimos? Porque no quitan el peligro y exigen atención y esfuerzo constantes [4]. Se usan como complemento, y el empleador debe entregarlos sin costo para el trabajador [1].
 
-3. **Controles de ingeniería:** aislar a las personas del peligro mediante dispositivos físicos. Ejemplo: instalar guardas en una máquina, sistemas de ventilación, barreras acústicas.
+### Caso ficticio
 
-4. **Controles administrativos:** cambiar la forma en que las personas trabajan. Ejemplo: rotación de puestos para reducir exposición, procedimientos de trabajo seguro, señalización, capacitación. Son menos efectivos porque dependen del comportamiento humano.
+En una bodega, tres personas se quejan de dolor de espalda por levantar cajas de 30 kilos.
 
-5. **Equipos de protección personal (EPP):** casco, guantes, gafas, respirador, calzado de seguridad. Es el último recurso porque no elimina ni reduce el peligro: solo protege a la persona si lo usa correctamente.
+- **Primera reacción:** comprar fajas.
+- **Con la jerarquía:** pedir al proveedor cajas de 12 kilos y poner una mesa elevadora.
 
-El error común es saltar directamente al EPP sin explorar los controles superiores. "Póngase los guantes" es más fácil que rediseñar el proceso, pero también es menos efectivo.
+La segunda opción cuesta más un día y menos todos los demás.
 
-## Componentes de un sistema de SST
+## Qué incluye el SG-SST
 
-Un sistema de gestión de SST basado en ISO 45001 incluye:
+El sistema es un proceso por etapas, basado en la mejora continua: política, organización, planificación, aplicación, evaluación, auditoría y acciones de mejora [1]. En la práctica verás:
 
-- **Política de SST:** compromiso documentado de la dirección con la prevención de lesiones y enfermedades.
-- **Identificación de peligros y evaluación de riesgos:** el corazón del sistema. Debe cubrir actividades rutinarias, no rutinarias y de emergencia.
-- **Requisitos legales:** matriz de normativa aplicable y mecanismo para mantenerse actualizado.
-- **Objetivos de SST:** metas medibles (reducir accidentalidad en X%, aumentar reportes de condiciones inseguras, completar inspecciones programadas).
-- **Control operacional:** procedimientos, permisos de trabajo, listas de verificación para actividades de alto riesgo.
-- **Preparación ante emergencias:** plan de emergencias, brigadas, simulacros, extintores, rutas de evacuación.
-- **Investigación de incidentes:** análisis de causas de accidentes e incidentes para prevenir recurrencia.
-- **Auditoría interna:** verificación de que el sistema funciona.
-- **Revisión por la dirección:** evaluación periódica de la eficacia del sistema.
+- política escrita y comunicada;
+- matriz de peligros con sus controles;
+- plan anual de trabajo y de capacitación;
+- plan de emergencias, con simulacro al menos una vez al año;
+- investigación de incidentes, accidentes y enfermedades;
+- auditoría anual;
+- revisión de la alta dirección, mínimo una vez al año.
 
-## Cultura de seguridad
+### No se exige lo mismo a todos
 
-Un sistema de SST documentado pero sin cultura de seguridad es como un semáforo en una calle donde nadie respeta las señales. La cultura de seguridad es el conjunto de valores, actitudes y comportamientos compartidos que determinan cómo se gestiona la seguridad en el día a día.
+La Resolución 312 de 2019 fija estándares mínimos en tres grupos [5]:
 
-Características de una cultura de seguridad madura:
+| Empresa | Nivel de riesgo |
+|---|---|
+| 10 trabajadores o menos | I, II o III |
+| De 11 a 50 trabajadores | I, II o III |
+| Más de 50, o de 50 o menos con riesgo alto | Cualquiera; o IV y V |
 
-- **Reporte sin miedo:** los trabajadores reportan condiciones inseguras y casi-accidentes sin temor a represalias. Saben que reportar previene, no castiga.
-- **Liderazgo visible:** los jefes usan EPP, respetan procedimientos y participan en inspecciones. La seguridad no se delega, se ejemplifica.
-- **Aprendizaje, no culpa:** cuando ocurre un incidente, la pregunta no es "¿quién fue?" sino "¿qué falló en el sistema para que esto pudiera ocurrir?".
-- **Mejora continua:** los indicadores de SST se revisan periódicamente y las acciones correctivas se verifican, no solo se documentan.
+Una papelería de cuatro personas no lleva los mismos papeles que una constructora. Pero ambas cumplen.
 
-Construir cultura de seguridad toma años, pero empieza con decisiones concretas: reconocer a quien reporta un peligro, investigar incidentes sin buscar culpables, invertir en controles de ingeniería antes que en sanciones. Muchas organizaciones integran la SST con la gestión ambiental en un solo sistema; el [curso de gestión ambiental](/curso-de-gestion-ambiental) te ayuda a ampliar tu perfil hacia el enfoque HSEQ. Si quieres una ruta completa que cubra ambos frentes, la [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) integra estos conocimientos en un itinerario estructurado.
+## Accidente de trabajo y enfermedad laboral
+
+La Ley 1562 de 2012 define los dos términos [6].
+
+**Accidente de trabajo** es todo suceso repentino, por causa o con ocasión del trabajo, que produce una lesión, una perturbación funcional o psiquiátrica, la invalidez o la muerte. También cuenta el que ocurre cumpliendo órdenes del empleador fuera del lugar y de la hora de trabajo.
+
+¿Y el trayecto de la casa al trabajo? Aquí hay una confusión frecuente. La ley lo cubre **cuando el empleador suministra el transporte**. Si vas en tu moto, la regla general no lo incluye.
+
+**Enfermedad laboral** es la que resulta de la exposición a factores de riesgo de la actividad o del medio de trabajo. Hay una tabla oficial. Si la tuya no aparece, puede reconocerse demostrando la relación con el trabajo.
+
+## Cultura: lo que pasa cuando nadie mira
+
+Un sistema puede tener todos los formatos y seguir siendo frágil. Señales de que funciona:
+
+- La gente reporta condiciones inseguras sin miedo.
+- Los jefes usan la misma protección que exigen.
+- Se investigan los casi accidentes.
+- La pregunta es «¿qué falló?», no «¿quién fue?».
 
 ## Errores frecuentes
 
-- **Hacer SST solo para cumplir la ley.** Si la motivación es evitar multas, el sistema será un papel firmado que nadie usa. La SST efectiva nace del convencimiento de que las personas merecen volver a casa sanas.
-- **No investigar los casi-accidentes.** Un incidente sin lesión es una oportunidad gratuita de aprender. Si solo se investiga cuando hay un herido, se está esperando a que alguien se lastime para actuar.
-- **Culpar al trabajador.** "Fulano se accidentó porque no usaba los guantes" cierra la investigación antes de empezar. ¿Por qué no los usaba? ¿Le quedaban mal? ¿No había de su talla? ¿Nadie le explicó por qué eran necesarios? La causa raíz casi nunca es "el trabajador no hizo caso".
-- **No actualizar la matriz de peligros.** La matriz se hizo para la certificación y no se volvió a tocar. Entraron máquinas nuevas, cambiaron procesos, se contrató personal, y la matriz sigue igual. Un sistema desactualizado es un sistema que no protege.
-- **Confundir actividad con resultado.** Hacer muchas capacitaciones no significa que la gente aprendió. Hacer muchas inspecciones no significa que los peligros se corrigieron. Mida resultados (tasa de accidentalidad, cierre de acciones correctivas), no actividades.
-
-## Ruta de aprendizaje sugerida
-
-1. **Fundamentos SST.** Comprende peligros, riesgos, jerarquía de controles y componentes del sistema. El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) te da las bases.
-
-2. **Normativa.** Estudia la legislación de tu país. En Colombia: Decreto 1072 de 2015, Resolución 0312 de 2019 (estándares mínimos), normas sectoriales.
-
-3. **Norma ISO 45001.** Lee la norma y entiende su estructura. Compárala con ISO 9001 e ISO 14001 para identificar sinergias.
-
-4. **Perfil HSEQ integrado.** Complementa con el [curso de gestión ambiental](/curso-de-gestion-ambiental) y el [curso de gestión de calidad](/curso-de-gestion-de-calidad) para construir un perfil integrado.
-
-5. **Auditoría.** Aprende a verificar sistemas de gestión con el [curso de auditoría](/curso-de-auditoria).
-
-6. **Indicadores.** Usa el [curso de Power BI](/curso-de-power-bi) para construir dashboards de accidentalidad, ausentismo y cumplimiento.
+- **Hacerlo solo por la visita del ministerio.** Se nota, y no protege.
+- **Culpar al trabajador.** «No usó los guantes» es el inicio de la investigación. ¿Había de su talla?
+- **Olvidar la matriz.** Entró una máquina nueva y el documento sigue igual.
+- **Contar capacitaciones, no cambios.** Mide también cuántos peligros se corrigieron.
+- **Dejar por fuera a los contratistas.**
 
 ## Preguntas frecuentes
 
 ### ¿SST es lo mismo que salud ocupacional?
 
-En esencia sí, aunque el término ha evolucionado. "Salud ocupacional" era el término tradicional. "Seguridad y salud en el trabajo" es el término actual, adoptado por la OIT e ISO 45001, que enfatiza tanto la prevención de lesiones (seguridad) como la protección de la salud física y mental.
+Es el nombre actual. En Colombia, la Ley 1562 cambió «salud ocupacional» por «seguridad y salud en el trabajo» [6].
 
-### ¿Toda empresa necesita un sistema de SST?
+### ¿Toda empresa necesita un SG-SST?
 
-La obligatoriedad depende de la legislación de cada país. En Colombia, toda empresa con al menos un trabajador debe implementar el Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST). El alcance varía según el tamaño y el nivel de riesgo.
+Sí. Aplica a empleadores públicos y privados, contratantes, cooperativas y empresas de servicios temporales [1]. Cambia el alcance, no la obligación.
 
-### ¿Qué es un accidente de trabajo?
+### ¿Qué deben hacer los trabajadores?
 
-Es todo suceso repentino que ocurra por causa o con ocasión del trabajo y que produzca en el trabajador una lesión orgánica, una perturbación funcional, una invalidez o la muerte. Incluye accidentes en misión (fuera de la empresa pero por orden del empleador) y accidentes de tránsito en el trayecto casa-trabajo-casa (según la legislación de cada país).
+Cuidar su salud, informar con verdad sobre ella, cumplir las normas, avisar los peligros y asistir a las capacitaciones [1].
 
-### ¿Qué es una enfermedad laboral?
+### ¿Quién debe hacer el curso de 50 horas?
 
-Es la enfermedad contraída como resultado de la exposición a factores de riesgo inherentes a la actividad laboral. Ejemplos: pérdida auditiva por ruido, intoxicación por solventes, síndrome del túnel carpiano por movimientos repetitivos, estrés laboral crónico.
+Los responsables de ejecutar el SG-SST. Es una capacitación virtual definida por el Ministerio del Trabajo [1]. Lee dónde y cómo hacerla en [cursos de SST](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis).
 
----
+### ¿Debo tener ISO 45001 para cumplir la ley?
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
+No. La norma ISO es voluntaria. El SG-SST del Decreto 1072 es obligatorio.
 
-**Referencias:**
+## Cursos de SST y de seguridad en el laboratorio
 
-[1] OIT. (2011). Sistema de gestión de la SST: una herramienta para la mejora continua.
+- El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) lo ofrece una plataforma aliada, no Edvanta; podemos recibir una comisión de afiliado. No reemplaza el de 50 horas ni la licencia.
+- Mira las [competencias profesionales en SST](/articulos/competencias-profesionales-en-sst) antes de elegir estudios.
+- Para que un reporte de peligro sí se escuche, ayuda la [comunicación asertiva](/curso-de-comunicacion-asertiva), curso propio de Edvanta: 14 horas, COP 60.000 la primera semana (lista, COP 86.000).
+- Para el entorno farmacéutico, empieza por el [curso de BPL](/curso-de-buenas-practicas-de-laboratorio-bpl). Trae certificado de educación informal y la primera unidad se prueba sin pagar. No es formación en SST ni da licencia.
 
-[2] ISO 45001:2018. Sistemas de gestión de la seguridad y salud en el trabajo — Requisitos con orientación para su uso.
+## Tu siguiente paso
 
-[3] GTC 45:2012. Guía para la identificación de los peligros y la valoración de los riesgos en seguridad y salud ocupacional. ICONTEC.
+Mira tu puesto como si llegaras por primera vez. Anota tres peligros y pregúntate, en este orden: ¿lo puedo quitar?, ¿lo puedo cambiar?, ¿lo puedo aislar? Lleva la mejor respuesta a tu jefe o al comité de SST.
 
-## Fuentes y recursos
+## Referencias
 
-- [ISO 45001: seguridad y salud en el trabajo](https://www.iso.org/iso-45001-occupational-health-and-safety.html)
-- [OIT: seguridad y salud en el trabajo](https://www.ilo.org/es/temas/seguridad-y-salud-en-el-trabajo)
-
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+1. Colombia. Presidencia de la República. Decreto 1072 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Trabajo [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1072_2015.htm)
+2. International Organization for Standardization. ISO 45001:2018: occupational health and safety management systems — requirements with guidance for use [Internet]. Ginebra: ISO; 2018 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/63787/d11ebcad88d1415cb6c60ded136e0e03/ISO-45001-2018.pdf)
+3. Organización Internacional del Trabajo. Casi 3 millones de personas mueren por accidentes y enfermedades relacionadas con el trabajo [Internet]. Ginebra: OIT; 26 nov 2023 [citado 31 dic 2026]. Disponible en: [ilo.org](https://www.ilo.org/es/resource/news/casi-3-millones-de-personas-mueren-por-accidentes-y-enfermedades)
+4. Occupational Safety and Health Administration. Identifying hazard control options: the hierarchy of controls [Internet]. Washington: OSHA; 2023 [citado 31 dic 2026]. Disponible en: [osha.gov](https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf)
+5. Colombia. Ministerio del Trabajo. Resolución 312 de 2019, por la cual se definen los Estándares Mínimos del Sistema de Gestión de la Seguridad y Salud en el Trabajo SG-SST [Internet]. Diario Oficial 50.872; 19 feb 2019 [citado 31 dic 2026]. Disponible en: [alcaldiabogota.gov.co](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=82666)
+6. Colombia. Congreso de la República. Ley 1562 de 2012, por la cual se modifica el Sistema de Riesgos Laborales y se dictan otras disposiciones en materia de salud ocupacional [Internet]. Diario Oficial 48.488; 11 jul 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1562_2012.html)

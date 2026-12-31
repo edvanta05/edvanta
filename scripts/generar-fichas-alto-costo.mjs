@@ -163,7 +163,7 @@ function markdown(f) {
   const monografia = CON_MONOGRAFIA.has(f.slug) ? `la [monografía de ${f.nombre.toLowerCase()}](/vademecum/${f.slug}) del vademécum de Edvanta, con farmacocinética, evidencia y atención farmacéutica, y ` : '';
   const hub = area.onco ? `el grupo de [${HUB_ONCO[1].toLowerCase()}](${HUB_ONCO[0]}). ` : '';
   const vademecum = monografia || hub ? `Consulta ${monografia}${hub || 'el [vademécum de Edvanta](/vademecum). '}` : 'Consulta el [vademécum de Edvanta](/vademecum). ';
-  md.push(`## Para profesionales\n\n${vademecum}Para profundizar, Edvanta ofrece el curso de [${area.curso[1]}](${area.curso[0]}) y la guía [${area.guia[1]}](${area.guia[0]}).`);
+  md.push(`## Para profesionales\n\n${vademecum}Para profundizar, están el curso de [${area.curso[1]}](${area.curso[0]})${area.curso[0] === '/curso-de-farmacologia-clinica' ? ', que se estudia en Edutin,' : ''} y la guía [${area.guia[1]}](${area.guia[0]}) de Edvanta.`);
 
   md.push(`## Preguntas frecuentes\n\n${f.faq.map(([p, r]) => `### ${p}\n\n${r}`).join('\n\n')}`);
 
@@ -182,6 +182,7 @@ for (const f of FICHAS_ALTO_COSTO) {
   vistos.add(f.slug);
   const slug = `${f.slug}-para-que-sirve`;
   const texto = markdown(f);
+  if (!process.argv.includes('--sobrescribir')) throw new Error('Los artículos publicados ya tienen correcciones y referencias que este generador borraría. Edítalos a mano junto con su ficha de scripts/data/fichas-alto-costo/. Para regenerarlos de todos modos, usa --sobrescribir.');
   writeFileSync(`${DIR_MD}/${slug}.md`, texto);
   const v = VIA[f.via];
   const palabras = texto.split(/\s+/).length;

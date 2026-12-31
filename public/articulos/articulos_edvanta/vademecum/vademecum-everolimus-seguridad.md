@@ -42,14 +42,26 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Neumonitis no infecciosa: sospecharla ante hipoxia, derrame pleural, tos o disnea, y descartar infecciones oportunistas como la neumonía por Pneumocystis jirovecii [1].
+- Estomatitis: manejo e interrupciones según el grado [1].
+- Eventos metabólicos: hiperglucemia y dislipidemia [1].
+- Infecciones graves, incluidas las oportunistas y la reactivación de la hepatitis B, con casos mortales: tratar por completo las infecciones previas antes de iniciar [1].
+- Insuficiencia renal, incluso mortal: controlar la función renal antes y durante el tratamiento. Retrasa la cicatrización: precaución alrededor de una cirugía [1].
+- Con radioterapia, o poco después, se han notificado reacciones graves a la radiación, algunas mortales [1].
+- Embarazo: no se recomienda. Anticoncepción muy eficaz durante el tratamiento y hasta 8 semanas después. No amamantar hasta 2 semanas después de la última dosis [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir) | Aumentan la exposición | Evitar o ajustar según la ficha técnica [1] |
+| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir) | Aumentan mucho la exposición | No se recomienda la combinación [1] |
 | Pomelo | Se espera un aumento de la exposición | Evitarlo [1] |
+| Inhibidores moderados (eritromicina, verapamilo, diltiazem, fluconazol, ciclosporina) | Aumentan la exposición | Precaución; considerar reducir la dosis [1] |
+| Inductores potentes del CYP3A4 (rifampicina, fenitoína, carbamazepina, fenobarbital) | Reducen la exposición | Evitar [1] |
+| Hierba de San Juan | Se espera una reducción importante de la exposición | No usarla [1] |
+| Inhibidores de la ECA (ramipril) | Más riesgo de angioedema | Vigilar hinchazón de la cara, la lengua o la garganta [1] |
 | Vacunas vivas | Respuesta alterada e infección | Evitarlas [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -59,6 +71,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las llagas en la boca, la erupción, el cansancio, la diarrea, las infecciones, las náuseas, la pérdida del apetito, la anemia, las alteraciones del gusto, la hinchazón y el aumento de la glucosa [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos, falta de aire o dolor en el pecho: puede haber inflamación del pulmón no infecciosa
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Llagas en la boca que no te dejan comer o beber
+- Sed y orina excesivas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +110,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Everolimus](/vademecum/everolimus), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Afinitor 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/09538004/FT_09538004.html](https://cima.aemps.es/cima/dochtml/ft/09538004/FT_09538004.html)

@@ -1,97 +1,157 @@
 ## ¿Qué es la presión alta?
-La presión arterial es la fuerza con la que la sangre empuja las paredes de las arterias. Se expresa con dos números: la presión sistólica (el número de arriba, cuando el corazón se contrae) y la diastólica (el de abajo, cuando el corazón descansa entre latidos). Hablamos de presión alta o hipertensión arterial cuando esa fuerza se mantiene elevada de forma persistente.
+La presión alta, tensión alta o hipertensión arterial es una presión de la sangre que se mantiene en 140/90 mmHg o más [1]. Casi nunca da síntomas: la única forma de detectarla es medirla [1]. Se baja con menos sal, actividad física, un peso saludable y, si el médico los formula, medicamentos.
 
-Con los años, la presión alta daña las arterias, el corazón, el cerebro, los riñones y los ojos. Por eso aumenta el riesgo de infarto, accidente cerebrovascular, insuficiencia cardiaca y enfermedad renal. La buena noticia es que se puede detectar fácilmente y controlar.
+> **En resumen**
+>
+> - **Cuándo es presión alta:** desde 140/90 mmHg en el consultorio para la OMS y las guías europeas; desde 130/80 mmHg para las guías de Estados Unidos [1-3].
+> - **Síntomas:** la mayoría de las personas no siente nada [1].
+> - **Cómo bajarla:** los hábitos ayudan siempre, pero muchas personas también necesitan medicamentos, y no se dejan por cuenta propia.
+> - **Urgencia:** si marca 180/120 mmHg o más y hay dolor en el pecho, falta de aire, debilidad, problemas para hablar o cambios súbitos en la visión, llame al 123 [4].
 
-Es muy frecuente. En Colombia, la Cuenta de Alto Costo reportó más de 6,7 millones de personas con hipertensión entre julio de 2024 y junio de 2025, y aproximadamente una de cada tres no tenía la presión controlada. La Organización Mundial de la Salud advirtió en 2025 que la presión alta no controlada pone en riesgo a más de mil millones de personas en el mundo.
+La medida tiene dos números. El de arriba es la presión sistólica, cuando el corazón se contrae. El de abajo es la diastólica, cuando el corazón descansa entre un latido y otro [1].
 
-## ¿De cuánto es la presión alta? Valores de referencia
-La presión se mide en milímetros de mercurio (mmHg). Las guías europeas de cardiología de 2024 usan tres grupos para la medición en el consultorio:
-- Presión no elevada: menos de 120/70 mmHg.
-- Presión elevada: entre 120/70 y 139/89 mmHg.
-- Hipertensión: 140/90 mmHg o más.
+Con los años, la presión alta sin control puede causar infarto, accidente cerebrovascular, insuficiencia cardiaca, enfermedad renal y daño en los ojos [4]. La buena noticia es que se detecta con una medición sencilla y se puede controlar.
 
-Las guías estadounidenses de 2025 hablan de hipertensión desde 130/80 mmHg. Por eso, su médico puede usar una u otra referencia según su caso. En casa los valores se interpretan distinto: un promedio de 135/85 mmHg o más en las mediciones domiciliarias se considera alto.
+Si le acaban de decir que tiene hipertensión, no está solo. En Colombia, la Cuenta de Alto Costo reportó 6.703.467 casos entre julio de 2024 y junio de 2025. De esas personas, cerca del 65 % tenía la presión controlada [5]. En el mundo, la OMS calcula 1.400 millones de adultos de 30 a 79 años con hipertensión, y solo el 23 % la tiene controlada [1].
 
-Si quiere ver la tabla completa, incluidos los valores en niños y adolescentes, consulte [presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad).
+## Presión alta: ¿cuánto es y desde cuándo se habla de hipertensión?
+La presión se mide en milímetros de mercurio (mmHg). No todas las guías usan el mismo corte, y por eso puede oír cifras distintas:
 
-Una sola medición alta no basta para hablar de hipertensión. La presión cambia durante el día y sube con el estrés, el café, el cigarrillo, el dolor o la prisa por llegar a la cita. El diagnóstico se confirma con varias mediciones.
+| Medición en el consultorio | Guía europea de 2024 [2] | Clasificación de Estados Unidos [3] |
+| --- | --- | --- |
+| Menos de 120/70 | No elevada | Normal |
+| 120-129 con menos de 80 abajo | Elevada | Elevada |
+| 130-139 u 80-89 | Elevada | Hipertensión, etapa 1 |
+| 140/90 o más | Hipertensión | Hipertensión, etapa 2 |
 
-## Síntomas: por qué la llaman «enemigo silencioso»
-La mayoría de las personas con presión alta no siente nada durante años. El dolor de cabeza, el mareo o el zumbido en los oídos pueden tener muchas causas y no son una forma confiable de saber si la presión está alta. La única manera de saberlo es medirla.
+En casa los números suelen leerse con un corte más bajo: el límite más usado es 135/85 mmHg [6]. Pregunte a su médico cuál es su meta. En la guía europea, la meta general con tratamiento es de 120-129 arriba y 70-79 abajo, si la persona lo tolera, y se ajusta en mayores de 85 años o personas frágiles [2].
+
+Una sola medida alta no basta para el diagnóstico. La presión cambia durante el día [7] y sube si usted está nervioso o agitado [3]. Si quiere ver los valores en niños, adolescentes y adultos mayores, consulte [presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad).
+
+## ¿Cuáles son los síntomas de la tensión alta?
+En la mayoría de los casos, ninguno [1]. Por eso la llaman «enemigo silencioso». Muchas personas se enteran en una cita por otro motivo [7].
+
+Cuando la presión sube mucho (180/120 mmHg o más), sí pueden aparecer señales [1]:
+
+- Dolor de cabeza intenso.
+- Dolor en el pecho o dificultad para respirar.
+- Visión borrosa o cambios en la visión.
+- Mareo, náuseas o vómito.
+- Confusión.
+- Zumbido en los oídos o sangrado por la nariz.
+
+Sentirse bien no significa que la presión esté bien. Y un dolor de cabeza común no prueba que esté alta. La duda se resuelve midiendo.
 
 ![Ecografía del corazón con la pared del ventrículo izquierdo engrosada y medida en milímetros.](/img/clases/corazon-de-paredes-gruesas-en-ecografia.webp)
 
 *Ecografía de un corazón que lleva tiempo empujando contra una presión alta. La pared mide unos trece milímetros, más de lo normal. Este cambio puede avanzar sin causar molestias. Imagen: [Governa J, Marquês B, Agostinho P, et al. Cureus. 2025;17(12):e99860, figura 2](https://doi.org/10.7759/cureus.99860). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Se recortó el panel A; se convirtió a formato web.*
 
-Por eso se recomienda medir la presión periódicamente a todos los adultos, con más frecuencia si hay antecedentes familiares, sobrepeso, diabetes o enfermedad renal.
+Los adultos deben medirse la presión de forma periódica y, después de los 40 años, una vez al año. Si tiene antecedentes o factores de riesgo, puede necesitar controles más seguidos [7].
 
 ## ¿A qué se debe la presión alta? Causas y factores de riesgo
-En la mayoría de los casos no hay una causa única: es la hipertensión llamada primaria o esencial, que resulta de la combinación de herencia, edad y hábitos. Los factores que más influyen son:
-- Exceso de sal en la comida, sobre todo la sal oculta en embutidos, caldos en cubo, paquetes y comidas rápidas.
-- Sobrepeso y obesidad.
-- Poca actividad física.
-- Consumo de alcohol y tabaco.
-- Dormir poco o mal, y el estrés sostenido.
-- Diabetes y enfermedad renal.
+La mayoría de las veces no se encuentra una causa única. Eso se llama hipertensión esencial [7]. Estos factores la hacen más probable [1,8]:
 
-En una parte de las personas la presión alta se debe a otra enfermedad (por ejemplo, de los riñones, de las glándulas suprarrenales o la apnea del sueño) o a medicamentos y sustancias como antiinflamatorios, descongestionantes nasales, algunos anticonceptivos y corticoides. Si su presión es muy difícil de controlar, su médico puede buscar estas causas.
+- Edad y antecedentes familiares.
+- Exceso de sal.
+- Sobrepeso u obesidad.
+- Poca actividad física.
+- Alcohol y tabaco.
+- Dormir poco o mal, y vivir con mucho estrés.
+- Diabetes o enfermedad de los riñones.
+
+En otras personas la causa es una enfermedad o un medicamento. Puede tratarse de un problema de los riñones o de las glándulas suprarrenales, o de apnea del sueño [7]. También pueden subirla los descongestionantes nasales, las pastillas anticonceptivas y los antiinflamatorios como el ibuprofeno [8]. Cuéntele a su médico todo lo que toma, incluso lo que compra sin fórmula.
+
+## Qué hacer si tengo la presión alta
+Si acaba de medirse y el número salió alto, vaya paso a paso:
+
+1. **Revise si hay señales de alarma.** Si las tiene, no siga midiendo: llame al 123.
+2. **Siéntese y espere 5 minutos.** Repita la medición con calma [4].
+3. **Si sigue en 180/120 mmHg o más y no tiene síntomas,** llame a su médico o consulte ese mismo día. Puede que él necesite empezar o ajustar un medicamento [4].
+4. **Si está alta, pero lejos de esa cifra,** anótela, repítala otros días y pida una cita. El diagnóstico se hace con medidas en días distintos [1].
+5. **No tome dosis extra ni medicamentos debajo de la lengua por su cuenta.** Bajarla de golpe puede hacer daño. En Estados Unidos, el nifedipino no se permite para bajar la presión en un episodio agudo [9].
+
+El paso a paso completo está en [crisis hipertensiva: qué hacer](/articulos/crisis-hipertensiva-que-hacer).
 
 ## ¿Cómo se confirma el diagnóstico?
-El médico confirma la hipertensión con mediciones repetidas y, cada vez más, con mediciones fuera del consultorio: la automedida en casa durante varios días o el monitoreo ambulatorio de 24 horas (un aparato que mide la presión automáticamente durante un día completo). Estas mediciones ayudan a descubrir la «hipertensión de bata blanca» (alta solo en el consultorio) y la «hipertensión enmascarada» (normal en el consultorio pero alta en la vida diaria).
+El médico repite la medición en más de una cita. También puede pedirle medidas fuera del consultorio: en casa durante varios días, o con un aparato que se lleva puesto y mide de forma automática. Las guías europeas recomiendan confirmar así el diagnóstico [2].
 
-También suele pedir exámenes de sangre y orina (creatinina, glucosa, colesterol, potasio, albúmina en orina) y un electrocardiograma, para saber si la presión ya afectó algún órgano y para calcular su riesgo cardiovascular.
+Esto ayuda a descubrir dos situaciones frecuentes [3]:
 
-## ¿Cómo bajar la presión alta? Hábitos que sí ayudan
-Los cambios de hábitos son parte del tratamiento para todas las personas, tomen o no medicamentos:
-- Reduzca la sal: las guías europeas recomiendan no superar unos 5 gramos de sal al día (cerca de una cucharadita), sumando la que ya traen los alimentos. Lea las etiquetas.
-- Coma más frutas, verduras, legumbres y granos integrales, y menos ultraprocesados.
-- Muévase: al menos 150 minutos a la semana de actividad moderada, como caminar a paso rápido.
-- Si tiene sobrepeso, bajar de peso ayuda a bajar la presión.
-- Limite o evite el alcohol y no fume.
-- Procure dormir bien.
+- **Hipertensión de bata blanca:** alta en el consultorio, pero no en casa.
+- **Hipertensión enmascarada:** normal en el consultorio, pero alta en la vida diaria.
 
-Sobre la «sal con potasio» o «sal dietética»: puede ayudar a algunas personas, pero no es para todos. Si toma medicamentos para la presión como losartán o enalapril, diuréticos que ahorran potasio, o si tiene enfermedad de los riñones, consulte primero a su médico, porque puede subir demasiado el potasio en la sangre.
+Además, suelen pedirse exámenes de sangre y orina, y a veces un electrocardiograma o una ecografía del corazón. Sirven para saber si hay diabetes, colesterol alto o daño en el corazón o los riñones [7].
 
-Encontrará qué comer, la dieta DASH y cómo leer el sello «exceso en sodio» en [alimentos para bajar la presión alta](/articulos/alimentos-para-bajar-la-presion-alta).
+## Cómo bajar la presión alta: hábitos que sí ayudan
+Los cambios de hábitos son parte del tratamiento para todas las personas con hipertensión, tomen o no medicamentos [2].
 
-Desconfíe de productos «milagrosos» o remedios que prometen curar la hipertensión. No reemplazan el tratamiento indicado por su médico.
+- **Menos sal.** La OMS recomienda menos de 5 gramos al día, un poco menos de una cucharadita, contando la que ya traen los alimentos [10]. Lea las etiquetas de paquetes, embutidos y caldos.
+- **Más frutas y verduras,** y menos grasas saturadas y trans [1]. El plan DASH, combinado con poca sal, puede ayudar mucho a bajar la presión [11].
+- **Muévase.** La meta es de 150 minutos a la semana de actividad moderada, como caminar rápido, y ejercicios de fuerza dos días o más [1].
+- **Baje de peso si tiene sobrepeso** [1].
+- **No fume y limite el alcohol.** Quizá deba dejarlo del todo; háblelo con su médico [11].
+- **Duerma entre 7 y 9 horas** [11].
+
+**Cuidado con la sal «dietética» o sal con potasio.** La OMS la prefiere sobre la sal común [10], pero no es para todos. Puede subir demasiado el potasio en la sangre si tiene enfermedad renal o toma medicamentos que lo retienen, como losartán, enalapril o espironolactona [12-14]. Pregunte antes de cambiarla.
+
+Encontrará qué comer y cómo leer el sello «exceso en sodio» en [alimentos para bajar la presión alta](/articulos/alimentos-para-bajar-la-presion-alta). Desconfíe de los remedios que prometen acabar con la hipertensión: no reemplazan el tratamiento.
 
 ## Tratamiento con medicamentos: solo con fórmula médica
-Cuando la presión no baja lo suficiente con los hábitos, o cuando el riesgo es alto, el médico formula medicamentos. Los más usados pertenecen a estos grupos: inhibidores de la enzima convertidora (como el enalapril), antagonistas del receptor de angiotensina II (como el losartán), calcioantagonistas (como el amlodipino) y diuréticos (como la hidroclorotiazida). En algunos casos se usan betabloqueadores u otros medicamentos.
+Cuando los hábitos no bastan, o cuando el riesgo de infarto o accidente cerebrovascular es alto, el médico formula medicamentos. Estos son los grupos más usados [1]:
 
-Muchas personas necesitan dos o más medicamentos, y hoy se usan con frecuencia combinaciones en una sola tableta, que facilitan el tratamiento. Todos estos medicamentos se usan solo con fórmula médica. Recomendaciones importantes:
-- Tómelos todos los días, aunque se sienta bien y aunque la presión ya esté normal.
-- No los suspenda, no cambie la dosis y no los combine por su cuenta.
-- No se automedique con antiinflamatorios para el dolor sin consultar.
-- Si nota efectos molestos, consulte a su médico o al químico farmacéutico: casi siempre hay alternativas.
+- **Inhibidores de la ECA,** como el enalapril.
+- **ARA II,** como el losartán.
+- **Antagonistas del calcio,** como el amlodipino.
+- **Diuréticos,** como la hidroclorotiazida.
 
-Cada grupo, con sus efectos secundarios, está explicado en [medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta), y hay fichas del [amlodipino](/articulos/amlodipino-para-que-sirve) y de la [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve).
+Muchas personas necesitan más de uno. A veces vienen juntos en una sola pastilla, y eso ayuda: en un estudio en Colombia y Jamaica, usar combinaciones en una tableta, con apoyo de un equipo de salud, bajó más la presión que la atención habitual [15].
+
+Mientras los toma:
+
+- Tómelos como se los formularon, aunque se sienta bien. No tomar la medicación es una de las conductas que la OMS pide evitar [1].
+- No cambie la dosis ni los deje sin hablar con su médico.
+- No tome la medicina de otra persona, aunque tenga el mismo diagnóstico [1].
+- Consulte antes de usar antiinflamatorios, porque pueden reducir el efecto del tratamiento [14].
+- Si algo le cae mal, avise. Por ejemplo, el enalapril puede causar una tos seca que no se quita [14], y el amlodipino, hinchazón de los tobillos [16]. Su médico puede buscar otra opción.
+
+Cada grupo está explicado en [medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta). También hay fichas del [losartán](/articulos/losartan-para-que-sirve), el [amlodipino](/articulos/amlodipino-para-que-sirve) y la [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve).
 
 ## Presión alta en el embarazo
-La presión alta durante el embarazo requiere control especializado, porque puede afectar a la madre y al bebé. Algunos medicamentos para la presión, como el enalapril o el losartán, no deben usarse durante el embarazo. Si toma uno de ellos y planea un embarazo, hable con su médico antes de buscarlo; si queda en embarazo, consulte de inmediato, sin suspender por su cuenta.
+En el embarazo, una presión de 140/90 mmHg o más necesita revisión médica pronto, sobre todo después de la semana 20 [17]. Puede tratarse de preeclampsia, que es un riesgo para la madre y el bebé.
 
-Vaya a urgencias si en el embarazo presenta dolor de cabeza intenso, visión borrosa o luces, dolor en la parte alta del abdomen, hinchazón súbita de cara o manos, o dificultad para respirar. Más información en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+El losartán y el enalapril no deben usarse en el embarazo. El losartán puede causar daños graves o la muerte del bebé [14,18]. Si planea un embarazo, hable antes con su médico. Si ya está embarazada y toma uno de ellos, llámelo el mismo día para que le cambie el tratamiento.
 
-## Señales de alarma: cuándo ir a urgencias
-Busque atención inmediata si la presión está muy alta (por ejemplo, 180/110 mmHg o más) y además tiene dolor en el pecho, dificultad para respirar, debilidad o adormecimiento de un lado del cuerpo, dificultad para hablar, confusión, dolor de cabeza súbito e intenso o pérdida de visión. Si la presión está muy alta pero no tiene síntomas, consulte a su médico ese mismo día. No tome medicamentos debajo de la lengua para bajarla rápido: una caída brusca también puede ser peligrosa. Le explicamos paso a paso qué hacer en [crisis hipertensiva: qué hacer](/articulos/crisis-hipertensiva-que-hacer).
+Vaya a urgencias si tiene dolor de cabeza que no se quita, visión borrosa o lucecitas, dolor en la parte alta del abdomen, hinchazón de cara o manos, o dificultad para respirar [19]. Si la presión pasa de 160/110 en el embarazo o después del parto, es una emergencia aunque se sienta bien [20]. Más información en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
 
-## ¿«Presión alta en el ojo» es lo mismo?
-No. La «presión alta en el ojo» se refiere a la presión dentro del ojo (hipertensión ocular), relacionada con el glaucoma, y la mide el oftalmólogo. Es distinta de la presión arterial alta, aunque esta también puede dañar la retina con el tiempo.
+## Cuándo consultar y qué es una urgencia
+**Llame al 123 o vaya a urgencias** si la presión está en 180/120 mmHg o más y tiene alguno de estos síntomas [4]:
+
+- Dolor de cabeza intenso y repentino.
+- Dificultad para respirar.
+- Dolor fuerte en el pecho, el abdomen o la espalda.
+- Adormecimiento o debilidad, sobre todo de un lado del cuerpo.
+- Cambio repentino en la visión.
+- Dificultad para hablar.
+
+Si aparecen debilidad, problemas para hablar o dolor en el pecho, no espere a tener el tensiómetro. Las guías europeas hablan de emergencia desde 180/110 mmHg cuando ya hay daño en un órgano [21], así que pesan más los síntomas que el número exacto.
+
+**Pida una cita** si:
+
+- Sus medidas en casa pasan de la meta que le dieron.
+- Un medicamento le produce molestias.
+- Va a empezar otro medicamento, también si es de venta libre o natural.
+- Planea un embarazo.
+
+El químico farmacéutico puede revisar sus interacciones y enseñarle a usar el tensiómetro. Este contenido es educativo y no reemplaza la consulta médica.
 
 ## Cómo medirse la presión en casa
-- Use un tensiómetro automático de brazo validado; los de muñeca son menos confiables.
-- Descanse 5 minutos sentado, con la espalda apoyada, los pies en el piso y el brazo apoyado a la altura del corazón.
-- No hable ni mire el celular durante la medición.
-- Tome dos medidas en la mañana y dos en la noche, antes de los medicamentos, durante los días que le indique su médico, y anótelas.
-- Lleve el registro a la consulta.
+- Use un tensiómetro de brazo validado, con un brazalete de su talla [2].
+- No haga ejercicio, no tome café y no fume en los 30 minutos anteriores. Vaya antes al baño [3].
+- Siéntese y descanse 5 minutos, con los pies en el piso y el brazo apoyado a la altura del corazón [3].
+- No hable durante la medición [3].
+- Anote los resultados y llévelos a la consulta.
 
-La técnica completa, con los errores más comunes, está en [cómo tomar la presión arterial en casa](/articulos/como-tomar-la-presion-arterial-en-casa).
-
-## Cuándo consultar a su médico o al químico farmacéutico
-Consulte si sus mediciones en casa están por encima de lo que le indicó el médico, si tiene efectos molestos con sus medicamentos, si va a iniciar otro medicamento (incluidos los de venta libre) o si planea un embarazo. El químico farmacéutico puede ayudarle a entender su tratamiento, revisar interacciones y enseñarle a medir la presión.
-
-Este contenido es educativo y no reemplaza la consulta médica.
+La técnica completa está en [cómo tomar la presión arterial en casa](/articulos/como-tomar-la-presion-arterial-en-casa).
 
 ## Para profesionales de la salud
 
@@ -101,25 +161,46 @@ El [vademécum de hipertensión](/vademecum/medicamentos-para-la-hipertension-ar
 
 ### ¿Puedo dejar el medicamento si mi presión ya está normal?
 
-No por tu cuenta. La presión puede estar normal precisamente porque el tratamiento está funcionando. Suspenderlo o cambiar la dosis sin indicación médica puede hacer que vuelva a subir. Habla con tu médico antes de cualquier cambio.
+No por su cuenta. Lo más probable es que esté normal gracias al tratamiento. Si quiere tomar menos pastillas, lleve sus medidas a la consulta y decídalo con su médico.
 
 ### ¿Qué diferencia hay entre presión alta y una crisis hipertensiva?
 
-Una crisis hipertensiva es una presión muy alta, por ejemplo 180/110 mmHg o más, acompañada de síntomas que sugieren daño en un órgano, como dolor en el pecho, dificultad para respirar, debilidad de un lado del cuerpo o alteración de la visión. Es una urgencia. Si la presión está muy alta pero no tienes síntomas, consulta a tu médico ese mismo día.
+La presión alta es un problema de todos los días que suele no sentirse. En la crisis, la presión llega a 180/120 mmHg o más. Si además hay síntomas como dolor en el pecho, falta de aire o debilidad, es una emergencia y hay que llamar al 123 [4].
 
 ### ¿Puedo tomar ibuprofeno o naproxeno para el dolor?
 
-Ten precaución: los antiinflamatorios pueden subir la presión y reducir el efecto de algunos medicamentos para la hipertensión. No los uses de forma habitual sin consultar a tu médico o químico farmacéutico, sobre todo si tienes enfermedad renal o tomas varios medicamentos.
+Pregunte antes. En personas con hipertensión, los antiinflamatorios, sobre todo el ibuprofeno, se han asociado con un pequeño aumento de la presión [22]. También pueden restarles efecto a medicamentos como el enalapril y el losartán, y afectar el riñón [14].
 
 ### ¿La sal con potasio es una buena opción para mí?
 
-No es para todas las personas. Puede ser peligrosa si tienes enfermedad renal o tomas medicamentos que aumentan el potasio, como losartán, enalapril o espironolactona. Consulta antes de reemplazar la sal habitual.
+Depende. Puede ser útil si sus riñones funcionan bien y no toma medicamentos que retienen potasio. Si toma losartán, enalapril o espironolactona, o tiene enfermedad renal, no la use sin consultar [12,14].
 
-## Fuentes
+### ¿«Presión alta en el ojo» es lo mismo?
 
-- Cuenta de Alto Costo. Día mundial de la hipertensión 2026. [Ver fuente](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-hipertension-2026/)
-- OMS. Global report on hypertension 2025. [Ver fuente](https://www.who.int/publications/i/item/9789240115569)
-- OMS. Uncontrolled high blood pressure puts over a billion people at risk (23-09-2025). [Ver fuente](https://www.who.int/news/item/23-09-2025-uncontrolled-high-blood-pressure-puts-over-a-billion-people-at-risk)
-- ESC. 2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension)
-- ACC. New in Clinical Guidance: High Blood Pressure Focus of New ACC/AHA Guideline (01-10-2025). [Ver fuente](https://www.acc.org/latest-in-cardiology/articles/2025/10/01/01/new-in-clinical-guidance-hbp)
-- AEMPS-CIMA. Fichas técnicas de [losartán](https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html) y [enalapril](https://cima.aemps.es/cima/dochtml/ft/63355/FT_63355.html)
+No. Esa es la presión dentro del ojo, que se relaciona con el glaucoma [23]. La mide el oftalmólogo. Son problemas distintos, aunque la presión arterial alta también puede dañar los ojos [4].
+
+## Referencias
+
+1. Organización Mundial de la Salud. Hipertensión [Internet]. Ginebra: OMS; 25 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/hypertension)
+2. Zeniodi ME, Tsaganos T, Menti A, Komnianou A, Kollias A, Stambolliu E. European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind. J Clin Med. 2026;15(2). doi: [10.3390/jcm15020859](https://doi.org/10.3390/jcm15020859). PMID: [41598796](https://pubmed.ncbi.nlm.nih.gov/41598796/).
+3. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: diagnóstico [Internet]. Bethesda (MD): NHLBI [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/diagnostico)
+4. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: síntomas [Internet]. Bethesda (MD): NHLBI; actualizado el 22 may 2024 [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/sintomas)
+5. Cuenta de Alto Costo. Día mundial de la hipertensión 2026 [Internet]. Bogotá: CAC; 17 may 2026 [citado 31 dic 2026]. Disponible en: [cuentadealtocosto.org](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-hipertension-2026/)
+6. Chung J, Rhee MY, Kim KH, Jang JS, Kim HY. Reassessing home blood pressure thresholds: clinical implications of lowering the diagnostic criteria to 130/80 mmHg. J Hypertens. 2026;44(5):778-786. doi: [10.1097/HJH.0000000000004259](https://doi.org/10.1097/HJH.0000000000004259). PMID: [41669880](https://pubmed.ncbi.nlm.nih.gov/41669880/).
+7. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Presión arterial alta en adultos - hipertensión; [revisado el 13 feb 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000468.htm)
+8. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: causas y factores de riesgo [Internet]. Bethesda (MD): NHLBI; actualizado el 22 may 2024 [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/causas)
+9. Campos CL, Herring CT, Ali AN, Jones DN, Wofford JL, Caine AL, et al. Pharmacologic Treatment of Hypertensive Urgency in the Outpatient Setting: A Systematic Review. J Gen Intern Med. 2018;33(4):539-550. doi: [10.1007/s11606-017-4277-6](https://doi.org/10.1007/s11606-017-4277-6). PMID: [29340938](https://pubmed.ncbi.nlm.nih.gov/29340938/).
+10. Organización Mundial de la Salud. Reducción de la ingesta de sodio [Internet]. Ginebra: OMS [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/sodium-reduction)
+11. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: tratamiento [Internet]. Bethesda (MD): NHLBI [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/tratamiento)
+12. Brand A, Visser ME, Schoonees A, Naude CE. Replacing salt with low-sodium salt substitutes (LSSS) for cardiovascular health in adults, children and pregnant women. Cochrane Database Syst Rev. 2022;8(8):CD015207. doi: [10.1002/14651858.CD015207](https://doi.org/10.1002/14651858.CD015207). PMID: [35944931](https://pubmed.ncbi.nlm.nih.gov/35944931/).
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)
+15. Lopez-Lopez JP, Duncan J, Chen J, Mills KT, Ferguson T, Reyes M, et al. Implementation of Single-Pill Combination Therapy Through Team-Based Care for Hypertension Control in Resource-Constrained Settings: A Cluster Randomized Clinical Trial. JAMA. 2026. doi: [10.1001/jama.2026.24169](https://doi.org/10.1001/jama.2026.24169). PMID: [43000001](https://pubmed.ncbi.nlm.nih.gov/43000001/).
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: amlodipino cinfa 5 mg comprimidos [Internet]. Madrid: AEMPS; jul 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)
+17. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Presión arterial alta en el embarazo; [actualizado el 9 jul 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/highbloodpressureinpregnancy.html)
+18. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Losartán; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a695008-es.html)
+19. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Preeclampsia; [revisado el 29 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000898.htm)
+20. National Heart, Lung, and Blood Institute (NHLBI). Embarazo y presión arterial alta [Internet]. Bethesda (MD): NHLBI [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/embarazo)
+21. Vempati R, Alla SSM, Agarwal P, Tarannum S, Ahmed SK, Alla D, et al. Current guidelines in hypertension management with special focus on management of extremely high blood pressure: a systematic review. BMC Cardiovasc Disord. 2025;26(1):49. doi: [10.1186/s12872-025-05437-6](https://doi.org/10.1186/s12872-025-05437-6). PMID: [41390616](https://pubmed.ncbi.nlm.nih.gov/41390616/).
+22. Aljadhey H, Tu W, Hansen RA, Blalock SJ, Brater DC, Murray MD. Comparative effects of non-steroidal anti-inflammatory drugs (NSAIDs) on blood pressure in patients with hypertension. BMC Cardiovasc Disord. 2012;12:93. doi: [10.1186/1471-2261-12-93](https://doi.org/10.1186/1471-2261-12-93). PMID: [23092442](https://pubmed.ncbi.nlm.nih.gov/23092442/).
+23. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Glaucoma; [revisado el 9 jul 2024; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/001620.htm)

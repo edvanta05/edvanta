@@ -36,15 +36,17 @@ La seguridad de Nitrofurantoína se lee junto a su clase (Nitrofurano (antisépt
 
 ## Advertencias y contraindicaciones
 
+- Contraindicada con hipersensibilidad a nitrofuranos, tratamientos de más de 7 días (continuos o intermitentes), aclaramiento de creatinina reducido (el corte está en la monografía), porfiria aguda, deficiencia de glucosa-6-fosfato deshidrogenasa, las dos últimas semanas del embarazo y menores de 3 meses [1].
 - Reacciones pulmonares agudas, subagudas y crónicas (neumonitis, fibrosis); la función pulmonar puede quedar comprometida de forma permanente [1].
 - Hepatotoxicidad grave con tratamientos prolongados [1].
 - Neuropatía periférica, sobre todo con insuficiencia renal, diabetes, alcoholismo o edad avanzada [1].
+- Interrumpir ante los primeros síntomas pulmonares, hepáticos, de alergia o neurológicos, como hormigueo: el daño puede ser irreversible [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
-La ficha técnica consultada no destaca interacciones de manejo frecuente; los alimentos aumentan su absorción [1]. Revisar siempre la función renal y otros fármacos con potencial neurotóxico o hepatotóxico.
+Los antiácidos con trisilicato de magnesio reducen su absorción: separar al menos 2 horas. El probenecid reduce su eliminación renal. La acetazolamida y lo que alcaliniza la orina (citrato de potasio, bicarbonato de sodio) reducen su actividad, y las quinolonas pueden ser antagónicas: evitar la combinación. Los alimentos aumentan su absorción [1]. Revisar siempre la función renal y otros fármacos con potencial neurotóxico o hepatotóxico.
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -86,3 +88,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Nitrofurantoína](/vademecum/nitrofurantoina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Furantoína 50 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html](https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html)

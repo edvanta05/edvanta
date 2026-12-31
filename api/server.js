@@ -663,6 +663,16 @@ async function start() {
         } catch (e) {
           console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se ordenaron las capacitaciones reimportadas', error: e.message }));
         }
+        // Cursos del catálogo que una institución tiene incluidos (Pharmarket):
+        // se asignan a su equipo una sola vez y sin correos.
+        try {
+          const { asignarCursosIncluidos } = await import('./lib/aula/cursos-de-institucion.js');
+          await asignarCursosIncluidos(aulaDb, {
+            log: (x) => console.log(JSON.stringify({ level: x.level || 'info', ns: 'aula', ...x })),
+          });
+        } catch (e) {
+          console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se asignaron los cursos incluidos', error: e.message }));
+        }
         // Certificados pagados de cursos completos que nadie emitió: se emiten ya.
         try {
           const { emitirPagadosPendientes } = await import('./lib/aula/certificado-automatico.js');

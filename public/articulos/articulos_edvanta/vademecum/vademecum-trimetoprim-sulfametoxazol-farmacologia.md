@@ -38,20 +38,20 @@ Dentro de Antibióticos de uso ambulatorio y hospitalario, Trimetoprim/sulfameto
 
 ## Farmacoquímica y farmacodinamia
 
-El sulfametoxazol es la N1-(5-metil-3-isoxazolil)sulfanilamida (C10H11N3O3S, peso molecular 253,28) y el trimetoprim es la 2,4-diamino-5-(3,4,5-trimetoxibencil)pirimidina (C14H18N4O3, peso molecular 290,3) [2-4].
+El sulfametoxazol es la N1-(5-metil-3-isoxazolil)sulfanilamida (C10H11N3O3S, peso molecular 253,28) y el trimetoprim es la 2,4-diamino-5-(3,4,5-trimetoxibencil)pirimidina (C14H18N4O3, peso molecular 290,3) [1,2,3].
 
-El sulfametoxazol compite con el ácido para-aminobenzoico (PABA) y el trimetoprim inhibe la dihidrofolato reductasa: cada uno bloquea un paso distinto de la misma vía [1].
+El sulfametoxazol compite con el ácido para-aminobenzoico (PABA) y el trimetoprim inhibe la dihidrofolato reductasa: cada uno bloquea un paso distinto de la misma vía [4].
 
-El sulfametoxazol inhibe de forma competitiva la utilización del PABA en la síntesis del dihidrofolato, con efecto bacteriostático [1]. El trimetoprim inhibe de forma reversible la dihidrofolato reductasa bacteriana, que convierte el dihidrofolato en tetrahidrofolato [1].
+El sulfametoxazol inhibe de forma competitiva la utilización del PABA en la síntesis del dihidrofolato, con efecto bacteriostático [4]. El trimetoprim inhibe de forma reversible la dihidrofolato reductasa bacteriana, que convierte el dihidrofolato en tetrahidrofolato [4].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Farmacocinética
 
-- Semivida del trimetoprim: 8,6 a 17 horas con función renal normal [1].
-- El aclaramiento renal del sulfametoxazol disminuye en personas mayores [1].
-- Ambos atraviesan la placenta; el sulfametoxazol compite con la bilirrubina por la albúmina [1].
-- La rifampicina acorta la semivida del trimetoprim [1].
+- Semivida del trimetoprim: 8,6 a 17 horas con función renal normal [4].
+- El aclaramiento renal del sulfametoxazol disminuye en personas mayores [4].
+- Ambos atraviesan la placenta; el sulfametoxazol compite con la bilirrubina por la albúmina [4].
+- La rifampicina acorta la semivida del trimetoprim [4].
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 
@@ -91,3 +91,10 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Trimetoprim/sulfametoxazol](/vademecum/trimetoprim-sulfametoxazol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Bactrim DS (sulfamethoxazole and trimethoprim) tablet [Internet]. Bethesda (MD): NLM; [actualizado 1 ene 2025; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f59d0c04-9c66-4d53-a0e1-cb55570deb62](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f59d0c04-9c66-4d53-a0e1-cb55570deb62)
+2. National Center for Biotechnology Information. PubChem Compound Summary for CID 5329, Sulfamethoxazole [Internet]. Bethesda (MD): National Library of Medicine (US); [citado 12 nov 2026]. Disponible en: [https://pubchem.ncbi.nlm.nih.gov/compound/5329](https://pubchem.ncbi.nlm.nih.gov/compound/5329)
+3. National Center for Biotechnology Information. PubChem Compound Summary for CID 5578, Trimethoprim [Internet]. Bethesda (MD): National Library of Medicine (US); [citado 12 nov 2026]. Disponible en: [https://pubchem.ncbi.nlm.nih.gov/compound/5578](https://pubchem.ncbi.nlm.nih.gov/compound/5578)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Septrin 80 mg/400 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/58501/FT_58501.html](https://cima.aemps.es/cima/dochtml/ft/58501/FT_58501.html)

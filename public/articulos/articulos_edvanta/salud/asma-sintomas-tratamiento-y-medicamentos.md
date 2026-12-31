@@ -1,189 +1,157 @@
-El asma es una enfermedad crónica que inflama y estrecha las vías respiratorias, y por eso aparecen silbidos al respirar, falta de aire, opresión en el pecho y tos. No se cura, pero la mayoría de las personas con asma hace una vida normal cuando el tratamiento y el autocuidado son los adecuados. El error más frecuente, y el más costoso, es usar solo el inhalador de rescate y dejar el de control: el de rescate alivia la crisis, el de control es el que evita que vuelva. Esta guía explica los desencadenantes, cómo se diagnostica, en qué se diferencian los dos inhaladores, cómo usarlos para que el medicamento llegue al pulmón y qué hacer cuando una crisis no cede.
+El asma es una inflamación crónica de los bronquios que va y viene: hay días sin nada y días con silbidos, tos o falta de aire [1]. Se controla con un inhalador que desinflama. Usar solo el de alivio, como el salbutamol, ya no se recomienda porque deja la inflamación sin tratar [2].
 
 > **En resumen**
-> - El asma inflama y estrecha las vías respiratorias: da silbidos al respirar, falta de aire, opresión en el pecho y tos [1].
-> - Las crisis las disparan desencadenantes: ácaros, mascotas, polen, moho, humo de cigarrillo, contaminación, clima frío, infecciones respiratorias, ejercicio y emociones fuertes [1].
-> - Hay dos clases de medicamento: los de control, que se usan todos los días aunque te sientas bien, y los de alivio rápido o rescate, para los síntomas [1].
-> - Si usas el inhalador de rescate dos veces por semana o más, el asma puede no estar controlada: coméntalo con tu médico [1].
-> - Si usas mal el inhalador llega menos medicamento al pulmón y la mayor parte se queda en la boca; la inhalocámara ayuda a que llegue más [2].
+> - Toda persona con asma desde los 6 años debe recibir un tratamiento que incluya un corticoide inhalado [2].
+> - El plan preferido para adultos y adolescentes usa un inhalador que une corticoide y formoterol [2].
+> - Si necesitas salbutamol más de dos veces por semana, tu asma no está controlada del todo [2].
+> - Pide un plan de acción escrito y que te vean usar el inhalador.
+> - Labios morados, confusión o no poder hablar por el ahogo: llama al 123.
 
-## Qué es el asma
+## ¿Te confirmaron el asma con una prueba?
 
-El asma es una enfermedad crónica en la que las vías respiratorias de los pulmones se hinchan y se estrechan. Una crisis ocurre cuando ese revestimiento inflamado se estrecha todavía más y los músculos que rodean las vías respiratorias se cierran, así que pasa menos aire [1].
+Es una pregunta útil desde el primer día. El asma se confirma con historia clínica y con una prueba de función pulmonar, como la espirometría o el flujo pico, antes y después de un broncodilatador [2]. Un resultado normal en un día bueno no la descarta; puede repetirse.
 
-Los síntomas cambian de una persona a otra: puedes tenerlos casi todo el tiempo o solo con la actividad física. La mayoría de las personas tienen crisis separadas por períodos sin síntomas, y en algunas la tos o los silbidos son el síntoma principal [1].
-
-Una crisis puede durar de minutos a días, y puede empezar de repente o ir creciendo en varias horas. No existe cura, y a veces los síntomas disminuyen con el tiempo, sobre todo en los niños [1].
+Si te trataron primero por una crisis, pregunta cuándo te harán la prueba. Cuenta también en qué trabajas. Hay asma causada por sustancias del trabajo, y se trata de otra manera: hay que encontrar la causa y retirarse de ella [2].
 
 ## Síntomas del asma
 
-Los síntomas varían de una persona a otra y pueden aparecer solo con la actividad física o casi todos los días [1]. Los más comunes son:
+Silbidos al respirar, falta de aire, opresión en el pecho y tos, a menudo de noche o con el ejercicio [1]. Los desencadenantes más comunes son virus respiratorios, ácaros, mascotas, polen, humo de cigarrillo, vapeo, ejercicio y estrés [2]. Están explicados uno por uno en [asma bronquial: síntomas y tratamiento](/articulos/asma-bronquial-sintomas-y-tratamiento). Algunos medicamentos también causan síntomas o crisis: los betabloqueadores y, en algunas personas, la aspirina y los antiinflamatorios como el ibuprofeno [2]. Di siempre que tienes asma antes de tomarlos; si ya usas un betabloqueador, no lo suspendas sin hablarlo.
 
-- Tos, con o sin flema [1]
-- Silbidos en el pecho al respirar (sibilancias) [1]
-- Falta de aire, que empeora con el ejercicio o la actividad [1]
-- Dolor u opresión en el pecho [1]
-- Dificultad para dormir por los síntomas en la noche [1]
-- Hundimiento de la piel entre las costillas al respirar (tiraje) [1]
+No es algo raro. En un estudio en seis ciudades colombianas, 12 % de las personas tuvo síntomas de asma en el último año, y casi la mitad de ellas necesitó urgencias u hospitalización [3]. Muchas de esas visitas se pueden evitar con un buen control.
 
-## Señales de alarma: cuándo consultar
+Dos grupos de medicamentos merecen atención. A algunas personas la aspirina y otros antiinflamatorios les provocan crisis, y los betabloqueadores también pueden hacerlo [2]. Di siempre que tienes asma cuando te formulen algo para el dolor, la presión, el corazón o los ojos.
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+## Mide tu control en cuatro preguntas
 
-- Dificultad para respirar muy intensa, o en reposo, o una crisis que necesita más medicamento del recomendado y no cede [1]
-- Labios o cara de color azulado [1]
-- No poder hablar en frases completas por la falta de aire [1]
-- Somnolencia o confusión durante una crisis [1]
-- Dolor fuerte en el pecho, pulso muy rápido o angustia intensa por la falta de aire [1]
+Piensa en las últimas cuatro semanas:
 
-Si es una emergencia, llama a la línea 123.
+1. ¿Tuviste síntomas de día más de dos veces por semana?
+2. ¿Te despertaste alguna noche por el asma?
+3. ¿Necesitaste salbutamol más de dos veces por semana?
+4. ¿Dejaste de hacer algo por el asma?
 
-## Causas y factores de riesgo
+Ningún «sí»: bien controlada. Uno o dos: control parcial. Tres o cuatro: no controlada [2]. La pregunta 3 no cuenta si tu inhalador de alivio es corticoide con formoterol.
 
-- La causa de los síntomas es la inflamación de las vías respiratorias; las crisis las disparan los desencadenantes [1]
-- Muchas personas con asma tienen antecedentes personales o familiares de alergia, como rinitis alérgica o eccema; otras no tienen ninguno [1]
-- El humo del cigarrillo, propio o ajeno, y la contaminación irritan las vías respiratorias [1]
-- Algunos medicamentos pueden desencadenar síntomas, como el ácido acetilsalicílico y otros antiinflamatorios no esteroides [1]
-- En el trabajo, el polvo de madera o de granos, la caspa de animales, los hongos y ciertos químicos pueden causar asma ocupacional [1]
+Mira también cuántos inhaladores gastas. Tres o más frascos de salbutamol al año indican más riesgo de una crisis, aunque te sientas bien [2].
 
-## Cómo se diagnostica
+## Tratamiento del asma: dos caminos
 
-- Historia clínica y preguntas sobre los síntomas, cuándo aparecen y qué los dispara [1]
-- Auscultación de los pulmones con el fonendoscopio, donde se pueden oír silbidos [1]
-- Pruebas de función pulmonar, incluida la medición del flujo máximo [1]
-- Pruebas de alergia en la piel o en la sangre, para saber si reaccionas a sustancias concretas [1]
-- Radiografía o tomografía de tórax, sobre todo para descartar otras enfermedades: en una crisis de asma suelen salir normales [1]
+**Camino preferido.** Un solo inhalador con corticoide y formoterol. Se usa al sentir síntomas y, si hace falta, también todos los días. Reduce las crisis graves frente a los planes con salbutamol [2].
 
-## Tratamiento del asma
+**Camino alternativo.** Un inhalador de control con corticoide y otro de alivio aparte. Funciona si usas el de control tal como te lo formularon.
 
-Los objetivos del tratamiento son controlar la inflamación de las vías respiratorias, limitar la exposición a lo que dispara los síntomas y que puedas hacer tus actividades normales sin síntomas de asma [1]. Estos son sus pilares:
+No todos los inhaladores con corticoide sirven para aliviar una crisis. Tiene que contener formoterol. Pregunta cuál es el tuyo y escríbelo en la caja: «alivio», «todos los días» o «los dos».
 
-**Medicamentos de control, todos los días.** Son los que previenen las crisis. Se usan a diario, también cuando te sientes bien, y pueden tardar hasta un mes en hacer todo su efecto [1].
-
-**Medicamentos de alivio rápido o de rescate.** Abren las vías respiratorias en minutos. Se usan durante los síntomas o justo antes de la actividad física, cuando el médico lo indica, y no reemplazan al de control [1].
-
-**Evitar los desencadenantes.** Saber qué dispara tus crisis y reducir la exposición es parte del tratamiento, no un añadido [1].
-
-**Plan de acción escrito.** Tu médico te lo entrega por escrito: cómo tomar los medicamentos cuando estás estable, cuáles son tus desencadenantes y cómo evitarlos, y cómo reconocer que el asma está empeorando, qué hacer y cuándo comunicarte con él [1].
-
-**Atención de una crisis grave.** Una crisis grave necesita valoración médica y a veces hospitalización, con oxígeno, apoyo para respirar y medicamentos por vena o por nebulizador [1].
+El tratamiento se revisa entre uno y tres meses después de empezar, y dentro de la semana siguiente a una crisis [2]. Si pasas dos o tres meses muy bien, tu médico puede bajarlo. Antes de subirlo, primero se revisa la técnica.
 
 ## Medicamentos para el asma
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+| Para qué | Ejemplos | Lo que conviene saber |
+|---|---|---|
+| Desinflamar | Budesonida, beclometasona, fluticasona | Enjuágate la boca y escupe: evita hongos y ronquera [2] |
+| Desinflamar y abrir | Budesonida con formoterol, fluticasona con salmeterol | El broncodilatador de acción larga no se usa solo en el asma |
+| Aliviar rápido | [Salbutamol](/articulos/salbutamol-para-que-sirve) | Puede dar temblor y palpitaciones [4] |
+| Apoyo en pastilla | Montelukast | Menos eficaz que el corticoide inhalado. Avisa si hay cambios de ánimo o de conducta, tristeza o ideas de hacerse daño [2,5] |
+| Crisis fuerte | [Prednisona](/articulos/prednisona-para-que-sirve) o prednisolona por unos días | No es un medicamento de alivio rápido [6] |
 
-### Inhalador de control: corticoide inhalado
+Si te formularon prednisona más de una vez en el último año, pide que te vea un especialista [2]. Repetirla tiene efectos en todo el cuerpo y es señal de que el plan debe cambiar.
 
-Es el pilar del tratamiento: desinflama las vías respiratorias y se usa todos los días, también cuando te sientes bien. Después de usarlo, enjuágate la boca con agua, haz gárgaras y escupe.
+### Asma grave: los biológicos
 
-- Budesonida
-- Beclometasona
-- Fluticasona
-- Mometasona
+Cuando las crisis siguen con un tratamiento alto y bien usado, el especialista estudia qué tipo de inflamación hay. Según el resultado puede agregar un biológico: omalizumab [7], mepolizumab [8], benralizumab [9], dupilumab [10] o tezepelumab [11]. Son inyecciones que se suman a los inhaladores, no los reemplazan.
 
-### Inhalador de control: broncodilatador de acción prolongada
+Diferencias entre aparatos y dudas de uso en [inhaladores para el asma](/articulos/inhaladores-para-el-asma-preguntas-frecuentes).
 
-Relajan los músculos de las vías respiratorias durante horas. En el asma no se usan solos: siempre acompañan a un corticoide inhalado, muchas veces en un mismo inhalador.
+## La técnica: lo que más se corrige en consulta
 
-- Salmeterol
-- Formoterol
+Lleva tus inhaladores a cada cita y úsalos delante de quien te atiende. Con un inhalador de aerosol y espaciador:
 
-### Inhalador de rescate: broncodilatador de acción corta
+1. Agítalo y conéctalo al espaciador.
+2. Bota el aire con suavidad.
+3. Pon la boquilla entre los dientes y cierra los labios.
+4. Dispara una vez, inhala lento y aguanta la respiración.
+5. Si es corticoide, enjuágate la boca y escupe el agua [12].
 
-Alivia los síntomas en minutos durante una crisis. En las fuentes en inglés el salbutamol aparece como albuterol. Si lo necesitas dos veces por semana o más, pide cita: el asma puede no estar controlada [1].
+Los inhaladores de polvo seco no llevan espaciador [12]. Con ellos se inhala rápido y profundo.
 
-- [Salbutamol: para qué sirve y cómo usarlo](/articulos/salbutamol-para-que-sirve)
-- Terbutalina
+## Cuándo consultar y cuándo ir a urgencias
 
-### Corticoide en pastillas para una crisis que no cede
+**Llama al 123 o ve a urgencias** si:
 
-No es un medicamento de rescate: el médico lo formula por unos días, casi siempre entre 7 y 14, cuando los síntomas se agravan [3].
+- Te cuesta caminar o hablar por la falta de aire.
+- Los labios o las uñas se ven morados o grises.
+- La piel del pecho o del cuello se hunde al respirar.
+- Hay confusión o somnolencia [13].
+- El inhalador de alivio no hace efecto o el alivio dura muy poco.
 
-- [Prednisona: para qué sirve y efectos secundarios](/articulos/prednisona-para-que-sirve)
-- Prednisolona
-- Metilprednisolona
+Mientras llega la ayuda, siéntate derecho y sigue tu plan de acción. No te quedes solo.
 
-## Asma: el tratamiento en Colombia
+**Pide cita esta semana** si te despertaste por el asma, si necesitas más el inhalador de alivio o si acabas de salir de urgencias.
 
-En Colombia, el asma se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+### Qué debe decir tu plan de acción
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+Cabe en una hoja. Qué usas cada día, cómo reconocer que empeoras, qué cambias en ese caso y cuándo buscar ayuda. Fírmalo con tu médico, tómale una foto y compártelo con tu familia, el colegio o el trabajo.
 
-## Vivir con el asma
+## Embarazo, niños y ejercicio
 
-- Usa el inhalador de control todos los días, también cuando te sientes bien: es el que evita las crisis, aunque no lo sientas trabajar [1].
-- Lleva tus inhaladores a la cita y pide que te revisen la técnica: si usas mal el inhalador, llega menos medicamento a los pulmones y la mayor parte se queda en la boca [2].
-- Si tienes inhalocámara (espaciador), úsala: ayuda a que llegue más medicamento a las vías respiratorias. Agita el inhalador, bota el aire, inhala despacio mientras disparas, aguanta la respiración contando hasta diez y al terminar enjuágate la boca, haz gárgaras y escupe [2].
-- Ten tu plan de acción escrito a la mano, aprende a leer tu flujo máximo y asegúrate de que tu familia, tu colegio o tu trabajo sepan qué hacer [1].
-- Saca el humo de cigarrillo de la casa: es lo más importante que puede hacer una familia por alguien con asma, y fumar afuera no basta, porque el humo llega en la ropa y el cabello [1].
+- **Embarazo:** no suspendas ni bajes el inhalador con corticoide. Tratar el asma protege a la mamá y al bebé, y se controla cada cuatro a seis semanas [2].
+- **Niños:** los síntomas pueden mejorar al crecer, pero el asma puede volver [2]. Las dosis y los aparatos son distintos a los de un adulto.
+- **Ejercicio:** una de las metas es que puedas hacerlo. Si te da asma al entrenar, el plan se ajusta.
+- **Vacunas:** mantén al día las respiratorias, como influenza y neumococo [2]. En Colombia, el asma está entre las enfermedades incluidas en la vacunación contra la influenza de 2026 [14].
 
-## Si cuidas a alguien con asma
+## Si no te entregan el inhalador
 
-- Aprende a reconocer una crisis y lo que dice el plan de acción escrito: dónde está, qué medicamento usar y cuándo llamar al médico [1].
-- Revisa con la persona la técnica del inhalador y el uso de la inhalocámara: si no se usa bien, el medicamento se queda en la boca y no llega al pulmón [2].
-- Ayuda a que el inhalador de control no se abandone en los días buenos y a que no se acabe sin que haya otro: muchos traen contador de dosis [2].
-- Si vives con la persona, no fumes dentro de la casa ni cerca de ella: eliminar el humo del tabaco del hogar es la medida más importante que puede tomar una familia [1].
+El asma no da espera. Si la farmacia no tiene el inhalador completo, lo pendiente debe llegar en máximo 48 horas a tu casa o trabajo, cuando lo autorices [15]. Si te cambian el aparato, no te vayas sin que te enseñen a usarlo: dos inhaladores con el mismo medicamento pueden usarse de forma distinta. Ante una negativa, reclama en tu EPS y luego en la Supersalud, 01 8000 513 700 [16].
 
-## Prevención y detección temprana
+## Lista para tu cita
 
-- Cubre las camas con fundas antialérgicas para reducir la exposición a los ácaros del polvo [1]
-- Quita los tapetes de las alcobas y aspira con frecuencia [1]
-- Mantén baja la humedad y arregla las filtraciones para reducir el moho, y usa productos de limpieza y detergentes sin fragancia [1]
-- Si no puedes sacar la mascota de la casa, que al menos no entre a la alcoba, y cambia con frecuencia los filtros de la calefacción o el aire acondicionado [1]
-- Elimina el humo de tabaco de la casa y evita en lo posible la contaminación, el polvo industrial y otros vapores irritantes [1]
+- [ ] Mis respuestas a las cuatro preguntas de control.
+- [ ] Cuántos inhaladores de alivio gasté en el último año.
+- [ ] Mis inhaladores y el espaciador, para revisar la técnica.
+- [ ] ¿Me sirve un inhalador único de corticoide con formoterol?
+- [ ] Mi plan de acción por escrito.
 
-## Lista para tu próxima cita
+En la [comunidad de asma](/comunidades/asma) se habla de técnica, desencadenantes y miedo a la crisis. Si la ansiedad te acompaña, existe la [comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio).
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Anoté cuántas veces por semana usé el inhalador de rescate y si me despierto en la noche por el asma.
-- [ ] Llevo mis inhaladores y la inhalocámara para que me revisen la técnica.
-- [ ] Tengo mi plan de acción por escrito, o lo voy a pedir en esta cita.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
-
-## Acompañamiento de Edvanta Contigo
-
-No tienes que entender todo esto en soledad.
-
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de asma](/comunidades/asma).** Para la técnica de inhalación, el control del día a día, los desencadenantes y el miedo a la crisis, con moderación profesional y reglas claras.
-- **[Comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio).** Para la ansiedad y el insomnio que pueden acompañar una enfermedad crónica: herramientas y acompañamiento con reglas claras.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con asma? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Problemas farmacoterapéuticos](/guia/problemas-farmacoterapeuticos) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
 ### ¿El asma se cura?
 
-No tiene cura. Los síntomas a veces disminuyen con el tiempo, sobre todo en los niños, y la mayoría de las personas con asma hace una vida normal con el cuidado personal y el tratamiento médico adecuados [1].
+No hay cura, pero la mayoría de las personas lleva una vida normal con el tratamiento adecuado [1]. Pasar años sin síntomas es posible, y aun así puede reaparecer.
 
-### ¿Cuál es la diferencia entre el inhalador de rescate y el de control?
+### ¿Puedo usar solo salbutamol si me da asma de vez en cuando?
 
-El de rescate abre las vías respiratorias en minutos y se usa durante los síntomas. El de control desinflama y se usa todos los días, también cuando te sientes bien, para que las crisis no aparezcan. Usar solo el de rescate deja el asma sin controlar: si lo necesitas dos veces por semana o más, coméntaselo a tu médico [1].
+La recomendación actual es que no sea tu único tratamiento. Incluso con pocos síntomas suele haber inflamación, y usar solo salbutamol se asocia con más crisis y más riesgo de morir por asma [2]. No lo dejes: pide cita para agregar lo que falta.
 
-### ¿Para qué sirve la inhalocámara o espaciador?
+### ¿El inhalador crea dependencia?
 
-Muchas personas usan mal el inhalador de dosis medida, y entonces llega menos medicamento a los pulmones y la mayor parte se queda en la parte de atrás de la boca. La inhalocámara ayuda a que llegue más medicamento a las vías respiratorias. No se necesita con los inhaladores de polvo seco [2].
+No. Necesitarlo cada vez más significa que el asma está empeorando, no que te hayas vuelto adicto. Es motivo para consultar.
 
-### ¿Qué es un plan de acción para el asma?
+### ¿Los inhaladores con corticoide engordan?
 
-Es un documento escrito que te da tu médico con tres cosas: cómo tomar los medicamentos cuando estás estable, cuáles son tus desencadenantes y cómo evitarlos, y cómo reconocer que el asma está empeorando, qué hacer y cuándo comunicarte con él [1].
+En dosis bajas la mayoría de las personas no nota efectos en el cuerpo [2]. Lo más común es local: ronquera u hongos en la boca. Los efectos generales se asocian con dosis altas por mucho tiempo.
 
-## Fuentes
+### ¿Sirven las nebulizaciones en casa?
 
-1. MedlinePlus en español. Asma (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000141.htm)
-2. MedlinePlus en español. Cómo usar un inhalador con espaciador (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000042.htm)
-3. MedlinePlus en español. Fármacos de alivio rápido para el asma (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000008.htm)
-4. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Para la mayoría de las crisis leves, el inhalador con espaciador es la forma habitual de tratarlas [2]. Consulta antes de comprar un nebulizador: usar en casa salbutamol nebulizado se asocia con más riesgo de morir por asma [2]. Si ya te lo formularon, no lo dejes: pregunta en tu próxima cita y ve a urgencias si no te alivia.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Asma; [revisado el 1 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000141.htm)
+2. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention, 2026 [Internet]. GINA; 2026 [citado 31 dic 2026]. Disponible en: [ginasthma.org](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf)
+3. Dennis RJ, Caraballo L, García E, Rojas MX, Rondon MA, Pérez A, et al. Prevalence of asthma and other allergic conditions in Colombia 2009-2010: a cross-sectional study. BMC Pulm Med. 2012;12:17. doi: [10.1186/1471-2466-12-17](https://doi.org/10.1186/1471-2466-12-17). PMID: [22551171](https://pubmed.ncbi.nlm.nih.gov/22551171/).
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ventolin 100 microgramos/inhalación suspensión para inhalación en envase a presión (salbutamol) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/53010/FT_53010.html)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Singulair 10 mg comprimidos recubiertos con película (montelukast) [Internet]. Madrid: AEMPS; actualizada en octubre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/61980/FT_61980.html)
+6. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Fármacos de alivio rápido para el asma; [revisado el 27 feb 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000008.htm)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Xolair 150 mg solución inyectable (omalizumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/05319008/FT_05319008.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Nucala 100 mg solución inyectable en pluma precargada (mepolizumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1151043003/FT_1151043003.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Fasenra 30 mg solución inyectable en pluma precargada (benralizumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171252002/FT_1171252002.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Dupixent 300 mg solución inyectable en pluma precargada (dupilumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171229018/FT_1171229018.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tezspire 210 mg solución inyectable en pluma precargada (tezepelumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1221677003/FT_1221677003.html)
+12. MedlinePlus en español. Cómo usar un inhalador con espaciador [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); revisado el 27 de febrero de 2026 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000042.htm)
+13. MedlinePlus en español. Signos de un ataque de asma [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.) [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000062.htm)
+14. Ministerio de Salud y Protección Social (Colombia). Lineamiento nacional de vacunación contra la influenza estacional, cepa sur 2026 [Internet]. Bogotá: MinSalud; 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/lineamiento-nal-vacunacion-influenza-estacional-cepa-sur-2026.pdf)
+15. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+16. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)

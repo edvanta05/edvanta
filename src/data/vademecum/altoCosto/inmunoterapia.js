@@ -41,6 +41,10 @@ export const INMUNOTERAPIA = [
       'Vigilancia continuada al menos hasta 5 meses después de la última dosis [FT].',
       'Reacciones adversas cardíacas y pulmonares, sobre todo en combinación con ipilimumab [FT].',
       'Reacciones a la perfusión, incluidas reacciones graves [FT].',
+      'Enfermedad autoinmune previa: más riesgo de reacciones inmunorrelacionadas. También se han descrito diabetes con cetoacidosis y linfohistiocitosis hemofagocítica [FT].',
+      'Trasplantes: puede aumentar el rechazo de un órgano sólido y la enfermedad injerto contra huésped, a veces mortal, antes o después de un trasplante alogénico de progenitores hematopoyéticos [FT].',
+      'Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica, con casos mortales: se suspende de forma permanente [FT].',
+      'Miocarditis, miositis, rabdomiólisis y miastenia grave, solas o superpuestas, con casos mortales: ante síntomas del corazón, los músculos o la respiración se evalúa sin demora y se detiene el tratamiento [FT].',
       'Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [FT].',
     ],
     int: [
@@ -78,7 +82,7 @@ export const INMUNOTERAPIA = [
     ],
     pos: [
       ['Pauta habitual', '840 mg cada 2 semanas, 1.200 mg cada 3 semanas o 1.680 mg cada 4 semanas, según la indicación [FT]'],
-      ['Duración', 'Hasta progresión o toxicidad inmanejable; en el tratamiento adyuvante, un tiempo definido por la indicación [FT]'],
+      ['Duración', 'Hasta progresión o toxicidad inmanejable; en el tratamiento adyuvante del pulmón, 1 año, salvo recidiva o toxicidad [FT]'],
     ],
     adm: [
       'Lo inicia y supervisa un médico con experiencia en el tratamiento del cáncer [FT].',
@@ -87,6 +91,10 @@ export const INMUNOTERAPIA = [
     ],
     adv: [
       'Reacciones adversas inmunomediadas: se evalúan para confirmar la causa; según la gravedad, se interrumpe el tratamiento y se administran corticoides [FT].',
+      'Suspender de forma permanente ante cualquier reacción inmunomediada de grado 4 o de grado 3 que recurre (salvo endocrinopatías controladas con hormonas), miocarditis de grado 2 o más, y miastenia, síndrome de Guillain-Barré o meningoencefalitis de cualquier grado [FT].',
+      'Sospecha de síndrome de Stevens-Johnson o necrólisis epidérmica tóxica: interrumpir y remitir a un especialista; si se confirma, no reiniciar [FT].',
+      'Una enfermedad autoinmune previa puede aumentar el riesgo de reacciones inmunomediadas [FT].',
+      'La presentación intravenosa y la subcutánea no son intercambiables: verificar la etiqueta [FT].',
       'Tras mejorar a grado 1 o menos, los corticoides se reducen de forma gradual durante al menos 1 mes [FT].',
       'Reacciones relacionadas con la perfusión [FT].',
       'Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [FT].',
@@ -137,12 +145,14 @@ export const INMUNOTERAPIA = [
     adv: [
       'Reacciones adversas inmunomediadas: evaluar para confirmar la causa; según la gravedad, suspender e iniciar corticoides o terapia endocrina [FT].',
       'Tras mejorar a grado 1 o menos, reducir los corticoides de forma progresiva [FT].',
+      'Vigilar pulmón, hígado, intestino, riñón, piel, corazón, tiroides, suprarrenales, hipófisis y glucosa: puede debutar una diabetes tipo 1 con cetoacidosis y la miocarditis puede ser mortal [FT].',
       'Reacciones relacionadas con la perfusión [FT].',
+      'Anticoncepción eficaz durante el tratamiento y al menos 3 meses después de la última dosis; no se recomienda en el embarazo [FT].',
       'Trazabilidad: registrar la marca y el número de lote del producto administrado [FT].',
     ],
     int: [
       ANTICUERPO,
-      ['Corticoides sistémicos e inmunosupresores', 'Posible interferencia con su actividad si se usan antes de iniciar', 'No se recomiendan antes de comenzar, salvo dosis fisiológicas (hasta 10 mg/día de prednisona o equivalente) [FT]'],
+      ['Corticoides sistémicos e inmunosupresores', 'Posible interferencia con su actividad si se usan antes de iniciar', 'No se recomiendan antes de comenzar, salvo dosis fisiológicas (hasta 10 mg/día de prednisona o equivalente). Sí se usan después de iniciar para tratar las reacciones inmunomediadas [FT]'],
     ],
     est: [
       ['PACIFIC', '713 pacientes con CPNM localmente avanzado no resecable tras quimiorradioterapia con platino', 'Aleatorizado, doble ciego, controlado con placebo [FT]'],
@@ -176,14 +186,24 @@ export const INMUNOTERAPIA = [
     pos: [
       ['Melanoma, monoterapia', '3 mg/kg en 30 minutos cada 3 semanas, hasta un total de 4 dosis [FT]'],
       ['Melanoma, con nivolumab (desde 50 kg)', '3 mg/kg de ipilimumab con 1 mg/kg de nivolumab cada 3 semanas durante las 4 primeras dosis; después, nivolumab en monoterapia [FT]'],
+      ['Riñón y colorrectal con dMMR o MSI-H, con nivolumab', '1 mg/kg de ipilimumab cada 3 semanas, hasta 4 dosis; después, nivolumab en monoterapia [FT]'],
+      ['Pulmón no microcítico, mesotelioma y esófago, con nivolumab', '1 mg/kg de ipilimumab cada 6 semanas [FT]'],
+      ['Hepatocarcinoma, con nivolumab', '3 mg/kg de ipilimumab con 1 mg/kg de nivolumab cada 3 semanas, hasta 4 dosis [FT]'],
+      ['Por toxicidad', 'No se reduce la dosis: se aplaza o se suspende de forma permanente según la gravedad [FT]'],
     ],
     adm: [
       'Lo inicia y supervisa un especialista con experiencia en el tratamiento del cáncer [FT].',
       'El paciente debe recibir el régimen de inducción completo (4 dosis) según la tolerancia [FT].',
       'Infusión intravenosa; las pautas de combinación con nivolumab varían según el tumor [FT].',
+      'Función hepática y tiroidea antes de iniciar y antes de cada dosis [FT].',
     ],
     adv: [
       'Reacciones adversas inmunorrelacionadas gastrointestinales, hepáticas, cutáneas, endocrinas y neurológicas: sin otra causa identificada, la diarrea, las heces con sangre o la elevación de pruebas hepáticas se consideran inmunorrelacionadas [FT].',
+      'Pueden ser mortales: colitis con perforación gastrointestinal, insuficiencia hepática, síndrome de Guillain-Barré y, con nivolumab, neumonitis y miocarditis. Ante una reacción grave se suspende el tratamiento y se dan corticoides sistémicos en dosis altas [FT].',
+      'Reacciones cutáneas graves: síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y DRESS [FT].',
+      'Endocrinas: hipofisitis, insuficiencia suprarrenal, alteraciones de la tiroides y diabetes con cetoacidosis [FT].',
+      'Riesgo de rechazo en receptores de un trasplante de órgano sólido [FT].',
+      'Función hepática y tiroidea antes de iniciar y antes de cada dosis [FT].',
       'Vigilancia continuada al menos hasta 5 meses después de la última dosis [FT].',
       'Con nivolumab: vigilar reacciones cardíacas y pulmonares, e interrumpir si son graves o recurrentes [FT].',
       'Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [FT].',

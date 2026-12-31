@@ -56,6 +56,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Si has tenido reacciones a la infusión, te pueden dar antes un antihistamínico, un antipirético o un corticoide, y bajar la velocidad de la infusión [1].
 - Pide que registren el nombre y el lote de cada infusión en tu historia clínica [1].
 - Lleva un diario de infusiones y síntomas: ayuda a evaluar la respuesta y a detectar reacciones.
+- Avisa si tomas cloroquina o si te van a aplicar procaína: no se deben usar al mismo tiempo porque pueden quitarle efecto [1].
 
 ## Embarazo y lactancia
 
@@ -80,7 +81,7 @@ En [Edvanta Contigo](/contigo) encuentras rutas educativas para pacientes y cuid
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Terapia de reemplazo enzimático](/guia/terapia-de-reemplazo-enzimatico).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Terapia de reemplazo enzimático](/guia/terapia-de-reemplazo-enzimatico) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -96,7 +97,7 @@ Una vez a la semana, por la vena.
 
 Para reducir las reacciones a la infusión, que son frecuentes al inicio del tratamiento.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Aldurazyme 100 U/ml concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/03253001/FT_03253001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aldurazyme 100 U/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/03253001/FT_03253001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

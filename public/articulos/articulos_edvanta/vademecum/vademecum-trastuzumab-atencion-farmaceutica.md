@@ -48,26 +48,30 @@ Según la ficha técnica europea, el trastuzumab está indicado en [1]:
 
 El trastuzumab tiene tres ensayos que definieron su lugar en la práctica:
 
+- Cáncer de mama metastásico: Slamon 2001.
+- Cáncer de mama precoz: HERA.
+- Cáncer gástrico: ToGA.
+
 En 469 pacientes con cáncer de mama metastásico HER2 positivo, añadir trastuzumab a la quimioterapia aumentó el tiempo medio hasta la progresión (7,4 frente a 4,6 meses) y la supervivencia global (25,1 frente a 20,3 meses) frente a la quimioterapia sola [2]. La cardiotoxicidad fue mayor en el brazo de trastuzumab, sobre todo con antraciclinas [2].
 
 El estudio HERA incluyó a 5.081 pacientes con cáncer de mama precoz HER2 positivo después de quimioterapia adyuvante. Un año de trastuzumab redujo el riesgo de recaída y mejoró la supervivencia libre de enfermedad frente a la observación [3].
 
 ## Situación regulatoria
 
-- Colombia: el trastuzumab tiene registro sanitario vigente; verificar la presentación, la vía y el titular en el CUM [5].
+- Colombia: el trastuzumab tiene registro sanitario vigente; verificar la presentación, la vía y el titular en el CUM [4].
 - Unión Europea: Herceptin está autorizado para cáncer de mama HER2 positivo y cáncer gástrico HER2 positivo [1].
 - Estados Unidos: la FDA tiene etiquetas vigentes de trastuzumab y de sus biosimilares; las indicaciones pueden variar [1].
 
 ## Atención farmacéutica
 
-Con el trastuzumab, la atención farmacéutica se centra en la confirmación de HER2, la función cardíaca, las reacciones de perfusión y la continuidad del tratamiento. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [6].
+Con el trastuzumab, la atención farmacéutica se centra en la confirmación de HER2, la función cardíaca, las reacciones de perfusión y la continuidad del tratamiento. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [5].
 
 | Necesidad | Qué revisar con el trastuzumab |
 | --- | --- |
 | Indicación | HER2 confirmado, contexto de la enfermedad, línea de tratamiento y combinación [1] |
 | Efectividad | Respuesta radiológica, síntomas, tolerancia y adherencia al esquema [1] |
 | Seguridad | Función cardíaca, reacciones de perfusión, toxicidad pulmonar, hemograma y embarazo [1] |
-| Adherencia | Traslados, costo, duración del tratamiento y miedo a la cardiotoxicidad [6] |
+| Adherencia | Traslados, costo, duración del tratamiento y miedo a la cardiotoxicidad [5] |
 
 | Categoría de PRF | Situación típica | Intervención |
 | --- | --- | --- |
@@ -75,16 +79,16 @@ Con el trastuzumab, la atención farmacéutica se centra en la confirmación de 
 | Reacción adversa | Descenso de la fracción de eyección | Suspender, reevaluar y coordinar con cardiología [1] |
 | Reacción adversa | Reacción durante la perfusión | Interrumpir o bajar el ritmo, tratar y documentar [1] |
 | Medicamento inefectivo | Progresión documentada | Revisar con el equipo y evitar toxicidad sin beneficio [1] |
-| Incumplimiento | Abandono por traslados, costo o miedo | Escuchar la experiencia y coordinar apoyo [6] |
+| Incumplimiento | Abandono por traslados, costo o miedo | Escuchar la experiencia y coordinar apoyo [5] |
 
 ## Experiencia farmacoterapéutica
 
-El trastuzumab se asocia con la esperanza de un tratamiento dirigido y con el miedo a “dañar el corazón”. Esa dualidad aparece en la consulta y explica muchas interrupciones [6,7].
+El trastuzumab se asocia con la esperanza de un tratamiento dirigido y con el miedo a “dañar el corazón”. Esa dualidad aparece en la consulta y explica muchas interrupciones [5,6].
 
 - El miedo a la cardiotoxicidad y a las ecocardiografías de control [1].
 - La experiencia de la primera perfusión: fiebre, escalofríos, nerviosismo o reacciones previas [1].
 - La duración del tratamiento y qué significa “un año” en el cáncer de mama precoz [1].
-- El costo, los traslados y la carga de las perfusiones cada 3 semanas [5].
+- El costo, los traslados y la carga de las perfusiones cada 3 semanas [4].
 - La información que ha recibido sobre HER2 y sobre por qué el medicamento es para su tumor [1].
 
 ## Cómo convertir la monografía en seguimiento
@@ -114,3 +118,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Trastuzumab](/vademecum/trastuzumab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Herceptin 150 mg polvo para concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/00145001/FT_00145001.html](https://cima.aemps.es/cima/dochtml/ft/00145001/FT_00145001.html)
+2. Slamon DJ, Leyland-Jones B, Shak S, Fuchs H, Paton V, Bajamonde A, et al. Use of chemotherapy plus a monoclonal antibody against HER2 for metastatic breast cancer that overexpresses HER2. N Engl J Med. 2001;344(11):783-92. doi: [10.1056/NEJM200103153441101](https://doi.org/10.1056/NEJM200103153441101). PMID: [11248153](https://pubmed.ncbi.nlm.nih.gov/11248153/).
+3. Piccart-Gebhart MJ, Procter M, Leyland-Jones B, Goldhirsch A, Untch M, Smith I, et al. Trastuzumab after adjuvant chemotherapy in HER2-positive breast cancer. N Engl J Med. 2005;353(16):1659-72. doi: [10.1056/NEJMoa052306](https://doi.org/10.1056/NEJMoa052306). PMID: [16236737](https://pubmed.ncbi.nlm.nih.gov/16236737/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

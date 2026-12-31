@@ -44,15 +44,26 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Desde la primera dosis puede causar un síndrome de lisis tumoral grave, incluso mortal. Exige evaluar el riesgo, hidratación, antihiperuricémicos, aumento gradual de la dosis y controles de laboratorio [1].
+- Neutropenia e infecciones [1].
+- Mujeres: anticoncepción muy eficaz durante el tratamiento y 30 días después; con anticonceptivos hormonales, añadir un método de barrera [1].
+- En LLC, contraindicado con inhibidores potentes del CYP3A al inicio y durante el ajuste de dosis [1].
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Venetoclax](/vademecum/venetoclax).
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inhibidores potentes del CYP3A (ketoconazol, claritromicina, ritonavir) | Aumentan mucho la exposición y el riesgo de lisis tumoral | En LLC, contraindicados al inicio y en el ajuste de dosis [1] |
+| Inhibidores potentes del CYP3A (ketoconazol, itraconazol, voriconazol, posaconazol, claritromicina, ritonavir) | Aumentan mucho la exposición y el riesgo de lisis tumoral | En LLC, contraindicados al inicio y en el ajuste de dosis; en las demás fases y en leucemia mieloide aguda, el especialista reduce la dosis de venetoclax [1] |
+| Inhibidores moderados del CYP3A (ciprofloxacino, diltiazem, eritromicina, fluconazol, verapamilo) | Aumentan la exposición y el riesgo de lisis tumoral | En LLC, evitarlos al inicio y en el ajuste de dosis; si no hay alternativa, reducir la dosis de venetoclax al menos a la mitad [1] |
 | Hierba de San Juan | Reduce la exposición | Contraindicada [1] |
+| Inductores potentes o moderados del CYP3A (rifampicina, carbamazepina, fenitoína, efavirenz) | Reducen la exposición y la eficacia | Evitarlos [1] |
 | Pomelo, naranjas amargas y carambola | Aumentan la exposición | Evitarlos [1] |
+| Warfarina | Puede aumentar su concentración | Controlar el INR de cerca [1] |
+| Digoxina, dabigatrán y otros sustratos de la glicoproteína P de margen estrecho | Puede aumentar su concentración | Evitar; si es necesario, precaución y separar las tomas lo máximo posible [1] |
+| Vacunas vivas | Riesgo de infección | No administrarlas durante el tratamiento ni después, hasta que se recuperen los linfocitos B [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -61,6 +72,9 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la neutropenia, la diarrea, las náuseas, la anemia, las infecciones respiratorias, el cansancio y alteraciones de electrolitos [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre, escalofríos, náuseas, vómito, confusión, falta de aire, convulsiones, latidos irregulares, orina oscura o turbia, cansancio inusual o dolor muscular en los primeros días: pueden ser signos de lisis tumoral
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -95,3 +109,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Venetoclax](/vademecum/venetoclax), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Venclyxto 100 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/161138005/FT_161138005.html](https://cima.aemps.es/cima/dochtml/ft/161138005/FT_161138005.html)

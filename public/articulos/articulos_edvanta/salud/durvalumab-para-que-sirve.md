@@ -5,7 +5,7 @@ El durvalumab es una inmunoterapia: un anticuerpo monoclonal que bloquea el PD-L
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la tos, las infecciones respiratorias y la diarrea, entre otros.
-> - Puede afectar el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - Puede dañar al feto y no se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 3 meses después.
 
 ## Para qué sirve el durvalumab
 
@@ -54,6 +54,7 @@ Busca atención de inmediato si tienes [1]:
 - Piel u ojos amarillos, orina oscura o sangrado fácil
 - Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
 - Erupción extensa, ampollas o llagas en la boca
+- Debilidad muscular, hormigueo que avanza, párpados caídos, confusión o rigidez de cuello
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -65,7 +66,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede afectar el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y unos meses después. La decisión sobre la lactancia se toma con el médico [1].
+Puede dañar al feto y no se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y al menos 3 meses después. La decisión sobre la lactancia se toma con el médico [1].
 
 ## Durvalumab en Colombia
 
@@ -108,7 +109,7 @@ La tos es frecuente, pero también puede indicar inflamación del pulmón. Consu
 
 Los dos bloquean el PD-L1, pero están aprobados para indicaciones y esquemas distintos.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Imfinzi 50 mg/ml concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1181322001/FT_1181322001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imfinzi 50 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1181322001/FT_1181322001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

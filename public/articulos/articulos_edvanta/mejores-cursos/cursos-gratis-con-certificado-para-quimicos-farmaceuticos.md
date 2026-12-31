@@ -1,126 +1,132 @@
 # Cursos gratis con certificado para químicos farmacéuticos en Colombia (2026)
 
-«Gratis con certificado» es probablemente la búsqueda más común de quien quiere fortalecer su hoja de vida. La realidad tiene matices: en casi todas las plataformas el contenido es gratuito y el certificado tiene costo, y lo que de verdad importa es que el curso enseñe lo que piden las vacantes. Esta guía reúne las mejores opciones para químicos farmacéuticos, regentes y estudiantes, con lo que cuesta cada cosa explicado sin letra pequeña.
+Sí hay cursos gratis con certificado incluido para químicos farmacéuticos: los del Campus Virtual de la OPS [1], los cursos cortos del SENA [2] y el virtual de 50 horas del SG-SST [3]. En Edutin estudias sin pagar, pero el certificado cuesta. En Edvanta solo es gratis la primera unidad.
 
 > **En resumen**
 >
-> - Edvanta: 61 cursos de formación farmacéutica con la primera unidad gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
-> - Edutin Academy: cursos gratuitos de calidad, datos, SST e idiomas, con certificado de pago.
-> - Coursera: cursos internacionales, la mayoría en inglés, con modelos de acceso que varían por curso.
-> - El curso virtual de 50 horas del SG-SST es gratuito por ley y lo ofrecen las ARL.
+> - Todo gratis, también el certificado: OPS, SENA y curso de 50 horas del SG-SST.
+> - Contenido gratis y certificado de pago: Edutin.
+> - Primera unidad gratis y curso completo pago, con certificado incluido: Edvanta.
+> - Casi siempre de pago: Coursera, con condiciones que cambian por curso.
 
-## Primero: qué significa «gratis con certificado»
+## ¿Qué significa «gratis con certificado»?
 
-| Modelo | Qué es gratis | Qué se paga |
+| Modelo | Qué no pagas | Qué pagas | Dónde |
+|---|---|---|---|
+| Gratis completo | Curso y certificado | Nada | OPS, SENA, curso de 50 horas |
+| Contenido gratis | Las clases | El certificado, si lo quieres | Edutin |
+| Prueba gratis | La primera unidad | El curso, con certificado incluido | Edvanta |
+| Por suscripción o curso | Depende del curso | El programa y el certificado | Coursera |
+
+Antes de invertir veinte horas, mira en qué fila está el curso. Ahorra más de una decepción.
+
+## Cursos gratis con certificado incluido
+
+### Campus Virtual de Salud Pública de la OPS
+
+Es la opción que más recomendamos revisar primero. La OPS informa que todos sus cursos, materiales y certificados son gratuitos [1]. Estos se pueden hacer a tu ritmo:
+
+| Curso de autoaprendizaje | Horas | Para quién sirve más |
 |---|---|---|
-| Primera unidad gratis, curso completo de pago | La primera unidad de cada curso | El curso completo con su certificado |
-| Vista previa | Parte del material | El curso completo y el certificado |
-| Gratis por norma | Todo, incluido el certificado | Nada |
+| Medicamentos antihipertensivos, iniciativa HEARTS [4] | 16 | Farmacia clínica y ambulatoria |
+| Cuidado de personas con diabetes tipo 2 [5] | 20 | Farmacia clínica y ambulatoria |
+| Introducción a la resistencia a los antimicrobianos [6] | 6 | Hospital, optimización de antimicrobianos |
+| Vigilancia de eventos atribuibles a la vacunación [7] | 15 | Farmacovigilancia |
+| Fiscalización regulatoria de ensayos clínicos [8] | 32 | Investigación clínica y asuntos regulatorios |
+| Gestión de la cadena de suministro [9] | 5 | Logística y abastecimiento |
+| Transformación digital en salud [10] | 20 | Cualquier área |
 
-Pocas cosas entran en la tercera fila. El ejemplo más conocido en Colombia es el curso virtual de 50 horas del Sistema de Gestión de Seguridad y Salud en el Trabajo, que la Resolución 4927 de 2016 define como capacitación gratuita y que las ARL están obligadas a ofrecer.
+Para descargar el certificado debes cumplir lo que pide cada curso; por lo general, aprobar la evaluación y llenar una encuesta. Entra siempre por el sitio oficial: el propio campus advierte sobre estafas a su nombre.
 
-## Los cursos de Edvanta: formación farmacéutica con casos de Colombia
+### Cursos cortos del SENA
 
-Edvanta imparte 61 cursos para profesionales. La primera unidad de cada curso es gratis; el curso completo (clases, casos, quices, actividades y certificado verificable con código) cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Los más pedidos:
+En agosto de 2026 el SENA anunció más de 400 cursos cortos virtuales y gratuitos, de 40 horas a tres meses, con certificación al finalizar [2]. La oferta cubre tecnología, administración, finanzas, logística, industria y servicios [2]. Sirve para reforzar habilidades generales; para temas farmacéuticos específicos, busca otra fuente.
 
-**Calidad y BPM**
-- [Buenas Prácticas de Manufactura — BPM](/curso-de-buenas-practicas-de-manufactura-bpm)
-- [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl)
-- [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos)
-- [Gestión de Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa)
+### Curso de 50 horas del SG-SST
 
-**Asuntos regulatorios**
-- [Registro Sanitario de Medicamentos ante el INVIMA](/curso-de-registro-sanitario-de-medicamentos-ante-el-invima)
-- [Elaboración de Dossiers Farmacéuticos](/curso-de-elaboracion-de-dossiers-farmaceuticos)
-- [Respuesta a Requerimientos del INVIMA](/curso-de-respuesta-a-requerimientos-del-invima)
+La Resolución 4927 de 2016 lo define como capacitación virtual gratuita y obliga a las ARL a ofrecerlo [3]. Lo piden en cargos que manejan el sistema de seguridad y salud en el trabajo. Te explicamos sus límites en [cursos de SST gratis](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis).
 
-**Farmacología y farmacoterapia**
-- [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular)
-- [Psicofarmacología](/curso-de-psicofarmacologia)
-- [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes)
-- [Farmacoterapia del Asma y la EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc)
+## Edutin: estudias gratis y pagas el certificado
 
-**Servicio farmacéutico**
-- [BPE y Preparaciones Magistrales](/curso-de-bpe-y-preparaciones-magistrales)
-- [Central de Mezclas](/curso-de-central-de-mezclas)
+| Curso | Duración | Por qué suma | Inscribirte |
+|---|---|---|---|
+| [Gestión de calidad](/curso-de-gestion-de-calidad) | 6 semanas | Lenguaje de ISO 9001 | [Ver en Edutin](https://edutin.com/sh-9060) |
+| [Auditoría](/curso-de-auditoria) | 4 semanas | Auditorías según ISO 19011 | [Ver en Edutin](https://edutin.com/sh-9215) |
+| [Excel](/curso-de-excel) | 5 semanas | Indicadores, inventarios y tablas | [Ver en Edutin](https://edutin.com/sh-10219) |
+| [Power BI](/curso-de-power-bi) | 4 semanas | Tableros de seguimiento | [Ver en Edutin](https://edutin.com/sh-9086) |
+| [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) | 5 semanas | Complementa el curso de 50 horas, no lo reemplaza | [Ver en Edutin](https://edutin.com/sh-13571) |
 
-La lista completa, ordenada por área, está en [recursos gratuitos para estudiantes de Química Farmacéutica](/recursos-para-estudiantes-de-quimica-farmaceutica).
+Todos están en español. Encuentras más opciones en [cursos de Edutin para salud y farmacia](/articulos/cursos-de-edutin-academy-para-salud-y-farmacia) y, para idiomas, en [cursos de inglés para profesionales de la salud](/articulos/cursos-de-ingles-para-profesionales-de-la-salud).
 
-## Edutin Academy: competencias que piden las vacantes
+## Edvanta: primera unidad gratis, curso completo pago
 
-Edutin ofrece cursos gratuitos con certificado de pago. Los que más le suman a un perfil farmacéutico son:
+Los cursos de Edvanta son pagos. Los incluimos porque tratan temas que casi no aparecen en las plataformas generales, con casos y normas de Colombia. Puedes ver la primera unidad sin costo y decidir después. El curso completo vale entre COP 60.000 y COP 120.000 durante los primeros siete días desde la inscripción, y entre COP 86.000 y COP 171.000 después. Incluye el certificado con código verificable.
 
-- [Gestión de calidad](/curso-de-gestion-de-calidad) y [Auditoría](/curso-de-auditoria).
-- [Excel](/curso-de-excel) y [Power BI](/curso-de-power-bi).
-- [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo).
-- [Inglés intermedio B1](/curso-de-ingles-intermedio-b1).
+- **Calidad:** [Buenas Prácticas de Manufactura](/curso-de-buenas-practicas-de-manufactura-bpm), [Buenas Prácticas de Laboratorio](/curso-de-buenas-practicas-de-laboratorio-bpl), [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) y [Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa).
+- **Regulatorio:** [Registro Sanitario ante el INVIMA](/curso-de-registro-sanitario-de-medicamentos-ante-el-invima), [Dossiers Farmacéuticos](/curso-de-elaboracion-de-dossiers-farmaceuticos) y [Respuesta a Requerimientos](/curso-de-respuesta-a-requerimientos-del-invima).
+- **Clínica:** [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular), [Psicofarmacología](/curso-de-psicofarmacologia), [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes) y [Farmacoterapia del Asma y la EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc).
+- **Servicio farmacéutico:** [BPE y Preparaciones Magistrales](/curso-de-bpe-y-preparaciones-magistrales) y [Central de Mezclas](/curso-de-central-de-mezclas).
 
-La selección completa está en la guía de [cursos de Edutin Academy para salud y farmacia](/articulos/cursos-de-edutin-academy-para-salud-y-farmacia).
+En Coursera, el curso más cercano para empezar es [Antibióticos: uso prudente](/curso-de-antibioticos-uso-prudente), de la Universidad Nacional de Colombia y en español ([ver en Coursera](https://imp.i384100.net/k4b2xN)). El resto lo comparamos en [mejores cursos de Coursera para químicos farmacéuticos](/articulos/mejores-cursos-de-coursera-para-quimicos-farmaceuticos).
 
-## Coursera: cursos internacionales
+## Tres rutas para no acumular certificados sin rumbo
 
-Coursera tiene cursos de universidades extranjeras en farmacocinética, desarrollo de medicamentos, farmacovigilancia y uso prudente de antibióticos. Algunos permiten ver material sin pagar; los programas completos y los certificados son de pago. El curso [Antibióticos: uso prudente](/curso-de-antibioticos-uso-prudente) está en español. Revisa la guía de [los mejores cursos de Coursera para químicos farmacéuticos](/articulos/mejores-cursos-de-coursera-para-quimicos-farmaceuticos).
+**Busco mi primer empleo en industria.** Excel, luego la primera unidad gratis de BPM. Si te gusta, termina ese curso y sigue con desviaciones y CAPA.
 
-## Cómo elegir: tres perfiles, tres combinaciones
+**Trabajo en un hospital o servicio farmacéutico.** Resistencia a los antimicrobianos y antihipertensivos, ambos de la OPS. Con eso haces 22 horas certificadas sin pagar. Después, profundiza en el grupo de medicamentos que más revisas.
 
-**Recién graduado que busca su primer empleo en industria**
-1. BPM y BPL de Edvanta.
-2. Excel en Edutin.
-3. Gestión de Desviaciones y CAPA de Edvanta.
+**Quiero pasar a regulatorio o a investigación clínica.** Fiscalización de ensayos clínicos, de la OPS. Sigue con registro sanitario ante el INVIMA y mejora tu inglés de lectura.
 
-**Químico farmacéutico en servicio farmacéutico u hospital**
-1. Farmacología Cardiovascular y Farmacoterapia de la Hipertensión Arterial de Edvanta.
-2. Antibióticos: uso prudente en Coursera.
-3. Central de Mezclas de Edvanta, si trabajas con preparaciones estériles.
+### Un ejemplo de cómo contarlo
 
-**Quien quiere pasar a asuntos regulatorios**
-1. Asuntos Regulatorios Farmacéuticos en Colombia de Edvanta.
-2. Registro Sanitario de Medicamentos ante el INVIMA.
-3. Respuesta a Requerimientos del INVIMA.
+Caso ficticio. Andrea terminó la carrera hace seis meses y tiene once certificados. En la entrevista le preguntan qué aprendió en el de Excel y duda. Vuelve a casa, borra ocho cursos de la hoja de vida y deja tres. Para cada uno prepara un ejemplo: «Con las tablas dinámicas del curso armé un control de vencimientos de 80 productos en mi práctica». Esa frase dice más que los once diplomas.
 
-## ¿Vale la pena pagar el certificado?
+## Cómo ponerlos en la hoja de vida
 
-Paga el certificado cuando:
+- Van en «Formación complementaria», después del título.
+- Escribe curso, entidad, horas y año.
+- Agrega el enlace o código de verificación. Los de Edvanta se consultan en [certificados](/certificados).
+- No escribas «diplomado» si fue un curso, ni «certificación» si solo asististe.
 
-- **La vacante o tu empresa lo pide** como evidencia de formación.
-- **El curso es de tu área objetivo** y quieres mostrarlo en la hoja de vida y en LinkedIn.
-- **El certificado se puede verificar.** En Edvanta, cada certificado lleva un código que cualquiera comprueba en [edvanta.co/certificados](/certificados).
+El [creador de hoja de vida](/hoja-de-vida) te ayuda a ordenar esa sección. Si todavía estudias, revisa también los [recursos para estudiantes de Química Farmacéutica](/recursos-para-estudiantes-de-quimica-farmaceutica).
 
-Si el curso es solo para repasar, no hace falta. Lo que te diferencia en una entrevista es poder explicar lo que aprendiste con un ejemplo.
-
-## Cómo mostrar tus cursos en la hoja de vida
-
-- **Agrúpalos en «Formación complementaria»,** después de la educación formal.
-- **Pon primero los de tu área objetivo** y quita los que no tienen relación con la vacante.
-- **Incluye plataforma, número de horas o clases y año.**
-- **Agrega el código o el enlace de verificación,** si el certificado lo tiene.
-- **En LinkedIn,** súbelos a «Licencias y certificaciones» con el enlace de verificación.
-
-El [creador de hoja de vida de Edvanta](/hoja-de-vida) organiza estas secciones con un formato que pasa los filtros de selección.
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. No lo son los de la OPS ni los del SENA. Confirma precio y certificado en cada plataforma.
 
 ## Preguntas frecuentes
 
-### ¿Hay cursos para químicos farmacéuticos realmente gratis con certificado incluido?
+### ¿Dónde hay cursos gratis con certificado incluido para químicos farmacéuticos?
 
-El curso virtual de 50 horas del SG-SST es gratuito por norma, incluido su certificado. En muchas plataformas el contenido es gratis y el certificado es de pago. En Edvanta, la primera unidad es gratis y el curso completo con certificado es de pago.
+En el Campus Virtual de la OPS, donde curso y certificado son gratuitos [1], y en los cursos cortos del SENA [2]. También es gratis el curso de 50 horas del SG-SST [3].
 
-### ¿Cuánto cuesta el certificado de Edvanta?
+### ¿Los cursos de Edvanta son gratis?
 
-De COP 60.000 a COP 120.000 según el curso, si lo compras en tus primeros 7 días. Es opcional: el contenido completo se estudia gratis.
+No. Es gratis la primera unidad. El curso completo se paga y trae el certificado incluido.
 
-### ¿Los cursos de Edvanta tienen validez en Colombia?
+### ¿Estos certificados son títulos profesionales?
 
-Son cursos de educación continua con certificado verificable. Sirven como evidencia de formación para tu hoja de vida; no son títulos de educación formal.
+No. Son constancias de educación continua. No reemplazan el pregrado, un posgrado ni la inscripción para ejercer la profesión.
 
-### ¿Qué curso gratis me recomiendan para entrar a la industria farmacéutica?
+### ¿Qué curso gratis me sirve para entrar a la industria farmacéutica?
 
-Empieza por BPM: es la base de cualquier cargo en planta o en calidad. Luego suma BPL si te interesa el laboratorio, o registro sanitario si te interesa asuntos regulatorios.
+Excel es el más útil sin pagar nada, porque lo usan casi todas las áreas. En temas técnicos, mira la primera unidad de buenas prácticas de manufactura y comprueba si ese trabajo te atrae.
 
-### ¿Dónde veo todos los cursos de Edvanta?
+### ¿Cuántos cursos conviene poner en la hoja de vida?
 
-En la página de [recursos para estudiantes de Química Farmacéutica](/recursos-para-estudiantes-de-quimica-farmaceutica) y en el [catálogo de cursos](/cursos).
+No hay un número oficial. Pon los que se relacionen con la vacante y que puedas explicar con un ejemplo. Tres bien elegidos suelen verse mejor que una lista larga.
 
-## Fuentes
+## Siguiente paso
 
-- [Resolución 4927 de 2016 del Ministerio del Trabajo (capacitación virtual gratuita de 50 horas del SG-SST)](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=91300)
-- [Edvanta — Verificación de certificados](/certificados)
+Escoge hoy un solo curso de la tabla de la OPS y bloquea en tu calendario dos sesiones de una hora esta semana. El de resistencia a los antimicrobianos dura seis horas: puedes tener tu primer certificado gratuito antes de quince días.
+
+## Referencias
+
+1. Organización Panamericana de la Salud. Campus Virtual de Salud Pública [Internet]. Washington (DC): OPS; 2026 [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es)
+2. Servicio Nacional de Aprendizaje. En poco tiempo, grandes oportunidades: SENA ofrece más de 400 cursos cortos gratuitos para aprender, actualizarse y crecer [Internet]. Bogotá: SENA; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [historico.sena.edu.co](https://historico.sena.edu.co/es-co/Noticias/Paginas/noticia.aspx?IdNoticia=9712)
+3. Colombia. Ministerio del Trabajo. Resolución 4927 de 2016, por la cual se establecen los parámetros y requisitos para desarrollar, certificar y registrar la capacitación virtual en el Sistema de Gestión de la Seguridad y Salud en el Trabajo [Internet]. Bogotá: Ministerio del Trabajo; 2016 [citado 31 dic 2026]. Disponible en: [alcaldiabogota.gov.co](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=91300)
+4. Organización Panamericana de la Salud. Apoyo a los equipos de atención primaria de la salud para el uso efectivo de medicamentos antihipertensivos: curso virtual [Internet]. Washington: Campus Virtual de Salud Pública; 2025 [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es/curso/medicamentos-antihipertensivos)
+5. Organización Panamericana de la Salud. Cuidado de las personas con diabetes mellitus tipo 2 en atención primaria de salud: curso virtual [Internet]. Washington: Campus Virtual de Salud Pública; 2025 [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es/curso/cuidado-de-personas-con-diabetes-mellitus-tipo-2)
+6. Organización Panamericana de la Salud. Introducción a la resistencia a los antimicrobianos bajo el enfoque de Una Sola Salud: curso virtual [Internet]. Washington: Campus Virtual de Salud Pública; 2026 [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es/curso/intro-resistencia-a-antimicrobianos-enfoque-una-salud)
+7. Organización Panamericana de la Salud. Vigilancia de eventos supuestamente atribuibles a la vacunación o inmunización (ESAVI): curso virtual [Internet]. Washington: Campus Virtual de Salud Pública; 2022 [ampliado 2025] [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es/curso/vigilancia-eventos-vacunacion-ESAVI)
+8. Organización Panamericana de la Salud. Introducción a la fiscalización regulatoria de los ensayos clínicos: curso virtual [Internet]. Washington: Campus Virtual de Salud Pública; 2026 [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es/curso/fiscalizacion-de-ensayos-clinicos)
+9. Organización Panamericana de la Salud. Gestión de la cadena de suministro eficiente, resiliente e innovadora: curso virtual [Internet]. Washington: Campus Virtual de Salud Pública; 2026 [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es/curso/gestion_cadena_suministro_eficiente)
+10. Organización Panamericana de la Salud. Transformación digital en salud: conceptos y herramientas esenciales para el personal de salud: curso virtual [Internet]. Washington: Campus Virtual de Salud Pública; 2026 [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es/curso/salud-digital-fundamentos)

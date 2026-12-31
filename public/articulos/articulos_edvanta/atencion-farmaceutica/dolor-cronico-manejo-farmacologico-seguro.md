@@ -1,240 +1,255 @@
 ---
 title: "Manejo farmacológico seguro del dolor crónico"
-meta_title: "Manejo farmacológico seguro del dolor crónico"
-meta_description: "Guía de manejo farmacológico del dolor crónico: escalera analgésica de la OMS, opioides, adyuvantes, prevención de adicción y seguimiento farmacoterapéutico."
+meta_title: "Dolor crónico: manejo farmacológico seguro"
+meta_description: "Dolor crónico para químicos farmacéuticos: medicamento según el tipo de dolor, equivalentes de morfina, combinaciones peligrosas y control especial."
 slug: "/articulos/dolor-cronico-manejo-farmacologico-seguro"
 canonical: "https://edvanta.co/articulos/dolor-cronico-manejo-farmacologico-seguro"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico evaluando el manejo del dolor crónico con un paciente"
-og_title: "Manejo farmacológico seguro del dolor crónico"
-og_description: "Estrategias para el manejo seguro del dolor crónico: escalera analgésica, opioides y seguimiento farmacéutico."
+og_title: "Dolor crónico: manejo farmacológico seguro"
+og_description: "Dolor crónico para químicos farmacéuticos: medicamento según el tipo de dolor, equivalentes de morfina, combinaciones peligrosas y control especial."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Dolor crónico
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico evaluando el manejo del dolor crónico con un paciente](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Manejo farmacológico seguro del dolor crónico
 
-El dolor crónico afecta aproximadamente al 20% de la población adulta y es una de las principales causas de consulta médica y pérdida de calidad de vida. El manejo farmacológico del dolor crónico requiere un equilibrio entre la analgesia efectiva y la minimización de riesgos, especialmente cuando se utilizan opioides. El farmacéutico es un actor clave en este equilibrio [1].
+El manejo seguro del dolor crónico elige el medicamento según el tipo de dolor, no solo según su intensidad. Los opioides no son la primera opción fuera del cáncer. El farmacéutico calcula la carga total de opioides, busca combinaciones peligrosas y comprueba si la persona recuperó función.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Distinguir el dolor que responde a antiinflamatorios del que necesita otro grupo.
+- Calcular miligramos equivalentes de morfina y saber qué cifra obliga a parar y revisar.
+- Detectar las combinaciones que más daño hacen.
+- Preparar un informe útil para el médico.
+- Aplicar los requisitos colombianos para medicamentos de control especial.
 
-1. [Escalera analgésica de la OMS](#escalera-analgésica)
-2. [Analgésicos no opioides](#analgésicos-no-opioides)
-3. [Opioides: clasificación y uso seguro](#opioides)
-4. [Adyuvantes en dolor neuropático](#adyuvantes)
-5. [Prevención de adicción y abuso](#prevención)
-6. [Caso clínico](#caso-clínico)
-7. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Dolor crónico es el que persiste o vuelve durante más de tres meses [1].
+> - En dolor crónico no oncológico, los opioides mejoran poco el dolor y la función frente al placebo, y dan más vómito [2].
+> - Para dolor neuropático, los primeros medicamentos son ciertos antidepresivos y los gabapentinoides. Los opioides quedan en tercera línea [3].
+> - Opioide más benzodiacepina, o más gabapentina, puede detener la respiración [4].
 
-## Escalera analgésica de la OMS
+## ¿Qué tipo de dolor es?
 
-| Escalón | Tipo de dolor | Fármacos |
+La clasificación internacional separa el dolor crónico primario, en el que el dolor es la enfermedad, del secundario a otra causa: cáncer, nervio, cirugía, vísceras o músculo y hueso [1].
+
+**Tabla 1.** Pistas en la conversación
+
+| Lo que cuenta el paciente | Piense en | Qué suele tener más sentido |
 |---|---|---|
-| 1 | Dolor leve (EVA 1-3) | No opioides: paracetamol, AINE, metamizol |
-| 2 | Dolor moderado (EVA 4-6) | Opioides débiles: tramadol, codeína + no opioides ± adyuvantes |
-| 3 | Dolor severo (EVA 7-10) | Opioides fuertes: morfina, oxicodona, fentanilo, buprenorfina + no opioides ± adyuvantes |
+| «Me duele al mover la rodilla, mejora si descanso» | Músculo y hueso | Ejercicio, antiinflamatorio tópico |
+| «Arde, me pasa corriente, me molesta la sábana» | Neuropático | Antidepresivo o gabapentinoide |
+| «Me duele todo, no duermo, los exámenes salen bien» | Dolor primario, como fibromialgia | Actividad, sueño, apoyo; antidepresivo en algunos |
+| «Tomo pastillas casi todos los días para la cabeza» | Cefalea por exceso de medicación | Consulta médica para retirarlas con plan |
 
-### Principios de la escalera
+### ¿Todavía sirve la escalera analgésica?
 
-1. **Por vía oral** siempre que sea posible
-2. **A horarios fijos**, no a demanda
-3. **Individualizar** dosis según respuesta y tolerancia
-4. **Prevenir y tratar** efectos adversos
-5. **Reevaluar** periódicamente
+La Organización Mundial de la Salud la propuso en 1986 para el **dolor por cáncer** [5]. Subir de escalón en una lumbalgia de años lleva casi siempre a un opioide, y ahí el beneficio es pequeño. En dolor crónico no oncológico se prefiere empezar por lo que no es opioide y por medidas sin medicamentos, como el ejercicio [6].
 
-## Analgésicos no opioides
+> **Opioides, rotación y control especial, con casos.** El [curso de farmacología del sistema nervioso central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta tiene clases sobre la fisiopatología del dolor, la tolerancia y rotación de opioides y los medicamentos de control del Fondo Nacional de Estupefacientes. Dura 20 horas y está dirigido a químicos farmacéuticos. Precio: COP 100.000 en los primeros 7 días y COP 143.000 después, con certificado de educación informal. Vea gratis la primera unidad antes de comprar.
 
-| Fármaco | Dosis máxima | Ventajas | Riesgos |
+## ¿Qué medicamento tiene mejor balance según el dolor?
+
+### Artrosis
+
+En una comparación de 192 ensayos, el diclofenaco tópico fue eficaz y no aumentó los retiros por efectos adversos. Los autores proponen considerarlo de primera línea en la rodilla. También concluyen que el beneficio de los opioides no compensa el daño en artrosis [7].
+
+### Dolor neuropático
+
+**Tabla 2.** Cuántas personas hay que tratar para que una mejore, y para que una abandone por efectos adversos [3]
+
+| Grupo | Mejora 1 de cada | Abandona 1 de cada | Línea |
 |---|---|---|---|
-| Paracetamol | 3-4 g/día (2-3 g en hepatopatía) | Seguro; bien tolerado | Hepatotoxicidad en sobredosis |
-| Ibuprofeno | 2400 mg/día | Antiinflamatorio | Gastrointestinal, renal, CV |
-| Naproxeno | 1100 mg/día | Menor riesgo CV que otros AINE | Gastrointestinal, renal |
-| Diclofenaco | 150 mg/día | Efectivo | Mayor riesgo CV; evitar en ECV |
-| Metamizol | 4 g/día | Potente; no antiinflamatorio | Agranulocitosis (rara) |
-| Celecoxib | 400 mg/día | Menor riesgo GI | Riesgo CV similar a AINE no selectivos |
+| Antidepresivos tricíclicos | 4,6 | 17,1 | Primera |
+| Duales, como duloxetina | 7,4 | 13,9 | Primera |
+| Gabapentina y pregabalina | 8,9 | 26,2 | Primera |
+| Parche de lidocaína al 5 % | 14,5 | 178 | Segunda, certeza muy baja |
+| Opioides | 5,9 | 15,4 | Tercera, certeza baja |
 
-### Gastroprotección con AINE
+Dígale al paciente esta verdad: el alivio suele ser parcial. En personas mayores, los tricíclicos exigen cautela por confusión y caídas [6].
 
-| Riesgo GI | Recomendación |
-|---|---|
-| Bajo (<65 años, sin antecedentes) | No requiere gastroprotección |
-| Moderado (1-2 factores de riesgo) | IBP a dosis estándar |
-| Alto (antecedente de úlcera, >65 años + AINE + antiagregante) | IBP + considerar celecoxib |
+### Fibromialgia y dolor primario
 
-## Opioides: clasificación y uso seguro
+Entre los antidepresivos, la duloxetina fue la que mejor resultado tuvo, y la dosis estándar sirvió igual que la alta [8]. Subirla por rutina agrega efectos adversos sin más alivio.
 
-### Opioides débiles (escalón 2)
+## ¿Qué riesgos vigilar con los analgésicos no opioides?
 
-| Fármaco | Dosis equivalente a morfina oral | Características |
+**Tabla 3.** Lo que se revisa antes de la siguiente entrega
+
+| Medicamento | Riesgo | Dato para actuar |
 |---|---|---|
-| Tramadol | 50 mg tramadol ≈ 5-7.5 mg morfina | Acción dual (opioide + serotoninérgica); riesgo de síndrome serotoninérgico |
-| Codeína | 100 mg codeína ≈ 10 mg morfina | Profármaco (CYP2D6); metabolizadores lentos: ineficaz; rápidos: toxicidad |
+| Paracetamol | Daño del hígado | Máximo 4 g en 24 horas en adultos; 2 g con enfermedad del hígado o consumo crónico de alcohol, según una ficha [9]. Sume los antigripales |
+| Antiinflamatorios orales | Estómago | Todos aumentan las complicaciones digestivas altas: naproxeno e ibuprofeno unas cuatro veces, diclofenaco y coxibs cerca de dos [10] |
+| Diclofenaco y coxibs | Corazón | Tres eventos vasculares mayores más por cada 1.000 personas tratadas un año. El naproxeno no los aumentó de forma clara [10] |
+| Todo antiinflamatorio | Insuficiencia cardíaca | El riesgo se duplicó con todos [10] |
+| Ibuprofeno | Riñón | Contraindicado con filtración menor de 30 ml/min. Con diuréticos o antihipertensivos como los IECA, vigilar la función renal [11] |
 
-### Opioides fuertes (escalón 3)
+La regla práctica: la dosis más baja que funcione, por el menor tiempo, y con revisión fechada [6].
 
-| Fármaco | Dosis equivalente a morfina oral 30 mg | Características |
-|---|---|---|
-| Morfina oral | 30 mg | Referencia; metabolitos activos (riesgo en IR) |
-| Oxicodona oral | 20 mg | Menos metabolitos activos; mejor tolerancia que morfina |
-| Fentanilo transdérmico | 12 mcg/h | Útil en disfagia; no en dolor agudo; absorción variable |
-| Buprenorfina transdérmica | 20 mcg/h (≈ 30 mg morfina) | Agonista parcial; techo respiratorio; menor riesgo de abuso |
-| Hidromorfona oral | 6 mg | Potente; alternativa a morfina |
-| Tapentadol | 100 mg | Acción dual (opioide + inhibición recaptación noradrenalina); útil en dolor neuropático |
+## ¿Cómo calcular la carga total de opioides?
 
-### Efectos adversos de opioides y su manejo
+Los miligramos equivalentes de morfina (MME) suman todos los opioides en una sola cifra. Se multiplica la dosis **diaria** por un factor.
 
-| Efecto adverso | Prevención/Manejo |
+**Tabla 4.** Factores de la guía de los CDC de 2022 [6]
+
+| Opioide | Factor |
 |---|---|
-| Estreñimiento | Laxante osmótico (polietilenglicol) o estimulante (senósidos) desde el inicio; no cede con el tiempo |
-| Náuseas/vómitos | Antiemético (metoclopramida, ondansetrón); suele ceder en 1-2 semanas |
-| Sedación | Reducir dosis; cambiar de opioide; suele ceder en días |
-| Depresión respiratoria | Rara a dosis terapéuticas; riesgo con titulación rápida, IR, asociación con benzodiacepinas |
-| Prurito | Antihistamínico; cambiar de opioide |
-| Hiperalgesia inducida por opioides | Reducir dosis; rotar opioide; añadir adyuvante |
+| Tramadol oral | 0,2 |
+| Codeína oral | 0,15 |
+| Tapentadol oral | 0,4 |
+| Morfina oral | 1 |
+| Oxicodona oral | 1,5 |
+| Hidromorfona oral | 5 |
+| Metadona oral | 4,7 |
+| Fentanilo en parche, en mcg/hora | 2,4 |
 
-## Adyuvantes en dolor neuropático
+La buprenorfina para dolor no está en la tabla por su efecto techo [6].
 
-| Fármaco | Dosis | Indicación | Efectos adversos |
-|---|---|---|---|
-| Gabapentina | 300-3600 mg/día | Dolor neuropático | Sedación, mareo, edema |
-| Pregabalina | 75-600 mg/día | Dolor neuropático, fibromialgia | Similar a gabapentina |
-| Amitriptilina | 10-75 mg/noche | Dolor neuropático | Anticolinérgicos, sedación |
-| Duloxetina | 60-120 mg/día | Dolor neuropático, fibromialgia | Náuseas, insomnio |
-| Carbamazepina | 200-1200 mg/día | Neuralgia del trigémino | Mareo, hiponatremia, interacciones |
-| Lidocaína tópica | Parche 5% | Dolor localizado | Irritación local |
+**Ejemplo.** Tramadol 50 mg cada 6 horas más un parche de fentanilo de 12 mcg/hora:
 
-## Prevención de adicción y abuso
+1. Tramadol: 200 mg × 0,2 = 40.
+2. Fentanilo: 12 × 2,4 = 28,8.
+3. Total: **68,8 MME al día**.
 
-### Evaluación del riesgo antes de iniciar opioides
+### ¿Qué significa la cifra?
 
-| Herramienta | Utilidad |
-|---|---|
-| ORT (Opioid Risk Tool) | Evalúa riesgo de abuso (familiar, personal, psicológico) |
-| SOAPP-R | Screening de riesgo de abuso |
-| Acuerdo de opioides | Contrato terapéutico con expectativas y límites |
+Desde 50 MME al día, muchas personas no ganan alivio y sí acumulan riesgo. La guía pide detenerse y reevaluar antes de llegar ahí [6]. No es un límite para quitar el tratamiento de golpe.
 
-### Señales de alarma de abuso
+**Cuidado con el uso contrario.** Estos factores miden riesgo. No son una receta para cambiar un opioide por otro. Al rotar, el médico baja la dosis porque la tolerancia no se transfiere completa [6].
 
-- Solicitud de dosis crecientes sin empeoramiento clínico
-- Pérdida o robo repetido de recetas
-- Uso de múltiples prescriptores ("doctor shopping")
-- Uso de opioides para ansiedad o insomnio, no para dolor
-- Rechazo de alternativas no opioides
+## ¿Qué combinaciones deben prender la alarma?
 
-### Estrategias de seguridad
+- **Opioide + benzodiacepina, alcohol u otro sedante.** Sedación profunda, depresión respiratoria, coma o muerte [4].
+- **Opioide + gabapentina o pregabalina.** La ficha del tramadol advierte lo mismo [4]. En un estudio citado por la ficha de la gabapentina, la combinación se asoció con más muertes por opioides que el opioide solo (razón de posibilidades 1,49) [12].
+- **Tramadol + antidepresivos.** Aumenta el riesgo de convulsiones [4]. Con los serotoninérgicos, vigile además temblor, fiebre y agitación.
+- **Apnea del sueño, enfermedad pulmonar, riñón o hígado enfermos.** El mismo opioide pesa más [6].
 
-1. **Dosis máxima:** valorar derivación a especialista si >120 mg equivalentes de morfina/día
-2. **Naloxona:** considerar prescripción de naloxona para rescate en pacientes de alto riesgo
-3. **Monitorización:** visitas frecuentes, recuento de comprimidos, pruebas de toxicología si se sospecha abuso
-4. **Rotación de opioides:** si un opioide no es efectivo o produce efectos adversos intolerables
+La guía recomienda ofrecer naloxona cuando hay factores de riesgo de sobredosis [6]. Su disponibilidad fuera del hospital en Colombia se debe confirmar.
 
-## Caso clínico
+### El estreñimiento no espera
 
-**Paciente:** Mujer de 70 años con dolor lumbar crónico y estenosis de canal.
+Si el opioide se usa más de unos días, puede hacer falta un laxante estimulante, como el sen. El ablandador solo o la fibra sola no bastan [6]. Lleve la pregunta al médico desde la primera entrega.
 
-**Medicación actual:**
-- Ibuprofeno 600 mg/8 h (desde hace 2 años)
-- Omeprazol 20 mg/día (gastroprotección)
-- Tramadol 50 mg/8 h
+## ¿Qué exige la norma colombiana?
 
-**Datos:** EVA 7/10. FG 48 mL/min. Refiere que el dolor no le permite dormir. Ha aumentado tramadol por su cuenta a 100 mg/8 h.
+Varios opioides son medicamentos de control especial. La Resolución 1478 de 2006, con sus cambios, establece [13]:
 
-**Evaluación:**
+- Prescripción en recetario oficial.
+- Cantidad para un máximo de 30 días calendario en analgésicos narcóticos.
+- Es una falta entregar cuando pasaron más de 15 días desde la fórmula.
+- Es una falta entregar sin recetario oficial.
 
-| Problema | Análisis |
-|---|---|
-| Dolor no controlado (EVA 7) | Escalón 2 insuficiente; requiere escalón 3 |
-| Ibuprofeno crónico en IRC | Riesgo de deterioro renal, HTA, hemorragia |
-| Tramadol a dosis alta en IRC | Riesgo de acumulación; ajustar intervalo |
-| Automedicación | Aumento de dosis sin supervisión |
+Verifique la lista vigente del Fondo Nacional de Estupefacientes para saber si un producto está incluido.
 
-**Intervención:**
-1. Suspender ibuprofeno (riesgo renal)
-2. Suspender omeprazol (ya no es necesario sin AINE)
-3. Ajustar tramadol: 50 mg/12 h (por FG 48 mL/min)
-4. Iniciar paracetamol 1 g/8 h fijo
-5. Añadir gabapentina 300 mg/noche (dolor neuropático por estenosis)
-6. Si no mejora, valorar rotación a tapentadol (acción dual, menor ajuste renal)
-7. Educación: no modificar dosis sin consultar
+## ¿Cómo se mide si está funcionando?
 
-**Resultado a 4 semanas:**
-- EVA: 4/10
-- Sin AINE; FG estable
-- Tramadol a dosis correcta; sin efectos adversos
+La cifra de 0 a 10 dice poco por sí sola. Pregunte tres cosas y anótelas siempre igual:
+
+1. Dolor promedio de la última semana, de 0 a 10.
+2. Cuánto le quitó las ganas de disfrutar.
+3. Cuánto le impidió hacer lo de todos los días.
+
+Después, una meta concreta: «caminar hasta la tienda», «dormir cinco horas seguidas». Si en la fecha acordada no se acerca a la meta, el tratamiento se revisa. No se sube por inercia.
+
+La participación del farmacéutico ayuda, con modestia: en 14 estudios redujo la intensidad del dolor en un grado pequeño. En función, ánimo y calidad de vida los resultados fueron mixtos [14].
+
+## Caso docente: tres opiniones para una espalda
+
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
+
+**Situación.** Mujer de 70 años con dolor lumbar que baja por la pierna. Toma ibuprofeno 600 mg cada 8 horas hace dos años, omeprazol, enalapril con hidroclorotiazida y tramadol. Subió el tramadol por su cuenta de 50 a 100 mg cada 8 horas. Otro médico le agregó pregabalina la semana pasada. Filtración estimada: 48 ml/min.
+
+**Paso 1. Seguridad hoy.** ¿Está más dormida? ¿Se ha caído? ¿Ronca y deja de respirar? La hija dice que «anda como borracha». Es una llamada al médico en ese momento.
+
+**Paso 2. Calcular.** 300 mg × 0,2 = 60 MME al día, y con un gabapentinoide encima.
+
+**Paso 3. Mirar el riñón.** Ibuprofeno, diurético y un IECA juntos, con filtración de 48. La eliminación del tramadol es más lenta con enfermedad renal y la ficha pide considerar intervalos más largos [4].
+
+**Paso 4. Un informe de cinco líneas.** «Somnolencia desde que se sumó pregabalina a tramadol 300 mg al día (60 MME). Ibuprofeno continuo dos años con IECA y diurético, filtración 48. Dolor con rasgos neuropáticos. Pido definir hoy la combinación de sedantes, la continuidad del ibuprofeno y el control renal.»
+
+**Paso 5. Con la paciente.** No suspender nada de golpe sin instrucción, no tomar dosis extra, no manejar, no beber alcohol. Signos para ir a urgencias, por escrito.
+
+**Qué enseña el caso.** Nadie se equivocó solo. Cada fórmula parecía razonable, y el riesgo estaba en la suma. Quien ve la suma es la farmacia.
+
+## ¿Cuándo consultar con el médico?
+
+- **Urgencias:** somnolencia que no cede, respiración lenta, labios morados; dolor de espalda con pérdida de fuerza, de sensibilidad entre las piernas o del control de la orina; vómito con sangre o materia fecal negra; dolor en el pecho.
+- **El mismo día:** caídas, confusión, orina muy escasa, dosis aumentada por cuenta propia.
+- **Pronto:** dolor que no mejora en la fecha acordada, estreñimiento persistente, tristeza intensa.
+
+Un opioide usado por semanas **no se suspende de golpe**, salvo una emergencia que ponga en riesgo la vida [6].
 
 ## Preguntas frecuentes
 
-### ¿Cuándo debo recomendar opioides?
-
-Cuando el dolor es moderado-severo y no responde a analgésicos no opioides a dosis óptimas. Los opioides no son primera línea para dolor crónico no oncológico. Deben utilizarse tras evaluar riesgo-beneficio, establecer objetivos realistas y planificar la monitorización.
-
 ### ¿Los opioides siempre producen adicción?
 
-No. El riesgo de adicción en pacientes sin factores de riesgo y con uso supervisado es bajo (<5%). El riesgo es mayor en pacientes con antecedentes de abuso de sustancias, trastornos psiquiátricos o uso de opioides de acción rápida.
+No, pero el riesgo existe en cualquier persona y por eso se evalúa antes y durante el tratamiento [6]. No confunda dependencia física, que aparece con el uso continuo, con trastorno por consumo. Evite la palabra «adicto» en el mostrador.
 
-### ¿Cómo se rota de un opioide a otro?
+### ¿El paracetamol sirve para el dolor crónico?
 
-Calcular la dosis equianalgésica del nuevo opioide, reducir un 25-50% (tolerancia cruzada incompleta) y titular según respuesta. La rotación está indicada cuando hay efectos adversos intolerables o analgesia insuficiente a pesar de dosis adecuadas.
+A veces ayuda, pero no espere mucho. Lo importante es que no pase del máximo diario al sumarlo con antigripales y combinaciones con tramadol.
 
-## Video recomendado
+### ¿Qué hago si el paciente pide el opioide antes de tiempo?
 
-**"Manejo seguro de opioides en dolor crónico"** — Video que explica la escalera analgésica de la OMS, la rotación de opioides y las estrategias para prevenir el abuso.
+Pregunte antes de juzgar: puede haber dolor mal controlado, un error en la toma o un robo en casa. No entregue sin requisitos. Avise al médico y registre.
 
-**"Dolor neuropático: diagnóstico y tratamiento farmacológico"** — Revisión de los adyuvantes en dolor neuropático, con algoritmos de selección según el tipo de dolor y el perfil del paciente.
+### ¿Los antiinflamatorios en gel son más seguros?
 
-## Conclusión
+En la comparación de artrosis, los tópicos no aumentaron los efectos adversos frente al placebo [7]. Sirven para articulaciones cercanas a la piel, como la rodilla.
 
-El manejo farmacológico del dolor crónico es un desafío clínico que requiere individualización, monitorización y un enfoque multimodal. El farmacéutico contribuye a optimizar la analgesia, prevenir efectos adversos, detectar señales de abuso y educar al paciente sobre el uso seguro de analgésicos.
+### ¿Qué curso o capacitación sirve para el manejo del dolor?
 
-El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) profundiza en los mecanismos de acción de analgésicos y opioides. El curso de [Prácticas clínicas de Edutin](https://edutin.com/sh-20798) ofrece escenarios de manejo del dolor crónico en la práctica farmacéutica.
+Empiece por las bases. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin cubre dosis, interacciones y poblaciones especiales, y el [curso de farmacología del sistema nervioso central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta, los antiepilépticos y los opioides. Son una formación útil para químicos farmacéuticos y regentes que atienden pacientes con dolor. Vea [todos los cursos y capacitaciones](/cursos).
 
-## Checklist de seguimiento en dolor crónico
+## Lista de verificación
 
-- [ ] Evaluar intensidad del dolor (EVA)
-- [ ] Clasificar tipo de dolor (nociceptivo, neuropático, mixto)
-- [ ] Verificar escalón analgésico adecuado
-- [ ] Evaluar adherencia y uso real
-- [ ] Monitorizar efectos adversos
-- [ ] Prevenir estreñimiento por opioides
-- [ ] Evaluar riesgo de abuso (ORT)
-- [ ] Verificar función renal y hepática
-- [ ] Considerar adyuvantes si hay componente neuropático
-- [ ] Reevaluar periódicamente la necesidad de opioides
+- [ ] Sé qué tipo de dolor es.
+- [ ] Calculé los MME de todos los opioides.
+- [ ] Busqué sedantes, gabapentinoides y alcohol.
+- [ ] Revisé riñón, hígado, estómago y corazón.
+- [ ] Hay una meta de función y una fecha.
+- [ ] Pregunté por el estreñimiento.
+- [ ] La fórmula cumple los requisitos de control especial.
+- [ ] El médico recibió un informe corto.
 
-## Artículos relacionados
+## Límites de esta guía
 
-- [Ajuste de fármacos en insuficiencia renal](/articulos/insuficiencia-renal-ajuste-farmacos)
-- [Criterios de Beers: medicamentos inapropiados en adultos mayores](/articulos/farmacos-geriatricos-criterios-beers)
-- [Interacciones medicamentosas: cómo detectarlas y manejarlas](/articulos/interacciones-medicamentosas-deteccion-manejo)
+Trata dolor crónico en adultos, sobre todo no oncológico. No cubre cuidados paliativos, embarazo ni niños. La guía de opioides es de Estados Unidos y las fichas técnicas son españolas: confronte con el registro sanitario y las guías colombianas.
 
-## Referencias
+## Para seguir aprendiendo
 
-1. World Health Organization. WHO Guidelines for the Pharmacological and Radiotherapeutic Management of Cancer Pain in Adults and Adolescents. Geneva: WHO; 2018.
-2. Dowell D, Haegerich TM, Chou R. CDC Guideline for Prescribing Opioids for Chronic Pain - United States, 2016. MMWR Recomm Rep. 2016;65(1):1-49. doi: [10.15585/mmwr.rr6501e1](https://doi.org/10.15585/mmwr.rr6501e1). PMID: [26987082](https://pubmed.ncbi.nlm.nih.gov/26987082/).
-3. Finnerup NB, Attal N, Haroutounian S, McNicol E, Baron R, Dworkin RH, et al. Pharmacotherapy for neuropathic pain in adults: a systematic review and meta-analysis. Lancet Neurol. 2015;14(2):162-73. doi: [10.1016/S1474-4422(14)70251-0](https://doi.org/10.1016/S1474-4422%2814%2970251-0). PMID: [25575710](https://pubmed.ncbi.nlm.nih.gov/25575710/).
-4. Chou R, Fanciullo GJ, Fine PG, Adler JA, Ballantyne JC, Davies P, et al. Clinical guidelines for the use of chronic opioid therapy in chronic noncancer pain. J Pain. 2009;10(2):113-30. doi: [10.1016/j.jpain.2008.10.008](https://doi.org/10.1016/j.jpain.2008.10.008). PMID: [19187889](https://pubmed.ncbi.nlm.nih.gov/19187889/).
-5. Webster LR, Webster RM. Predicting aberrant behaviors in opioid-treated patients: preliminary validation of the Opioid Risk Tool. Pain Med. 2005;6(6):432-42. doi: [10.1111/j.1526-4637.2005.00072.x](https://doi.org/10.1111/j.1526-4637.2005.00072.x). PMID: [16336480](https://pubmed.ncbi.nlm.nih.gov/16336480/).
-6. Mercadante S, Bruera E. Opioid switching: a systematic and critical review. Cancer Treat Rev. 2006;32(4):304-15. doi: [10.1016/j.ctrv.2006.03.001](https://doi.org/10.1016/j.ctrv.2006.03.001). PMID: [16624490](https://pubmed.ncbi.nlm.nih.gov/16624490/).
+- [Insuficiencia renal y ajuste de medicamentos](/articulos/insuficiencia-renal-ajuste-farmacos)
+- [Criterios de Beers en adultos mayores](/articulos/farmacos-geriatricos-criterios-beers)
+- [Interacciones medicamentosas: detección y manejo](/articulos/interacciones-medicamentosas-deteccion-manejo)
+
+> **Para seguir con el dolor.** El [curso de farmacología del sistema nervioso central](/curso-de-farmacologia-del-sistema-nervioso-central) incluye un caso de dolor oncológico con rotación de opioides: 20 horas, COP 100.000 en los primeros 7 días, certificado de educación informal. Para consultar molécula por molécula, el ebook [Medicamentos para el dolor y la inflamación](/ebooks/vademecum-dolor-e-inflamacion), COP 100.000, trae 13 monografías. Vea ambas fichas antes de comprar.
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. El manejo del dolor crónico debe ser supervisado por un médico. Los opioides son medicamentos de control especial sujetos a regulación específica en cada país.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
+
+## Referencias
+
+1. Treede RD, Rief W, Barke A, Aziz Q, Bennett MI, Benoliel R, et al. Chronic pain as a symptom or a disease: the IASP Classification of Chronic Pain for the International Classification of Diseases (ICD-11). Pain. 2019;160(1):19-27. doi: [10.1097/j.pain.0000000000001384](https://doi.org/10.1097/j.pain.0000000000001384). PMID: [30586067](https://pubmed.ncbi.nlm.nih.gov/30586067/).
+2. Busse JW, Wang L, Kamaleldin M, Craigie S, Riva JJ, Montoya L, et al. Opioids for Chronic Noncancer Pain: A Systematic Review and Meta-analysis. JAMA. 2018;320(23):2448-2460. doi: [10.1001/jama.2018.18472](https://doi.org/10.1001/jama.2018.18472). PMID: [30561481](https://pubmed.ncbi.nlm.nih.gov/30561481/).
+3. Soliman N, Moisset X, Ferraro MC, de Andrade DC, Baron R, Belton J, et al. Pharmacotherapy and non-invasive neuromodulation for neuropathic pain: a systematic review and meta-analysis. Lancet Neurol. 2025;24(5):413-428. doi: [10.1016/S1474-4422(25)00068-7](https://doi.org/10.1016/S1474-4422%2825%2900068-7). PMID: [40252663](https://pubmed.ncbi.nlm.nih.gov/40252663/).
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tramadol Normon 50 mg cápsulas duras [Internet]. Madrid: AEMPS; actualizada en julio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63910/FT_63910.html)
+5. Anekar AA, Hendrix JM, Cascella M. WHO Analgesic Ladder (Archived). In: StatPearls. Treasure Island (FL): StatPearls Publishing; 2023. PMID: [32119322](https://pubmed.ncbi.nlm.nih.gov/32119322/).
+6. Dowell D, Ragan KR, Jones CM, Baldwin GT, Chou R. CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022. MMWR Recomm Rep. 2022;71(3):1-95. doi: [10.15585/mmwr.rr7103a1](https://doi.org/10.15585/mmwr.rr7103a1). PMID: [36327391](https://pubmed.ncbi.nlm.nih.gov/36327391/).
+7. da Costa BR, Pereira TV, Saadat P, Rudnicki M, Iskander SM, Bodmer NS, et al. Effectiveness and safety of non-steroidal anti-inflammatory drugs and opioid treatment for knee and hip osteoarthritis: network meta-analysis. BMJ. 2021;375:n2321. doi: [10.1136/bmj.n2321](https://doi.org/10.1136/bmj.n2321). PMID: [34642179](https://pubmed.ncbi.nlm.nih.gov/34642179/).
+8. Birkinshaw H, Friedrich CM, Cole P, Eccleston C, Serfaty M, Stewart G, et al. Antidepressants for pain management in adults with chronic pain: a network meta-analysis. Cochrane Database Syst Rev. 2023;5(5):CD014682. doi: [10.1002/14651858.CD014682.pub2](https://doi.org/10.1002/14651858.CD014682.pub2). PMID: [37160297](https://pubmed.ncbi.nlm.nih.gov/37160297/).
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Paracetamol Cinfa 1 g comprimidos [Internet]. Madrid: AEMPS; actualizada en febrero de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/70310/FT_70310.html)
+10. Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ibuprofeno Cinfamed 400 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en noviembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Gabapentina Cinfa 300 mg cápsulas duras (gabapentina) [Internet]. Madrid: AEMPS; actualizada en septiembre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/67970/FT_67970.html)
+13. Colombia. Ministerio de la Protección Social. Resolución 1478 de 2006, por la cual se expiden normas para el control, seguimiento y vigilancia de la importación, exportación, procesamiento, síntesis, fabricación, distribución, dispensación, compra, venta, destrucción y uso de sustancias sometidas a fiscalización, medicamentos o cualquier otro producto que las contengan y sobre aquellas que son monopolio del Estado [Internet]. Compilación con las modificaciones de la Resolución 315 de 2020. Bogotá: Invima; [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1478_2006.htm)
+14. Thapa P, Lee SWH, Kc B, Dujaili JA, Mohamed Ibrahim MI, Gyawali S. Pharmacist-led intervention on chronic pain management: A systematic review and meta-analysis. Br J Clin Pharmacol. 2021;87(8):3028-3042. doi: [10.1111/bcp.14745](https://doi.org/10.1111/bcp.14745). PMID: [33486825](https://pubmed.ncbi.nlm.nih.gov/33486825/).

@@ -43,6 +43,17 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+Los inhibidores potentes del CYP2D6 (paroxetina, fluoxetina, quinidina, cinacalcet o bupropión) deben evitarse siempre que sea posible: reducen el endoxifeno [1].
+
+- Mayor incidencia de cáncer de endometrio y sarcoma uterino: toda paciente con síntomas ginecológicos anormales, en especial hemorragia vaginal, debe examinarse de inmediato [1].
+- Trombosis venosa, embolia pulmonar y accidente cerebrovascular isquémico: valorar los factores de riesgo antes de iniciar y retirarlo de inmediato si hay trombosis. El riesgo sube con quimioterapia, cirugía o inmovilidad prolongada [1].
+- Hipercalcemia al iniciar en algunas pacientes con metástasis óseas [1].
+- Puede desencadenar o agravar el angioedema hereditario [1].
+- Reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica tóxica): suspender y no reiniciar nunca [1].
+- Puede prolongar el QT: control de electrocardiograma y electrolitos si hay riesgo cardiaco u otros medicamentos con ese efecto [1].
+- Evitar el embarazo durante el tratamiento con métodos anticonceptivos de barrera u otros no hormonales [1].
+- En mujeres premenopáusicas, medidas para mantener la salud ósea según las guías locales [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -51,6 +62,10 @@ Advertencias principales:
 | --- | --- | --- |
 | Inhibidores potentes del CYP2D6 (paroxetina, fluoxetina, quinidina, cinacalcet, bupropión) | Reducen las concentraciones de endoxifeno, metabolito activo | Evitar siempre que sea posible; proponer alternativas [1] |
 | Anticoagulantes cumarínicos (warfarina) | Aumento significativo del efecto anticoagulante | Vigilar con cuidado al iniciar la combinación [1] |
+| Quimioterapia citotóxica | Más riesgo de trombosis | Vigilar signos de trombosis [1] |
+| Medicamentos que prolongan el QT | Prolongación adicional del QT | Precaución; electrocardiograma y electrolitos [1] |
+| Rifampicina | Baja el tamoxifeno | Relevancia desconocida; consultar a oncología [1] |
+| Inhibidores de la aromatasa | Sin más eficacia que el tamoxifeno solo en adyuvancia | No aportan juntos; confirmar el esquema [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,6 +74,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son los sofocos, la retención de líquidos, las náuseas, el cansancio, el flujo o sangrado vaginal y la erupción en la piel [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina: pueden ser signos de trombosis
+- Sangrado vaginal después de la menopausia, sangrado irregular o dolor pélvico: el tamoxifeno aumenta el riesgo de cambios en el endometrio
+- Debilidad de un lado del cuerpo, dificultad para hablar o cambios bruscos en la visión
+- Piel u ojos amarillos
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +113,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Tamoxifeno](/vademecum/tamoxifeno), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tamoxifeno Cinfa 10 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63754/FT_63754.html](https://cima.aemps.es/cima/dochtml/ft/63754/FT_63754.html)

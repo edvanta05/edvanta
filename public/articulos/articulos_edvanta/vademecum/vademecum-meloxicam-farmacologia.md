@@ -44,7 +44,7 @@ Se une en un 99 % a las proteínas plasmáticas, sobre todo a la albúmina, y ti
 
 Como todos los AINE, inhibe la biosíntesis de prostaglandinas, mediadores de la inflamación. Su mecanismo exacto no se conoce del todo [1].
 
-Las mismas prostaglandinas protegen la mucosa gástrica, mantienen el flujo renal y regulan la agregación plaquetaria; por eso la eficacia y los efectos adversos vienen del mismo mecanismo [1,3].
+Las mismas prostaglandinas protegen la mucosa gástrica, mantienen el flujo renal y regulan la agregación plaquetaria; por eso la eficacia y los efectos adversos vienen del mismo mecanismo [1,2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -104,3 +104,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Meloxicam](/vademecum/meloxicam), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Meloxicam Cinfa 15 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html](https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).

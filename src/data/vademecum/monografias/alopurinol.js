@@ -48,6 +48,8 @@ export default crearMonografia({
       ['Alteraciones moderadas', '300 a 600 mg [FT]'],
       ['Alteraciones graves', '700 a 900 mg [FT]'],
       ['Niños menores de 15 años', '10 a 20 mg/kg/día o 100 a 400 mg en 3 tomas [FT]'],
+      ['Insuficiencia renal', 'Iniciar con 100 mg al día como máximo y subir solo si el urato no responde; en la grave pueden bastar menos de 100 mg [FT]'],
+      ['Insuficiencia hepática', 'Reducir la dosis [FT]'],
     ]),
     { barras: {
       titulo: 'Dosis máxima diaria según la gravedad',
@@ -65,14 +67,18 @@ export default crearMonografia({
     'Contraindicado en hipersensibilidad al alopurinol [FT].',
     { alerta: { tono: 'alto', titulo: 'Erupción en la piel', texto: 'Suspender de inmediato ante cualquier erupción o signo de hipersensibilidad. El alelo HLA-B*5801 se asocia con hipersensibilidad grave y Stevens-Johnson [FT].' } },
     { alerta: { tono: 'alto', titulo: 'Azatioprina y mercaptopurina', texto: 'El alopurinol prolonga su actividad: se han notificado pancitopenia y mielosupresión mortales [FT].' } },
-    { alerta: { tono: 'medio', titulo: 'Ataque agudo', texto: 'No iniciarlo hasta que el ataque haya pasado; al comenzar puede precipitar nuevos ataques [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Ataque agudo', texto: 'No iniciarlo hasta que el ataque haya pasado; al comenzar puede precipitar nuevos ataques. Si el ataque aparece cuando ya se toma, se continúa con la misma dosis y se trata el ataque aparte [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['Azatioprina, 6-mercaptopurina', 'Niveles tóxicos y mielosupresión', 'Ajuste obligatorio o evitar [FT]'],
+    ['Azatioprina, 6-mercaptopurina', 'Niveles tóxicos y mielosupresión', 'Evitar juntos: se han notificado casos mortales [FT]'],
     ['Amoxicilina, ampicilina', 'Más erupciones cutáneas', 'Vigilar [FT]'],
+    ['Warfarina y otros cumarínicos', 'Aumenta el efecto anticoagulante', 'Controlar el INR [FT]'],
+    ['Teofilina, ciclosporina, didanosina', 'Aumentan sus concentraciones', 'Controlar los niveles y la toxicidad; ajustar si hace falta [FT]'],
+    ['Tiazidas y otros diuréticos', 'Más riesgo de hipersensibilidad, sobre todo con insuficiencia renal', 'Vigilar la piel y la función renal [FT]'],
+    ['Ciclofosfamida y otros citostáticos', 'Más supresión de la médula ósea', 'Controlar el hemograma [FT]'],
   ])],
   adversas: ['La ficha técnica no dispone de documentación clínica moderna para estimar frecuencias; la reacción que obliga a actuar es la erupción cutánea, que puede anunciar hipersensibilidad grave [FT].'],
-  embarazo: [L(['Embarazo: solo si no hay alternativa más segura y la enfermedad es un riesgo mayor [FT].'])],
+  embarazo: [L(['Embarazo: solo si no hay alternativa más segura y la enfermedad es un riesgo mayor [FT].', 'Lactancia: no se recomienda; el alopurinol y el oxipurinol pasan a la leche materna [FT].'])],
   evidencia: [
     'Su ficha técnica respalda el inicio con dosis bajas y el ajuste guiado por el urato para reducir las reacciones adversas [FT].',
     { triangulo: {

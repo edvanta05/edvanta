@@ -24,7 +24,7 @@ En la atrofia muscular espinal falta la proteína SMN, necesaria para las neuron
 Según la ficha técnica [1]:
 
 - Se administra por punción lumbar en un centro especializado [1]
-- Al inicio se aplican cuatro dosis de carga (días 0, 14, 28 y 63) y luego una dosis cada 4 meses [1]
+- Al inicio se aplican dosis de carga (dos o cuatro, según la pauta que elija el especialista) y luego una dosis cada 4 meses [1]
 - Antes de cada dosis se hacen exámenes de plaquetas, coagulación y orina [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
@@ -51,6 +51,7 @@ Busca atención de inmediato si tienes [1]:
 - Sangrados o moretones sin causa
 - Orina espumosa o con sangre
 - En bebés: crecimiento rápido de la cabeza, irritabilidad o vómitos, que pueden indicar hidrocefalia
+- Fiebre, rigidez de cuello, confusión o somnolencia que no es habitual, a cualquier edad
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -87,7 +88,7 @@ En [Edvanta Contigo](/contigo) encuentras rutas educativas para pacientes y cuid
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -97,13 +98,13 @@ No la cura, pero puede mejorar o estabilizar la función motora. La respuesta va
 
 ### ¿Cada cuánto se aplica el nusinersén?
 
-Después de cuatro dosis de carga en los primeros dos meses, se aplica cada 4 meses.
+Después de las dosis de carga de las primeras semanas (dos o cuatro, según la pauta), se aplica cada 4 meses.
 
 ### ¿La punción lumbar duele?
 
 Se hace con anestesia local y, en algunos casos, con sedación. Después puede haber dolor de cabeza o de espalda.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Spinraza 12 mg solución inyectable, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1171188001/FT_1171188001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Spinraza 12 mg solución inyectable [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171188001/FT_1171188001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

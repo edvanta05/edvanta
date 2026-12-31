@@ -1,0 +1,462 @@
+/**
+ * Clases cortas de 15 minutos: cosméticos para visitadores médicos. Mismo
+ * método del curso de inglés (metodo.mjs).
+ *
+ * Cada cifra sale de fuentes/cosmeticos.mjs (c1 a c55) o de norma.mjs (r1 a r7).
+ * El ejemplo del curso es un aceite corporal con mentol, alcanfor, salicilato de
+ * metilo y aceite de semilla de cannabis. No se nombra marca ni laboratorio.
+ *
+ * - La notificación (NSO) no es un registro sanitario ni prueba que sirva (c1).
+ * - «Relajante»: no se halló un texto del INVIMA que diga si esa palabra, sola, se
+ *   puede usar. El curso manda a mirar lo que quedó en la NSO.
+ * - Las advertencias de niños, warfarina, embarazo y calor vienen de MEDICAMENTOS
+ *   con los mismos ingredientes (c21 a c23). Se dice así, y no reemplazan la
+ *   etiqueta.
+ * - Los 12 años, la úlcera, la zona pequeña y el final del embarazo también salen de
+ *   esas fichas (c22, c23). Si la NSO dice que se unta en todo el cuerpo, hay un
+ *   conflicto que resuelve el área regulatoria.
+ * - No se halló en Colombia un plazo propio para reportar efectos de un cosmético.
+ *
+ * Daniela, Camilo, Marta y la Dra. Ospina son ficticios.
+ */
+import { FUENTES as PROPIAS } from './fuentes/cosmeticos.mjs';
+import { NORMA } from './norma.mjs';
+
+export const FUENTES = { ...PROPIAS, ...NORMA };
+
+/** Cifras que no salen de una fuente citada. */
+export const DERIVADAS = {
+  7: { 123: 'línea única de emergencias en Colombia' },
+  8: { 123: 'línea única de emergencias en Colombia' },
+  9: { 123: 'línea única de emergencias en Colombia', 4: 'edad del niño del ejemplo' },
+};
+
+export const CURSO = {
+  id: 'cosmeticos', titulo: 'Curso de cosméticos para visitadores médicos', corto: 'Cosméticos para visitadores médicos',
+  tutora: 'megan-collins',
+  meta: 'Al terminar presentas un cosmético en tres minutos: qué es, qué dice su notificación, cómo se usa con cuidado y qué promesas no se le pueden hacer.',
+  aviso: 'El ejemplo es un aceite corporal con mentol, alcanfor y salicilato de metilo. Varias advertencias vienen de medicamentos con esos ingredientes, porque no conocemos la cantidad que lleva. Antes de una visita, compáralas con la notificación, la fórmula y la etiqueta de tu producto.',
+};
+
+export const UNIDADES = [
+  {
+    titulo: 'Qué es un cosmético', es: 'Qué es, cómo se porta la piel y cómo se lee una fórmula.', dibujo: 'cosmeticos-1',
+    clases: [
+      {
+        titulo: 'Un aceite, dos historias', es: 'Distingue un cosmético de un medicamento', dibujo: 'cosmeticos-1',
+        puedo: ['Decir qué es un cosmético.', 'Explicar qué lo vuelve medicamento.'],
+        recuerda: 'Sin buscar: ¿una crema que quita el dolor es un cosmético? Di lo que creas y sigue.',
+        escena: 'Primera visita de Daniela a la Dra. Ospina, dermatóloga en Manizales.',
+        dialogo: [
+          ['Dra. Ospina', 'Ese aceite, ¿para qué dolor sirve?'],
+          ['Daniela', 'Para ninguno, doctora. Es un cosmético: se pone en la piel para cuidarla y perfumarla.'],
+          ['Dra. Ospina', 'Pero lleva mentol y alcanfor.'],
+          ['Daniela', 'Sí. Hay medicamentos con esos ingredientes, pero este producto no está aprobado como medicamento.'],
+          ['Dra. Ospina', '¿Y si un paciente dice que le quitó el dolor?'],
+          ['Daniela', 'Lo escucho, pero no lo repito como promesa. Un cosmético no puede declarar usos terapéuticos.'],
+        ],
+        preguntas: [['¿Para qué dolor sirve?', 'Para ninguno: es un cosmético.'], ['¿Qué cuida un cosmético?', 'La piel y su aspecto.'], ['¿Se repite lo que cuenta un paciente?', 'No como promesa.']],
+        datos: [
+          ['Por fuera', 'Se pone sobre la piel, el pelo, las uñas, los labios, los dientes o la boca [c1].'],
+          ['Para qué', 'Limpiar, perfumar, mejorar el aspecto, proteger, mantener en buen estado o corregir el olor [c1].'],
+          ['No trata', 'Ni previene ni diagnostica enfermedades [c1].'],
+          ['No se traga', 'Ni se inhala, se inyecta o se implanta [c1].'],
+          ['Si trata', 'Es medicamento: en Colombia lo dice una norma desde 1998 [c16].'],
+        ],
+        mira: { tipo: 'tabla', titulo: '¿Cosmético o no?', columnas: ['Lo que se dice', '¿Qué es?'], filas: [['Aceite que lubrica y perfuma la piel', 'Cosmético [c1,c25]'], ['El mismo aceite, «para el dolor muscular»', 'Medicamento: cambió la promesa [c25]'], ['Crema «antimicótica»', 'No vale como cosmético [c10]'], ['Ampolla «cosmética» para inyectar', 'No es un cosmético [c1]']], nota: 'El ejemplo del aceite es de la autoridad de Estados Unidos. En Colombia la regla es la misma: sin usos terapéuticos.' },
+        pares: [
+          ['Es un remedio natural.', 'Es un cosmético para la piel.', 'No trata enfermedades [c1].'],
+          ['Lleva mentol, así que alivia.', 'Lleva mentol, pero no se promete alivio.', 'Un cosmético no declara usos terapéuticos [c1].'],
+          ['A mis pacientes les quita el dolor.', 'No puedo decir eso de un cosmético.', 'La promesa lo vuelve otra cosa [c25].'],
+        ],
+        practica: [['Te piden «algo para la artritis».', 'No ofreces el aceite: eso lo trata el médico.'], ['¿Un producto que se toma puede ser cosmético?', 'No.'], ['¿Qué lo cambia de categoría?', 'La promesa, no solo la fórmula.']],
+        conversa: [['¿Para qué dolor es?', 'Para…: es un…'], ['¿Qué lo hace cosmético?', 'Se pone… y sirve para…'], ['Mi mamá dice que la desinflama.', 'La escucho, pero no…']],
+        dilo: 'Un cosmético se pone por fuera del cuerpo para limpiar, perfumar, proteger o mejorar el aspecto de la piel. No trata, no previene y no diagnostica enfermedades. Si se promete que quita el dolor, deja de ser un cosmético.',
+        repaso: [['Dónde se pone', 'Por fuera del cuerpo'], ['Para qué', 'Cuidar, limpiar, perfumar'], ['Lo que no hace', 'Tratar enfermedades'], ['Qué lo cambia', 'La promesa']],
+        tarea: 'Mira tres productos de tu baño y di en voz alta cuáles son cosméticos.',
+      },
+      {
+        titulo: 'La piel es una puerta', es: 'Explica qué deja pasar y cuándo', dibujo: 'cosmeticos-1',
+        puedo: ['Explicar qué es la barrera de la piel.', 'Decir qué la vuelve más abierta.'],
+        recuerda: 'De la clase 1: ¿qué no puede hacer un cosmético? Ahora intenta: ¿lo que se unta llega a la sangre?',
+        escena: 'La Dra. Ospina atiende a muchas personas con dermatitis.',
+        dialogo: [
+          ['Dra. Ospina', 'Si es un cosmético, no pasa de la piel, ¿verdad?'],
+          ['Daniela', 'Algo puede pasar. Con parches de estos ingredientes fue poco; con una pomada repetida, bastante.'],
+          ['Dra. Ospina', '¿Y qué lo aumenta?'],
+          ['Daniela', 'El calor, el ejercicio, la piel dañada y ponerlo en una zona grande.'],
+          ['Dra. Ospina', 'Mis pacientes tienen la piel rota.'],
+          ['Daniela', 'Entonces ahí no va, doctora. Es para piel sana y en zonas pequeñas.'],
+        ],
+        preguntas: [['¿Algo pasa a la sangre?', 'Sí, a veces bastante.'], ['¿Cuándo entra más?', 'Con calor, piel dañada o zona grande.'], ['¿En qué piel se usa?', 'Sana, en zona pequeña.']],
+        datos: [
+          ['Estrato córneo', 'Es la capa más externa: guarda el agua y frena infecciones y sustancias dañinas [c39].'],
+          ['500 Dalton', 'Por debajo de ese peso, una molécula puede pasar la piel. Es una regla práctica [c38].'],
+          ['Más del triple', 'De salicilato de metilo se absorbió con ejercicio y calor, en 6 voluntarios [c31].'],
+          ['Depende', 'Con parches entró poco [c32]. Con pomada repetida, bastante salicilato [c33].'],
+          ['Piel sensible', 'Arde o pica con cosas que no suelen molestar, y puede verse normal [c46].'],
+        ],
+        mira: { tipo: 'barras', titulo: 'Cuánto más entra si la piel está dañada', unidad: 'veces, frente a la piel sana', barras: [['Piel sana', 1, '1'], ['Dermatitis leve', 46, '46'], ['Piel muy dañada', 150, 'Unas 150']], nota: 'Se midió ácido salicílico, no salicilato de metilo, en 18 voluntarios de Dinamarca [c37]. Muestra la idea, no la cifra de tu producto.' },
+        pares: [
+          ['Lo que se unta no entra.', 'Algo puede llegar a la sangre.', 'Se midió en personas [c32,c33].'],
+          ['Úntelo en todo el cuerpo y tápelo.', 'Poca cantidad, zona pequeña, sin calor ni vendaje.', 'En zonas grandes o con calor entra más [c22,c23].'],
+          ['Sirve para la piel irritada.', 'Solo sobre piel sana.', 'La piel dañada deja entrar más [c37].'],
+        ],
+        practica: [['Quiere usarlo antes de correr.', 'No: con ejercicio y calor entra más.'], ['Tiene una herida en la zona.', 'Ahí no se pone.'], ['Le arde, pero la piel se ve normal.', 'Que se lave y no lo use más: puede ser piel sensible.']],
+        conversa: [['¿Esto pasa a la sangre?', 'Algo, sobre todo si…'], ['¿Lo tapo con plástico?', 'No, porque…'], ['¿Y si hay eccema?', 'Solo se usa en…']],
+        dilo: 'La piel es una barrera, pero no es una pared. El mentol, el alcanfor y el salicilato de metilo pueden llegar a la sangre. Con calor, ejercicio, vendaje cerrado, piel dañada o zonas grandes entra más. Por eso se usa poco, en zonas pequeñas y solo sobre piel sana.',
+        repaso: [['La barrera', 'Estrato córneo'], ['Entra más con', 'Calor, piel dañada o zona grande'], ['Se usa en', 'Piel sana, zona pequeña'], ['De la clase 1: ¿trata enfermedades?', 'No']],
+        tarea: 'Explícale a alguien por qué no se tapa un aceite con plástico.',
+      },
+      {
+        titulo: 'Lee la fórmula', es: 'Entiende los nombres INCI de una etiqueta', dibujo: 'cosmeticos-2',
+        puedo: ['Leer el orden de los ingredientes.', 'Reconocer los que piden cuidado.'],
+        recuerda: 'De la clase 2: ¿cuándo entra más? Ahora intenta: ¿qué significa el primer ingrediente de la lista?',
+        escena: 'Marta, química farmacéutica, voltea el frasco frente a Camilo.',
+        dialogo: [
+          ['Marta', 'Está en inglés. ¿Por qué?'],
+          ['Camilo', 'Son nombres INCI: un sistema internacional para que se lean igual en todas partes.'],
+          ['Marta', '¿Y el orden?'],
+          ['Camilo', 'De mayor a menor cantidad. Lo que lleva menos de 1 % puede ir al final, sin orden.'],
+          ['Marta', 'Entonces aquí no veo el porcentaje.'],
+          ['Camilo', 'La lista no lo dice. Se lo pido a mi empresa y se lo traigo por escrito.'],
+        ],
+        preguntas: [['¿Qué es INCI?', 'Un sistema internacional de nombres.'], ['¿En qué orden van?', 'De mayor a menor.'], ['¿La lista da el porcentaje?', 'No.']],
+        datos: [
+          ['INCI', 'Es el sistema internacional para nombrar los ingredientes cosméticos [c10].'],
+          ['Mayor a menor', 'Así van los ingredientes en la etiqueta [c9].'],
+          ['1 %', 'Los que están por debajo pueden ir al final, sin orden [c9].'],
+          ['Aceite', 'Es un producto graso, espeso y líquido, que no se mezcla con agua [c4].'],
+          ['0,001 %', 'Por encima de eso, Europa pide nombrar mentol, alcanfor y salicilato de metilo si no se enjuagan [c18].'],
+        ],
+        mira: { tipo: 'tabla', titulo: 'Cinco nombres que vas a ver', columnas: ['En la etiqueta', 'Qué es', 'Cuidado'], filas: [['Menthol', 'Mentol', 'No en menores de 12 años [c22,c23]'], ['Camphor', 'Alcanfor', 'Tóxico si se traga [c28]'], ['Methyl Salicylate', 'Pariente de la aspirina [c19]', 'Alergia a salicilatos [c22]'], ['Cannabis Sativa Seed Oil', 'Aceite de la semilla', 'Solo promesas cosméticas [c11]'], ['Parfum', 'Mezcla de fragancias', 'Puede causar alergia [c41]']], nota: 'Si no sabes cuánto lleva de un ingrediente, no lo calcules: pídelo por escrito.' },
+        pares: [
+          ['Es natural, no tiene químicos.', 'Estos son sus ingredientes.', 'Hasta los aceites esenciales causan alergia [c43].'],
+          ['Lleva muy poquito, tranquila.', 'Le traigo el porcentaje por escrito.', 'La lista muestra el orden, no la cantidad [c9].'],
+          ['Tiene cannabis, por eso relaja.', 'Lleva aceite de semilla, como ingrediente cosmético.', 'No se promete un efecto terapéutico [c11].'],
+        ],
+        practica: [['Methyl Salicylate está al final.', 'Puede ser poco, pero hay que pedir la cifra.'], ['Le piden el porcentaje de alcanfor.', 'Lo averiguas y lo entregas por escrito.'], ['Es alérgica a la aspirina.', 'Debe evitarlo y hablar con su médico.']],
+        conversa: [['¿Qué es Camphor?', 'Es…'], ['¿Cuánto lleva?', 'La lista no…; se lo…'], ['¿Es natural?', 'Le muestro…']],
+        dilo: 'En la etiqueta los ingredientes van con su nombre internacional y de mayor a menor. Lo que está por debajo del uno por ciento puede ir al final, sin orden. La lista no dice la cantidad exacta: si me la piden, la llevo por escrito.',
+        repaso: [['Nombres', 'INCI'], ['Orden', 'De mayor a menor'], ['Pariente de la aspirina', 'Salicilato de metilo'], ['De la clase 2: se usa en', 'Piel sana, zona pequeña']],
+        tarea: 'Pide a tu empresa los porcentajes de mentol, alcanfor y salicilato de metilo.',
+      },
+    ],
+    mision: { situacion: 'Una dermatóloga cree que el aceite es «un remedio natural para el dolor» y quiere dárselo a un paciente con la piel irritada. Tienes tres minutos.', criterios: ['Dice que es un cosmético y no trata el dolor.', 'Explica por qué no va en piel dañada.', 'Lee un ingrediente de la etiqueta.', 'Ofrece los porcentajes por escrito.'] },
+  },
+  {
+    titulo: 'Las reglas', es: 'La notificación, la fabricación y la etiqueta.', dibujo: 'cosmeticos-2',
+    clases: [
+      {
+        titulo: 'Notificado no es registrado', es: 'Explica qué es la NSO', dibujo: 'cosmeticos-2',
+        puedo: ['Decir qué es la notificación sanitaria.', 'Explicar lo que no prueba.'],
+        recuerda: 'De la clase 3: ¿en qué orden van los ingredientes? Ahora intenta: ¿el INVIMA aprueba que un cosmético funciona?',
+        escena: 'Marta revisa los papeles antes de recibir el producto.',
+        dialogo: [
+          ['Marta', '¿Me das el registro sanitario?'],
+          ['Camilo', 'Un cosmético no lleva registro. Lleva Notificación Sanitaria Obligatoria, la NSO.'],
+          ['Marta', '¿El INVIMA probó que sirve?'],
+          ['Camilo', 'No. La NSO es un aviso, bajo declaración jurada, de que el producto se va a vender.'],
+          ['Marta', '¿Y quién responde?'],
+          ['Camilo', 'El titular. La autoridad revisa después y puede suspenderla.'],
+        ],
+        preguntas: [['¿Lleva registro sanitario?', 'No, lleva NSO.'], ['¿La NSO prueba que sirve?', 'No, es un aviso.'], ['¿Quién responde?', 'El titular.']],
+        datos: [
+          ['NSO', 'Se necesita para vender un cosmético en la Comunidad Andina [c1].'],
+          ['Siete años', 'Dura la notificación [c1]. Después se renueva.'],
+          ['NSO nueva', 'Hace falta si cambia la naturaleza o la función del producto [c1].'],
+          ['2021', 'Desde marzo rige la Decisión 833. Una NSO anterior vale hasta que venza [c1].'],
+          ['12 meses', 'Hay para agotar lo ya fabricado cuando vence la NSO. Se puede pedir una prórroga [c11].'],
+        ],
+        mira: { tipo: 'tabla', titulo: 'Dos papeles distintos', columnas: ['', 'Cosmético', 'Medicamento'], filas: [['Papel', 'Notificación (NSO) [c1]', 'Registro sanitario [r3]'], ['Qué puede decir', 'Beneficios cosméticos de la NSO [c11]', 'Lo aprobado en el registro [r3]'], ['Usos terapéuticos', 'Ninguno [c1]', 'Solo los aprobados [r3]'], ['Quién responde', 'El titular [c1]', 'El titular']], nota: 'Antes de visitar, busca la NSO en la página del INVIMA: nombre, titular y fecha de vencimiento.' },
+        pares: [
+          ['Tiene registro del INVIMA.', 'Tiene notificación sanitaria obligatoria.', 'Es otro trámite [c1].'],
+          ['El INVIMA lo aprobó.', 'El titular lo notificó y responde por él.', 'Es una declaración jurada [c1].'],
+          ['La NSO vieja ya no sirve.', 'Sirve hasta su fecha de vencimiento.', 'Lo dice la Decisión 833 [c1].'],
+        ],
+        practica: [['La NSO venció el mes pasado.', 'Avisas a tu empresa: solo se puede agotar lo ya fabricado, y por 12 meses, salvo prórroga.'], ['Cambió la función del producto.', 'Necesita una NSO nueva.'], ['«¿El INVIMA probó que funciona?».', 'No: es un aviso del titular.']],
+        conversa: [['¿Me da el registro?', 'Lleva…, no…'], ['¿Quién lo aprobó?', 'Nadie lo…: se…'], ['¿Hasta cuándo vale?', 'Dura…']],
+        dilo: 'Este cosmético no tiene registro sanitario: tiene notificación sanitaria obligatoria. Es un aviso del titular a la autoridad, bajo declaración jurada, y dura siete años. No significa que el INVIMA haya probado que funciona.',
+        repaso: [['Papel del cosmético', 'NSO'], ['Dura', 'Siete años'], ['¿Prueba que sirve?', 'No'], ['De la clase 3: nombres de la etiqueta', 'INCI']],
+        tarea: 'Busca la NSO de tu producto y anota la fecha de vencimiento.',
+      },
+      {
+        titulo: 'Limpio por dentro', es: 'Explica cómo se cuida la calidad', dibujo: 'cosmeticos-2',
+        puedo: ['Decir qué son las buenas prácticas.', 'Contar los límites de microbios.'],
+        recuerda: 'De la clase 4: ¿cuánto dura la NSO? Ahora intenta: ¿un cosmético puede tener microbios?',
+        escena: 'Marta leyó una alerta sobre un cosmético contaminado.',
+        dialogo: [
+          ['Marta', 'Retiraron un cosmético por microbios. ¿Y el tuyo?'],
+          ['Camilo', 'Todos tienen un límite. Para la piel de un adulto, máximo 5.000 unidades por gramo o mililitro.'],
+          ['Marta', '¿Y bacterias peligrosas?'],
+          ['Camilo', 'Pseudomonas, Escherichia coli y Staphylococcus aureus no pueden estar.'],
+          ['Marta', '¿Tienes el certificado de buenas prácticas?'],
+          ['Camilo', 'El certificado es voluntario, pero cumplirlas es obligatorio. Pregunto y le traigo la respuesta por escrito.'],
+        ],
+        preguntas: [['¿Hay un límite de microbios?', 'Sí, para todos.'], ['¿Qué no puede haber?', 'Bacterias peligrosas.'], ['¿El certificado es obligatorio?', 'No; cumplir sí.']],
+        datos: [
+          ['2023', 'Desde diciembre rigen las reglas andinas de fabricación [c6].'],
+          ['Obligatorio', 'Es cumplir las buenas prácticas. El certificado es voluntario [c6].'],
+          ['Cinco años', 'Dura ese certificado en Colombia [c6].'],
+          ['Toda queja', 'Se revisa y se investiga; si hay un lote afectado, se le sigue el rastro [c6].'],
+          ['Caso real', 'En Colombia se retiró un cosmético por pasar el límite de microbios [c13].'],
+        ],
+        mira: { tipo: 'tabla', titulo: 'Límites de microbios', columnas: ['Producto', 'Máximo por g o ml'], filas: [['Niños hasta 3 años, ojos y mucosas', '500 [c5]'], ['Los demás cosméticos', '5.000 [c5]'], ['Pseudomonas, E. coli y S. aureus', 'No puede haber [c5]']], nota: 'Con muy poca agua disponible, un producto se presume libre de contaminación si cumple las condiciones de la norma [c5].' },
+        pares: [
+          ['Es estéril.', 'Cumple un límite de microbios.', 'El límite no es cero [c5].'],
+          ['Sin certificado es ilegal.', 'Cumplir es obligatorio; certificarse, no.', 'Lo dice la norma andina [c6].'],
+          ['Si huele raro, úselo igual.', 'No lo use y denos el lote.', 'Toda queja se investiga [c6].'],
+        ],
+        practica: [['Un frasco cambió de color.', 'Que no lo use: anotas el lote y avisas hoy.'], ['Te piden el certificado.', 'Preguntas a tu empresa y respondes por escrito.'], ['Producto para bebés.', 'El límite es más estricto: 500.']],
+        conversa: [['¿Es estéril?', 'No, cumple…'], ['¿Qué hago con uno que huele mal?', 'No lo…, y me da…'], ['¿Tiene certificado?', 'Es…; pregunto y…']],
+        dilo: 'Un cosmético no es estéril, pero tiene un límite de microbios y no puede llevar bacterias peligrosas. Cumplir las buenas prácticas es obligatorio y el certificado es voluntario. Si un frasco cambia, no se usa: anoto el lote y aviso.',
+        repaso: [['Límite para adultos', '5.000 por g o ml'], ['Niños hasta 3 años', '500 por g o ml'], ['Certificado', 'Voluntario'], ['De la clase 4: la NSO dura', 'Siete años']],
+        tarea: 'Busca el número de lote en un cosmético tuyo.',
+      },
+      {
+        titulo: 'La etiqueta también habla', es: 'Revisa lo que dice y lo que no puede decir', dibujo: 'cosmeticos-2',
+        puedo: ['Revisar una etiqueta en un minuto.', 'Detectar una palabra prohibida.'],
+        recuerda: 'De la clase 5: ¿qué se hace si un frasco cambia? Ahora intenta: ¿una foto puede ser una promesa?',
+        escena: 'Marta compara dos etiquetas en el mostrador.',
+        dialogo: [
+          ['Marta', 'Esta dice «quita el dolor». ¿Se puede?'],
+          ['Camilo', 'No en un cosmético. El INVIMA pone «Quitadolor» como ejemplo de nombre no válido.'],
+          ['Marta', '¿Y si solo pone el dibujo de una rodilla roja?'],
+          ['Camilo', 'Tampoco. Los símbolos y las fotos también cuentan.'],
+          ['Marta', '¿Y la hoja de cannabis?'],
+          ['Camilo', 'El INVIMA no acepta la imagen de la flor ni del fruto. Ante un dibujo parecido, pregunto a regulatorio.'],
+        ],
+        preguntas: [['¿«Quita el dolor» vale?', 'No.'], ['¿Las fotos cuentan?', 'Sí.'], ['¿Qué imagen de cannabis está prohibida?', 'La flor y el fruto.']],
+        datos: [
+          ['2025', 'Desde diciembre rigen las reglas nuevas de etiqueta [c8].'],
+          ['Lleva', 'Ingredientes, precauciones que pidan las listas y advertencias del fabricante [c9].'],
+          ['Ni dibujos', 'Ni textos que sugieran un efecto terapéutico [c7].'],
+          ['El código', 'De la NSO puede no estar en la etiqueta: en Colombia se permite [c10].'],
+          ['Más vieja', 'Una etiqueta notificada antes sigue igual hasta que venza la NSO, si no se modifica [c7].'],
+        ],
+        mira: { tipo: 'tabla', titulo: '¿Vale en un cosmético?', columnas: ['En la etiqueta', 'Respuesta'], filas: [['«Quitadolor», «Cero dolor»', 'No [c10]'], ['«Musclerelax»', 'No: habla del músculo [c10]'], ['«Cicatrizante», «desinfectante», «antiinflamatorio»', 'No [c10]'], ['«Suaviza y perfuma la piel»', 'Sí, si está en la NSO [c1,c11]'], ['«Relajante», sola', 'No hallamos la respuesta: mira tu NSO']], nota: '«Relajante» puede sonar a músculo o a estrés, y esas promesas no valen [c10,c12]. Tu área regulatoria decide cómo se dice.' },
+        pares: [
+          ['Relaja el músculo cansado.', 'Suaviza la piel.', 'No se dice que actúa en músculos [c10].'],
+          ['Sin NSO en la etiqueta es pirata.', 'El código puede no estar: se consulta en el INVIMA.', 'En Colombia se permite [c10].'],
+          ['La foto no dice nada.', 'La foto también promete.', 'El INVIMA la tiene en cuenta [c10].'],
+        ],
+        practica: [['Folleto con una espalda en rojo.', 'No se usa: sugiere dolor.'], ['«Desinflama en minutos».', 'No vale en un cosmético.'], ['La etiqueta no trae la NSO.', 'La buscas en la página del INVIMA.']],
+        conversa: [['¿Relaja los músculos?', 'Eso no se…'], ['¿Por qué no trae el código?', 'Porque…'], ['¿Puedo poner esta foto?', 'También cuenta, así que…']],
+        dilo: 'La etiqueta lleva los ingredientes, las precauciones y las advertencias. No puede sugerir un efecto terapéutico, ni con palabras ni con fotos. Quitadolor, antiinflamatorio y cicatrizante no valen. Si dudo de una palabra, miro lo que quedó en la notificación.',
+        repaso: [['«Antiinflamatorio»', 'No vale'], ['Fotos y dibujos', 'También cuentan'], ['Imagen de la flor de cannabis', 'No se acepta'], ['De la clase 5: ¿es estéril?', 'No, tiene un límite']],
+        tarea: 'Compara la etiqueta de tu producto con la tabla y anota tus dudas.',
+      },
+    ],
+    mision: { situacion: 'Una farmacéutica te pide «el registro», pregunta si el INVIMA lo aprobó y te muestra un folleto con una rodilla roja. Tienes tres minutos.', criterios: ['Dice NSO y no registro.', 'Aclara que no prueba que sirva.', 'Explica por qué el folleto no vale.', 'Ofrece por escrito lo que no sabe.'] },
+  },
+  {
+    titulo: 'La seguridad', es: 'Las reacciones, los niños y el reporte.', dibujo: 'cosmeticos-1',
+    clases: [
+      {
+        titulo: 'Cuando la piel protesta', es: 'Reconoce irritación, alergia y sol', dibujo: 'cosmeticos-1',
+        puedo: ['Diferenciar irritación de alergia.', 'Decir qué hacer con cada señal.'],
+        recuerda: 'De la clase 6: ¿las fotos cuentan? Ahora intenta: ¿algo natural puede dar alergia?',
+        escena: 'La Dra. Ospina recibe a una masajista con las manos rojas.',
+        dialogo: [
+          ['Dra. Ospina', 'Mi paciente da masajes y tiene dermatitis en las manos.'],
+          ['Daniela', '¿Tiene hinchazón en la cara o le cuesta respirar?'],
+          ['Dra. Ospina', 'No, solo las manos.'],
+          ['Daniela', 'Gracias. ¿Usa nuestro aceite? Puede ser irritación o alergia, y eso lo define usted.'],
+          ['Dra. Ospina', 'Le suspendí todos los aceites.'],
+          ['Daniela', '¿Me da el nombre del producto, el lote y la fecha en que empezó? Lo reporto hoy.'],
+        ],
+        preguntas: [['¿Qué preguntó primero?', 'Si había una señal grave.'], ['¿Quién define qué es?', 'La médica.'], ['¿Qué datos pidió?', 'Producto, lote y fecha.']],
+        datos: [
+          ['Dos formas', 'Tiene la dermatitis de contacto: irritativa y alérgica [c40].'],
+          ['20,1 %', 'De la gente tiene alergia de contacto a algo: revisión de 28 estudios [c41].'],
+          ['Cerca de 80', 'Aceites esenciales han causado alergia, casi siempre puros o muy concentrados [c43].'],
+          ['Sol', 'Algunas sustancias, sumadas al sol, hacen reaccionar la piel [c45].'],
+          ['26 de 82', 'Pacientes de Bogotá con sospecha de alergia por producto y sol dieron positivo, sobre todo a filtros solares [c44].'],
+        ],
+        mira: { tipo: 'tabla', titulo: 'Qué hacer con cada señal', columnas: ['Señal', 'Qué hace la persona'], filas: [['Ardor, o reacción después del sol', 'Lava, se cubre del sol, no lo usa más y consulta si sigue'], ['Ampollas, quemadura o piel abierta', 'Lava con agua y consulta hoy. Si es grande, en la cara o en un niño: urgencias'], ['Cayó en el ojo', 'Enjuaga varios minutos con abundante agua [c10]. Si duele o ve mal: urgencias'], ['Zumbido en los oídos, vómito, mucho sueño o confusión', 'Lo retira con agua y jabón y va a urgencias [c22]'], ['Ronchas por todo el cuerpo', 'Urgencias, aunque respire bien'], ['Hinchazón de cara o falta de aire', 'Ambulancia: 123']], nota: 'El zumbido y el vómito pueden ser intoxicación por ponerse demasiado, sin tragarlo [c22]. En la zona untada se evita el sol [c22].' },
+        pares: [
+          ['Es natural, no da alergia.', 'También los aceites esenciales dan alergia.', 'Se conocen cerca de 80 [c43].'],
+          ['Si arde, está haciendo efecto.', 'Si arde, se lava y no se usa más.', 'Puede ser irritación [c40].'],
+          ['Eso es alergia, seguro.', 'Eso lo define la médica.', 'Puede ser irritativa o alérgica [c40].'],
+        ],
+        practica: [['Le salieron ampollas.', 'Que se lave con agua, no lo use más y consulte hoy. Si es en la cara o en un niño, urgencias.'], ['Tiene los labios hinchados y respira mal.', 'Ambulancia: 123.'], ['Se untó mucho y le zumban los oídos.', 'Que se lo quite con agua y jabón y vaya a urgencias.']],
+        conversa: [['¿Le puede dar alergia?', 'Sí. Hasta los…'], ['Le arde mucho.', 'Que se…, y no…'], ['Se le hinchó la cara.', 'Llame al…']],
+        dilo: 'Un cosmético puede irritar o causar alergia, aunque sea natural. Si arde, se lava y no se usa más. Con ampollas se consulta hoy. Con zumbido en los oídos y vómito, urgencias. Si se hincha la cara o falta el aire, se llama al uno dos tres.',
+        repaso: [['Zumbido y vómito', 'Quitarlo y urgencias'], ['Falta de aire', 'Ambulancia'], ['Cayó en el ojo', 'Abundante agua'], ['De la clase 6: «antiinflamatorio»', 'No vale']],
+        tarea: 'Di la tabla de señales sin leer, de la más leve a la más grave.',
+      },
+      {
+        titulo: 'Tres ingredientes con respeto', es: 'Conoce el riesgo del mentol, el alcanfor y el salicilato', dibujo: 'cosmeticos-1',
+        puedo: ['Decir quién debe evitarlos.', 'Explicar qué hacer si un niño lo traga.'],
+        recuerda: 'De la clase 7: ¿qué se hace si falta el aire? Ahora intenta: ¿una cucharadita puede matar a un niño?',
+        escena: 'La Dra. Ospina tiene una paciente con un nieto pequeño.',
+        dialogo: [
+          ['Dra. Ospina', '¿La abuela se lo puede poner al niño en el pecho?'],
+          ['Daniela', 'No, doctora. No se pone en menores de doce años, y a un bebé el mentol le puede cerrar la garganta.'],
+          ['Dra. Ospina', '¿Y si el niño se lo traga?'],
+          ['Daniela', 'A urgencias ya, con el envase y sin provocar el vómito. Si convulsiona o respira mal, ambulancia.'],
+          ['Dra. Ospina', 'La abuela toma warfarina.'],
+          ['Daniela', 'Entonces que no lo use: puede aumentar el sangrado. Si ya lo usó, suspende el aceite, no la warfarina, y la ve usted hoy.'],
+        ],
+        preguntas: [['¿Se le pone al niño?', 'No, a ningún menor de 12.'], ['¿Se provoca el vómito?', 'No.'], ['¿Qué pasa con la warfarina?', 'Puede aumentar el sangrado.']],
+        datos: [
+          ['5 ml', 'De esencia de gaulteria, casi pura en salicilato de metilo, han matado niños menores de 6 años [c29].'],
+          ['500 mg', 'De alcanfor se citan como mortales en un niño: caben en 5 ml de un producto al 10 % [c28].'],
+          ['5 a 20 minutos', 'Después de tragar alcanfor pueden empezar los síntomas [c22].'],
+          ['11 pacientes', 'Con warfarina usaron mucha pomada: a todos les subió el INR y 3 sangraron [c34]. También pasó en un caso con poca [c35].'],
+          ['12 años', 'Por debajo de esa edad no se usan dos medicamentos de España con estos ingredientes [c22,c23].'],
+        ],
+        mira: { tipo: 'tabla', titulo: 'A quién no se le pone', columnas: ['Situación', 'Por qué o qué hacer'], filas: [['Menores de 12 años', 'No [c22,c23]. A un bebé puede cerrarle la garganta [c26]'], ['Alergia a la aspirina o a salicilatos; asma', 'No: con alergia está contraindicado, y el asma puede empeorar [c22]'], ['Úlcera de estómago, ahora o antes', 'No [c22]'], ['Warfarina u otro anticoagulante', 'No sin su médico: con warfarina hubo sangrados [c22,c34]'], ['Final del embarazo', 'No [c22]'], ['Resto del embarazo y lactancia', 'No se recomienda; lo decide su médico [c22,c23]'], ['Ha tenido convulsiones', 'Un menor, no: con aceite de menta, Europa lo prohíbe a niños [c26]. Un adulto consulta antes'], ['Cara, ojos, mucosas o piel herida', 'No [c22]']], nota: 'Vienen de medicamentos con estos ingredientes. Si tu etiqueta es más estricta, manda la etiqueta. Poca cantidad, zona pequeña, sin calor, sin vendaje y sin sumarle otra pomada para el dolor [c22,c23].' },
+        pares: [
+          ['Un poquito en el pecho del bebé.', 'En menores de 12 años, no.', 'A un bebé le puede frenar la respiración [c22,c26].'],
+          ['Si lo traga, hágalo vomitar.', 'Urgencias, sin provocar el vómito.', 'En Colombia ya no se recomienda [c48].'],
+          ['Con warfarina no pasa nada, es externo.', 'Que no lo use sin hablar con su médico.', 'Hubo sangrados graves [c34,c51].'],
+        ],
+        practica: [['Un niño tomó un trago hace 5 minutos y está bien.', 'Urgencias ya, con el envase: los síntomas pueden tardar.'], ['Está convulsionando.', 'Ambulancia: 123.'], ['Usó el aceite, toma warfarina y se golpeó la cabeza.', 'Urgencias. También si sangra y no para, o si vomita sangre o la ve en las heces.']],
+        conversa: [['¿Se lo pongo al bebé?', 'No, porque…'], ['Se lo tragó.', 'Vaya a…, lleve…, y no…'], ['Tomo warfarina.', 'Entonces…']],
+        dilo: 'El mentol, el alcanfor y el salicilato de metilo piden respeto. No se ponen en menores de doce años, ni al final del embarazo, ni con úlcera, asma o alergia a la aspirina. Con warfarina o lactancia, no sin el médico. Se guardan lejos de los niños. Si alguien lo traga, urgencias ya y sin provocar el vómito.',
+        repaso: [['Menores de 12 años', 'No se pone'], ['Si lo traga', 'Urgencias, sin provocar el vómito'], ['Warfarina', 'No sin su médico'], ['De la clase 7: si arde', 'Lavar y no usar más']],
+        tarea: 'Practica en voz alta lo que dirías si te llaman porque un niño lo tragó.',
+      },
+      {
+        titulo: 'Reportar también es cuidar', es: 'Reporta un efecto indeseado', dibujo: 'cosmeticos-2',
+        puedo: ['Decir a quién se informa.', 'Pedir los datos correctos.'],
+        recuerda: 'De la clase 8: ¿se provoca el vómito? Ahora intenta: ¿a quién le avisas si a alguien le hace daño?',
+        escena: 'Marta llama a Camilo: un niño de 4 años tragó aceite corporal.',
+        dialogo: [
+          ['Marta', 'La mamá está aquí. El niño tragó un poco hace diez minutos.'],
+          ['Camilo', '¿Respira bien? Si convulsiona o no despierta, ambulancia. Si no, urgencias ya, con el frasco y sin provocarle el vómito.'],
+          ['Marta', 'Respira bien. Ya salen. ¿Llamo a alguien más?'],
+          ['Camilo', 'Sí, a la línea nacional de toxicología: 018000-916012. Es gratis y atiende las 24 horas.'],
+          ['Marta', '¿Y el reporte?'],
+          ['Camilo', 'Lo entrego hoy a mi empresa. Usted también puede informarlo al INVIMA.'],
+        ],
+        preguntas: [['¿Qué va primero?', 'El niño: urgencias.'], ['¿A qué línea se llama?', 'A la de toxicología.'], ['¿Cuándo se reporta?', 'Hoy.']],
+        datos: [
+          ['018000-916012', 'Línea nacional de toxicología: gratis, 24 horas, para cualquier persona [c47].'],
+          ['Dos avisos', 'El efecto se informa al titular o importador y al INVIMA [c12].'],
+          ['En línea', 'El formulario PQRSD del INVIMA, opción «Denuncias/Reacciones adversas», recibe las reacciones [c53]. Por ahí se denuncia también la publicidad indebida [c12].'],
+          ['Sin plazo', 'El titular informa los efectos comprobados; la norma no da un plazo [c1]. Tu regla: toda sospecha, el mismo día.'],
+          ['El lote', 'Sirve para investigar: si hay un lote afectado, se le sigue el rastro [c6].'],
+        ],
+        mira: { tipo: 'pasos', titulo: 'Del aviso al reporte', pasos: [['Persona', 'Primero, que la atiendan.'], ['Datos', 'Qué pasó, cuándo, edad, producto y lote.'], ['Empresa', 'Lo entregas el mismo día.'], ['INVIMA', 'Formulario PQRSD, opción «Denuncias/Reacciones adversas» [c53].'], ['Frasco', 'Se guarda; no se bota.']], nota: 'Si convulsiona, no despierta o respira mal, primero la ambulancia: 123. Vómito, mucho sueño o zumbido en los oídos son señales de intoxicación por salicilatos [c48].' },
+        pares: [
+          ['Es un cosmético, eso no se reporta.', 'También se reporta.', 'Se informa al titular y al INVIMA [c12].'],
+          ['Tengo quince días.', 'Lo entrego hoy.', 'Los plazos de los medicamentos no son de los cosméticos.'],
+          ['Primero lléneme el formato.', 'Primero, que lo atiendan.', 'El reporte puede esperar unas horas; la persona no.'],
+        ],
+        practica: [['Una clienta tuvo ampollas la semana pasada.', 'También se reporta: pides producto, lote y fecha.'], ['No saben si fue el aceite.', 'Se informa igual como sospecha.'], ['Botaron el frasco.', 'Reportas con los datos que haya.']],
+        conversa: [['El niño lo tragó.', 'Vaya ya a…'], ['¿A quién llamo?', 'A la línea de…'], ['¿Qué necesita para el reporte?', 'Qué pasó, …, … y…']],
+        dilo: 'Si un cosmético hace daño, primero se atiende a la persona. Después pido qué pasó, cuándo, la edad, el producto y el lote, y lo entrego hoy a mi empresa. También se puede informar al INVIMA por su página. Para intoxicaciones existe la línea nacional de toxicología. El frasco se guarda siempre lejos de los niños.',
+        repaso: [['Primero', 'La persona'], ['Se informa a', 'La empresa y el INVIMA'], ['Tu plazo', 'El mismo día'], ['De la clase 8: ¿se provoca el vómito?', 'No']],
+        tarea: 'Guarda la línea de toxicología en tu teléfono.',
+      },
+    ],
+    mision: { situacion: 'Una médica te llama: la abuela que usa el aceite toma warfarina, tiene moretones, y su nieto acaba de tragar un poco. Tienes tres minutos.', criterios: ['Manda primero al niño a urgencias.', 'Dice que no se provoca el vómito.', 'La abuela suspende el aceite, no la warfarina, y la ven hoy.', 'Pide los datos y lo reporta hoy.'] },
+  },
+  {
+    titulo: 'Decirlo bien', es: 'Las promesas, las preguntas y la visita.', dibujo: 'cosmeticos-2',
+    clases: [
+      {
+        titulo: 'La frontera de las promesas', es: 'Cambia una promesa que no vale por una que sí', dibujo: 'cosmeticos-2',
+        puedo: ['Reconocer una promesa terapéutica.', 'Reescribirla como cosmética.'],
+        recuerda: 'De la clase 9: ¿a quién se informa? Ahora intenta: ¿«reduce el estrés» vale en un cosmético?',
+        escena: 'Marta le muestra a Camilo una publicación de redes.',
+        dialogo: [
+          ['Marta', 'Mira: «baja el estrés y te ayuda a dormir».'],
+          ['Camilo', 'Eso no se puede decir de un cosmético. El INVIMA lo dijo en una alerta.'],
+          ['Marta', 'Pero si es un masaje rico.'],
+          ['Camilo', 'Puedo decir que deja la piel suave y perfumada, si eso está en la notificación.'],
+          ['Marta', '¿Y qué pasa si lo publican igual?'],
+          ['Camilo', 'El INVIMA puede suspender la publicidad y hasta la notificación. Ya lo hizo con cosméticos que se promovían para inyectar.'],
+        ],
+        preguntas: [['¿«Baja el estrés» vale?', 'No.'], ['¿Qué sí se puede decir?', 'Lo cosmético que esté en la NSO.'], ['¿Qué puede pasar?', 'Que lo suspendan.']],
+        datos: [
+          ['Estrés', 'Bajarlo, dormir mejor o mejorar el ánimo no son efectos de un cosmético [c12].'],
+          ['Músculos', 'Ni huesos ni articulaciones: un cosmético no dice que actúa ahí [c10].'],
+          ['Solo la NSO', 'No se promete un beneficio cosmético que no esté en ella [c11].'],
+          ['Sin permiso previo', 'La publicidad no pide autorización, pero debe cumplir la norma [c11].'],
+          ['Suspendidos', 'A unos cosméticos promovidos para inyectar les pararon folletos, catálogos por WhatsApp y videos [c12].'],
+        ],
+        mira: { tipo: 'tabla', titulo: 'De «no vale» a «sí vale»', columnas: ['No vale', 'Dilo así, si está en tu NSO'], filas: [['«Alivia el dolor de espalda»', '«Lubrica y perfuma la piel»'], ['«Desinflama»', '«Suaviza la piel»'], ['«Reduce el estrés»', '«Deja un aroma agradable»'], ['«Cicatriza»', '«Ayuda a mantener la piel en buen estado»'], ['«Con cannabis para el dolor»', '«Con aceite de semilla de cannabis»']], nota: 'La columna izquierda sale de los ejemplos y reglas del INVIMA [c10,c11,c12]. La derecha es una propuesta: apruébala con tu área regulatoria.' },
+        pares: [
+          ['Le ayuda a dormir.', 'Deja la piel perfumada.', 'El sueño no es un efecto cosmético [c12].'],
+          ['Como no pide permiso, digo lo que quiera.', 'Igual debe cumplir la norma.', 'Se puede suspender [c11,c12].'],
+          ['Lo mando por WhatsApp y no pasa nada.', 'Por WhatsApp aplica la misma regla.', 'Ya suspendieron catálogos allí [c12].'],
+        ],
+        practica: [['«Desinflama las piernas cansadas».', 'No vale. «Suaviza la piel de las piernas», si está en la NSO.'], ['«Ideal para tus articulaciones».', 'No vale: no actúa en articulaciones.'], ['Un cliente publica que lo curó.', 'No lo compartes y avisas a tu empresa.']],
+        conversa: [['¿Baja el estrés?', 'Eso no…; deja…'], ['¿Desinflama?', 'Un cosmético no…'], ['¿Lo puedo publicar?', 'Solo si…']],
+        dilo: 'Una promesa cosmética habla de la piel: suaviza, perfuma, protege. Una terapéutica habla de dolor, inflamación, sueño o estrés, y esa no vale. Solo digo lo que quedó en la notificación, también en WhatsApp y en redes.',
+        repaso: [['«Reduce el estrés»', 'No vale'], ['«Suaviza la piel»', 'Vale, si está en la NSO'], ['WhatsApp', 'Aplica la misma regla'], ['De la clase 9: tu plazo', 'El mismo día']],
+        tarea: 'Reescribe tres promesas de anuncios que veas hoy.',
+      },
+      {
+        titulo: 'Las preguntas difíciles', es: 'Responde corto y sin inventar', dibujo: 'cosmeticos-1',
+        puedo: ['Responder sobre el cannabis.', 'Decir «no lo sé» y volver con la respuesta.'],
+        recuerda: 'De la clase 10: ¿«desinflama» vale? Ahora intenta: ¿el aceite de semilla de cannabis droga?',
+        escena: 'La Dra. Ospina guardó sus preguntas para el final.',
+        dialogo: [
+          ['Dra. Ospina', 'Tiene cannabis. ¿Eso droga?'],
+          ['Daniela', 'Lleva aceite de la semilla. La norma exige menos de 0,2 % de THC, y le traigo el análisis del nuestro.'],
+          ['Dra. Ospina', '¿Y sirve para el dolor?'],
+          ['Daniela', 'No lo digo, doctora. Hay un ensayo pequeño, la evidencia es insuficiente y esto es un cosmético.'],
+          ['Dra. Ospina', '¿Cuánto salicilato de metilo lleva?'],
+          ['Daniela', 'No tengo la cifra aquí. Se la traigo por escrito esta semana.'],
+        ],
+        preguntas: [['¿De dónde sale el aceite?', 'De la semilla.'], ['¿Sirve para el dolor?', 'No se dice: es un cosmético.'], ['¿Qué hizo cuando no sabía?', 'Ofreció la respuesta por escrito.']],
+        datos: [
+          ['0,2 %', 'De THC es el tope del producto terminado: debe tener menos. En el ingrediente, menos de 1 % [c11].'],
+          ['90 personas', 'Con artrosis de rodilla, en tres grupos: con aceite de semilla mejoraron más que con placebo [c49]. Una revisión oficial dice que no basta [c50].'],
+          ['0,06 %', 'Es el tope europeo de salicilato de metilo en lo que no se enjuaga [c18]. En Colombia no es automático [c1].'],
+          ['6 años', 'Por debajo de esa edad, Europa lo prohíbe en cosméticos, salvo en crema dental [c18].'],
+          ['5 a 28 g', 'De salicilato de metilo por 100 g llevan medicamentos vigentes en Colombia [c24].'],
+        ],
+        mira: { tipo: 'tabla', titulo: 'Respuesta corta y lo que no se dice', columnas: ['Pregunta', 'Respuesta', 'No digas'], filas: [['¿Quita el dolor?', 'Es un cosmético: no trata el dolor [c1]', '«Un poco sí»'], ['¿Droga?', 'Debe tener menos de 0,2 % de THC [c11]', '«Es solo una plantica»'], ['¿En embarazo o lactancia?', 'Al final del embarazo, no. Antes y en lactancia, no se recomienda [c22,c23]', '«Es externo»'], ['¿En niños?', 'No en menores de 12 años [c22,c23]', '«Un poquito»'], ['¿Es mejor que la pomada?', 'No se comparan: la pomada es medicamento', '«Es lo mismo»'], ['¿Lo aprobó el INVIMA?', 'Está notificado [c1]', '«Está aprobado»']], nota: 'El ensayo con 90 personas no autoriza a prometer alivio: no lo uses como argumento. Si tu producto lleva tanto como un medicamento, pregunta a regulatorio.' },
+        pares: [
+          ['Un estudio mostró que quita el dolor.', 'Es un cosmético: no prometo alivio.', 'Solo se permiten promesas cosméticas [c11].'],
+          ['Creo que lleva muy poco.', 'Se lo confirmo por escrito.', 'La lista no dice la cantidad [c9].'],
+          ['Es igual al gel de la farmacia.', 'Ese gel es un medicamento; este no.', 'Otra norma y otras promesas [c1,r3].'],
+        ],
+        practica: [['«¿Puedo dejar mi antiinflamatorio?».', 'No: su tratamiento lo define su médico.'], ['«¿Da positivo en una prueba de drogas?».', 'No lo sabes: llevas la pregunta y respondes por escrito.'], ['«Deme el porcentaje de alcanfor».', 'Lo pides a tu empresa y lo entregas por escrito.']],
+        conversa: [['¿Esto droga?', 'Lleva aceite de…, con menos de…'], ['¿Es mejor que el gel?', 'No se…, porque…'], ['¿Cuánto lleva?', 'No tengo…; se lo…']],
+        dilo: 'Lleva aceite de semilla de cannabis como ingrediente cosmético, y el producto debe tener menos de cero coma dos por ciento de THC. No digo que quite el dolor ni que relaje el músculo: hay un ensayo pequeño y no basta. Si no tengo una cifra, no la invento: vuelvo con la respuesta por escrito.',
+        repaso: [['Tope de THC', 'Menos de 0,2 %'], ['¿Quita el dolor?', 'No se promete'], ['Si no sabes', 'Respondes por escrito'], ['De la clase 10: «desinflama»', 'No vale']],
+        tarea: 'Pide a tu empresa los análisis de THC de tu producto.',
+      },
+      {
+        titulo: 'Tu visita de tres minutos', es: 'Prepara y ensaya tu visita', dibujo: 'cosmeticos-1',
+        puedo: ['Presentar el producto en tres minutos.', 'Cerrar con una advertencia y un acuerdo.'],
+        recuerda: 'De la clase 11: ¿cuál es el tope de THC? Ahora intenta: ¿con qué frase abres la visita?',
+        escena: 'Daniela vuelve donde la Dra. Ospina con todo listo.',
+        dialogo: [
+          ['Daniela', 'Doctora, es un aceite corporal cosmético, con notificación vigente. No trata enfermedades ni dolor.'],
+          ['Dra. Ospina', '¿Entonces qué hace?'],
+          ['Daniela', 'Suaviza y perfuma la piel. Es lo que quedó en la notificación.'],
+          ['Dra. Ospina', '¿A quién no se lo doy?'],
+          ['Daniela', 'A menores de doce, al final del embarazo, en piel herida ni con úlcera, asma o alergia a la aspirina. Con warfarina, no sin usted.'],
+          ['Dra. Ospina', 'Bien. Déjeme los porcentajes por escrito.'],
+        ],
+        preguntas: [['¿Cómo abrió la visita?', 'Diciendo que es un cosmético.'], ['¿Qué dijo que hace?', 'Lo que está en la notificación.'], ['¿Qué quedó pendiente?', 'Los porcentajes por escrito.']],
+        datos: [
+          ['Abre', 'Con lo que es: un cosmético notificado, que no trata enfermedades [c1].'],
+          ['Sigue', 'Con uno o dos beneficios que estén en la NSO [c11].'],
+          ['Cuida', 'Di siempre a quién no se le pone y qué hacer si arde o se traga.'],
+          ['Regalos', 'La ley prohíbe dádivas al personal de salud y no nombra los cosméticos: no es un permiso [r4]. Pregunta a jurídica.'],
+          ['La industria', 'En una revisión, su información se asocia probablemente con más fórmulas, y quizá menos adecuadas [r7].'],
+        ],
+        mira: { tipo: 'pasos', titulo: 'Tres minutos, cinco pasos', pasos: [['Qué es', 'Cosmético, con NSO.'], ['Qué hace', 'Lo que dice la NSO.'], ['Cómo se usa', 'Piel sana, zona pequeña, sin calor.'], ['A quién no', 'Menores de 12, alergias, final del embarazo.'], ['Acuerdo', 'Qué traes y cuándo.']], nota: 'Se demostró con la visita académica, no de la industria: en los 36 mejores estudios, la mejora mediana fue de 4 puntos porcentuales [r6].' },
+        pares: [
+          ['Le traigo algo para sus pacientes con dolor.', 'Le presento un aceite corporal cosmético.', 'No se le atribuyen usos terapéuticos [c1].'],
+          ['No tiene contraindicaciones.', 'Le digo a quién no se le pone.', 'Hay riesgo en niños y con warfarina [c22,c26].'],
+          ['Le dejo una caja de regalo.', 'Eso lo consulto primero.', 'Las dádivas al personal de salud están prohibidas [r4].'],
+        ],
+        practica: [['«Le doy uno a cada paciente».', 'Le recuerdas a quién no se le pone.'], ['«¿Me deja diez para mí?».', 'No lo ofreces: lo define tu área jurídica.'], ['Se acaba el tiempo.', 'Di la advertencia y acuerda qué le traes.']],
+        conversa: [['Tiene tres minutos.', 'Doctora, le presento…'], ['¿A quién no se lo doy?', 'A…, … y…'], ['¿Qué me deja?', 'Por escrito…']],
+        dilo: 'Doctora, le presento un aceite corporal cosmético, con notificación sanitaria. Suaviza y perfuma la piel; no trata el dolor. Se usa en zonas pequeñas de piel sana y sin calor. No se pone en menores de doce años, ni al final del embarazo, ni con úlcera, asma o alergia a la aspirina. Con warfarina, no sin usted. Se guarda lejos de los niños. Le traigo los porcentajes por escrito.',
+        repaso: [['Primera frase', 'Es un cosmético'], ['Beneficios', 'Solo los de la NSO'], ['Muestras y regalos', 'Los define jurídica'], ['De la clase 11: si no sabes', 'Respondes por escrito']],
+        tarea: 'Graba tu visita de tres minutos y revisa si dijiste a quién no se le pone.',
+      },
+    ],
+    mision: { situacion: 'Visita completa de tres minutos a una dermatóloga que pregunta por el dolor, por el cannabis y por una paciente embarazada.', criterios: ['Abre diciendo que es un cosmético.', 'No promete alivio, sueño ni relajación.', 'Dice que al final del embarazo no se usa y antes no se recomienda.', 'Cierra con una advertencia y un acuerdo.'] },
+  },
+];

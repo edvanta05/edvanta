@@ -44,8 +44,12 @@ Contraindicado en hipersensibilidad al alopurinol [1].
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Azatioprina, 6-mercaptopurina | Niveles tóxicos y mielosupresión | Ajuste obligatorio o evitar [1] |
+| Azatioprina, 6-mercaptopurina | Niveles tóxicos y mielosupresión | Evitar juntos: se han notificado casos mortales [1] |
 | Amoxicilina, ampicilina | Más erupciones cutáneas | Vigilar [1] |
+| Warfarina y otros cumarínicos | Aumenta el efecto anticoagulante | Controlar el INR [1] |
+| Teofilina, ciclosporina, didanosina | Aumentan sus concentraciones | Controlar los niveles y la toxicidad; ajustar si hace falta [1] |
+| Tiazidas y otros diuréticos | Más riesgo de hipersensibilidad, sobre todo con insuficiencia renal | Vigilar la piel y la función renal [1] |
+| Ciclofosfamida y otros citostáticos | Más supresión de la médula ósea | Controlar el hemograma [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -58,6 +62,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: solo si no hay alternativa más segura y la enfermedad es un riesgo mayor [1].
+- Lactancia: no se recomienda; el alopurinol y el oxipurinol pasan a la leche materna [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -86,3 +91,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Alopurinol](/vademecum/alopurinol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Zyloric 100 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/43775/FT_43775.html](https://cima.aemps.es/cima/dochtml/ft/43775/FT_43775.html)

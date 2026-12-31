@@ -37,8 +37,11 @@ La seguridad de Amoxicilina con ácido clavulánico se lee junto a su clase (Pen
 ## Advertencias y contraindicaciones
 
 - Contraindicada con hipersensibilidad a penicilinas, reacción inmediata grave a otro betalactámico, o ictericia o daño hepático previos por esta combinación [1].
-- Hepatotoxicidad: precaución en insuficiencia hepática y control de la función hepática; casi siempre en pacientes con enfermedades graves o fármacos hepatotóxicos [1].
-- Colitis asociada a antibióticos: suspender si aparece [1].
+- Hepatotoxicidad: precaución en insuficiencia hepática y control de la función hepática. Afecta sobre todo a hombres, personas mayores y tratamientos largos, y puede aparecer semanas después de terminar. Las muertes, muy raras, casi siempre fueron en pacientes con enfermedades graves o fármacos hepatotóxicos [1].
+- Mononucleosis infecciosa sospechada: evitar, por el riesgo de erupción [1].
+- Reacciones alérgicas a veces mortales y reacciones cutáneas graves. Una erupción febril con pústulas al inicio obliga a suspender y contraindica volver a usar amoxicilina [1].
+- Insuficiencia renal: hay que ajustar la dosis, y las tabletas con más amoxicilina no se recomiendan en la insuficiencia moderada o grave. Con la función renal alterada o dosis altas puede causar convulsiones [1].
+- Colitis asociada a antibióticos: suspender si aparece y no dar antidiarreicos que frenen el intestino [1].
 - Cristaluria con dosis altas: mantener hidratación y diuresis [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -47,9 +50,10 @@ La seguridad de Amoxicilina con ácido clavulánico se lee junto a su clase (Pen
 
 | Fármaco | Efecto | Manejo |
 | --- | --- | --- |
-| Anticoagulantes orales | Puede alterar el INR | Ajustar la dosis si hace falta [1] |
+| Anticoagulantes orales | Casos de aumento del INR | Controlar el INR al iniciar y al suspender; ajustar la dosis si hace falta [1] |
 | Alopurinol | Más reacciones alérgicas cutáneas | Vigilar [1] |
 | Metotrexato | Menor excreción y más toxicidad | Vigilar [1] |
+| Probenecid | Sube y prolonga la amoxicilina | No se recomienda [1] |
 | Micofenolato de mofetilo | Ácido micofenólico −50 % aproximadamente | Vigilar la respuesta [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -62,7 +66,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-Debe evitarse en el embarazo salvo que el médico lo considere esencial, por un estudio que asoció su uso en rotura prematura de membranas con más enterocolitis necrosante neonatal. Ambos componentes pasan a la leche y pueden causar diarrea o candidiasis en el lactante [1].
+Debe evitarse en el embarazo salvo que el médico lo considere esencial, por un estudio que asoció su uso en rotura prematura de membranas con más enterocolitis necrosante neonatal. Ambos componentes pasan a la leche y pueden causar diarrea o candidiasis en el lactante, que obligaría a interrumpir la lactancia; se usa solo tras valorar riesgo y beneficio [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -91,3 +95,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Amoxicilina con ácido clavulánico](/vademecum/amoxicilina-acido-clavulanico), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Amoxicilina/Ácido clavulánico Normon 500 mg/125 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/70189/FT_70189.html](https://cima.aemps.es/cima/dochtml/ft/70189/FT_70189.html)

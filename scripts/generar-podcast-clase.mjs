@@ -27,10 +27,10 @@ import { guionDeClase } from './generar-audio-clases.mjs';
 
 export const MODELO = 'eleven_v4';
 const PARECIDO = 0.8;
-const PAUSA = 0.5; // entre líneas, si la línea no pide otra
+export const PAUSA = 0.5; // entre líneas, si la línea no pide otra
 const COLA = 7.5; // la música que cierra, después de la última palabra
 /** Cada pista suena parecido de fuerte aunque venga con otro volumen. */
-const NIVEL_VOZ = -17;
+export const NIVEL_VOZ = -17;
 const NIVEL_MUSICA = -28;
 const NIVEL_CORTINA = -22;
 
@@ -140,7 +140,7 @@ const duracionDe = (f) => Number(execFileSync('ffprobe', ['-v', 'error', '-show_
 
 const baseDe = (l, voz, cache) => path.join(cache, `p-${sha([voz.id, voz.estabilidad, MODELO, PARECIDO, l.toma || 7, pronunciar(l.texto)], 20)}`);
 
-async function grabarLinea(l, voz, cache) {
+export async function grabarLinea(l, voz, cache) {
   l.base = baseDe(l, voz, cache);
   const nueva = !existsSync(`${l.base}.mp3`);
   if (nueva) {
@@ -161,7 +161,7 @@ async function grabarLinea(l, voz, cache) {
 }
 
 /** Fuerza percibida de un archivo, en LUFS. */
-function lufs(f) {
+export function lufs(f) {
   // ffmpeg escribe la medida en la salida de errores.
   const t = execFileSync('sh', ['-c', 'ffmpeg -hide_banner -nostats -i "$1" -af ebur128 -f null - 2>&1', 'sh', f], { encoding: 'utf8', maxBuffer: 1e8 });
   return Number(t.slice(t.lastIndexOf('Integrated loudness')).match(/I:\s*(-?[\d.]+) LUFS/)[1]);

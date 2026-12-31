@@ -42,13 +42,23 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Evitar el uso con inhibidores potentes del CYP3A4, como claritromicina, itraconazol, ketoconazol o ritonavir, y con pomelo: aumentan la exposición. Si es inevitable, el especialista reduce la dosis [1].
+- Diarrea: antidiarreico como loperamida al primer signo y ajuste según el grado [1].
+- Neutropenia de grado 3 o 4: modificar la dosis; el paciente debe comunicar cualquier fiebre [1].
+- Eventos tromboembólicos venosos y arteriales, incluidos infarto y accidente cerebrovascular: interrumpir según la indicación y el grado [1].
+- Infecciones: vigilancia estrecha y tratamiento oportuno [1].
+- Enfermedad pulmonar intersticial o neumonitis: suspender de forma definitiva si es de grado 3 o 4 [1].
+- Aumento de ALT y AST: controlarlas antes de iniciar y durante los primeros meses [1].
+- Anticoncepción muy eficaz durante el tratamiento y al menos 3 semanas después [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inductores del CYP3A4 | Riesgo de disminuir la eficacia | Evitar el uso concomitante [1] |
+| Inductores potentes del CYP3A4 (rifampicina, carbamazepina, fenitoína, hierba de San Juan) | Riesgo de disminuir la eficacia | Evitar el uso concomitante [1] |
+| Digoxina y dabigatrán (sustratos de la glicoproteína P) | Posible aumento de su concentración | Vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -57,6 +67,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, las infecciones, la neutropenia, la disminución de glóbulos blancos, la anemia, el cansancio, las náuseas, el vómito, la caída del cabello y la falta de apetito [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Diarrea que no mejora en 24 horas con el antidiarreico indicado, o con mareo o sed intensa
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire
+- Tos o falta de aire nuevas
+- Piel u ojos amarillos
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -91,3 +107,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Abemaciclib](/vademecum/abemaciclib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Verzenios 100 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1181307013/FT_1181307013.html](https://cima.aemps.es/cima/dochtml/ft/1181307013/FT_1181307013.html)

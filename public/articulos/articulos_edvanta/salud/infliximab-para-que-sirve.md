@@ -69,8 +69,9 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Antes de empezar te harán pruebas para descartar tuberculosis y hepatitis B, porque el tratamiento puede reactivarlas [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
-- Si recibiste infliximab durante el embarazo, avisa al pediatra: el bebé no debe recibir vacunas vivas durante un tiempo después del nacimiento [1].
+- Si recibiste infliximab durante el embarazo, avisa al pediatra: el bebé no debe recibir vacunas vivas en los 12 meses después del nacimiento, salvo que el pediatra indique otra cosa [1].
 - Lleva contigo la tarjeta de información para el paciente y muéstrala en urgencias o en cualquier consulta [1].
+- Se han notificado linfomas y otros cánceres, incluidos los de piel, en personas que usan este grupo de medicamentos: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
 
 ## Embarazo y lactancia
 
@@ -101,7 +102,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -117,7 +118,7 @@ Llama a tu equipo tratante. La fiebre puede ser una reacción tardía o una infe
 
 Los biosimilares aprobados demostraron equivalencia con el original. Si te cambian de producto, pide que registren el nombre y el lote en tu historia clínica.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Remicade 100 mg polvo para concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/99116001/FT_99116001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Remicade 100 mg polvo para concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99116001/FT_99116001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -98,3 +98,7 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Fluorouracilo](/vademecum/fluorouracilo), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Fluorouracilo Accord 50 mg/ml solución inyectable o para perfusión EFG [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/71868/FT_71868.html](https://cima.aemps.es/cima/dochtml/ft/71868/FT_71868.html)

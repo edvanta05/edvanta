@@ -1,230 +1,205 @@
 ---
 title: "Cómo empezar en gestión de calidad: ruta inicial para principiantes"
 meta_title: "Cómo empezar en gestión de calidad: guía para principiantes"
-meta_description: "Una ruta práctica para empezar en gestión de calidad con conceptos clave, habilidades recomendadas, primeros proyectos y errores que debes evitar."
+meta_description: "Cómo empezar en gestión de calidad desde cero: seis conceptos, un primer proyecto, una ruta de cuatro meses y cursos para químicos farmacéuticos."
 slug: "/articulos/como-empezar-en-gestion-de-calidad"
 canonical: "https://edvanta.co/articulos/como-empezar-en-gestion-de-calidad"
 category: "Gestión de calidad"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-08"
-date_modified: "2026-10-28"
-reading_time: "11 minutos"
-og_title: "Cómo empezar en gestión de calidad: ruta inicial para principiantes"
-og_description: "Ruta práctica para iniciar en gestión de calidad con conceptos, habilidades, proyectos iniciales y errores comunes que debes evitar."
+date_modified: "2026-12-31"
+reading_time: "10 minutos"
+og_title: "Cómo empezar en gestión de calidad: guía para principiantes"
+og_description: "Cómo empezar en gestión de calidad desde cero: seis conceptos, un primer proyecto, una ruta de cuatro meses y cursos para químicos farmacéuticos."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Gestión de calidad](/articulos?categoria=gestion-de-calidad) > Cómo empezar en gestión de calidad
-
-**Categoría:** Gestión de calidad
-**Autor:** Edvanta - Equipo editorial
+**Autor:** Edvanta · Equipo editorial
 **Publicación:** 8 de julio de 2026
-**Última actualización:** 14 de julio de 2026
-**Tiempo de lectura:** 11 minutos
 
 # Cómo empezar en gestión de calidad: ruta inicial para principiantes
 
-Empezar en gestión de calidad puede parecer abrumador. Normas, auditorías, indicadores, no conformidades, acciones correctivas: el vocabulario solo ya intimida. Pero la calidad no es un idioma secreto ni una disciplina reservada para ingenieros industriales. Es una forma de pensar y trabajar que cualquier persona puede aprender, siempre que empiece por lo básico y avance con práctica. El [curso de gestión de calidad](/curso-de-gestion-de-calidad) te guía paso a paso desde los fundamentos hasta la mejora continua.
+**Para empezar en gestión de calidad, elige un proceso pequeño que conozcas, dibújalo, mídelo y mejora una sola cosa. Aprende al mismo tiempo seis conceptos básicos y después lee la ISO 9001:2026, que es la edición vigente. No necesitas un título previo ni software costoso.**
 
-> **Aviso editorial:** Este artículo ofrece orientación educativa. La implementación de sistemas de gestión debe adaptarse al contexto, la normativa aplicable y los requisitos específicos de cada organización.
+El vocabulario intimida: auditorías, no conformidades, acciones correctivas. Pero detrás hay una pregunta sencilla: ¿cómo logramos que esto salga bien siempre, y no solo cuando está la persona que sabe?
+
+## En resumen
+
+| Pregunta | Respuesta corta |
+|---|---|
+| ¿Por dónde empiezo? | Por observar un proceso real, no por memorizar la norma |
+| ¿Qué norma estudio primero? | ISO 9001:2026 |
+| ¿Cuánto me toma tener bases? | Con unas horas por semana, planea unos cuatro meses |
+| ¿Qué herramientas uso? | Papel, una hoja de cálculo y muchas preguntas |
+| ¿Necesito un título? | Depende del cargo; en planta farmacéutica suele pedirse uno afín |
+
+## Si eres químico farmacéutico, empieza por aquí
+
+El [curso de aseguramiento de la calidad farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica) está pensado para quien entra al área: liberación de lotes, control de cambios, proveedores, quejas y retiros del mercado.
+
+- **Dura** 20 horas, en 35 clases a tu ritmo.
+- **Cuesta** COP 120.000 si compras al inscribirte o en los 7 días siguientes; después, COP 171.000.
+
+La primera unidad es gratis. El certificado es de educación informal: acredita la capacitación, no es un título.
 
 ## Tabla de contenido
 
 1. [Por dónde empezar](#por-donde-empezar)
-2. [Conceptos que necesitas dominar primero](#conceptos-que-necesitas-dominar-primero)
-3. [Habilidades que debes desarrollar](#habilidades-que-debes-desarrollar)
-4. [Tu primer proyecto de calidad](#tu-primer-proyecto-de-calidad)
-5. [Herramientas básicas que usarás todos los días](#herramientas-basicas-que-usaras-todos-los-dias)
-6. [Errores que debes evitar](#errores-que-debes-evitar)
-7. [Ruta de aprendizaje mes a mes](#ruta-de-aprendizaje-mes-a-mes)
+2. [Seis conceptos básicos](#seis-conceptos-que-necesitas-primero)
+3. [Tu primer proyecto](#tu-primer-proyecto-de-calidad)
+4. [Herramientas básicas](#herramientas-basicas)
+5. [Habilidades](#habilidades-que-debes-desarrollar)
+6. [Ruta de cuatro meses](#ruta-de-aprendizaje-mes-a-mes)
+7. [Errores](#errores-que-debes-evitar)
 8. [Preguntas frecuentes](#preguntas-frecuentes)
 
 ## Por dónde empezar
 
-El error más común al iniciar en calidad es querer aprender la norma ISO 9001 de memoria antes de haber visto un proceso real. La norma es importante, pero es un mapa, no el territorio. El territorio son los procesos de tu organización o de cualquier entorno que conozcas.
+El error más común es querer aprenderse la norma antes de haber visto un proceso. La norma es un mapa. El territorio es el trabajo de todos los días.
 
-Empieza por observar. Escoge un proceso que conozcas bien —puede ser cómo se recibe una mercancía, cómo se atiende un reclamo, cómo se contrata a alguien— y hazte estas preguntas:
+Escoge algo que conozcas bien: cómo se recibe un pedido en la farmacia, cómo se atiende un reclamo, cómo se programa una cita. Hazte estas preguntas:
 
 - ¿Quién lo hace?
 - ¿Qué recibe y qué entrega?
 - ¿Cómo sabe que lo hizo bien?
 - ¿Qué pasa cuando algo falla?
-- ¿El cliente (interno o externo) queda satisfecho?
+- ¿Quién lo recibe queda satisfecho?
 
-Si puedes responder estas preguntas para un proceso, ya empezaste a pensar en calidad. El siguiente paso es documentarlo, medirlo y mejorarlo.
+Si puedes responderlas, ya estás pensando en calidad.
 
-## Conceptos que necesitas dominar primero
-
-No necesitas un posgrado para empezar, pero hay algunos conceptos que aparecerán en cada conversación, cada reunión y cada auditoría. Familiarízate con ellos:
+## Seis conceptos que necesitas primero
 
 ### Proceso
 
-Un proceso es un conjunto de actividades que transforman entradas en salidas. Todo en una organización es un proceso: vender, comprar, producir, facturar, contratar, capacitar. La calidad gestiona procesos, no personas.
+Es un conjunto de actividades relacionadas que usa o transforma entradas para entregar un resultado [1]. Vender, comprar, dispensar y contratar son procesos.
 
 ### Procedimiento
 
-Un procedimiento es la forma especificada de llevar a cabo una actividad. Responde a la pregunta "¿cómo se hace esto aquí?". Puede ser un documento escrito, un video, una lista de verificación o una combinación de formatos.
+Es la forma especificada de hacer una actividad o un proceso. Puede estar documentado o no [1]. Si alguien pregunta «¿cómo se hace esto aquí?», la respuesta es el procedimiento.
 
 ### No conformidad
 
-Es el incumplimiento de un requisito. Puede ser un producto defectuoso, un servicio mal prestado, un registro faltante o un plazo vencido. La no conformidad no es un castigo: es una señal de que algo en el proceso necesita atención.
+Es el incumplimiento de un requisito [2]. Puede ser un producto defectuoso, un registro sin firma o un plazo vencido. Si no hay requisito, no hay no conformidad. Y no es un regaño: es una señal de que algo del proceso necesita atención.
 
-### Acción correctiva
+### Corrección y acción correctiva
 
-Es la acción que se toma para eliminar la causa de una no conformidad y evitar que se repita. No es lo mismo que corrección: corregir es arreglar el problema puntual (rehacer el producto); la acción correctiva busca que el problema no vuelva a ocurrir (cambiar el procedimiento, capacitar, ajustar un control).
+Son dos cosas distintas y es la pregunta clásica de entrevista:
 
-### Indicador (KPI)
+- **Corrección:** elimina el problema que ya ocurrió. Cambias la etiqueta equivocada.
+- **Acción correctiva:** elimina la causa para que no vuelva a ocurrir, y exige averiguar esa causa primero [3]. Separas en el estante los dos productos que se confunden.
 
-Es una medida que permite evaluar el desempeño de un proceso. Un buen indicador es específico, medible y accionable. "Mejorar la calidad" no es un indicador; "reducir la tasa de devoluciones del 5% al 2% en seis meses" sí lo es.
+### Indicador
+
+Es una medida que dice si el proceso logra lo que debe. «Mejorar la calidad» no es un indicador. «Porcentaje de pedidos entregados sin error cada semana» sí lo es, y «bajar las devoluciones del 5 % al 2 % en seis meses» es la meta que le pones. Aquí tienes [ejemplos de indicadores de calidad](/articulos/indicadores-kpi-calidad).
 
 ### Mejora continua
 
-Es la capacidad de la organización para mejorar su desempeño de manera sistemática. No se trata de grandes proyectos de transformación, sino de ciclos cortos de análisis, acción y verificación que se repiten.
+Es la actividad repetida para elevar el desempeño [1]. Su motor es el ciclo planificar, hacer, verificar y actuar (PHVA).
 
-## Habilidades que debes desarrollar
-
-La gestión de calidad combina habilidades técnicas y blandas. Estas son las que más te ayudarán al inicio:
-
-### 1. Observación estructurada
-
-Aprende a mirar un proceso y detectar: entradas, actividades, responsables, puntos de control, salidas y puntos débiles. No necesitas software: papel y lápiz bastan para empezar.
-
-### 2. Documentación clara
-
-Escribe procedimientos que cualquier persona pueda entender y ejecutar. Usa lenguaje simple, verbos en presente, pasos numerados y ejemplos. Un procedimiento que nadie lee no sirve.
-
-### 3. Análisis de causa raíz
-
-Cuando algo falla, no te conformes con la primera explicación. Pregunta "¿por qué?" varias veces. La causa raíz suele estar varios niveles por debajo del síntoma visible.
-
-### 4. Comunicación con datos
-
-Aprende a presentar información con gráficos, tablas y tendencias. Un indicador bien visualizado convence más que un párrafo de explicaciones.
-
-### 5. Escucha y empatía
-
-La calidad se hace con personas. Si llegas a un área imponiendo formatos sin entender su realidad, vas a generar resistencia. Escucha primero, propón después.
+Suena fácil y se hace mal con frecuencia. Una revisión de 73 estudios en salud encontró que menos del 20 % documentaba una secuencia completa de ciclos [4]. La lección para quien empieza: haz un cambio pequeño, mídelo y anótalo.
 
 ## Tu primer proyecto de calidad
 
-La mejor forma de aprender es haciendo. Aquí tienes un proyecto inicial que puedes ejecutar en cualquier entorno:
+Puedes hacerlo en tu trabajo, en una práctica o en tu casa.
 
-### Proyecto: mapear y mejorar un proceso pequeño
+1. **Elige un proceso acotado,** con principio y fin claros.
+2. **Dibuja cómo funciona hoy.** Siéntate con quien lo hace. Anota pasos, tiempos y tropiezos.
+3. **Busca dónde duele.** ¿Dónde se acumula el trabajo? ¿Qué paso falla más? ¿Qué información falta?
+4. **Cambia una sola cosa** y pruébala una semana.
+5. **Compara antes y después** con un dato: errores, minutos, quejas.
+6. **Decide.** Si sirvió, actualiza la forma de trabajar y cuéntalo. Si no, aprendiste algo; prueba otra.
 
-**Paso 1: Elegir el proceso.** Escoge algo acotado: la recepción de documentos, el despacho de pedidos, la programación de citas. Que tenga inicio y fin claros.
+*Ejemplo ficticio.* En una droguería, los pedidos a domicilio salen incompletos. Durante una semana, Marcela anota cada caso: 9 de 60 pedidos (15 %) llegan con un faltante. Descubre que la lista se dicta por teléfono. Prueba a leerla en voz alta antes de cerrar la bolsa. La semana siguiente son 3 de 60 (5 %). Con dos semanas no se prueba una tendencia, así que sigue midiendo un mes más antes de cambiar el instructivo.
 
-**Paso 2: Documentar el estado actual.** Siéntate con quien lo ejecuta y dibuja el flujo: qué hace, en qué orden, qué herramientas usa, cuánto tarda, qué puede fallar.
+Guarda ese proyecto. En una entrevista vale más que decir «soy una persona organizada».
 
-**Paso 3: Identificar puntos de dolor.** Pregunta: ¿dónde se acumula trabajo? ¿qué paso genera más errores? ¿qué información falta? ¿dónde hay reprocesos?
-
-**Paso 4: Proponer una mejora.** No intentes arreglar todo. Elige un punto, propón un cambio pequeño y pruébalo durante una semana.
-
-**Paso 5: Medir el resultado.** Compara el antes y el después con un dato concreto: tiempo, errores, quejas, reprocesos.
-
-**Paso 6: Documentar la mejora.** Si funcionó, actualiza el procedimiento y comparte el resultado. Si no, aprende y prueba otra cosa.
-
-Este proyecto te dará experiencia real en mapeo de procesos, análisis de problemas, propuesta de mejora y medición de resultados. Esas cuatro habilidades son el núcleo de la gestión de calidad. Una vez que tengas el proceso bajo control, verificar que se cumpla es el siguiente paso; el [curso de auditoría](/curso-de-auditoria) te prepara para evaluar sistemas de gestión con método y criterio.
-
-## Herramientas básicas que usarás todos los días
-
-No necesitas software costoso para empezar. Estas herramientas cubren la mayoría de las situaciones:
+## Herramientas básicas
 
 | Herramienta | Para qué sirve | Con qué se hace |
 |---|---|---|
-| Diagrama de flujo | Visualizar un proceso | Papel, PowerPoint, draw.io |
-| Lista de verificación | No olvidar pasos críticos | Word, Excel, papel |
-| Hoja de control | Registrar datos de un proceso | Excel, Google Sheets |
-| Diagrama de Ishikawa | Analizar causas de un problema | Papel, pizarra, PowerPoint |
-| 5 porqués | Llegar a la causa raíz | Conversación estructurada |
-| Gráfico de tendencia | Ver comportamiento en el tiempo | Excel, Google Sheets |
-| Matriz de priorización | Decidir qué atacar primero | Excel, papel |
+| Diagrama de flujo | Ver el proceso completo | Papel o cualquier programa de dibujo |
+| Lista de verificación | No saltarse pasos críticos | Papel, hoja de cálculo |
+| Hoja de control | Contar errores de forma ordenada | Papel, hoja de cálculo |
+| Diagrama de causa y efecto (Ishikawa) | Ordenar posibles causas | Tablero, papel |
+| 5 porqués | Pasar del síntoma a la causa | Conversación con quien hace el trabajo |
+| Gráfico de tendencia | Ver si un cambio mejoró algo | Hoja de cálculo |
+| Matriz de priorización | Escoger qué resolver primero | Hoja de cálculo |
 
-Con estas siete herramientas puedes resolver el 80% de los problemas de calidad que aparecen en el día a día. Lo importante no es la herramienta, sino la disciplina de usarla. Si quieres complementar con un enfoque de eficiencia operativa, el [curso de Lean](/curso-de-lean) te enseña a identificar y eliminar desperdicios en cualquier proceso.
+Dos consejos con respaldo:
 
-## Errores que debes evitar
+- **Usa el gráfico de tendencia desde el principio.** Los datos en orden de tiempo permiten ver si un cambio mejoró el proceso, algo que un promedio esconde, y casi no exigen matemáticas [5].
+- **No te cases con «la» causa raíz.** Los 5 porqués tienden a contar una historia lineal, cuando los errores suelen tener varias causas que se combinan [6].
 
-1. **Querer documentarlo todo antes de entender los procesos.** Primero observa y comprende; después documenta lo necesario.
+En farmacia hospitalaria, una revisión de 11 estudios encontró que estas herramientas tendían a reducir errores, tiempos y costos de la dispensación [7].
 
-2. **Implementar formatos que nadie pidió.** Si un formato no resuelve un problema real, se convierte en burocracia. Cada documento debe tener un propósito claro.
+## Habilidades que debes desarrollar
 
-3. **Confundir actividad con resultado.** Hacer muchas reuniones, formatos y capacitaciones no significa que la calidad esté mejorando. Mide resultados, no actividades.
-
-4. **Señalar culpables en lugar de analizar causas.** Cuando algo falla, la pregunta no es "¿quién fue?" sino "¿qué falló en el proceso para que esto pudiera ocurrir?".
-
-5. **Compararte con organizaciones que llevan años.** Una multinacional con un SGC maduro no es tu referencia si estás empezando. Mide tu avance contra tu punto de partida.
-
-6. **Estudiar la norma sin practicar.** Leer ISO 9001 sin haber visto un proceso real es como leer un manual de conducción sin haber tocado un volante. Alterna teoría y práctica.
+- **Observar sin suponer.** Ve al lugar donde ocurre el trabajo.
+- **Escribir claro.** Verbos directos, pasos cortos. Si alguien nuevo no lo entiende, falta trabajo.
+- **Leer datos.** Un gráfico bien hecho convence más que tres párrafos.
+- **Escuchar.** Si llegas imponiendo formatos, te van a esquivar. Pregunta primero qué les complica el día.
+- **Decir las cosas con respeto.** La pregunta no es «¿quién fue?», sino «¿qué permitió que pasara?».
 
 ## Ruta de aprendizaje mes a mes
 
-Esta ruta asume que dedicas algunas horas por semana a estudiar y practicar:
+Es una propuesta nuestra. Ajústala a tu tiempo.
 
-### Mes 1: Fundamentos
+**Mes 1. Fundamentos.** Aprende los siete principios de la calidad, que explicamos en [ISO 9001 explicada](/articulos/iso-9001-explicada). Dibuja un proceso e identifica una mejora.
 
-- Lee sobre los siete principios de gestión de calidad.
-- Observa y documenta un proceso sencillo de tu entorno.
-- Aprende a hacer un diagrama de flujo básico.
-- Identifica al menos un punto de mejora en ese proceso.
+**Mes 2. Medición.** Define uno o dos indicadores y registra datos todos los días. Construye tu primer gráfico de tendencia.
 
-### Mes 2: Medición
+**Mes 3. Análisis y mejora.** Aplica una acción correctiva y comprueba si funcionó. Lee sobre [cómo gestionar una no conformidad](/articulos/gestionar-no-conformidad).
 
-- Define dos o tres indicadores para el proceso que documentaste.
-- Aprende a recolectar datos de forma consistente.
-- Construye un gráfico de tendencia simple en Excel.
-- Lee sobre la diferencia entre corrección y acción correctiva.
+**Mes 4. Sistema.** Estudia los capítulos 4 a 10 de la norma y practica una auditoría corta a tu propio proyecto. Aprende [cómo se realiza una auditoría](/articulos/que-es-una-auditoria-y-como-se-realiza).
 
-### Mes 3: Análisis y mejora
+### Un curso puede ordenarte el camino
 
-- Cuando algo falle en tu proceso, aplica los 5 porqués.
-- Propón e implementa una acción correctiva.
-- Mide si la acción funcionó.
-- Lee sobre los requisitos básicos de ISO 9001 (capítulos 4 al 10).
+Depende de a dónde quieras llegar:
 
-### Mes 4: Sistema
+- **Industria farmacéutica.** El [curso de gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) y la [ruta de aseguramiento de calidad desde cero](/rutas/aseguramiento-de-calidad-desde-cero) son formación propia de Edvanta. Son de pago y la primera unidad de cada curso es gratis para que lo conozcas. El certificado es de educación informal.
+- **Cualquier sector.** Recomendamos cursos de una plataforma externa, Edutin: [gestión de calidad](/curso-de-gestion-de-calidad), [auditoría](/curso-de-auditoria) y [Lean](/curso-de-lean). Las condiciones y el costo del certificado los fija esa plataforma.
 
-- Estudia cómo se relacionan los procesos entre sí (mapa de procesos).
-- Aprende sobre auditorías internas: planificación, ejecución e informe.
-- Practica haciendo una mini-auditoría al proceso que has estado mejorando.
-- Complementa con un curso estructurado que ordene todos estos conceptos.
-- Si tu interés va más allá de la calidad y abarca la mejora de procesos con datos, la [ruta de proyectos y mejora de procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) integra Lean, Six Sigma y gestión de proyectos en un solo itinerario.
+## Errores que debes evitar
 
-Para seguir esta ruta con contenido guiado, ejercicios prácticos y acompañamiento estructurado, puedes consultar el [curso de gestión de calidad](/curso-de-gestion-de-calidad) recomendado por Edvanta.
+1. **Documentar antes de entender.** Primero mira; después escribe lo necesario.
+2. **Crear formatos que nadie pidió.** La propia ISO aclara que la norma no busca papeleo por el papeleo [8].
+3. **Confundir actividad con resultado.** Diez reuniones y tres capacitaciones no prueban que algo mejoró.
+4. **Buscar culpables.** La gente aprende a esconder los errores.
+5. **Compararte con una multinacional.** Compárate con cómo estabas el mes pasado.
+6. **Estudiar con una edición vieja.** Mucho material en internet sigue explicando la ISO 9001:2015. Mira [qué cambió en 2026](/articulos/iso-9001-2015-vs-2026).
 
 ## Preguntas frecuentes
 
 ### ¿Necesito un título universitario para trabajar en calidad?
 
-No es indispensable. Muchas personas llegan a calidad desde roles operativos, administrativos o técnicos. Lo que más se valora es la capacidad de entender procesos, analizar problemas, proponer mejoras y comunicar resultados. Dicho esto, la formación continua —cursos, diplomados, certificaciones— fortalece el perfil y abre oportunidades. Si estás construyendo tu perfil desde cero, la [ruta de calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) te ofrece un itinerario completo que va desde los fundamentos hasta la práctica de auditoría.
+Depende del cargo y del sector. Hay puestos de auxiliar o analista a los que se llega desde operación, laboratorio o administración. En la industria farmacéutica, los cargos con responsabilidad técnica suelen exigir una carrera afín. Lee cinco ofertas reales de tu ciudad y anota qué piden: es la mejor investigación.
 
 ### ¿Qué norma debería aprender primero?
 
-ISO 9001 es el punto de partida más común porque establece los requisitos de un SGC y es aplicable a cualquier sector. Una vez que la domines, puedes especializarte en normas sectoriales como ISO 13485 (dispositivos médicos), ISO 22000 (inocuidad alimentaria) o IATF 16949 (automotriz).
+ISO 9001. Sus requisitos son genéricos y aplican a cualquier organización [9]. Después puedes seguir con la de tu sector: Buenas Prácticas de Manufactura en medicamentos, ISO 13485 en dispositivos médicos o ISO 22000 en alimentos.
 
-### ¿Puedo practicar calidad si mi empresa no tiene un SGC?
+### ¿Puedo practicar si mi empresa no tiene sistema de gestión?
 
-Sí. Empieza por tu propio trabajo: documenta lo que haces, mide tus resultados, analiza tus errores, propón mejoras. Cuando tengas evidencia de que el orden funciona, será más fácil convencer a otros.
+Sí. Empieza por tu propio trabajo: escribe cómo lo haces, mide y mejora. Para ordenar la calidad no hace falta estar certificado.
 
-### ¿Cuánto gana un profesional de calidad?
+### ¿Cuánto gana una persona que trabaja en calidad?
 
-Depende del país, el sector, la experiencia y el nivel de responsabilidad. En América Latina, un analista de calidad junior puede empezar con un salario de entrada; un coordinador o jefe de calidad con experiencia puede multiplicar esa cifra. Los roles de director de calidad o consultor senior tienen rangos más altos. La certificación como auditor líder suele mejorar las condiciones.
+No encontramos una cifra oficial para Colombia que podamos citar con tranquilidad. Cambia con el sector, la ciudad y la experiencia. Compara ofertas publicadas en la última semana y pregunta el rango antes de la entrevista.
 
----
+### ¿Sirve de algo una certificación de auditor?
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
+Puede ayudar a un perfil que ya tiene práctica. Sola no reemplaza la experiencia. Revisa [las competencias que se piden a un auditor](/articulos/competencias-para-trabajar-como-auditor).
 
-**Referencias:**
+## Referencias
 
-[1] ISO 9000:2015. Sistemas de gestión de la calidad — Fundamentos y vocabulario.
-
-[2] ISO 9001:2015. Sistemas de gestión de la calidad — Requisitos.
-
-[3] Deming, W. E. (1986). *Out of the Crisis*. MIT Press.
-
-## Fuentes y recursos
-
-- [ISO 9001: sistemas de gestión de la calidad](https://www.iso.org/iso-9001-quality-management.html)
-- [ISO 19011: directrices para auditar sistemas de gestión](https://www.iso.org/standard/70017.html)
-
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+1. International Organization for Standardization. ISO 9000:2026: quality management systems — fundamentals and vocabulary. 5.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/iso/iso-9000-2026/df961175b7c849369d3c44caf4912781/iso-9000-2026.pdf)
+2. International Organization for Standardization; International Accreditation Forum. ISO 9001 Auditing Practices Group: guidance on nonconformity: documenting [Internet]. 2016 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-DocumentNonconformity.pdf)
+3. International Organization for Standardization; International Accreditation Forum. ISO 9001 Auditing Practices Group: guidance on nonconformity: review and closing [Internet]. 2016 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-ReviewNonconformity.pdf)
+4. Taylor MJ, McNicholas C, Nicolay C, Darzi A, Bell D, Reed JE. Systematic review of the application of the plan-do-study-act method to improve quality in healthcare. BMJ Qual Saf. 2014;23(4):290-8. doi: [10.1136/bmjqs-2013-001862](https://doi.org/10.1136/bmjqs-2013-001862). PMID: [24025320](https://pubmed.ncbi.nlm.nih.gov/24025320/).
+5. Perla RJ, Provost LP, Murray SK. The run chart: a simple analytical tool for learning from variation in healthcare processes. BMJ Qual Saf. 2011;20(1):46-51. doi: [10.1136/bmjqs.2009.037895](https://doi.org/10.1136/bmjqs.2009.037895). PMID: [21228075](https://pubmed.ncbi.nlm.nih.gov/21228075/).
+6. Peerally MF, Carr S, Waring J, Dixon-Woods M. The problem with root cause analysis. BMJ Qual Saf. 2017;26(5):417-422. doi: [10.1136/bmjqs-2016-005511](https://doi.org/10.1136/bmjqs-2016-005511). PMID: [27340202](https://pubmed.ncbi.nlm.nih.gov/27340202/).
+7. Cunha Reis A, Assis Castro Goulart G, Dias Carneiro de Almeida C, Fonseca Medeiros A, Barbosa Detoni K, Sernizon Guimarães N, et al. Quality management tools applied to drug dispensing in hospital pharmacy: A scoping review. Res Social Adm Pharm. 2023;19(4):582-590. doi: [10.1016/j.sapharm.2022.11.008](https://doi.org/10.1016/j.sapharm.2022.11.008). PMID: [36473787](https://pubmed.ncbi.nlm.nih.gov/36473787/).
+8. International Organization for Standardization. ISO 9001 made simple: separating myths from facts [Internet]. Ginebra: ISO; 2026 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/isoorg/files/store/en/PUB100368.pdf)
+9. International Organization for Standardization. ISO 9001:2026: quality management systems — requirements. 6.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/sist-preview/iso/iso-9001-2026/fcc8a937d6bf42e1a47101de14d8fe6b/iso-9001-2026.pdf)

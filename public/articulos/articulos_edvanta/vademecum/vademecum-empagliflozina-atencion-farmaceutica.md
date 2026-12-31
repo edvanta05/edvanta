@@ -48,26 +48,30 @@ Según la ficha técnica europea, la empagliflozina está indicada en [1]:
 
 La empagliflozina tiene uno de los programas de evidencia más amplios entre los antidiabéticos:
 
+- EMPA-REG OUTCOME: diabetes y enfermedad cardiovascular.
+- EMPA-KIDNEY: enfermedad renal crónica.
+- EMPEROR: insuficiencia cardíaca.
+
 En 7.020 adultos con diabetes tipo 2 y enfermedad cardiovascular establecida, la empagliflozina redujo el objetivo compuesto de muerte cardiovascular, infarto de miocardio no mortal o accidente cerebrovascular no mortal (10,5 % frente a 12,1 %; HR 0,86). La muerte cardiovascular bajó de 5,9 % a 3,7 % (HR 0,62), la hospitalización por insuficiencia cardíaca de 4,1 % a 2,7 % (HR 0,65) y la muerte por cualquier causa de 8,3 % a 5,7 % (HR 0,68) [2].
 
 En 6.609 adultos con enfermedad renal crónica, con o sin diabetes, la empagliflozina redujo el objetivo de progresión renal o muerte cardiovascular en un 28 % (HR 0,72) [3].
 
 ## Situación regulatoria
 
-- Colombia: el CUM registra presentaciones de empagliflozina sola y en combinación con metformina [6].
+- Colombia: el CUM registra presentaciones de empagliflozina sola y en combinación con metformina [4].
 - Unión Europea: Jardiance está autorizado para diabetes tipo 2, insuficiencia cardíaca crónica sintomática y enfermedad renal crónica [1].
 - Estados Unidos: la FDA tiene etiquetas vigentes para diabetes tipo 2, insuficiencia cardíaca y enfermedad renal crónica; las indicaciones pueden variar [1].
 
 ## Atención farmacéutica
 
-Con la empagliflozina, la atención farmacéutica se centra en la indicación, la hidratación, la función renal, las infecciones y la cetoacidosis. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [7].
+Con la empagliflozina, la atención farmacéutica se centra en la indicación, la hidratación, la función renal, las infecciones y la cetoacidosis. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [5].
 
 | Necesidad | Qué revisar con la empagliflozina |
 | --- | --- |
 | Indicación | Diabetes tipo 2, insuficiencia cardíaca o enfermedad renal crónica; descartar diabetes tipo 1 y embarazo [1] |
 | Efectividad | HbA1c, glucosa, peso, presión, síntomas de insuficiencia cardíaca y progresión renal [1] |
 | Seguridad | TFG, hidratación, presión, infecciones genitales y urinarias, cetonas y cuidado de los pies [1] |
-| Adherencia | Micción frecuente, infecciones, costo y creencias [7] |
+| Adherencia | Micción frecuente, infecciones, costo y creencias [5] |
 
 | Categoría de PRF | Situación típica | Intervención |
 | --- | --- | --- |
@@ -76,17 +80,17 @@ Con la empagliflozina, la atención farmacéutica se centra en la indicación, l
 | Reacción adversa | Infecciones genitales recurrentes | Educar sobre higiene, tratar y valorar la continuidad [1] |
 | Reacción adversa | Hipovolemia o hipotensión | Revisar diuréticos e hidratación y ajustar [1] |
 | Reacción adversa | Síntomas de cetoacidosis | Suspender y remitir de urgencia [1] |
-| Incumplimiento | Abandono por micción frecuente o infecciones | Escuchar la experiencia y ajustar el plan [7] |
+| Incumplimiento | Abandono por micción frecuente o infecciones | Escuchar la experiencia y ajustar el plan [5] |
 
 ## Experiencia farmacoterapéutica
 
-La empagliflozina cambia la vida diaria: más micción, más sed y el riesgo de infecciones. Esas molestias explican abandonos que la ficha no muestra [7,8].
+La empagliflozina cambia la vida diaria: más micción, más sed y el riesgo de infecciones. Esas molestias explican abandonos que la ficha no muestra [5,6].
 
 - Cuántas veces orina al día y si se levanta en la noche; ajustar la hora de la toma si es necesario [1].
 - Infecciones genitales o urinarias previas y cómo las ha manejado [1].
 - El miedo a la cetoacidosis o a “la acidosis” y qué síntomas reconocer [1].
 - La idea de que “la pastilla para la diabetes daña el riñón”: explicar que la TFG se vigila y que el medicamento puede protegerlo en poblaciones seleccionadas [1].
-- El costo y la cobertura, sobre todo si se usa fuera de la indicación de diabetes [6].
+- El costo y la cobertura, sobre todo si se usa fuera de la indicación de diabetes [4].
 
 ## Cómo convertir la monografía en seguimiento
 
@@ -115,3 +119,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Empagliflozina](/vademecum/empagliflozina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Jardiance 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html](https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html)
+2. Zinman B, Wanner C, Lachin JM, Fitchett D, Bluhmki E, Hantel S, et al. Empagliflozin, cardiovascular outcomes, and mortality in type 2 diabetes. N Engl J Med. 2015;373(22):2117-28. doi: [10.1056/NEJMoa1504720](https://doi.org/10.1056/NEJMoa1504720). PMID: [26378978](https://pubmed.ncbi.nlm.nih.gov/26378978/).
+3. The EMPA-KIDNEY Collaborative Group, Herrington WG, Staplin N, Wanner C, Green JB, Hauske SJ, et al. Empagliflozin in patients with chronic kidney disease. N Engl J Med. 2023;388(2):117-127. doi: [10.1056/NEJMoa2204233](https://doi.org/10.1056/NEJMoa2204233). PMID: [36331190](https://pubmed.ncbi.nlm.nih.gov/36331190/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

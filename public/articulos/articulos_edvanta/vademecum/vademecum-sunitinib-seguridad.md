@@ -42,6 +42,16 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Hepatotoxicidad, con casos de insuficiencia hepática mortal [1].
+- Hipertensión, incluida la grave: controlar y tratar [1].
+- Eventos cardiovasculares: insuficiencia cardíaca, miocardiopatía y descenso de la FEVI [1].
+- Disfunción tiroidea: medir la función tiroidea antes de iniciar y cada 3 meses [1].
+- Hemorragias, perforación intestinal y trombosis venosa o arterial, algunas mortales [1].
+- Prolongación del QT: precaución con antiarrítmicos, bradicardia o alteraciones de electrolitos [1].
+- Alteración de la cicatrización: interrumpir de forma temporal ante una cirugía mayor [1].
+- Osteonecrosis del maxilar: revisión dental antes de iniciar y precaución con bifosfonatos intravenosos [1].
+- Hipoglucemia sintomática: vigilar la glucosa en personas con diabetes, por si hay que ajustar su tratamiento [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -49,7 +59,9 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Inductores potentes del CYP3A4 (rifampicina, carbamazepina, fenitoína, hierba de San Juan) | Reducen la concentración de sunitinib | Evitar la combinación [1] |
-| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir) | Aumentan la concentración de sunitinib | Evitar la combinación [1] |
+| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir) y pomelo | Aumentan la concentración de sunitinib | Evitar la combinación [1] |
+| Anticoagulantes (warfarina, acenocumarol) | Más riesgo de sangrado | Controlar plaquetas e INR [1] |
+| Medicamentos que prolongan el QT | Más riesgo de arritmia | Precaución [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -58,6 +70,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son el cansancio, la diarrea, las náuseas, las llagas en la boca, la presión alta, las alteraciones del gusto, el color amarillento de la piel, el cambio de color del pelo y el síndrome mano-pie [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Falta de aire, hinchazón o cansancio que empeora
+- Sangrado, heces negras o vómito con sangre
+- Dolor abdominal intenso
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina
+- Cansancio extremo, frío o aumento de peso: puede bajar la tiroides
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -92,3 +110,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Sunitinib](/vademecum/sunitinib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Sutent 12,5 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/06347001/FT_06347001.html](https://cima.aemps.es/cima/dochtml/ft/06347001/FT_06347001.html)

@@ -42,6 +42,16 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones adversas inmunorrelacionadas (neumonitis, colitis, hepatitis, nefritis, endocrinopatías y reacciones cutáneas): se evalúan para confirmar la causa y se manejan según el grado [1].
+- Vigilancia continuada al menos hasta 5 meses después de la última dosis [1].
+- Reacciones adversas cardíacas y pulmonares, sobre todo en combinación con ipilimumab [1].
+- Reacciones a la perfusión, incluidas reacciones graves [1].
+- Enfermedad autoinmune previa: más riesgo de reacciones inmunorrelacionadas. También se han descrito diabetes con cetoacidosis y linfohistiocitosis hemofagocítica [1].
+- Trasplantes: puede aumentar el rechazo de un órgano sólido y la enfermedad injerto contra huésped, a veces mortal, antes o después de un trasplante alogénico de progenitores hematopoyéticos [1].
+- Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica, con casos mortales: se suspende de forma permanente [1].
+- Miocarditis, miositis, rabdomiólisis y miastenia grave, solas o superpuestas, con casos mortales: ante síntomas del corazón, los músculos o la respiración se evalúa sin demora y se detiene el tratamiento [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +68,13 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 En monoterapia, los más frecuentes son el cansancio (44 %), el dolor muscular y óseo, la diarrea, la erupción, la tos, las náuseas, el picor, la disminución del apetito y el dolor en las articulaciones [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos nueva, dolor en el pecho o falta de aire
+- Diarrea, sangre en las heces o dolor abdominal fuerte
+- Piel u ojos amarillos, orina oscura o sangrado fácil
+- Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
+- Erupción extensa, ampollas o llagas en la boca
+- Debilidad muscular, dolor en el pecho, palpitaciones o confusión
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -92,3 +109,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Nivolumab](/vademecum/nivolumab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Opdivo 10 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1151014001/FT_1151014001.html](https://cima.aemps.es/cima/dochtml/ft/1151014001/FT_1151014001.html)

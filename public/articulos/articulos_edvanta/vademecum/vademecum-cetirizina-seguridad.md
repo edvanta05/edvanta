@@ -38,6 +38,8 @@ La seguridad de Cetirizina se lee junto a su clase (Antihistamínico H1 de segun
 
 Contraindicada en hipersensibilidad a la cetirizina, a la hidroxizina o a derivados piperazínicos, y en la enfermedad renal terminal [1].
 
+Precaución si hay riesgo de retención urinaria (lesión medular, hiperplasia prostática), epilepsia o riesgo de convulsiones, y con el alcohol. Al suspenderla puede aparecer prurito o urticaria, a veces intensos. En insuficiencia renal se ajusta la dosis [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -87,3 +89,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Cetirizina](/vademecum/cetirizina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Zyrtec 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/58481/FT_58481.html](https://cima.aemps.es/cima/dochtml/ft/58481/FT_58481.html)

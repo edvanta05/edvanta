@@ -1,198 +1,195 @@
 ---
 title: "Competencias para trabajar como auditor interno o de procesos"
-meta_title: "Competencias para ser auditor interno: habilidades técnicas y blandas"
-meta_description: "Habilidades técnicas y blandas para perfiles de auditoría: criterio, comunicación, evidencias, pensamiento sistémico y ruta de formación recomendada."
+meta_title: "Auditor interno: competencias, hallazgos y curso"
+meta_description: "Qué debe saber un auditor interno según ISO 19011:2026, cómo redactar un hallazgo, un autodiagnóstico y un curso para químicos farmacéuticos."
 slug: "/articulos/competencias-para-trabajar-como-auditor"
 canonical: "https://edvanta.co/articulos/competencias-para-trabajar-como-auditor"
 category: "Auditoría"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-08"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "10 minutos"
-og_title: "Competencias para trabajar como auditor interno o de procesos"
-og_description: "Descubre las habilidades técnicas y blandas que necesitas para trabajar como auditor interno, con ejemplos prácticos y ruta de formación."
+og_title: "Auditor interno: competencias, hallazgos y curso"
+og_description: "Qué debe saber un auditor interno según ISO 19011:2026, cómo redactar un hallazgo, un autodiagnóstico y un curso para químicos farmacéuticos."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Auditoría](/articulos?categoria=auditoria) > Competencias para trabajar como auditor
-
-**Categoría:** Auditoría
-**Autor:** Edvanta - Equipo editorial
+**Autor:** Edvanta · Equipo editorial
 **Publicación:** 8 de julio de 2026
-**Última actualización:** 14 de julio de 2026
-**Tiempo de lectura:** 10 minutos
 
 # Competencias para trabajar como auditor interno o de procesos
 
-Ser auditor no es solo conocer la norma. Es saber observar sin prejuzgar, preguntar sin intimidar, escuchar sin interrumpir y escribir sin ambigüedades. Las competencias de un auditor combinan conocimiento técnico con habilidades interpersonales que se desarrollan con práctica, no solo con estudio. El [curso de auditoría](/curso-de-auditoria) te entrena en el proceso completo: planificación, ejecución, hallazgos, informe y seguimiento.
+**Un auditor interno necesita conocer la norma y el proceso que audita, saber tomar muestras, reunir evidencia y redactar hallazgos claros. Y necesita algo que no se aprende leyendo: escuchar, ser imparcial y mantener la calma. La guía de referencia es la ISO 19011:2026, que dedica un capítulo a la competencia del auditor** [1].
 
-> **Aviso editorial:** Este artículo describe competencias deseables con fines educativos. Los requisitos específicos para auditores dependen de la norma aplicable, el sector y la organización.
+Competencia no es tener un diploma. Es la capacidad de aplicar conocimientos y habilidades para lograr el resultado esperado [1]. Un curso ayuda a llegar ahí, pero asistir no demuestra por sí solo que alguien sea competente [2].
+
+## En resumen
+
+| Competencia | Cómo se nota |
+|---|---|
+| Conocer la norma y el proceso | Preguntas por el riesgo real, no por el numeral |
+| Muestrear | Sabes explicar por qué escogiste esos registros |
+| Reunir evidencia | Otra persona puede comprobar lo que viste |
+| Redactar hallazgos | Nadie tiene que llamarte para entenderlos |
+| Escuchar | Hablas menos que el auditado |
+| Ser imparcial | No auditas tu propio trabajo |
+| Pensar por riesgo | Dedicas el tiempo a lo que más puede fallar |
+
+## Curso de auditor interno para químicos farmacéuticos
+
+Si quieres auditar en la industria o en un servicio farmacéutico, el [curso de auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) te enseña a planear, ejecutar, informar y hacer seguimiento, con la ISO 19011:2026 y las normas colombianas.
+
+- **Dura** 20 horas, en 32 clases a tu ritmo.
+- **Cuesta** COP 120.000 si compras al inscribirte o en los 7 días siguientes; después, COP 171.000.
+
+La primera unidad es gratis. El certificado es de educación informal: acredita la capacitación, no es un título. Tampoco te acredita como auditor de certificación. Para leer, está el ebook [Fundamentos y marco normativo de la auditoría farmacéutica](/ebooks/auditoria-de-calidad-farmaceutica-guia-profesional-vol-1).
 
 ## Tabla de contenido
 
-1. [Las 8 competencias esenciales](#las-8-competencias-esenciales)
+1. [Los siete principios](#los-siete-principios-que-sostienen-el-oficio)
 2. [Competencias técnicas](#competencias-tecnicas)
-3. [Competencias blandas](#competencias-blandas)
-4. [Cómo evaluar tu nivel actual](#como-evaluar-tu-nivel-actual)
-5. [Cómo desarrollar estas competencias](#como-desarrollar-estas-competencias)
-6. [Errores que delatan a un auditor sin criterio](#errores-que-delatan-a-un-auditor-sin-criterio)
-7. [Ruta de formación recomendada](#ruta-de-formacion-recomendada)
+3. [Cómo se escribe un hallazgo](#como-se-escribe-un-hallazgo)
+4. [Competencias personales](#competencias-personales)
+5. [Autodiagnóstico](#autodiagnostico)
+6. [Cómo desarrollarlas](#como-desarrollar-estas-competencias)
+7. [Errores frecuentes](#errores-frecuentes)
 8. [Preguntas frecuentes](#preguntas-frecuentes)
 
-## Las 8 competencias esenciales
+## Los siete principios que sostienen el oficio
 
-La norma ISO 19011:2018, que establece las directrices para auditar sistemas de gestión, dedica un capítulo completo a la competencia y evaluación de los auditores [1]. Estas son las ocho competencias que todo auditor debería cultivar:
+La ISO 19011:2026 reemplazó a la edición de 2018. Mantiene siete principios de auditoría [1]:
 
-1. **Criterio profesional:** saber distinguir entre un incumplimiento real, una oportunidad de mejora y una preferencia personal.
-2. **Comunicación clara:** preguntar de forma abierta, escuchar activamente y explicar hallazgos sin tecnicismos innecesarios.
-3. **Pensamiento sistémico:** entender que un hallazgo en un área puede tener causas en otra. No auditar en silos.
-4. **Redacción precisa:** documentar hallazgos con el formato criterio-evidencia-conclusión, sin adjetivos ni ambigüedades.
-5. **Observación estructurada:** mirar el proceso completo, no solo el documento. Detectar lo que falta, no solo lo que está.
-6. **Independencia y ética:** no auditar el propio trabajo, mantener confidencialidad, reportar con honestidad.
-7. **Gestión del tiempo:** cumplir el plan de auditoría sin sacrificar profundidad por velocidad.
-8. **Manejo de conflictos:** mantener la calma cuando el auditado se pone a la defensiva. No convertir la auditoría en una discusión.
+1. **Integridad.** Trabajar con ética, honestidad y responsabilidad, y aceptar solo lo que sabes hacer.
+2. **Presentación imparcial.** Informar con verdad y exactitud, incluidos los obstáculos y los desacuerdos sin resolver.
+3. **Debido cuidado profesional.** Usar juicio razonado en cada situación.
+4. **Confidencialidad.** Cuidar la información y no usarla en provecho propio.
+5. **Independencia.** No tener sesgos ni conflictos de interés. En una empresa pequeña quizá no se logre una independencia total, pero hay que hacer lo posible por acercarse.
+6. **Enfoque basado en la evidencia.** Conclusiones que otro pueda comprobar.
+7. **Enfoque basado en riesgos.** Concentrarse en lo que más importa.
 
 ## Competencias técnicas
 
-### Conocimiento de la norma aplicable
+### Conocer la norma aplicable
 
-No necesitas recitar cláusulas de memoria, pero sí entender la estructura, los requisitos y la intención de cada capítulo. Si auditas ISO 9001, debes saber qué pide el capítulo 8 (operación) y cómo se relaciona con el 9 (evaluación del desempeño). Si auditas ISO 14001, debes entender aspectos ambientales, requisitos legales y ciclo de vida. Antes de auditar, conviene dominar el sistema que vas a evaluar; el [curso de gestión de calidad](/curso-de-gestion-de-calidad) te da las bases sobre procesos, indicadores y mejora continua.
+No hace falta recitarla. Hace falta entender qué busca cada capítulo y cómo se conecta con los demás. Si auditas calidad, estudia la edición vigente, la de 2026; aquí la tienes [explicada de forma sencilla](/articulos/iso-9001-explicada).
 
-### Conocimiento del sector
+### Conocer el proceso
 
-Un auditor que nunca ha pisado una planta farmacéutica puede auditar el sistema de gestión, pero tardará más en entender los procesos, los riesgos y el lenguaje del sector. La experiencia sectorial no es obligatoria, pero acelera la curva de aprendizaje y aumenta la credibilidad.
+Quien nunca ha pisado una planta farmacéutica puede auditar su sistema de gestión, pero tarda más en ver dónde está el peligro. Si no conoces el tema, la norma prevé una salida: llevar un experto técnico, que aporta conocimiento y no actúa como auditor [1].
 
-### Técnicas de muestreo
+### Muestrear con criterio
 
-No puedes revisar el 100% de los registros. Debes saber seleccionar una muestra representativa: por período, por tipo de producto, por turno, por cliente. Un muestreo mal hecho puede pasar por alto no conformidades sistemáticas o, al contrario, darle peso excesivo a un caso aislado.
+Una auditoría tiene tiempo y recursos limitados, así que se trabaja con muestras [1]. Escoge por riesgo, por turno, por periodo o por tipo de producto. Y deja escrito cómo escogiste. Si el auditado elige qué registros mostrarte, no es una muestra.
 
-### Análisis de causa raíz
+### Reunir evidencia
 
-Cuando encuentras una no conformidad, tu trabajo no es solo reportarla: es entender si el auditado identificó correctamente la causa. Si el auditado propone "capacitar al personal" como acción correctiva para un error de digitación, debes preguntar: ¿el sistema no tiene validación automática? ¿el formato es confuso? ¿la persona tenía el procedimiento actualizado?
+Evidencia no es sinónimo de papel. Puede venir de registros, de lo que observas, de una medición o de lo que alguien declara, siempre que se pueda verificar [3]. Si una persona te cuenta algo importante, busca una segunda fuente que lo confirme.
 
-### Documentación de hallazgos
+Hay un matiz justo con el auditado: que tú no encuentres la evidencia no significa que él incumpla [3].
 
-Un hallazgo mal redactado genera discusiones estériles. La estructura criterio-evidencia-conclusión es el estándar porque elimina ambigüedades:
+### Entender causas
 
-- **Criterio:** "El procedimiento PR-COM-005 v3 establece que toda orden de compra superior a $5,000,000 debe tener al menos dos cotizaciones anexas."
-- **Evidencia:** "La orden OC-2026-089 por $8,300,000 tiene una sola cotización anexa. No se encontró justificación documentada de la excepción."
-- **Conclusión:** "No conformidad menor contra el requisito 8.4.1 de ISO 9001:2015 y el procedimiento interno PR-COM-005."
+Cuando llega la respuesta a una no conformidad, debe traer tres partes: análisis de la causa, corrección y acción correctiva [4]. Si la solución es «capacitar al personal» para un error de digitación, pregunta: ¿el sistema valida el dato?, ¿el formato confunde?, ¿la persona tenía la instrucción vigente?
 
-## Competencias blandas
+## Cómo se escribe un hallazgo
 
-### Escucha activa
+Una no conformidad bien documentada tiene tres partes [5]:
 
-El auditor que habla más que el auditado está perdiendo información. La auditoría se hace con los oídos y los ojos, no con la boca. Pregunta, calla, escucha, observa. Toma notas sin perder el contacto visual. Parafrasea para confirmar: "si entendí bien, ¿usted recibe la materia prima, verifica el certificado y luego la libera?".
+1. **la evidencia** de lo que encontraste;
+2. **el requisito** contra el que lo comparas;
+3. **la declaración** de no conformidad.
 
-### Comunicación asertiva
+*Ejemplo ficticio.*
 
-Decir "encontré que no están haciendo las cosas bien" genera resistencia. Decir "observé que el registro de control de temperatura del jueves no tiene firma; ¿puede mostrarme cómo verifican ese dato?" abre una conversación. La asertividad no es suavizar los hallazgos: es presentarlos de forma que el auditado los reciba como una oportunidad, no como un ataque.
+- **Requisito:** «El procedimiento de compras PR-COM-005, versión 3, exige dos cotizaciones para toda orden mayor de $5.000.000».
+- **Evidencia:** «La orden OC-089, por $8.300.000, tiene una sola cotización. No hay una excepción autorizada».
+- **Declaración:** «No se cumple el requisito de dos cotizaciones del procedimiento PR-COM-005».
 
-### Adaptabilidad
+Fíjate en dos detalles. El requisito es el procedimiento interno, porque la ISO 9001 no pide dos cotizaciones. Citar un numeral que no dice eso es un error común. Y si no puedes señalar un requisito, no hay no conformidad.
 
-El plan de auditoría es una guía, no una camisa de fuerza. Si durante la auditoría aparece un hallazgo relevante fuera del alcance previsto, el auditor debe evaluar si lo documenta como observación, si amplía el alcance o si lo escala al auditor líder. La rigidez excesiva pierde oportunidades de mejora.
+Tampoco la disfraces. Si hay evidencia de incumplimiento, se registra como no conformidad y no como «observación» u «oportunidad de mejora» para quedar bien [5].
 
-### Manejo de la presión
+## Competencias personales
 
-Habrá auditados que se pongan a la defensiva, que cuestionen tu competencia, que te entreguen documentos a cuentagotas o que respondan con monosílabos. El auditor mantiene la calma, sigue el método y documenta los obstáculos. Si el auditado se niega a colaborar, eso también es un hallazgo.
+**Escuchar.** Pregunta, calla y observa. Después confirma: «Si entendí bien, usted recibe la materia prima, revisa el certificado y luego la libera. ¿Es así?».
 
-### Curiosidad profesional
+**Hablar con respeto.** «Están haciendo las cosas mal» cierra la conversación. «El registro del jueves no tiene firma; ¿me muestra cómo verifican ese dato?» la abre.
 
-El auditor que solo marca casillas en una lista de verificación encuentra lo obvio. El auditor curioso pregunta "¿y esto cómo funciona?", "¿qué pasa si falla este equipo?", "¿quién cubre a esta persona cuando no está?". La curiosidad bien dirigida encuentra lo que los procedimientos no dicen.
+**Adaptarse.** El plan es una guía. Si aparece algo importante fuera del alcance, consúltalo con quien lidera la auditoría.
 
-## Cómo evaluar tu nivel actual
+**Mantener la calma.** Habrá quien se moleste o te entregue documentos a cuentagotas. Sigue el método y deja constancia de los obstáculos importantes.
 
-Antes de invertir en formación, evalúa dónde estás. Para cada competencia, califícate de 1 (no lo tengo) a 5 (lo domino):
+**Ser curioso.** «¿Qué pasa si este equipo falla?», «¿quién cubre a esta persona cuando no está?». Las respuestas suelen decir más que el procedimiento.
 
-| Competencia | Nivel 1-2 | Nivel 3-4 | Nivel 5 |
+**Ser discreto.** No se comentan los hallazgos con quien no necesita conocerlos, ni durante la auditoría ni después [6].
+
+## Autodiagnóstico
+
+Es una herramienta nuestra para orientarte, no una escala de la norma.
+
+| Competencia | Estoy empezando | Voy bien | Puedo enseñar |
 |---|---|---|---|
-| Criterio | Confundo opinión con hallazgo | Distingo NC de observación | Priorizo hallazgos por riesgo |
-| Comunicación | Me cuesta preguntar sin inducir | Hago preguntas abiertas | Adapto el estilo al auditado |
-| Redacción | Mis hallazgos son genéricos | Uso criterio-evidencia | Mis informes no requieren aclaraciones |
-| Pensamiento sistémico | Veo procesos aislados | Conecto hallazgos entre áreas | Anticipo impactos cruzados |
-| Observación | Solo reviso documentos | Observo la ejecución real | Detecto lo que debería estar y no está |
-| Ética | Conozco el código de conducta | Declaro conflictos de interés | Promuevo cultura de integridad |
-
-Si la mayoría de tus calificaciones están en 1-2, necesitas formación básica y práctica supervisada. Si están en 3-4, estás listo para auditar con autonomía creciente. Si están en 5, puedes formar a otros auditores.
+| Criterio | Confundo mi opinión con un hallazgo | Siempre señalo el requisito | Priorizo por riesgo |
+| Entrevista | Sugiero la respuesta al preguntar | Hago preguntas abiertas | Adapto el estilo a cada persona |
+| Redacción | Mis hallazgos son generales | Incluyo evidencia y requisito | Mis informes no necesitan aclaración |
+| Visión de sistema | Miro áreas sueltas | Conecto hallazgos | Anticipo impactos |
+| Observación | Reviso solo documentos | Miro el trabajo real | Noto lo que falta |
+| Ética | Conozco las reglas | Declaro mis conflictos de interés | Ayudo a que otros los declaren |
 
 ## Cómo desarrollar estas competencias
 
-### Formación teórica
+1. **Estudia la guía y la norma.** Lee la ISO 19011 y la norma que vas a auditar. Un curso con casos y retroalimentación acorta el camino.
+2. **Acompaña.** Pide ir como observador con un auditor experimentado. Mira cómo pregunta y qué anota.
+3. **Audita con supervisión.** Empieza por un proceso conocido, que no sea el tuyo, para concentrarte en la técnica.
+4. **Pide que te corrijan los hallazgos.** Es lo que más rápido enseña.
+5. **Pregúntate al final** qué harías distinto.
 
-- Estudia ISO 19011:2018. No es una norma certificable, pero es la guía universal para auditar sistemas de gestión.
-- Lee la norma que vas a auditar (ISO 9001, ISO 14001, ISO 45001). No la memorices: entiende qué pide cada capítulo y por qué.
-- Toma un curso estructurado de auditoría que incluya casos prácticos, simulaciones y retroalimentación.
+Vale la pena hacerlo bien. En salud, una revisión de 292 estudios encontró que auditar la práctica y devolver los resultados mejora el desempeño, con efectos que varían mucho y que son mayores cuando hay un plan de acción [7]. Es auditoría clínica, no ISO, pero la enseñanza sirve: el informe solo cambia poco.
 
-### Práctica supervisada
+### Cursos según tu meta
 
-- Acompaña a un auditor experimentado en al menos dos auditorías completas. Observa cómo planifica, entrevista, analiza y reporta.
-- Realiza al menos dos auditorías como auditor acompañante, con supervisión y retroalimentación.
-- Audita procesos que conozcas bien al principio (para concentrarte en la técnica, no en entender el proceso). Luego amplía a áreas menos familiares.
+- **Industria farmacéutica:** [curso de auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) y [ruta de aseguramiento de calidad](/rutas/aseguramiento-de-calidad-desde-cero), propios de Edvanta. Son de pago, con la primera unidad gratis, y el certificado es de educación informal.
+- **Otros sectores:** recomendamos el [curso de auditoría](/curso-de-auditoria) y el de [gestión de calidad](/curso-de-gestion-de-calidad) de Edutin, una plataforma externa que fija sus condiciones y sus costos.
 
-### Desarrollo continuo
+## Errores frecuentes
 
-- Después de cada auditoría, escribe qué harías diferente la próxima vez.
-- Intercambia informes con otros auditores y recibe retroalimentación sobre la redacción de hallazgos.
-- Participa en auditorías de distintos tipos (internas, de proveedores, de certificación) para ampliar tu perspectiva.
-- Lee informes de auditoría de otras personas. Aprenderás tanto de los buenos como de los malos.
-
-## Errores que delatan a un auditor sin criterio
-
-- **Auditar el documento, no el proceso.** Revisa que el procedimiento esté firmado pero no verifica si se cumple en la práctica.
-- **Convertir preferencias personales en hallazgos.** "Yo haría este formato distinto" no es una no conformidad.
-- **No registrar evidencias.** "Me dijeron que..." no es un hallazgo. Sin evidencia documentada, no hay auditoría.
-- **Anunciar la no conformidad en la reunión de cierre sin haberla discutido antes.** El auditado debe conocer el hallazgo durante la auditoría, no en la reunión final.
-- **Emitir juicios sobre personas.** "Fulanito es desordenado" no es un hallazgo. "El puesto de trabajo no tiene identificadas las áreas de producto conforme y no conforme" sí lo es.
-- **No hacer seguimiento.** La auditoría que no verifica el cierre de acciones correctivas es un gasto de tiempo.
-
-## Ruta de formación recomendada
-
-Si quieres construir un perfil sólido como auditor, esta ruta te da un orden lógico:
-
-1. **Fundamentos de calidad.** Antes de auditar, entiende qué es un sistema de gestión. Toma el [curso de gestión de calidad](/curso-de-gestion-de-calidad) para dominar procesos, indicadores, no conformidades y mejora continua.
-
-2. **Formación específica en auditoría.** Aprende el proceso completo: planificación, ejecución, hallazgos, informe y seguimiento. El [curso de auditoría](/curso-de-auditoria) te da el marco estructurado con casos prácticos.
-
-3. **Normas complementarias.** Dependiendo de tu sector, complementa con normas específicas. Si trabajas en ambiente, SST o HSEQ, el [curso de gestión ambiental](/curso-de-gestion-ambiental) y el [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) amplían tu alcance como auditor.
-
-4. **Herramientas de análisis.** Un auditor que maneja datos toma mejores decisiones. El [curso de Power BI](/curso-de-power-bi) te ayuda a analizar tendencias, construir dashboards de hallazgos y presentar resultados con evidencia visual.
-
-5. **Mejora de procesos.** Auditar encuentra brechas; mejorar las cierra. El [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te da la metodología DMAIC para resolver problemas de raíz.
-
-6. **Práctica y certificación.** Realiza auditorías supervisadas, construye tu registro de horas y, cuando tengas la experiencia, busca la certificación como auditor líder en la norma que te interese.
+- Revisar que el procedimiento esté firmado y no mirar si se cumple.
+- Convertir un gusto en hallazgo: «yo haría este formato distinto».
+- Sorprender al auditado en la reunión de cierre con algo que nunca se habló.
+- Juzgar personas en vez de describir hechos.
+- Cerrar una acción correctiva sin comprobar que funcionó.
 
 ## Preguntas frecuentes
 
-### ¿Necesito certificación para trabajar como auditor interno?
+### ¿Necesito una certificación para ser auditor interno?
 
-No es obligatorio por norma, pero muchas organizaciones la valoran. La certificación como auditor interno o auditor líder demuestra que tienes formación estructurada y horas de práctica supervisada. Para auditorías de certificación (tercera parte), la certificación sí es un requisito del organismo certificador.
+La ISO 19011 es una guía, no un requisito, y pide competencia, no un diploma concreto. Cada organización define qué exige. Para auditar en nombre de un organismo de certificación debes cumplir los criterios de competencia de ese organismo, que son más estrictos.
 
-### ¿Puedo ser auditor si soy tímido o introvertido?
+### ¿Puedo auditar mi propia área?
 
-Sí. La auditoría no es un espectáculo: es una verificación metódica. Muchos auditores excelentes son personas reservadas que destacan por su capacidad de observación, análisis y redacción. La comunicación se entrena; la integridad y el criterio son más difíciles de adquirir.
+Evítalo siempre que se pueda. La guía pide que el auditor interno sea independiente de la función auditada si es viable [1]. En empresas pequeñas, dos áreas pueden auditarse entre sí.
+
+### ¿Puedo ser auditor si soy tímido?
+
+Sí. Observar, analizar y escribir bien pesan tanto como hablar. La entrevista se entrena.
 
 ### ¿Qué norma me conviene aprender primero?
 
-ISO 9001 (calidad) es la base más común porque sus requisitos son transversales. A partir de ahí, puedes especializarte en ISO 14001 (ambiente), ISO 45001 (SST), ISO 13485 (dispositivos médicos) o la que aplique a tu sector.
+ISO 9001, porque sus requisitos son genéricos y sirven para cualquier sector [8]. Después, la de tu campo: ambiente, seguridad y salud en el trabajo o buenas prácticas de manufactura.
 
 ### ¿Cuánto gana un auditor?
 
-Depende del tipo de auditoría, la experiencia y el país. Un auditor interno puede ser un rol adicional a sus funciones habituales o un cargo dedicado. Los auditores de certificación suelen trabajar para organismos certificadores y sus honorarios varían según la norma, el alcance y la región. La certificación como auditor líder suele mejorar las condiciones.
+No encontramos una cifra oficial para Colombia que podamos citar. En muchas empresas la auditoría interna es una función adicional al cargo. En [cómo ser auditor interno ISO 9001](/articulos/como-ser-auditor-interno-iso-9001) explicamos cómo averiguar el salario real.
 
----
+## Referencias
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
-
-**Referencias:**
-
-[1] ISO 19011:2018. Directrices para la auditoría de los sistemas de gestión.
-
-[2] ISO 9001:2015. Sistemas de gestión de la calidad — Requisitos.
-
-## Fuentes y recursos
-
-- [ISO 19011: directrices para auditar sistemas de gestión](https://www.iso.org/standard/70017.html)
-
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+1. International Organization for Standardization. ISO 19011:2026: guidelines for auditing management systems. 4.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/iso/iso-19011-2026/1b0e8e8d678341e0b4a83d8a0e833ad9/redline-iso-19011-2026.pdf)
+2. International Organization for Standardization; International Accreditation Forum. ISO 9001 Auditing Practices Group: guidance on auditing competence. 2.ª ed. [Internet]. 2022 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-Competence.pdf)
+3. International Organization for Standardization; International Accreditation Forum. ISO 9001 Auditing Practices Group: guidance on evidence collection [Internet]. 2016 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-EvidenceCollection.pdf)
+4. International Organization for Standardization; International Accreditation Forum. ISO 9001 Auditing Practices Group: guidance on nonconformity: review and closing [Internet]. 2016 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-ReviewNonconformity.pdf)
+5. International Organization for Standardization; International Accreditation Forum. ISO 9001 Auditing Practices Group: guidance on nonconformity: documenting [Internet]. 2016 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-DocumentNonconformity.pdf)
+6. International Organization for Standardization; International Accreditation Forum. ISO 9001 Auditing Practices Group: guidance on code of conduct and ethics [Internet]. 2016 [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-Code-of-Conduct-%26-Ethics.pdf)
+7. Ivers N, Yogasingam S, Lacroix M, Brown KA, Antony J, Soobiah C, et al. Audit and feedback: effects on professional practice. Cochrane Database Syst Rev. 2026;6(6):CD000259. doi: [10.1002/14651858.CD000259.pub5](https://doi.org/10.1002/14651858.CD000259.pub5). PMID: [42325158](https://pubmed.ncbi.nlm.nih.gov/42325158/).
+8. International Organization for Standardization. ISO 9001:2026: quality management systems — requirements. 6.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/sist-preview/iso/iso-9001-2026/fcc8a937d6bf42e1a47101de14d8fe6b/iso-9001-2026.pdf)

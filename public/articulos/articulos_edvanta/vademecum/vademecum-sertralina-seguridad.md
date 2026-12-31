@@ -36,7 +36,11 @@ La seguridad de Sertralina se lee junto a su clase (Antidepresivo inhibidor sele
 
 ## Advertencias y contraindicaciones
 
-Contraindicada en hipersensibilidad y con IMAO irreversibles: no iniciarla hasta 14 días después de suspender un IMAO irreversible, y suspenderla al menos 7 días antes de iniciar uno [1].
+Contraindicada en hipersensibilidad, con pimozida y con IMAO irreversibles: no iniciarla hasta 14 días después de suspender un IMAO irreversible, y suspenderla al menos 7 días antes de iniciar uno. La solución oral, que contiene alcohol, está contraindicada con disulfiram [1].
+
+Riesgo de suicidio: en menores de 25 años los antidepresivos aumentaron la conducta suicida frente al placebo; vigilar de cerca al inicio y en cada cambio de dosis. En menores de 18 años solo se usa en el trastorno obsesivo-compulsivo desde los 6 años [1].
+
+Otras advertencias: síndrome serotoninérgico; hemorragias; hiponatremia, sobre todo en personas mayores o con diuréticos; prolongación del QT; convulsiones; paso a manía; glaucoma de ángulo cerrado; y síntomas de retirada si se suspende de golpe. No usar en insuficiencia hepática grave [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -45,22 +49,29 @@ Contraindicada en hipersensibilidad y con IMAO irreversibles: no iniciarla hasta
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | IMAO irreversibles (selegilina) | Síndrome serotoninérgico | Contraindicado [1] |
-| Moclobemida y otros serotoninérgicos | Síndrome serotoninérgico | Evitar o vigilar de cerca [1] |
+| Moclobemida, linezolid, azul de metileno | Síndrome serotoninérgico | No usar juntos [1] |
+| Pimozida | Sube la pimozida, de margen estrecho | Contraindicado [1] |
 | Triptanes, opioides, anfetaminas | Más riesgo serotoninérgico | Vigilar signos [1] |
-| AINE, anticoagulantes, antiagregantes | Más riesgo de sangrado | Vigilar [1] |
+| AINE, anticoagulantes, antiagregantes | Más riesgo de sangrado | Vigilar; con warfarina, controlar el INR al iniciar y al suspender [1] |
+| Fármacos que prolongan el QT | Más riesgo de arritmia | Precaución [1] |
+| Metamizol (dipirona), carbamazepina, rifampicina, hierba de San Juan | Pueden bajar la sertralina | Vigilar la respuesta [1] |
+| Zumo de pomelo | Duplicó los niveles de sertralina | Evitar [1] |
+| Alcohol | No se recomienda el consumo durante el tratamiento | Evitar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-Las náuseas son la reacción adversa más frecuente. En la ansiedad social, la insuficiencia eyaculatoria apareció en el 14 % de los hombres con sertralina frente al 0 % con placebo. Muchas reacciones dependen de la dosis y son transitorias [1].
+Muy frecuentes: náuseas (la más común), diarrea, boca seca, insomnio, somnolencia, mareo, cefalea, fatiga e insuficiencia eyaculatoria. En la ansiedad social, la insuficiencia eyaculatoria apareció en el 14 % de los hombres con sertralina frente al 0 % con placebo. Muchas reacciones dependen de la dosis y son transitorias [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: no hay estudios bien controlados; una cantidad importante de datos no mostró malformaciones atribuibles a la sertralina [1].
+- Embarazo: no hay estudios bien controlados; una cantidad importante de datos no mostró malformaciones atribuibles a la sertralina. No se recomienda, salvo que el beneficio supere el riesgo; no se suspende por cuenta propia [1].
+- Al final del embarazo: vigilar al recién nacido por síntomas de retirada, dificultad respiratoria e hipertensión pulmonar persistente (unos 5 casos por 1.000 embarazos, frente a 1 a 2 en la población general) [1].
 - Los ISRS pueden aumentar el riesgo de hemorragia posparto [1].
+- Lactancia: pasa en pequeña cantidad; no se recomienda, salvo que el médico considere que el beneficio supera el riesgo [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -89,3 +100,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Sertralina](/vademecum/sertralina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Besitran 50 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/59717/FT_59717.html](https://cima.aemps.es/cima/dochtml/ft/59717/FT_59717.html)

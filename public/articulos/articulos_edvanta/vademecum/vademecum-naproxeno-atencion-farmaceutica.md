@@ -47,17 +47,17 @@ Alivio de los síntomas y signos de [1]:
 
 ## Evidencia clínica
 
-En el metaanálisis CNT, el naproxeno no aumentó significativamente los eventos vasculares mayores (razón de tasas 0,93), a diferencia de los coxibs y el diclofenaco; pero aumentó las complicaciones digestivas altas (4,22) [3].
+En el metaanálisis CNT, el naproxeno no aumentó significativamente los eventos vasculares mayores (razón de tasas 0,93), a diferencia de los coxibs y el diclofenaco; pero aumentó las complicaciones digestivas altas (4,22) [2].
 
-Estos datos sirven para elegir el AINE según el riesgo de cada paciente: el naproxeno mostró menos señal cardiovascular y más complicaciones digestivas; el celecoxib, menos eventos digestivos [3,4].
+Estos datos sirven para elegir el AINE según el riesgo de cada paciente: el naproxeno mostró menos señal cardiovascular y más complicaciones digestivas; el celecoxib, menos eventos digestivos [2,3].
 
 ## Situación regulatoria
 
-- Colombia: el CUM del INVIMA registra 85 registros sanitarios vigentes que contienen naproxeno (código ATC M01AE02 para el naproxeno solo), en tabletas, cápsulas y suspensión oral. Consulta del 16-nov-2026 [2].
+- Colombia: el CUM del INVIMA registra 85 registros sanitarios vigentes que contienen naproxeno (código ATC M01AE02 para el naproxeno solo), en tabletas, cápsulas y suspensión oral. Consulta del 16-nov-2026 [4].
 
 ## Atención farmacéutica
 
-El naproxeno se elige por su toma cada 12 horas y su menor señal cardiovascular. Su punto débil es el estómago, sobre todo en personas mayores [1,3,5].
+El naproxeno se elige por su toma cada 12 horas y su menor señal cardiovascular. Su punto débil es el estómago, sobre todo en personas mayores [1,2,5].
 
 | Necesidad | Qué revisar |
 | --- | --- |
@@ -106,3 +106,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Naproxeno](/vademecum/naproxeno), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Naproxeno Normon 500 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/68435/FT_68435.html](https://cima.aemps.es/cima/dochtml/ft/68435/FT_68435.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+3. Nissen SE, Yeomans ND, Solomon DH, Lüscher TF, Libby P, Husni ME, et al. Cardiovascular Safety of Celecoxib, Naproxen, or Ibuprofen for Arthritis. N Engl J Med. 2016;375(26):2519-29. doi: [10.1056/NEJMoa1611593](https://doi.org/10.1056/NEJMoa1611593). PMID: [27959716](https://pubmed.ncbi.nlm.nih.gov/27959716/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

@@ -1,220 +1,164 @@
 ---
 title: "Salidas laborales en gestión ambiental y sostenibilidad"
-meta_title: "Salidas laborales en gestión ambiental: roles, sectores y competencias"
-meta_description: "Roles, áreas de trabajo y competencias que pueden fortalecer un perfil orientado a ambiente, HSEQ y sostenibilidad. Guía de empleabilidad ambiental."
+meta_title: "Salidas laborales en gestión ambiental: cargos y sectores"
+meta_description: "Dónde trabaja alguien de gestión ambiental en Colombia, qué empresas deben tener un departamento ambiental, cinco cargos y cómo armar tu perfil."
 slug: "/articulos/salidas-laborales-gestion-ambiental"
 canonical: "https://edvanta.co/articulos/salidas-laborales-gestion-ambiental"
 category: "Gestión ambiental"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-08"
-date_modified: "2026-10-28"
-reading_time: "10 minutos"
-og_title: "Salidas laborales en gestión ambiental y sostenibilidad"
-og_description: "Descubre los roles, sectores y competencias más demandados en gestión ambiental, sostenibilidad y HSEQ, y cómo construir un perfil competitivo."
+date_modified: "2026-12-31"
+reading_time: "9 minutos"
+og_title: "Salidas laborales en gestión ambiental: cargos y sectores"
+og_description: "Dónde trabaja alguien de gestión ambiental en Colombia, qué empresas deben tener un departamento ambiental, cinco cargos y cómo armar tu perfil."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Gestión ambiental](/articulos?categoria=gestion-ambiental) > Salidas laborales en gestión ambiental
-
-**Categoría:** Gestión ambiental
-**Autor:** Edvanta - Equipo editorial
+**Autor:** Edvanta · Equipo editorial
 **Publicación:** 8 de julio de 2026
-**Última actualización:** 14 de julio de 2026
-**Tiempo de lectura:** 10 minutos
 
 # Salidas laborales en gestión ambiental y sostenibilidad
 
-La gestión ambiental dejó de ser un área marginal para convertirse en una función estratégica dentro de las organizaciones. Regulaciones más estrictas, presión de consumidores, criterios de inversión ESG y la urgencia del cambio climático están creando una demanda creciente de profesionales que sepan gestionar impactos ambientales, cumplir requisitos legales y mejorar el desempeño sostenible. Si quieres formarte en esta área, el [curso de gestión ambiental](/curso-de-gestion-ambiental) te da las bases conceptuales y prácticas para empezar.
+**En gestión ambiental puedes trabajar como analista ambiental, coordinador HSEQ, especialista en sostenibilidad, consultor o auditor, en industria, construcción, energía, salud, agro, servicios o entidades públicas. En Colombia hay un empleador casi seguro: las empresas industriales que necesitan permisos ambientales deben tener un Departamento de Gestión Ambiental** [1].
 
-> **Aviso editorial:** Este artículo describe tendencias del mercado laboral con fines de orientación educativa. Las condiciones específicas dependen del país, el sector y la coyuntura económica.
+Esa obligación es poco conocida y es una de las mejores pistas para buscar trabajo. Aquí te contamos cómo aprovecharla.
+
+> **Aviso editorial:** esta es una orientación educativa. Las condiciones de cada empleo dependen del sector, la ciudad y el momento.
+
+## En resumen
+
+| Pregunta | Respuesta corta |
+|---|---|
+| ¿Cuál es la puerta de entrada? | Auxiliar o analista ambiental, o practicante HSEQ |
+| ¿Hay que ser ingeniero ambiental? | No siempre; la norma admite profesionales, tecnólogos y técnicos |
+| ¿Qué norma debo conocer? | El Decreto 1076 de 2015, además de la ISO 14001:2026 |
+| ¿Qué me diferencia? | Saber de permisos, medir y explicar datos |
 
 ## Tabla de contenido
 
-1. [Por qué la gestión ambiental genera empleo](#por-que-la-gestion-ambiental-genera-empleo)
-2. [Roles y cargos más demandados](#roles-y-cargos-mas-demandados)
+1. [Por qué hay trabajo](#por-que-hay-trabajo-en-gestion-ambiental)
+2. [Cinco cargos](#cinco-cargos-y-que-hace-cada-uno)
 3. [Sectores que contratan](#sectores-que-contratan)
-4. [Competencias que marcan la diferencia](#competencias-que-marcan-la-diferencia)
-5. [Cómo construir un perfil competitivo](#como-construir-un-perfil-competitivo)
-6. [El valor del perfil HSEQ integrado](#el-valor-del-perfil-hseq-integrado)
-7. [Ruta de formación recomendada](#ruta-de-formacion-recomendada)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+4. [Competencias](#competencias-que-marcan-la-diferencia)
+5. [Cómo armar tu perfil](#como-armar-tu-perfil)
+6. [Preguntas frecuentes](#preguntas-frecuentes)
 
-## Por qué la gestión ambiental genera empleo
+## Por qué hay trabajo en gestión ambiental
 
-Tres fuerzas están impulsando la demanda de profesionales ambientales:
+### La ley pide un área ambiental
 
-- **Regulación creciente.** Los gobiernos endurecen las normas sobre emisiones, vertimientos, residuos y uso de recursos. Cada nuevo requisito legal necesita personas que lo interpreten, lo implementen y verifiquen su cumplimiento.
-- **Presión del mercado.** Las grandes empresas exigen a sus proveedores demostrar gestión ambiental. Las certificaciones ISO 14001 ya no son un diferenciador: son un requisito para entrar a muchas cadenas de suministro.
-- **Transición energética y economía circular.** La migración hacia energías limpias, la reducción de plásticos de un solo uso, la logística inversa y el ecodiseño están creando roles que no existían hace diez años.
+El Decreto 1076 de 2015, que reúne las normas del sector ambiental, reglamenta el **Departamento de Gestión Ambiental**. Aplica a las empresas a nivel industrial cuyas actividades requieran licencia ambiental, plan de manejo, permisos, concesiones u otras autorizaciones. Nació de la Ley 1124 de 2007 [2].
 
-Según la Organización Internacional del Trabajo (OIT), la transición hacia una economía verde podría crear 24 millones de empleos a nivel global para 2030, muchos de ellos vinculados a la gestión ambiental, la eficiencia energética y la economía circular [1]. Para aprovechar esta demanda, el [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) complementa tu perfil hacia el enfoque HSEQ que buscan las empresas.
+Lo que dice y te sirve para buscar empleo [1]:
 
-## Roles y cargos más demandados
+- **Quién puede integrarlo:** profesionales, tecnólogos o técnicos con formación o experiencia ambiental.
+- **Las medianas y grandes empresas deben tener personal propio,** aunque pueden apoyarse en expertos externos. Las micro y pequeñas pueden compartir el departamento o usar asesorías. Ahí hay espacio para consultores.
+- **Puede unirse con otras áreas,** como seguridad industrial o calidad, si las funciones ambientales quedan explícitas. Por eso existen tantos cargos HSEQ.
+- **Sus funciones mínimas** incluyen velar por el cumplimiento, asesorar, prevenir y corregir impactos, capacitar al personal y preparar informes.
 
-### Analista ambiental
+Lee esa lista de funciones antes de una entrevista. Es, casi palabra por palabra, el cargo que te van a ofrecer.
 
-Es el punto de entrada más común. Sus funciones incluyen:
+### Las empresas quieren demostrarlo
 
-- Identificar aspectos e impactos ambientales de las operaciones.
-- Recolectar y reportar datos de consumo de agua, energía, generación de residuos y emisiones.
-- Apoyar la implementación de programas de reciclaje, ahorro de agua y eficiencia energética.
-- Preparar informes para autoridades ambientales.
-- Realizar inspecciones internas y acompañar auditorías.
+La ISO 14001 fija los requisitos de un sistema de gestión ambiental. Su cuarta edición se publicó en 2026 y reemplazó a la de 2015 [3]. Quien ya la conozca tiene un tema fresco para la entrevista, porque muchas empresas deben actualizarse.
 
-**Formación típica:** técnico o tecnólogo en gestión ambiental, ingeniería ambiental o carreras afines. Un curso estructurado como el [curso de gestión ambiental](/curso-de-gestion-ambiental) fortalece las bases conceptuales y prácticas.
+### La economía está cambiando, con ganadores y perdedores
 
-### Coordinador HSEQ
+En 2018, la Organización Internacional del Trabajo calculó que las medidas para limitar el calentamiento a 2 °C crearían unos 24 millones de empleos en el mundo hasta 2030 y harían desaparecer unos 6 millones [4]. Es una proyección global y de hace años: no predice cuántos puestos habrá en tu ciudad.
 
-Es el perfil integrado más buscado, especialmente en industria, construcción y servicios. Agrupa las funciones de calidad, ambiente y seguridad en un solo rol. Sus responsabilidades:
+## Cinco cargos y qué hace cada uno
 
-- Mantener y mejorar el sistema integrado de gestión (ISO 9001, ISO 14001, ISO 45001).
-- Coordinar auditorías internas y atender auditorías externas.
-- Gestionar no conformidades, acciones correctivas y planes de mejora.
-- Reportar indicadores de desempeño a la dirección.
-- Liderar campañas de cultura ambiental y prevención de riesgos.
+Las descripciones son orientativas. Cada empresa define las suyas.
 
-**Formación típica:** profesional en ingeniería, administración o ciencias, con formación complementaria en sistemas de gestión. Las rutas de Edvanta en [calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) y [seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) están diseñadas para construir este perfil.
+### 1. Analista ambiental
 
-### Especialista en sostenibilidad
+Identifica aspectos ambientales, que son los elementos de una actividad que interactúan con el ambiente, y sus impactos, que son los cambios que producen [3]. Registra consumos de agua y energía, residuos y emisiones, hace inspecciones y prepara informes.
 
-Un rol más estratégico, enfocado en:
+### 2. Coordinador HSEQ
 
-- Diseñar la estrategia de sostenibilidad de la organización.
-- Medir y reportar la huella de carbono.
-- Gestionar memorias de sostenibilidad (estándares GRI, SASB).
-- Relacionarse con grupos de interés (comunidades, ONG, inversionistas).
-- Identificar oportunidades de economía circular y eficiencia de recursos.
+Junta calidad, ambiente y seguridad y salud en el trabajo. Mantiene los sistemas de gestión, atiende auditorías y sigue los planes de acción. Mira la ruta completa en [cómo ser coordinador HSEQ](/articulos/como-ser-coordinador-hseq).
 
-**Formación típica:** profesional con posgrado en sostenibilidad, responsabilidad social o gestión ambiental avanzada.
+Un detalle que evita sorpresas: la parte de seguridad y salud en el trabajo tiene requisitos propios de formación y licencia. Un curso ambiental no los reemplaza. Los explicamos en [competencias profesionales en SST](/articulos/competencias-profesionales-en-sst).
 
-### Consultor ambiental
+### 3. Especialista en sostenibilidad
 
-Trabaja de forma independiente o para firmas consultoras, asesorando a organizaciones en:
+Mide la huella de carbono, prepara el informe de sostenibilidad y conversa con comunidades, clientes e inversionistas. Suele pedir experiencia previa.
 
-- Diagnóstico ambiental inicial.
-- Diseño e implementación de SGA.
-- Trámites de licencias y permisos ambientales.
-- Preparación para certificación ISO 14001.
-- Auditorías internas y de proveedores.
+### 4. Consultor ambiental
 
-**Formación típica:** profesional con experiencia demostrada y, frecuentemente, certificación como auditor líder en ISO 14001.
+Acompaña trámites de permisos, diagnósticos e implementación de sistemas. Es un buen camino cuando ya has estado dentro de una empresa y sabes cómo se decide allí.
 
-### Auditor ambiental
+### 5. Auditor ambiental
 
-Puede ser interno (empleado de la organización) o externo (organismo certificador). Sus funciones:
-
-- Planificar y ejecutar auditorías de SGA.
-- Redactar hallazgos y emitir informes.
-- Verificar el cierre de no conformidades.
-- Recomendar mejoras al sistema.
-
-**Formación típica:** curso de auditor interno o auditor líder en ISO 14001, más horas de práctica supervisada. El [curso de auditoría](/curso-de-auditoria) de Edvanta cubre las bases de la práctica de auditoría aplicables a cualquier norma.
+Verifica que el sistema cumpla y funcione. Puede ser interno o trabajar para un organismo de certificación. Revisa [qué competencias necesita un auditor](/articulos/competencias-para-trabajar-como-auditor).
 
 ## Sectores que contratan
 
-| Sector | Tipo de organizaciones | Enfoque ambiental típico |
-|---|---|---|
-| Manufactura | Fábricas, ensambladoras, alimentos, química | Residuos, emisiones, vertimientos, consumo de agua y energía |
-| Construcción | Constructoras, obras civiles, infraestructura | Escombros, ruido, material particulado, manejo de aguas |
-| Energía y minería | Petróleo, gas, carbón, renovables, minería | Licencias, planes de cierre, restauración, relacionamiento comunitario |
-| Salud | Hospitales, clínicas, laboratorios | Residuos hospitalarios, sustancias químicas, consumo de agua |
-| Agroindustria | Cultivos, procesamiento de alimentos, flores | Uso de agroquímicos, agua, residuos orgánicos, deforestación |
-| Servicios | Hoteles, retail, logística, oficinas | Residuos sólidos, energía, compras sostenibles, huella de carbono |
-| Sector público | Ministerios, corporaciones autónomas, alcaldías | Licenciamiento, control y vigilancia, educación ambiental |
+| Sector | Temas ambientales típicos |
+|---|---|
+| Manufactura, alimentos y química | Residuos, vertimientos, emisiones, agua y energía |
+| Construcción e infraestructura | Escombros, ruido, polvo, manejo de aguas |
+| Energía y minería | Licencias, planes de manejo, relación con comunidades |
+| Salud y farmacia | Residuos peligrosos, sustancias químicas, medicamentos vencidos |
+| Agroindustria | Agua, agroquímicos, residuos orgánicos |
+| Servicios y logística | Residuos sólidos, energía, huella de carbono |
+| Sector público | Licenciamiento, control y educación ambiental |
 
 ## Competencias que marcan la diferencia
 
-Más allá del título universitario, estas competencias diferencian a un profesional ambiental competitivo:
+- **Leer una norma y convertirla en tareas.** «El permiso vence en marzo y hay que pedir la renovación antes» vale más que recitar artículos.
+- **Medir bien.** Saber de dónde sale cada dato y qué unidad tiene.
+- **Mostrar datos.** Una gráfica clara consigue presupuesto. Puedes empezar con la [ruta para aprender Power BI](/articulos/ruta-para-aprender-power-bi-desde-cero).
+- **Hablar con la gente de operación.** Capacitar es una de las funciones que el decreto asigna al departamento ambiental.
+- **Entender el ciclo completo del producto,** desde la materia prima hasta el residuo.
 
-### Conocimiento normativo
+## Cómo armar tu perfil
 
-No basta con saber que existe una ley: hay que saber interpretarla, aplicarla y mantenerse actualizado. En Colombia, por ejemplo, el Decreto 1076 de 2015 compila la normativa ambiental. Cada país tiene su propio marco.
+### Si empiezas desde cero
 
-### Manejo de datos e indicadores
-
-La gestión ambiental moderna se basa en datos. Saber recolectar, analizar y presentar indicadores de consumo, residuos y emisiones es tan importante como conocer la norma. Un dashboard de desempeño ambiental en Power BI comunica más que un informe de 50 páginas. El [curso de Power BI](/curso-de-power-bi) te da esta habilidad.
-
-### Auditoría y verificación
-
-Saber auditar un SGA es una competencia transversal que aplica a cualquier sector. Implica planificar, entrevistar, recolectar evidencias, redactar hallazgos y hacer seguimiento. El [curso de auditoría](/curso-de-auditoria) cubre estas bases.
-
-### Comunicación y formación
-
-El coordinador ambiental pasa buena parte de su tiempo capacitando a otros: explicando cómo separar residuos, por qué ahorrar agua, qué hacer en caso de derrame. Si no sabes comunicar de forma clara y motivante, tus programas se quedan en el papel.
-
-### Visión integrada (HSEQ)
-
-Las organizaciones valoran cada vez más profesionales que entiendan la interrelación entre calidad, ambiente y seguridad. Un hallazgo ambiental puede tener causas en un proceso de calidad; un riesgo de seguridad puede generar un impacto ambiental. La [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) de Edvanta está diseñada para desarrollar esta visión integrada.
-
-## Cómo construir un perfil competitivo
-
-### Si estás empezando desde cero
-
-1. **Fórmate en los fundamentos.** Toma el [curso de gestión ambiental](/curso-de-gestion-ambiental) para entender aspectos, impactos, requisitos legales, residuos e indicadores.
-2. **Complementa con seguridad.** El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) amplía tu perfil hacia HSEQ, que es lo que más contrata el mercado.
-3. **Aprende a medir.** Toma el [curso de Power BI](/curso-de-power-bi) para construir dashboards de indicadores ambientales.
-4. **Practica en tu entorno.** Así no trabajes en el área, identifica aspectos ambientales de tu hogar u oficina: ¿cuánta agua consumen? ¿qué residuos generan? ¿cómo podrían reducir?
-5. **Busca práctica.** Postúlate a pasantías, voluntariados o roles junior en áreas HSEQ.
+1. Aprende las bases: [qué es la gestión ambiental](/articulos/que-es-la-gestion-ambiental).
+2. Lee los artículos 2.2.8.11.1.1 a 2.2.8.11.1.8 del Decreto 1076. Son cortos.
+3. Haz un proyecto pequeño. Mide un mes el consumo de agua o los residuos de tu casa, tu trabajo o tu universidad, propón un cambio y compara.
+4. Haz una lista de empresas industriales de tu zona que necesiten permisos ambientales. Son las que deben tener el departamento.
+5. Postúlate a prácticas y cargos de auxiliar. Lleva tu proyecto en una página.
 
 ### Si ya trabajas en calidad o seguridad
 
-1. **Amplía hacia ambiente.** Tu conocimiento de sistemas de gestión (procesos, indicadores, auditorías) es directamente transferible. El [curso de gestión ambiental](/curso-de-gestion-ambiental) te da la capa técnica que te falta.
-2. **Integra los tres sistemas.** Aprende a identificar sinergias entre calidad, ambiente y seguridad: un mismo formato puede servir para tres normas; una misma auditoría puede cubrir tres sistemas.
-3. **Certifícate como auditor.** El [curso de auditoría](/curso-de-auditoria) te prepara para auditar cualquier sistema de gestión.
+Ya sabes de procesos, auditorías y acciones correctivas. Te falta la capa ambiental: permisos, aspectos e impactos, residuos y medición. Las normas ISO de sistemas de gestión comparten estructura, así que parte de lo que sabes se aplica igual.
 
-## El valor del perfil HSEQ integrado
+### Cursos que ayudan
 
-El perfil HSEQ (calidad, ambiente, seguridad y salud en el trabajo) es uno de los más demandados en industria, construcción, energía y servicios. Las razones:
+Recomendamos cursos de [gestión ambiental](/curso-de-gestion-ambiental) y [auditoría](/curso-de-auditoria) de Edutin, una plataforma externa que fija sus condiciones y el costo del certificado. Si te interesa la industria farmacéutica, la [ruta de aseguramiento de calidad](/rutas/aseguramiento-de-calidad-desde-cero) sí es formación propia de Edvanta: es de pago, con la primera unidad de cada curso gratis.
 
-- **Eficiencia para la organización.** Un solo profesional que entiende los tres sistemas cuesta menos que tres separados y evita duplicidades.
-- **Visión sistémica.** Los problemas reales no respetan las fronteras entre calidad, ambiente y seguridad. Un derrame es un incidente ambiental y también de seguridad. Un producto no conforme puede generar un residuo peligroso.
-- **Escalabilidad profesional.** Un coordinador HSEQ puede crecer hacia jefatura HSEQ, gerencia de sostenibilidad o consultoría independiente.
-
-Para construir este perfil, Edvanta recomienda la [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis), que integra los cursos de gestión ambiental, seguridad y salud en el trabajo, y auditoría.
-
-## Ruta de formación recomendada
-
-1. [Gestión ambiental](/curso-de-gestion-ambiental) — Fundamentos, aspectos, impactos, residuos, indicadores.
-2. [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) — Peligros, riesgos, prevención, cultura de seguridad.
-3. [Auditoría](/curso-de-auditoria) — Planificación, evidencias, hallazgos, informes, seguimiento.
-4. [Power BI](/curso-de-power-bi) — Dashboards de indicadores HSEQ para reportar resultados con claridad.
-5. [Gestión de calidad](/curso-de-gestion-de-calidad) — Procesos, indicadores, no conformidades, mejora continua (complemento para el perfil HSEQ completo).
+Un curso corto demuestra interés y da vocabulario. No reemplaza un título cuando el cargo o la ley lo exigen.
 
 ## Preguntas frecuentes
 
-### ¿Necesito ser ingeniero ambiental para trabajar en esto?
+### ¿Necesito ser ingeniero ambiental?
 
-No. Si bien la ingeniería ambiental es una ruta natural, muchos profesionales de administración, química, biología, ingeniería industrial y carreras afines trabajan en gestión ambiental. Lo que importa es la formación específica en sistemas de gestión, normativa y herramientas de medición.
+No siempre. El Departamento de Gestión Ambiental puede tener profesionales, tecnólogos o técnicos con formación o experiencia en el área [1]. Eso sí, hay profesiones reguladas: para ejercer como administrador ambiental se necesita título y matrícula profesional [2].
 
-### ¿Hay trabajo en gestión ambiental sin experiencia?
+### ¿Hay trabajo sin experiencia?
 
-Sí, en roles de entrada como analista ambiental junior, auxiliar HSEQ o practicante. La clave es mostrar formación estructurada (cursos, certificaciones) y proyectos personales o académicos que demuestren interés genuino.
+Hay cargos de entrada, como auxiliar ambiental o practicante HSEQ. Nadie puede garantizarte un empleo. Un proyecto propio, con datos, te pone por delante de una hoja de vida que solo tiene cursos.
 
 ### ¿Cuánto gana un profesional ambiental?
 
-Varía mucho según el país, el sector y la experiencia. En América Latina, un analista ambiental junior puede empezar con un salario de entrada. Un coordinador HSEQ con 3-5 años de experiencia puede ganar significativamente más. Los consultores y auditores líderes tienen ingresos superiores, especialmente si trabajan de forma independiente.
+No encontramos una cifra oficial actual para Colombia que podamos citar. Compara varias ofertas recientes de tu ciudad y tu sector, y pregunta el rango salarial antes de avanzar en el proceso.
 
-### ¿Qué certificaciones suman más?
+### ¿Qué certificación suma más?
 
-- Auditor interno o líder en ISO 14001.
-- Auditor interno o líder en ISO 45001 (SST).
-- Competencias en medición de huella de carbono (ISO 14064).
-- Manejo de Power BI para indicadores ambientales.
+Depende del cargo. Para auditoría, la formación como auditor en ISO 14001. Para sostenibilidad, la medición de huella de carbono. Revisa qué se repite en las ofertas que te gustan antes de pagar cualquier curso.
 
----
+### ¿Qué diferencia hay entre gestión ambiental y sostenibilidad?
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
+La gestión ambiental se ocupa de los impactos de la organización en el ambiente. La sostenibilidad es más amplia: suma lo social y lo económico.
 
-**Referencias:**
+## Referencias
 
-[1] OIT. (2018). Perspectivas sociales y del empleo en el mundo 2018: Sostenibilidad medioambiental con empleo.
-
-[2] ISO 14001:2015. Sistemas de gestión ambiental — Requisitos con orientación para su uso.
-
-## Fuentes y recursos
-
-- [ISO 14001: gestión ambiental](https://www.iso.org/iso-14001-environmental-management.html)
-
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+1. Colombia. Presidencia de la República. Decreto 1076 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Ambiente y Desarrollo Sostenible [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [alcaldiabogota.gov.co](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=62511)
+2. Colombia. Congreso de la República. Ley 1124 de 2007, por medio de la cual se reglamenta el ejercicio de la profesión de Administrador Ambiental [Internet]. Diario Oficial 46.519; 22 ene 2007 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1124_2007.html)
+3. International Organization for Standardization. ISO 14001:2026: sistemas de gestión ambiental — requisitos con orientación para su uso. 4.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/iso/iso-14001-2026/9fc2e01750dc48af88aee0e06c487c2b/iso-14001-2026.pdf)
+4. Organización Internacional del Trabajo. Perspectivas sociales y del empleo en el mundo 2018: sostenibilidad medioambiental con empleo [Internet]. Ginebra: OIT; 2018 [citado 31 dic 2026]. Disponible en: [ilo.org](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@dcomm/@publ/documents/publication/wcms_638150.pdf)

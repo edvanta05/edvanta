@@ -102,12 +102,12 @@ No lo suspendas por tu cuenta. Habla con tu médico: él puede evaluar si te con
 
 Puedes hacerlo en el formulario VigiFlow del INVIMA para medicamentos. Anota el nombre del producto, el lote si lo tienes, cuándo empezaste a tomarlo y qué síntomas notaste. Los profesionales de la salud y los pacientes pueden reportar; cada reporte ayuda a detectar señales como la que originó esta revisión.
 
-## Fuentes primarias
+## Referencias
 
-1. European Medicines Agency (EMA). Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 26-29 October 2026. Publicado el 30 de octubre de 2026; consultado el 12 de diciembre de 2026. [ema.europa.eu](https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-26-29-october-2026)
-2. EMA. Flupentixol/melitracen-containing medicinal products - referral (artículo 31, EMA/REF/0000382942). Consultado el 12 de diciembre de 2026. [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/referrals/flupentixol-melitracen-containing-medicinal-products)
-3. INVIMA, datos abiertos. Código Único de Medicamentos vigentes. Consultado el 12 de diciembre de 2026. [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
-4. INVIMA, datos abiertos. Código Único de Medicamentos vencidos. Consultado el 12 de diciembre de 2026. [datos.gov.co](https://www.datos.gov.co/d/vwwf-4ftk)
+1. European Medicines Agency (EMA). Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 26-29 October 2026. Publicado el 30 de octubre de 2026 [Internet]. Ámsterdam: EMA; [citado 12 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-26-29-october-2026)
+2. European Medicines Agency (EMA). Flupentixol/melitracen-containing medicinal products - referral (artículo 31, EMA/REF/0000382942) [Internet]. Ámsterdam: EMA; [citado 12 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/referrals/flupentixol-melitracen-containing-medicinal-products)
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vencidos [Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/vwwf-4ftk)
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes oficiales el 12 de diciembre de 2026. Es información educativa: no reemplaza la indicación de tu médico.*
 

@@ -30,7 +30,7 @@ const pagina = (id, slug, datos) => ({
 export const PAGINAS_ESCUELA_MARKETING = [
   pagina('escuela', '', {
     menu: 'Escuela de Marketing',
-    seoTitulo: 'Escuela de Marketing y Comunicación Farmacéutica | Edvanta',
+    seoTitulo: 'Cursos y capacitaciones de marketing farmacéutico | Edvanta',
     descripcion: 'Lanzamientos, materiales con fuente, visita médica, LinkedIn y automatización para la industria farmacéutica, y los cursos para que tu equipo sepa hacerlo.',
     titulo: ['Marketing farmacéutico que se sostiene', 'frente al médico'],
     lead: 'Planeamos tu lanzamiento, escribimos cada pieza con su fuente en normas Vancouver y preparamos a quienes la van a presentar.',

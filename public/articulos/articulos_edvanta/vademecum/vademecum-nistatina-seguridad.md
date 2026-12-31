@@ -36,7 +36,9 @@ La seguridad de Nistatina se lee junto a su clase (Antifúngico poliénico de ac
 
 ## Advertencias y contraindicaciones
 
-Contraindicada solo en hipersensibilidad [1].
+Contraindicada solo en hipersensibilidad. No sirve para infecciones por hongos sistémicas; si irrita, se suspende [1].
+
+La suspensión contiene sacarosa: atención en diabetes, y no se usa en intolerancia hereditaria a la fructosa, malabsorción de glucosa o galactosa o déficit de sacarasa-isomaltasa [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -84,3 +86,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Nistatina](/vademecum/nistatina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Mycostatin 100.000 UI/ml suspensión oral [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/28262/FT_28262.html](https://cima.aemps.es/cima/dochtml/ft/28262/FT_28262.html)

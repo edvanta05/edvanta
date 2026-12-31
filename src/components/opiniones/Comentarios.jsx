@@ -225,6 +225,8 @@ function Comentario({ c, donde, puedo, onResponder, onEditar, onBorrar, onReport
 export default function Comentarios({
   donde, titulo, descripcion, sitio, puedo, invitacion,
   cargar, publicar, editar, borrar, reportar,
+  // Lo que se le dice a la persona después de participar: (datos) => texto o null.
+  aviso = null,
   // La clase (diseño de diciembre de 2026) usa un h2 y su propio botón.
   Titulo = null, placeholder = 'Escribe tu pregunta o comentario…', BotonEnviar = null,
   vacio = 'Todavía no hay preguntas. Si algo no te queda claro, pregúntalo: a quien venga detrás probablemente le sirva la respuesta.',
@@ -273,6 +275,8 @@ export default function Comentarios({
       ) : (
         <p className="mt-5 rounded-xl bg-edvanta-bg px-4 py-3 text-sm text-edvanta-muted">{invitacion}</p>
       )}
+
+      {aviso?.(datos) && <p role="status" className="c-respondida">{aviso(datos)}</p>}
 
       {cargando && !datos && (
         <p className="mt-6 text-sm text-edvanta-muted">Cargando comentarios…</p>

@@ -1,91 +1,124 @@
+Si tu presión marca 180/120 o más y tienes dolor de pecho, falta de aire, debilidad, problemas para hablar o ver, o un dolor de cabeza intenso y repentino, **llama al 123 ya**, sin esperar a medirla otra vez. Si te sientes bien, siéntate, espera 5 minutos y repite la medida. Si sigue alta, habla con tu médico hoy mismo [1].
+
+> **En resumen**
+>
+> - Con síntomas graves es una emergencia, aunque el número no llegue a 180/120. No esperes a que baje sola.
+> - Sin síntomas casi nunca se necesita el hospital, pero sí un médico el mismo día.
+> - No pongas pastillas debajo de la lengua ni tomes dosis dobles: bajar la presión de golpe es peligroso [2].
+
+## Señales de alarma: llama al 123 o ve a urgencias
+
+Con la presión muy alta, basta **una** de estas señales [1,3,4]:
+
+- dolor o presión en el pecho;
+- dificultad para respirar;
+- debilidad o adormecimiento de la cara, un brazo o una pierna;
+- dificultad para hablar;
+- visión borrosa o pérdida repentina de la visión;
+- dolor de cabeza intenso y repentino;
+- confusión, mucho sueño o convulsiones;
+- dolor fuerte y súbito en la espalda o el abdomen;
+- vómito junto con dolor de cabeza fuerte.
+
+No manejes tú. Mientras llega la ayuda, quédate sentado, no comas ni tomes nada nuevo y ten a la mano la lista de tus medicamentos.
+
+**Si estás embarazada o tuviste a tu bebé hace pocas semanas**, no esperes a llegar a 180. Con 140/90 o más y dolor de cabeza fuerte, cambios en la visión, dolor en la parte alta del abdomen o falta de aire, ve a urgencias de inmediato: puede ser preeclampsia [5]. Si pasa de 160/110, es una emergencia aunque te sientas bien [6]. Lo explicamos en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+
+## Qué hacer paso a paso
+
+1. **Mira primero si tienes una señal de alarma.** Si la tienes, llama al 123. No pierdas tiempo repitiendo la medición.
+2. **Siéntate y descansa 5 minutos** sin hablar, con la espalda y el brazo apoyados y los pies en el piso.
+3. **Mide otra vez.** Un brazalete mal puesto o medir después de un susto da cifras falsas. Aquí está [cómo tomar la presión en casa](/articulos/como-tomar-la-presion-arterial-en-casa).
+4. **Si sigue en 180/120 o más y te sientes bien**, llama a tu médico o a tu EPS hoy. Quizá haya que empezar un medicamento o cambiar la dosis [1]. Si nadie te atiende hoy, ve a un servicio de atención prioritaria.
+5. **Si se te olvidó tu pastilla**, cuéntalo en esa llamada y pregunta cómo retomarla. No tomes dos para compensar.
+6. **Anota** las cifras, la hora y lo que sentías.
+
+No te midas cada cinco minutos. La angustia también sube la presión.
+
+## Lo que no debes hacer
+
+- **Nada debajo de la lengua.** Durante años se usó el nifedipino así. Se abandonó porque causó derrames, infartos, caídas graves de la presión y muertes [2].
+- **No tomes dosis dobles ni pastillas de otra persona.** El [amlodipino](/articulos/amlodipino-para-que-sirve), por ejemplo, no tiene seguridad ni eficacia demostradas en estas crisis [7].
+- **No confíes en ajo, limón ni infusiones** para bajarla en el momento. Solo retrasan la ayuda.
+
 ## ¿Qué es una crisis hipertensiva?
-Una crisis hipertensiva es una subida grave de la presión arterial, por lo general a 180/120 mmHg o más. Las guías europeas de cardiología de 2024 indican que, ante una presión de más de 180/110 mmHg, hay que descartar una emergencia hipertensiva. Lo que define la gravedad no es solo el número, sino si la presión alta está dañando algún órgano en ese momento: el corazón, el cerebro, los riñones o los ojos.
+
+Es una subida muy grande de la presión, por lo general a 180/120 mmHg o más. Lo que define la urgencia es si está dañando un órgano, como el corazón, el cerebro, los riñones o los ojos [8].
+
+| | Emergencia hipertensiva | Presión muy alta sin daño |
+| --- | --- | --- |
+| Síntomas | Sí: los de la lista de arriba | No, o solo malestar leve |
+| Dónde se atiende | Hospital | Consulta, el mismo día |
+| Cómo se baja | Medicamentos por vena, con vigilancia [8] | Pastillas y controles |
+
+¿Por qué no ir siempre al hospital? Un estudio comparó a 426 personas con presión muy alta y sin síntomas que fueron enviadas al hospital con 852 parecidas que volvieron a casa. A los seis meses, la proporción con problemas graves del corazón o el cerebro fue la misma: menos de 1 de cada 100 [9].
 
 ![Dos fotografías del fondo del ojo, anaranjadas. En ambas, el disco del nervio se ve borroso y hay depósitos claros en forma de estrella.](/img/clases/retina-inflamada-por-presion-muy-alta.webp)
 
 *Fondo de los ojos de un niño con presión muy alta por una enfermedad de la arteria del riñón. El nervio está hinchado y hay líquido. A los seis meses de tratamiento había mejorado mucho. Imagen: [Gabison S, Khellaf R, Arndt C, et al. BMC Ophthalmol. 2026;26:236, figura 1](https://doi.org/10.1186/s12886-026-04791-z). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles A y B. Se convirtió a formato web.*
 
-Por eso se distinguen dos situaciones muy diferentes:
-- **Emergencia hipertensiva:** presión muy alta **con** síntomas de daño en un órgano, como dolor en el pecho, dificultad para respirar o señales de un accidente cerebrovascular. Es una urgencia vital y se trata en el hospital.
-- **Presión muy alta sin síntomas:** la presión está muy elevada, pero la persona se siente bien y no hay señales de daño. No suele requerir urgencias, pero sí una consulta médica pronta para ajustar el tratamiento.
+## ¿Por qué sube tanto la presión?
 
-## Qué hacer si la presión sale muy alta: paso a paso
-1. **No se alarme con la primera cifra.** Siéntese con la espalda apoyada, los pies en el piso y el brazo apoyado a la altura del corazón. Descanse 5 minutos en silencio.
-2. **Vuelva a medir con la técnica correcta.** Muchas cifras muy altas se deben a un brazalete mal puesto, a hablar o a medir justo después de un esfuerzo o de un susto. Revise la técnica en [cómo tomar la presión arterial en casa](/articulos/como-tomar-la-presion-arterial-en-casa).
-3. **Revise si tiene alguna señal de alarma** (lista abajo).
-4. **Si tiene alguna señal de alarma, llame a la línea de emergencias** (en Colombia, la 123) o vaya a urgencias. No maneje usted mismo.
-5. **Si no tiene síntomas** pero la presión sigue muy alta, comuníquese con su médico ese mismo día o pida una cita prioritaria. Anote las cifras y la hora.
+- **Dejar los medicamentos** o tomarlos de forma irregular. Es de lo que más se asocia con estas crisis [10].
+- **Tomar mucho alcohol** [10].
+- **Calmantes como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve)**, los corticoides y algunos antidepresivos [11]. También los descongestionantes para la gripa [12]. Si te los formularon, no los suspendas sin preguntar.
+- **Cocaína, metanfetamina** y otros estimulantes [12].
+- **Enfermedades de los riñones** [4].
+- **Preeclampsia** en el embarazo [4].
 
-## Señales de alarma: vaya a urgencias
-Con la presión muy alta, cualquiera de estos síntomas es motivo para buscar atención inmediata:
-- Dolor o presión en el pecho.
-- Dificultad para respirar.
-- Debilidad, adormecimiento o parálisis de un lado de la cara o del cuerpo.
-- Dificultad para hablar o para entender.
-- Pérdida de visión o visión borrosa repentina.
-- Dolor de cabeza súbito e intenso, confusión o somnolencia.
-- Convulsiones o pérdida del conocimiento.
-- Dolor intenso en la espalda.
-- Náuseas y vómito con dolor de cabeza intenso.
+## Qué pasa en el hospital
 
-En el embarazo, una presión de 140/90 mmHg o más con dolor de cabeza intenso, visión borrosa o luces, dolor en la parte alta del abdomen o hinchazón súbita de cara o manos también es una urgencia. Lo explicamos en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+El equipo busca si hay daño: examen físico, sangre, orina, electrocardiograma, fondo de ojo y, según el caso, una imagen del tórax o del cerebro [4]. Si hay una emergencia, bajan la presión con medicamentos por vena y vigilancia continua [8]. Bien tratada, muchas veces se controla sin dejar daño permanente [4].
 
-## Lo que NO debe hacer
-- **No tome medicamentos debajo de la lengua para bajar la presión rápido.** Una caída brusca de la presión también es peligrosa: puede reducir la sangre que llega al cerebro o al corazón.
-- **No tome una dosis doble ni medicamentos de otra persona.** Muchos medicamentos para la presión tardan horas o semanas en hacer efecto completo; la ficha técnica del [amlodipino](/articulos/amlodipino-para-que-sirve), por ejemplo, aclara que no se ha establecido su seguridad ni su eficacia en las crisis hipertensivas.
-- **No confíe en remedios caseros** para «bajar la presión ya». No hay infusiones ni trucos que reemplacen la atención médica.
-- **No se mida una y otra vez** cada pocos minutos: la ansiedad sube la presión. Siga los pasos de arriba.
+## Cómo evitar que se repita
 
-## ¿Por qué se produce una crisis hipertensiva?
-Las causas más comunes son:
-- Dejar de tomar los medicamentos para la presión o tomarlos de forma irregular.
-- Presión alta que no se sabía que se tenía o que no estaba bien controlada.
-- Medicamentos y sustancias que suben la presión: antiinflamatorios como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve), descongestionantes nasales, algunos corticoides, estimulantes y drogas como la cocaína.
-- Dolor intenso, ansiedad o crisis de pánico.
-- Enfermedades de los riñones o de las glándulas suprarrenales.
-- Preeclampsia en el embarazo.
+- Toma tus medicamentos todos los días, aunque te sientas bien. Si te caen mal, dilo: suele haber alternativas.
+- Pide cita de control en los días siguientes y lleva tus cifras.
+- Pregunta antes de comprar algo para el dolor o la gripa.
+- Baja la sal con esta guía de [alimentos para la presión alta](/articulos/alimentos-para-bajar-la-presion-alta).
+- Conoce [qué es normal y qué no](/articulos/presion-arterial-normal-por-edad).
 
-## ¿Cómo se trata en el hospital?
-En una emergencia hipertensiva, el equipo de urgencias busca daño en los órganos con exámenes como electrocardiograma, pruebas de sangre y orina y, según los síntomas, imágenes del cerebro o del tórax. La presión se baja con medicamentos por vena, de forma controlada y gradual, con un ritmo que depende del órgano afectado. Por eso no se debe intentar bajar la presión rápido en casa.
+Para entender la enfermedad de fondo, lee [presión alta: síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla). También puedes hacer preguntas en la [comunidad de presión alta](/comunidades/hipertension-arterial).
 
-Cuando la presión está muy alta pero no hay daño en órganos, el médico suele ajustar o reiniciar los medicamentos por vía oral y programar un control cercano.
-
-## Después de una crisis: cómo evitar que se repita
-- **Tome los medicamentos todos los días,** aunque se sienta bien. Si le producen molestias, coméntelo: casi siempre hay alternativas.
-- **Lleve un registro de la presión en casa** y llévelo a los controles.
-- **Pregunte antes de tomar otro medicamento,** incluidos los de venta libre para el dolor o la gripa.
-- **Reduzca la sal** y revise su alimentación con la guía de [alimentos para bajar la presión alta](/articulos/alimentos-para-bajar-la-presion-alta).
-- **Conozca su meta de presión.** Puede ver los valores de referencia en [presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad).
-
-Para entender la enfermedad de fondo, lea [presión alta: valores, síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla).
-
-Este contenido es educativo y no reemplaza la atención médica. Ante una emergencia, llame a la línea de emergencias de su ciudad.
+Este contenido es educativo y no reemplaza la atención médica.
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto es una presión muy alta?
 
-Se habla de crisis hipertensiva cuando la presión llega a 180/120 mmHg o más. Las guías europeas de 2024 piden descartar una emergencia desde más de 180/110 mmHg. Lo más importante es si hay síntomas como dolor en el pecho, dificultad para respirar o debilidad de un lado del cuerpo.
-
-### ¿Qué hago si tengo la presión alta y no tengo síntomas?
-
-Descansa 5 minutos y vuelve a medir con la técnica correcta. Si sigue muy alta, comunícate con tu médico ese mismo día. Si en cualquier momento aparece una señal de alarma, ve a urgencias.
-
-### ¿Puedo bajar la presión rápido en casa?
-
-No es recomendable. Bajar la presión de golpe puede ser peligroso, y los remedios caseros no funcionan para una crisis. Si hay señales de alarma, la presión debe bajarse en el hospital, de forma controlada.
+180/120 mmHg o más [3]. Basta con que uno de los dos números llegue a ese nivel para que hables con un médico hoy. Con señales de alarma, la cifra pasa a segundo plano: es una urgencia.
 
 ### ¿Con 160/100 debo ir a urgencias?
 
-Si no tienes síntomas, normalmente no es una urgencia, pero sí una cifra alta que tu médico debe conocer pronto para revisar el tratamiento. Si aparece dolor en el pecho, dificultad para respirar, debilidad de un lado del cuerpo o alteración de la visión, ve a urgencias sin importar la cifra.
+Si te sientes bien, normalmente no. Pide una cita en los próximos días y sigue midiendo. Si tienes una señal de alarma o estás embarazada, ve a urgencias.
+
+### ¿Puedo bajar la presión rápido en casa?
+
+No es seguro. Puede llegar menos sangre al cerebro y al corazón [2]. Si hay una emergencia, se baja en el hospital, con vigilancia.
 
 ### ¿El dolor de cabeza significa que tengo la presión alta?
 
-No necesariamente. La presión alta casi nunca da síntomas, y el dolor de cabeza tiene muchas causas. La única forma de saberlo es medir la presión. Un dolor de cabeza súbito e intenso con presión muy alta sí es una señal de alarma.
+Casi nunca. La mayoría de las personas con presión alta no siente nada [3]. Un dolor de cabeza intenso y repentino, con la presión muy alta, sí es para llamar al 123.
 
-## Fuentes
+### ¿Un ataque de ansiedad puede subirla?
 
-- ESC. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. European Heart Journal 2024;45:3912-4018. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension)
-- Mayo Clinic. Crisis hipertensiva: ¿cuáles son los síntomas? [Ver fuente](https://www.mayoclinic.org/es/diseases-conditions/high-blood-pressure/expert-answers/hypertensive-crisis/faq-20058491)
-- AEMPS-CIMA. Ficha técnica de Amlodipino Alter 5 mg y 10 mg comprimidos EFG. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/65082/FT_65082.html)
-- MedlinePlus. Preeclampsia. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000898.htm)
+Sí, el miedo y el dolor la suben por un rato. Descansa y repite la medición. Si tienes dolor de pecho o falta de aire, no asumas que son nervios: pide ayuda.
+
+## Para estudiantes y profesionales de la salud
+
+El [caso clínico de crisis hipertensiva](/casos-clinicos/crisis-hipertensiva) es un examen interactivo con explicaciones y nota de 0 a 5.
+
+## Referencias
+
+1. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: síntomas [Internet]. Bethesda (MD): NHLBI; actualizado el 22 may 2024 [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/sintomas)
+2. Grossman E, Messerli FH, Grodzicki T, Kowey P. Should a moratorium be placed on sublingual nifedipine capsules given for hypertensive emergencies and pseudoemergencies? JAMA. 1996;276(16):1328-31. PMID: [8861992](https://pubmed.ncbi.nlm.nih.gov/8861992/).
+3. Organización Mundial de la Salud. Hipertensión [Internet]. Ginebra: OMS; 25 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/hypertension)
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Hipertensión maligna; [revisado el 1 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000491.htm)
+5. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Preeclampsia; [revisado el 29 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000898.htm)
+6. National Heart, Lung, and Blood Institute (NHLBI). Embarazo y presión arterial alta [Internet]. Bethesda (MD): NHLBI [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/embarazo)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: amlodipino cinfa 5 mg comprimidos [Internet]. Madrid: AEMPS; jul 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)
+8. Bress AP, Anderson TS, Flack JM, Ghazi L, Hall ME, Laffer CL, et al. The Management of Elevated Blood Pressure in the Acute Care Setting: A Scientific Statement From the American Heart Association. Hypertension. 2024;81(8):e94-e106. doi: [10.1161/HYP.0000000000000238](https://doi.org/10.1161/HYP.0000000000000238). PMID: [38804130](https://pubmed.ncbi.nlm.nih.gov/38804130/).
+9. Patel KK, Young L, Howell EH, Hu B, Rutecki G, Thomas G, et al. Characteristics and Outcomes of Patients Presenting With Hypertensive Urgency in the Office Setting. JAMA Intern Med. 2016;176(7):981-8. doi: [10.1001/jamainternmed.2016.1509](https://doi.org/10.1001/jamainternmed.2016.1509). PMID: [27294333](https://pubmed.ncbi.nlm.nih.gov/27294333/).
+10. Adal O, Kebede N, Delie AM, Bogale EK, Anagaw TF, Tiruneh MG, et al. Hypertensive crisis and its predictors in Africa: Systematic review and meta-analysis, 2024. Int J Cardiol Cardiovasc Risk Prev. 2024;21:200285. doi: [10.1016/j.ijcrp.2024.200285](https://doi.org/10.1016/j.ijcrp.2024.200285). PMID: [38828464](https://pubmed.ncbi.nlm.nih.gov/38828464/).
+11. Wallbach M, Lach N, Stock J, Hiller H, Mavropoulou E, Chavanon ML, et al. Direct assessment of adherence and drug interactions in patients with hypertensive crisis-A cross-sectional study in the Emergency Department. J Clin Hypertens (Greenwich). 2019;21(1):55-63. doi: [10.1111/jch.13448](https://doi.org/10.1111/jch.13448). PMID: [30515967](https://pubmed.ncbi.nlm.nih.gov/30515967/).
+12. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: causas y factores de riesgo [Internet]. Bethesda (MD): NHLBI; actualizado el 22 may 2024 [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/causas)

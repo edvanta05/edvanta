@@ -42,6 +42,11 @@ Su mecanismo se basa en la inhibición de la síntesis de prostaglandinas, que t
 
 En adultos y adolescentes mayores de 12 años con más de 40 kg, la ficha técnica lo indica para [1]:
 
+- Fiebre.
+- Dolor leve a moderado, incluida la migraña.
+- Artritis (incluida la artritis reumatoide juvenil), artrosis, espondilitis anquilosante e inflamación no reumática.
+- Dismenorrea primaria.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -88,3 +93,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Ibuprofeno](/vademecum/ibuprofeno), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ibuprofeno Cinfamed 400 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html](https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html)

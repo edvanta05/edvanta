@@ -42,13 +42,25 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Esplenomegalia y ruptura esplénica: evaluar el dolor en la parte superior izquierda del abdomen o en el hombro [1].
+- Síndrome de fuga capilar, potencialmente mortal si se retrasa el tratamiento [1].
+- Alergia grave, incluida la anafilaxia: suspender de forma definitiva; tampoco se usa si hubo alergia a pegfilgrastim [1].
+- Tos, fiebre o falta de aire con infiltrados: posible distrés respiratorio agudo; suspender y tratar [1].
+- Crisis de células falciformes, a veces mortal: precaución si hay rasgo o enfermedad [1].
+- Dolor musculoesquelético, incluido el dolor óseo, entre las reacciones más frecuentes [1].
+- Glomerulonefritis: se recomienda el análisis de orina [1].
+- No está indicado en leucemia mieloide crónica ni en síndromes mielodisplásicos, y no se usa en neutropenia congénita grave que evoluciona a leucemia [1].
+- Controlar plaquetas y leucocitos. Fiebre con dolor abdominal o de espalda puede ser aortitis [1].
+- Embarazo: no se recomienda. Se desconoce si pasa a la leche: decidir según el beneficio [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Quimioterapia citotóxica el mismo día | No se ha establecido su seguridad ni su eficacia | Respetar al menos 24 horas tras la quimioterapia [1] |
+| Quimioterapia citotóxica | Las células mieloides en división rápida son sensibles a ella | No usar desde 24 horas antes hasta 24 horas después [1] |
+| Litio | Es probable que potencie el efecto del filgrastim | Vigilar los leucocitos [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -58,11 +70,16 @@ El más frecuente es el dolor en los huesos y los músculos, por lo general leve
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
 
+- Dolor en la parte alta izquierda del abdomen o en el hombro izquierdo: puede indicar agrandamiento o ruptura del bazo
+- Tos, fiebre y falta de aire
+- Hinchazón generalizada, orina escasa o mareo
+- Ronchas o dificultad para respirar
+
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-Hay pocos datos en el embarazo; su uso se decide con el médico. Se desconoce si pasa a la leche; la decisión entre lactar o recibir el tratamiento se toma con el médico [1].
+Hay pocos datos en el embarazo y no se recomienda usarlo. Se desconoce si pasa a la leche; la decisión entre lactar o recibir el tratamiento se toma con el médico [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -91,3 +108,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Filgrastim](/vademecum/filgrastim), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Neupogen 30 MU (0,6 mg/ml) solución inyectable en jeringa precargada [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/64314/FT_64314.html](https://cima.aemps.es/cima/dochtml/ft/64314/FT_64314.html)

@@ -5,7 +5,7 @@ La capecitabina es una quimioterapia oral: un profármaco que el cuerpo conviert
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la diarrea, las náuseas y el vómito, entre otros.
-> - Puede dañar al feto.
+> - Está contraindicada en el embarazo porque puede dañar al feto.
 
 ## Para qué sirve la capecitabina
 
@@ -54,23 +54,26 @@ No todas las personas los presentan. Si un efecto te molesta, coméntalo con tu 
 
 Busca atención de inmediato si tienes [1]:
 
-- Diarrea de más de 4 deposiciones al día por encima de lo habitual, o diarrea en la noche
-- Vómito que no permite tomar líquidos
+- Diarrea con 4 o más deposiciones al día por encima de lo habitual, o diarrea en la noche
+- Vómito más de una vez en 24 horas, o que no permite tomar líquidos
 - Palmas o plantas dolorosas, hinchadas o con ampollas
 - Dolor en el pecho
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Erupción con ampollas, descamación o llagas en la boca
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Cuidados durante el tratamiento
 
-- Antes de empezar se puede estudiar la enzima DPD: si falta, la quimioterapia es muy tóxica [1].
+- Antes de empezar se recomienda una prueba de la enzima DPD: si falta, la capecitabina puede ser mortal. Pregunta si ya te la hicieron [1].
 - Si tomas warfarina, avisa: la capecitabina aumenta su efecto y el riesgo de sangrado [1].
 - Hidrata manos y pies, evita el calor y la fricción, y usa zapatos cómodos.
+- Si aparece alguno de los signos de «Cuándo consultar», no esperes a la siguiente cita: la ficha técnica pide interrumpir de inmediato los comprimidos ante una toxicidad moderada o grave. Llama a tu equipo antes de la siguiente toma [1].
+- Avisa si tomas fenitoína o si has usado brivudina, un antiviral para el herpes zóster: deben pasar al menos 4 semanas entre la brivudina y la capecitabina, porque juntas pueden ser mortales [1].
 
 ## Embarazo y lactancia
 
-Puede dañar al feto. Las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 6 meses después; los hombres con pareja que pueda quedar embarazada, hasta 3 meses después. No se debe amamantar durante el tratamiento [1].
+Está contraindicada en el embarazo porque puede dañar al feto. Las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 6 meses después; los hombres con pareja que pueda quedar embarazada, hasta 3 meses después. No se debe amamantar durante el tratamiento ni hasta 2 semanas después de la última dosis [1].
 
 ## Cómo se guarda
 
@@ -118,7 +121,7 @@ Es enrojecimiento, dolor y descamación de palmas y plantas. Se previene hidrata
 
 No. Se toma dentro de los 30 minutos siguientes a una comida.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Capecitabina Glenmark 150 mg comprimidos recubiertos con película EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/84871/FT_84871.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Capecitabina Glenmark 150 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/84871/FT_84871.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

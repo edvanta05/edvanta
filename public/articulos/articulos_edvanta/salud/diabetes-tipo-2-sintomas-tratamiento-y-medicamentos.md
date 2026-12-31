@@ -1,189 +1,153 @@
-La diabetes tipo 2 es una enfermedad que dura toda la vida, en la que el azúcar (glucosa) se acumula en la sangre porque el cuerpo no usa bien la insulina. Es la forma más común de diabetes y al principio muchas personas no sienten nada. Tratarla bien protege los ojos, los riñones, los nervios, los pies y el corazón. Esta guía explica sus síntomas, cómo se diagnostica, cuáles son los pilares del tratamiento y qué hacer cuando el azúcar baja o sube demasiado.
+La diabetes tipo 2 es una enfermedad crónica en la que el azúcar se acumula en la sangre porque el cuerpo no responde bien a la insulina [1]. No tiene cura, pero sí tratamiento: alimentación, movimiento y medicamentos que se eligen según tu corazón, tus riñones y tu peso. Si acabas de recibir el diagnóstico, esta guía te dice qué sigue.
 
 > **En resumen**
-> - Es una enfermedad crónica con un nivel alto de azúcar en la sangre, y es la forma más común de diabetes [1].
-> - Muchas personas no tienen síntomas durante años; algunas ya llegan al diagnóstico con daño en los ojos, los riñones o los nervios [1].
-> - Se diagnostica con la glucemia en ayunas, la hemoglobina A1C o la prueba de tolerancia a la glucosa [1].
-> - Estar activo y comer alimentos saludables es el pilar del tratamiento; cuando no basta, se añaden medicamentos o insulina [1].
-> - No tiene cura, pero controlar la glucosa, la presión y el colesterol previene las complicaciones [1].
+> - Muchas personas pasan años sin síntomas y algunas ya tienen daño en ojos, riñones o nervios cuando se enteran [1]. Por eso el diagnóstico viene con varios exámenes.
+> - Para muchos adultos la meta de hemoglobina glicosilada (A1C) es menos de 7 %, y se ajusta a cada persona [2].
+> - La elección del medicamento ya no depende solo del azúcar. Si hay enfermedad del corazón o del riñón, se prefieren los que además protegen esos órganos [3].
+> - Confusión, desmayo, convulsión o dificultad para respirar son una urgencia: llama al 123.
 
-## Qué es la diabetes tipo 2
+## Qué pasa en tu cuerpo
 
-La insulina es una hormona que produce el páncreas y que lleva la glucosa hasta las células, donde se guarda y se usa como fuente de energía [1].
+La insulina, que fabrica el páncreas, hace entrar la glucosa a las células para usarla como energía. En la diabetes tipo 2 las células responden mal a esa señal y la glucosa se queda en la sangre [1].
 
-En la diabetes tipo 2, las células de la grasa, del hígado y de los músculos no responden de manera correcta a la insulina: es la resistencia a la insulina. Como la glucosa no entra a las células, se acumula en la sangre y aparecen los síntomas [1].
-
-Suele desarrollarse lentamente con el tiempo. Muchas personas tienen sobrepeso u obesidad cuando se les diagnostica, pero también puede presentarse en personas sin sobrepeso, sobre todo en adultos mayores [1].
+Pesan la herencia, la poca actividad física, la alimentación y la grasa en la cintura. También aparece en personas sin sobrepeso, sobre todo mayores [1]. Tenerla no es un castigo ni una falta de voluntad.
 
 ## Síntomas de la diabetes tipo 2
 
-Al principio muchas personas no presentan síntoma alguno, y pueden pasar años así [1]. Cuando el azúcar está alto, pueden aparecer:
+Los iniciales son sed, orinar más, hambre, cansancio, visión borrosa e infecciones que se repiten o tardan en sanar [1]. La lista completa, con lo que se siente en hombres y mujeres, está en [síntomas de la diabetes tipo 2](/articulos/sintomas-de-diabetes-tipo-2).
 
-- Más sed de lo habitual [1]
-- Ganas de orinar con más frecuencia [1]
-- Hambre y cansancio [1]
-- Visión borrosa [1]
-- Infecciones de la vejiga, el riñón o la piel más frecuentes, o heridas que sanan lentamente [1]
+## Cómo se confirma el diagnóstico
 
-Algunas personas con una diabetes tipo 2 que se desarrolla despacio ya tienen daño en los ojos, los riñones o los nervios cuando reciben el diagnóstico [1].
+| Examen | Resultado que indica diabetes |
+|---|---|
+| Glucosa en ayunas | 126 mg/dL o más, en dos momentos distintos |
+| Hemoglobina glicosilada (A1C) | 6,5 % o más |
+| Glucosa dos horas después de una bebida azucarada | 200 mg/dL o más |
 
-## Señales de alarma: cuándo consultar
+Estos son los valores de referencia [1]. Un solo número en un glucómetro casero no confirma ni descarta la enfermedad. Si tu resultado quedó un poco por debajo, lee sobre [prediabetes](/articulos/prediabetes-sintomas-tratamiento-y-medicamentos).
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+## Los exámenes que siguen al diagnóstico
 
-- Señales de azúcar bajo (hipoglucemia): debilidad o fatiga, temblores, sudoración, irritabilidad, problemas para pensar con claridad, corazón acelerado, visión borrosa o doble e inquietud, o una medición por debajo de 70 mg/dL [1]
-- Si los signos de hipoglucemia continúan después de tomar azúcar de acción rápida, o la glucosa se mantiene por debajo de 60 mg/dL: ve al servicio de urgencias [1]
-- Señales de azúcar muy alto: mucha sed, visión borrosa, piel seca, debilidad o fatiga y necesidad de orinar mucho [1]
-- Desmayo, confusión, pérdida del conocimiento, convulsiones o dificultad para respirar: es una emergencia [1]
-- Presión o dolor en el pecho, o enrojecimiento y dolor en la piel que se propaga rápidamente [1]
+Pregunta cuáles ya tienes y cuáles faltan:
 
-Si es una emergencia, llama a la línea 123.
-
-## Causas y factores de riesgo
-
-- Los antecedentes familiares y los genes juegan un papel importante [1]
-- Un bajo nivel de actividad, una dieta deficiente y el peso corporal excesivo alrededor de la cintura aumentan el riesgo [1]
-- El sobrepeso y la obesidad le dificultan al cuerpo usar la insulina de la manera correcta [1]
-- También puede presentarse en personas sin sobrepeso, sobre todo en adultos mayores [1]
-
-## Cómo se diagnostica
-
-- Glucemia en ayunas: se diagnostica diabetes con 126 mg/dL o más en dos momentos diferentes, estando la persona en su estado de salud habitual [1]
-- Hemoglobina A1C: se diagnostica diabetes con un resultado de 6.5 % o superior [1]
-- Prueba de tolerancia a la glucosa oral: se diagnostica con 200 mg/dL o más dos horas después de tomar una bebida azucarada especial [1]
-- Después del diagnóstico, el seguimiento incluye la A1C cada 6 meses (cada 3 si la diabetes no está bien controlada), la presión arterial y el colesterol al menos una vez al año, y exámenes de riñón (microalbuminuria y creatinina) por lo menos una vez al año [1]
-- Revisión de los ojos con el oftalmólogo al menos una vez al año, y de los pies, los nervios y la piel para buscar daño neurológico [1]
+- **A1C:** cada seis meses si vas bien, cada tres si no [1].
+- **Riñón:** albúmina en orina y creatinina, desde el diagnóstico y al menos una vez al año [4]. Pídelo: en Colombia, solo la mitad de las personas con diabetes tuvo una medición de la función del riñón en el último año [5].
+- **Ojos:** valoración por oftalmología al menos una vez al año [1].
+- **Pies:** revisión de sensibilidad y circulación en consulta, mínimo anual [1].
+- **Presión y colesterol:** al menos una vez al año [1].
 
 ## Tratamiento de la diabetes tipo 2
 
-Al principio la meta es bajar el nivel alto de azúcar; a largo plazo, prevenir las complicaciones [1]. El plan lo define tu equipo contigo:
+Comer mejor y moverte son la base, y no dejan de serlo cuando empiezas pastillas [1]. Un buen primer paso son los [desayunos](/articulos/desayunos-para-diabeticos). Pide también una cita de educación en diabetes: se aprende a medir, a comer y a manejar los días de enfermedad.
 
-**Alimentación y actividad física acordadas con tu equipo.** Estar activo y comer alimentos saludables es el enfoque de estilo de vida más importante para tratar y manejar la diabetes tipo 2. El plan de comidas se adapta a tus hábitos e incluye alimentos que te gusten [1].
+### Cómo se elige el medicamento
 
-**Educación en diabetes.** Aprender a medir y registrar la glucosa, a reconocer los niveles altos y bajos de azúcar y a manejar los días en que estás enfermo. Puedes pedir que te remitan a un educador en diabetes y a un nutricionista [1].
+La guía de la Asociación Americana de Diabetes de 2027 propone que tu médico mire primero qué necesitas proteger [3]:
 
-**Medicamentos para bajar la glucosa.** Si la alimentación y el ejercicio no bastan, el médico puede recetar medicamentos. Como actúan de maneras diferentes, a veces se combina más de uno; se toman por boca o se inyectan [1].
+- **Enfermedad del corazón o riesgo alto:** un medicamento tipo GLP-1, un inhibidor de SGLT2 o ambos.
+- **Insuficiencia cardíaca:** un inhibidor de SGLT2.
+- **Enfermedad renal:** un inhibidor de SGLT2 o un GLP-1.
+- **Azúcar muy alta o síntomas marcados:** insulina, a veces solo por un tiempo.
 
-**Insulina.** Puede ser necesaria si el azúcar no se controla con otros medicamentos. Se aplica debajo de la piel con jeringa, lapicero o bomba: no se puede tomar en pastillas porque el ácido del estómago la destruye [1].
-
-**Prevenir las complicaciones.** El equipo también trata la presión y el colesterol y vigila los ojos, los riñones, el corazón y los pies, porque ahí están las complicaciones que más importa evitar [1].
+La metformina sigue siendo muy usada y suele combinarse con ellos [3]. Si el costo o el acceso es un obstáculo, dilo: la misma guía pide tenerlo en cuenta. En [tratamiento de la diabetes tipo 2](/articulos/diabetes-tipo-2-tratamiento) está cada paso con más detalle.
 
 ## Medicamentos para la diabetes tipo 2
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+| Grupo | Ejemplos | Lo que debes saber |
+|---|---|---|
+| Biguanidas | [Metformina](/articulos/metformina-para-que-sirve) | Con vómito, diarrea intensa o fiebre puede ser necesario pausarla: llama a tu médico [6]. Con los años puede bajar la vitamina B12 [6] |
+| Inhibidores de SGLT2 | [Empagliflozina](/articulos/empagliflozina-para-que-sirve), [dapagliflozina](/articulos/dapagliflozina-para-que-sirve) | Pueden causar infecciones genitales [7] y, rara vez, cetoacidosis, incluso sin azúcar muy alta [8] |
+| Agonistas de GLP-1 y de GIP/GLP-1 | [Semaglutida](/articulos/semaglutida-para-que-sirve), [tirzepatida](/articulos/tirzepatida-para-que-sirve) | Avisa si tienes daño en la retina o tuviste pancreatitis [9,10] |
+| Inhibidores de DPP-4 | Sitagliptina | No se combinan con los GLP-1, porque no suman beneficio [3] |
+| Sulfonilureas | Glibenclamida | Pueden bajar demasiado el azúcar, sobre todo si te saltas comidas [11] |
+| Insulina | Glargina y otras | El riesgo principal es la hipoglucemia [12]. Se inyecta: el estómago la destruye [1] |
 
-### Biguanidas
+**Si puedes quedar en embarazo, dilo antes de empezar.** La semaglutida se suspende al menos dos meses antes de un embarazo planeado [9], la tirzepatida al menos un mes antes [10], y la glibenclamida no debe tomarse en esa etapa [11]. Al empezar tirzepatida o subir la dosis, las pastillas anticonceptivas pueden proteger menos: pregunta por un segundo método [3]. El cambio lo hace tu médico.
 
-Si tomas metformina, tu médico debe revisar tu nivel de vitamina B12 en la sangre [1].
+**Si te van a operar, estás hospitalizado o llevas horas sin poder comer,** avisa que tomas un inhibidor de SGLT2: se suspende por un tiempo para evitar la cetoacidosis [3,8].
 
-- [Metformina: para qué sirve y cómo se toma (500 y 850 mg)](/articulos/metformina-para-que-sirve)
+## Cuándo consultar y cuándo ir a urgencias
 
-### Inhibidores de SGLT2
+**Llama al 123 o ve a urgencias** si hay:
 
-- [Empagliflozina: para qué sirve y efectos secundarios](/articulos/empagliflozina-para-que-sirve)
-- [Dapagliflozina: para qué sirve y efectos secundarios](/articulos/dapagliflozina-para-que-sirve)
-- Canagliflozina
+- Desmayo, confusión, convulsión, dolor en el pecho o dificultad para respirar [1].
+- Azúcar baja que no mejora después de tratarla o que sigue por debajo de 60 mg/dL [1].
+- Náuseas, vómito, dolor de barriga, mucha sed y somnolencia si tomas un inhibidor de SGLT2, aunque el glucómetro no marque muy alto [8].
+- Enrojecimiento con dolor que se extiende rápido por la piel [1].
 
-### Agonistas del receptor de GLP-1 (inyectables)
+**Pide cita en estos días** si tus mediciones superan la meta acordada, ves borroso, sientes hormigueo en los pies o tienes una llaga, aunque no duela [1].
 
-- [Semaglutida: para qué sirve, dosis y efectos secundarios](/articulos/semaglutida-para-que-sirve)
-- Liraglutida
-- Dulaglutida
+### Si el azúcar baja de 70 mg/dL
 
-### Otros medicamentos orales
+Temblor, sudor, hambre y confusión son señales típicas. Si estás consciente, toma algo dulce de acción rápida, como jugo o azúcar, y vuelve a medir a los 15 minutos [1,2]. El chocolate y las comidas grasosas no son la mejor opción para empezar [2].
 
-Los inhibidores de la DPP-4 y las sulfonilureas también bajan la glucosa, por mecanismos distintos [1].
+Si la persona no puede tragar o está inconsciente, no le des nada por la boca. Eso se trata con glucagón y es una urgencia [2]. Si usas insulina, pregunta si debes tener glucagón en casa.
 
-- Sitagliptina
-- Linagliptina
-- Glimepirida
-- Glipizida
+## Tu tratamiento por la EPS
 
-### Insulinas
+En Colombia hay más de 2,7 millones de casos de diabetes reportados por las aseguradoras [5]. Pregunta en tu EPS por el programa de riesgo cardiovascular o de diabetes y cómo entras.
 
-Se aplican debajo de la piel con jeringa, lapicero o bomba [1].
+- Si te entregan incompleto el medicamento, lo que falta debe llegar en máximo 48 horas a tu casa o trabajo, si lo autorizas [13].
+- Si no responden, puedes reclamar en la Supersalud, 01 8000 513 700 [14]. Un reclamo que pone en riesgo tu integridad debe resolverse en máximo 48 horas [15].
+- Guarda copia de fórmulas, resultados y números de radicado.
 
-- Insulina humana
-- Insulina glargina
+## Vivir con diabetes tipo 2
 
-## Diabetes tipo 2: el tratamiento en Colombia
+- **Mira tus pies todos los días.** La diabetes puede quitar sensibilidad y una herida pasa sin sentirse [1].
+- **Si fumas, pide ayuda para dejarlo.** Es una de las medidas que protegen tus pies [1].
+- **Anota tus mediciones** y llévalas a la consulta. Con ellas se ajusta el plan.
+- **Habla de tu ánimo.** Sentirse abrumado es frecuente. Si te impide cuidarte, tu equipo puede ayudarte [1].
 
-En Colombia, la diabetes tipo 2 se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con la diabetes tipo 2
-
-- Revisa y cuida tus pies todos los días, usa el calzado adecuado y trata de inmediato cualquier herida o infección pequeña: la diabetes quita sensibilidad y una llaga puede pasar inadvertida hasta que se vuelve grave [1].
-- Si fumas, dejar el tabaco protege tus pies, tu corazón y tus riñones [1].
-- Anota tus mediciones de glucosa y lleva el registro y el glucómetro a cada consulta: con esos datos se ajustan las comidas, la actividad o los medicamentos [1].
-- Consulta con tu médico antes de empezar un programa de ejercicio y pregunta qué hacer los días en que estés enfermo [1].
-- Cuida tu ánimo y mantén tus vacunas al día: sentirte abrumado, triste o ansioso es frecuente, y si eso te dificulta manejar la diabetes, cuéntaselo a tu equipo [1].
-
-## Si cuidas a alguien con diabetes tipo 2
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Aprende con el equipo a reconocer el azúcar bajo y qué hacer: MedlinePlus describe tomar jugo de naranja, azúcar, dulces o tabletas de glucosa y volver a medir a los 15 minutos, y acudir a urgencias si no mejora [1].
-
-## Prevención y detección temprana
-
-- Mantener un peso corporal saludable con alimentos sanos, porciones controladas y una vida activa ayuda a prevenir la diabetes tipo 2 [1].
-- En personas con prediabetes y riesgo alto, algunos medicamentos pueden retardar o prevenir la enfermedad [1].
-- Se recomienda la prueba de detección en todos los adultos de 35 años o más, y repetirla cada 3 años o antes si hay factores de riesgo [1].
+Si acompañas a alguien con diabetes, aprende a reconocer el azúcar baja y ten a mano algo dulce. Es lo que más rápido vas a necesitar.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
+- [ ] ¿Cuál es mi meta de A1C y por qué esa?
+- [ ] ¿Mi medicamento protege mi corazón y mis riñones?
+- [ ] ¿Cada cuánto debo medirme en casa y con qué valores llamo?
+- [ ] ¿Qué hago con mis pastillas si tengo vómito, diarrea o fiebre?
+- [ ] ¿Ya tengo mis exámenes de riñón, ojos y pies?
 
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevo mi registro de glucosa y el glucómetro.
-- [ ] Sé cuándo fue mi última A1C, mi último examen de ojos y mi último examen de riñón.
-- [ ] Anoté si he tenido episodios de azúcar bajo y a qué hora del día.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+También puedes compartir dudas del día a día en la [comunidad de diabetes tipo 2](/comunidades/diabetes-tipo-2).
 
-## Acompañamiento de Edvanta Contigo
-
-No tienes que entender todo esto en soledad.
-
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de diabetes tipo 2](/comunidades/diabetes-tipo-2).** Para el día a día de la diabetes: alimentación, mediciones, cuidado de los pies y dudas sobre los medicamentos, con reglas claras y moderación profesional.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con diabetes tipo 2? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) y el [vademécum de Edvanta](/vademecum/medicamentos-para-la-diabetes-tipo-2) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
 ### ¿La diabetes tipo 2 tiene cura?
 
-No. Es una enfermedad de por vida para la cual no existe cura. Algunas personas dejan de necesitar medicamento para controlar el azúcar si bajan de peso y se vuelven más activas, pero siguen teniendo la enfermedad [1].
+No. Algunas personas dejan de necesitar medicamentos cuando bajan de peso y se mueven más, pero siguen teniendo la enfermedad y necesitan controles [1].
 
-### ¿Cada cuánto me debo medir el azúcar?
+### ¿Cada cuánto debo medirme el azúcar?
 
-Depende de tu tratamiento. La mayoría de las personas con diabetes tipo 2 solo necesitan revisarse una o dos veces al día, y si los niveles están bajo control, incluso menos. Tu equipo define tu horario y tu rango [1].
+Depende de tu tratamiento. Con las cifras estables puede bastar unas veces por semana; con insulina, enfermedad o síntomas de azúcar baja se mide más [1]. Pide que te lo dejen por escrito.
 
-### ¿Qué hago si siento que me baja el azúcar?
+### ¿Si me formulan insulina es porque estoy grave?
 
-MedlinePlus describe tratar los primeros síntomas en casa con jugo de naranja, azúcar, dulces o tabletas de glucosa, y volver a medir a los 15 minutos. Si los signos continúan o la glucosa sigue por debajo de 60 mg/dL, ve a urgencias [1].
+No siempre. Se usa cuando otros medicamentos no alcanzan [1], y a veces por un tiempo corto porque el azúcar está muy alta al inicio [3].
 
-### ¿La diabetes tipo 2 se puede prevenir?
+### ¿Puedo dejar las pastillas si el azúcar ya salió normal?
 
-Se puede ayudar a prevenirla manteniendo un peso corporal saludable, con alimentos sanos, porciones controladas y un estilo de vida activo. En personas con prediabetes, algunos medicamentos también pueden retardarla o prevenirla [1].
+No por tu cuenta. El resultado bueno suele deberse al tratamiento. Si crees que tomas de más, pídele a tu médico que lo revise: reducir también es una decisión válida cuando el tratamiento hace más daño que bien [2].
 
-## Fuentes
+### ¿Dónde resuelvo dudas sobre mis medicamentos?
 
-1. MedlinePlus en español. Diabetes tipo 2 (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000313.htm)
-2. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+En [preguntas frecuentes sobre medicamentos para la diabetes](/articulos/medicamentos-diabetes-tipo-2-preguntas-frecuentes) y con el químico farmacéutico que te los entrega.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Diabetes tipo 2; [revisado el 10 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000313.htm)
+2. American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S144-S171. doi: [10.2337/dc27-S006](https://doi.org/10.2337/dc27-S006). PMID: [43183007](https://pubmed.ncbi.nlm.nih.gov/43183007/).
+3. American Diabetes Association Professional Practice Committee for Diabetes. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S209-S246. doi: [10.2337/dc27-S009](https://doi.org/10.2337/dc27-S009). PMID: [43183012](https://pubmed.ncbi.nlm.nih.gov/43183012/).
+4. American Diabetes Association Professional Practice Committee for Diabetes. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Supplement 1):S279-S295. doi: [10.2337/dc27-S011](https://doi.org/10.2337/dc27-S011). PMID: [43182996](https://pubmed.ncbi.nlm.nih.gov/43182996/).
+5. Cuenta de Alto Costo. Día mundial de la diabetes 2026: Colombia suma 2,7 millones de casos de diabetes reportados [Internet]. Bogotá: Cuenta de Alto Costo; 2026 [citado 31 dic 2026]. Disponible en: [cuentadealtocosto.org](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-diabetes-2026/)
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metformina Cinfa 850 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Jardiance 10 mg comprimidos recubiertos con película (empagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Forxiga 10 mg comprimidos recubiertos con película (dapagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ozempic 0,5 mg solución inyectable en pluma precargada (semaglutida) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171251003/FT_1171251003.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Mounjaro 10 mg/dosis KwikPen solución inyectable en pluma precargada (tirzepatida) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1221685055/FT_1221685055.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Daonil 5 mg (glibenclamida) [Internet]. Madrid: AEMPS; actualizada en septiembre de 2017 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/48545/FT_48545.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Lantus SoloStar 100 unidades/ml solución inyectable en pluma precargada (insulina glargina) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/00134033/FT_00134033.html)
+13. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+14. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)
+15. Superintendencia Nacional de Salud (Colombia). Circular Externa 2023151000000010-5 de 2023, por la cual se modifican los términos para resolver los reclamos en salud [Internet]. Diario Oficial 52.435; 23 jun 2023 [citado 31 dic 2026]. Disponible en: [normograma.supersalud.gov.co](https://normograma.supersalud.gov.co/compilacion/docs/circular_supersalud_20231510000000105_2023.htm)

@@ -1,19 +1,19 @@
 ---
 title: "Caldo de huesos: preparación, nutrientes y su relación con la salud tiroidea"
-meta_title: "Caldo de huesos para la tiroides: receta, nutrientes y beneficios"
-meta_description: "Beneficios del colágeno y minerales del caldo de huesos, receta paso a paso y su papel en una alimentación antiinflamatoria para la tiroides."
+meta_title: "Caldo de huesos y tiroides: qué aporta y qué no"
+meta_description: "El caldo de huesos no trata la tiroides ni repara el intestino. Mira cuánto calcio y colágeno trae, la receta, cuánto dura en la nevera y quién lo evita."
 slug: "/articulos/caldo-de-huesos-tiroides"
 canonical: "https://edvanta.co/articulos/caldo-de-huesos-tiroides"
 category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
-reading_time: "10 minutos"
+date_modified: "2026-12-31"
+reading_time: "7 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Olla con caldo de huesos humeante junto a vegetales frescos"
-og_title: "Caldo de huesos: preparación, nutrientes y salud tiroidea"
-og_description: "Aprende a preparar caldo de huesos, conoce sus nutrientes y cómo puede apoyar tu salud digestiva y tiroidea como recurso complementario."
+og_title: "Caldo de huesos y tiroides: qué aporta y qué no"
+og_description: "El caldo de huesos no trata la tiroides ni repara el intestino. Mira cuánto calcio y colágeno trae, la receta, cuánto dura en la nevera y quién lo evita."
 og_image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -24,187 +24,148 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 10 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 7 minutos
 
 ![Olla con caldo de huesos humeante junto a vegetales frescos](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # Caldo de huesos: preparación, nutrientes y su relación con la salud tiroidea
 
-El caldo de huesos es una preparación culinaria tradicional que ha recuperado protagonismo en los últimos años por su perfil nutricional. Rico en colágeno, gelatina, minerales y aminoácidos como la glicina y la prolina, este caldo puede ser un recurso complementario valioso para personas con enfermedades tiroideas, especialmente por su potencial para apoyar la salud digestiva y aportar nutrientes en un formato de fácil asimilación.
+**El caldo de huesos es una sopa sabrosa y liviana, pero no mejora la tiroides ni repara el intestino.** Tiene menos calcio y menos colágeno de lo que se cree: una porción no llega ni al 5 % del calcio y el magnesio del día [1]. Puedes tomarlo con hipotiroidismo o Hashimoto, una hora después de la levotiroxina y mirando la sal.
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. Ningún alimento, caldo o preparación casera sustituye la levotiroxina ni ningún otro medicamento prescrito. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. Ningún caldo sustituye la levotiroxina ni sirve para bajar la dosis.
 
-## Tabla de contenido
+## En resumen
 
-1. [Qué es el caldo de huesos y por qué es relevante](#qué-es-el-caldo-de-huesos-y-por-qué-es-relevante)
-2. [Nutrientes clave y su relación con la tiroides](#nutrientes-clave-y-su-relación-con-la-tiroides)
-3. [Receta paso a paso](#receta-paso-a-paso)
-4. [Cómo incorporarlo en tu rutina](#cómo-incorporarlo-en-tu-rutina)
-5. [Precauciones y contraindicaciones](#precauciones-y-contraindicaciones)
-6. [Caldo de huesos y levotiroxina](#caldo-de-huesos-y-levotiroxina)
-7. [Preguntas frecuentes](#preguntas-frecuentes)
+- **Sirve** como base con sabor, para un día sin apetito o para cocinar arroz y lentejas.
+- **No está demostrado** que baje los anticuerpos, «selle» el intestino o active la hormona.
+- Como fuente de **colágeno**, es poco fiable: cambia mucho de una olla a otra [2].
+- En la nevera dura **1 o 2 días**, no una semana [3].
+- Con gota, enfermedad renal o presión alta, pregunta antes de tomarlo a diario.
 
-## Qué es el caldo de huesos y por qué es relevante
+## Lo que se dice y lo que se sabe
 
-El caldo de huesos se obtiene mediante la cocción prolongada de huesos animales (pollo, res, pescado) en agua con vegetales, hierbas y un medio ácido suave (como vinagre de manzana) que facilita la extracción de minerales. A diferencia de un caldo comercial rápido, la cocción lenta —entre 8 y 24 horas— permite liberar colágeno, gelatina, glicosaminoglicanos y minerales desde la matriz ósea hacia el líquido [1].
-
-Para las personas con enfermedades tiroideas, el caldo de huesos ofrece tres ventajas potenciales:
-
-1. **Apoyo a la salud intestinal:** La glicina y la gelatina pueden contribuir a la integridad de la mucosa digestiva, relevante en un contexto donde la inflamación intestinal y la autoinmunidad tiroidea a menudo coexisten [2].
-2. **Aporte de minerales:** Magnesio, calcio, fósforo y otros minerales se extraen de los huesos durante la cocción prolongada.
-3. **Fácil digestibilidad:** Al ser un líquido, no exige un gran trabajo digestivo, lo cual es útil en personas con tránsito intestinal lento asociado al hipotiroidismo.
-
-## Nutrientes clave y su relación con la tiroides
-
-| Nutriente | Función en el organismo | Relevancia para la tiroides |
-|---|---|---|
-| Colágeno y gelatina | Estructura de tejidos conectivos, piel, articulaciones | Apoya la salud de la mucosa intestinal |
-| Glicina | Aminoácido condicionalmente esencial | Contribuye a la síntesis de glutatión, antioxidante endógeno |
-| Prolina | Aminoácido estructural | Participa en la reparación de tejidos |
-| Magnesio | Cofactor en más de 300 reacciones enzimáticas | Importante para la conversión de T4 a T3 |
-| Calcio | Salud ósea, contracción muscular, coagulación | Debe separarse de la levotiroxina |
-| Fósforo | Estructura ósea, energía celular | Equilibrio con calcio |
-| Glucosamina y condroitina | Componentes del cartílago | Propiedades antiinflamatorias articulares |
-
-### El eje intestino-tiroides
-
-Existe una relación bidireccional entre la salud intestinal y la función tiroidea. La permeabilidad intestinal aumentada se ha asociado con enfermedades autoinmunes, incluyendo la tiroiditis de Hashimoto [2]. Los nutrientes del caldo de huesos, particularmente la glicina y la gelatina, pueden contribuir al mantenimiento de la barrera intestinal como parte de una alimentación integral.
-
-Si quieres profundizar en este tema, te invitamos a consultar nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria), donde abordamos la relación entre inflamación, intestino y tiroides.
-
-## Receta paso a paso
-
-### Ingredientes
-
-| Ingrediente | Cantidad | Función |
-|---|---|---|
-| Huesos de pollo o res | 1 kg | Fuente de colágeno, minerales y gelatina |
-| Agua filtrada | 3-4 litros | Base del caldo |
-| Vinagre de manzana | 2 cucharadas | Ayuda a extraer minerales de los huesos |
-| Zanahoria | 2 unidades medianas | Sabor y nutrientes |
-| Apio | 2 tallos | Sabor y minerales |
-| Cebolla | 1 unidad mediana | Sabor y compuestos azufrados |
-| Ajo | 3-4 dientes | Propiedades antimicrobianas y sabor |
-| Hoja de laurel | 2 hojas | Aroma |
-| Sal marina | Al gusto | Añadir al final de la cocción |
-| Pimienta negra en grano | 5-6 granos | Sabor; opcional |
-
-### Preparación
-
-1. **Prepara los huesos:** Si usas huesos de res, puedes dorarlos en el horno a 200 °C durante 20-30 minutos para intensificar el sabor. Los huesos de pollo pueden usarse directamente.
-2. **Coloca los huesos en una olla grande** y cúbrelos con el agua filtrada.
-3. **Añade el vinagre de manzana** y deja reposar 30 minutos antes de encender el fuego. Este paso permite que el ácido comience a actuar sobre la matriz ósea.
-4. **Agrega los vegetales** troceados: zanahoria, apio, cebolla y ajo.
-5. **Incorpora las hojas de laurel** y los granos de pimienta.
-6. **Lleva a ebullición** a fuego alto.
-7. **Reduce el fuego al mínimo** una vez que hierva. Debe mantenerse un hervor lento y suave, con burbujas ocasionales.
-8. **Cocina a fuego lento:**
-   - Caldo de pollo: 8-12 horas.
-   - Caldo de res: 12-24 horas.
-   - Caldo de pescado: 4-6 horas.
-9. **Espuma la superficie** durante la primera hora para retirar impurezas.
-10. **Cuela el caldo** con un colador fino o una tela de muselina.
-11. **Añade sal al gusto** una vez colado.
-12. **Deja enfriar** a temperatura ambiente y refrigera.
-
-### Almacenamiento
-
-| Método | Duración |
+| Lo que se dice | Lo que hay detrás |
 |---|---|
-| Refrigeración (4 °C) | 5-7 días |
-| Congelación (-18 °C) | Hasta 6 meses |
-| En frascos de vidrio (porciones individuales) | Ideal para descongelar solo lo necesario |
+| «Está lleno de minerales» | Midieron caldos caseros y comprados: el calcio y el magnesio no llegaron ni al 5 % de lo recomendado al día por porción [1] |
+| «Es puro colágeno» | Un estudio comparó sus aminoácidos con los de 20 g de suplemento. El caldo tuvo bastante menos y variaba según la receta [2] |
+| «El magnesio del caldo activa la T4» | No. La conversión de T4 en T3 la hacen unas enzimas que contienen **selenio** [4]. Y el caldo trae poco magnesio |
+| «Sella el intestino y calma a Hashimoto» | Una revisión reunió estudios de sus componentes por separado, en animales y en personas [5]. No encontramos ensayos de caldo de huesos en personas con Hashimoto |
 
-Al enfriarse, el caldo debe gelatinizar. Esta es una señal de que el colágeno se extrajo correctamente. Si queda líquido, es posible que la proporción de agua haya sido excesiva o el tiempo de cocción insuficiente.
+**¿Y la relación entre intestino y tiroides?** Se está investigando. La celiaquía y la tiroiditis de Hashimoto coinciden con frecuencia [6]. Eso es una razón para buscar celiaquía si hay síntomas, no para tratar la tiroides con caldo.
 
-## Cómo incorporarlo en tu rutina
+## Qué trae una taza
 
-### Como bebida caliente
+Con la tabla del Departamento de Agricultura de Estados Unidos, para una taza de 240 ml hecha en casa [7]:
 
-Una taza de caldo de huesos caliente (250 ml) puede tomarse como merienda a media mañana o media tarde. Es reconfortante, hidratante y no interfiere con la levotiroxina si se consume al menos 1-2 horas después de la dosis.
+| | Caldo de pollo casero | Caldo de res casero |
+|---|---|---|
+| Calorías | 86 | 31 |
+| Proteína | 6 g | 5 g |
+| Calcio | 7 mg | 19 mg |
+| Magnesio | 10 mg | 17 mg |
+| Sodio | 343 mg | 475 mg |
 
-### Como base para sopas y cremas
+Para comparar: un huevo tiene más o menos la misma proteína que una taza de caldo de pollo. Si el caldo va a ser tu comida, ponle pollo desmechado, un huevo o lentejas.
 
-Sustituye el agua o los caldos comerciales por caldo de huesos en tus recetas de sopas. Nuestra guía [Sopas y Cremas para la Tiroides](/articulos/sopas-y-cremas-tiroides) ofrece recetas compatibles con tu tratamiento.
+## Receta de caldo de huesos en olla
 
-### En la preparación de granos y legumbres
+**Rinde unas 8 tazas.**
 
-Usa caldo de huesos en lugar de agua para cocinar arroz, quinoa o lentejas. Aporta sabor y nutrientes adicionales.
+- 1 kg de huesos de pollo o de res, con algo de cartílago (patas, alas, rodilla)
+- 3 litros de agua
+- 2 zanahorias, 2 tallos de apio y 1 cebolla en trozos
+- 3 dientes de ajo, 2 hojas de laurel y pimienta en grano
+- 1 cucharada de vinagre, si quieres
 
-### Horario sugerido
+1. Si son huesos de res, dóralos 25 minutos en el horno a 200 °C. Dan más sabor.
+2. Cúbrelos con agua fría, lleva a hervor y baja el fuego. Retira la espuma.
+3. Agrega las verduras y el laurel.
+4. Cocina a fuego muy bajo, sin dejar la olla sola: **3 a 4 horas** el de pollo y **6 a 8** el de res. En olla a presión, mucho menos.
+5. Cuela con un colador fino para retirar huesos pequeños. Prueba y pon la sal al final.
+6. Al día siguiente, quita la capa de grasa de encima.
 
-| Hora | Actividad |
-|---|---|
-| 6:30 a. m. | Levotiroxina con agua |
-| 7:30 a. m. | Desayuno |
-| 10:30 a. m. | Taza de caldo de huesos (media mañana) |
-| 4:00 p. m. | Taza de caldo de huesos (merienda) |
+**¿Hay que dejarlo 24 horas?** No hace falta. Cocinar más de 8 horas y poner vinagre sí saca más calcio y magnesio del hueso, pero aun así la porción se queda por debajo del 5 % del día [1]. El vinagre es cuestión de gusto. Que se vuelva gelatina al enfriar indica que soltó gelatina; si no cuaja, igual se puede tomar.
 
-## Precauciones y contraindicaciones
+## Cómo enfriarlo y cuánto dura
 
-### Contenido de calcio
+Una olla grande tarda horas en enfriarse, y tibia es donde mejor crecen las bacterias.
 
-El caldo de huesos contiene calcio extraído de la matriz ósea. Aunque la cantidad por taza es menor que la de un suplemento, las personas que toman levotiroxina deben mantener la separación horaria. No se recomienda consumir caldo de huesos junto con la dosis de levotiroxina.
+- **Reparte** el caldo en recipientes bajos [8].
+- **A la nevera antes de 2 horas**, o antes de 1 si hace mucho calor [8].
+- **Nevera:** 1 a 2 días [3].
+- **Congelador:** 2 a 3 meses, por calidad [3]. Las cubetas de hielo sirven para sacar solo lo que necesitas.
+- **Al recalentar, que hierva** [8].
 
-### Histamina
+## ¿Se puede tomar con levotiroxina?
 
-Los caldos de cocción prolongada pueden contener histamina y otras aminas biógenas. Las personas con intolerancia a la histamina o déficit de la enzima diamino oxidasa (DAO) pueden experimentar síntomas como dolor de cabeza, enrojecimiento facial o congestión nasal. Si presentas estos síntomas, consulta con tu médico.
+Lejos de la tableta, sí. El caldo es comida: espera 60 minutos, o como mínimo 30 [9]. No hacen falta 4 horas, porque su calcio es muy poco: 7 a 19 mg por taza, frente a cientos en un suplemento. Las 4 horas son para las pastillas de calcio.
 
-### Purinas
+Si tomas la levotiroxina de noche, cuenta el caldo como parte de la cena: 3 horas o más antes de la tableta [9].
 
-Las personas con gota o hiperuricemia deben moderar el consumo de caldo de huesos por su contenido de purinas.
+## Quién debe tener cuidado
 
-### Calidad de los huesos
+- **Presión alta, falla cardíaca o enfermedad renal.** Un caldo de cubo o en polvo puede traer más de 900 mg de sodio por taza [7]. La OMS recomienda menos de 2.000 mg en todo el día [10]. Con los riñones enfermos, pregunta también por la proteína y el potasio.
+- **Gota.** Las carnes rojas, las vísceras y algunos mariscos son ricos en purinas, que el cuerpo convierte en ácido úrico [11]. No tenemos una medición fiable para el caldo de huesos; coméntalo antes de volverlo diario.
+- **Embarazo y niños.** El hueso guarda plomo. En una prueba pequeña, un caldo de huesos de pollo tuvo 7 microgramos por litro, frente a 0,9 del agua hervida igual [12]. Otro estudio encontró pocos microgramos por porción y consideró mínimo el riesgo [1]. No es para alarmarse, pero tampoco para tomar varias tazas diarias.
+- **Ayunos a punta de caldo.** No los hagas por tu cuenta, menos si usas medicamentos para la diabetes, estás en embarazo o has tenido un trastorno de la alimentación.
 
-Siempre que sea posible, utiliza huesos de animales criados en pastoreo o con certificación orgánica. Los huesos pueden acumular plomo. En un estudio pequeño, el caldo de hueso de pollo tuvo varias veces más plomo que el agua con la que se preparó (7,01 frente a 0,89 microgramos por litro) [3]. Por eso conviene tomarlo con moderación y consultar antes en el embarazo o si lo van a consumir niños.
+**Un ejemplo** *(inventado)*: Inés reemplazó la cena por una taza de caldo durante un mes «para desinflamar la tiroides». Se acostaba con hambre y su TSH siguió igual. Ahora usa el caldo para la sopa de lentejas con arroz, y en su control preguntó por la dosis.
 
-## Caldo de huesos y levotiroxina
+## Cuándo consultar
 
-La interacción más relevante es con el calcio presente en el caldo. Aunque una taza de caldo de huesos contiene menos calcio que un suplemento (aproximadamente 20-50 mg por taza, frente a 500-1000 mg de un suplemento típico), la recomendación prudente es:
+**Llama a la línea 123 o ve a urgencias** si te atragantaste con un hueso y no puedes respirar o tragar, o si tienes vómito o diarrea con sangre, fiebre alta o señales de deshidratación.
 
-- **No tomar el caldo junto con la levotiroxina.**
-- **Esperar al menos 1-2 horas** después de la dosis antes de consumirlo.
-- **Mantener un patrón estable:** si consumes caldo a diario, hazlo siempre en el mismo horario relativo a tu medicación.
+**Pide cita** si:
 
-Para más detalles sobre la administración correcta, consulta [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente) y [Alimentos y suplementos que interfieren con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina).
+- sigues con cansancio, frío o estreñimiento aunque tomas la levotiroxina;
+- tienes diarrea que no se quita, barriga hinchada o pérdida de peso sin explicación;
+- alguien te propuso cambiar tu tratamiento por caldos o ayunos.
+
+> **Guía relacionada — Guía digital de pago**  
+> **Aprende a comer con hipotiroidismo** explica cómo armar el plato y qué errores son comunes, sin lista de prohibidos.  
+> [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/interacciones-con-la-levotiroxina-lo-que-debes-evitar-y-como-protegerte/N100606654K) · [Comprar en Hotmart](https://pay.hotmart.com/N100606654K)
 
 ## Preguntas frecuentes
 
 ### ¿El caldo de huesos cura el hipotiroidismo?
 
-No. El caldo de huesos es una preparación alimentaria nutritiva, pero no contiene hormonas tiroideas ni puede revertir el daño de la glándula. Su valor está en apoyar la salud digestiva y aportar nutrientes como parte de una alimentación integral.
+No. No contiene hormona tiroidea ni repara la glándula. Si tu cuerpo no produce suficiente, necesitas el tratamiento que te formularon.
 
-### ¿Puedo usar caldo de huesos comprado?
+### ¿Es mejor que un suplemento de colágeno?
 
-Los caldos comerciales suelen tener menos contenido de colágeno y gelatina, y pueden contener aditivos, exceso de sodio o glutamato monosódico. Si compras caldo, busca opciones orgánicas, sin aditivos y que gelatinicen al enfriarse. Aun así, el caldo casero ofrece mayor control sobre los ingredientes.
+Para sabor, sí. Como fuente de aminoácidos, es menos constante [2]. Ninguno de los dos trata la tiroides. Si tomas colágeno en polvo, revisa si trae calcio, magnesio o biotina.
 
-### ¿Cuántas tazas puedo tomar al día?
+### ¿Cuántas tazas puedo tomar?
 
-Una a dos tazas al día (250-500 ml) es una cantidad razonable para la mayoría de las personas. No se recomienda exceder esta cantidad sin consultar con un profesional de la salud.
+No hay una cantidad oficial. Una taza dentro de una comida normal es razonable para la mayoría. Lo que no conviene es que reemplace platos completos.
 
-### ¿El caldo de huesos rompe el ayuno?
+### ¿El caldo comprado sirve?
 
-Sí, el caldo de huesos contiene aminoácidos y pequeñas cantidades de grasa que interrumpen el ayuno en sentido estricto. Si practicas ayuno intermitente como estrategia de autocuidado, consulta nuestra [Guía de Ayunos para la Tiroides](/guia/guia-completa-de-ayunos) para entender cómo compatibilizar ambas prácticas.
+Sí, como ingrediente. Compara el sodio en la etiqueta y escoge el más bajo.
 
-## Conclusión
+### ¿El de pescado tiene yodo?
 
-El caldo de huesos es una preparación culinaria tradicional que ofrece colágeno, gelatina, minerales y aminoácidos en un formato de fácil digestión. Para las personas con enfermedades tiroideas, puede ser un recurso complementario valioso dentro de una alimentación antiinflamatoria, especialmente por su potencial para apoyar la salud intestinal.
-
-Como siempre, la clave está en la moderación, la separación horaria de la levotiroxina y la comunicación con tu equipo de salud. Un caldo no reemplaza la medicación, pero una alimentación consciente y sostenida puede marcar una diferencia significativa en tu bienestar diario.
-
-Para seguir aprendiendo, te invitamos a explorar la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo), donde encontrarás guías completas sobre alimentación, autocuidado y manejo integral de la salud tiroidea.
+Puede traer algo, según el pescado. En una comida ocasional no es problema. Si estás en dieta baja en yodo antes de la yodoterapia, evítalo y sigue la lista que te dieron.
 
 ## Artículos relacionados
 
-- [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
-- [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria)
-- [Sopas y cremas para la tiroides](/articulos/sopas-y-cremas-tiroides)
-- [Guía de Ayunos para la Tiroides](/guia/guia-completa-de-ayunos)
+- [Sopas y cremas con hipotiroidismo](/articulos/sopas-y-cremas-tiroides)
+- [Cómo evaluar consejos de alimentación para Hashimoto](/articulos/como-evaluar-consejos-de-alimentacion-para-hashimoto)
+- [Magnesio y relajación muscular](/articulos/magnesio-relajacion-muscular-tiroides)
+- [Alimentos y suplementos que interfieren con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
 
 ## Referencias
 
-1. Alcock RD, Shaw GC, Burke LM. Bone Broth Unlikely to Provide Reliable Concentrations of Collagen Precursors Compared With Supplemental Sources of Collagen Used in Collagen Research. Int J Sport Nutr Exerc Metab. 2019;29(3):265-272. doi: [10.1123/ijsnem.2018-0139](https://doi.org/10.1123/ijsnem.2018-0139). PMID: [29893587](https://pubmed.ncbi.nlm.nih.gov/29893587/).
-2. Knezevic J, Starchl C, Tmava Berisha A, Amrein K. Thyroid-Gut-Axis: How Does the Microbiota Influence Thyroid Function? Nutrients. 2020;12(6). doi: [10.3390/nu12061769](https://doi.org/10.3390/nu12061769). PMID: [32545596](https://pubmed.ncbi.nlm.nih.gov/32545596/).
-3. Monro JA, Leon R, Puri BK. The risk of lead contamination in bone broth diets. Med Hypotheses. 2013;80(4):389-90. doi: [10.1016/j.mehy.2012.12.026](https://doi.org/10.1016/j.mehy.2012.12.026). PMID: [23375414](https://pubmed.ncbi.nlm.nih.gov/23375414/).
+1. Hsu DJ, Lee CW, Tsai WC, Chien YC. Essential and toxic metals in animal bone broths. Food Nutr Res. 2017;61(1):1347478. doi: [10.1080/16546628.2017.1347478](https://doi.org/10.1080/16546628.2017.1347478). PMID: [28804437](https://pubmed.ncbi.nlm.nih.gov/28804437/).
+2. Alcock RD, Shaw GC, Burke LM. Bone Broth Unlikely to Provide Reliable Concentrations of Collagen Precursors Compared With Supplemental Sources of Collagen Used in Collagen Research. Int J Sport Nutr Exerc Metab. 2019;29(3):265-272. doi: [10.1123/ijsnem.2018-0139](https://doi.org/10.1123/ijsnem.2018-0139). PMID: [29893587](https://pubmed.ncbi.nlm.nih.gov/29893587/).
+3. U.S. Food and Drug Administration. Refrigerator & freezer storage chart [Internet]. Silver Spring (MD): FDA; marzo de 2018 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/media/74435/download)
+4. National Institutes of Health, Office of Dietary Supplements. Selenium: fact sheet for health professionals [Internet]. Bethesda (MD): NIH [citado 31 dic 2026]. Disponible en: [ods.od.nih.gov](https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/)
+5. Matar A, Abdelnaem N, Camilleri M. Bone Broth Benefits: How Its Nutrients Fortify Gut Barrier in Health and Disease. Dig Dis Sci. 2025;70(6):1951-1961. doi: [10.1007/s10620-025-08997-x](https://doi.org/10.1007/s10620-025-08997-x). PMID: [40180691](https://pubmed.ncbi.nlm.nih.gov/40180691/).
+6. Knezevic J, Starchl C, Tmava Berisha A, Amrein K. Thyroid-Gut-Axis: How Does the Microbiota Influence Thyroid Function? Nutrients. 2020;12(6). doi: [10.3390/nu12061769](https://doi.org/10.3390/nu12061769). PMID: [32545596](https://pubmed.ncbi.nlm.nih.gov/32545596/).
+7. U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy [base de datos en Internet]. Washington (DC): USDA; abril de 2018 [citado 31 dic 2026]. Disponible en: [fdc.nal.usda.gov](https://fdc.nal.usda.gov/download-datasets/)
+8. U.S. Food and Drug Administration. Safe food handling [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling)
+9. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+10. Organización Mundial de la Salud (OMS). Reducción de la ingesta de sodio [Internet]. Ginebra: OMS; 11 may 2026 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/sodium-reduction)
+11. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Gota: tema de salud; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/gout.html)
+12. Monro JA, Leon R, Puri BK. The risk of lead contamination in bone broth diets. Med Hypotheses. 2013;80(4):389-90. doi: [10.1016/j.mehy.2012.12.026](https://doi.org/10.1016/j.mehy.2012.12.026). PMID: [23375414](https://pubmed.ncbi.nlm.nih.gov/23375414/).

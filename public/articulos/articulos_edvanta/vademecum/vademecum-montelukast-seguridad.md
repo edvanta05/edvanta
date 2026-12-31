@@ -38,13 +38,17 @@ La seguridad de Montelukast se lee junto a su clase (Antagonista de los receptor
 
 Contraindicado en hipersensibilidad al principio activo o a los excipientes [1].
 
+Se han notificado acontecimientos neuropsiquiátricos en todas las edades: cambios de comportamiento, depresión y tendencias suicidas. Si aparecen, se suspende y se consulta [1].
+
+No sirve para tratar una crisis aguda de asma y no debe reemplazar de forma brusca al corticoide inhalado u oral. Quien tiene asma sensible a la aspirina debe seguir evitando la aspirina y otros AINE. Si empeoran los pulmones o aparecen manchas en la piel, hormigueo o eosinofilia, descartar el síndrome de Churg-Strauss [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Fenobarbital | Reduce el área bajo la curva del montelukast en un 40 % | Vigilar la respuesta [1] |
+| Fenobarbital, fenitoína, rifampicina | Bajan la concentración del montelukast; el fenobarbital, en un 40 % | Vigilar la respuesta, sobre todo en niños [1] |
 | Gemfibrozilo (inhibe el CYP2C8) | Aumenta la exposición 4,4 veces | Vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -86,3 +90,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Montelukast](/vademecum/montelukast), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Singulair 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/61980/FT_61980.html](https://cima.aemps.es/cima/dochtml/ft/61980/FT_61980.html)

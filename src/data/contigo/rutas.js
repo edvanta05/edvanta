@@ -166,7 +166,12 @@ const TIROIDES = [
  */
 const ALARMAS_TIROIDES = [
   {
-    texto: 'Dolor o molestia en el pecho, o el corazón acelerado. Llama a tu médico el mismo día.',
+    texto: 'Dolor o presión en el pecho, sobre todo si se extiende al brazo, la mandíbula o la espalda, o viene con falta de aire, mareo o sudor: llama a la línea 123 o ve a urgencias.',
+    fuente: 'MedlinePlus, Dolor torácico',
+    url: 'https://medlineplus.gov/spanish/ency/article/003079.htm',
+  },
+  {
+    texto: 'El corazón acelerado, o una molestia en el pecho que ya pasó. Llama a tu médico el mismo día.',
     fuente: 'MedlinePlus, Hipotiroidismo (rev. 19-ago-2026)',
     url: 'https://medlineplus.gov/spanish/ency/article/000353.htm',
   },
@@ -364,7 +369,7 @@ const ALARMAS_DIABETES = [
     url: 'https://medlineplus.gov/spanish/ency/article/000304.htm',
   },
   {
-    texto: 'Si estás enfermo y tienes azúcar por encima de 240 mg/dL más de un día, vómito o diarrea por más de cuatro horas, fiebre de 37,7 °C o más, dolor fuerte en el pecho o confusión: llama a tu médico, y si no te responde pronto ve a urgencias.',
+    texto: 'Si estás enfermo y tienes azúcar por encima de 240 mg/dL más de un día, vómito o diarrea por más de cuatro horas o fiebre de 37,7 °C o más: llama a tu médico, y si no te responde pronto ve a urgencias. Con dolor fuerte en el pecho o confusión, no esperes: llama a la línea 123 o ve a urgencias.',
     fuente: 'MedlinePlus, Cuando usted se enferma a causa de la diabetes (rev. 18-may-2026)',
     url: 'https://medlineplus.gov/spanish/ency/patientinstructions/000079.htm',
   },

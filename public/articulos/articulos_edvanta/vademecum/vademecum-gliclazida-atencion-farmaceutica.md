@@ -46,6 +46,8 @@ Se puede usar en monoterapia o en combinación con otros antidiabéticos. No es 
 
 La evidencia cardiovascular de la gliclazida proviene sobre todo del estudio ADVANCE:
 
+- ADVANCE: control intensivo basado en gliclazida.
+
 En 11.140 adultos con diabetes tipo 2, un esquema de control intensivo que incluía gliclazida de liberación modificada redujo el objetivo compuesto de eventos macrovasculares y microvasculares (HR 0,90; IC 95 % 0,82-0,98), sobre todo por una reducción de la nefropatía (HR 0,79). No hubo una reducción significativa de los eventos macrovasculares por separado. La hipoglucemia grave fue más frecuente con el control intensivo (2,7 % frente a 1,5 %) [2].
 
 Estos resultados apoyan el uso de la gliclazida como opción eficaz y económica, pero no la convierten en la primera elección para todas las personas. El riesgo de hipoglucemia y las características del paciente mandan [1,2].
@@ -110,3 +112,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Gliclazida](/vademecum/gliclazida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Gliclazida Cinfa 30 mg comprimidos de liberación modificada EFG [Internet]. Madrid: AEMPS; [citado 17 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/78439/FT_78439.html](https://cima.aemps.es/cima/dochtml/ft/78439/FT_78439.html)
+2. The ADVANCE Collaborative Group. Intensive blood glucose control and vascular outcomes in patients with type 2 diabetes. N Engl J Med. 2008;358(24):2560-72. doi: [10.1056/NEJMoa0802987](https://doi.org/10.1056/NEJMoa0802987). PMID: [18539916](https://pubmed.ncbi.nlm.nih.gov/18539916/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 17 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

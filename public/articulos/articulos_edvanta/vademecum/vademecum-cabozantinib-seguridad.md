@@ -42,6 +42,16 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Perforaciones y fístulas gastrointestinales graves, en ocasiones mortales [1].
+- Hemorragia grave, incluso mortal: no administrar si hay sangrado considerable o riesgo de tenerlo [1].
+- Tromboembolia venosa y arterial, aneurisma o disección arterial e hipertensión: controlar la presión antes de iniciar y durante el tratamiento [1].
+- Osteonecrosis de la mandíbula y mala cicatrización: examen oral antes de iniciar; suspender, si se puede, al menos 28 días antes de una cirugía o un procedimiento dental invasivo [1].
+- Prolongación del QT, hipocalcemia, proteinuria, encefalopatía posterior reversible y alteraciones de la tiroides: vigilar [1].
+- Embarazo: evitarlo. Los pacientes de ambos sexos y sus parejas usan anticoncepción eficaz durante el tratamiento y hasta 4 meses después; a los anticonceptivos orales se les suma un método de barrera. No amamantar hasta 4 meses después [1].
+- Hepatotoxicidad y encefalopatía hepática [1].
+- No se recomienda en insuficiencia renal grave ni hepática grave [1].
+- La mayoría de las reacciones adversas aparecen al inicio: evaluar al paciente de cerca en las primeras semanas [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -50,6 +60,10 @@ Advertencias principales:
 | --- | --- | --- |
 | Inhibidores potentes del CYP3A4 (ritonavir, itraconazol, claritromicina, zumo de pomelo) | Aumentan la exposición (ketoconazol, +38 %) | Usar con precaución [1] |
 | Inductores potentes del CYP3A4 (fenitoína, carbamazepina, rifampicina, hierba de San Juan) | Aumentan su aclaramiento | Evitar su administración crónica conjunta [1] |
+| Warfarina | Posible interacción | Controlar el INR [1] |
+| Sustratos de la gp-P (digoxina, dabigatrán, colchicina) | Puede aumentar sus concentraciones | Advertir y vigilar [1] |
+| Inhibidores de MRP2 (ciclosporina, efavirenz, emtricitabina) | Pueden aumentar el cabozantinib | Precaución [1] |
+| Colestiramina, colesevelam | Pueden reducir su absorción | Relevancia clínica desconocida: vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -58,6 +72,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, el cansancio, las náuseas, la disminución del apetito, el síndrome mano-pie, la presión alta, el vómito, la pérdida de peso y el estreñimiento [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Sangrado, heces negras o vómito con sangre
+- Dolor abdominal intenso
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina
+- Dolor de cabeza intenso o confusión
+- Dolor en la mandíbula o heridas en la boca que no cierran
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -92,3 +112,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Cabozantinib](/vademecum/cabozantinib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Cabometyx 20 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1161136002/FT_1161136002.html](https://cima.aemps.es/cima/dochtml/ft/1161136002/FT_1161136002.html)

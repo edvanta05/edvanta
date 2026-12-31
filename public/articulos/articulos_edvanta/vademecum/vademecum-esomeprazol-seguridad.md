@@ -38,7 +38,9 @@ La seguridad de Esomeprazol se lee junto a su clase (Inhibidor de la bomba de pr
 
 Contraindicado en hipersensibilidad a los benzimidazoles sustituidos y con nelfinavir [1].
 
-Ante síntomas de alarma o úlcera gástrica, descartar malignidad [1].
+Ante síntomas de alarma (pérdida de peso, vómito repetido, dificultad para tragar, vómito con sangre o heces negras) o úlcera gástrica, descartar malignidad [1].
+
+Los tratamientos de más de un año requieren seguimiento regular: riesgo de hipomagnesemia grave, menor absorción de vitamina B12 y aumento del riesgo de fracturas de cadera, muñeca y columna, sobre todo con dosis altas [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -49,9 +51,13 @@ Ante síntomas de alarma o úlcera gástrica, descartar malignidad [1].
 | Nelfinavir | Baja su concentración | Contraindicado [1] |
 | Atazanavir | Reducción sustancial de su exposición | No recomendado [1] |
 | Clopidogrel | Menos metabolito activo | Desaconsejado [1] |
-| Metotrexato | Aumentan sus niveles | Vigilar toxicidad [1] |
+| Metotrexato | Aumentan sus niveles | Con dosis altas de metotrexato, considerar suspender el esomeprazol de forma temporal [1] |
 | Tacrolimus | Aumentan sus niveles | Vigilar niveles [1] |
 | Digoxina | Más biodisponibilidad | Vigilar [1] |
+| Ketoconazol, itraconazol, erlotinib | Se absorben menos | Puede perderse su efecto: consultar otra opción [1] |
+| Warfarina | Casos aislados de aumento del INR | Controlar el INR al iniciar y al terminar [1] |
+| Diazepam, citalopram, imipramina, clomipramina, fenitoína | Pueden aumentar sus niveles (CYP2C19) | Puede requerir menos dosis; con fenitoína, medir niveles [1] |
+| Rifampicina, hierba de San Juan | Bajan los niveles de esomeprazol | Vigilar la respuesta [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,7 +65,7 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 Frecuentes: cefalea, dolor abdominal, estreñimiento, diarrea, flatulencia, náuseas o vómito y pólipos benignos de glándulas fúndicas [1].
 
-- Graves: agranulocitosis o pancitopenia, shock anafiláctico, insuficiencia hepática con encefalopatía, nefritis intersticial y reacciones cutáneas graves [1].
+- Graves: agranulocitosis o pancitopenia, shock anafiláctico, insuficiencia hepática con encefalopatía, nefritis intersticial, lupus eritematoso cutáneo subagudo y reacciones cutáneas graves [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -95,3 +101,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Esomeprazol](/vademecum/esomeprazol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Esomeprazol Stada 40 mg comprimidos gastrorresistentes EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/73219/FT_73219.html](https://cima.aemps.es/cima/dochtml/ft/73219/FT_73219.html)

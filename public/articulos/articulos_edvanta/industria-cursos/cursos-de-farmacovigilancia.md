@@ -1,114 +1,152 @@
 # Cursos de farmacovigilancia: online y con certificado
 
-Un medicamento se aprueba con la información de los ensayos clínicos, que incluyen a unos miles de personas durante un tiempo limitado. Lo que pasa cuando lo usan millones, durante años y junto con otros medicamentos, solo se descubre **vigilando**. Esa es la farmacovigilancia: detectar, evaluar, entender y prevenir los efectos adversos y cualquier otro problema relacionado con los medicamentos.
-
-Esta guía te muestra qué hace un profesional de farmacovigilancia en Colombia, qué conceptos y referencias debes dominar, qué cursos de farmacovigilancia existen y cómo construir una ruta hacia el área.
+El mejor curso de farmacovigilancia para ti depende de dónde vas a trabajar: hospital, laboratorio farmacéutico o investigación clínica. Los tres reportan problemas con medicamentos, pero con normas, plazos y herramientas distintas. Esta guía compara los cursos, resume lo que exige Colombia en cada lugar y te propone un ejercicio que se parece al trabajo diario.
 
 > **En resumen**
 >
-> - En Colombia, el INVIMA coordina el Programa Nacional de Farmacovigilancia; los reportes se hacen por los canales que la entidad define, como VigiFlow.
-> - Las competencias clave: evaluar causalidad, documentar casos individuales (ICSR), detectar señales y comunicar riesgos.
-> - En Edvanta puedes practicar el reporte y el análisis de casos con guías y con cursos de farmacología que empiezas gratis; al final encontrarás una ruta de 90 días.
+> - En un hospital, los eventos serios se reportan en 72 horas. En un laboratorio titular de registro, en 15 días calendario.
+> - Para empezar gratis y en español hay cursos de la OPS. Para procesar casos en la industria, la oferta es casi toda en inglés.
+> - Edvanta no tiene un curso exclusivo de farmacovigilancia. Sí tiene cursos de farmacología y documentación, pagos y con la primera unidad gratis.
+> - Lo que más se nota en una entrevista: saber qué falta en un caso y cuál atender primero.
 
-## Qué hace un profesional de farmacovigilancia
+## ¿Qué necesita cada lugar de trabajo?
 
-El trabajo cambia según dónde estés, pero el núcleo es el mismo:
-
-- **En un hospital o una IPS:** identifica sospechas de reacciones adversas y errores de medicación, las documenta, las reporta y propone medidas para que no se repitan.
-- **En un laboratorio titular de registro:** recibe y procesa casos de todo el mundo, evalúa su gravedad y causalidad, los reporta a las autoridades en los plazos exigidos y prepara informes periódicos de seguridad.
-- **En una agencia sanitaria:** analiza los reportes del país, detecta señales y decide si hace falta comunicar un riesgo o cambiar la información del producto.
-- **En investigación clínica:** vigila la seguridad de los participantes de un ensayo y gestiona los eventos adversos graves.
-
-Lo que distingue a un buen profesional de farmacovigilancia es el **criterio clínico combinado con rigor documental**: saber qué preguntar al reportante, qué información falta y cuándo un caso aislado puede ser el primer aviso de algo mayor.
-
-## Conceptos y referencias clave
-
-- **Evento adverso, reacción adversa y error de medicación.** Distinguirlos es el primer paso para documentar bien.
-- **Evaluación de causalidad.** Herramientas como el algoritmo de Naranjo o los criterios de la OMS-UMC ayudan a estimar qué tan probable es que el medicamento haya causado el evento.
-- **Caso individual (ICSR).** El formato estándar internacional para intercambiar reportes se basa en la guía ICH E2B(R3).
-- **Detección de señales.** Análisis de bases de datos para encontrar asociaciones nuevas entre un medicamento y un evento.
-- **Gestión de riesgos.** Planes que describen los riesgos conocidos y potenciales de un medicamento y cómo minimizarlos.
-- **Buenas prácticas de farmacovigilancia.** Los módulos GVP de la Agencia Europea de Medicamentos son una referencia muy usada para organizar sistemas de farmacovigilancia.
-- **En Colombia:** el Programa Nacional de Farmacovigilancia del INVIMA define cómo y a quién reportar. Consulta siempre los lineamientos vigentes en su sitio.
-
-## Cursos para formarte en farmacovigilancia en Edvanta
-
-La farmacovigilancia se apoya en una farmacología sólida: reconocer un efecto adverso exige saber cómo actúa el medicamento. Estos cursos de Edvanta se empiezan **gratis** (la primera unidad de cada curso), con casos, quices y foros; el certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso.
-
-| Curso gratis | Por qué te sirve en farmacovigilancia |
-|---|---|
-| [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) | Reacciones frecuentes con antihipertensivos, antiarrítmicos y estatinas |
-| [Anticoagulantes y Antiagregantes](/curso-de-anticoagulantes-y-antiagregantes) | Medicamentos de alto riesgo y sus interacciones |
-| [Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) | Efectos adversos neurológicos y psiquiátricos |
-| [Farmacología Oncológica](/curso-de-farmacologia-oncologica) | Toxicidades de los tratamientos oncológicos |
-| [Buenas Prácticas de Documentación](/curso-de-buenas-practicas-de-documentacion-farmaceutica) | Registros completos y trazables |
-
-Para la práctica del reporte, la guía [20 prompts de Claude para químicos farmacéuticos asistenciales](/guia/claude-farmacia-asistencial) incluye técnicas para la causalidad con el algoritmo de Naranjo, el reporte de farmacovigilancia y el análisis de errores de medicación, siempre con datos desidentificados. Y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de AtenFarmaClinic profundiza en prevención de errores y gestión de riesgos.
-
-## Cursos de farmacovigilancia online en otras plataformas
-
-Para una formación específica en farmacovigilancia, sobre todo en la industria, esta selección cubre los temas centrales. Edvanta no dicta estos cursos.
-
-| Curso | Plataforma | Enlace |
+| Dónde | Qué haces a diario | Norma y plazo para eventos serios |
 |---|---|---|
-| Drug Safety and Pharmacovigilance | Coursera | [Ver curso](https://imp.i384100.net/KB9dQx) |
-| Drug Utilization: Trends, Determinants and Consequences | Coursera | [Ver curso](https://imp.i384100.net/7Xx0Yy) |
-| Comparative Effectiveness and Real-World Evidence | Coursera | [Ver curso](https://imp.i384100.net/m4byQX) |
-| Drug Development and Pharmacoepidemiology Specialization | Coursera | [Ver curso](https://imp.i384100.net/L0rdvM) |
-| Fundamentals of Pharmacovigilance | Udemy | [Ver curso](https://trk.udemy.com/4aMRkr) |
-| Pharmacovigilance Research & Drug Safety Monitoring | Udemy | [Ver curso](https://trk.udemy.com/vDm1Ly) |
-| Comprehensive Clinical Research and Pharmacovigilance | Udemy | [Ver curso](https://trk.udemy.com/0GOD7Y) |
-| Certificate Course in Pharmacovigilance: Practical ICSR | Udemy | [Ver curso](https://trk.udemy.com/zzq93x) |
+| Clínica, hospital o farmacia | Buscar sospechas, completar datos y reportar | Resolución 1403 de 2007: 72 horas desde que aparece [1] |
+| Laboratorio titular de registro | Recibir casos, codificarlos, evaluarlos y enviarlos | Resolución 2024015321: 15 días calendario [2] |
+| Ensayo clínico | Seguir a cada participante y avisar al patrocinador | Resolución 2011020764: 24 horas para el investigador [3] |
 
-> **Contenido editorial:** algunos enlaces pueden ser de afiliado. El acceso, el precio y el certificado los define cada plataforma; verifícalos antes de inscribirte.
+Un error común es aprender un plazo en un curso y usarlo en todas partes. El de 72 horas no es el de la industria, y el de 15 días no es el del hospital.
 
-## Cómo elegir un curso de farmacovigilancia
+También cambian las herramientas. El INVIMA ofrece VigiFlow para profesionales de la salud, un formulario electrónico para reacciones a medicamentos e Industry Reporting para los laboratorios [4].
 
-1. **Define tu entorno:** hospitalario, industria o investigación clínica. Los procesos y los plazos de reporte son distintos.
-2. **Busca casos para practicar.** La causalidad y la documentación se aprenden evaluando casos, no leyendo definiciones.
-3. **Verifica el componente regulatorio.** Un buen curso explica a quién y en qué plazos se reporta, y cómo cambia eso entre países.
-4. **Que incluya detección de señales** si apuntas a la industria o a una agencia.
-5. **Certificado verificable** si lo necesitas para tu hoja de vida.
+## Cursos gratuitos de organismos de salud
 
-## Ruta de 90 días hacia farmacovigilancia
+| Curso | Idioma | Para quién | Qué debes saber |
+|---|---|---|---|
+| [Vigilancia de ESAVI](https://campus.paho.org/es/curso/vigilancia-eventos-vacunacion-ESAVI), OPS | Español | Quien trabaja con vacunas | Autoaprendizaje, 10 módulos y unas 15 horas [5] |
+| [Curso Básico de Farmacovigilancia](https://campus.paho.org/mooc/course/info.php?id=65), OPS | Español | Principiantes | Es de 2017: sirve para conceptos, no para plazos colombianos |
+| [Cursos a tu ritmo del Uppsala Monitoring Centre](https://who-umc.org/pharmacovigilance-courses/self-paced-online-courses/) | Sobre todo inglés | Nivel inicial a intermedio | Dan prioridad a los centros nacionales; pueden negar el acceso a otros públicos [6] |
 
-1. **Mes 1: la farmacología.** Refuerza farmacología cardiovascular y de anticoagulantes, donde se concentran muchas reacciones relevantes.
-2. **Mes 2: el caso.** Practica la evaluación de causalidad y la documentación de un caso completo con un ejemplo ficticio. Lee los lineamientos del Programa Nacional de Farmacovigilancia del INVIMA.
-3. **Mes 3: la señal.** Toma un curso específico de farmacovigilancia que incluya detección de señales y gestión de riesgos, y prepara un resumen de un caso para tu portafolio.
+ESAVI significa «evento supuestamente atribuible a la vacunación o inmunización».
 
-## Salidas laborales
+## Cursos en Coursera y Udemy
 
-- **Analista de farmacovigilancia** en laboratorios y empresas titulares de registro.
-- **Químico farmacéutico de farmacovigilancia hospitalaria** en clínicas y hospitales.
-- **Especialista en seguridad de medicamentos** en industria o consultoría.
-- **Analista de señales** en equipos de seguridad global.
-- **Coordinador de farmacovigilancia** en investigación clínica.
+Los de Coursera son de la Universidad Johns Hopkins, están en inglés y anuncian certificado. Hoy se llaman «Pillar» (pilar) porque forman una serie.
+
+| Curso | Enfoque | Duración | Enlace |
+|---|---|---|---|
+| Pillar #4: Drug Safety – Pharmacovigilance | Seguridad después de la aprobación. El más directo | 5 horas | [Ver en Coursera](https://imp.i384100.net/KB9dQx) |
+| Pillar #2: Drug Utilization | Cómo se usan los medicamentos en la población | 7 horas | [Ver en Coursera](https://imp.i384100.net/7Xx0Yy) |
+| Pillar #3: Drug Effectiveness – Real-World Evidence | Resultados fuera de los ensayos | 6 horas | [Ver en Coursera](https://imp.i384100.net/m4byQX) |
+| Drug Development and Pharmacoepidemiology | La serie completa, de cuatro cursos | 4 semanas a 10 horas | [Ver en Coursera](https://imp.i384100.net/L0rdvM) |
+
+Si vas a tomar más de uno, compara el precio de la serie: incluye los otros tres.
+
+| Curso en Udemy | Tema, según su título | Enlace |
+|---|---|---|
+| Fundamentals of Pharmacovigilance | Bases | [Ver en Udemy](https://trk.udemy.com/4aMRkr) |
+| Certificate Course in Pharmacovigilance: Practical ICSR | Procesar casos individuales | [Ver en Udemy](https://trk.udemy.com/zzq93x) |
+| Pharmacovigilance Research & Drug Safety Monitoring | Investigación y seguimiento | [Ver en Udemy](https://trk.udemy.com/vDm1Ly) |
+| Comprehensive Clinical Research and Pharmacovigilance | Ensayos clínicos y seguridad | [Ver en Udemy](https://trk.udemy.com/0GOD7Y) |
+
+Udemy no permitió consultar sus páginas el 31 de diciembre de 2026. Confirma idioma, temario y certificado antes de pagar.
+
+## Las bases que se aprenden en español
+
+Para sospechar una reacción hay que conocer el medicamento. Estos cursos de Edvanta refuerzan esa base. Los de farmacología cuestan COP 100.000 los primeros 7 días y 143.000 después. El de documentación, 120.000 y 171.000.
+
+| Curso | Qué te ayuda a reconocer |
+|---|---|
+| [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) | Reacciones a antihipertensivos, antiarrítmicos y estatinas |
+| [Anticoagulantes y Antiagregantes](/curso-de-anticoagulantes-y-antiagregantes) | Sangrados e interacciones |
+| [Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) | Efectos neurológicos y psiquiátricos |
+| [Farmacología Oncológica](/curso-de-farmacologia-oncologica) | Toxicidad de los tratamientos contra el cáncer |
+| [Buenas Prácticas de Documentación](/curso-de-buenas-practicas-de-documentacion-farmaceutica) | Registros incompletos o mal corregidos |
+
+Hay dos guías de apoyo: [seguridad del medicamento](/guia/seguridad-del-medicamento) y [prompts de Claude para farmacia asistencial](/guia/claude-farmacia-asistencial). Si usas inteligencia artificial, quita antes todo dato que identifique al paciente.
+
+## Ejercicio: cinco casos en tu bandeja
+
+Trabajas en un laboratorio titular de registro. Es lunes 2 de marzo de 2026 y tienes estos casos ficticios. ¿Cuál va primero?
+
+| Caso | La empresa lo supo | Evento |
+|---|---|---|
+| A | 2 de marzo | Hospitalización por sangrado con un anticoagulante. El sangrado está en el inserto |
+| B | 2 de marzo | Náusea leve que cedió sola |
+| C | 25 de febrero | Anafilaxia que puso en riesgo la vida |
+| D | 28 de febrero | Datos nuevos de un caso serio ya reportado |
+| E | 2 de marzo | «A un señor le cayó mal la pastilla». Sin nombre del producto ni contacto |
+
+La norma da 15 días calendario a los eventos serios, contados desde el día siguiente a conocerlos. El mismo plazo aplica a la información nueva de un caso serio. Los no serios tienen 90 días calendario [2].
+
+| Orden | Caso | Vence | Por qué |
+|---|---|---|---|
+| 1 | C | 12 de marzo | Serio y ya pasaron cinco días |
+| 2 | D | 15 de marzo | Seguimiento de un caso serio |
+| 3 | A | 17 de marzo | Serio, aunque sea un efecto conocido |
+| 4 | B | 31 de mayo | No serio |
+| — | E | Hoy mismo, buscar datos | Sin producto ni contacto no se puede evaluar |
+
+Hay dos trampas. En el caso A, muchos piensan que un efecto conocido no se reporta. La resolución pide los serios **esperados e inesperados**. En el caso E, archivar es el error: primero se intenta conseguir el dato que falta y se deja registro del intento.
+
+El orden de entrega tampoco reemplaza el criterio clínico. Si varios casos parecidos llegan del mismo lote, se avisa de inmediato, sin esperar el vencimiento.
+
+## ¿Sirve capacitarse?
+
+Sí, y el formato importa. Una revisión de estudios con profesionales de la salud encontró más reportes después de intervenciones educativas. Los talleres fueron lo que mejor funcionó [7]. Otra revisión mostró que la falta de reportes depende sobre todo de actitudes, como creer que solo se reporta lo que es seguro o grave [8].
+
+En Colombia el volumen creció mucho: de 5.447 reportes en 2013 a 95.658 en 2017 [9]. Más casos significan más necesidad de gente que sepa evaluarlos.
+
+Por eso, entre dos cursos parecidos, escoge el que te haga resolver casos.
+
+## Plan de 90 días
+
+| Mes | Si vas a hospital | Si vas a industria |
+|---|---|---|
+| 1 | Farmacología del servicio que atiendes | Pillar #4 y lectura de la Resolución 2024015321 |
+| 2 | Practicar el [reporte paso a paso](/articulos/farmacovigilancia-reporte-ram-paso-a-paso) con tres casos ficticios | Diez casos ficticios: datos mínimos, seriedad y fecha límite |
+| 3 | Proponer un formato corto para captar sospechas en tu servicio | Un relato de caso y un resumen de [detección de señales](/articulos/cursos-gratis-deteccion-de-senales) |
+
+Si trabajas en un laboratorio, sigue con la guía de [farmacovigilancia industrial en Colombia](/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321). Para ensayos, con [farmacovigilancia en ensayos clínicos](/articulos/cursos-gratis-farmacovigilancia-en-ensayos-clinicos).
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Coursera, Udemy, la OPS ni el Uppsala Monitoring Centre. Confirma precio y certificado en cada plataforma.
 
 ## Preguntas frecuentes
 
-### ¿Hay cursos de farmacovigilancia gratis?
+### ¿Hay cursos de farmacovigilancia gratis en español?
 
-Sí. Algunas plataformas ofrecen cursos de farmacovigilancia con acceso gratuito y certificado opcional; en Edvanta puedes empezar gratis, con la primera unidad abierta, los cursos de farmacología que sostienen el trabajo en farmacovigilancia, con la primera unidad gratis y certificado verificable en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)).
+Sí. La OPS tiene uno sobre seguridad de vacunas y uno básico de 2017. Revisa en cada página si la inscripción está abierta y si entrega certificado.
 
-### ¿Cómo se reporta una reacción adversa en Colombia?
+### ¿Qué curso sirve para trabajar en un laboratorio?
 
-Se reporta al Programa Nacional de Farmacovigilancia del INVIMA, por los canales que la entidad define, como VigiFlow. Revisa los lineamientos vigentes en el sitio del INVIMA.
+Uno que enseñe a procesar casos individuales y a contar plazos. Acompáñalo con la lectura de la Resolución 2024015321, porque los cursos extranjeros no la explican.
 
-### ¿Qué es la evaluación de causalidad?
+### ¿Hay que estar seguro de que el medicamento causó el daño para reportar?
 
-Es el análisis que estima qué tan probable es que un medicamento haya causado un evento adverso. Se apoya en herramientas como el algoritmo de Naranjo o los criterios de la OMS-UMC.
+No. Se reporta la sospecha. La causalidad se evalúa después, con más información.
 
-### ¿Qué estudiar para trabajar en farmacovigilancia?
+### ¿Quién puede trabajar en farmacovigilancia?
 
-Química farmacéutica, medicina y enfermería son las carreras más comunes. Además, conviene formarte en farmacología, evaluación de causalidad, documentación de casos y normativa de reporte.
+Es común ver químicos farmacéuticos, médicos y personal de enfermería. Cada empresa define el perfil, así que revisa la oferta y la norma que le aplica.
 
-### ¿La farmacovigilancia es solo para la industria?
+### ¿Se reportan los efectos que ya están en el inserto?
 
-No. Hospitales, IPS, gestores farmacéuticos y agencias sanitarias necesitan profesionales de farmacovigilancia. Cada entorno tiene procesos y responsabilidades diferentes.
+En la industria sí: los eventos serios se reportan sean esperados o inesperados [2].
 
-## Fuentes
+## Siguiente paso
 
-- [INVIMA — Farmacovigilancia](https://www.invima.gov.co)
-- [ICH — Guías de eficacia (E2)](https://www.ich.org/page/efficacy-guidelines)
-- [EMA — Good pharmacovigilance practices (GVP)](https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/pharmacovigilance-post-authorisation/good-pharmacovigilance-practices-gvp)
-- [Uppsala Monitoring Centre (OMS)](https://who-umc.org)
+Repite el ejercicio de la bandeja cambiando las fechas. Cuando ordenes los cinco casos sin mirar la respuesta, ya sabes qué pedirle a un curso: más casos, no más definiciones.
+
+## Referencias
+
+1. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)
+2. Colombia. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Resolución 2024015321 de 2024, por la cual se establece el reglamento relativo al contenido y periodicidad de los reportes de eventos adversos y los programas de farmacovigilancia para titulares de registro sanitario y fabricantes [Internet]. Diario Oficial 52.731; 18 abr 2024 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_invima_15321_2024.htm)
+3. Colombia. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Resolución 2011020764 de 2011, por la cual se establece el reglamento relativo al contenido y periodicidad de los reportes de eventos adversos en la fase de investigación clínica con medicamentos en humanos [Internet]. Diario Oficial 48.109; 23 jun 2011 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_invima_20764_2011.htm)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Farmacovigilancia: servicios en línea [Internet]. Bogotá: INVIMA; [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/farmacovigilancia)
+5. Organización Panamericana de la Salud. Vigilancia de eventos supuestamente atribuibles a la vacunación o inmunización (ESAVI): curso virtual [Internet]. Washington: Campus Virtual de Salud Pública; 2022 [ampliado 2025] [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es/curso/vigilancia-eventos-vacunacion-ESAVI)
+6. Uppsala Monitoring Centre. Self-paced online courses [Internet]. Uppsala: UMC; [citado 31 dic 2026]. Disponible en: [who-umc.org](https://who-umc.org/pharmacovigilance-courses/self-paced-online-courses/)
+7. Cervantes-Arellano MJ, Castelán-Martínez OD, Marín-Campos Y, Chávez-Pacheco JL, Morales-Ríos O, Ubaldo-Reyes LM. Educational interventions in pharmacovigilance to improve the knowledge, attitude and the report of adverse drug reactions in healthcare professionals: Systematic Review and Meta-analysis. Daru. 2024;32(1):421-434. doi: [10.1007/s40199-024-00508-z](https://doi.org/10.1007/s40199-024-00508-z). PMID: [38427161](https://pubmed.ncbi.nlm.nih.gov/38427161/).
+8. García-Abeijon P, Costa C, Taracido M, Herdeiro MT, Torre C, Figueiras A. Factors Associated with Underreporting of Adverse Drug Reactions by Health Care Professionals: A Systematic Review Update. Drug Saf. 2023;46(7):625-636. doi: [10.1007/s40264-023-01302-7](https://doi.org/10.1007/s40264-023-01302-7). PMID: [37277678](https://pubmed.ncbi.nlm.nih.gov/37277678/).
+9. Moreno-Mattar O, Ramírez R, Alvarado A, Sierra F, Guzmán J. Report of Adverse Events in Colombia: A Successful Case. Curr Drug Saf. 2019;14(1):53-56. doi: [10.2174/1574886313666181109150648](https://doi.org/10.2174/1574886313666181109150648). PMID: [30411692](https://pubmed.ncbi.nlm.nih.gov/30411692/).

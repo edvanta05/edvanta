@@ -5,7 +5,7 @@ El lenvatinib es una terapia dirigida oral: un inhibidor de varias cinasas de re
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la presión alta, la diarrea y la disminución del apetito, entre otros.
-> - Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción eficaz durante el tratamiento y un tiempo después.
+> - Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción muy eficaz durante el tratamiento y al menos 1 mes después.
 
 ## Para qué sirve el lenvatinib
 
@@ -54,6 +54,8 @@ Busca atención de inmediato si tienes [1]:
 - Dolor abdominal intenso
 - Falta de aire o hinchazón de piernas
 - Orina espumosa
+- Dolor en el pecho, debilidad de un lado del cuerpo o dificultad para hablar
+- Piel u ojos amarillos, orina oscura o somnolencia inusual
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -61,11 +63,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Mide tu presión arterial con la frecuencia indicada: estos medicamentos la suben con frecuencia [1].
 - Te harán controles de proteína en la orina, de hígado y de tiroides [1].
-- Avisa antes de una cirugía: puede afectar la cicatrización [1].
+- Avisa antes de una cirugía o un procedimiento dental: puede afectar la cicatrización y el hueso de la mandíbula [1].
 
 ## Embarazo y lactancia
 
-Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción eficaz durante el tratamiento y un tiempo después. Está contraindicado en la lactancia [1].
+Fue teratogénico en animales; no se usa en el embarazo salvo que sea claramente necesario, y se debe usar anticoncepción muy eficaz durante el tratamiento y al menos 1 mes después. Si usas pastillas anticonceptivas, suma un método de barrera. Está contraindicado en la lactancia [1].
 
 ## Lenvatinib en Colombia
 
@@ -102,7 +104,7 @@ En cáncer de endometrio avanzado se combina con pembrolizumab.
 
 Por la disminución del apetito y la diarrea. Coméntalo: el ajuste de dosis y el apoyo nutricional ayudan.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Lenvima 10 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1151002002/FT_1151002002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Lenvima 10 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1151002002/FT_1151002002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -42,6 +42,12 @@ Es un compuesto no esteroideo con marcadas propiedades antiinflamatorias, analg�
 
 Según la ficha técnica de referencia está indicado en [1]:
 
+- Enfermedades reumáticas crónicas inflamatorias: artritis reumatoide, espondilitis anquilosante y artrosis.
+- Reumatismo extraarticular.
+- Ataque agudo de gota.
+- Dismenorrea primaria.
+- Inflamación y tumefacción postraumáticas.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -88,3 +94,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Diclofenaco](/vademecum/diclofenaco), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Diclofenaco Normon 50 mg comprimidos gastrorresistentes EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html](https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html)

@@ -5,7 +5,7 @@ La gemcitabina es una quimioterapia del grupo de los antimetabolitos que se apli
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son las náuseas con o sin vómito, el aumento de las enzimas del hígado y la proteína y la sangre en la orina, entre otros.
-> - Puede dañar al feto; se deben usar métodos anticonceptivos eficaces durante el tratamiento y el tiempo que indique el oncólogo.
+> - Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y después: 7 meses las mujeres y 4 meses los hombres.
 
 ## Para qué sirve la gemcitabina
 
@@ -67,7 +67,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto; se deben usar métodos anticonceptivos eficaces durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicada en la lactancia [1].
+Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y después: 7 meses las mujeres y 4 meses los hombres. Está contraindicada en la lactancia: no se debe amamantar durante el tratamiento ni en las 3 semanas siguientes a la última dosis [1].
 
 ## Gemcitabina en Colombia
 
@@ -104,7 +104,7 @@ Sí, son frecuentes después de la aplicación. Si hay fiebre, consulta para des
 
 A veces sí, pero muchas veces se combina con otros medicamentos según el tumor.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Gemcitabina Hospira 1000 mg concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/74082/FT_74082.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Gemcitabina Hospira 1000 mg concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/74082/FT_74082.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

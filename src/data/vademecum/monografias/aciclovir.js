@@ -60,15 +60,17 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicado en hipersensibilidad al aciclovir o al valaciclovir [FT].',
-    { alerta: { tono: 'alto', titulo: 'Riñón y personas mayores', texto: 'Se elimina por el riñón: reducir la dosis en insuficiencia renal y considerar la función renal de los mayores, que tienen más riesgo de reacciones neurológicas, en general reversibles al suspender [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Riñón y personas mayores', texto: 'Se elimina por el riñón: reducir la dosis en insuficiencia renal y considerar la función renal de los mayores, que tienen más riesgo de reacciones neurológicas, en general reversibles al suspender. Mantener buena hidratación, sobre todo con dosis altas [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Inmunodeprimidos', texto: 'En pacientes gravemente inmunodeprimidos puede preferirse la vía intravenosa, y los tratamientos repetidos pueden seleccionar virus menos sensibles [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['Probenecid, cimetidina', 'Aumentan el área bajo la curva del aciclovir', 'Vigilar, sobre todo en insuficiencia renal [FT]'],
-    ['Micofenolato de mofetilo', 'Aumentan ambos', 'Vigilar [FT]'],
+    ['Probenecid, cimetidina', 'Aumentan el área bajo la curva del aciclovir', 'No requiere ajuste, por su amplio margen; más atención en insuficiencia renal [FT]'],
+    ['Micofenolato de mofetilo', 'Suben el aciclovir y el metabolito inactivo del micofenolato', 'No requiere ajuste [FT]'],
+    ['Teofilina', 'Aumenta su exposición cerca de un 50 %', 'Controlar los niveles de teofilina [FT]'],
+    ['Otros fármacos que dañan el riñón', 'Más riesgo de insuficiencia renal', 'Vigilar la función renal y la hidratación [FT]'],
   ])],
-  adversas: ['Frecuentes: náuseas, vómitos, diarrea y dolor abdominal, entre otras. Raros: aumentos reversibles de bilirrubina y enzimas hepáticas [FT].'],
-  embarazo: [L(['Embarazo: solo si los beneficios superan los posibles riesgos; el registro posterior a la comercialización no mostró más defectos congénitos [FT].'])],
+  adversas: ['Frecuentes: cefalea, mareo, náuseas, vómitos, diarrea, dolor abdominal, prurito, erupción, fatiga y fiebre. Raras: anafilaxia, angioedema, disnea y aumentos reversibles de bilirrubina, enzimas hepáticas, urea y creatinina. Muy raras: insuficiencia renal aguda, confusión, alucinaciones, convulsiones, coma, hepatitis y alteraciones de la sangre [FT].'],
+  embarazo: [L(['Embarazo: solo si los beneficios superan los posibles riesgos; el registro posterior a la comercialización no mostró más defectos congénitos [FT].', 'Lactancia: pasa a la leche; se aconseja precaución [FT].'])],
   evidencia: [
     'Su ficha técnica insiste en el tiempo: el tratamiento obtiene mejores resultados si se inicia tan pronto como aparece la erupción [FT].',
     { triangulo: {

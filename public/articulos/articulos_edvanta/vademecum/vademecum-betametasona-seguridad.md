@@ -36,6 +36,8 @@ La seguridad de Betametasona se lee junto a su clase (Glucocorticoide sistémico
 
 Contraindicada en hipersensibilidad y en infecciones sistémicas sin tratamiento antiinfeccioso adecuado [1].
 
+La suspensión se hace de forma escalonada para evitar la insuficiencia suprarrenal, salvo en ciclos de menos de 10 días. Precaución en úlcera, diabetes, hipertensión, glaucoma, osteoporosis, trastornos psiquiátricos y feocromocitoma, y al contacto con varicela o sarampión. Puede ocultar una infección y reactivar tuberculosis, amebiasis o estrongiloidosis: se descartan antes [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -46,8 +48,11 @@ Contraindicada en hipersensibilidad y en infecciones sistémicas sin tratamiento
 | Diuréticos hipopotasemiantes, digitálicos | Hipopotasemia y toxicidad digitálica | Vigilar potasio [1] |
 | AINE, salicilatos, alcohol | Más riesgo digestivo | Evitar o proteger [1] |
 | Insulina, metformina, sulfonilureas | Hiperglucemia | Ajustar con el médico [1] |
-| Inductores e inhibidores del CYP3A4, macrólidos | Cambian sus concentraciones | Vigilar [1] |
-| Vacunas vivas atenuadas | Riesgo de enfermedad vacunal | Evitar [1] |
+| Inductores del CYP3A4 (rifampicina, fenitoína, carbamazepina) | Menos efecto | Vigilar y ajustar [1] |
+| Inhibidores del CYP3A4 (ketoconazol, itraconazol, ritonavir, cobicistat), macrólidos | Más efectos adversos sistémicos | Evitar, salvo que el beneficio supere el riesgo [1] |
+| Anticoagulantes orales, heparina | Cambia su efecto y aumenta el riesgo de sangrado | Reforzar los controles [1] |
+| Antiácidos | Menos absorción del corticoide | Separar más de 2 horas [1] |
+| Vacunas vivas atenuadas | Riesgo de enfermedad generalizada, que puede ser mortal | No administrar con dosis inmunosupresoras; usar vacuna inactivada si existe [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -91,3 +96,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Betametasona](/vademecum/betametasona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Betametasona Sonphar 0,5 mg/ml gotas orales en solución EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/80594/FT_80594.html](https://cima.aemps.es/cima/dochtml/ft/80594/FT_80594.html)

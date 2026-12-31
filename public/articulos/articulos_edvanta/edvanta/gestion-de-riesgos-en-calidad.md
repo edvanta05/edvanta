@@ -1,380 +1,212 @@
 ---
 title: "Gestión de riesgos en sistemas de calidad: metodología y ejemplos"
-meta_title: "Gestión de riesgos en calidad: metodología, ejemplos y aplicación"
-meta_description: "Cómo implementar la gestión de riesgos en tu SGC: identificación, análisis, evaluación, tratamiento y monitoreo con ejemplos prácticos."
+meta_title: "Gestión de riesgos en calidad: metodología y ejemplos"
+meta_description: "Gestión de riesgos en calidad con ISO 9001:2026, ISO 31000 e ICH Q9(R1): pasos, matriz, ejemplo y curso con certificado para químicos farmacéuticos."
 slug: "/articulos/gestion-de-riesgos-en-calidad"
 canonical: "https://edvanta.co/articulos/gestion-de-riesgos-en-calidad"
 category: "Gestión de calidad"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-15"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "12 minutos"
-og_title: "Gestión de riesgos en sistemas de calidad: metodología y ejemplos"
-og_description: "Cómo implementar la gestión de riesgos en tu SGC: identificación, análisis, evaluación, tratamiento y monitoreo con ejemplos prácticos."
+og_title: "Gestión de riesgos en calidad: metodología y ejemplos"
+og_description: "Gestión de riesgos en calidad con ISO 9001:2026, ISO 31000 e ICH Q9(R1): pasos, matriz, ejemplo y curso con certificado para químicos farmacéuticos."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Gestión de calidad](/articulos?categoria=gestion-de-calidad) > Gestión de riesgos en sistemas de calidad
-
 **Categoría:** Gestión de calidad
 **Autor:** Edvanta - Equipo editorial
 **Publicación:** 15 de julio de 2026
-**Última actualización:** 15 de julio de 2026
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 12 minutos
 
 # Gestión de riesgos en sistemas de calidad: metodología y ejemplos
 
-La gestión de riesgos no es un capítulo más de la norma ISO 9001: es el criterio con el que se toman todas las decisiones del sistema de gestión de calidad. El pensamiento basado en riesgos, introducido como enfoque transversal en la edición 2015, reemplazó la lógica de las acciones preventivas por una más dinámica: en lugar de esperar a que algo falle para prevenirlo, la organización anticipa qué podría fallar, evalúa su impacto y decide cómo actuar antes de que ocurra.
+**La gestión de riesgos en calidad es decidir con anticipación qué puede fallar, cuánto importa y qué se hará al respecto.** ISO 31000 define el riesgo como el efecto de la incertidumbre sobre los objetivos [1]. En medicamentos hay un objetivo que pesa más que los otros: proteger al paciente.
 
-> **Aviso editorial:** Este artículo presenta metodologías con fines educativos. La gestión de riesgos debe adaptarse al contexto, tamaño y sector de cada organización. Para sectores regulados (dispositivos médicos, farmacéutico, aeronáutico), deben consultarse las normas y guías específicas aplicables.
+## En resumen
 
-## Tabla de contenido
+| Pregunta | Respuesta corta |
+|---|---|
+| ¿Qué normas la orientan? | ISO 31000 para cualquier organización, ISO 9001 para el sistema de calidad e ICH Q9(R1) para medicamentos |
+| ¿Por dónde se empieza? | Por el objetivo del proceso y una pregunta concreta |
+| ¿Qué se obtiene? | Una lista corta de riesgos, con decisión, responsable y fecha |
+| ¿Sirve la matriz de colores? | Para conversar y ordenar; no es una medición exacta |
+| ¿Cuándo termina? | No termina: se revisa con cada cambio, queja o desviación |
 
-1. [Qué es el pensamiento basado en riesgos](#que-es-el-pensamiento-basado-en-riesgos)
-2. [Marco de referencia: ISO 31000 e ISO 9001](#marco-de-referencia-iso-31000-e-iso-9001)
-3. [El proceso de gestión de riesgos paso a paso](#el-proceso-de-gestion-de-riesgos-paso-a-paso)
-4. [Identificación de riesgos: técnicas y herramientas](#identificacion-de-riesgos-tecnicas-y-herramientas)
-5. [Análisis y evaluación: probabilidad, impacto y criticidad](#analisis-y-evaluacion-probabilidad-impacto-y-criticidad)
-6. [Tratamiento de riesgos: las cuatro estrategias](#tratamiento-de-riesgos-las-cuatro-estrategias)
-7. [Ejemplo práctico: riesgo en proceso de compras](#ejemplo-practico-riesgo-en-proceso-de-compras)
-8. [Matriz de riesgos: cómo construirla y mantenerla](#matriz-de-riesgos-como-construirla-y-mantenerla)
-9. [Riesgos y oportunidades: las dos caras](#riesgos-y-oportunidades-las-dos-caras)
-10. [Errores frecuentes en la gestión de riesgos](#errores-frecuentes-en-la-gestion-de-riesgos)
-11. [Preguntas frecuentes](#preguntas-frecuentes)
+## Gestión de riesgos para químicos farmacéuticos
 
-## Qué es el pensamiento basado en riesgos
+Cambiar un proveedor de principio activo, aceptar una excursión de temperatura, definir cada cuánto se limpia un equipo. Todas son decisiones de riesgo, y suelen llevar la firma de un químico farmacéutico. Quien audita querrá ver el razonamiento, no solo la firma.
 
-El pensamiento basado en riesgos es un enfoque que reconoce que ninguna organización opera en un entorno completamente predecible. Siempre hay incertidumbre. La gestión de calidad tradicional se enfocaba en corregir después de que algo fallaba (acciones correctivas) o en prevenir fallas conocidas (acciones preventivas). El pensamiento basado en riesgos va un paso antes: pregunta "¿qué podría impedir que este proceso logre su objetivo?" y actúa en consecuencia.
+Si eso hace parte de tu trabajo, mira el [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica). Dura 20 horas y va del proceso de ICH Q9(R1) a un caso integrador. Cuesta COP 120.000 en los siete días siguientes a la inscripción; pasado ese plazo, COP 171.000.
 
-En la práctica, el pensamiento basado en riesgos significa que:
+## Qué piden las normas
 
-- Al planificar un proceso, identificas qué podría salir mal y qué podrías hacer para evitarlo o reducir su impacto.
-- Al tomar una decisión, consideras no solo el beneficio esperado sino también lo que podría perderse.
-- Al revisar el SGC, evalúas si los riesgos identificados siguen siendo relevantes o si han surgido nuevos.
-- Al asignar recursos, priorizas las áreas donde el riesgo de no cumplir requisitos es mayor.
+### ISO 9001:2026
 
-No se trata de eliminar todos los riesgos —eso es imposible y costoso—, sino de tomar decisiones informadas sobre cuáles riesgos aceptar, cuáles mitigar y cuáles transferir.
+La nueva edición separa dos cosas que antes iban juntas: los riesgos y las oportunidades [2]. Quedaron así:
 
-## Marco de referencia: ISO 31000 e ISO 9001
+- **6.1.1:** determinar riesgos y oportunidades.
+- **6.1.2:** acciones para abordar riesgos.
+- **6.1.3:** acciones para abordar oportunidades.
 
-Dos normas ISO proporcionan el marco para la gestión de riesgos en calidad:
+La lógica es sencilla. El pensamiento basado en riesgos busca prevenir resultados indeseados; el basado en oportunidades busca los deseados [2].
 
 ### ISO 31000:2018
 
-Es la norma internacional de referencia para la gestión de riesgos. Proporciona principios, un marco de trabajo y un proceso genérico aplicable a cualquier tipo de organización y riesgo. Sus principios clave son:
+Da directrices para manejar cualquier tipo de riesgo, en cualquier sector y a cualquier nivel de decisión [1]. Es una guía. Su proceso incluye comunicación y consulta, contexto y criterios, evaluación, tratamiento, seguimiento y registro.
 
-- La gestión de riesgos debe estar integrada en todos los procesos de la organización.
-- Debe ser estructurada y exhaustiva.
-- Debe adaptarse al contexto interno y externo.
-- Debe ser dinámica y responder a los cambios.
-- Debe basarse en la mejor información disponible.
-- Debe considerar factores humanos y culturales.
-- Debe facilitar la mejora continua.
+### ICH Q9(R1)
 
-### ISO 9001:2015
+Es la referencia para medicamentos. Se apoya en dos principios [3]:
 
-La norma de sistemas de gestión de calidad incorpora el pensamiento basado en riesgos sin exigir un proceso formal de gestión de riesgos. Los requisitos específicos están en:
+1. La evaluación se basa en conocimiento científico y se conecta con la protección del paciente.
+2. El esfuerzo, la formalidad y la documentación son proporcionales al nivel de riesgo.
 
-- **Capítulo 4.1:** comprensión del contexto (riesgos externos e internos).
-- **Capítulo 4.2:** comprensión de las partes interesadas (riesgos asociados a sus expectativas).
-- **Capítulo 6.1:** acciones para abordar riesgos y oportunidades.
-- **Capítulo 8.4:** control de proveedores externos (riesgos en la cadena de suministro).
-- **Capítulo 10.2:** no conformidades y acciones correctivas (riesgos materializados).
+El segundo ahorra mucho papel. Un cambio menor no necesita el mismo expediente que una falla de esterilidad.
 
-La norma no exige un formato específico para documentar la gestión de riesgos. Una pyme puede gestionarlo con una lista en Excel; una organización grande puede necesitar un software especializado. Lo que la norma sí exige es que las acciones para abordar riesgos sean proporcionales al impacto potencial sobre la conformidad del producto o servicio.
+## El proceso paso a paso
 
-## El proceso de gestión de riesgos paso a paso
+### 1. Formula la pregunta
 
-ISO 31000 describe un proceso iterativo que consta de cinco etapas:
+«Riesgos del almacén» es demasiado amplio. «¿Qué puede dañar los productos refrigerados entre la recepción y la nevera?» sí se puede responder.
 
-### 1. Establecimiento del contexto
+### 2. Identifica
 
-Antes de identificar riesgos, define el alcance: ¿vas a analizar los riesgos de un proceso específico, de un área, de todo el SGC? Define también los criterios con los que evaluarás los riesgos: ¿qué nivel de riesgo es aceptable? ¿qué nivel exige acción inmediata?
+ICH Q9(R1) propone tres preguntas [3]:
 
-### 2. Identificación de riesgos
+- ¿Qué puede salir mal?
+- ¿Qué tan probable es que salga mal?
+- ¿Qué consecuencias tendría?
 
-Responde a la pregunta: ¿qué podría suceder que afecte la capacidad del proceso o del sistema para lograr sus objetivos? La identificación debe ser sistemática y considerar fuentes internas (fallas de equipo, errores humanos, falta de competencia) y externas (cambios regulatorios, fallas de proveedores, desastres naturales, cambios en el mercado).
+La primera es la de este paso. Respóndela con datos históricos y con la gente que hace el trabajo.
 
-### 3. Análisis de riesgos
+### 3. Analiza y evalúa
 
-Para cada riesgo identificado, estima:
+Estima probabilidad y gravedad, y compáralas con criterios definidos **antes** de ver el resultado. Si los defines después, es fácil acomodarlos.
 
-- **Probabilidad:** ¿qué tan factible es que ocurra?
-- **Impacto:** si ocurre, ¿qué tan grave sería la consecuencia sobre la calidad del producto o servicio, la satisfacción del cliente o el cumplimiento de requisitos?
+### 4. Decide
 
-El análisis puede ser cualitativo (alto, medio, bajo), semicuantitativo (escalas numéricas) o cuantitativo (cálculos estadísticos), dependiendo de la disponibilidad de datos y la criticidad del proceso.
+Controlar un riesgo significa reducirlo o aceptarlo. Pregúntate si está por encima de lo tolerable, qué puede disminuirlo y si la solución trae riesgos nuevos [3].
 
-### 4. Evaluación de riesgos
+### 5. Comunica y revisa
 
-Compara el nivel de riesgo estimado con los criterios definidos en la etapa 1. Decide:
+Un análisis que nadie lee no protege a nadie. Vuelve a él cuando cambien el proceso, el proveedor o la norma.
 
-- ¿El riesgo es aceptable tal como está?
-- ¿Requiere tratamiento (mitigación, transferencia)?
-- ¿Es tan alto que la actividad no debería realizarse sin controles adicionales?
+## Herramientas: cuál usar
 
-### 5. Tratamiento de riesgos
+IEC 31010 reúne técnicas de evaluación con sus usos y limitaciones [4]. ICH Q9(R1) menciona varias para medicamentos, entre ellas AMEF, árbol de fallas, HACCP y HAZOP [3].
 
-Define e implementa las acciones para modificar el riesgo. Las opciones son: evitar, mitigar, transferir o aceptar (las desarrollamos más adelante). Después de implementar el tratamiento, vuelve a evaluar el riesgo residual (el que queda después del tratamiento) para confirmar que es aceptable.
-
-Este proceso no se ejecuta una vez y se archiva. Debe repetirse periódicamente y cada vez que ocurra un cambio significativo en el contexto, los procesos o las partes interesadas.
-
-## Identificación de riesgos: técnicas y herramientas
-
-La calidad de todo el proceso depende de qué tan bien identifiques los riesgos. Un riesgo no identificado es un riesgo que te tomará por sorpresa.
-
-### Técnicas de identificación
-
-| Técnica | Descripción | Ideal para |
-|---|---|---|
-| Lluvia de ideas estructurada | Reunión del equipo del proceso para listar todo lo que podría fallar | Procesos conocidos por el equipo |
-| Análisis FODA (SWOT) | Identificar debilidades y amenazas que generan riesgos | Análisis de contexto organizacional |
-| Diagrama de Ishikawa | Analizar causas potenciales agrupadas por categorías (método, mano de obra, materiales, máquinas, medición, medio ambiente) | Riesgos operativos y de proceso |
-| Análisis de modos de falla y efectos (AMEF / FMEA) | Identificar modos de falla, sus efectos y causas para cada paso de un proceso | Procesos críticos, manufactura, diseño |
-| Análisis de escenarios | Construir escenarios hipotéticos ("¿qué pasaría si...?") y evaluar sus consecuencias | Riesgos estratégicos y de continuidad |
-| Listas de verificación | Usar listas basadas en experiencias previas o normas sectoriales | Procesos estandarizados |
-| Entrevistas con expertos | Consultar a personas con experiencia en el proceso o sector | Procesos especializados |
-
-### Fuentes de riesgos que no debes olvidar
-
-- **Personas:** rotación, falta de competencia, dependencia de una sola persona, fatiga, error humano.
-- **Procesos:** procedimientos desactualizados, falta de controles, interfaces mal definidas entre áreas.
-- **Tecnología:** fallas de sistemas, ciberataques, obsolescencia, pérdida de datos.
-- **Proveedores:** dependencia de un solo proveedor, inestabilidad financiera del proveedor, incumplimiento de especificaciones.
-- **Entorno regulatorio:** cambios en leyes, nuevas exigencias de organismos de control, vencimiento de permisos.
-- **Infraestructura:** fallas de servicios públicos, deterioro de instalaciones, falta de mantenimiento.
-- **Mercado:** cambios en la demanda, entrada de competidores, fluctuaciones de precios de materias primas.
-
-## Análisis y evaluación: probabilidad, impacto y criticidad
-
-Una vez identificados los riesgos, hay que priorizarlos. No todos los riesgos merecen el mismo nivel de atención.
-
-### Escalas de probabilidad e impacto
-
-Define escalas claras para que todos en la organización evalúen con el mismo criterio:
-
-**Probabilidad:**
-
-| Nivel | Descripción | Criterio |
-|---|---|---|
-| 1 - Muy baja | Ha ocurrido rara vez o nunca en la industria | Menos de una vez cada 5 años |
-| 2 - Baja | Podría ocurrir en circunstancias excepcionales | Una vez cada 2-5 años |
-| 3 - Media | Ha ocurrido en organizaciones similares | Una vez cada 1-2 años |
-| 4 - Alta | Ha ocurrido en esta organización | Varias veces al año |
-| 5 - Muy alta | Ocurre con frecuencia en esta organización | Mensual o más frecuente |
-
-**Impacto:**
-
-| Nivel | Descripción | Criterio (ejemplo) |
-|---|---|---|
-| 1 - Insignificante | Sin efecto perceptible en el cliente | Defecto detectable y corregible internamente |
-| 2 - Menor | Inconveniente menor para el cliente | Retraso menor a 1 día, queja aislada |
-| 3 - Moderado | Afecta la experiencia del cliente | Retraso de 1-3 días, quejas recurrentes |
-| 4 - Mayor | Pérdida de confianza del cliente | Devolución de lote, pérdida de un cliente |
-| 5 - Crítico | Riesgo para la continuidad del negocio | Retiro de producto del mercado, sanción regulatoria |
-
-### Cálculo de criticidad
-
-La criticidad o nivel de riesgo se obtiene multiplicando probabilidad por impacto:
-
-```
-Criticidad = Probabilidad x Impacto
-```
-
-Con escalas de 1 a 5, el resultado va de 1 a 25. A partir de ahí defines zonas:
-
-- **Zona verde (1-4):** riesgo aceptable. Monitorear periódicamente.
-- **Zona amarilla (5-9):** riesgo moderado. Requiere acciones de mitigación en el mediano plazo.
-- **Zona naranja (10-14):** riesgo alto. Requiere acciones de mitigación en el corto plazo.
-- **Zona roja (15-25):** riesgo crítico. Requiere acción inmediata. La actividad no debería continuar sin controles.
-
-### Mapa de calor
-
-El mapa de calor es la representación visual de la matriz de riesgos. En el eje X se ubica la probabilidad, en el eje Y el impacto. Cada riesgo se representa como un punto. Los colores (verde, amarillo, naranja, rojo) indican la criticidad. Un vistazo al mapa de calor permite identificar qué riesgos requieren atención prioritaria.
-
-## Tratamiento de riesgos: las cuatro estrategias
-
-Para cada riesgo evaluado, debes decidir qué hacer. Las opciones no son excluyentes: puedes combinar varias.
-
-### 1. Evitar el riesgo
-
-Consiste en eliminar la actividad que genera el riesgo o cambiar las condiciones para que el riesgo desaparezca.
-
-- **Ejemplo:** si un proveedor tiene historial de incumplimiento, dejar de comprarle y buscar uno calificado elimina el riesgo de recibir materia prima no conforme.
-- **Limitación:** no siempre es posible. No puedes evitar el riesgo de que un cliente no pague a menos que dejes de vender.
-
-### 2. Mitigar el riesgo
-
-Consiste en reducir la probabilidad de que ocurra, el impacto si ocurre, o ambos. Es la estrategia más común.
-
-- **Ejemplo de reducir probabilidad:** implementar un doble control en facturación para detectar errores antes de enviar al cliente.
-- **Ejemplo de reducir impacto:** tener un stock de seguridad de materia prima crítica para que una falla del proveedor no detenga la producción.
-- **Ejemplo de reducir ambos:** capacitar al personal y documentar el conocimiento crítico para que la salida de una persona clave no paralice el proceso.
-
-### 3. Transferir el riesgo
-
-Consiste en compartir el riesgo con un tercero, típicamente mediante un contrato o un seguro.
-
-- **Ejemplo:** contratar un seguro de responsabilidad civil por productos defectuosos.
-- **Ejemplo:** incluir cláusulas de penalidad en contratos con proveedores por incumplimiento de especificaciones.
-- **Limitación:** transferir el riesgo no lo elimina. Si el proveedor falla, el seguro puede cubrir el costo financiero, pero la reputación ante el cliente la asume la organización.
-
-### 4. Aceptar el riesgo
-
-Consiste en no tomar acción adicional porque el nivel de riesgo es aceptable o porque el costo del tratamiento supera el beneficio.
-
-- **Ejemplo:** una empresa que vende localmente puede aceptar el riesgo de fluctuación cambiaria si sus insumos son nacionales.
-- **Condición:** la aceptación debe ser una decisión consciente y documentada, no una omisión por desconocimiento.
-
-## Ejemplo práctico: riesgo en proceso de compras
-
-Apliquemos el proceso completo a un caso concreto:
-
-### Contexto
-
-Una empresa fabricante de alimentos depende de un proveedor único para un insumo crítico (saborizante natural). El proveedor está en otro país y el tiempo de tránsito es de 30 días.
-
-### Identificación
-
-- **Riesgo:** desabastecimiento del insumo crítico por demora o incumplimiento del proveedor.
-- **Causas potenciales:** huelga en el país de origen, problemas aduaneros, quiebra del proveedor, desastre natural, error en el pedido.
-
-### Análisis
-
-- **Probabilidad:** 3 (media). Ha ocurrido una vez en los últimos dos años.
-- **Impacto:** 5 (crítico). Sin este insumo, la producción se detiene en 15 días. La línea representa el 40% de la facturación.
-- **Criticidad:** 3 x 5 = 15 (zona roja).
-
-### Evaluación
-
-Riesgo crítico. No es aceptable sin tratamiento.
-
-### Tratamiento (combinación de estrategias)
-
-1. **Mitigar (reducir probabilidad):** homologar un segundo proveedor en otro país. Tiempo estimado: 6 meses.
-2. **Mitigar (reducir impacto):** aumentar el stock de seguridad de 30 a 60 días de consumo mientras se homologa el segundo proveedor.
-3. **Transferir:** incluir en el contrato con el proveedor actual una cláusula de compensación por interrupción de suministro.
-
-### Riesgo residual
-
-Después del tratamiento, el riesgo residual se reevalúa:
-
-- **Probabilidad:** 2 (baja). Con dos proveedores en países distintos, la probabilidad de falla simultánea es baja.
-- **Impacto:** 3 (moderado). Con 60 días de stock, hay margen para reaccionar antes de que afecte al cliente.
-- **Criticidad residual:** 2 x 3 = 6 (zona amarilla). Aceptable con monitoreo.
-
-### Monitoreo
-
-- Revisar trimestralmente el desempeño de ambos proveedores (OTIF, calidad).
-- Revisar mensualmente el nivel de stock de seguridad.
-- Actualizar la evaluación de riesgos si cambia alguna condición (nuevo proveedor, cambio en la demanda, situación geopolítica).
-
-## Matriz de riesgos: cómo construirla y mantenerla
-
-La matriz de riesgos es el documento donde se consolidan todos los riesgos identificados, su evaluación y su tratamiento. No necesitas un software especializado: una hoja de cálculo bien estructurada es suficiente para la mayoría de las organizaciones.
-
-### Estructura recomendada
-
-| Campo | Contenido |
+| Si necesitas… | Prueba con… |
 |---|---|
-| ID | Código único del riesgo (RIE-001, RIE-002...) |
-| Proceso | Proceso al que pertenece el riesgo |
-| Riesgo | Descripción clara del evento |
-| Causas | Factores que podrían provocarlo |
-| Consecuencias | Efectos si el riesgo se materializa |
-| Probabilidad (P) | Valor según escala definida |
-| Impacto (I) | Valor según escala definida |
-| Criticidad (P x I) | Resultado de la multiplicación |
-| Nivel | Crítico, alto, moderado, bajo |
-| Estrategia | Evitar, mitigar, transferir, aceptar |
-| Acciones de tratamiento | Descripción de las acciones |
-| Responsable | Persona a cargo de implementar las acciones |
-| Fecha límite | Plazo para implementar |
-| Estado | Pendiente, en proceso, implementado |
-| P residual | Probabilidad después del tratamiento |
-| I residual | Impacto después del tratamiento |
-| Criticidad residual | Nivel de riesgo después del tratamiento |
-| Fecha de revisión | Próxima fecha de reevaluación |
+| Revisar un proceso paso por paso | AMEF (análisis de modos de falla y efectos) |
+| Entender cómo se combinan varias causas en una falla | Árbol de fallas |
+| Definir puntos de control en un flujo | HACCP |
+| Estudiar desvíos de temperatura, flujo o presión | HAZOP |
+| Ordenar muchas ideas al inicio | Lista de verificación o lluvia de ideas |
 
-### Mantenimiento de la matriz
+Empieza por la más simple que responda tu pregunta.
 
-La matriz de riesgos no es un documento estático. Debe revisarse:
+## La matriz de riesgos, con sus límites
 
-- Al menos una vez al año (puede coincidir con la revisión por la dirección).
-- Cuando ocurra un cambio significativo: nuevo producto, nuevo proceso, cambio de proveedor crítico, cambio regulatorio, reestructuración.
-- Cuando un riesgo se materialice (no conformidad, queja, incidente): la matriz debe actualizarse con lo aprendido.
-- Cuando se implemente una acción de tratamiento: reevaluar el riesgo residual.
+Cruza probabilidad y gravedad y pinta zonas de color. Un ejemplo **ficticio** de criterios:
 
-## Riesgos y oportunidades: las dos caras
+| | Gravedad baja | Gravedad media | Gravedad alta |
+|---|---|---|---|
+| **Probable** | Medio | Alto | Alto |
+| **Posible** | Bajo | Medio | Alto |
+| **Poco probable** | Bajo | Bajo | Medio |
 
-ISO 9001:2015 habla de "riesgos y oportunidades" como un par. No todo es negativo. Una oportunidad es una situación que, si se aprovecha, puede generar un resultado positivo para el SGC.
+Es útil para que un equipo discuta con el mismo lenguaje. También engaña:
 
-Ejemplos de oportunidades:
+- Un análisis matemático mostró que las matrices típicas comparan bien, sin ambigüedad, menos del 10 % de los pares de peligros tomados al azar [5].
+- Pueden dar el mismo nivel a riesgos muy distintos [5].
+- De 12 matrices revisadas en seguridad del agua, 11 incumplían al menos un criterio de buen diseño [6].
 
-- Un cambio regulatorio que favorece a tu producto frente a competidores que no pueden cumplirlo.
-- Una nueva tecnología que permite automatizar un control de calidad manual y reducir errores.
-- Un cliente que pide un requisito adicional que te obliga a mejorar un proceso; al hacerlo, mejoras para todos los clientes.
-- La jubilación de una persona que concentraba conocimiento: oportunidad para documentar y distribuir el conocimiento.
+¿Qué hacer? Describe cada nivel con hechos y no con adjetivos. Escribe por qué elegiste ese nivel. Y no trates un 12 y un 15 como si la diferencia fuera medida: son números puestos por personas.
 
-El proceso para gestionar oportunidades es análogo al de riesgos: identificar, analizar, evaluar y decidir si se aprovechan, se potencian o se dejan pasar.
+## Opciones de tratamiento
 
-## Errores frecuentes en la gestión de riesgos
+En la práctica se resumen en cuatro. Los ejemplos son **ficticios**.
 
-1. **Hacer la matriz de riesgos una vez y olvidarla.** La matriz que se hizo para la certificación inicial y no se ha vuelto a revisar en tres años es un documento muerto. Los riesgos cambian; la matriz debe vivir.
+- **Evitar:** no comprar a un proveedor que no permite auditoría.
+- **Reducir:** agregar una alarma en la nevera y un segundo punto de lectura.
+- **Compartir:** acordar por contrato quién responde por el transporte en frío.
+- **Aceptar:** dejar un riesgo bajo como está, con firma y fecha de revisión.
 
-2. **Identificar solo riesgos obvios.** "Falla de equipo" es un riesgo genérico que no ayuda. "Falla del compresor principal por falta de mantenimiento preventivo que detiene la línea de envasado" es un riesgo específico sobre el que se puede actuar.
+Ojo con la tercera. Un contrato reparte el costo, no la responsabilidad ante el paciente.
 
-3. **No asignar responsables.** Un riesgo sin dueño es un riesgo que nadie gestiona. Cada riesgo debe tener una persona responsable de monitorearlo y ejecutar el tratamiento.
+## Ejemplo: un proveedor único
 
-4. **Confundir riesgo con problema.** Un riesgo es algo que podría ocurrir. Un problema es algo que ya ocurrió. Si tu matriz de riesgos está llena de problemas actuales, no estás gestionando riesgos: estás documentando incendios.
+Caso **ficticio**. Un laboratorio compra un excipiente a un solo fabricante, en otro país. La entrega tarda 30 días y en bodega hay material para 20.
 
-5. **Evaluar sin datos.** "Probabilidad alta" basada en la intuición de una persona no es análisis de riesgos. Usa datos históricos, registros de no conformidades, quejas de clientes, informes de auditoría.
+| Paso | Lo que decidió el equipo |
+|---|---|
+| Pregunta | ¿Qué pasa si el proveedor se retrasa? |
+| Riesgo | Parar una línea y dejar sin producto a los pacientes |
+| Probabilidad | Posible: hubo un retraso el año pasado |
+| Gravedad | Alta: no hay sustituto aprobado |
+| Acciones | Subir la reserva a 60 días y calificar un segundo fabricante |
+| Riesgo que queda | Medio, mientras termina la calificación |
+| Revisión | Cada trimestre o ante cualquier aviso del proveedor |
 
-6. **Tratar todos los riesgos por igual.** Si dedicas el mismo esfuerzo a un riesgo de criticidad 4 que a uno de criticidad 20, estás desperdiciando recursos. Prioriza.
+El detalle importante está en la antepenúltima fila. El segundo fabricante es una solución, pero introduce otro riesgo: que el material se comporte distinto. Por eso el cambio pasa por control de cambios y no solo por compras.
 
-7. **No comunicar los riesgos al equipo.** Si solo el responsable de calidad conoce la matriz, el resto de la organización opera sin conciencia de los riesgos. La matriz debe compartirse y discutirse con los dueños de proceso.
+## Riesgos y oportunidades no son opuestos exactos
+
+Una oportunidad es una situación favorable que vale la pena perseguir. Digitalizar los registros de temperatura puede quitar errores de transcripción. También trae preguntas nuevas: quién valida el sistema y qué ocurre si se cae.
+
+Evalúa las dos caras por separado, como sugiere la edición 2026.
+
+## Errores frecuentes
+
+1. **Hacer la matriz para la auditoría.** Se nota porque tiene una sola fecha.
+2. **Llenarla sin quien opera.** Faltan los riesgos que todos conocen.
+3. **Poner 80 riesgos.** Nadie controla 80; prioriza.
+4. **Ajustar los números** hasta que salga verde. ICH Q9(R1) pide manejar y minimizar la subjetividad [3].
+5. **No revisar el riesgo que queda** después de actuar.
+6. **Usar el análisis para justificar un incumplimiento.** Un riesgo «bajo» no deroga un requisito.
 
 ## Preguntas frecuentes
 
-### ¿ISO 9001 exige una matriz de riesgos documentada?
+### ¿ISO 9001 obliga a tener una matriz?
 
-No explícitamente. La norma pide que la organización planifique acciones para abordar riesgos y oportunidades (capítulo 6.1) y que conserve información documentada como evidencia. Una matriz de riesgos es la forma más común de cumplir este requisito, pero no es la única. Lo importante es poder demostrar que los riesgos se identifican, evalúan y tratan.
+La edición 2026 pide determinar y abordar riesgos. La matriz es una herramienta entre muchas; elige la que tu equipo entienda.
 
-### ¿Necesito un software de gestión de riesgos?
+### ¿Cada cuánto se actualiza?
 
-Para la mayoría de las pymes, una hoja de cálculo bien estructurada es suficiente. El software se justifica cuando el número de riesgos es muy grande, cuando se requiere colaboración entre muchas áreas geográficamente dispersas o cuando el sector tiene exigencias regulatorias específicas (farmacéutico, aeronáutico, financiero).
+Fija una fecha según el riesgo y revisa antes si hay un cambio, una queja, una desviación o un requisito nuevo.
 
-### ¿Cada cuánto debo actualizar la matriz de riesgos?
+### ¿ISO 31000 se certifica?
 
-Como mínimo, una vez al año. Pero la frecuencia real depende de la dinámica de tu organización. Si tu entorno cambia rápido (nuevos productos, nuevos mercados, cambios regulatorios frecuentes), la revisión debe ser más frecuente. Si tu entorno es estable, la revisión anual puede ser suficiente.
+Es un documento de directrices, no de requisitos [1]. Desconfía de quien ofrezca «certificar» tu empresa con ella.
 
-### ¿La gestión de riesgos reemplaza las acciones correctivas?
+### ¿Qué diferencia hay entre riesgo y desviación?
 
-No. Son complementarias. La gestión de riesgos actúa antes de que algo falle (proactiva). Las acciones correctivas actúan después de que algo falló (reactiva). Un sistema maduro usa ambas: previene lo que puede anticipar y aprende de lo que no pudo anticipar.
+El riesgo es lo que podría ocurrir. La desviación ya ocurrió. La segunda debería hacerte revisar el primero.
 
-### ¿Cómo integro la gestión de riesgos con otros sistemas (ISO 14001, ISO 45001)?
+### ¿Quién debe participar?
 
-Si tu organización tiene múltiples normas, puedes unificar la gestión de riesgos en un solo proceso. Los riesgos de calidad, ambientales y de seguridad laboral pueden gestionarse con la misma metodología (identificación, análisis, evaluación, tratamiento), aunque cada tipo de riesgo tendrá sus propios criterios de evaluación. La integración evita duplicar matrices y reuniones.
+Alguien que opere el proceso, alguien de calidad y quien pueda aprobar recursos. Si falta el tercero, las acciones se quedan en la hoja.
 
----
+## Curso de gestión de riesgos y lecturas
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
+- [Curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica), propio de Edvanta: fundamentos, ICH Q9(R1), herramientas y aplicaciones en el ciclo de vida del producto. COP 120.000 al comienzo (lista, COP 171.000), con certificado de educación informal. La primera unidad se estudia sin pagar.
+- Ebook [Herramientas de gestión de riesgos](/ebooks/gestion-de-riesgos-en-la-calidad-farmaceutica-guia-profesional-vol-3), COP 100.000, si prefieres consultar por capítulos.
+- [Cómo aplicar la gestión de riesgos en el trabajo](/articulos/aplicar-gestion-de-riesgos-en-la-calidad-farmaceutica-en-el-trabajo).
+- [Cómo gestionar una no conformidad](/articulos/gestionar-no-conformidad), para cuando el riesgo ya ocurrió.
 
-**Referencias:**
+## Tu siguiente paso
 
-[1] ISO 9001:2015. Sistemas de gestión de la calidad — Requisitos. Capítulo 6.1: Acciones para abordar riesgos y oportunidades.
+Escoge un proceso y escribe tres cosas que podrían salir mal esta semana. Al lado, anota cómo te darías cuenta. Donde no tengas respuesta, ahí está tu primera acción.
 
-[2] ISO 31000:2018. Gestión de riesgos — Directrices.
+## Referencias
 
-[3] IEC 31010:2019. Gestión de riesgos — Técnicas de evaluación de riesgos.
-
-[4] ISO 9001:2015, apartado 0.3.3. Pensamiento basado en riesgos.
-
-[5] Project Management Institute. (2019). *The Standard for Risk Management in Portfolios, Programs, and Projects*. PMI.
-
-## Fuentes y recursos
-
-- [ISO 31000: gestión del riesgo](https://www.iso.org/iso-31000-risk-management.html)
-
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+1. International Organization for Standardization. ISO 31000:2018. Risk management: guidelines [Internet]. Ginebra: ISO; 2018 [citado 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/65694/60673072317a4b96bd36efb910b68926/ISO-31000-2018.pdf)
+2. International Organization for Standardization. ISO 9001:2026: quality management systems — requirements. 6.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/sist-preview/iso/iso-9001-2026/fcc8a937d6bf42e1a47101de14d8fe6b/iso-9001-2026.pdf)
+3. International Council for Harmonisation. ICH harmonised guideline: quality risk management Q9(R1) [Internet]. Ginebra: ICH; 2023 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/ICH_Q9%28R1%29_Guideline_Step4_2022_1219.pdf)
+4. International Electrotechnical Commission; International Organization for Standardization. IEC 31010:2019. Risk management: risk assessment techniques [Internet]. Ginebra: IEC; 2019 [citado 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/20731/fed109559624438c9350d9b18880016b/IEC-31010-2019.pdf)
+5. Cox LA Jr. What's wrong with risk matrices? Risk Anal. 2008;28(2):497-512. doi: [10.1111/j.1539-6924.2008.01030.x](https://doi.org/10.1111/j.1539-6924.2008.01030.x). PMID: [18419665](https://pubmed.ncbi.nlm.nih.gov/18419665/).
+6. Lane K, Hrudey SE. A critical review of risk matrices used in water safety planning: improving risk matrix construction. J Water Health. 2023;21(12):1795-1811. doi: [10.2166/wh.2023.129](https://doi.org/10.2166/wh.2023.129). PMID: [38153713](https://pubmed.ncbi.nlm.nih.gov/38153713/).

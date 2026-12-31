@@ -349,7 +349,8 @@ export default function ContigoHome() {
           referencia="encuesta-inicio-pacientes"
           titulo="¿Sobre qué quieres aprender?"
           desc="Responde tres preguntas y sigue por WhatsApp: te orientamos sobre la guía o el curso que te sirve."
-          temas={TEMAS_DE_LA_ENCUESTA}
+          temas={[...TEMAS_DE_LA_ENCUESTA, 'Prefiero no decirlo']}
+          temasDeSalud
           roles={ROLES_PACIENTES}
           modalidades={MODALIDADES_PACIENTES}
           preguntaTemas="¿Qué temas te interesan?"

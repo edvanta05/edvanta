@@ -152,8 +152,8 @@ Puede alterarlos. El prospecto de Eutirox advierte que la biotina interfiere con
 - [Qué preguntar sobre tus resultados en un control de hipotiroidismo](/articulos/preguntas-control-hipotiroidismo)
 - [Cómo tomar la levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 
-## Fuentes
+## Referencias
 
-1. American Thyroid Association. Thyroid Function Tests. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/thyroid-function-tests/)
-2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos, secciones 4.2 y 4.6. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
-3. AEMPS, CIMA. Prospecto de Eutirox comprimidos, secciones 2 y 3. Consultado el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)
+1. American Thyroid Association. Thyroid Function Tests [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/thyroid-function-tests/)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos, secciones 4.2 y 4.6 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). AEMPS, CIMA. Prospecto de Eutirox comprimidos, secciones 2 y 3 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)

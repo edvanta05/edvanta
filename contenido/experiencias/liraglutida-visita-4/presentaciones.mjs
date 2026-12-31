@@ -163,11 +163,12 @@ export const QUE_DECIR = [
         titulo: 'Dos indicaciones, venta con fórmula',
         puntos: [
           'Diabetes tipo 2 mal controlada, con dieta y ejercicio; hasta 1,8 mg al día.',
-          'Manejo del peso en adultos con índice de masa corporal de 30, o desde 27 con comorbilidad; hasta 3,0 mg.',
+          'En adultos con diabetes tipo 2 y alto riesgo, el INVIMA la aprobó para reducir el riesgo de muerte cardiovascular, junto con otras medidas; no hay eficacia demostrada en infarto ni ataque cerebrovascular no fatales.',
+          'Manejo del peso con índice de masa corporal de 30, o desde 27 con comorbilidad; hasta 3,0 mg. En Colombia, solo mayores de 18 años.',
           'En Colombia, las dos se venden con fórmula médica.',
         ],
         nota: 'Cada producto tiene las indicaciones de su propio registro sanitario.',
-        fuentes: [4, 5, 6],
+        fuentes: [4, 5, 6, 7, 8],
       },
       {
         titulo: 'Solo para quien prescribe',
@@ -177,7 +178,7 @@ export const QUE_DECIR = [
           'Con contraindicaciones, efectos, precauciones, advertencias y bibliografía, y con el nombre genérico.',
           'Prohibida en medios masivos, plataformas digitales, mensajería instantánea y redes sociales.',
         ],
-        fuentes: [2, 7],
+        fuentes: [2, 9],
       },
       {
         titulo: 'Lo que el decreto prohíbe',
@@ -186,7 +187,7 @@ export const QUE_DECIR = [
           'Usar frases que induzcan a error o creen falsas expectativas.',
           'Comparar de forma peyorativa con otros productos o empresas.',
         ],
-        fuentes: [7],
+        fuentes: [9],
       },
       {
         titulo: 'El uso fuera de indicación',
@@ -196,7 +197,7 @@ export const QUE_DECIR = [
           'Lo decide el médico; la empresa no lo promueve.',
           'Si el médico pregunta, la pregunta va por el canal no publicitario de la empresa.',
         ],
-        fuentes: [2, 3, 8],
+        fuentes: [2, 3, 10],
       },
       {
         titulo: 'Las promesas que no se hacen',
@@ -206,7 +207,7 @@ export const QUE_DECIR = [
           'La liraglutida para el peso complementa la dieta y la actividad física; no las reemplaza.',
           'No citar solo el mejor resultado ni callar los efectos digestivos.',
         ],
-        fuentes: [1, 2, 5],
+        fuentes: [1, 2, 6],
       },
       {
         titulo: 'Lo que advirtió el INVIMA en 2025',
@@ -215,7 +216,7 @@ export const QUE_DECIR = [
           'Los análogos de GLP-1 siguen siendo eficaces y seguros en las indicaciones aprobadas.',
           'Toda sospecha de reacción adversa se reporta.',
         ],
-        fuentes: [6],
+        fuentes: [8],
       },
       {
         titulo: 'Sin dádivas y con transparencia',
@@ -225,7 +226,7 @@ export const QUE_DECIR = [
           'Comidas, viajes, inscripciones y muestras son transferencias de valor.',
           'Se reportan si superan un salario mínimo mensual por persona en seis meses.',
         ],
-        fuentes: [9, 10],
+        fuentes: [11, 12],
       },
     ],
   },
@@ -242,7 +243,7 @@ export const QUE_DECIR = [
           'Si faltan menos, se omite y se sigue el horario normal.',
           'Nunca se duplica la dosis.',
         ],
-        fuentes: [4, 5],
+        fuentes: [4, 6],
       },
       {
         titulo: 'Horario y vía',
@@ -251,7 +252,7 @@ export const QUE_DECIR = [
           'Mejor más o menos a la misma hora cada día.',
           'Bajo la piel; nunca en la vena ni en el músculo.',
         ],
-        fuentes: [4, 5],
+        fuentes: [4, 6],
       },
       {
         titulo: 'Combinaciones',
@@ -260,15 +261,15 @@ export const QUE_DECIR = [
           'El automonitoreo sirve para ajustar esos medicamentos, no la liraglutida.',
           'En manejo del peso, no con otro agonista del receptor de GLP-1.',
         ],
-        fuentes: [4, 5],
+        fuentes: [4, 6],
       },
       {
         titulo: 'Riñón, hígado y edad',
         puntos: [
           'Diabetes: sin ajuste por edad ni por insuficiencia renal hasta grave; no en enfermedad renal terminal ni en insuficiencia hepática grave.',
-          'Manejo del peso: no en insuficiencia renal grave ni desde los 75 años.',
+          'Manejo del peso: solo mayores de 18 años en Colombia; no en insuficiencia renal grave. Desde los 75 años, la ficha europea no la recomienda y el INVIMA pide precaución.',
         ],
-        fuentes: [4, 5],
+        fuentes: [4, 6, 7],
       },
       {
         titulo: 'Conservación',
@@ -276,7 +277,7 @@ export const QUE_DECIR = [
           'Antes de abrir: nevera entre 2 y 8 grados, sin congelar.',
           'Después del primer uso: un mes, por debajo de 30 grados o en nevera, con la tapa puesta.',
         ],
-        fuentes: [4, 5],
+        fuentes: [4, 6],
       },
       {
         titulo: 'Si la respuesta no está en la ficha',
@@ -321,9 +322,10 @@ export const PROYECTO = [
         dato: { valor: 'HR 0,87', texto: 'eventos cardiovasculares mayores con liraglutida frente a placebo en LEADER, intervalo de 0,78 a 0,97' },
         puntos: [
           '9 340 personas con diabetes tipo 2, la mayoría con enfermedad cardiovascular establecida.',
-          'Límite: hasta 1,8 mg; no probó 3,0 mg ni personas sin diabetes.',
+          'Muerte cardiovascular: de 6,0 % a 4,7 %. Es el único desenlace cardiovascular de la indicación colombiana.',
+          'Límites: el infarto y el ataque cerebrovascular no fatales, por separado, no fueron significativos. Hasta 1,8 mg; no probó 3,0 mg ni personas sin diabetes.',
         ],
-        fuentes: [6, 7],
+        fuentes: [6, 7, 8],
       },
       {
         titulo: 'Paso 2. Mensaje de peso',
@@ -344,7 +346,7 @@ export const PROYECTO = [
           'Sin margen fijado antes, dosis de 1,2 o 1,8 mg, grupos distintos al inicio y eje que empieza en 66 kilos.',
           'La corrección declaró autores empleados de una farmacéutica.',
         ],
-        fuentes: [1, 3, 8, 9],
+        fuentes: [1, 3, 10, 11],
       },
       {
         titulo: 'Paso 4. La revisión regulatoria',
@@ -354,7 +356,7 @@ export const PROYECTO = [
           'Cita la bibliografía y usa el nombre genérico.',
           'Va solo a quien prescribe, nunca por redes sociales ni mensajería.',
         ],
-        fuentes: [4, 10],
+        fuentes: [4, 12],
       },
       {
         titulo: 'Paso 5. Preguntas y eventos adversos',
@@ -363,7 +365,7 @@ export const PROYECTO = [
           'Un evento adverso se anota con producto y lote y se entrega a farmacovigilancia.',
           'Si es serio, la empresa tiene 15 días calendario para reportarlo al INVIMA.',
         ],
-        fuentes: [6, 7, 11],
+        fuentes: [6, 7, 13],
       },
       {
         titulo: 'El cierre',
@@ -373,7 +375,7 @@ export const PROYECTO = [
           'Dejar solo material aprobado, por un canal permitido.',
           'Acordar el tema de la próxima visita y registrar lo que pasó.',
         ],
-        fuentes: [10],
+        fuentes: [12],
       },
     ],
   },
@@ -402,11 +404,11 @@ export const PROYECTO = [
       {
         titulo: 'Mensaje',
         puntos: [
-          'LEADER: menos eventos cardiovasculares mayores frente a placebo, con hasta 1,8 mg.',
+          'LEADER: menos muerte cardiovascular y menos eventos mayores frente a placebo, con hasta 1,8 mg. El infarto y el ataque cerebrovascular solos no fueron significativos.',
           'Decir la población: diabetes tipo 2, la mayoría con enfermedad cardiovascular.',
           'Decir la seguridad: titulación desde 0,6 mg y qué hacer si se sospecha pancreatitis.',
         ],
-        fuentes: [6, 7],
+        fuentes: [6, 7, 8],
       },
       {
         titulo: 'Si pregunta por otra liraglutida',
@@ -425,7 +427,7 @@ export const PROYECTO = [
           'Acordar el tema de la próxima visita.',
           'Al salir, registrar la visita y entregar cualquier evento adverso a farmacovigilancia.',
         ],
-        fuentes: [10, 11],
+        fuentes: [12, 13],
       },
     ],
   },

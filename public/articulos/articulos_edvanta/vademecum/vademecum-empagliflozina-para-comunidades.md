@@ -42,6 +42,10 @@ La inhibición del SGLT2 reduce la reabsorción renal de glucosa y sodio. El res
 
 Según la ficha técnica europea, la empagliflozina está indicada en [1]:
 
+- Diabetes mellitus tipo 2 en adultos y niños desde los 10 años, asociada a dieta y ejercicio, en monoterapia cuando la metformina no es apropiada por intolerancia, o añadida a otros medicamentos para la diabetes.
+- Insuficiencia cardíaca crónica sintomática en adultos.
+- Enfermedad renal crónica en adultos.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -88,3 +92,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Empagliflozina](/vademecum/empagliflozina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Jardiance 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html](https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html)

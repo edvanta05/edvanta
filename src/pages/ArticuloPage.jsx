@@ -634,6 +634,7 @@ export default function ArticuloPage() {
                       {art.revisorUrl
                         ? <a href={art.revisorUrl} target="_blank" rel="noopener noreferrer">{art.revisor}</a>
                         : art.revisor}
+                      {art.segundoRevisor ? `, y por ${art.segundoRevisor},` : ''}
                       {tieneRevisionClinica(art) ? ` el ${fechaLarga(art.reviewedAt || art.reviewed_at || art.fechaRevision)}` : ' · fecha de revisión pendiente'}
                     </span>
                   </span>

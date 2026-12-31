@@ -36,7 +36,9 @@ La seguridad de Albendazol se lee junto a su clase (Antihelmíntico benzimidazó
 
 ## Advertencias y contraindicaciones
 
-Contraindicado en hipersensibilidad y durante el embarazo o si la mujer puede estar embarazada [1].
+Contraindicado en hipersensibilidad y durante el embarazo o si la mujer puede estar embarazada [1]. Puede frenar la médula ósea: pancitopenia, anemia aplásica y agranulocitosis, con más riesgo en enfermedad hepática. Hacer hemograma al inicio y cada dos semanas en cada ciclo de 28 días; suspender si baja de forma importante [1]. En la neurocisticercosis, la muerte del parásito puede causar convulsiones e hipertensión intracraneal: se dan corticosteroides la primera semana y anticonvulsivos. Tratar otra parasitosis puede desenmascarar una neurocisticercosis no conocida [1].
+
+Puede elevar las transaminasas y causar hepatitis. Se piden pruebas hepáticas antes de cada ciclo y cada dos semanas; se suspende si superan el doble del límite normal [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -57,7 +59,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: contraindicado [1].
+- Embarazo: contraindicado. Las mujeres en edad fértil inician solo con prueba de embarazo negativa, que se repite antes de cada ciclo, y usan un anticonceptivo eficaz hasta un mes después de terminar un tratamiento por infección sistémica [1].
 - Lactancia: no se debe usar por falta de información [1].
 
 ## Cómo documentar una señal de seguridad
@@ -87,3 +89,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Albendazol](/vademecum/albendazol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Eskazole 400 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/60407/FT_60407.html](https://cima.aemps.es/cima/dochtml/ft/60407/FT_60407.html)

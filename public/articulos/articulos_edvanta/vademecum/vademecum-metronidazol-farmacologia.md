@@ -38,13 +38,13 @@ Dentro de Antibióticos de uso ambulatorio y hospitalario, Metronidazol se disti
 
 ## Farmacoquímica y farmacodinamia
 
-El metronidazol es el 2-metil-5-nitro-1H-imidazol-1-etanol, un nitroimidazol sintético [2]. Su fórmula molecular es C6H9N3O3 y su peso molecular, 171,15 g/mol [3].
+El metronidazol es el 2-metil-5-nitro-1H-imidazol-1-etanol, un nitroimidazol sintético [1]. Su fórmula molecular es C6H9N3O3 y su peso molecular, 171,15 g/mol [2].
 
-El grupo nitro en la posición 5 es la parte activa: el fármaco es estable y penetra en el microorganismo, donde la reducción de ese grupo genera los radicales responsables de su efecto [1].
+El grupo nitro en la posición 5 es la parte activa: el fármaco es estable y penetra en el microorganismo, donde la reducción de ese grupo genera los radicales responsables de su efecto [3].
 
-El metronidazol no es activo en sí mismo. En condiciones anaerobias, la piruvato-ferredoxina oxidorreductasa lo reduce a radicales nitrosos que forman aductos con las bases del ADN, rompen la cadena y causan la muerte celular [1].
+El metronidazol no es activo en sí mismo. En condiciones anaerobias, la piruvato-ferredoxina oxidorreductasa lo reduce a radicales nitrosos que forman aductos con las bases del ADN, rompen la cadena y causan la muerte celular [3].
 
-Su acción depende de la concentración: la eficacia se relaciona sobre todo con el cociente entre la concentración máxima y la concentración mínima inhibitoria [1]. No tiene actividad bactericida directa contra bacterias aerobias ni anaerobias facultativas [1].
+Su acción depende de la concentración: la eficacia se relaciona sobre todo con el cociente entre la concentración máxima y la concentración mínima inhibitoria [3]. No tiene actividad bactericida directa contra bacterias aerobias ni anaerobias facultativas [3].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,14 +52,14 @@ Su acción depende de la concentración: la eficacia se relaciona sobre todo con
 
 | Parámetro | Valor |
 | --- | --- |
-| Absorción | Rápida, al menos el 80 % en menos de 1 hora; biodisponibilidad del 100 % [1] |
-| Unión a proteínas | Menos del 20 % [1] |
-| Volumen de distribución | Unos 40 l (0,65 l/kg); difunde a pulmón, riñón, hígado, piel, bilis, saliva, secreciones vaginales y líquido seminal [1] |
-| Metabolismo | Hepático; el metabolito «alcohol» conserva cerca del 30 % de la actividad y tiene una semivida de unas 11 horas [1] |
-| Semivida | 8 a 10 horas [1] |
-| Barreras | Atraviesa la placenta y pasa a la leche materna [1] |
+| Absorción | Rápida, al menos el 80 % en menos de 1 hora; biodisponibilidad del 100 % [3] |
+| Unión a proteínas | Menos del 20 % [3] |
+| Volumen de distribución | Unos 40 l (0,65 l/kg); difunde a pulmón, riñón, hígado, piel, bilis, saliva, secreciones vaginales y líquido seminal [3] |
+| Metabolismo | Hepático; el metabolito «alcohol» conserva cerca del 30 % de la actividad y tiene una semivida de unas 11 horas [3] |
+| Semivida | 8 a 10 horas [3] |
+| Barreras | Atraviesa la placenta y pasa a la leche materna [3] |
 
-En la encefalopatía hepática puede acumularse; el fenobarbital acelera su metabolismo y acorta su semivida a unas 3 horas [1].
+En la encefalopatía hepática puede acumularse; el fenobarbital acelera su metabolismo y acorta su semivida a unas 3 horas [3].
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 
@@ -99,3 +99,9 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Metronidazol](/vademecum/metronidazol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Flagyl (metronidazole) capsule [Internet]. Bethesda (MD): NLM; [actualizado 25 may 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384)
+2. National Center for Biotechnology Information. PubChem Compound Summary for CID 4173, Metronidazole [Internet]. Bethesda (MD): National Library of Medicine (US); [citado 12 nov 2026]. Disponible en: [https://pubchem.ncbi.nlm.nih.gov/compound/4173](https://pubchem.ncbi.nlm.nih.gov/compound/4173)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metronidazol Normon 250 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html](https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html)

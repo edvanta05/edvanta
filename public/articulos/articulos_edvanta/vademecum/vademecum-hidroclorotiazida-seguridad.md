@@ -44,6 +44,15 @@ Contraindicaciones de la ficha técnica [1]:
 
 Advertencias principales [1]:
 
+- Hipopotasemia: puede ser grave y favorecer arritmias, sobre todo con digitálicos. Controlar el potasio al inicio y a las 3 o 4 semanas, y luego de forma periódica.
+- Hiponatremia: puede causar náuseas, desorientación, apatía y convulsiones; vigilar el sodio, especialmente en personas mayores, con ascitis o con edema por síndrome nefrótico.
+- Hipomagnesemia, hiperuricemia y gota, hiperglucemia, hipercalcemia e hiperlipidemia.
+- Derrame coroideo, miopía aguda y glaucoma secundario de ángulo cerrado: suspender y buscar atención oftalmológica urgente si aparece dolor ocular o pérdida de visión.
+- Cáncer de piel no melanoma: el riesgo aumenta con la dosis acumulada; recomendar protección solar y revisión de la piel.
+- Síndrome de dificultad respiratoria aguda (SDRA): raro, pero potencialmente fatal; suspender si aparece disnea, fiebre o hipotensión poco después de la toma.
+- Lupus eritematoso: puede activarse durante el tratamiento.
+- Insuficiencia renal: puede precipitar azoemia y perder eficacia en enfermedad grave.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -52,6 +61,7 @@ Advertencias principales [1]:
 | --- | --- | --- |
 | Litio | Aumenta las concentraciones de litio y su toxicidad | Monitorizar el litio [1] |
 | Otros antihipertensivos | Potencian la hipotensión | Ajustar y vigilar [1] |
+| Sales de potasio o ahorradores de potasio en quien toma IECA, ARA-II o aliskirén | Alteran el equilibrio del potasio | Evitar la combinación [1] |
 | Relajantes musculares | Potencian el bloqueo neuromuscular | Vigilar [1] |
 | Corticosteroides, ACTH, anfotericina, penicilina G, salicilatos | Aumentan la pérdida de potasio | Monitorizar el potasio [1] |
 | Antidepresivos, antipsicóticos, antiepilépticos | Pueden aumentar la hiponatremia | Vigilar el sodio [1] |
@@ -113,3 +123,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Hidroclorotiazida](/vademecum/hidroclorotiazida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Hidroclorotiazida Normon 25 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/90833/FT_90833.html](https://cima.aemps.es/cima/dochtml/ft/90833/FT_90833.html)

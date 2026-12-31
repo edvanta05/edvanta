@@ -42,6 +42,14 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- No se recomienda usar corticoides sistémicos ni inmunosupresores antes de iniciar, salvo en dosis fisiológicas; después sí se usan para tratar las reacciones inmunomediadas [1].
+- Reacciones adversas inmunomediadas: evaluar para confirmar la causa; según la gravedad, suspender e iniciar corticoides o terapia endocrina [1].
+- Tras mejorar a grado 1 o menos, reducir los corticoides de forma progresiva [1].
+- Vigilar pulmón, hígado, intestino, riñón, piel, corazón, tiroides, suprarrenales, hipófisis y glucosa: puede debutar una diabetes tipo 1 con cetoacidosis y la miocarditis puede ser mortal [1].
+- Reacciones relacionadas con la perfusión [1].
+- Anticoncepción eficaz durante el tratamiento y al menos 3 meses después de la última dosis; no se recomienda en el embarazo [1].
+- Trazabilidad: registrar la marca y el número de lote del producto administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -57,6 +65,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la tos, las infecciones respiratorias, la diarrea, la erupción, el dolor articular, la fiebre, el dolor abdominal, el picor y las alteraciones de la tiroides [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos nueva, dolor en el pecho o falta de aire
+- Diarrea, sangre en las heces o dolor abdominal fuerte
+- Piel u ojos amarillos, orina oscura o sangrado fácil
+- Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
+- Erupción extensa, ampollas o llagas en la boca
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -91,3 +105,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Durvalumab](/vademecum/durvalumab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Imfinzi 50 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1181322001/FT_1181322001.html](https://cima.aemps.es/cima/dochtml/ft/1181322001/FT_1181322001.html)

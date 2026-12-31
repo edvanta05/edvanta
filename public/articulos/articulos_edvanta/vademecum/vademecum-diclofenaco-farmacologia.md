@@ -42,7 +42,7 @@ Se une en un 99,7 % a las proteínas plasmáticas, sobre todo a la albúmina [1]
 
 Es un compuesto no esteroideo con marcadas propiedades antiinflamatorias, analgésicas y antipiréticas. La inhibición de la biosíntesis de prostaglandinas se considera clave en su mecanismo [1].
 
-También inhibe de forma temporal la agregación plaquetaria [1]. En el metaanálisis CNT, el diclofenaco aumentó los eventos coronarios mayores en un grado similar al de los coxibs [3].
+También inhibe de forma temporal la agregación plaquetaria [1]. En el metaanálisis CNT, el diclofenaco aumentó los eventos coronarios mayores en un grado similar al de los coxibs [2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -101,3 +101,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Diclofenaco](/vademecum/diclofenaco), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Diclofenaco Normon 50 mg comprimidos gastrorresistentes EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html](https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).

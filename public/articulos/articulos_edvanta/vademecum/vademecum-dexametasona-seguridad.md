@@ -38,6 +38,12 @@ La seguridad de Dexametasona se lee junto a su clase (Glucocorticoide sistémico
 
 Contraindicada en hipersensibilidad al principio activo o a los excipientes [1].
 
+Puede reactivar la tuberculosis y la hepatitis B y enmascarar infecciones. El sarampión y la varicela pueden ser graves en quien no los ha tenido. Las vacunas vivas se evitan desde 8 semanas antes hasta 2 semanas después [1].
+
+No suspenderla de golpe tras un tratamiento largo: puede causar insuficiencia suprarrenal aguda o recaída, y la dosis se baja en forma escalonada. La insuficiencia puede persistir meses; una infección, un trauma o una cirugía pueden exigir más dosis [1].
+
+Otras advertencias: puede empeorar la insuficiencia cardiaca, la hipertensión, la diabetes, el glaucoma, la osteoporosis, la miastenia y los trastornos psiquiátricos. Riesgo de perforación intestinal en colitis ulcerosa grave o diverticulitis, con pocos síntomas, y de síndrome de lisis tumoral en cánceres de la sangre [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -47,6 +53,12 @@ Contraindicada en hipersensibilidad al principio activo o a los excipientes [1].
 | Rifampicina, fenitoína, carbamazepina, barbitúricos, primidona | Inducen el metabolismo y reducen el efecto | Vigilar la respuesta [1] |
 | Ketoconazol, itraconazol, cobicistat | Inhiben el CYP3A y aumentan las reacciones adversas sistémicas | Evitar o vigilar [1] |
 | Fluoroquinolonas | Más riesgo de lesión tendinosa | Advertir al paciente [1] |
+| AINE y salicilatos | Más riesgo de úlcera y hemorragia digestiva | Evitar o proteger el estómago [1] |
+| Insulina y antidiabéticos | Menor efecto hipoglucemiante | Vigilar la glucosa y ajustar [1] |
+| Warfarina y otros cumarínicos | El efecto anticoagulante puede subir o bajar | Controlar el INR y ajustar [1] |
+| Diuréticos, laxantes, digoxina | Pérdida de potasio, que intensifica la digoxina | Vigilar el potasio [1] |
+| Ciclosporina y otros inmunosupresores | Más infecciones; la ciclosporina puede subir, con riesgo de convulsiones | Vigilar niveles e infecciones [1] |
+| Antiácidos con magnesio o aluminio | Menor absorción de la dexametasona | Separar 2 horas [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -54,11 +66,18 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 Frecuentes [1]:
 
+- **Eje suprarrenal:** Supresión suprarrenal y síndrome de Cushing [1].
+- **Metabolismo:** Aumento de peso y alteración de la glucosa [1].
+- **Agua y sal:** Retención de sodio con edema [1].
+- **Hueso y músculo:** Osteoporosis y debilidad muscular [1].
+- **Ánimo y sueño:** Depresión y alteraciones del sueño [1].
+- **Tejidos:** Úlcera péptica y retraso de la cicatrización [1].
+
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: atraviesa la placenta; en el primer trimestre se valora riesgo y beneficio por el riesgo de atrofia suprarrenal fetal [1].
+- Embarazo: atraviesa la placenta; se valora riesgo y beneficio, sobre todo en el primer trimestre. Los tratamientos largos pueden alterar el crecimiento fetal y, al final del embarazo, causar atrofia suprarrenal en el feto [1].
 - Lactancia: pasa a la leche; solo si es imprescindible y, con dosis altas, se recomienda destetar [1].
 
 ## Cómo documentar una señal de seguridad
@@ -88,3 +107,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Dexametasona](/vademecum/dexametasona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Fortecortin 4 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/70032/FT_70032.html](https://cima.aemps.es/cima/dochtml/ft/70032/FT_70032.html)

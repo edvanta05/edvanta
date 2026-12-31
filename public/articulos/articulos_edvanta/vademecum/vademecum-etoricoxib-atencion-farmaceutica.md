@@ -46,15 +46,15 @@ En adultos y mayores de 16 años, la ficha técnica lo indica para [1]:
 
 ## Evidencia clínica
 
-Los eventos trombóticos cardiovasculares fueron similares (1,24 frente a 1,30 por 100 pacientes-año; HR 0,95) [3].
+Los eventos trombóticos cardiovasculares fueron similares (1,24 frente a 1,30 por 100 pacientes-año; HR 0,95) [2].
 
-En MEDAL, los eventos digestivos altos fueron menos con etoricoxib (0,67 frente a 0,97 por 100 pacientes-año; HR 0,69), pero las complicaciones digestivas graves fueron similares [3].
+En MEDAL, los eventos digestivos altos fueron menos con etoricoxib (0,67 frente a 0,97 por 100 pacientes-año; HR 0,69), pero las complicaciones digestivas graves fueron similares [2].
 
-El metaanálisis CNT mostró que los coxibs como clase aumentan los eventos vasculares mayores en cerca de un tercio frente a placebo [4]. Por eso el etoricoxib no es una opción «más segura» para el corazón, sino una opción con menos dispepsia en pacientes sin riesgo cardiovascular.
+El metaanálisis CNT mostró que los coxibs como clase aumentan los eventos vasculares mayores en cerca de un tercio frente a placebo [3]. Por eso el etoricoxib no es una opción «más segura» para el corazón, sino una opción con menos dispepsia en pacientes sin riesgo cardiovascular.
 
 ## Situación regulatoria
 
-- Colombia: el CUM del INVIMA registra 56 registros sanitarios vigentes con etoricoxib (código ATC M01AH05), consulta del 16-nov-2026 [2].
+- Colombia: el CUM del INVIMA registra 56 registros sanitarios vigentes con etoricoxib (código ATC M01AH05), consulta del 16-nov-2026 [4].
 - Unión Europea: autorizado en adultos y mayores de 16 años para las indicaciones descritas, con dosis máximas por indicación [1].
 
 ## Atención farmacéutica
@@ -109,3 +109,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Etoricoxib](/vademecum/etoricoxib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Etoricoxib Cinfa 90 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/80753/FT_80753.html](https://cima.aemps.es/cima/dochtml/ft/80753/FT_80753.html)
+2. Cannon CP, Curtis SP, FitzGerald GA, Krum H, Kaur A, Bolognese JA, et al. Cardiovascular outcomes with etoricoxib and diclofenac in patients with osteoarthritis and rheumatoid arthritis in the Multinational Etoricoxib and Diclofenac Arthritis Long-term (MEDAL) programme: a randomised comparison. Lancet. 2006;368(9549):1771-81. doi: [10.1016/S0140-6736(06)69666-9](https://doi.org/10.1016/S0140-6736%2806%2969666-9). PMID: [17113426](https://pubmed.ncbi.nlm.nih.gov/17113426/).
+3. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

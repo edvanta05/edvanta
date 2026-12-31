@@ -101,7 +101,7 @@ export default {
       bloques: [
         'La única contraindicación de la ficha técnica es la hipersensibilidad al principio activo o a los excipientes [1]. Las advertencias son las que concentran el riesgo:',
         { lista: [
-          'Cetoacidosis: puede aparecer con glucosa solo moderadamente elevada. Suspender ante náuseas, vómitos, dolor abdominal, sed intensa, disnea, confusión o fatiga inusual; valorar cetonas en sangre y suspender el tratamiento [1].',
+          'Cetoacidosis: puede aparecer con glucosa solo moderadamente elevada. Suspender ante náuseas, vómitos, dolor abdominal, sed intensa, disnea, confusión o fatiga inusual; valorar cetonas en sangre y buscar atención urgente. También se interrumpe si hay hospitalización por cirugía mayor o enfermedad aguda grave, y no se reinicia tras una cetoacidosis salvo que otra causa esté clara y resuelta [1].',
           'Hipovolemia: la diuresis osmótica puede bajar la presión, sobre todo en personas mayores de 75 años, con enfermedad cardiovascular o con diuréticos. Vigilar la hidratación y suspender temporalmente si hay pérdidas [1].',
           'Infecciones genitales por hongos y del tracto urinario, incluidas pielonefritis y urosepsis. Valorar la suspensión temporal en infecciones complicadas [1].',
           'Fascitis necrosante del perineo (gangrena de Fournier): rara, grave y potencialmente mortal; requiere cirugía y antibióticos urgentes [1].',
@@ -120,7 +120,7 @@ export default {
           filas: [
             ['Diuréticos tiazídicos o del asa', 'Aumentan el riesgo de deshidratación e hipotensión', 'Vigilar la volemia y ajustar [1]'],
             ['Insulina y sulfonilureas', 'Aumentan el riesgo de hipoglucemia', 'Considerar reducir la dosis del secretagogo o de la insulina [1]'],
-            ['Inductores de UGT (rifampicina, fenitoína)', 'Pueden reducir la eficacia', 'Vigilar el control glucémico [1]'],
+            ['Inductores de UGT (rifampicina, fenitoína)', 'Pueden reducir la eficacia', 'No se recomienda juntos; si es inevitable, vigilar la glucemia [1]'],
             ['Litio', 'Puede aumentar la excreción renal de litio y reducir sus niveles', 'Monitorizar el litio al iniciar o cambiar la dosis [1]'],
             ['Probenecid, gemfibrozilo, rifampicina', 'Aumentan la exposición a empagliflozina de forma modesta', 'No se considera clínicamente relevante en la mayoría de los casos [1]'],
           ],
@@ -134,10 +134,10 @@ export default {
       bloques: [
         'Las reacciones más frecuentes son las infecciones genitales por hongos, el aumento de la micción y, cuando se combina con sulfonilureas o insulina, la hipoglucemia [1].',
         { lista: [
-          'Frecuentes: moniliasis vaginal, vulvovaginitis, balanitis y otras infecciones genitales; infección del tracto urinario; hipoglucemia en combinación con sulfonilurea o insulina; aumento de la micción; disuria; sed; estreñimiento; prurito; exantema; urticaria; aumento de lípidos, creatinina y hematocrito.',
-          'Poco frecuentes: hipovolemia, disuria y otras reacciones urinarias.',
-          'Raras: fascitis necrosante del perineo (gangrena de Fournier), cetoacidosis, nefritis tubulointersticial, angioedema.',
-          'Frecuencia no conocida: aumento del hematocrito, lesión hepática y otras reacciones poscomercialización.',
+          'Muy frecuentes: hipoglucemia en combinación con sulfonilurea o insulina, e hipovolemia. Frecuentes: moniliasis vaginal, vulvovaginitis, balanitis y otras infecciones genitales; infección del tracto urinario; aumento de la micción; sed; estreñimiento; prurito; exantema; aumento de lípidos.',
+          'Poco frecuentes: cetoacidosis, urticaria, angioedema, disuria, aumento de la creatinina y del hematocrito.',
+          'Raras: fascitis necrosante del perineo (gangrena de Fournier). Muy raras: nefritis tubulointersticial.',
+          'Lesión hepática: se ha notificado; no se ha establecido que el medicamento sea la causa.',
         ] },
         'En los estudios EMPEROR, la hipovolemia fue la reacción adversa más frecuente: 11,4 % con empagliflozina frente a 9,7 % con placebo [1].',
       ],

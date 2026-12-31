@@ -42,6 +42,14 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Disfunción del ventrículo izquierdo: no se ha estudiado con FEVI basal menor del 50 % ni con antecedentes de insuficiencia cardíaca [1].
+- En cáncer metastásico, suspender pertuzumab y trastuzumab al menos 3 semanas si la FEVI cae por debajo del 40 %, o al 40-45 % con un descenso de más de 10 puntos; en cáncer precoz, si cae por debajo del 50 % con un descenso de 10 puntos o más [1].
+- Si la FEVI no mejora o empeora en la siguiente valoración, considerar seriamente la interrupción [1].
+- Interrumpir de forma definitiva si se confirma insuficiencia cardíaca sintomática [1].
+- Reacciones a la perfusión y anafilaxia, algunas mortales: observar durante la perfusión y después, con equipo de emergencia disponible; no volver a administrar tras una anafilaxia grave [1].
+- Neutropenia febril con docetaxel, sobre todo en los tres primeros ciclos, y diarrea que puede ser grave, más en mayores de 65 años [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -49,6 +57,7 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Trastuzumab y docetaxel | Sin interacciones farmacocinéticas en un subestudio del ensayo CLEOPATRA | Sin ajuste [1] |
+| Antraciclinas | Más riesgo de daño del corazón | Administrar pertuzumab y trastuzumab después de completar la antraciclina [1] |
 | Interacciones farmacocinéticas | No se esperan: es un anticuerpo monoclonal y se elimina por catabolismo | Sin ajuste por esta vía [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -58,6 +67,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes, en combinación con trastuzumab y quimioterapia, son la diarrea, la caída del cabello, las náuseas, el cansancio, la neutropenia, el vómito, las alteraciones del gusto y las llagas en la boca [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Diarrea intensa o que no mejora con las medidas indicadas
+- Falta de aire, tos o hinchazón de tobillos
+- Reacción durante la infusión: escalofríos, fiebre, mareo o dificultad para respirar
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -92,3 +106,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Pertuzumab](/vademecum/pertuzumab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Perjeta 420 mg concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/113813001/FT_113813001.html](https://cima.aemps.es/cima/dochtml/ft/113813001/FT_113813001.html)

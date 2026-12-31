@@ -5,7 +5,7 @@ El everolimus es una terapia dirigida oral: un inhibidor de la proteína mTOR. S
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son las llagas en la boca, la erupción y el cansancio, entre otros.
-> - Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y unas semanas después.
+> - Puede dañar al feto; las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y hasta 8 semanas después.
 
 ## Para qué sirve el everolimus
 
@@ -52,6 +52,7 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Llagas en la boca que no te dejan comer o beber
 - Sed y orina excesivas
+- Hinchazón de la cara, la lengua o la garganta, o dificultad para respirar
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -61,10 +62,12 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - No tomes toronja (pomelo) ni su jugo [1].
 - Te harán controles de glucosa, lípidos, riñón y hemograma [1].
 - No te apliques vacunas vivas [1].
+- Avisa si tomas medicamentos para la presión que terminan en «pril», como enalapril: juntos aumentan el riesgo de hinchazón de la lengua o la garganta. No los suspendas por tu cuenta [1].
+- Avisa si has tenido hepatitis B: puede reactivarse [1].
 
 ## Embarazo y lactancia
 
-Puede dañar al feto; se debe usar anticoncepción eficaz durante el tratamiento y unas semanas después. Las mujeres no deben amamantar durante el tratamiento ni poco después [1].
+Puede dañar al feto; las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y hasta 8 semanas después. Las mujeres no deben amamantar durante el tratamiento ni en las 2 semanas siguientes a la última dosis [1].
 
 ## Everolimus en Colombia
 
@@ -101,7 +104,7 @@ Puede aumentar la glucosa y los lípidos. Por eso se controlan en sangre.
 
 Puede tomarse con o sin comida, pero siempre de la misma forma.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Afinitor 10 mg comprimidos, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/09538004/FT_09538004.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Afinitor 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/09538004/FT_09538004.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

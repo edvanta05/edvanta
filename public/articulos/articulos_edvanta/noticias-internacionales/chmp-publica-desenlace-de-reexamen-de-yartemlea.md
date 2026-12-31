@@ -1,48 +1,70 @@
-**En su reunión del 12 al 15 de octubre de 2026, el comité de medicamentos humanos de la EMA (CHMP) confirmó, después de un reexamen, su recomendación de rechazar la autorización de Yartemlea (narsoplimab), de Omeros, para la microangiopatía trombótica asociada al trasplante de células madre hematopoyéticas.**
+**La EMA confirmó el 15 de octubre de 2026 su rechazo a Yartemlea (narsoplimab), un medicamento para una complicación grave del trasplante de médula ósea [1].** No concluyó que fuera inútil ni peligroso. Concluyó que los datos no permiten saber si funciona. En Estados Unidos sí está autorizado [1].
 
-## Lo que decidió el CHMP
+Dos agencias, un mismo medicamento y dos respuestas: es un buen caso para entender cómo se evalúa un anticuerpo, tema del [curso de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos).
 
-- **Medicamento:** Yartemlea (narsoplimab), de Omeros Ireland, con designación de medicamento huérfano.
-- **Uso propuesto:** la microangiopatía trombótica asociada al trasplante de células madre hematopoyéticas, en adultos y niños desde los 2 años.
-- **Decisión:** después del reexamen, el comité mantuvo su recomendación negativa.
+## Qué enfermedad quería tratar
 
-## Qué es un reexamen
+La microangiopatía trombótica asociada a trasplante daña los vasos más pequeños. Se forman coágulos y pueden fallar órganos como el riñón o el pulmón [1]. Su diagnóstico es difícil porque se parece a otras complicaciones del trasplante [2].
 
-Cuando el CHMP emite una opinión negativa, la empresa puede pedir que se reexamine. En ese proceso, otros relatores revisan el expediente y los argumentos de la empresa, y el comité emite una opinión final. Si la confirma, el medicamento no se autoriza en la Unión Europea por esa vía, aunque la empresa puede presentar una nueva solicitud con más datos en el futuro.
+Narsoplimab bloquea la proteína MASP-2, una pieza del sistema del complemento, para frenar ese daño [1].
 
-## Qué es la microangiopatía trombótica asociada al trasplante
+## Por qué lo rechazaron dos veces
 
-Es una complicación grave del trasplante de células madre de la médula ósea: se forman pequeños coágulos en los vasos más finos, que dañan órganos como el riñón y se acompañan de anemia por destrucción de glóbulos rojos y de plaquetas bajas. Tiene una mortalidad alta y pocas opciones de tratamiento, lo que explica el interés en nuevos medicamentos.
+| Lo que presentó la empresa | Lo que objetó la EMA |
+|---|---|
+| Estudio principal con 28 adultos | Sin placebo ni otro comparador |
+| Mejoría de plaquetas y LDH | Los pacientes recibían también otros medicamentos |
+| 27 adultos y 16 niños de acceso ampliado | Datos insuficientes para la dosis pediátrica |
+| Supervivencia comparada con pacientes externos | La comparación no era fiable |
 
-## Por qué importa esta noticia
+Fuente de la tabla: EMA [1]. También hubo cambios durante el estudio y dudas sobre cómo se eligió la dosis.
 
-Una opinión negativa también enseña: muestra qué tipo de evidencia considera suficiente un regulador. En enfermedades raras, donde los estudios son pequeños y a veces sin grupo control, la discusión sobre la calidad de la evidencia es especialmente difícil. El informe público de la EMA sobre la negativa suele detallar las razones del comité.
+La empresa pidió entonces una autorización condicional, que acepta datos menos completos. La agencia la negó porque exige que el beneficio esté demostrado, y no lo estaba [1].
+
+## ¿Y los estudios que hablan de buena supervivencia?
+
+Existe un informe de 136 pacientes tratados por acceso ampliado. En adultos de alto riesgo que lo recibieron como primera opción, el 58 % seguía vivo al año [3]. Hay dos cuidados al leerlo: no tiene grupo de comparación y varios autores trabajan en la empresa fabricante [3].
+
+El campo tiene además un problema de base: cada estudio definía la «respuesta» a su manera. En 2025, cuatro sociedades científicas publicaron criterios comunes [4].
 
 ## Qué significa para Colombia
 
-La decisión aplica en la Unión Europea. En Colombia, cualquier medicamento necesita registro sanitario del INVIMA, que se consulta en la [base de registros](https://www.invima.gov.co/consulta-registros-sanitarios).
+Narsoplimab no tiene registro sanitario [5] ni aparece entre las importaciones autorizadas como vital no disponible [6].
+
+Sí tienen registro otros inhibidores del complemento: eculizumab (Soliris, Bkemv y Elizaria) y ravulizumab (Ultomiris) [5]. Una revisión de 2023 describe el uso de eculizumab en esta complicación [2]. Eso no significa que la indicación esté en el registro colombiano: compruébelo antes de tramitarlo.
+
+**Qué puede hacer el químico farmacéutico:**
+
+1. Revisar la vacunación contra meningococo y la profilaxis antes de un inhibidor del complemento.
+2. Buscar interacciones con los inmunosupresores del trasplante.
+3. Si alguien propone importar narsoplimab, aportar los dos documentos: la autorización de Estados Unidos **y** las razones del rechazo europeo.
+4. Acordar por escrito qué respuesta se espera y en cuánto tiempo.
 
 ## Preguntas frecuentes
 
-### ¿Qué decidió la EMA sobre Yartemlea?
+### ¿El rechazo europeo impide usarlo en Colombia?
 
-Su comité confirmó, después de un reexamen, la recomendación de rechazar su autorización.
+No de forma automática. Cada país decide. Pero sí es información que debe conocer quien evalúa la solicitud.
 
-### ¿Qué es un reexamen en la EMA?
+### ¿Qué pasa con los pacientes europeos que ya lo recibían?
 
-Una revisión que pide la empresa después de una opinión negativa; el comité emite entonces una opinión final.
+La empresa informó que terminará el programa de uso compasivo en la Unión Europea y que entregará suficiente medicamento para completar los tratamientos en curso [1].
 
-### ¿Qué es la microangiopatía trombótica?
+### ¿Por qué no se hizo un ensayo con placebo?
 
-Una complicación en la que se forman pequeños coágulos en los vasos más finos y dañan órganos como el riñón.
+La nota no lo explica. En enfermedades raras y graves es difícil reclutar y comparar, pero la dificultad no reemplaza la evidencia.
 
-## Fuentes primarias
+### ¿Qué curso enseña a leer una decisión así?
 
-- **Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 October 2026.** European Medicines Agency (EMA). https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2026 (consultado el 12 de noviembre de 2026).
+El [curso de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos) recorre las rutas de evaluación en Colombia y el plan de gestión del riesgo. Vale COP 100.000 durante los primeros 7 días y COP 143.000 después, por 20 horas en línea con certificado de educación informal.
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Guía: regulación EMA](/articulos/cursos-gratis-regulacion-ema)
-- [Curso gratuito de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos)
+1. European Medicines Agency (EMA). Yartemlea (narsoplimab): EPAR [Internet]. Ámsterdam: EMA; 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/yartemlea)
+2. Lazana I. Transplant-Associated Thrombotic Microangiopathy in the Context of Allogenic Hematopoietic Stem Cell Transplantation: Where We Stand. Int J Mol Sci. 2023;24(2). doi: [10.3390/ijms24021159](https://doi.org/10.3390/ijms24021159). PMID: [36674666](https://pubmed.ncbi.nlm.nih.gov/36674666/).
+3. Schoettler ML, Pusarla SK, Nangia N, Perales MA, Duarte RF, Grauer A, et al. Narsoplimab Results in Excellent Survival in Adults and Children With Hematopoietic Cell Transplant Associated Thrombotic Microangiopathy (TA-TMA). Am J Hematol. 2025;100(11):2040-2051. doi: [10.1002/ajh.70044](https://doi.org/10.1002/ajh.70044). PMID: [40880162](https://pubmed.ncbi.nlm.nih.gov/40880162/).
+4. Schoettler ML, Gavriilaki E, Carreras E, Bo-Kyoung C, Dandoy CE, Ho VT, et al. An ASTCT, CIBMTR, EBMT, and APBMT Consensus Statement Defining Response Criteria for Hematopoietic Cell Transplantation Associated Thrombotic Microangiopathy (TA-TMA) Directed Therapy. Transplant Cell Ther. 2025;31(9):610-623. doi: [10.1016/j.jtct.2025.05.028](https://doi.org/10.1016/j.jtct.2025.05.028). PMID: [40514012](https://pubmed.ncbi.nlm.nih.gov/40514012/).
+5. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Autorizaciones de importación de medicamentos vitales no disponibles [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/sdmr-tfmf)

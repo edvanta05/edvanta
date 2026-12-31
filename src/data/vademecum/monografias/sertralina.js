@@ -45,6 +45,9 @@ export default crearMonografia({
     T(['Indicación', 'Inicio', 'Ajuste'], [
       ['Depresión y TOC', '50 mg al día [FT]', 'Pasos de 50 mg, cada semana como mínimo, hasta 200 mg [FT]'],
       ['Angustia, ansiedad social y TEPT', '25 mg al día; a la semana, 50 mg [FT]', 'Igual, hasta 200 mg [FT]'],
+      ['TOC, 13 a 17 años', '50 mg al día [FT]', 'Pasos de 50 mg, cada semana como mínimo, hasta 200 mg [FT]'],
+      ['TOC, 6 a 12 años', '25 mg al día; a la semana, 50 mg [FT]', 'Igual, con atención al menor peso [FT]'],
+      ['Insuficiencia hepática', 'Dosis más baja o menos frecuente [FT]', 'No usar en la grave [FT]'],
     ]),
     { barras: {
       titulo: 'De la dosis de inicio a la máxima (mg al día)',
@@ -59,21 +62,27 @@ export default crearMonografia({
     { alerta: { tono: 'medio', titulo: 'Retirada gradual', texto: 'Se evita la interrupción brusca: la dosis se reduce durante al menos una a dos semanas. Los síntomas de retirada más frecuentes son mareo, alteraciones sensoriales y del sueño [FT].' } },
   ],
   contraindicaciones: [
-    'Contraindicada en hipersensibilidad y con IMAO irreversibles: no iniciarla hasta 14 días después de suspender un IMAO irreversible, y suspenderla al menos 7 días antes de iniciar uno [FT].',
+    'Contraindicada en hipersensibilidad, con pimozida y con IMAO irreversibles: no iniciarla hasta 14 días después de suspender un IMAO irreversible, y suspenderla al menos 7 días antes de iniciar uno. La solución oral, que contiene alcohol, está contraindicada con disulfiram [FT].',
+    { alerta: { tono: 'alto', titulo: 'Riesgo de suicidio', texto: 'La depresión aumenta el riesgo de suicidio hasta que mejora. En menores de 25 años los antidepresivos aumentaron la conducta suicida frente al placebo: vigilar de cerca al inicio y en cada cambio de dosis. En menores de 18 años solo se usa en el trastorno obsesivo-compulsivo desde los 6 años [FT].' } },
     { alerta: { tono: 'alto', titulo: 'Síndrome serotoninérgico', texto: 'El riesgo aumenta con otros antidepresivos serotoninérgicos, anfetaminas, triptanes, IMAO como el azul de metileno, antipsicóticos y opioides [FT].' } },
     { alerta: { tono: 'alto', titulo: 'Sangrado', texto: 'Los ISRS se asocian con hemorragias cutáneas, digestivas y ginecológicas, y con más riesgo de hemorragia posparto [FT].' } },
-    { alerta: { tono: 'medio', titulo: 'Personas mayores', texto: 'Mayor riesgo de hiponatremia [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Otras precauciones', texto: 'Hiponatremia, sobre todo en personas mayores o con diuréticos; prolongación del QT; convulsiones; paso a manía; glaucoma de ángulo cerrado; y cambios de la glucemia en diabetes. No usar en insuficiencia hepática grave [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['IMAO irreversibles (selegilina)', 'Síndrome serotoninérgico', 'Contraindicado [FT]'],
-    ['Moclobemida y otros serotoninérgicos', 'Síndrome serotoninérgico', 'Evitar o vigilar de cerca [FT]'],
+    ['Moclobemida, linezolid, azul de metileno', 'Síndrome serotoninérgico', 'No usar juntos [FT]'],
+    ['Pimozida', 'Sube la pimozida, de margen estrecho', 'Contraindicado [FT]'],
     ['Triptanes, opioides, anfetaminas', 'Más riesgo serotoninérgico', 'Vigilar signos [FT]'],
-    ['AINE, anticoagulantes, antiagregantes', 'Más riesgo de sangrado', 'Vigilar [FT]'],
+    ['AINE, anticoagulantes, antiagregantes', 'Más riesgo de sangrado', 'Vigilar; con warfarina, controlar el INR al iniciar y al suspender [FT]'],
+    ['Fármacos que prolongan el QT', 'Más riesgo de arritmia', 'Precaución [FT]'],
+    ['Metamizol (dipirona), carbamazepina, rifampicina, hierba de San Juan', 'Pueden bajar la sertralina', 'Vigilar la respuesta [FT]'],
+    ['Zumo de pomelo', 'Duplicó los niveles de sertralina', 'Evitar [FT]'],
+    ['Alcohol', 'No se recomienda el consumo durante el tratamiento', 'Evitar [FT]'],
   ])],
   adversas: [
-    'Las náuseas son la reacción adversa más frecuente. En la ansiedad social, la insuficiencia eyaculatoria apareció en el 14 % de los hombres con sertralina frente al 0 % con placebo. Muchas reacciones dependen de la dosis y son transitorias [FT].',
+    'Muy frecuentes: náuseas (la más común), diarrea, boca seca, insomnio, somnolencia, mareo, cefalea, fatiga e insuficiencia eyaculatoria. En la ansiedad social, la insuficiencia eyaculatoria apareció en el 14 % de los hombres con sertralina frente al 0 % con placebo. Muchas reacciones dependen de la dosis y son transitorias [FT].',
   ],
-  embarazo: [L(['Embarazo: no hay estudios bien controlados; una cantidad importante de datos no mostró malformaciones atribuibles a la sertralina [FT].', 'Los ISRS pueden aumentar el riesgo de hemorragia posparto [FT].'])],
+  embarazo: [L(['Embarazo: no hay estudios bien controlados; una cantidad importante de datos no mostró malformaciones atribuibles a la sertralina. No se recomienda, salvo que el beneficio supere el riesgo; no se suspende por cuenta propia [FT].', 'Al final del embarazo: vigilar al recién nacido por síntomas de retirada, dificultad respiratoria e hipertensión pulmonar persistente (unos 5 casos por 1.000 embarazos, frente a 1 a 2 en la población general) [FT].', 'Los ISRS pueden aumentar el riesgo de hemorragia posparto [FT].', 'Lactancia: pasa en pequeña cantidad; no se recomienda, salvo que el médico considere que el beneficio supera el riesgo [FT].'])],
   evidencia: [
     'Su ficha técnica respalda un abanico amplio de trastornos depresivos y de ansiedad, con inicio a dosis bajas en los trastornos de ansiedad para mejorar la tolerancia [FT].',
     { triangulo: {

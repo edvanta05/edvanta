@@ -99,3 +99,7 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Docetaxel](/vademecum/docetaxel), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Docetaxel Glenmark 20 mg/1 ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/85174/FT_85174.html](https://cima.aemps.es/cima/dochtml/ft/85174/FT_85174.html)

@@ -1,0 +1,89 @@
+{
+  "curso": "Curso de cosméticos para visitadores médicos",
+  "clases": [
+    {
+      "unidad": "Unidad 1. Qué es un cosmético",
+      "titulo": "Introducción al curso: qué es un cosmético y qué no",
+      "tipo": "responde",
+      "situacion": "Don Custodio, masajista de Villa de Leyva, compra veinte frascos de aceite al mes. Hoy te muestra, orgulloso, el letrero que va a colgar: «El que llega cojeando, aquí bota el bastón».",
+      "pregunta": "¿Qué le dirías para que siga usando el aceite sin convertirlo en medicina?"
+    },
+    {
+      "unidad": "Unidad 1. Qué es un cosmético",
+      "titulo": "La piel como barrera: absorción y sensibilidad",
+      "tipo": "detecta",
+      "situacion": "Un spa de Paipa ofrece este ritual: caminata, baño turco, aceite con mentol y alcanfor en todo el cuerpo y una hora envuelto en plástico. «Así penetra más», explica Adriana, la dueña, y te pide opinión.",
+      "pregunta": "¿Qué pasos de ese ritual revisarías y cómo se lo explicarías a Adriana?"
+    },
+    {
+      "unidad": "Unidad 1. Qué es un cosmético",
+      "titulo": "Ingredientes y nomenclatura INCI",
+      "tipo": "responde",
+      "situacion": "Un grupo de artesanas de El Carmen de Bolívar pasa un frasco de mano en mano. Una de ellas lee los ingredientes, no encuentra ni un porcentaje y pregunta: «Si no dice cuánto, ¿para qué sirve la lista?».",
+      "pregunta": "¿Qué les responderías para mostrarles lo que esa lista cuenta y lo que calla?"
+    },
+    {
+      "unidad": "Unidad 2. Las reglas de los cosméticos",
+      "titulo": "La notificación sanitaria obligatoria en la Comunidad Andina",
+      "tipo": "debate",
+      "situacion": "Reunión de ventas en Envigado. Hugo quiere decir en las visitas que el aceite está «avalado por el INVIMA», porque tiene NSO. Marisol prefiere «con notificación sanitaria», aunque a los clientes les suene menos.",
+      "pregunta": "¿A quién apoyas y con qué argumento convencerías al otro?"
+    },
+    {
+      "unidad": "Unidad 2. Las reglas de los cosméticos",
+      "titulo": "Buenas prácticas de manufactura y calidad cosmética",
+      "tipo": "prioriza",
+      "situacion": "En una semana, tres tenderos de Sopó te dicen que el mismo cosmético huele raro. Dos ya botaron el frasco. El tercero lo dejó en la bodega, al lado de los que están para la venta.",
+      "pregunta": "¿Qué harías primero y qué información rescatarías antes de que se pierda?"
+    },
+    {
+      "unidad": "Unidad 2. Las reglas de los cosméticos",
+      "titulo": "Etiquetado y declaraciones permitidas",
+      "tipo": "propone",
+      "situacion": "Un diseñador de Popayán te muestra la etiqueta nueva: un corredor sonriente, rayos rojos que salen de la rodilla y la palabra «alivio» en letras doradas. «No dice que cure nada», se defiende.",
+      "pregunta": "¿Qué cambios le propondrías para que siga siendo atractiva y sea la etiqueta de un cosmético?"
+    },
+    {
+      "unidad": "Unidad 3. Seguridad cosmética",
+      "titulo": "Irritación, alergia y fotosensibilidad",
+      "tipo": "pregunta",
+      "situacion": "Yamileth peina en un salón de Quibdó y tiene las manos rojas desde hace semanas. Le echa la culpa al jabón, nunca a sus aceites: «Esos son naturales, eso no le hace daño a nadie».",
+      "pregunta": "¿Qué le preguntarías sobre sus productos y sus manos, y qué le sugerirías hacer después?"
+    },
+    {
+      "unidad": "Unidad 3. Seguridad cosmética",
+      "titulo": "Mentol, alcanfor y salicilato de metilo: lo que hay que saber",
+      "tipo": "prioriza",
+      "situacion": "En la casa de doña Blanca, en Ciénaga, viven una nieta en el último mes de embarazo, un bisnieto de tres años y un hermano que toma warfarina. El aceite está en la mesa del comedor, para todos.",
+      "pregunta": "¿Qué riesgos ves en esa casa y por cuál empezarías la conversación?"
+    },
+    {
+      "unidad": "Unidad 3. Seguridad cosmética",
+      "titulo": "Cosmetovigilancia: reportar un efecto indeseado",
+      "tipo": "experiencia",
+      "situacion": "Una clienta de El Banco escribió que un aceite le había sacado un brote. El vendedor borró el mensaje del grupo: «¿Para qué hacer bulla por una sola?». Nadie anotó el lote ni la fecha.",
+      "pregunta": "¿Cómo se reciben las quejas donde trabajas y qué cambiarías para que ninguna se borre?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable",
+      "titulo": "Cosmético o medicamento: la frontera de los claims",
+      "tipo": "decide",
+      "situacion": "Una influenciadora de Pereira grabó un video por su cuenta con tu aceite: «Gente, se me fue el insomnio». Lleva miles de vistas, y en la oficina quieren compartirlo desde la cuenta de la empresa.",
+      "pregunta": "¿Qué harías con ese video y qué le escribirías a ella?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable",
+      "titulo": "Preguntas frecuentes del médico, del químico farmacéutico y del consumidor",
+      "tipo": "responde",
+      "situacion": "Un fisioterapeuta de Sogamoso llega con un ensayo impreso: en 90 personas con artrosis de rodilla, el aceite de semilla de cannabis superó al placebo. «Ahí está la prueba. ¿Por qué ustedes no lo dicen?», te reclama.",
+      "pregunta": "¿Qué le contestarías sobre ese ensayo y sobre lo que un cosmético puede decir?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable",
+      "titulo": "Proyecto final: plan de visita para un cosmético",
+      "tipo": "propone",
+      "situacion": "Grabaste el ensayo de tu visita y lo escuchas en el bus a Cartago: dos minutos y medio de aroma y suavidad y, al final, atropellado, «ah, y no es para niños». La cita es mañana.",
+      "pregunta": "¿Cómo repartirías de nuevo esos tres minutos y con qué frase cerrarías?"
+    }
+  ]
+}

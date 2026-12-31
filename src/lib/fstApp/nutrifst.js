@@ -156,10 +156,11 @@ const FIBRA_PATTERNS = [
 
 const EMERGENCY_PATTERNS = [
   /emergencia|urgencia|ambulancia|dificultad\s+para\s+respirar|dolor\s+en\s+el\s+pecho|dolor\s+de\s+pecho|desmay|convulsion|sangrado|fiebre\s+alta/i,
+  /duele\s+(mucho\s+)?el\s+pecho|no\s+puedo\s+respirar|falta\s+(de\s+|el\s+)?aire|me\s+ahogo|(vomit\w*|heces)\s+(con|de)\s+sangre/i,
 ];
 
 const DOSIS_PATTERNS = [
-  /dosis|mcg|microgramos|mg|miligramos|aumentar|disminuir|suspender|dejar\s+de\s+tomar|omitir/i,
+  /dosis|mcg|microgramos|mg|miligramos|aumentar|disminuir|suspender|dejar\s+de\s+tomar|dejar\s+(la|mi)\s+levotiroxina|omitir/i,
 ];
 
 const DIAGNOSTIC_PATTERNS = [
@@ -231,7 +232,7 @@ function emergencyResponse() {
     brief: 'Si estás ante una emergencia, busca atención médica inmediata.',
     meaning: 'Los síntomas como dolor de pecho, dificultad para respirar, desmayo o convulsiones requieren evaluación urgente, no una respuesta de una aplicación.',
     actions: [
-      'Llama a tu línea de emergencias local o acude al servicio de urgencias más cercano.',
+      'En Colombia, llama a la línea 123. En otro país, llama a tu línea de emergencias o acude al servicio de urgencias más cercano.',
       'Si alguien te acompaña, pídele que se quede contigo.',
       'Lleva la lista de tus medicamentos si es posible.',
     ],
@@ -359,7 +360,7 @@ function menuResponse(query, profile) {
         'Genera la lista de compras desde el menú.',
         'Ajusta tu perfil (presupuesto, tiempo, personas) para menús más precisos.',
       ],
-      medication: 'Las recetas no interfieren con la levotiroxina; recuerda separar la toma del medicamento de las comidas según tu indicación.',
+      medication: 'Algunas recetas llevan lácteos, soya o mucha fibra, que pueden reducir la absorción de la levotiroxina: sepárala de las comidas según tu indicación.',
       evidence: [],
     }),
     menu,
@@ -764,6 +765,7 @@ function pregnancyResponse() {
     meaning: 'Las necesidades de hormona tiroidea pueden cambiar durante el embarazo. Solo tu equipo de salud puede indicar ajustes.',
     actions: [
       'Informa a tu profesional lo antes posible si estás embarazada o planeas estarlo.',
+      'El yodo radiactivo nunca se usa en el embarazo ni en la lactancia: si lo tienes programado, avisa hoy a tu equipo.',
       'No cambies dosis por tu cuenta.',
       'Lleva tus registros y exámenes a cada control.',
     ],
@@ -778,8 +780,8 @@ function crisisResponse() {
     brief: 'Lamento mucho que te sientas así. No estás sola, y esto se puede atender: por favor busca apoyo ahora mismo.',
     meaning: 'Cuando aparecen pensamientos de no querer vivir o de hacerte daño, lo más importante es hablar cuanto antes con alguien que pueda acompañarte y ayudarte. Mereces ese apoyo.',
     actions: [
-      'Si estás en peligro inmediato, llama a tu línea local de emergencias o acude al servicio de urgencias más cercano.',
-      'Comunícate con la línea de salud mental o de prevención del suicidio de tu ciudad o país, o con la línea de tu EPS.',
+      'Si estás en peligro inmediato, llama a la línea 123 (Colombia) o a la línea de emergencias de tu país, o acude al servicio de urgencias más cercano.',
+      'En Colombia, llama a la línea 106: es gratis y confidencial. En otro país, comunícate con la línea de salud mental o de prevención del suicidio de tu ciudad o país, o con la línea de tu EPS.',
       'Habla ya con una persona de confianza (familiar, amiga o profesional) y dile cómo te sientes; no tienes que estar sola en esto.',
       'Pedir ayuda es un acto de cuidado y de valentía, no de debilidad.',
     ],

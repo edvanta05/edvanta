@@ -36,7 +36,9 @@ La seguridad de Furosemida se lee junto a su clase (Diurético de asa) y su cód
 
 ## Advertencias y contraindicaciones
 
-Contraindicada en hipersensibilidad (posible sensibilidad cruzada con sulfonamidas), hipovolemia o deshidratación, insuficiencia renal anúrica sin respuesta, hipopotasemia grave e hiponatremia grave, entre otras [1].
+Contraindicada en hipersensibilidad (posible sensibilidad cruzada con sulfonamidas), hipovolemia o deshidratación, insuficiencia renal anúrica sin respuesta, hipopotasemia grave, hiponatremia grave, precoma o coma por encefalopatía hepática y lactancia [1].
+
+Muy frecuentes: alteraciones electrolíticas, deshidratación e hipovolemia, sobre todo en mayores. Se controlan sodio, potasio y creatinina. Más vigilancia en hipotensión, diabetes, gota, lupus y síndrome hepatorrenal. Si hay obstrucción parcial de la micción, puede provocar retención [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -45,6 +47,15 @@ Contraindicada en hipersensibilidad (posible sensibilidad cruzada con sulfonamid
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Aminoglucósidos y otros ototóxicos | Más ototoxicidad, a veces irreversible | Combinación no recomendada [1] |
+| Litio | Más concentración y toxicidad del litio | Controlar los niveles de litio [1] |
+| IECA, ARA II y otros antihipertensivos | Hipotensión grave y deterioro renal, sobre todo con la primera dosis | Valorar reducir o interrumpir la furosemida antes de iniciar [1] |
+| Digoxina y fármacos que prolongan el QT | Más toxicidad si bajan el potasio o el magnesio | Controlar electrolitos [1] |
+| Antiinflamatorios (AINE) | Menos efecto diurético y riesgo de daño renal agudo | Evitar si hay deshidratación [1] |
+| Risperidona en mayores con demencia | Mayor mortalidad en los ensayos | Valorar el riesgo antes de combinar [1] |
+| Cisplatino | Más daño del oído y del riñón | Precaución [1] |
+| Sucralfato | Menos absorción de la furosemida | Separar al menos 2 horas [1] |
+| Corticoides, laxantes de uso prolongado, regaliz | Más hipopotasemia | Vigilar potasio [1] |
+| Metotrexato, probenecid | Menos efecto diurético y más niveles de ambos | Vigilar con dosis altas [1] |
 | Alimentos | Afectan la absorción según la forma | Tomar en ayunas [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -87,3 +98,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Furosemida](/vademecum/furosemida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Seguril 40 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/39969/FT_39969.html](https://cima.aemps.es/cima/dochtml/ft/39969/FT_39969.html)

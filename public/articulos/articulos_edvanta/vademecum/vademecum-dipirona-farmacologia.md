@@ -40,11 +40,11 @@ Dentro de Medicamentos para el dolor y la inflamación, Dipirona (metamizol) se 
 
 El metamizol es una pirazolona analgésica no narcótica.
 
-En Colombia se registra sobre todo como dipirona sódica o metamizol sódico, en distintas sales y concentraciones; la dosis exacta depende de la presentación [2].
+En Colombia se registra sobre todo como dipirona sódica o metamizol sódico, en distintas sales y concentraciones; la dosis exacta depende de la presentación [1].
 
-Tiene efectos analgésicos, antipiréticos y espasmolíticos. Su mecanismo no se comprende del todo; los datos sugieren que el metamizol y su metabolito principal, la 4-metilaminoantipirina, actúan de forma combinada central y periférica [1].
+Tiene efectos analgésicos, antipiréticos y espasmolíticos. Su mecanismo no se comprende del todo; los datos sugieren que el metamizol y su metabolito principal, la 4-metilaminoantipirina, actúan de forma combinada central y periférica [2].
 
-A diferencia de los AINE clásicos, su acción espasmolítica lo hace útil en el dolor de tipo cólico [1].
+A diferencia de los AINE clásicos, su acción espasmolítica lo hace útil en el dolor de tipo cólico [2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,11 +52,11 @@ A diferencia de los AINE clásicos, su acción espasmolítica lo hace útil en e
 
 | Parámetro | Valor |
 | --- | --- |
-| Absorción | Se hidroliza en el jugo gástrico a 4-MAA, que se absorbe casi por completo [1] |
-| Metabolitos | 4-MAA (activo) y 4-aminoantipirina; además 4-formil y 4-acetilaminoantipirina [1] |
-| Unión a proteínas | 4-MAA 58 %; otros metabolitos 14 % a 48 % [1] |
-| Semivida | 4-MAA 2,7 horas; otros metabolitos 3,7 a 11,2 horas [1] |
-| Eliminación | Más del 90 % de la dosis en orina a los 7 días [1] |
+| Absorción | Se hidroliza en el jugo gástrico a 4-MAA, que se absorbe casi por completo [2] |
+| Metabolitos | 4-MAA (activo) y 4-aminoantipirina; además 4-formil y 4-acetilaminoantipirina [2] |
+| Unión a proteínas | 4-MAA 58 %; otros metabolitos 14 % a 48 % [2] |
+| Semivida | 4-MAA 2,7 horas; otros metabolitos 3,7 a 11,2 horas [2] |
+| Eliminación | Más del 90 % de la dosis en orina a los 7 días [2] |
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 
@@ -103,3 +103,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Dipirona (metamizol)](/vademecum/dipirona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Nolotil 575 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/47633/FT_47633.html](https://cima.aemps.es/cima/dochtml/ft/47633/FT_47633.html)

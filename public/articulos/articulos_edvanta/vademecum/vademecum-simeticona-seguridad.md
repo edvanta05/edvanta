@@ -38,6 +38,9 @@ La seguridad de Simeticona se lee junto a su clase (Antiflatulento (silicona)) y
 
 Contraindicada en hipersensibilidad y en perforación u obstrucción intestinal conocida o sospechada [1].
 
+- Si los síntomas empeoran, persisten más de 10 días o hay estreñimiento prolongado, hay que evaluar al paciente [1].
+- No se recomienda para el cólico del lactante [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -83,3 +86,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Simeticona](/vademecum/simeticona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Aero Red 40 mg comprimidos masticables [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/36658/FT_36658.html](https://cima.aemps.es/cima/dochtml/ft/36658/FT_36658.html)

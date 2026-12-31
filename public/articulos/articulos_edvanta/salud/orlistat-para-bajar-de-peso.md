@@ -161,7 +161,7 @@ Puede afectarla. La ficha técnica describe casos raros de hipotiroidismo o pér
 
 Puede ser necesario. El orlistat puede reducir la absorción de las vitaminas A, D, E y K. La ficha técnica sugiere considerar un multivitamínico, tomado al menos 2 horas después del orlistat o al acostarse, junto con una dieta rica en frutas y verduras.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Xenical 120 mg cápsulas duras (orlistat). Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html)
-2. INVIMA, datos abiertos. Código Único de Medicamentos vigentes, consulta por principio activo orlistat. Consultado el 12 de diciembre de 2026. [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Xenical 120 mg cápsulas duras (orlistat) [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes, consulta por principio activo orlistat [Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -60,6 +60,10 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicado en hipersensibilidad al ketoconazol [FT].',
+    { lista: [
+      'No usar en heridas abiertas ni en grandes áreas de piel dañada, como quemaduras: contiene propilenglicol [FT].',
+      'Seguridad y eficacia no establecidas en niños y adolescentes [FT].',
+    ] },
     { alerta: { tono: 'medio', titulo: 'Si venía con corticoide tópico', texto: 'Para evitar un rebote, mantener 2 a 3 semanas un corticoide suave por la mañana y el ketoconazol por la tarde, retirando el corticoide de forma gradual [FT].' } },
     { alerta: { tono: 'bajo', titulo: 'Uso externo', texto: 'Evitar los ojos. No sirve para la tinea capitis ni la tinea unguium [FT].' } },
   ],
@@ -73,7 +77,7 @@ export default crearMonografia({
     ],
     nota: 'Ficha técnica [FT]. El eritema en el sitio de aplicación también figura entre las más frecuentes.',
   } }],
-  embarazo: [L(['Embarazo y lactancia: datos limitados; tras la aplicación tópica no se detectaron concentraciones plasmáticas en mujeres no embarazadas [FT].'])],
+  embarazo: [L(['Embarazo y lactancia: datos limitados; como precaución, es preferible evitar su uso [FT]. Tras la aplicación tópica no se detectaron concentraciones plasmáticas en mujeres no embarazadas [FT].'])],
   evidencia: ['Su ficha técnica incluye la dermatitis seborreica con un esquema de mantenimiento intermitente semanal, un uso que lo distingue del clotrimazol [FT].'],
   regulacion: [L(['Colombia: 19 registros sanitarios vigentes con el código ATC D01AC08 (uso tópico) y 10 con J02AB02 (uso sistémico); consulta del 16-nov-2026 [CUM].', 'España: autorizado como Fungarest 20 mg/g crema [FT].'])],
   atencion: {

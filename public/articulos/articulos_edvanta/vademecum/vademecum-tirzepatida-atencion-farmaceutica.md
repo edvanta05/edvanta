@@ -47,21 +47,21 @@ Según la ficha técnica europea de Mounjaro [1]:
 
 | Ensayo | Diseño | Resultado principal |
 | --- | --- | --- |
-| SURMOUNT-4 [5] | 670 adultos que bajaron un 20,9 % en 36 semanas de preinclusión y luego continuaron o pasaron a placebo | De la semana 36 a la 88: −5,5 % con tirzepatida frente a +14,0 % con placebo; el 89,5 % mantuvo al menos el 80 % de su pérdida frente al 16,6 % [5] |
+| SURMOUNT-4 [2] | 670 adultos que bajaron un 20,9 % en 36 semanas de preinclusión y luego continuaron o pasaron a placebo | De la semana 36 a la 88: −5,5 % con tirzepatida frente a +14,0 % con placebo; el 89,5 % mantuvo al menos el 80 % de su pérdida frente al 16,6 % [2] |
 
 ## Situación regulatoria
 
-- El CUM no informa la indicación aprobada: verifíquela en el registro sanitario antes de dispensar para el control del peso [6].
+- El CUM no informa la indicación aprobada: verifíquela en el registro sanitario antes de dispensar para el control del peso [3].
 - Unión Europea: Mounjaro está autorizado para la diabetes tipo 2 y el control del peso [1].
-- Estados Unidos: la indicación de control del peso se comercializa como Zepbound [2].
+- Estados Unidos: la indicación de control del peso se comercializa como Zepbound [4].
 
 ## Atención farmacéutica
 
-La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [7].
+La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [5].
 
 | Necesidad | Qué revisar con la tirzepatida |
 | --- | --- |
-| Indicación | IMC y comorbilidades según la ficha; indicación aprobada en el registro colombiano; que no use al mismo tiempo un agonista de GLP-1 [1,6] |
+| Indicación | IMC y comorbilidades según la ficha; indicación aprobada en el registro colombiano; que no use al mismo tiempo un agonista de GLP-1 [1,3] |
 | Seguridad | Hidratación y función renal (más en personas mayores); signos de pancreatitis o de vesícula; hipoglucemia con sulfonilurea o insulina; INR o niveles de digoxina al iniciar y tras cada aumento; procedimientos con sedación [1] |
 | Adherencia | Regla de los 4 días para la dosis olvidada, día fijo de aplicación, conservación y técnica de la pluma, costo y abastecimiento [1] |
 
@@ -70,13 +70,13 @@ La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y 
 | Reacción adversa | Diarrea o vómitos con signos de deshidratación | Hidratación, remisión si hay oliguria o mareo, y valorar con el médico no subir la dosis hasta que mejore [1] |
 | Reacción adversa | INR inestable en un paciente con warfarina | Más controles de INR al iniciar y tras cada aumento [1] |
 | Dosis demasiado alta | Hipoglucemias con sulfonilurea o insulina | Proponer reducir la sulfonilurea o la insulina [1] |
-| Incumplimiento | Suspende al alcanzar la meta | Compartir que en SURMOUNT-4 quienes suspendieron recuperaron un 14 % del peso [5] |
+| Incumplimiento | Suspende al alcanzar la meta | Compartir que en SURMOUNT-4 quienes suspendieron recuperaron un 14 % del peso [2] |
 
 ## Experiencia farmacoterapéutica
 
-Conocer cómo vive la persona su tratamiento (lo que espera, teme y cree) ayuda a prevenir y resolver problemas que la fórmula no muestra [7,8].
+Conocer cómo vive la persona su tratamiento (lo que espera, teme y cree) ayuda a prevenir y resolver problemas que la fórmula no muestra [5,6].
 
-- Creencias sobre el final del tratamiento: la recuperación de peso al suspender es la regla, no la excepción [5].
+- Creencias sobre el final del tratamiento: la recuperación de peso al suspender es la regla, no la excepción [2].
 - Cambios en la relación con la comida: la reducción del ansia de comer puede vivirse como alivio o como pérdida de un placer [1].
 - Acceso: precio, abastecimiento y tentación de comprar en canales sin registro.
 
@@ -107,3 +107,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Tirzepatida](/vademecum/tirzepatida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Mounjaro 10 mg/dosis KwikPen solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1221685055/FT_1221685055.html](https://cima.aemps.es/cima/dochtml/ft/1221685055/FT_1221685055.html)
+2. Aronne LJ, Sattar N, Horn DB, Bays HE, Wharton S, Lin WY, et al. Continued Treatment With Tirzepatide for Maintenance of Weight Reduction in Adults With Obesity: The SURMOUNT-4 Randomized Clinical Trial. JAMA. 2024;331(1):38-48. doi: [10.1001/jama.2023.24945](https://doi.org/10.1001/jama.2023.24945). PMID: [38078870](https://pubmed.ncbi.nlm.nih.gov/38078870/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. National Library of Medicine (US). DailyMed: Zepbound (tirzepatide) injection, solution [Internet]. Bethesda (MD): NLM; [actualizado 2 sep 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

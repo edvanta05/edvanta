@@ -43,6 +43,14 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Infecciones oportunistas como la neumonía por Pneumocystis jirovecii y reactivación de VHB o CMV [1].
+- Mielosupresión, incluida pancitopenia prolongada y anemia aplásica que puede ser mortal; más riesgo en mayores de 70 años [1].
+- Lesión hepática, incluida insuficiencia mortal, a veces semanas después de la última dosis: pruebas hepáticas antes de iniciar y después de cada ciclo [1].
+- Síndrome mielodisplásico y neoplasias secundarias, incluida la leucemia mieloide [1].
+- Daño fetal: anticoncepción hasta 6 meses después en mujeres y 3 meses después en hombres; puede causar infertilidad masculina irreversible [1].
+- Se toma en ayunas; si hay vómito, no se repite la dosis ese día [1].
+- Meningoencefalitis herpética notificada tras la comercialización [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -51,6 +59,9 @@ Advertencias principales:
 | --- | --- | --- |
 | Ranitidina | No modificó la absorción | Sin ajuste [1] |
 | Otros mielosupresores | Suman toxicidad hematológica | Vigilar el hemograma [1] |
+| Carbamazepina, fenitoína y trimetoprim-sulfametoxazol | También se asocian a anemia aplásica y dificultan valorar la causa | Vigilar el hemograma [1] |
+| Ácido valproico | Disminuye un poco la eliminación de la temozolomida | Vigilar la toxicidad [1] |
+| Alimentos | Reducen la concentración máxima un 33 % | Tomar en ayunas [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,6 +70,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las náuseas, el vómito, el estreñimiento, la pérdida del apetito, el dolor de cabeza, el cansancio, las convulsiones y la erupción [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Tos, fiebre y falta de aire: durante la radioterapia combinada se previene una neumonía específica
+- Sangrados o moretones sin causa
+- Piel u ojos amarillos
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +109,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Temozolomida](/vademecum/temozolomida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Temodal 100 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/98096015/FT_98096015.html](https://cima.aemps.es/cima/dochtml/ft/98096015/FT_98096015.html)

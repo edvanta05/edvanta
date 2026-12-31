@@ -43,6 +43,15 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones a la perfusión y anafilaxia, a veces mortales y de aparición tardía. El riesgo es mucho mayor en quien tiene alergia a la carne roja o a las picaduras de garrapata (alfa-gal) [1].
+- Reacciones cutáneas: son sus principales reacciones adversas y pueden volverse graves, sobre todo con quimioterapia [1].
+- Descenso progresivo del magnesio sérico hasta hipomagnesemia grave, reversible al suspender; también hipopotasemia [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+- Queratitis, también ulcerativa: precaución si hubo queratitis u ojo seco grave; los lentes de contacto aumentan el riesgo [1].
+- Eventos cardiovasculares graves, a veces mortales: valorar el estado cardiovascular y los medicamentos cardiotóxicos, como las fluoropirimidinas [1].
+- Enfermedad pulmonar intersticial, con casos mortales: suspender si se confirma [1].
+- Cáncer colorrectal con RAS mutado o desconocido: no se debe usar: el balance de riesgo y beneficio es negativo y acorta la supervivencia junto con FOLFOX [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -50,6 +59,7 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Quimioterapia basada en platino | Más leucopenia o neutropenia grave y más complicaciones infecciosas (neutropenia febril, neumonía, sepsis) que con fluoropirimidinas | Vigilar el hemograma y la fiebre [1] |
+| Fluoropirimidinas (5-fluorouracilo, capecitabina) | Más isquemia cardiaca, insuficiencia cardiaca y síndrome mano-pie; con XELOX, más diarrea grave | Vigilar [1] |
 | Interacciones farmacocinéticas | No se esperan: es un anticuerpo monoclonal y se elimina por catabolismo | Sin ajuste por esta vía [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -59,6 +69,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Lo más frecuente son las reacciones en la piel, en más del 80 % de los pacientes: erupción parecida al acné, piel seca, grietas y cambios en las uñas. También son frecuentes el magnesio bajo en sangre y las reacciones a la infusión [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dificultad para respirar, hinchazón de la cara, mareo o dolor en el pecho durante o después de la infusión
+- Erupción extensa con ampollas, infección de la piel o dolor intenso
+- Calambres, debilidad o palpitaciones, que pueden indicar magnesio bajo
+- Tos nueva o falta de aire
+- Ojo rojo, dolor o visión borrosa
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +109,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Cetuximab](/vademecum/cetuximab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Erbitux 5 mg/ml solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/04281003/FT_04281003.html](https://cima.aemps.es/cima/dochtml/ft/04281003/FT_04281003.html)

@@ -53,7 +53,7 @@ Es bactericida y su efecto depende del tiempo que la concentración libre se man
 | Parámetro | Valor |
 | --- | --- |
 | Absorción | Oral; se reduce con alimentos [1,2] |
-| Concentración máxima | Aproximadamente 0,5 a 1 hora [1] |
+| Concentración máxima | Aproximadamente 1 a 1,5 horas [1] |
 | Unión a proteínas | Alta, principalmente albúmina [1] |
 | Metabolismo | Hepático parcial [1] |
 | Semivida | Aproximadamente 0,7 horas [1] |
@@ -98,3 +98,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Dicloxacilina](/vademecum/dicloxacilina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Dicloxacillin sodium capsule [Internet]. Bethesda (MD): NLM; [actualizado 3 mar 2025; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04)

@@ -39,13 +39,13 @@ La atención farmacéutica de Levofloxacino se apoya en su clase (Fluoroquinolon
 El levofloxacino está indicado en adultos para [1]:
 
 - Sinusitis bacteriana aguda cuando otras opciones no son apropiadas.
-- Exacerbación aguda de bronquitis crónica.
-- Neumonía adquirida en la comunidad.
+- Exacerbación aguda de la enfermedad pulmonar obstructiva crónica, incluida la bronquitis, solo si otras opciones no son apropiadas.
+- Neumonía adquirida en la comunidad, solo si otras opciones no son apropiadas.
 - Infecciones complicadas de vías urinarias, incluida la pielonefritis.
 - Prostatitis bacteriana crónica.
-- Infecciones complicadas de piel y tejidos blandos.
-- Profilaxis de infecciones urinarias posquirúrgicas en algunos protocolos.
-- Infecciones por micobacterias en esquemas combinados.
+- Infecciones complicadas de piel y tejidos blandos, solo si otras opciones no son apropiadas.
+- Cistitis no complicada, solo si otras opciones no son apropiadas.
+- Ántrax por inhalación: profilaxis después de la exposición y tratamiento.
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -59,7 +59,7 @@ En infecciones urinarias complicadas, la elección debe guiarse por el antibiogr
 
 ## Situación regulatoria
 
-- Colombia: el CUM registra levofloxacino en tabletas, solución oral y solución inyectable [4].
+- Colombia: el CUM registra levofloxacino en tabletas, solución inyectable y solución oftálmica [4].
 - Unión Europea: el levofloxacino está autorizado con advertencias sobre reacciones incapacitantes [1].
 - Estados Unidos: la FDA mantiene alertas sobre tendinopatía, neuropatía y otros efectos graves [2].
 
@@ -118,3 +118,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Levofloxacino](/vademecum/levofloxacino), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Levofloxacino Cinfa 500 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/75614/FT_75614.html](https://cima.aemps.es/cima/dochtml/ft/75614/FT_75614.html)
+2. National Library of Medicine (US). DailyMed: Levofloxacin tablet, film coated (etiqueta de la FDA con recuadro de advertencia sobre reacciones adversas graves) [Internet]. Bethesda (MD): NLM; [actualizado 9 nov 2026; citado 17 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5)
+3. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.

@@ -34,7 +34,7 @@ No se usa en caso de [1]:
 
 - Alergia a sus componentes
 - Enfermedad grave del hígado (Child-Pugh C)
-- Tratamiento con atazanavir, atorvastatina, simvastatina, dabigatrán, productos con etinilestradiol (como algunos anticonceptivos) o inductores potentes como la rifampicina
+- Tratamiento con atazanavir, atorvastatina, simvastatina, dabigatrán, productos con etinilestradiol (como algunos anticonceptivos) o inductores potentes como la rifampicina, la carbamazepina, la fenitoína o la hierba de San Juan
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
@@ -56,7 +56,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 ## Cuidados durante el tratamiento
 
 - Antes de empezar te harán pruebas de hepatitis B: el tratamiento de la hepatitis C puede reactivarla [1].
-- Si usas anticonceptivos con etinilestradiol, cámbialos antes de empezar: están contraindicados con este tratamiento [1].
+- Si usas anticonceptivos con etinilestradiol, pide a tu médico otro método antes de empezar: están contraindicados con este tratamiento [1].
 - Si tienes diabetes, mide tu glucosa con más frecuencia: al tratar la hepatitis C, el control de la glucosa puede mejorar y la dosis de tus medicamentos puede necesitar ajuste [1].
 - Termina las semanas completas del tratamiento aunque te sientas bien: el resultado se confirma con una prueba de carga viral después de terminar.
 
@@ -91,7 +91,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -107,7 +107,7 @@ Los que contienen etinilestradiol están contraindicados. Pide un método altern
 
 Entre 8 y 16 semanas, según si hay cirrosis, tratamientos previos y otros factores.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Maviret 100 mg/40 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1171213001/FT_1171213001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Maviret 100 mg/40 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171213001/FT_1171213001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

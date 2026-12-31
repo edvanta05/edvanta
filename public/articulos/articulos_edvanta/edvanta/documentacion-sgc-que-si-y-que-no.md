@@ -1,313 +1,205 @@
 ---
 title: "Documentación de un SGC: qué sí documentar y qué no"
-meta_title: "Documentación de un SGC: guía de información documentada obligatoria y opcional"
-meta_description: "Guía para documentar tu sistema de gestión de calidad sin caer en la burocracia: información documentada obligatoria vs. opcional, formatos y control de versiones."
+meta_title: "Documentación ISO 9001: qué es obligatorio y qué no"
+meta_description: "Qué documentos y registros pide la ISO 9001, cuáles no son obligatorios, cómo decidir el resto y un ejemplo para una empresa de diez personas."
 slug: "/articulos/documentacion-sgc-que-si-y-que-no"
 canonical: "https://edvanta.co/articulos/documentacion-sgc-que-si-y-que-no"
 category: "Gestión de calidad"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-15"
-date_modified: "2026-10-28"
-reading_time: "11 minutos"
-og_title: "Documentación de un SGC: qué sí documentar y qué no"
-og_description: "Guía para documentar tu sistema de gestión de calidad sin caer en la burocracia: información documentada obligatoria vs. opcional, formatos y control de versiones."
+date_modified: "2026-12-31"
+reading_time: "9 minutos"
+og_title: "Documentación ISO 9001: qué es obligatorio y qué no"
+og_description: "Qué documentos y registros pide la ISO 9001, cuáles no son obligatorios, cómo decidir el resto y un ejemplo para una empresa de diez personas."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Gestión de calidad](/articulos?categoria=gestion-de-calidad) > Documentación de un SGC
-
-**Categoría:** Gestión de calidad
-**Autor:** Edvanta - Equipo editorial
+**Autor:** Edvanta · Equipo editorial
 **Publicación:** 15 de julio de 2026
-**Última actualización:** 15 de julio de 2026
-**Tiempo de lectura:** 11 minutos
 
 # Documentación de un SGC: qué sí documentar y qué no
 
-Uno de los mitos más persistentes sobre ISO 9001 es que exige montañas de papel. La realidad es la opuesta: la edición 2015 redujo drásticamente los requisitos documentales y los reemplazó por el concepto de "información documentada", que es más flexible y se adapta al tamaño y complejidad de cada organización. El problema no es la norma: es la costumbre de documentar de más por miedo a que el auditor encuentre algo que falte.
+**En un sistema de gestión de calidad se documenta lo que la norma pide de forma expresa y lo que tu organización necesita para trabajar bien. Nada más. La ISO 9001 no exige manual de calidad, organigrama ni un procedimiento escrito para cada tarea** [1].
 
-> **Aviso editorial:** Este artículo interpreta los requisitos de ISO 9001:2015 con fines educativos. La decisión sobre qué documentar debe basarse en el contexto, los riesgos y las necesidades reales de cada organización.
+El propio comité de la ISO lo resume bien: la norma pide un «sistema de calidad documentado», no un «sistema de documentos» [1].
+
+> **Sobre las ediciones.** La ISO publicó en 2026 una edición nueva de la ISO 9001. La lista de esta página sale de la guía oficial para la edición de 2015, que es pública. Los cambios de 2026 se concentran en otros temas [2], pero comprueba cada numeral en el texto vigente antes de una auditoría.
+
+## En resumen
+
+| ¿Se documenta? | Ejemplos |
+|---|---|
+| **Sí, siempre** | Alcance, política, objetivos y los registros que pide la norma |
+| **Sí, si hace falta** | Procedimientos, instrucciones, planes, formatos |
+| **No es obligatorio** | Manual de calidad, organigrama, mapa de procesos dibujado |
+| **Mejor no** | Lo que nadie usa y solo existe «por si el auditor lo pide» |
+
+## Si documentas en la industria farmacéutica
+
+Ahí mandan las Buenas Prácticas de Manufactura, que exigen más papel que la ISO. El [curso de buenas prácticas de documentación farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica), para químicos farmacéuticos, enseña a redactar y controlar documentos, registros de lote y registros electrónicos.
+
+- **Dura** 20 horas, en 30 clases a tu ritmo.
+- **Cuesta** COP 120.000 si compras al inscribirte o en los 7 días siguientes; después, COP 171.000.
+
+La primera unidad es gratis. El certificado es de educación informal: acredita la capacitación, no es un título.
 
 ## Tabla de contenido
 
-1. [Qué es la información documentada](#que-es-la-informacion-documentada)
-2. [Lo que ISO 9001 exige documentar](#lo-que-iso-9001-exige-documentar)
-3. [Lo que ISO 9001 NO exige documentar](#lo-que-iso-9001-no-exige-documentar)
-4. [Cómo decidir qué documentar más allá de lo obligatorio](#como-decidir-que-documentar-mas-alla-de-lo-obligatorio)
-5. [Formatos y estructuras: cómo organizar los documentos](#formatos-y-estructuras-como-organizar-los-documentos)
-6. [Control de versiones y aprobación](#control-de-versiones-y-aprobacion)
-7. [Documentación para pymes: menos es más](#documentacion-para-pymes-menos-es-mas)
-8. [Errores comunes en la documentación del SGC](#errores-comunes-en-la-documentacion-del-sgc)
-9. [Digital vs. papel: qué conviene hoy](#digital-vs-papel-que-conviene-hoy)
-10. [Preguntas frecuentes](#preguntas-frecuentes)
+1. [Dos palabras que conviene distinguir](#dos-palabras-que-conviene-distinguir)
+2. [Lo que sí](#lo-que-si-hay-que-documentar)
+3. [Lo que no](#lo-que-no-es-obligatorio)
+4. [Cómo decidir el resto](#como-decidir-el-resto)
+5. [Escribir y controlar](#como-escribir-y-controlar-los-documentos)
+6. [Una empresa pequeña](#ejemplo-una-empresa-de-diez-personas)
+7. [Si trabajas en salud o farmacia](#si-trabajas-en-salud-o-en-la-industria-farmaceutica)
+8. [Preguntas frecuentes](#preguntas-frecuentes)
 
-## Qué es la información documentada
+## Dos palabras que conviene distinguir
 
-ISO 9000 define la información documentada como aquella que una organización debe controlar y mantener, así como el medio que la contiene [1]. En palabras simples: es cualquier documento o registro que forma parte del SGC y que debe estar disponible, actualizado y protegido.
+La norma habla de «información documentada», que puede estar en papel, en un archivo, en una foto o en una muestra patrón [1]. Hay de dos tipos:
 
-La información documentada incluye dos categorías:
+- **La que se mantiene:** dice cómo se trabaja. Se actualiza. Es lo que llamamos *documento*.
+- **La que se conserva:** muestra lo que se hizo. No se modifica. Es lo que llamamos *registro*.
 
-- **Documentos que se mantienen actualizados:** política, objetivos, procedimientos, instructivos, planes. Describen lo que se debe hacer. Cambian cuando el proceso cambia.
-- **Registros que se conservan como evidencia:** formatos diligenciados, actas, informes, certificados. Demuestran lo que se hizo. No se actualizan: se archivan.
+Un formato en blanco es un documento. Cuando lo llenas, se vuelve un registro.
 
-La norma no exige un formato específico. Un procedimiento puede ser un video, un diagrama de flujo, una lista de verificación o un documento escrito. Un registro puede ser una hoja de cálculo, una base de datos, una foto o un correo electrónico. Lo importante es que cumpla su función: asegurar que el proceso se ejecute de forma consistente y que quede evidencia de ello.
+## Lo que sí hay que documentar
 
-## Lo que ISO 9001 exige documentar
+### Documentos que se mantienen
 
-La edición 2015 redujo los requisitos explícitos de documentación. Estos son los documentos y registros que la norma menciona de forma obligatoria:
+| Qué | Numeral (2015) |
+|---|---|
+| Alcance del sistema | 4.3 |
+| Lo necesario para apoyar la operación de los procesos | 4.4 |
+| Política de calidad | 5.2 |
+| Objetivos de calidad | 6.2 |
 
-### Información documentada que debe mantenerse (documentos)
+### Registros que se conservan
 
-| Requisito | Capítulo | Qué pide la norma |
-|---|---|---|
-| Alcance del SGC | 4.3 | Documentar el alcance, incluyendo los límites, la aplicabilidad y la justificación de cualquier exclusión |
-| Política de calidad | 5.2.2 | Mantener la política como información documentada |
-| Objetivos de calidad | 6.2.1 | Mantener información documentada sobre los objetivos de calidad |
-| Planificación operacional | 8.1 | La información documentada necesaria para tener confianza en que los procesos se ejecutan según lo planificado |
+| Qué | Numeral (2015) |
+|---|---|
+| Que los procesos se hacen según lo planeado | 4.4 |
+| Que los equipos de medición son aptos, y con qué se calibran si no hay patrón | 7.1.5 |
+| Competencia de las personas | 7.2 |
+| Revisión de los requisitos del producto o servicio | 8.2.3 |
+| Diseño y desarrollo: planeación, entradas, controles, salidas y cambios | 8.3.2 a 8.3.6 |
+| Evaluación, selección y seguimiento de proveedores | 8.4.1 |
+| Identificación única, cuando se exige trazabilidad | 8.5.2 |
+| Bienes del cliente o del proveedor perdidos o dañados | 8.5.3 |
+| Cambios en la producción y quién los autorizó | 8.5.6 |
+| Liberación del producto y quién la autorizó | 8.6 |
+| Salidas no conformes y qué se hizo con ellas | 8.7 |
+| Resultados del desempeño | 9.1.1 |
+| Programa y resultados de auditoría interna | 9.2.2 |
+| Revisión por la dirección | 9.3.3 |
+| No conformidades y acciones correctivas | 10.2.2 |
 
-### Información documentada que debe conservarse (registros)
+*Fuente: guía del comité ISO/TC 176* [1].
 
-| Requisito | Capítulo | Qué pide la norma |
-|---|---|---|
-| Evidencia de competencia | 7.2 | Registros de educación, formación, habilidades y experiencia del personal |
-| Evidencia de trazabilidad | 8.5.2 | Registros que permitan trazar el producto o servicio cuando la trazabilidad sea un requisito |
-| Propiedad del cliente | 8.5.3 | Registros de pérdida, deterioro o uso inadecuado de bienes del cliente |
-| Control de cambios | 8.5.6 | Registros de los cambios en la producción o prestación del servicio, incluyendo autorización |
-| Liberación de productos | 8.6 | Evidencia de conformidad con criterios de aceptación y trazabilidad a la persona que autoriza la liberación |
-| No conformidades | 10.2.2 | Naturaleza de las NC, acciones tomadas, resultados de acciones correctivas |
-| Evaluación del desempeño | 9.1.1 | Resultados del seguimiento, medición, análisis y evaluación |
-| Auditoría interna | 9.2.2 | Evidencia del programa de auditoría y sus resultados |
-| Revisión por la dirección | 9.3.3 | Evidencia de los resultados de la revisión por la dirección |
+Si tu empresa no diseña productos, los registros de diseño no te aplican. Explícalo en el alcance.
 
-### Lo que la norma pide pero no especifica formato
+## Lo que no es obligatorio
 
-La norma dice que la organización debe determinar la información documentada necesaria para la eficacia del SGC. Esto incluye:
+Todo esto puede ser útil, pero la norma no lo exige como tal [1]:
 
-- Procedimientos para los procesos clave (la norma ya no exige seis procedimientos obligatorios como en la versión 2008).
-- Instructivos de trabajo cuando su ausencia afectaría la calidad.
-- Formatos para registrar datos de los procesos.
-- Planes de calidad, planes de control, planes de auditoría.
-- Especificaciones de producto o servicio.
+- manual de calidad;
+- organigrama;
+- mapas y diagramas de proceso;
+- procedimientos e instrucciones de trabajo;
+- lista de proveedores aprobados;
+- planes de calidad y de inspección;
+- plan estratégico;
+- formatos.
 
-La decisión de qué documentar en esta categoría depende de la organización. La norma da libertad, pero también responsabilidad: si algo sale mal por falta de documentación, la organización es responsable.
+Ojo con la conclusión apresurada. Que no te exijan el procedimiento no significa que puedas dejar de hacer la actividad. Sin procedimiento de auditoría interna puedes vivir; sin auditorías, no.
 
-## Lo que ISO 9001 NO exige documentar
+Y si decides tener el documento, tienes que controlarlo igual que los demás.
 
-Tanto o más importante que saber qué documentar es saber qué no hace falta documentar. Estos son los documentos que muchas organizaciones crean por costumbre o por mala interpretación de la norma, pero que no son obligatorios:
+## Cómo decidir el resto
 
-- **Manual de calidad.** La edición 2015 eliminó el requisito explícito de un manual de calidad. Muchas organizaciones lo mantienen por utilidad (como documento paraguas que describe el SGC), pero no es obligatorio.
-- **Procedimiento documentado de control de documentos.** La norma pide controlar la información documentada, pero no exige un procedimiento escrito para hacerlo.
-- **Procedimiento documentado de control de registros.** Misma lógica: debes controlarlos, pero no necesitas un procedimiento escrito.
-- **Procedimiento documentado de auditoría interna.** Debes auditar, pero el procedimiento puede ser un diagrama de flujo, una lista de verificación o un acuerdo verbal en una organización pequeña.
-- **Procedimiento documentado de control de producto no conforme.** Debes controlar el producto no conforme, pero el cómo documentarlo depende de ti.
-- **Procedimiento documentado de acciones correctivas.** Debes tomar acciones correctivas, pero no necesitas un procedimiento escrito si el equipo sabe cómo hacerlo.
-- **Procedimiento documentado de acciones preventivas.** La edición 2015 eliminó este requisito porque el pensamiento basado en riesgos lo reemplaza.
-- **Perfiles de cargo por escrito.** La norma pide definir responsabilidades y autoridades, pero no exige un documento de descripción de cargo.
-- **Organigrama.** No es obligatorio, aunque muchas organizaciones lo incluyen porque ayuda a entender la estructura.
+La cantidad de documentos depende del tamaño y la actividad de la organización, de lo complejos que sean sus procesos y de qué tan competente es su gente [1]. Pregúntate:
 
-### La regla de oro
+1. ¿Qué pasa si alguien lo hace de memoria y se equivoca? Si alguien sale lastimado o el producto falla, escríbelo.
+2. ¿Solo una persona sabe hacerlo? Escríbelo antes de sus vacaciones.
+3. ¿El orden de los pasos importa? Escríbelo, o mejor, dibújalo.
+4. ¿El error se repite? Quizá falte la instrucción. O quizá exista y nadie la entienda.
+5. ¿Lo exige una ley, un cliente o un permiso? Escríbelo aunque la ISO no lo pida.
 
-Si un documento no ayuda a que el proceso funcione mejor, no lo crees. Cada documento debe tener un propósito claro. Si el propósito es "por si el auditor lo pide", estás generando burocracia.
+Si respondes que no a todo, no lo documentes. Un documento de más también cuesta: alguien tiene que leerlo, actualizarlo y controlarlo.
 
-## Cómo decidir qué documentar más allá de lo obligatorio
+## Cómo escribir y controlar los documentos
 
-Para decidir si un proceso necesita un procedimiento documentado, un instructivo o un formato, hazte estas preguntas:
+### Un procedimiento que se deje leer
 
-1. **¿La ausencia de este documento podría afectar la conformidad del producto o servicio?** Si la respuesta es sí, documéntalo. Ejemplo: el procedimiento de calibración de equipos de medición.
+- Empieza por **para qué sirve** y **a quién le toca**.
+- Usa verbos: «pese», «registre», «avise».
+- Escribe con quien hace el trabajo.
+- Pon una foto donde una frase no alcance.
+- Di qué hacer **si algo sale mal**. Es lo que la persona va a buscar.
 
-2. **¿El proceso depende de una sola persona que, si se va, se lleva el conocimiento?** Si la respuesta es sí, documéntalo. Ejemplo: cómo se configura una máquina específica.
+*Antes:* «El responsable del proceso deberá asegurar la conformidad de los elementos de entrada mediante la verificación de los criterios establecidos».
+*Después:* «Antes de recibir la caja, revise que el número de lote coincida con el certificado. Si no coincide, no la reciba y avise a Calidad».
 
-3. **¿El proceso tiene pasos críticos que deben ejecutarse en un orden exacto?** Si la respuesta es sí, documéntalo. Ejemplo: el procedimiento de arranque y parada de un reactor.
+### Control sin enredos
 
-4. **¿El proceso ha tenido errores recurrentes por falta de estandarización?** Si la respuesta es sí, documéntalo. Ejemplo: el instructivo de embalaje para evitar daños en transporte.
+- que cada documento tenga nombre, versión, fecha y quién lo aprobó;
+- que la versión vigente esté donde se trabaja;
+- que la vieja no se pueda usar por error;
+- que haya copia de seguridad;
+- que quede claro quién puede cambiarlo.
 
-5. **¿El proceso es nuevo y el equipo no tiene experiencia?** Si la respuesta es sí, documéntalo. Ejemplo: el procedimiento para usar un nuevo software de gestión.
+La pirámide clásica de política, procedimientos, instrucciones y registros es una forma de ordenarlos. No es la única ni es obligatoria: la guía ISO 10013 deja que cada organización escoja su estructura [3].
 
-Si la respuesta a todas estas preguntas es no, probablemente no necesitas documentar ese proceso. Confía en la competencia de tu equipo.
+## Ejemplo: una empresa de diez personas
 
-## Formatos y estructuras: cómo organizar los documentos
+*Caso ficticio.* Un taller de empaques tiene:
 
-No hay un formato único correcto, pero sí hay buenas prácticas que facilitan el uso y el control:
+- una hoja con el alcance, la política y tres objetivos;
+- un diagrama de sus cinco procesos;
+- cuatro instrucciones de una página, con fotos, pegadas junto a cada máquina;
+- una carpeta compartida con seis formatos;
+- una tabla de proveedores;
+- las actas de una auditoría interna y una revisión de la gerencia al año.
 
-### Jerarquía documental típica
+Cabe en una carpeta. Antes tenía un manual de ochenta páginas copiado de otra empresa. En la auditoría le preguntaron por un procedimiento que describía un laboratorio que no existía.
 
-```
-Nivel 1: Política y objetivos de calidad
-  Nivel 2: Mapa de procesos y procedimientos
-    Nivel 3: Instructivos de trabajo, guías, planes
-      Nivel 4: Formatos y registros
-```
+## Si trabajas en salud o en la industria farmacéutica
 
-Esta pirámide ayuda a visualizar que los documentos de niveles inferiores deben ser consistentes con los de niveles superiores. Un instructivo de trabajo no puede contradecir el procedimiento del que depende.
+Aquí la respuesta cambia. La ISO 9001 da libertad, pero otras normas son obligatorias y sí piden procedimientos escritos. En la fabricación de medicamentos, las Buenas Prácticas de Manufactura adoptadas por la Resolución 1160 de 2016 los exigen para muchas actividades, por ejemplo el manejo de quejas y el retiro de producto [4].
 
-### Estructura de un procedimiento
-
-Un procedimiento efectivo suele incluir:
-
-1. **Objetivo:** qué se busca lograr con este procedimiento.
-2. **Alcance:** a qué áreas, procesos o productos aplica.
-3. **Definiciones:** términos que necesitan aclaración.
-4. **Responsabilidades:** quién hace qué.
-5. **Desarrollo:** los pasos del procedimiento, en orden lógico.
-6. **Documentos de referencia:** otros documentos del SGC relacionados.
-7. **Registros:** qué formatos se generan al aplicar el procedimiento.
-8. **Control de cambios:** historial de versiones.
-
-### Estructura de un instructivo de trabajo
-
-Un instructivo es más detallado que un procedimiento. Describe cómo ejecutar una tarea específica. Debe ser:
-
-- **Visual:** usa fotos, diagramas, capturas de pantalla. Una imagen explica más que un párrafo.
-- **Paso a paso:** enumera las acciones en el orden exacto.
-- **Con criterios de aceptación:** indica cómo saber si el paso se hizo bien. Ejemplo: "apretar hasta que el torquímetro marque 25 Nm".
-- **Con advertencias de seguridad y calidad:** señala qué puede fallar y cómo evitarlo.
-
-### Estructura de un formato (registro)
-
-Un formato debe ser:
-
-- **Autoexplicativo:** cualquier persona debe entender qué información va en cada campo.
-- **Con espacio para identificación:** fecha, responsable, firma si aplica.
-- **Con trazabilidad:** código del formato, versión, número consecutivo si es necesario.
-- **Simple:** si un formato tiene 20 campos y solo se usan 5, sobran 15.
-
-## Control de versiones y aprobación
-
-El control de la información documentada es uno de los requisitos que más hallazgos genera en auditorías. La norma pide que la organización asegure que:
-
-- Los documentos estén disponibles donde se necesitan.
-- Los documentos estén protegidos contra pérdida, uso inadecuado o alteración.
-- Los documentos se revisen y aprueben antes de su uso.
-- Las versiones obsoletas se retiren de los puntos de uso.
-- Los cambios se identifiquen (control de versiones).
-
-### Sistema de control de versiones
-
-Un sistema simple y efectivo:
-
-- **Versión numérica:** 01, 02, 03... para cambios mayores (cambio en el proceso).
-- **Versión decimal:** 01.1, 01.2... para cambios menores (corrección de redacción, actualización de un dato).
-- **Fecha de vigencia:** desde cuándo aplica esta versión.
-- **Historial de cambios:** tabla al final del documento con versión, fecha, descripción del cambio y responsable.
-
-### Aprobación
-
-Cada documento debe tener evidencia de aprobación antes de su uso. La aprobación puede ser:
-
-- Firma física en la copia controlada.
-- Firma digital en el sistema documental.
-- Registro en un acta de reunión donde se aprobó el documento.
-- Correo electrónico del responsable autorizando la publicación.
-
-Lo importante es que se pueda demostrar quién aprobó, qué aprobó y cuándo.
-
-### Distribución y acceso
-
-- **Documentos controlados:** los que forman parte del SGC. Deben estar identificados como tales (marca de agua, sello, pie de página) y solo la versión vigente debe estar en los puntos de uso.
-- **Documentos no controlados:** copias informativas que no se actualizan. Deben estar identificadas como "copia no controlada" para evitar que alguien las use como referencia.
-- **Documentos obsoletos:** deben retirarse de los puntos de uso. Si se conservan por algún motivo (histórico, legal), deben identificarse claramente como obsoletos.
-
-## Documentación para pymes: menos es más
-
-Una pyme de 10 personas no necesita la misma estructura documental que una multinacional de 5.000. La norma lo reconoce y permite adaptar la documentación al tamaño y complejidad de la organización.
-
-### Lo mínimo que una pyme debería tener
-
-- Política de calidad (una página).
-- Objetivos de calidad (una página, puede estar en la misma hoja que la política).
-- Alcance del SGC (un párrafo).
-- Mapa de procesos (un diagrama simple).
-- Procedimientos para los procesos clave (los que, si fallan, afectan al cliente).
-- Formatos para los registros obligatorios.
-- Matriz de riesgos (una hoja de cálculo).
-- Plan de auditoría interna y sus informes.
-- Acta de revisión por la dirección.
-
-Todo esto puede caber en una carpeta compartida de Google Drive o en un cuaderno de actas, siempre que esté controlado.
-
-### Lo que una pyme NO debería hacer
-
-- Copiar la documentación de una empresa grande. Un procedimiento de 20 páginas para una pyme de 5 personas es burocracia pura.
-- Crear documentos que nadie va a leer. Si el dueño y los dos empleados saben cómo se hace el trabajo, un instructivo de 10 páginas no aporta valor.
-- Comprar un software de gestión documental costoso. Google Drive, SharePoint o una carpeta en red con permisos de solo lectura para el equipo y edición para el responsable de calidad funciona perfectamente.
-
-## Errores comunes en la documentación del SGC
-
-1. **Documentar de más por miedo al auditor.** El auditor no califica por peso de la carpeta. Califica por eficacia del sistema. Una pyme con 10 documentos bien usados puede obtener mejor resultado que una empresa con 100 documentos que nadie lee.
-
-2. **Escribir procedimientos que no reflejan la realidad.** Si el procedimiento dice que se hace A, B y C pero en la práctica se hace A, C y B, el procedimiento no sirve. O cambias el procedimiento o cambias la práctica. Pero no tengas un documento que miente.
-
-3. **Usar lenguaje incomprensible.** "El responsable del proceso deberá asegurar la conformidad de los elementos de entrada mediante la verificación de los criterios establecidos en la documentación aplicable" es una forma complicada de decir "revisa que lo que recibes cumpla lo que dice la especificación". Escribe para quien va a leer el documento.
-
-4. **No controlar las copias impresas.** Si un operario tiene una versión impresa de un procedimiento y no sabes si es la vigente, tienes un problema de control documental. La solución puede ser eliminar las copias impresas y usar solo acceso digital.
-
-5. **Formatos que nadie llena o que se llenan por llenar.** Si un formato tiene campos que siempre quedan vacíos, elimínalos. Si un formato se llena después de que el trabajo ya se hizo (y no durante), no está sirviendo como control.
-
-6. **No actualizar los documentos cuando cambia el proceso.** El procedimiento se actualizó en 2022, el proceso cambió en 2024 y el documento sigue diciendo lo de 2022. Cuando el auditor pregunte, la respuesta "es que no hemos tenido tiempo de actualizarlo" no es aceptable.
-
-7. **Falta de respaldo.** Si toda la documentación del SGC está en el computador de una persona y ese computador falla, perdiste el sistema. Respalda en la nube o en un servidor.
-
-## Digital vs. papel: qué conviene hoy
-
-La pandemia de 2020 aceleró la digitalización de los SGC. Hoy, la mayoría de las organizaciones pueden operar con documentación 100% digital.
-
-### Ventajas de la documentación digital
-
-- **Acceso remoto:** el equipo puede consultar documentos desde cualquier lugar. Vital para trabajo híbrido y auditorías remotas.
-- **Control de versiones automático:** sistemas como SharePoint, Google Drive o gestores documentales especializados evitan que alguien use una versión obsoleta.
-- **Trazabilidad de cambios:** queda registro de quién modificó qué y cuándo.
-- **Firma digital:** agiliza aprobaciones sin imprimir, firmar y escanear.
-- **Búsqueda rápida:** encontrar un documento por palabra clave en lugar de revisar carpetas físicas.
-- **Respaldo automático:** la nube protege contra pérdida de información.
-
-### Cuándo el papel sigue siendo necesario
-
-- Procesos en áreas sin acceso a computadores (piso de planta, bodega, campo).
-- Requisitos regulatorios que exigen firma manuscrita (algunos sectores farmacéuticos y de alimentos).
-- Registros que deben completarse en tiempo real durante la operación (una tablet resistente puede reemplazar el papel, pero no siempre es viable).
-
-Si usas papel, asegúrate de que los formatos estén controlados (código, versión), que se distribuyan de forma controlada y que las versiones obsoletas se retiren.
+En ese mundo, «no lo documenté porque la ISO no lo pide» no es una respuesta. Si te interesa el tema, tenemos un [curso de buenas prácticas de documentación farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica), de pago y con la primera unidad gratis, y un artículo sobre los [principios ALCOA](/articulos/principios-alcoa-integridad-datos).
 
 ## Preguntas frecuentes
 
 ### ¿Necesito un manual de calidad?
 
-No es obligatorio desde la edición 2015. Sin embargo, muchas organizaciones lo mantienen porque sirve como documento de presentación del SGC ante clientes, auditores y nuevo personal. Si decides tenerlo, que sea un documento útil, no un ladrillo de 100 páginas que repite la norma.
+La ISO 9001 no lo exige. Haz uno si te sirve para explicar el sistema a clientes o a personas nuevas. Cinco páginas claras valen más que ochenta copiadas.
 
-### ¿Cuántos procedimientos documentados necesito?
+### ¿Cuántos procedimientos debo tener?
 
-Los que tu organización determine que son necesarios para la eficacia del SGC. No hay un número mágico. Una organización pequeña puede funcionar con 5 procedimientos; una grande puede necesitar 30. La pregunta no es cuántos, sino si los que tienes se usan y aportan valor.
+No hay un número. La norma no pide una cantidad ni una lista fija.
 
-### ¿Puedo tener mi SGC completamente en digital?
+### ¿Puedo tener todo en digital?
 
-Sí. La norma no exige papel. Puedes tener tu política en un PDF, tus procedimientos en Google Docs, tus registros en hojas de cálculo y tus actas en correos electrónicos. Lo importante es que estén controlados (acceso, versiones, respaldo) y disponibles cuando se necesiten.
+Sí, la norma admite cualquier medio. Controla quién edita, guarda copias y comprueba de vez en cuando que se puedan recuperar.
 
 ### ¿Qué hago con los documentos obsoletos?
 
-Retíralos de los puntos de uso para evitar que alguien los use por error. Si necesitas conservarlos (por requisitos legales, históricos o de trazabilidad), identifícalos claramente como "OBSOLETO" y guárdalos en un archivo separado.
+Retíralos de donde se trabaja. Si debes guardarlos por ley o como historia, márcalos como obsoletos.
 
-### ¿Cada cuánto debo revisar los documentos?
+### ¿Cada cuánto se revisan los documentos?
 
-La norma no establece una frecuencia. La práctica recomendada es revisar cada documento al menos una vez al año, o antes si ocurre un cambio en el proceso, una no conformidad relacionada o una observación de auditoría. La revisión por la dirección es un buen momento para confirmar que la documentación sigue siendo adecuada.
+La norma no fija un plazo. Revísalos cuando cambie el proceso, cuando haya un error relacionado o cuando alguien diga «eso ya no se hace así».
 
----
+### ¿Tengo que reescribir todo por la edición de 2026?
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
+No. Compara y cambia lo necesario. Te explicamos [qué cambió entre 2015 y 2026](/articulos/iso-9001-2015-vs-2026).
 
-**Referencias:**
+## Referencias
 
-[1] ISO 9000:2015. Sistemas de gestión de la calidad — Fundamentos y vocabulario. Apartado 3.8.6: Información documentada.
-
-[2] ISO 9001:2015. Sistemas de gestión de la calidad — Requisitos. Capítulo 7.5: Información documentada.
-
-[3] ISO 9001:2015, Anexo A.5. Aclaración sobre la información documentada.
-
-[4] ISO/TC 176/SC 2. (2016). *Guidance on the requirements for documented information of ISO 9001:2015*.
-
-## Fuentes y recursos
-
-- [ISO 9001: gestión de la calidad](https://www.iso.org/iso-9001-quality-management.html)
-
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+1. ISO/TC 176/SC 2. Guidance on the requirements for documented information of ISO 9001:2015. N1286 [Internet]. Ginebra: ISO; [citado 31 dic 2026]. Disponible en: [committee.iso.org](https://committee.iso.org/files/live/sites/isoorg/files/archive/pdf/en/documented_information.pdf)
+2. International Organization for Standardization. ISO 9001:2026: quality management systems — requirements. 6.ª ed., versión comparada con la edición de 2015 [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/iso/iso-9001-2026/c316fa268ff7409e8d2bc1dfa586a014/redline-iso-9001-2026.pdf)
+3. International Organization for Standardization. ISO 10013:2021: quality management systems — guidance for documented information. 1.ª ed. [Internet]. Ginebra: ISO; 2021 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/iso/iso-10013-2021/0b8f9e4e0bd74194a1e183d65e3c3f9b/iso-10013-2021.pdf)
+4. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)

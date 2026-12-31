@@ -5,7 +5,7 @@ El cabozantinib es una terapia dirigida oral: un inhibidor de varias tirosina ci
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la diarrea, el cansancio y las náuseas, entre otros.
-> - Mostró efectos teratogénicos en animales: no se usa en el embarazo y se debe usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - Mostró efectos teratogénicos en animales: no se usa en el embarazo, y mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después.
 
 ## Para qué sirve el cabozantinib
 
@@ -67,7 +67,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Mostró efectos teratogénicos en animales: no se usa en el embarazo y se debe usar anticoncepción eficaz durante el tratamiento y unos meses después. La lactancia debe interrumpirse durante el tratamiento [1].
+Mostró efectos teratogénicos en animales: no se usa en el embarazo, y mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 4 meses después. Las pastillas anticonceptivas pueden no bastar: se suma un método de barrera. No se debe amamantar durante el tratamiento ni hasta al menos 4 meses después [1].
 
 ## Cabozantinib en Colombia
 
@@ -104,7 +104,7 @@ Si faltan menos de 12 horas para la siguiente, no la tomes. Nunca tomes dosis do
 
 En cáncer de riñón avanzado puede combinarse con nivolumab.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Cabometyx 20 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1161136002/FT_1161136002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cabometyx 20 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1161136002/FT_1161136002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

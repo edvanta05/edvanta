@@ -126,6 +126,7 @@ export default {
           filas: [
             ['Litio', 'Aumenta las concentraciones de litio y su toxicidad', 'Monitorizar el litio [1]'],
             ['Otros antihipertensivos', 'Potencian la hipotensión', 'Ajustar y vigilar [1]'],
+            ['Sales de potasio o ahorradores de potasio en quien toma IECA, ARA-II o aliskirén', 'Alteran el equilibrio del potasio', 'Evitar la combinación [1]'],
             ['Relajantes musculares', 'Potencian el bloqueo neuromuscular', 'Vigilar [1]'],
             ['Corticosteroides, ACTH, anfotericina, penicilina G, salicilatos', 'Aumentan la pérdida de potasio', 'Monitorizar el potasio [1]'],
             ['Antidepresivos, antipsicóticos, antiepilépticos', 'Pueden aumentar la hiponatremia', 'Vigilar el sodio [1]'],

@@ -68,6 +68,10 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Si tienes hepatitis C, avísalo: hay reportes de empeoramiento [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Lleva contigo la tarjeta de información para el paciente y muéstrala en urgencias o en cualquier consulta [1].
+- Se han notificado linfomas y otros cánceres, incluidos los de piel, en personas que usan este grupo de medicamentos: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
+- Si lo recibes durante el embarazo, avisa al pediatra: no se recomiendan las vacunas vivas, como la BCG, en el bebé durante las 16 semanas siguientes a tu última dosis; si lo usas mientras lactas, pregunta también antes de vacunarlo [1].
+- Si no has tenido varicela y estuviste cerca de alguien enfermo, llama a tu especialista: puede ser necesario interrumpir el tratamiento por un tiempo [1].
+- Si eres alérgico al látex, avisa antes de usarlo: el capuchón de la aguja puede contenerlo [1].
 
 ## Embarazo y lactancia
 
@@ -102,7 +106,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -118,7 +122,7 @@ Puede conservarse hasta 25 °C una sola vez y por máximo 4 semanas. Si estuvo a
 
 Sí. En artritis reumatoide se usa solo o combinado con metotrexato, según lo indique el especialista.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Enbrel 50 mg solución inyectable en plumas precargadas, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/99126020/FT_99126020.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enbrel 50 mg solución inyectable en plumas precargadas [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99126020/FT_99126020.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

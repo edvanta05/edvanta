@@ -58,6 +58,7 @@ Busca atención de inmediato si tienes [1]:
 - Ronchas, enrojecimiento, dolor en el pecho o dificultad para respirar durante la infusión
 - Diarrea intensa con dolor abdominal o fiebre
 - Dolor, ardor, enrojecimiento o hinchazón en el sitio de la vena durante o después de la infusión: avisa de inmediato al personal de enfermería
+- Visión borrosa o pérdida de visión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -70,7 +71,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 2 meses después; los hombres también deben usar anticoncepción durante el tratamiento y unos meses después. La lactancia debe interrumpirse durante el tratamiento [1].
+Puede dañar al feto. Se debe usar anticoncepción eficaz durante el tratamiento y después: 2 meses las mujeres y 4 meses los hombres. La lactancia debe interrumpirse durante el tratamiento [1].
 
 ## Docetaxel en Colombia
 
@@ -115,7 +116,7 @@ Para reducir la retención de líquidos y las reacciones alérgicas, que son fre
 
 Consulta de inmediato a urgencias o a tu servicio de oncología: con las defensas bajas, la fiebre puede ser una emergencia.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Docetaxel Glenmark 20 mg/1 ml concentrado para solución para perfusión EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/85174/FT_85174.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Docetaxel Glenmark 20 mg/1 ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/85174/FT_85174.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

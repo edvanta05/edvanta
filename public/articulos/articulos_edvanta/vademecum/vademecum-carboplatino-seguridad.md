@@ -46,6 +46,15 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Mielosupresión: leucopenia, neutropenia y trombocitopenia, dependientes de la dosis y de la función renal [1].
+- Las vacunas de virus vivos no se administran durante el tratamiento: infecciones graves o mortales. La de la fiebre amarilla está contraindicada [1].
+- Nefrotoxicidad y ototoxicidad acumulativas con aminoglucósidos [1].
+- Audiometría antes de iniciar y durante el tratamiento; la pérdida auditiva puede ser más marcada en niños [1].
+- Reacciones alérgicas, incluida la anafilaxia: tener a mano el equipo para tratarlas [1].
+- Síndrome hemolítico urémico (suspender al primer signo), enfermedad venooclusiva hepática, lisis tumoral y leucemia o mielodisplasia años después [1].
+- Embarazo: puede causar daño fetal. Anticoncepción eficaz durante el tratamiento y al menos 7 meses después en mujeres y 4 meses en hombres. No amamantar hasta 1 mes después de la última dosis [1].
+- Contar con instalaciones para tratar las complicaciones [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -53,6 +62,12 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Aminoglucósidos | Nefrotoxicidad y ototoxicidad acumulativas | Precaución, sobre todo en insuficiencia renal [1] |
+| Diuréticos del asa (furosemida) | Nefrotoxicidad y ototoxicidad acumulativas | Valorar la combinación y vigilar [1] |
+| Vacuna de la fiebre amarilla | Enfermedad vacunal generalizada, que puede ser mortal | Contraindicada [1] |
+| Otras vacunas de virus vivos | Enfermedad sistémica, que puede ser mortal | No administrar [1] |
+| Fenitoína, fosfenitoína | Bajan los niveles de fenitoína: riesgo de convulsiones | No se recomienda la combinación [1] |
+| Anticoagulantes orales | Efecto variable | Controlar el INR con más frecuencia [1] |
+| Ciclosporina, tacrolimus, sirolimus | Inmunosupresión excesiva | Valorar la combinación [1] |
 | Material con aluminio | Precipitado y pérdida de potencia | No usarlo en la preparación ni la administración [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -62,6 +77,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Lo más frecuente es la disminución de plaquetas, defensas y glóbulos rojos. También son frecuentes las náuseas, el vómito, las alteraciones de electrolitos como el magnesio, los cambios en la función del riñón y el hormigueo en manos y pies [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Sangrados, moretones o puntos rojos en la piel
+- Ronchas, picor o dificultad para respirar durante la infusión, sobre todo después de varios ciclos
+- Zumbido en los oídos o pérdida de audición
+- Orina escasa u oscura
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -96,3 +117,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Carboplatino](/vademecum/carboplatino), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Carboplatino Pharmacia 10 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62123/FT_62123.html](https://cima.aemps.es/cima/dochtml/ft/62123/FT_62123.html)

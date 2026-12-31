@@ -1,53 +1,59 @@
-**El 16 de octubre de 2026, la FDA de Estados Unidos aprobó Brytly (apraclonidina en solución oftálmica al 0,125 %), de Alcon, la primera gota para los ojos de venta libre que contiene apraclonidina.** Está indicada para aliviar el enrojecimiento ocular por irritaciones menores, como la resequedad o el polvo, en adultos y niños desde los 12 años.
+Brytly, una gota de apraclonidina al 0,125 % de Alcon, es la nueva opción de venta libre en Estados Unidos para el ojo rojo por irritaciones menores. La FDA la aprobó el 16 de octubre de 2026 para adultos y niños desde los 12 años [1]. En Colombia no tiene registro sanitario [2].
 
-## Lo que aprobó la FDA
+> **En resumen**
+> - Es la primera gota sin fórmula con apraclonidina en ese país.
+> - Se usa una gota cada 12 horas, máximo dos veces al día.
+> - Alivia el color rojo, no la causa. Con dolor o cambios en la visión no se debe usar para «esperar a ver».
+> - En la droguería colombiana, las gotas para el enrojecimiento llevan otros principios activos.
 
-- **Producto:** Brytly, apraclonidina en solución oftálmica al 0,125 %.
-- **Para qué:** el enrojecimiento de los ojos causado por irritaciones menores, como resequedad o polvo.
-- **Para quién:** adultos y niños de 12 años o más.
-- **Cómo se usa:** no más de dos veces al día.
-- **Venta:** sin fórmula médica (de venta libre en Estados Unidos).
+## ¿Qué aprobó la FDA?
 
-## Por qué es novedad
+La FDA la autorizó para el enrojecimiento causado por irritaciones menores, como resequedad o polvo [1]. La etiqueta da estas instrucciones [3]:
 
-La apraclonidina ya existía, pero en concentraciones más altas y con fórmula médica: se usa para bajar la presión dentro del ojo en pacientes con glaucoma o en algunas cirugías láser. Brytly es la primera gota de venta libre con este principio activo, a una concentración más baja.
+- Retirar los lentes de contacto antes de la gota y esperar 10 minutos para volver a ponerlos. El producto contiene cloruro de benzalconio.
+- Dejar cinco minutos entre esta y otra gota.
+- No usarla en menores de 12 años.
+- Preguntar antes a un profesional si hay embarazo o lactancia.
+- Suspenderla y consultar si hay dolor, cambios en la visión, o si el problema sigue más de tres días o empeora.
 
-## Por qué se ponen rojos los ojos
+## ¿Cómo funciona y en qué se diferencia de otras gotas?
 
-Según la FDA, el enrojecimiento se debe con mayor frecuencia a que los vasos sanguíneos de la superficie del ojo se hinchan o se dilatan. Puede deberse a resequedad, polvo, alergias, cansancio o lentes de contacto, pero también a infecciones o enfermedades que necesitan atención médica.
+El ojo se ve rojo porque los vasos de su superficie se hinchan [4]. Los descongestivos los contraen por un rato y el ojo se ve más blanco.
 
-## Precauciones que señala la FDA
+No todos actúan igual. La tetrahidrozolina y la nafazolina estimulan receptores alfa-1. Con el uso continuo pueden perder efecto y dejar un **enrojecimiento de rebote** al suspenderlas. Con la brimonidina en dosis baja, selectiva alfa-2, ese rebote se informó pocas veces [5]. Esa revisión la escribieron empleados del fabricante de la brimonidina, un dato que conviene tener en cuenta. Además, es anterior a Brytly y no la evaluó.
 
-- **Lentes de contacto:** retíralos antes de aplicar las gotas y espera al menos 10 minutos para volver a ponerlos.
-- **Otras gotas:** deja cinco minutos entre un producto y otro.
-- **Cuándo parar y consultar:** si hay dolor en el ojo, cambios en la visión, enrojecimiento o irritación que continúan, o si el problema dura más de tres días o empeora.
-- **Lee la etiqueta completa** del producto antes de usarlo.
+## ¿Cuándo un ojo rojo no es para el mostrador?
 
-## Un mensaje para el mostrador de la farmacia
+Detrás de un ojo rojo puede haber una conjuntivitis leve, pero también uveítis, glaucoma, escleritis o un trauma [6]. Estas señales cambian la conducta [4]:
 
-Un ojo rojo no siempre es algo menor. El dolor, la visión borrosa, la sensibilidad a la luz, la secreción abundante o un golpe en el ojo son señales para consultar, no para recomendar unas gotas. El auxiliar o el químico farmacéutico que conoce esas señales puede evitar que se retrase un diagnóstico.
+| Señal | Qué hacer |
+|---|---|
+| Herida penetrante, halos alrededor de las luces, náuseas, dolor de cabeza con visión borrosa | Urgencias |
+| Dolor, cambios en la visión, mucha sensibilidad a la luz | Consulta pronta; si duele y además ves mal, de inmediato |
+| Secreción amarilla o verdosa, posible cuerpo extraño | Consulta médica |
+| Toma anticoagulantes, o el enrojecimiento pasa de uno o dos días | Consulta médica |
 
-## Qué significa para Colombia
+Tres preguntas en la farmacia ayudan a separar los casos: ¿te duele?, ¿ves igual que siempre?, ¿usas lentes de contacto?
 
-La aprobación de la FDA aplica en Estados Unidos. En Colombia, la condición de venta de un medicamento (con o sin fórmula) la define su registro sanitario del INVIMA, que se consulta en la [base de registros](https://www.invima.gov.co/consulta-registros-sanitarios). Que un producto sea de venta libre en otro país no significa que lo sea aquí.
+## ¿Qué hay disponible en Colombia?
+
+El listado de medicamentos vigentes del INVIMA no incluye apraclonidina. Sí tiene varias gotas con nafazolina o tetrahidrozolina. La brimonidina aparece a 2 mg/mL, una concentración para el glaucoma, no para blanquear el ojo [2]. Confundirlas sería un error de dispensación.
+
+El dispensador debe orientar sobre el uso adecuado de los medicamentos de venta libre [7]. Con estas gotas, el consejo útil es corto: usarlas pocos días, no tapar un síntoma que dura y no compartir el frasco. La [falsificación de gotas oftálmicas](/articulos/fda-informa-sobre-versiones-falsificadas-de-gotas-oftalmicas) es otra razón para comprar solo en establecimientos autorizados.
 
 ## Preguntas frecuentes
 
-### ¿Qué es Brytly?
+### ¿Puedo comprar Brytly en Colombia?
 
-Es una gota oftálmica de apraclonidina al 0,125 %, aprobada por la FDA como de venta libre para el enrojecimiento ocular por irritaciones menores.
+No aparece en el listado de medicamentos vigentes consultado el 31 de diciembre de 2026 [2].
 
-### ¿Cuántas veces al día se puede usar?
+### ¿Sirve para la conjuntivitis?
 
-Según la FDA, no más de dos veces al día.
+No está aprobada para eso. Si hay secreción, dolor o contagio en la casa, se necesita un diagnóstico.
 
-### ¿Cuándo debo consultar por un ojo rojo?
+### ¿Puedo usar gotas para el ojo rojo todos los días?
 
-Si hay dolor, cambios en la visión, o si el enrojecimiento dura más de tres días o empeora.
-
-## Fuentes primarias
-
-- **FDA approves new nonprescription eye drop for relief of eye redness.** U.S. Food and Drug Administration (FDA). 16 de octubre de 2026. https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-new-nonprescription-eye-drop-relief-eye-redness (consultado el 12 de noviembre de 2026).
+No es buena idea. Algunas pierden efecto y el ojo se enrojece más al dejarlas [5]. Si las necesitas a diario, hay que buscar la causa.
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
 
@@ -55,3 +61,14 @@ Si hay dolor, cambios en la visión, o si el enrojecimiento dura más de tres d�
 
 - [La FDA informa sobre versiones falsificadas de gotas oftálmicas](/articulos/fda-informa-sobre-versiones-falsificadas-de-gotas-oftalmicas)
 - [Cómo reportar un efecto adverso de un medicamento](/articulos/como-reportar-efecto-adverso-medicamento)
+- [Curso de Servicio al Cliente y Comunicación con el Paciente](/curso-de-servicio-al-cliente)
+
+## Referencias
+
+1. U.S. Food and Drug Administration (FDA). FDA approves new nonprescription eye drop for relief of eye redness [Internet]. Silver Spring (MD): FDA; 16 oct 2026 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-new-nonprescription-eye-drop-relief-eye-redness)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+3. Brytly (apraclonidine hydrochloride) solution/drops [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; 30 oct 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a64eaf7f-448e-4def-bddc-f6919d06b357)
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Enrojecimiento de los ojos [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003031.htm)
+5. Hosten LO, Snyder C. Over-the-Counter Ocular Decongestants in the United States - Mechanisms of Action and Clinical Utility for Management of Ocular Redness. Clin Optom (Auckl). 2020;12:95-105. doi: [10.2147/OPTO.S259398](https://doi.org/10.2147/OPTO.S259398). PMID: [32801982](https://pubmed.ncbi.nlm.nih.gov/32801982/).
+6. Arranz-Marquez E, Garcia-Gonzalez M, Teus MA. Red eye: diagnostic criteria, signs of alert and therapeutic approach. Med Clin (Barc). 2026;166(7):107433. doi: [10.1016/j.medcli.2026.107433](https://doi.org/10.1016/j.medcli.2026.107433). PMID: [42000166](https://pubmed.ncbi.nlm.nih.gov/42000166/).
+7. Colombia. Presidencia de la República. Decreto 2200 de 2005, por el cual se reglamenta el servicio farmacéutico y se dictan otras disposiciones [Internet]. Diario Oficial 45.954; 29 jun 2005 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_2200_2005.htm)

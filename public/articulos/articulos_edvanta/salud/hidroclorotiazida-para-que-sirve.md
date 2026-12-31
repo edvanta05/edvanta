@@ -1,228 +1,177 @@
+La hidroclorotiazida es un diurético: hace que los riñones eliminen más sal y agua. Se usa sobre todo para la presión alta y para la hinchazón por enfermedades del corazón, el riñón o el hígado [1,2]. Muchas veces viene en la misma tableta con otro medicamento, como el losartán. Requiere fórmula médica.
+
+> **En resumen**
+> - Suele tomarse una vez al día, en la mañana [1].
+> - Su efecto completo sobre la presión tarda de 3 a 4 semanas [1].
+> - Puede bajar el potasio y subir el ácido úrico, las grasas y el azúcar [1]. Por eso piden exámenes de sangre.
+> - Hace la piel más sensible al sol y se asocia con algunos cánceres de piel. Protégete [1].
+> - No se usa para la presión alta del embarazo [1].
+> - No sirve para adelgazar: lo que se pierde es agua.
+
 ## ¿Qué es la hidroclorotiazida?
 
-La hidroclorotiazida es un diurético del grupo de las tiazidas. Hace que los riñones eliminen más sal (sodio) y agua por la orina. Al principio baja la presión porque reduce el líquido en los vasos sanguíneos; con el tiempo, también relaja las arterias. Es un medicamento de venta solo con fórmula médica, uno de los más usados para la presión alta, y muchas veces viene combinado con otro medicamento en la misma tableta.
+Pertenece al grupo de las tiazidas. Al inicio baja la presión porque saca líquido del cuerpo. Con el tiempo también ayuda a relajar las arterias.
+
+Controla la presión, pero no la cura. Se toma aunque te sientas bien [2].
 
 ## ¿Para qué sirve la hidroclorotiazida?
 
-Según la ficha técnica consultada, está indicada para:
-- Tratar la hipertensión arterial en adultos, sola o con otros medicamentos para la presión.
-- Tratar la hinchazón (edema) de origen cardiaco o renal.
-- Tratar el edema de origen hepático, normalmente junto con diuréticos que ahorran potasio.
+Según su ficha técnica [1]:
 
-Algunas fichas técnicas incluyen otros usos, como la prevención de cálculos renales de calcio en personas que eliminan mucho calcio por la orina. Su médico le dirá para qué se la formuló.
-
-## Cómo funciona
-
-La hidroclorotiazida actúa en el túbulo contorneado distal del riñón, donde inhibe el cotransportador de sodio y cloro. Al reducir la reabsorción de sodio, aumenta la excreción de sodio, cloro y agua, y en menor medida la de potasio, magnesio y bicarbonato.
-
-El efecto antihipertensivo tiene dos componentes: al inicio, la reducción del volumen plasmático y del gasto cardíaco; después, una disminución de la resistencia vascular periférica que se mantiene aunque el volumen se recupere parcialmente. El efecto completo tarda de 3 a 4 semanas.
-
-Por encima de una dosis determinada, el efecto diurético y antihipertensivo alcanza una meseta, mientras que los efectos adversos metabólicos siguen aumentando. Por eso, si la presión no baja con 25 o 50 mg, no se recomienda seguir subiendo la dosis: se añade otro grupo.
-
-## Cuánto tarda en hacer efecto
-
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Oral, biodisponibilidad del 65 al 80 %; los alimentos retrasan la absorción  |
-| Concentración máxima | De 1 a 5 horas  |
-| Inicio y duración | Diuresis a las 2 horas, máximo a las 4 horas y duración de 6 a 12 horas  |
-| Distribución | Volumen de 4 a 8 l/kg; unión a proteínas del 40 al 68 %  |
-| Metabolismo | No se metaboliza de forma significativa  |
-| Eliminación | Renal; más del 95 % se excreta sin cambios, al menos el 61 % en 24 horas  |
+- **Presión alta**, sola o con otros medicamentos.
+- **Hinchazón o retención de líquido** por insuficiencia cardiaca, enfermedad del riñón o cirrosis.
+- **Diabetes insípida**, una enfermedad distinta de la diabetes del azúcar.
+- **Prevención de algunos cálculos del riñón** en adultos que eliminan mucho calcio por la orina. Este uso hoy se discute: un ensayo de 2023 con 416 personas no encontró una diferencia importante frente al placebo [3].
 
 ## Cómo se toma
 
-La dosis la define su médico. Como referencia, la ficha técnica indica para la presión alta en adultos:
-- Una dosis inicial de 12,5 mg o 25 mg una vez al día.
-- Un rango habitual de 12,5 a 50 mg al día.
-- El efecto completo se alcanza en 3 a 4 semanas.
-- Si la presión no baja lo suficiente con 25 a 50 mg al día, la ficha recomienda agregar otro medicamento en lugar de subir más la dosis.
+La dosis la define tu médico. Como referencia, en la presión alta se empieza con 12,5 o 25 mg una vez al día, y lo habitual es entre 12,5 y 50 mg [1].
 
-Según esa ficha técnica no debe usarse en menores de 18 años. En las personas con enfermedad renal el médico ajusta la dosis o escoge otro medicamento.
+- **En la mañana**, con el desayuno o sin comida [1]. Así no te levantas tanto en la noche.
+- **Más dosis no siempre es mejor.** Por encima de 25 o 50 mg la presión no baja más, pero sí se pierde más potasio. En ese caso el médico suma otro medicamento [1].
+- **Si olvidas una toma**, tómala cuando te acuerdes. Si ya casi toca la siguiente, sáltala. No dobles la dosis [2].
+- **Levántate despacio**, sobre todo los primeros días, para evitar mareos [2].
+- **No la suspendas** por tu cuenta [2].
 
-Consejos prácticos:
-- Tómela a la misma hora todos los días. Muchas personas la toman en la mañana para no tener que levantarse a orinar en la noche; siga la indicación de su médico.
-- No tome doble dosis si olvida una.
-- Protéjase del sol (lea más abajo por qué).
-- No la suspenda aunque su presión ya esté normal.
+## Cuánto tarda en hacer efecto
 
-## Efectos secundarios
+Empiezas a orinar más a las 2 horas. El máximo llega a las 4 horas y el efecto dura entre 6 y 12 [1]. En la presión, el resultado completo se ve en 3 o 4 semanas [1].
 
-Según la ficha técnica:
+## Efectos secundarios de la hidroclorotiazida
 
-**Muy frecuentes (más de 1 de cada 10 personas):**
-- Potasio bajo en la sangre (hipopotasemia), sobre todo con dosis altas.
-- Aumento de las grasas en la sangre (colesterol y triglicéridos).
+**Muy frecuentes, sobre todo con dosis altas** [1]: potasio bajo y aumento de las grasas en la sangre.
 
-**Frecuentes (entre 1 de cada 10 y 1 de cada 100 personas):**
-- Sodio y magnesio bajos en la sangre.
-- Ácido úrico alto, que puede desencadenar un ataque de gota.
-- Ronchas (urticaria) y otras erupciones de la piel.
-- Falta de apetito, náuseas leves y vómito.
-- Mareo al ponerse de pie (hipotensión ortostática).
-- Disfunción eréctil.
+**Frecuentes** [1]: sodio y magnesio bajos, ácido úrico alto, ronchas o brote, poco apetito, náuseas leves, vómito, mareo al ponerte de pie y problemas de erección.
 
-También puede subir el azúcar en la sangre. Por eso, si tiene diabetes, mida su glucosa como le indique el médico. Su médico le pedirá exámenes de potasio, sodio, función renal, glucosa y ácido úrico.
+**Raros o muy raros, pero importantes** [1]: azúcar alta, calcio alto, arritmias, pancreatitis, lupus que se activa y dificultad para respirar poco después de tomarla.
 
-Consulte si tiene calambres, debilidad muscular, palpitaciones, mucha sed, confusión o un dolor intenso en una articulación, como el dedo gordo del pie.
+Avisa si tienes calambres, debilidad, palpitaciones, mucha sed o confusión. Pueden ser señales de deshidratación o de sales bajas [2].
 
-Las reacciones más frecuentes son hipopotasemia, aumento de lípidos, hiponatremia, hipomagnesemia, hiperuricemia, urticaria, erupción, disminución del apetito, náuseas leves, vómitos, hipotensión ortostática e impotencia.
+### Potasio
 
-- Raras: trombocitopenia, cefalea, mareo, trastornos del sueño, depresión, parestesia, insuficiencia visual, fotosensibilidad, malestar abdominal, estreñimiento, diarrea, colestasis, ictericia, arritmias, hipercalcemia, hiperglucemia, glucosuria y empeoramiento del control diabético.
-- Muy raras: leucopenia, agranulocitosis, anemia hemolítica, reacciones de hipersensibilidad, neumonitis, edema pulmonar, alcalosis hipoclorémica, vasculitis necrotizante, necrólisis epidérmica tóxica, lupus cutáneo, pancreatitis y SDRA.
-- Frecuencia no conocida: cáncer de piel no melanoma, derrame coroideo, glaucoma de ángulo cerrado, insuficiencia renal aguda y anemia aplásica.
+El médico lo mide al empezar, a las 3 o 4 semanas y luego cada cierto tiempo [1]. No tomes suplementos de potasio ni sal dietética con potasio por tu cuenta, y menos si también tomas losartán o enalapril. Juntos pueden subirlo demasiado.
 
-El riesgo de cáncer de piel no melanoma se ha asociado con dosis acumuladas altas. No es una razón para suspender la tiazida en todos los pacientes, pero sí para revisar la piel, recomendar protección solar y elegir otra alternativa cuando el riesgo dermatológico sea alto.
+### Ácido úrico y gota
 
-## Interacciones
+Puede subir el ácido úrico y provocar un ataque de gota [1]. Si ya tuviste [gota](/articulos/gota-sintomas-y-tratamiento), dilo antes de empezar.
 
-- **Litio:** la hidroclorotiazida aumenta sus niveles en la sangre; el médico debe vigilarlos.
-- **Antiinflamatorios** como [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) o [naproxeno](/articulos/naproxeno-para-que-sirve): pueden disminuir su efecto y, si hay deshidratación, dañar los riñones.
-- **Otros medicamentos que bajan el potasio,** como algunos laxantes o los corticoides: aumentan el riesgo de potasio bajo.
-- **Digoxina:** el potasio bajo aumenta el riesgo de arritmias.
-- **Medicamentos para la diabetes:** puede ser necesario ajustar su dosis.
+### Sol y cáncer de piel
 
-| Medicamento | Efecto | Qué hacer |
-| --- | --- | --- |
-| Litio | Aumenta las concentraciones de litio y su toxicidad | Monitorizar el litio  |
-| Otros antihipertensivos | Potencian la hipotensión | Ajustar y vigilar  |
-| Relajantes musculares | Potencian el bloqueo neuromuscular | Vigilar  |
-| Corticosteroides, ACTH, anfotericina, penicilina G, salicilatos | Aumentan la pérdida de potasio | Monitorizar el potasio  |
-| Antidepresivos, antipsicóticos, antiepilépticos | Pueden aumentar la hiponatremia | Vigilar el sodio  |
-| Insulina y antidiabéticos | Pueden requerir ajuste por el efecto hiperglucemiante | Monitorizar la glucemia  |
-| Digitálicos | La hipopotasemia y la hipomagnesemia favorecen la toxicidad | Corregir electrolitos y vigilar  |
-| Antiinflamatorios no esteroideos | Reducen el efecto diurético y antihipertensivo y pueden dañar el riñón | Usar con precaución  |
-| Alopurinol | Más reacciones de hipersensibilidad | Vigilar  |
-| Amantadina | Más efectos adversos | Vigilar  |
+En un estudio de Dinamarca, quienes habían acumulado mucha hidroclorotiazida durante años tuvieron más carcinoma basocelular y, sobre todo, más carcinoma escamocelular. A mayor cantidad acumulada, mayor la relación [4]. El estudio no pudo medir cuánto sol recibió cada persona [4].
 
-## Quién no debe tomarlo
-
-Contraindicaciones de la ficha técnica:
-
-- Hipersensibilidad a la hidroclorotiazida o a los excipientes.
-- Anuria.
-- Hipertensión durante el embarazo.
-
-Advertencias principales:
-
-- Hipopotasemia: puede ser grave y favorecer arritmias, sobre todo con digitálicos. Controlar el potasio al inicio y a las 3 o 4 semanas, y luego de forma periódica.
-- Hiponatremia: puede causar náuseas, desorientación, apatía y convulsiones; vigilar el sodio, especialmente en personas mayores, con ascitis o con edema por síndrome nefrótico.
-- Hipomagnesemia, hiperuricemia y gota, hiperglucemia, hipercalcemia e hiperlipidemia.
-- Derrame coroideo, miopía aguda y glaucoma secundario de ángulo cerrado: suspender y buscar atención oftalmológica urgente si aparece dolor ocular o pérdida de visión.
-- Cáncer de piel no melanoma: el riesgo aumenta con la dosis acumulada; recomendar protección solar y revisión de la piel.
-- Síndrome de dificultad respiratoria aguda (SDRA): raro, pero potencialmente fatal; suspender si aparece disnea, fiebre o hipotensión poco después de la toma.
-- Lupus eritematoso: puede activarse durante el tratamiento.
-- Insuficiencia renal: puede precipitar azoemia y perder eficacia en enfermedad grave.
-
-## Embarazo, lactancia y niños
-
-Según la ficha técnica consultada, está contraindicada en el embarazo y no debe usarse para tratar la presión alta de las gestantes. Pasa a la leche materna y puede disminuir la producción de leche, por lo que se debe evitar durante la lactancia. Si planea un embarazo o queda en embarazo, consulte pronto a su médico, sin suspender por su cuenta. Más información en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
-
-- Embarazo: la hipertensión durante el embarazo es una contraindicación. Las tiazidas pueden reducir la perfusión placentaria y se han asociado con ictericia y trombocitopenia en el recién nacido; no se usan para tratar la preeclampsia.
-- Lactancia: la hidroclorotiazida pasa a la leche y puede inhibir la lactancia; se debe evitar en madres lactantes.
-
-## Hidroclorotiazida combinada: losartán, enalapril y otros
-
-Muchas personas necesitan dos medicamentos para controlar la presión. La hidroclorotiazida se combina con frecuencia con el [losartán](/articulos/losartan-para-que-sirve), el valsartán, el [enalapril](/articulos/enalapril-para-que-sirve) o el [amlodipino](/articulos/amlodipino-para-que-sirve), porque actúan de forma diferente y se complementan. Existen tabletas que traen los dos medicamentos juntos.
-
-Revise bien su fórmula: si toma una combinación que ya trae hidroclorotiazida, no tome además hidroclorotiazida sola, salvo que su médico lo haya indicado expresamente.
-
-## Dos advertencias que conviene conocer
-
-**Cáncer de piel no melanoma.** La ficha técnica advierte que el uso prolongado de hidroclorotiazida se asocia con un mayor riesgo de cáncer de piel no melanoma (carcinoma basocelular y espinocelular), relacionado con la dosis acumulada. La hidroclorotiazida hace la piel más sensible al sol. Recomendaciones:
-- Use protector solar, sombrero y ropa que cubra la piel.
-- Evite el sol fuerte y las cámaras de bronceado.
-- Revise su piel y consulte si aparece una lesión nueva, una mancha que cambia o una herida que no sana.
+- Usa protector solar, sombrero y ropa que cubra.
+- Evita el sol fuerte y las cámaras de bronceo.
+- Revisa tu piel. Consulta por una lesión nueva, una mancha que cambia o una herida que no sana.
+- Si ya tuviste cáncer de piel, cuéntalo: el médico puede preferir otro medicamento [1].
 
 ![Dorso de una mano con ronchas rojas solo en las zonas de piel sin color, las más expuestas al sol.](/img/clases/mano-con-reaccion-al-sol-e-hidroclorotiazida.webp)
 
 *Reacción al sol en la mano de una persona con vitíligo que tomaba hidroclorotiazida. Las ronchas salieron en la piel sin color, la que menos se defiende del sol. También tomaba otros medicamentos. Imagen: [Parga AD, Dubin C, Rudikoff D. Case Rep Dermatol Med. 2025;2025:4302190, figura 1](https://doi.org/10.1155/crdm/4302190). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
-**Problemas en los ojos.** En casos raros puede causar acumulación de líquido detrás del ojo, miopía súbita o un tipo de glaucoma agudo, por lo general en las primeras horas o semanas del tratamiento. Si nota que de pronto ve mal de lejos o tiene dolor en los ojos, consulte de urgencia. Tener alergia a las sulfas o a la penicilina aumenta este riesgo.
+La historia completa de esta persona está publicada como caso clínico [5].
 
-## ¿Quiénes no deben tomar hidroclorotiazida?
+### Ojos
 
-Según la ficha técnica consultada, no debe usarse en personas con:
-- Alergia a la hidroclorotiazida, a otras tiazidas o a las sulfonamidas (sulfas).
-- Falta de producción de orina (anuria) o enfermedad renal grave.
-- Enfermedad grave del hígado.
-- Embarazo.
+Rara vez causa miopía repentina o un glaucoma agudo, entre horas y semanas después de empezar. El riesgo es mayor con alergia a las sulfas o a la penicilina [1]. Si pierdes visión o te duele un ojo, ve a urgencias.
 
-El médico tendrá precaución si usted tiene gota, diabetes, alteraciones del potasio, el sodio o el calcio, o lupus.
+## Interacciones
 
-## Lo que no debe hacer
+| Medicamento | Qué puede pasar | Qué hacer |
+| --- | --- | --- |
+| [Ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve), diclofenaco | Menos efecto y, si hay deshidratación, daño del riñón [1] | No tomarlos sin consultar |
+| Litio | Sube el litio en la sangre [1] | Medir los niveles |
+| Digoxina | Con potasio o magnesio bajo, más riesgo de arritmias [1] | Controlar ambos |
+| Corticoides | Más pérdida de potasio [1] | Controlar el potasio |
+| Antidepresivos, antiepilépticos | Más riesgo de sodio bajo [1] | Controlar el sodio |
+| Insulina y tabletas para la diabetes | Puede hacer falta ajustar la dosis [1] | Medir la glucosa |
+| Calcio o vitamina D | Puede subir el calcio [1] | Consultar antes |
+| Alopurinol | Más reacciones alérgicas al alopurinol [1] | Consultar ante un brote |
+| Alcohol | Más mareo al pararte [1] | Evitarlo |
 
-- No la use para «desinflamarse» o bajar de peso: el peso que se pierde es agua y vuelve, y el riesgo de deshidratación y potasio bajo es real.
-- No la suspenda ni cambie la dosis sin hablar con su médico.
-- No duplique la hidroclorotiazida si ya toma una combinación que la contiene.
+## Quién no debe tomarla
 
-## Preguntas para su próxima cita
+- Personas con alergia a la hidroclorotiazida, o que no producen orina [1].
+- Mujeres embarazadas con presión alta [1].
+- Personas que tuvieron una falla respiratoria aguda por tomarla [1].
 
-¿Cada cuánto debo hacerme exámenes de potasio y riñón? ¿Qué hago si me da un ataque de gota? ¿A qué hora me conviene tomarla? Para ver todas las opciones de tratamiento, lea [medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta), y para el panorama completo, [presión alta: valores, síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla).
+Con enfermedad grave del riñón o del hígado, las fichas no coinciden: una la contraindica [6] y otra pide mucha precaución [1]. Decide el médico con tus exámenes.
 
-Este contenido es educativo y no reemplaza la consulta con su médico o químico farmacéutico.
+Informa también si eres alérgico a las sulfas o a la penicilina, o si tienes gota, diabetes, lupus o asma [2].
 
-## Evidencia y situación en Colombia
+## Embarazo, lactancia y niños
 
-La evidencia de las tiazidas en hipertensión es amplia, pero conviene precisar qué se estudió:
+- **Embarazo:** no se usa para tratar la presión alta y se debe evitar para otros fines [1]. Si quedas en embarazo, llama pronto a tu médico para cambiarla. Lee [Presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+- **Lactancia:** pasa a la leche y puede reducirla. Se recomienda evitarla [1].
+- **Niños:** solo la indica el especialista. Las fichas también difieren en este punto [1,6].
 
-- ALLHAT comparó clortalidona, un diurético tiazídico similar, con amlodipino y lisinopril en 33.357 pacientes de alto riesgo. La clortalidona fue superior a amlodipino para prevenir insuficiencia cardíaca y superior a lisinopril en algunos desenlaces combinados; no hubo diferencia en el objetivo coronario principal.
-- La revisión sistemática Cochrane de 2018 concluyó que los diuréticos tiazídicos reducen la mortalidad y los eventos cardiovasculares en hipertensión y son una opción de primera línea, con un perfil de efectos adversos predecible.
-- El metaanálisis de 147 ensayos de Law y colaboradores mostró que la reducción de la presión arterial explica la mayor parte del beneficio cardiovascular, independientemente del grupo farmacológico.
+## Hidroclorotiazida con losartán y otras combinaciones
 
-La hidroclorotiazida no tiene un ensayo pivotal propio con desenlaces cardiovasculares comparable a LIFE o SOLVD. Su lugar se sostiene por la evidencia de clase de las tiazidas, su eficacia antihipertensiva y su uso extendido en combinaciones.
+Se combina con [losartán](/articulos/losartan-para-que-sirve), valsartán, irbesartán, telmisartán, [amlodipino](/articulos/amlodipino-para-que-sirve) y otros. Se unen porque bajan la presión por caminos distintos.
 
-- Colombia: el CUM registra múltiples presentaciones de hidroclorotiazida, sola y en combinaciones con IECA, ARA-II y otros antihipertensivos.
-- Unión Europea: la hidroclorotiazida está autorizada para las indicaciones descritas.
-- Estados Unidos: la FDA tiene etiquetas vigentes de hidroclorotiazida y de sus combinaciones; las indicaciones pueden variar.
+Lee los componentes de la caja. Si ya trae hidroclorotiazida, no tomes otra tableta de hidroclorotiazida sola, salvo que el médico lo indique.
+
+## Hidroclorotiazida en Colombia
+
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 96 registros vigentes [7]. Solo 8 la traen sola: 7 de 25 mg y 1 de 12,5 mg. Los otros 88 son combinaciones.
+
+## Qué dice la evidencia
+
+- **Previene problemas graves.** En una revisión Cochrane, las tiazidas en dosis bajas como primer tratamiento redujeron las muertes: 9,8 % frente a 11,0 % sin ellas. También redujeron los derrames cerebrales: 4,2 % frente a 6,2 % [8].
+- **Frente a la clortalidona.** En 13.523 personas mayores, las dos tuvieron resultados parecidos en el corazón. El potasio bajo fue más común con clortalidona [9].
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+**De inmediato, línea 123:** dificultad para respirar, desmayo, dolor en el pecho, confusión, pérdida de visión o dolor fuerte en un ojo.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+**El mismo día:** vómito o diarrea que no paran, orinas muy poco, palpitaciones, debilidad marcada, dolor fuerte en una articulación o en el abdomen, o brote con ampollas.
 
 ## Para profesionales
 
-La monografía de [hidroclorotiazida](/vademecum/hidroclorotiazida) en el vademécum de Edvanta desarrolla la farmacología, los electrolitos, las interacciones, la evidencia de las tiazidas y la atención farmacéutica con el modelo de Minnesota. El grupo de [medicamentos para la hipertensión](/vademecum/medicamentos-para-la-hipertension-arterial) permite compararla con los otros grupos de primera línea.
+La [monografía de hidroclorotiazida](/vademecum/hidroclorotiazida) desarrolla la farmacología, los electrolitos y la atención farmacéutica. El grupo de [medicamentos para la hipertensión](/vademecum/medicamentos-para-la-hipertension-arterial) permite compararla. También puedes leer [Guías de hipertensión 2024 y 2025](/articulos/guias-de-hipertension-2024-2025-que-cambia).
 
 ## Preguntas frecuentes
 
 ### ¿Para qué sirve la hidroclorotiazida de 25 mg?
 
-Principalmente para tratar la presión alta y la hinchazón por retención de líquidos. Según la ficha técnica, 12,5 o 25 mg una vez al día es la dosis inicial habitual para la presión alta en adultos.
+Para la presión alta y la retención de líquido. Es una de las dosis con las que se suele empezar [1].
 
-### ¿La hidroclorotiazida sirve para bajar de peso?
+### ¿Sirve para bajar de peso?
 
-No. Hace eliminar agua, no grasa, y el peso vuelve en cuanto se deja. Usarla sin fórmula puede causar deshidratación, potasio bajo y mareo.
+No. Hace perder agua, no grasa. Usarla sin fórmula puede deshidratarte y bajarte el potasio.
 
 ### ¿Por qué me hace orinar tanto?
 
-Porque es un diurético: hace que los riñones eliminen más sal y agua. El efecto es mayor en las primeras semanas. Por eso muchas personas la toman en la mañana.
+Porque el riñón elimina más sal, y el agua sale con ella. Si te levantas mucho en la noche, pregunta si puedes tomarla más temprano.
 
-### ¿La hidroclorotiazida sube el ácido úrico?
+### ¿Debo comer banano por el potasio?
 
-Sí, puede subirlo y desencadenar ataques de gota en algunas personas. Si tienes gota o el ácido úrico alto, coméntalo con tu médico.
+Solo si tu médico te lo indica [2]. Algunas personas toman otros medicamentos que suben el potasio, y ahí comer más podría ser un problema.
 
-### ¿Puedo tomar hidroclorotiazida si estoy en embarazo?
+### ¿Puedo tomarla si tengo diabetes?
 
-Según la ficha técnica consultada, no: está contraindicada en el embarazo. Si la tomas y quedas en embarazo, consulta pronto a tu médico para cambiar el tratamiento, sin suspenderla por tu cuenta.
+Puede usarse, pero a veces sube el azúcar [1]. Mide tu glucosa como te indiquen y lleva los datos al control.
+
+### ¿La hidroclorotiazida da positivo en las pruebas de dopaje?
+
+Sí, puede dar positivo [1]. Si compites, avísale a tu médico.
 
 ## Artículos relacionados
 
-- [Monografía de Hidroclorotiazida en el vademécum](/vademecum/hidroclorotiazida)
 - [Medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta)
-- [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia)
+- [Presión alta: síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla)
+- [Furosemida: para qué sirve](/articulos/furosemida-para-que-sirve)
 
-## Fuentes
+## Referencias
 
-- AEMPS-CIMA. Ficha técnica de Hidroclorotiazida Vir 25 mg comprimidos EFG (revisión de junio de 2024). [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/82966/FT_82966.html)
-- ESC. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. European Heart Journal 2024;45:3912-4018. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Hidroclorotiazida Normon 25 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/90833/FT_90833.html
-- ALLHAT Officers and Coordinators for the ALLHAT Collaborative Research Group. The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial. Major outcomes in high-risk hypertensive patients randomized to angiotensin-converting enzyme inhibitor or calcium channel blocker vs diuretic: The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT). JAMA. 2002;288(23):2981-97. doi: [10.1001/jama.288.23.2981](https://doi.org/10.1001/jama.288.23.2981). PMID: [12479763](https://pubmed.ncbi.nlm.nih.gov/12479763/).
-- Wright JM, Musini VM, Gill R. First-line drugs for hypertension. Cochrane Database Syst Rev. 2018;4(4):CD001841. doi: [10.1002/14651858.CD001841.pub3](https://doi.org/10.1002/14651858.CD001841.pub3). PMID: [29667175](https://pubmed.ncbi.nlm.nih.gov/29667175/).
-- Law MR, Morris JK, Wald NJ. Use of blood pressure lowering drugs in the prevention of cardiovascular disease: meta-analysis of 147 randomised trials in the context of expectations from prospective epidemiological studies. BMJ. 2009;338:b1665. doi: [10.1136/bmj.b1665](https://doi.org/10.1136/bmj.b1665). PMID: [19454737](https://pubmed.ncbi.nlm.nih.gov/19454737/).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: hidroclorotiazida Normon comprimidos [Internet]. Madrid: AEMPS; dic 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/90833/FT_90833.html)
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Hidroclorotiazida; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682571-es.html)
+3. Dhayat NA, Bonny O, Roth B, Christe A, Ritter A, Mohebbi N, et al. Hydrochlorothiazide and Prevention of Kidney-Stone Recurrence. N Engl J Med. 2023;388(9):781-791. doi: [10.1056/NEJMoa2209275](https://doi.org/10.1056/NEJMoa2209275). PMID: [36856614](https://pubmed.ncbi.nlm.nih.gov/36856614/).
+4. Pedersen SA, Gaist D, Schmidt SAJ, Hölmich LR, Friis S, Pottegård A. Hydrochlorothiazide use and risk of nonmelanoma skin cancer: A nationwide case-control study from Denmark. J Am Acad Dermatol. 2018;78(4):673-681.e9. doi: [10.1016/j.jaad.2017.11.042](https://doi.org/10.1016/j.jaad.2017.11.042). PMID: [29217346](https://pubmed.ncbi.nlm.nih.gov/29217346/).
+5. Parga AD, Dubin C, Rudikoff D. Drug-Induced Phototoxicity in Vitiligo: The Role of Hydrochlorothiazide in Photosensitivity Dermatitis. Case Rep Dermatol Med. 2025;2025:4302190. doi: [10.1155/crdm/4302190](https://doi.org/10.1155/crdm/4302190). PMID: [41458916](https://pubmed.ncbi.nlm.nih.gov/41458916/).
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Hidroclorotiazida Vir 25 mg comprimidos (hidroclorotiazida) [Internet]. Madrid: AEMPS; actualizada en junio de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/82966/FT_82966.html)
+7. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+8. Wright JM, Musini VM, Gill R. First-line drugs for hypertension. Cochrane Database Syst Rev. 2018;4(4):CD001841. doi: [10.1002/14651858.CD001841.pub3](https://doi.org/10.1002/14651858.CD001841.pub3). PMID: [29667175](https://pubmed.ncbi.nlm.nih.gov/29667175/).
+9. Ishani A, Cushman WC, Leatherman SM, Lew RA, Woods P, Glassman PA, et al. Chlorthalidone vs. Hydrochlorothiazide for Hypertension-Cardiovascular Events. N Engl J Med. 2022;387(26):2401-2410. doi: [10.1056/NEJMoa2212270](https://doi.org/10.1056/NEJMoa2212270). PMID: [36516076](https://pubmed.ncbi.nlm.nih.gov/36516076/).
 
 ## Sobre este artículo
 

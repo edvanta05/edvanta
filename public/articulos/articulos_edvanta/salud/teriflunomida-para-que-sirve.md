@@ -38,6 +38,7 @@ No se usa en caso de [1]:
 - Lactancia
 - Inmunodeficiencia grave, infecciones graves o alteraciones importantes de la médula ósea
 - Enfermedad grave del riñón en diálisis
+- Proteínas muy bajas en la sangre
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
@@ -67,7 +68,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede causar defectos graves de nacimiento: está contraindicada en el embarazo y la lactancia. Las mujeres en edad fértil deben usar anticoncepción fiable y planear un embarazo con el neurólogo, que puede indicar el procedimiento de eliminación acelerada [1].
+Puede causar defectos graves de nacimiento: está contraindicada en el embarazo y la lactancia. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y también después, mientras quede medicamento en la sangre: suele tardar unos 8 meses y a veces hasta 2 años. Si planeas un embarazo, el neurólogo puede indicar un procedimiento de eliminación acelerada [1].
 
 ## Cómo se guarda
 
@@ -114,7 +115,7 @@ La teriflunomida es el metabolito activo de la leflunomida, un medicamento para 
 
 Con un procedimiento de 11 días de colestiramina o carbón activado, que indica el médico cuando se busca un embarazo o hay toxicidad.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Teriflunomida Dr Reddys 14 mg comprimidos recubiertos con película EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/88843/FT_88843.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Teriflunomida Dr Reddys 14 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/88843/FT_88843.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

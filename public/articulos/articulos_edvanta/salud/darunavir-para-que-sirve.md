@@ -11,7 +11,7 @@ El darunavir es un antirretroviral del grupo de los inhibidores de la proteasa, 
 
 Según su ficha técnica, el darunavir está indicado para [1]:
 
-- Infección por VIH-1 en adultos y niños desde los 3 años y 15 kg, con ritonavir o cobicistat y otros antirretrovirales
+- Infección por VIH-1 en adultos (con ritonavir o cobicistat) y en niños desde los 3 años y 15 kg (con ritonavir), junto con otros antirretrovirales
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -90,7 +90,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -106,7 +106,7 @@ Sí. Con comida se absorbe mejor; en ayunas, el nivel en sangre baja.
 
 Sí, sobre todo por el potenciador. Consulta antes de tomar cualquier medicamento o producto natural.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Prezista 800 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/106380007/FT_106380007.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Prezista 800 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/106380007/FT_106380007.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

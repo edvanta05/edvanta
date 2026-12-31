@@ -1,116 +1,153 @@
 ---
-title: "OMS Pharmacovigilance Inspection Training: 21 módulos gratuitos sobre inspecciones de PV"
-meta_title: "OMS Pharmacovigilance Inspection Training: guía del curso"
-meta_description: "El curso de la OMS sobre inspecciones de farmacovigilancia: 21 módulos autogestionados sobre QMS de PV, QPPV, ICSR, informes agregados, RMP, CAPA y más."
+title: "OMS Pharmacovigilance Inspection Training: 21 módulos sobre inspecciones de farmacovigilancia"
+meta_title: "Curso de farmacovigilancia de la OMS: inspecciones"
+meta_description: "El curso de la OMS sobre inspecciones de farmacovigilancia tiene 21 módulos y unas 22 horas. Qué enseña, para quién es y cómo prepararte en Colombia."
 slug: "/articulos/oms-pharmacovigilance-inspection-training"
 canonical: "https://edvanta.co/articulos/oms-pharmacovigilance-inspection-training"
 category: "Calidad farmacéutica"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-08-14"
-date_modified: "2026-10-28"
-reading_time: "8 minutos"
-og_title: "OMS Pharmacovigilance Inspection Training: guía del curso"
-og_description: "21 módulos gratuitos de la OMS sobre inspecciones de farmacovigilancia: QMS de PV, QPPV, ICSR, CAPA y más. Con certificado."
+date_modified: "2026-12-31"
+reading_time: "6 minutos"
+og_title: "Curso de farmacovigilancia de la OMS: inspecciones"
+og_description: "El curso de la OMS sobre inspecciones de farmacovigilancia tiene 21 módulos y unas 22 horas. Qué enseña, para quién es y cómo prepararte en Colombia."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Calidad farmacéutica](/articulos?categoria=calidad-farmaceutica) > OMS Pharmacovigilance Inspection Training
+# OMS Pharmacovigilance Inspection Training: 21 módulos sobre inspecciones de farmacovigilancia
 
-**Categoría:** Calidad farmacéutica
-**Autor:** Edvanta · Equipo editorial
-**Publicación:** 14 de agosto de 2026
-**Tiempo de lectura:** 8 minutos
+El curso de farmacovigilancia de la OMS sobre inspecciones tiene 21 módulos y toma unas 22 horas, en inglés y a tu ritmo [1]. Fue hecho para inspectores de autoridades sanitarias. Si trabajas en un laboratorio, te sirve para ver tu programa con los ojos de quien lo revisa.
 
-# OMS Pharmacovigilance Inspection Training: 21 módulos gratuitos sobre inspecciones de PV
+**Al terminar esta lectura podrás:**
 
-La farmacovigilancia dejó de ser un área de nicho: hoy es un componente central de los sistemas de calidad de cualquier laboratorio que comercialice medicamentos. El curso de la OMS sobre inspecciones de farmacovigilancia es particularmente bueno porque no se queda en conceptos básicos: aborda la planificación de inspecciones, el sistema de calidad de farmacovigilancia, el QPPV, los ICSR, la búsqueda de literatura, los informes agregados, los sistemas de gestión de riesgos, CAPA y las acciones posteriores a la inspección.
+- escoger los módulos que te sirven según tu cargo;
+- saber qué documentos se piden en una inspección;
+- revisar tu programa contra la norma colombiana;
+- hacer un simulacro en una tarde.
 
-> **Aviso editorial:** Este artículo ofrece orientación educativa. La disponibilidad y las condiciones del curso pueden cambiar; verifica siempre la información en el sitio oficial de la OMS.
+> **En resumen**
+>
+> - Cubre medicamentos y vacunas, no dispositivos médicos [1].
+> - Los módulos se ven en cualquier orden y al completarlos se descarga un certificado de finalización [1].
+> - En Colombia, el INVIMA inspecciona con base en la Resolución 2024015321 de 2024 [2].
+> - Si vas a preparar o atender auditorías, te sirve el [curso de auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) de Edvanta: 20 horas, COP 120.000 en Colombia si compras al inscribirte o en los primeros 7 días. Certificado de educación informal incluido y primera unidad sin costo.
 
-## Tabla de contenido
+## ¿Qué enseña?
 
-1. [Qué es el curso](#que-es)
-2. [Qué temas cubre](#temas)
-3. [Estructura y duración](#estructura)
-4. [Para quién es](#para-quien)
-5. [Certificado](#certificado)
-6. [Cómo aprovecharlo](#como-aprovechar)
-7. [Preguntas frecuentes](#preguntas-frecuentes)
+El curso explica cómo organizar, planear, hacer, reportar y seguir una inspección de farmacovigilancia, con atención especial a países de ingresos bajos y medios [1].
 
-## Qué es el curso
+**Tabla 1.** Los módulos por bloques. Los contenidos son de la OMS [1]; la agrupación es de Edvanta.
 
-Es un programa de formación de la OMS sobre inspecciones de farmacovigilancia, publicado en el catálogo de aprendizaje de productos de salud de la organización. Su enfoque es doble: por un lado, cómo se planifican y conducen las inspecciones de farmacovigilancia; por otro, qué debe tener un sistema de calidad de PV para superarlas. Ese segundo enfoque lo hace valioso también para la industria, no solo para los inspectores.
+| Bloque | Módulos | De qué tratan |
+|---|---|---|
+| Cómo se inspecciona | 0 a 3 | Programa, proceso y técnica |
+| Sistema y persona responsable | 4 y 5 | Sistema de calidad y responsable de farmacovigilancia |
+| Por dónde entran los casos | 6 y 6a a 6g | Ventas, información médica y quejas, literatura, distribuidores, redes y páginas web, estudios |
+| Qué se hace con los casos | 7 y su anexo | Procesamiento y análisis de listados |
+| Evaluación | 8 a 10 | Informes periódicos, seguridad continua y riesgos |
+| Cierre | 11 a 13 | Información del producto, informe, CAPA y sanciones |
 
-## Qué temas cubre
+## ¿Qué módulos ver según tu cargo?
 
-El curso aborda, entre otros:
+- **Responsable de farmacovigilancia.** Todos, pero empieza por 4, 5 y 12.
+- **Asuntos regulatorios.** 8, 10 y 11.
+- **Información médica o atención al cliente.** 6 y 6b.
+- **Mercadeo y fuerza de ventas.** 6a y 6e. Muchas empresas descubren aquí que un comentario en redes también puede ser un reporte.
+- **Aseguramiento de calidad.** 4, 7 y 12.
 
-- **Planificación de inspecciones.** Cómo se prepara y organiza una inspección de farmacovigilancia.
-- **QMS de farmacovigilancia.** El sistema de calidad aplicado a las actividades de PV.
-- **QPPV (Qualified Person for Pharmacovigilance).** El rol y las responsabilidades de la persona calificada en farmacovigilancia.
-- **ICSR (Individual Case Safety Reports).** Gestión de los reportes individuales de casos de seguridad.
-- **Búsqueda de literatura.** Cómo se monitorea la literatura científica para detectar señales de seguridad.
-- **Informes agregados.** Elaboración y presentación de informes periódicos de seguridad.
-- **Sistemas de gestión de riesgos.** Diseño e implementación de planes de gestión de riesgos.
-- **CAPA.** Acciones correctivas y preventivas derivadas de los hallazgos.
-- **Acciones posteriores a la inspección.** Qué ocurre después de la inspección y cómo se cierra el proceso.
+## ¿Qué revisa el INVIMA?
 
-## Estructura y duración
+La resolución permite visitas de inspección a titulares, fabricantes e importadores cuando corresponda (artículo 20) [2].
 
-La OMS estructura el curso en **21 módulos autogestionados** con una carga total de aproximadamente **22 horas**. Al ser autogestionado, puedes avanzar a tu ritmo y organizar el estudio según tu disponibilidad.
+**Tabla 2.** De la norma al documento que te van a pedir [2].
 
-## Para quién es
+| Qué exige | Artículo | Qué mostrar |
+|---|---|---|
+| Programa documentado en español | 3 | El programa vigente, con todos los productos |
+| Responsable médico o químico farmacéutico, disponible y en Colombia | 4 | Título, funciones firmadas y datos actualizados |
+| Inscripción en la Red Nacional de Farmacovigilancia | 5 | La constancia |
+| Revisión de alertas y literatura | 7 | Registros con fecha, también de los meses sin hallazgos |
+| Reportes a tiempo | 8 | Listado de casos con fecha de conocimiento y de envío |
+| Informes periódicos de seguridad | 9 y 10 | El informe, que se entrega en cinco días hábiles si lo piden |
+| Planes de gestión de riesgo | 11 | El plan y la prueba de que se cumple |
 
-- **Pharmacovigilance y Drug Safety:** el contenido central de tu área, explicado desde la perspectiva de inspección.
-- **QA:** cómo se integra la farmacovigilancia en el sistema de calidad.
-- **Auditorías:** preparación para inspecciones y auditorías de sistemas de PV.
-- **Regulatory Affairs:** requisitos de farmacovigilancia en el ciclo de vida del producto.
+Los plazos completos están en nuestra [guía de la Resolución 2024015321](/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321).
 
-## Certificado
+## Un simulacro en una tarde
 
-Sí. La OMS indica que se otorga un **certificado de finalización** después de completar los módulos. Es una constancia de una organización de referencia mundial, valiosa para tu perfil profesional.
+*Propuesta de Edvanta.*
 
-## Cómo aprovecharlo
+1. Escoge al azar diez casos del último año.
+2. En cada uno busca el **primer registro** de que alguien de la empresa lo supo. No la fecha en que llegó a farmacovigilancia.
+3. Cuenta los días hasta el envío.
+4. Llama a la línea de atención como si fueras un paciente con un efecto adverso. Mira si el caso llega.
+5. Pide el informe de seguridad de un producto y mide cuánto tarda en aparecer.
 
-1. **Estúdialo por módulos.** Dedica sesiones cortas a cada módulo en lugar de intentar completar todo de una vez.
-2. **Conéctalo con tu trabajo.** Si trabajas en PV, revisa tus procedimientos de ICSR, búsqueda de literatura e informes agregados a la luz de lo aprendido.
-3. **Úsalo para preparar inspecciones.** Si tu organización será inspeccionada, este curso te da el mapa de lo que el inspector evaluará.
-4. **Complementa con la guía de la OMS.** El curso se apoya en los documentos de buenas prácticas de farmacovigilancia de la OMS.
+Casi todo lo que encontraría un inspector sale en los pasos 2 y 4.
+
+## Caso docente: el reporte que llegó por ventas
+
+*Caso ficticio, creado para enseñar.*
+
+**Situación.** Un médico le cuenta a un visitador, el día 3, que un paciente fue hospitalizado por una reacción grave. El visitador lo menciona en la reunión del día 20. Farmacovigilancia lo reporta el día 24 y anota: «conocimiento: día 20».
+
+**Lo que ve el inspector.** La empresa lo supo el día 3, cuando lo supo su visitador. El plazo de 15 días calendario ya estaba vencido.
+
+**La causa.** La capacitación anual de ventas decía «reporte los eventos adversos», pero no decía a dónde ni en cuánto tiempo.
+
+**La acción.** Un número y un correo únicos, la regla de avisar el mismo día y una prueba trimestral con casos simulados. No basta con repetir la charla.
+
+**Qué enseña el caso.** El reloj empieza con la primera persona de la empresa que se entera. Así lo entienden los inspectores.
+
+## Autoevaluación
+
+**1.** ¿El curso sirve para dispositivos médicos?
+
+**2.** El INVIMA pide un informe periódico de seguridad. ¿Cuánto tiempo hay?
+
+**3.** ¿Quién puede ser responsable del programa en Colombia?
+
+**Respuestas.** 1: No, los excluye. 2: Cinco días hábiles desde que se comunica el requerimiento. 3: Un médico o un químico farmacéutico con formación y experiencia, que resida y opere en el país.
 
 ## Preguntas frecuentes
 
-### ¿El curso es gratuito?
+### ¿El certificado de la OMS me habilita como inspector?
 
-Sí, está disponible de forma gratuita en el catálogo de aprendizaje de la OMS.
+No. Es un certificado de finalización [1]. Quien inspecciona lo hace por designación de la autoridad.
 
-### ¿Cuánto tiempo toma?
+### ¿Me sirve si trabajo en una clínica?
 
-Aproximadamente 22 horas distribuidas en 21 módulos autogestionados.
+Parcialmente. Está pensado para titulares de registro. En un hospital te aportan más los módulos de procesamiento de casos y de calidad.
 
-### ¿Otorga certificado?
+### ¿Cómo lo estudio si mi inglés es básico?
 
-Sí, la OMS indica certificado de finalización al completar los módulos.
+Un módulo por semana, con la norma colombiana al lado. Cuando el módulo hable de un proceso, busca el artículo de la Resolución 2024015321 que lo pide.
 
-### ¿Está en español?
+### ¿Qué curso en español lo complementa?
 
-El catálogo de la OMS ofrece recursos en varios idiomas; verifica la disponibilidad del curso en español en el sitio oficial.
+En Edvanta puedes tomar la capacitación en [auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica), para la técnica de inspección, y la de [desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa), para lo que viene después. Cuestan COP 120.000 cada una en los primeros 7 días y duran 20 horas. El certificado es de educación informal y la primera unidad se ve sin costo.
 
-### ¿Dónde accedo?
+## Lista de verificación antes de una inspección
 
-En el catálogo de la OMS: [who.int](https://www.who.int/tools/health-products-regulation-and-prequalification-learning-catalogue/vigilance).
+- [ ] Programa vigente, en español y con todos los productos
+- [ ] Datos del responsable actualizados ante el INVIMA
+- [ ] Diez casos revisados desde el primer conocimiento
+- [ ] Reportes «sin eventos» del último año
+- [ ] Contratos con terceros y su registro ante el INVIMA
+- [ ] Evidencia de capacitación de ventas, mercadeo y servicio al cliente
+- [ ] CAPA anteriores con prueba de efectividad
 
----
+## Para seguir aprendiendo
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. Este recurso es oficial de la OMS y de acceso abierto.
+- Lecturas: [cómo reportar un efecto adverso](/articulos/como-reportar-efecto-adverso-medicamento) y [curso de la OMS sobre ensayos clínicos](/articulos/who-academy-buenas-practicas-ensayos-clinicos).
 
-**Referencias:**
+## Aviso editorial
 
-[1] OMS. *Pharmacovigilance Inspection Training Course*. Catálogo de aprendizaje de productos de salud.
+Contenido educativo para profesionales. No reemplaza la norma vigente ni la asesoría legal. Edvanta no representa a la OMS ni al INVIMA.
 
-## Fuentes y recursos
+## Referencias
 
-- [who.int](https://www.who.int/tools/health-products-regulation-and-prequalification-learning-catalogue/vigilance)
-
-Enlaces consultados para esta guía. Verifica siempre la versión vigente del documento o de la ficha técnica.
+1. World Health Organization. Pharmacovigilance inspection training course: ficha del curso virtual [Internet]. Ginebra: WHO, Regulation and Prequalification Department; feb 2025 [citado 31 dic 2026]. Disponible en: [cdn.who.int](https://cdn.who.int/media/docs/default-source/medicines/regulatory-updates/rpq-learning-catalogue/reg-pvg-el-pharmacovigilance-inspection-2.pdf?sfvrsn=e541f833_4)
+2. Colombia. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Resolución 2024015321 de 2024, sobre el programa de farmacovigilancia de los titulares de registros sanitarios, laboratorios farmacéuticos y establecimientos fabricantes [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_invima_15321_2024.htm)

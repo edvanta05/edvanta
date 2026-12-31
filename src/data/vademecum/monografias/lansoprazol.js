@@ -40,6 +40,7 @@ export default crearMonografia({
     ]),
   ],
   indicaciones: [
+    'La ficha técnica lo indica en úlcera duodenal y gástrica, esofagitis y reflujo, erradicación de H. pylori, úlceras asociadas a AINE y síndrome de Zollinger-Ellison [FT].',
     { mapa: {
       centro: 'Lansoprazol',
       ramas: [
@@ -62,7 +63,7 @@ export default crearMonografia({
       ['Reflujo sintomático', '15 a 30 mg al día', 'Máximo 4 semanas [FT]'],
       ['Zollinger-Ellison', '60 mg al día al inicio; hasta 180 mg', 'Según la clínica [FT]'],
     ]),
-    { alerta: { tono: 'medio', titulo: 'Ajustes que cambian la dosis', texto: 'Personas mayores: máximo 30 mg al día. Insuficiencia hepática moderada o grave: reducir la dosis un 50 %. Insuficiencia renal: sin ajuste [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Ajustes que cambian la dosis', texto: 'Personas mayores: máximo 30 mg al día. Insuficiencia hepática moderada o grave: reducir la dosis un 50 %. Insuficiencia renal: sin ajuste. Tomar la cápsula entera, por la mañana, al menos 30 minutos antes de comer [FT].' } },
   ],
   contraindicaciones: [
     'Contraindicado en hipersensibilidad y con atazanavir [FT].',
@@ -70,21 +71,28 @@ export default crearMonografia({
       'Riesgo de fracturas de cadera, muñeca y columna con dosis altas y tratamientos de más de un año [FT].',
       'Posible nefritis tubulointersticial aguda [FT].',
       'Mayor riesgo de infección por Clostridioides difficile [FT].',
+      'Hipomagnesemia grave en tratamientos largos: fatiga, tetania, delirio, convulsiones, mareo o arritmia. Medir el magnesio antes y durante el tratamiento prolongado, sobre todo con digoxina o diuréticos [FT].',
+      'Antes de tratar una úlcera gástrica, descartar un tumor maligno: el alivio puede ocultarlo y retrasar el diagnóstico [FT].',
       'Lupus eritematoso cutáneo subagudo, muy infrecuente [FT].',
     ]),
   ],
   interacciones: [
     T(['Medicamento', 'Efecto', 'Qué hacer'], [
       ['Atazanavir', 'Su AUC y Cmáx bajan cerca de 90 %', 'Contraindicado [FT]'],
+      ['Nelfinavir', 'Baja su concentración y puede perder efecto contra el VIH', 'No se recomienda [FT]'],
       ['Ketoconazol, itraconazol', 'Concentraciones bajas', 'Evitar [FT]'],
       ['Tacrolimus', 'Sube hasta 81 %', 'Vigilar niveles [FT]'],
       ['Fluvoxamina', 'El lansoprazol sube hasta cuatro veces', 'Considerar reducir la dosis [FT]'],
       ['Digoxina', 'Sube su concentración', 'Vigilar [FT]'],
+      ['Metotrexato en dosis altas', 'Sus niveles suben y duran más, con riesgo de toxicidad', 'Considerar suspender el lansoprazol por un tiempo [FT]'],
+      ['Warfarina', 'Casos de aumento del INR, con riesgo de hemorragia', 'Controlar el INR al iniciar y al suspender [FT]'],
+      ['Rifampicina, hierba de San Juan', 'Bajan mucho la concentración de lansoprazol', 'Vigilar la eficacia [FT]'],
+      ['Sucralfato y antiácidos', 'Bajan la absorción del lansoprazol', 'Tomar el lansoprazol al menos una hora después [FT]'],
       ['Teofilina', 'Baja su concentración', 'Vigilar eficacia [FT]'],
     ]),
   ],
   adversas: [
-    'Frecuentes: náuseas, diarrea, dolor de estómago, estreñimiento, vómito, flatulencia, boca o garganta seca, pólipos benignos de glándulas fúndicas, cefalea, mareo, aumento de enzimas hepáticas, urticaria y fatiga [FT].',
+    'Frecuentes: náuseas, diarrea, dolor de estómago, estreñimiento, vómito, flatulencia, boca o garganta seca, pólipos benignos de glándulas fúndicas, cefalea, mareo, aumento de enzimas hepáticas, urticaria, prurito, erupción cutánea y fatiga [FT].',
     L(['Graves: shock anafiláctico, síndrome de Stevens-Johnson y necrólisis epidérmica tóxica [FT].']),
   ],
   embarazo: [L(['Embarazo: no se recomienda [FT].', 'Lactancia: se desconoce si pasa a la leche; sopesar beneficio y riesgo [FT].'])],

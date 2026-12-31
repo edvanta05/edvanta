@@ -1,154 +1,154 @@
-El naproxeno es un antiinflamatorio no esteroideo (AINE) que sirve para aliviar el dolor, la inflamación y la fiebre: dolor menstrual, dolor muscular, de espalda, dental, de cabeza y dolor articular. Se parece mucho al ibuprofeno, pero su efecto dura más, por lo que se toma menos veces al día. Tiene los mismos riesgos para el estómago, el riñón y el corazón que los demás antiinflamatorios.
+El naproxeno es un antiinflamatorio que sirve para aliviar el dolor, la inflamación y la fiebre: cólico menstrual, dolor muscular, de espalda, de muela, de cabeza y de las articulaciones [1]. Su efecto dura más que el del ibuprofeno, así que se toma menos veces al día. Tiene riesgos para el estómago, el riñón y el corazón.
 
 > **En resumen**
-> - Su efecto dura entre 8 y 12 horas.
-> - Se toma con comida y por el menor tiempo posible.
-> - No lo combines con ibuprofeno, diclofenaco ni aspirina.
-> - No lo uses si se sospecha dengue: usa acetaminofén.
+> - Suele tomarse cada 8 a 12 horas, con comida o leche [1].
+> - Se usa la menor dosis que funcione, durante el menor tiempo posible [2].
+> - No lo combines con ibuprofeno, diclofenaco ni otro antiinflamatorio.
+> - No lo uses si se sospecha dengue: puede favorecer un sangrado [3].
+> - Está contraindicado en el último trimestre del embarazo [2].
 
 ## ¿Qué es el naproxeno?
 
-El naproxeno es un AINE con semivida de unas 13 horas que permite dos tomas al día. Se usa en artritis reumatoide, artrosis, gota aguda, espondilitis, dismenorrea y trastornos musculoesqueléticos dolorosos. En el metaanálisis CNT no aumentó significativamente los eventos vasculares mayores, a diferencia de los coxibs y el diclofenaco, pero fue de los AINE con más complicaciones digestivas altas. La atención farmacéutica se centra en la protección gástrica, la función renal y la interacción con el ácido acetilsalicílico a dosis bajas.
+Es un antiinflamatorio no esteroideo (AINE). Frena la producción de una sustancia que causa dolor, fiebre e inflamación [1].
+
+Tarda unas 13 horas en bajar a la mitad en el cuerpo [2]. Por eso su efecto se mantiene más tiempo que el de otros antiinflamatorios.
 
 ## ¿Para qué sirve el naproxeno?
 
-- Dolor menstrual.
-- Dolor muscular, de espalda y por esguinces.
-- Dolor e inflamación de las articulaciones (artrosis, artritis), por indicación médica.
-- Dolor de cabeza y migraña leve.
-- Dolor dental.
-- Fiebre.
+**Con fórmula médica,** la ficha técnica lo indica para la artritis reumatoide, la [artrosis](/articulos/artrosis-sintomas-y-tratamiento), los ataques de gota, la espondilitis anquilosante, el cólico menstrual y los dolores musculares o de huesos con inflamación [2].
 
-## Cómo funciona
-
-Inhibe la prostaglandina sintetasa; tiene una actividad antiinflamatoria elevada con propiedades analgésicas y antipiréticas.
-
-Reduce la agregación plaquetaria y prolonga el tiempo de hemorragia.
+**En las presentaciones de venta libre** se usa para la fiebre y los dolores leves: de cabeza, musculares, menstruales, de muela y de espalda [1].
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Completa por vía oral  |
-| Concentración máxima | 2 a 4 horas, según la comida  |
-| Unión a proteínas | Más del 99 % a la albúmina  |
-| Semivida | Unas 13 horas  |
-| Eliminación | Cerca del 95 % en orina, inalterado o como conjugados  |
+El alivio de un dolor se siente en pocas horas. Los alimentos pueden retrasar un poco su absorción, pero no la reducen [2].
+
+En la artritis es distinto: la mejoría puede empezar en una semana y completarse en dos semanas o más [1].
 
 ## Cómo se toma
 
-- Con comida o leche.
-- La dosis depende de la presentación (naproxeno o naproxeno sódico) y de la indicación: sigue el prospecto o la fórmula médica.
-- Sin indicación médica, no lo uses más de 3 días para la fiebre ni más de 10 días para el dolor.
-- No lo tomes con otros antiinflamatorios.
+La dosis depende del producto y del motivo. Como referencia, la ficha técnica indica para adultos entre 500 y 1.000 mg al día, repartidos en dos tomas cada 12 horas [2].
+
+- Tómalo con comida o leche, para evitar las náuseas [1].
+- Si lo compraste sin fórmula, sigue la etiqueta. Consulta si el dolor dura más de 10 días o la fiebre más de 3 [1].
+- En personas mayores o con problemas del corazón, el hígado o el riñón se usa la dosis mínima [2].
+- Revisa la etiqueta de los antigripales y las mezclas para el dolor: pueden traer naproxeno u otro antiinflamatorio.
+
+El naproxeno y el naproxeno sódico no se cambian miligramo por miligramo. Pregunta al farmacéutico antes de reemplazar uno por otro.
 
 ## Efectos secundarios
 
-Ardor, dolor de estómago, náuseas, mareo, somnolencia y retención de líquidos. Suspende y consulta si aparecen heces negras, vómito con sangre, dolor en el pecho, falta de aire, hinchazón de piernas o reacciones en la piel.
+Los más comunes son digestivos: náuseas, vómito, diarrea, estreñimiento, gases, acidez y dolor abdominal. También se han notificado mareo, sueño y dolor de cabeza [2].
 
-Las más frecuentes son digestivas: náuseas, vómito, diarrea, estreñimiento, dispepsia, dolor abdominal, úlcera y hemorragia.
+Los graves incluyen úlcera y sangrado del estómago, a veces mortales y más frecuentes en personas mayores. También presión alta, insuficiencia cardiaca, daño del riñón o del hígado y reacciones severas de la piel [2].
 
-- Graves: agranulocitosis y anemia aplásica, anafilaxia, meningitis aséptica, convulsiones, insuficiencia cardiaca, hipertensión, hepatitis, síndrome de Stevens-Johnson, DRESS, nefritis intersticial e insuficiencia renal.
+**No tomes más y busca atención de inmediato** si tienes heces negras, vómito con sangre, dolor en el pecho, falta de aire, debilidad de un lado del cuerpo, hinchazón de la cara o ampollas en la piel.
 
 ## Interacciones
 
-Anticoagulantes y antiagregantes, otros AINE, corticoides, antidepresivos ISRS (como la [sertralina](/articulos/sertralina-para-que-sirve)), litio, metotrexato y medicamentos para la presión (como el losartán o el enalapril).
-
-| Medicamento | Efecto | Qué hacer |
+| Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Ácido acetilsalicílico a dosis bajas | Más de un día de uso conjunto puede inhibir su efecto antiplaquetario | Evitar el uso continuo conjunto  |
-| Anticoagulantes, antiagregantes, ISRS, corticoides | Más sangrado o úlcera | Evitar o vigilar  |
-| Otros AINE, incluidos coxibs | Más toxicidad digestiva | No combinar  |
-| Furosemida, betabloqueadores, IECA | Menos efecto y riesgo renal | Vigilar presión y función renal  |
-| Litio, metotrexato | Aumentan sus niveles o toxicidad | Vigilar  |
-| Probenecid | Sube el naproxeno y alarga su semivida | Ajustar  |
-| Antiácidos, colestiramina | Retrasan su absorción | Separar tomas  |
+| Aspirina en dosis baja para el corazón | El naproxeno puede quitarle su efecto protector [2] | No usarlo más de un día sin consultar |
+| Otros antiinflamatorios | Más daño del estómago | No combinar |
+| Anticoagulantes como la [warfarina](/articulos/warfarina-dieta-e-inr) y antiagregantes | Más riesgo de sangrado [2] | Evitar; el médico decide |
+| Corticoides y antidepresivos como la [sertralina](/articulos/sertralina-para-que-sirve) | Más riesgo de úlcera o sangrado [2] | Consultar antes |
+| [Enalapril](/articulos/enalapril-para-que-sirve) y otros de su grupo, y furosemida | Riesgo para el riñón y menos efecto del diurético [2] | Vigilar la presión y la función del riñón |
+| Betabloqueadores, como el metoprolol | Menos efecto sobre la presión [2] | Vigilar la presión |
+| Litio y metotrexato | Pueden subir a niveles tóxicos [2] | Solo con controles médicos |
 
 ## Quién no debe tomarlo
 
-- Sospecha de [dengue](/articulos/dengue-sintomas-de-alarma).
-- Úlcera, sangrado digestivo o [gastritis](/articulos/gastritis-sintomas-causas-tratamiento) activa.
-- Enfermedad renal, hepática o del corazón.
-- Hipertensión no controlada.
-- Embarazo, especialmente desde la semana 20.
-- Mayores de 65 años o personas que toman anticoagulantes.
+Está contraindicado si [2]:
 
-Está contraindicado en:
+- Has tenido una reacción alérgica grave al naproxeno o a otro antiinflamatorio.
+- Tienes una úlcera o un sangrado digestivo, los has tenido varias veces o sangraste con un antiinflamatorio.
+- Tienes colitis ulcerosa.
+- Tienes insuficiencia grave del corazón, el hígado o el riñón.
+- Estás en el tercer trimestre del embarazo.
+- El paciente es menor de 2 años.
 
-- Reacciones alérgicas graves previas a otros AINE.
-- Hemorragia o perforación digestiva previa por AINE; úlcera o hemorragia activa o recidivante.
-- Insuficiencia cardiaca grave; colitis ulcerosa; insuficiencia hepática o renal grave.
-- Tercer trimestre del embarazo y menores de 2 años.
+Tampoco lo uses si se sospecha [dengue](/articulos/dengue-sintomas-de-alarma): los antiinflamatorios pueden aumentar el riesgo de hemorragia [3].
 
-Advertencias: hemorragia, úlcera y perforación digestiva; aumento moderado del riesgo aterotrombótico con dosis altas y tratamientos largos; reacciones cutáneas graves; efectos renales; reacciones hepáticas raras; trastornos oculares raros; y mayor riesgo en personas mayores.
+Consulta antes si tienes 65 años o más, [gastritis](/articulos/gastritis-sintomas-causas-tratamiento), presión alta, una enfermedad del corazón, del riñón o del hígado, o si tomas anticoagulantes.
 
 ## Embarazo, lactancia y niños
 
-- Primer y segundo trimestre: solo si es claramente necesario; desde la semana 20 puede causar oligohidramnios y constricción del ductus arterioso.
-- Tercer trimestre: contraindicado.
-- Lactancia: pasa a la leche (cerca del 1 % de la concentración plasmática); no se recomienda.
+- **Hasta la semana 20:** solo si el médico lo considera necesario.
+- **Desde la semana 20:** no lo tomes, salvo indicación médica; puede dañar al bebé [1].
+- **Tercer trimestre:** está contraindicado [2].
+- **Si buscas un embarazo:** no se recomienda, porque puede alterar la fertilidad [2].
+- **Lactancia:** no se recomienda [2].
+- **Niños:** contraindicado en menores de 2 años [2]. En mayores, solo con indicación médica.
 
 ## Naproxeno o ibuprofeno
 
 | | Naproxeno | [Ibuprofeno](/articulos/ibuprofeno-para-que-sirve) |
 | --- | --- | --- |
-| Duración del efecto | 8 a 12 horas | 6 a 8 horas |
-| Tomas al día | 2 a 3 | 3 a 4 |
-| Riesgo digestivo | Algo mayor | Algo menor en dosis bajas |
-| Riesgo cardiovascular | Se considera de los más bajos entre los AINE | Bajo en dosis bajas |
+| Cada cuánto se toma en venta libre | 8 a 12 horas [1] | 4 a 6 horas [4] |
+| Eventos graves del corazón y las arterias, en dosis altas | No aumentaron de forma significativa [5] | Aumentaron los eventos coronarios [5] |
+| Complicaciones graves del estómago, en dosis altas | Cerca de 4 veces más que con placebo [5] | Cerca de 4 veces más que con placebo [5] |
 
 La elección depende de la persona y de sus otras enfermedades. Ninguno es «más suave» para el estómago que el [acetaminofén](/articulos/acetaminofen-para-que-sirve).
 
-## Evidencia y situación en Colombia
+## Naproxeno en Colombia
 
-En el metaanálisis CNT, el naproxeno no aumentó significativamente los eventos vasculares mayores (razón de tasas 0,93), a diferencia de los coxibs y el diclofenaco; pero aumentó las complicaciones digestivas altas (4,22).
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 89 registros sanitarios vigentes y activos con naproxeno, solo o combinado [6]. Hay tabletas, cápsulas, suspensión, polvo para solución y gel.
 
-En PRECISION, con una dosis media de 852 mg al día, el desenlace cardiovascular ocurrió en el 2,5 % de los pacientes con naproxeno y hubo más eventos digestivos que con celecoxib.
+## Qué dice la evidencia
 
-Estos datos sirven para elegir el AINE según el riesgo de cada paciente: el naproxeno mostró menos señal cardiovascular y más complicaciones digestivas; el celecoxib, menos eventos digestivos.
-
-- Colombia: el CUM del INVIMA registra 85 registros sanitarios vigentes que contienen naproxeno (código ATC M01AE02 para el naproxeno solo), en tabletas, cápsulas y suspensión oral. Consulta del 16-nov-2026.
-- España: autorizado en comprimidos de 500 mg para las indicaciones descritas.
+- **Dolor después de una cirugía:** cerca de la mitad de las personas logró un alivio importante con una dosis equivalente a 400 o 500 mg, frente al 15 % con placebo [7].
+- **Cólico menstrual:** los antiinflamatorios parecen muy eficaces, pero no hay pruebas suficientes para decir cuál es el mejor o el más seguro [8].
+- **Personas con artritis y riesgo cardiaco:** en el estudio PRECISION, los eventos del corazón fueron parecidos con naproxeno, ibuprofeno y celecoxib. Hubo menos eventos digestivos con celecoxib [9].
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si necesitas naproxeno casi todos los días, si el dolor no cede en 10 días o si se te hinchan las piernas o sube la presión.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Llama a la línea 123 si hay dolor en el pecho, dificultad para respirar, desmayo, vómito con sangre o heces negras.
 
 ## Para profesionales
 
-Si eres profesional de la salud, consulta la [monografía de naproxeno](/vademecum/naproxeno) del vademécum de Edvanta, con farmacocinética, interacciones, evidencia y atención farmacéutica, y el grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion). El [curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) incluye la clase «AINE y paracetamol en el manejo del dolor: visión desde el SNC».
+La [monografía de naproxeno](/vademecum/naproxeno) del vademécum trae la farmacocinética, las interacciones y la atención farmacéutica.
 
 ## Preguntas frecuentes
 
 ### ¿El naproxeno sirve para el dolor de muela?
 
-Sí, es eficaz para el dolor dental. Consulta al odontólogo para tratar la causa.
+Sí, puede aliviarlo por un tiempo [1]. No trata la causa: pide cita con odontología, y con más prisa si hay fiebre o hinchazón de la cara.
 
 ### ¿Puedo tomar naproxeno y acetaminofén juntos?
 
-En algunos casos el médico los combina o alterna para el dolor. Respeta la dosis máxima de cada uno.
+Son de grupos distintos y a veces el médico los combina. Respeta la dosis máxima de cada uno y revisa que ninguno esté repetido en un antigripal.
 
 ### ¿El naproxeno da sueño?
 
-Puede producir somnolencia o mareo en algunas personas.
+Se han notificado casos de sueño y mareo [2]. Si te pasa, no conduzcas.
+
+### ¿El naproxeno sirve para los cólicos menstruales?
+
+Sí. Es una de sus indicaciones [2]. Si el cólico no te deja hacer tu vida o empeora cada mes, consulta: puede haber una causa que necesita tratamiento.
+
+### ¿Cuántos días seguidos puedo tomar naproxeno?
+
+Sin fórmula, consulta si el dolor pasa de 10 días o la fiebre de 3 [1]. Los tratamientos más largos necesitan control médico.
 
 ## Artículos relacionados
 
-- [Monografía de Naproxeno en el vademécum](/vademecum/naproxeno)
-- [Ibuprofeno: farmacología](/vademecum/ibuprofeno)
+- [Ibuprofeno: para qué sirve](/articulos/ibuprofeno-para-que-sirve)
+- [Meloxicam: para qué sirve](/articulos/meloxicam-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
-- [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)
 
-## Fuentes
+## Referencias
 
-- MedlinePlus en español. [Naproxeno](https://medlineplus.gov/spanish/druginfo/meds/a681029-es.html).
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Naproxeno Normon 500 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/68435/FT_68435.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
-- Nissen SE, Yeomans ND, Solomon DH, Lüscher TF, Libby P, Husni ME, et al. Cardiovascular Safety of Celecoxib, Naproxen, or Ibuprofen for Arthritis. N Engl J Med. 2016;375(26):2519-29. doi: [10.1056/NEJMoa1611593](https://doi.org/10.1056/NEJMoa1611593). PMID: [27959716](https://pubmed.ncbi.nlm.nih.gov/27959716/).
+1. MedlinePlus. Naproxeno [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); revisado el 15 de marzo de 2022 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a681029-es.html)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Naproxeno Normon 500 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en julio de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68435/FT_68435.html)
+3. Organización Mundial de la Salud. Dengue y dengue grave [Internet]. Ginebra: OMS; [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/dengue-and-severe-dengue)
+4. MedlinePlus. Ibuprofeno [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); revisado el 15 de septiembre de 2023 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682159-es.html)
+5. Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+7. Derry C, Derry S, Moore RA, McQuay HJ. Single dose oral naproxen and naproxen sodium for acute postoperative pain in adults. Cochrane Database Syst Rev. 2009;2009(1):CD004234. doi: [10.1002/14651858.CD004234.pub3](https://doi.org/10.1002/14651858.CD004234.pub3). PMID: [19160232](https://pubmed.ncbi.nlm.nih.gov/19160232/).
+8. Marjoribanks J, Ayeleke RO, Farquhar C, Proctor M. Nonsteroidal anti-inflammatory drugs for dysmenorrhoea. Cochrane Database Syst Rev. 2015;2015(7):CD001751. doi: [10.1002/14651858.CD001751.pub3](https://doi.org/10.1002/14651858.CD001751.pub3). PMID: [26224322](https://pubmed.ncbi.nlm.nih.gov/26224322/).
+9. Nissen SE, Yeomans ND, Solomon DH, Lüscher TF, Libby P, Husni ME, et al. Cardiovascular Safety of Celecoxib, Naproxen, or Ibuprofen for Arthritis. N Engl J Med. 2016;375(26):2519-29. doi: [10.1056/NEJMoa1611593](https://doi.org/10.1056/NEJMoa1611593). PMID: [27959716](https://pubmed.ncbi.nlm.nih.gov/27959716/).
 
 ## Sobre este artículo
 

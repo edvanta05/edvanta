@@ -60,12 +60,14 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Antes de empezar te harán pruebas de tuberculosis y hepatitis [1].
 - No se combina con anti-TNF como adalimumab o etanercept [1].
-- No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
+- No te apliques vacunas de virus vivos, como la de la fiebre amarilla, durante el tratamiento ni en los 3 meses siguientes a suspenderlo [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Si tienes diabetes y usas glucómetro, pregunta: la presentación para infusión puede alterar algunas mediciones de glucosa [1].
+- Se han notificado casos de cáncer de piel: revisa tu piel con regularidad y muestra cualquier lesión nueva [1].
+- Si lo recibes durante el embarazo, avisa al pediatra: no se recomiendan las vacunas vivas, como la BCG, en el bebé durante las 14 semanas siguientes a tu última dosis [1].
 
 ## Embarazo y lactancia
 
-No hay datos suficientes en embarazadas; su uso se decide con el especialista. Debe suspenderse la lactancia durante el tratamiento y hasta 14 semanas después de la última dosis [1].
+No hay datos suficientes en embarazadas; su uso se decide con el especialista. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 14 semanas después de la última dosis. En ese mismo plazo debe suspenderse la lactancia [1].
 
 ## Cómo se guarda
 
@@ -96,7 +98,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -112,7 +114,7 @@ No. Se suspende la lactancia durante el tratamiento y hasta 14 semanas después 
 
 La respuesta se evalúa en los primeros meses. Si no hay mejoría a los 6 meses, el especialista reconsidera el tratamiento.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Orencia 125 mg solución inyectable en jeringa precargada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/07389008/FT_07389008.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Orencia 125 mg solución inyectable en jeringa precargada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/07389008/FT_07389008.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

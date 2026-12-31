@@ -20,7 +20,7 @@ export function ponerRuta(obj, ruta, valor) {
 }
 
 // Claves que nunca son texto de lectura.
-const NO_TEXTO = new Set(['id', 'v', 'type', 'tipo', 'icono', 'tono', 'url', 'href', 'src', 'fileId', 'slug', 'estiloCitas', 'provider', 'videoId', 'embedUrl', 'hash', 'source', 'layout', 'size', 'despuesDe', 'marks', 'forma', 'voz', 'audio', 'actualizado', 'reviewedAt', 'revisor', 'revisorUrl', 'autor', 'atc', 'smiles', 'formula', 'grupo', 'latex', 'keywords', 'fuentes', 'licencia', 'pais', 'level']);
+const NO_TEXTO = new Set(['id', 'v', 'type', 'tipo', 'icono', 'tono', 'url', 'href', 'src', 'fileId', 'slug', 'estiloCitas', 'provider', 'videoId', 'embedUrl', 'hash', 'source', 'layout', 'size', 'despuesDe', 'marks', 'forma', 'voz', 'audio', 'actualizado', 'reviewedAt', 'revisor', 'revisorUrl', 'segundoRevisor', 'autor', 'atc', 'smiles', 'formula', 'grupo', 'latex', 'keywords', 'fuentes', 'licencia', 'pais', 'level']);
 
 /** Recorre cada texto de lectura: fn(texto, { ruta, html }). */
 export function recorrerTextos(valor, fn, { ruta = '', clave = '', excluir = NO_TEXTO } = {}) {

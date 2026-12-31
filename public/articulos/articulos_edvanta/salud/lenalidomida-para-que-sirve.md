@@ -56,6 +56,7 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Sangrados o moretones sin causa
 - Erupción extensa con ampollas
+- Dolor en el pecho que se extiende al brazo o la mandíbula, debilidad de un lado del cuerpo o dificultad para hablar
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -64,10 +65,13 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Aumenta el riesgo de trombosis: el médico decide si necesitas un anticoagulante preventivo [1].
 - No dones sangre, semen ni esperma durante el tratamiento ni al menos 7 días después de suspenderlo [1].
 - No compartas las cápsulas y devuelve las que sobren a la farmacia [1].
+- Los anticonceptivos orales combinados (con estrógenos) no se recomiendan, porque aumentan el riesgo de trombosis: el programa te indica otras opciones [1].
+- Antes de empezar te harán la prueba de hepatitis B y durante el tratamiento, controles de la sangre y de la tiroides [1].
+- Se han observado otros cánceres nuevos en personas tratadas: el hematólogo valora ese riesgo y te hace controles [1].
 
 ## Embarazo y lactancia
 
-Está contraindicada en el embarazo: se espera que cause malformaciones graves, como la talidomida. Las mujeres que pueden quedar embarazadas deben usar anticoncepción eficaz y hacerse pruebas de embarazo según el programa; los hombres deben usar preservativo. Debe suspenderse la lactancia durante el tratamiento [1].
+Está contraindicada en el embarazo: se espera que cause malformaciones graves, como la talidomida. Las mujeres que pueden quedar embarazadas deben usar anticoncepción eficaz desde al menos 4 semanas antes del tratamiento hasta al menos 4 semanas después, y hacerse pruebas de embarazo según el programa; los hombres deben usar preservativo durante el tratamiento y al menos 7 días después. Debe suspenderse la lactancia durante el tratamiento [1].
 
 ## Cómo se guarda
 
@@ -115,7 +119,7 @@ Aumenta el riesgo, sobre todo combinada con dexametasona. El médico decide la p
 
 Sí. Deben usar preservativo y no donar semen ni esperma durante el tratamiento y al menos 7 días después.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Revlimid 10 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/07391002/FT_07391002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Revlimid 10 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/07391002/FT_07391002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

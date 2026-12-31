@@ -1,194 +1,163 @@
-El meloxicam es un antiinflamatorio no esteroideo (AINE) que sirve para aliviar el dolor y la inflamación de las articulaciones en la artrosis, la artritis reumatoide y la espondilitis anquilosante. Se toma una sola vez al día porque permanece muchas horas en el cuerpo. No es un relajante muscular ni un analgésico para cualquier dolor: tiene los mismos riesgos de los demás antiinflamatorios para el estómago, el riñón y el corazón.
+El meloxicam es un antiinflamatorio que sirve para aliviar el dolor y la inflamación en las crisis de artrosis, la artritis reumatoide y la espondilitis anquilosante. Se toma una sola vez al día [1]. No es un relajante muscular ni un analgésico para cualquier dolor, y tiene los riesgos de los demás antiinflamatorios para el estómago, el riñón y el corazón.
 
 > **En resumen**
 > - Sirve para el dolor y la inflamación de la artrosis y de algunas artritis.
-> - Se toma una vez al día; la dosis máxima es de 15 mg diarios.
+> - Se toma una vez al día, con comida. La dosis máxima es de 15 mg diarios [1].
 > - No lo combines con otro antiinflamatorio como ibuprofeno, naproxeno o diclofenaco.
-> - Puede causar sangrado del estómago, subir la presión y afectar el riñón.
-> - No se usa en el último trimestre del embarazo ni en menores de 16 años.
+> - Puede causar sangrado del estómago, subir la presión y afectar el riñón [1].
+> - Está contraindicado en el último trimestre del embarazo y en menores de 16 años [1].
 
 ## ¿Qué es el meloxicam?
 
-El meloxicam es un antiinflamatorio no esteroideo de la familia de los oxicam con una semivida larga que permite una sola toma al día. Está indicado en las crisis agudas de artrosis y en el tratamiento a largo plazo de la artritis reumatoide y la espondilitis anquilosante. Sus riesgos son los de todo AINE: hemorragia y úlcera digestiva, retención de líquidos, deterioro de la función renal y eventos trombóticos. La atención farmacéutica se centra en no sumar AINE, proteger al paciente de riesgo y vigilar presión arterial y función renal.
+Es un antiinflamatorio no esteroideo (AINE) de la familia de los oxicam. Bloquea la producción de prostaglandinas, unas sustancias que participan en la inflamación y el dolor [1].
+
+Esas mismas sustancias protegen el estómago y mantienen el flujo de sangre en los riñones. Por eso los beneficios y los riesgos vienen del mismo mecanismo.
 
 ## ¿Para qué sirve el meloxicam?
 
-Según su ficha técnica, el meloxicam está indicado en adultos y mayores de 16 años para:
+Según su ficha técnica, está indicado en adultos y en jóvenes desde los 16 años para [1]:
 
-- El tratamiento corto de las crisis de dolor por artrosis (desgaste de las articulaciones).
+- El tratamiento corto de las crisis de dolor por [artrosis](/articulos/artrosis-sintomas-y-tratamiento), el desgaste de las articulaciones.
 - El tratamiento a largo plazo de la artritis reumatoide.
-- El tratamiento a largo plazo de la espondilitis anquilosante.
+- El tratamiento a largo plazo de la espondilitis anquilosante, una inflamación de la columna.
 
-En la práctica también se formula para otros dolores con inflamación, pero siempre debe indicarlo un profesional que conozca tus antecedentes.
-
-## Cómo funciona
-
-Como todos los AINE, bloquea la producción de prostaglandinas, unas sustancias que causan dolor e inflamación. Esas mismas sustancias protegen el estómago y el riñón; por eso los beneficios y los riesgos vienen del mismo mecanismo.
-
-Como todos los AINE, inhibe la biosíntesis de prostaglandinas, mediadores de la inflamación. Su mecanismo exacto no se conoce del todo.
-
-Las mismas prostaglandinas protegen la mucosa gástrica, mantienen el flujo renal y regulan la agregación plaquetaria; por eso la eficacia y los efectos adversos vienen del mismo mecanismo.
+La ficha también aclara que no es apropiado cuando se necesita un alivio rápido de un dolor agudo [1].
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Biodisponibilidad oral | Cerca del 90 %  |
-| Concentración máxima | 5 a 6 horas con comprimidos  |
-| Unión a proteínas | 99 %, sobre todo a la albúmina  |
-| Metabolismo | Hepático extenso; el CYP2C9 tiene un papel importante y el CYP3A4 uno menor; metabolitos inactivos  |
-| Semivida | 13 a 25 horas  |
-| Eliminación | Metabolitos por orina y heces en igual proporción; menos del 5 % inalterado en heces  |
+En tabletas alcanza su nivel más alto en la sangre entre 5 y 6 horas después de tomarlo, y tarda de 13 a 25 horas en bajar a la mitad [1]. Por eso basta una toma al día, pero no es la mejor opción para quitar un dolor en minutos.
+
+Si después de algunos días no mejoras, hay que revisar con el médico si vale la pena seguir [1].
 
 ## Cómo se toma
 
-La dosis la define tu médico. Como referencia, la ficha técnica indica:
+La dosis la define tu médico. La ficha técnica indica [1]:
 
-- En una crisis de artrosis: 7,5 mg al día; si no hay mejoría, hasta 15 mg al día.
-- En artritis reumatoide o espondilitis: 15 mg al día, que pueden bajarse a 7,5 mg.
-- En personas mayores, para tratamientos largos: 7,5 mg al día.
+| Situación | Dosis diaria |
+|---|---|
+| Crisis de artrosis | 7,5 mg; si no hay mejoría, hasta 15 mg |
+| Artritis reumatoide o espondilitis | 15 mg, que pueden bajarse a 7,5 mg |
+| Personas mayores en tratamiento largo | 7,5 mg |
+| Más riesgo de efectos digestivos o del corazón | Empezar con 7,5 mg |
+
 - Nunca más de 15 mg al día.
-
-Se toma una vez al día. Usa la dosis más baja que te funcione, durante el menor tiempo posible.
+- Tómalo con comida y con agua u otro líquido [1].
+- Se usa la dosis más baja que funcione, durante el menor tiempo posible [1].
 
 ## Efectos secundarios
 
-Los más frecuentes son las molestias del estómago: indigestión, náuseas, dolor abdominal, estreñimiento, gases o diarrea, y el dolor de cabeza.
+En los estudios reunidos en la ficha técnica se vio lo siguiente [1]:
 
-Suspende y busca atención de inmediato si tienes heces negras o con sangre, vómito con sangre, dolor de pecho, falta de aire, hinchazón de la cara o ampollas en la piel.
+- **Muy frecuentes:** indigestión, náuseas, vómito, dolor abdominal, estreñimiento, gases y diarrea.
+- **Frecuentes:** dolor de cabeza.
+- **Poco frecuentes:** mareo, sueño, presión alta, anemia, sangrado digestivo, hinchazón de la cara o los labios y picazón.
+- **Raros:** úlcera del estómago o el duodeno, zumbido en los oídos, visión borrosa y asma en personas alérgicas a la aspirina.
+- **Raros y graves de la piel:** síndrome de Stevens-Johnson. El mayor riesgo está en las primeras semanas.
 
-Las más frecuentes son digestivas (dispepsia, náuseas, vómito, dolor abdominal, estreñimiento, flatulencia, diarrea) y la cefalea.
-
-- Poco frecuentes: hemorragia digestiva oculta o visible, anemia y angioedema.
-- Raras o muy raras: úlcera y perforación digestiva, asma en alérgicos a la aspirina, leucopenia, trombocitopenia, hepatitis, insuficiencia renal aguda, síndrome de Stevens-Johnson y necrólisis epidérmica tóxica.
-- En un metaanálisis de ensayos con AINE, todos aumentaron las complicaciones digestivas altas; el riesgo depende del fármaco y de la dosis.
+**No tomes más y busca atención de inmediato** si tienes heces negras o con sangre, vómito con sangre, dolor de pecho, falta de aire, debilidad de un lado del cuerpo, hinchazón de la cara o ampollas en la piel.
 
 ## Interacciones
 
-| Medicamento | Qué puede pasar |
-|---|---|
-| Otro antiinflamatorio ([ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve), [diclofenaco](/articulos/diclofenaco-para-que-sirve)) o aspirina en dosis altas | Más riesgo de úlcera y sangrado  |
-| Anticoagulantes como la warfarina | Riesgo alto de sangrado  |
-| Antidepresivos como la [sertralina](/articulos/sertralina-para-que-sirve) | Más sangrado digestivo  |
-| Medicamentos para la presión como el [losartán](/articulos/losartan-para-que-sirve) o el [enalapril](/articulos/enalapril-para-que-sirve), y los diuréticos | Menos efecto sobre la presión y más riesgo para el riñón  |
-| Litio y metotrexato | Pueden subir a niveles tóxicos  |
-
-| Medicamento | Efecto | Qué hacer |
+| Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Otros AINE, ácido acetilsalicílico ≥500 mg por toma | Más úlcera y hemorragia digestiva | No combinar  |
-| Anticoagulantes, heparina a dosis curativa | Riesgo de hemorragia considerablemente mayor | No se recomienda; vigilar el INR si es inevitable  |
-| ISRS, antiagregantes, corticoides | Más riesgo de hemorragia o úlcera | Precaución y protector gástrico en riesgo  |
-| IECA, ARA-II, diuréticos | Menos efecto antihipertensivo y riesgo de insuficiencia renal aguda | Hidratar y controlar la función renal  |
-| Litio | Aumento de litio hasta valores tóxicos | No recomendado  |
-| Metotrexato | Aumenta su toxicidad | No con más de 15 mg semanales; vigilar hemograma y función renal  |
-| Sulfonilureas, nateglinida | Más concentración de ambos por CYP2C9 | Vigilar la glucosa  |
+| Otros antiinflamatorios ([ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve), [diclofenaco](/articulos/diclofenaco-para-que-sirve)) o aspirina de 500 mg o más por toma | Más riesgo de úlcera y sangrado [1] | No combinar |
+| Anticoagulantes como la [warfarina](/articulos/warfarina-dieta-e-inr) | Riesgo de sangrado considerablemente mayor [1] | No se recomienda; si es inevitable, vigilar el INR |
+| Antidepresivos como la [sertralina](/articulos/sertralina-para-que-sirve), corticoides y aspirina en dosis baja | Más riesgo de sangrado o úlcera [1] | El médico decide si agrega un protector del estómago |
+| [Losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve) y diuréticos | Menos efecto sobre la presión y riesgo de daño del riñón [1] | Hidratarse y controlar la función del riñón |
+| Litio | Puede subir a niveles tóxicos [1] | No se recomienda la combinación |
+| Metotrexato | Puede aumentar su toxicidad [1] | Solo con controles; no con dosis altas |
+| Medicamentos orales para la diabetes del grupo de las sulfonilureas | Riesgo de bajas de azúcar [1] | Vigilar la glucosa |
 
 ## Quién no debe tomarlo
 
-No lo tomes sin hablar con tu médico si:
+Está contraindicado si [1]:
 
-- Has tenido úlcera, sangrado del estómago o heces negras con antiinflamatorios.
+- Has tenido sangrado o perforación digestiva con antiinflamatorios, tienes una úlcera activa o has tenido úlceras repetidas.
 - Te dio asma, ronchas, hinchazón de la cara o pólipos nasales con aspirina u otro antiinflamatorio.
-- Tienes enfermedad grave del riñón, del hígado o del corazón.
+- Tienes insuficiencia grave del hígado o del corazón, o insuficiencia grave del riñón sin diálisis.
+- Has tenido una hemorragia cerebral u otro trastorno de sangrado.
 - Estás en el tercer trimestre del embarazo.
 - Tienes menos de 16 años.
 
-Si tienes presión alta, enfermedad del corazón o diabetes, o tomas medicamentos para la presión, tu médico debe valorar el riesgo antes de indicarlo.
-
-Está contraindicado en:
-
-- Tercer trimestre del embarazo y menores de 16 años.
-- Hipersensibilidad al meloxicam, a otros AINE o al ácido acetilsalicílico, incluidos asma, pólipos nasales, angioedema o urticaria tras tomarlos.
-- Antecedente de hemorragia o perforación digestiva por AINE, úlcera péptica activa o recurrente.
-- Insuficiencia hepática grave, insuficiencia renal grave no dializada e insuficiencia cardiaca grave.
-- Hemorragia digestiva, hemorragia cerebrovascular u otros trastornos hemorrágicos.
-
-Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento del tratamiento; ligero aumento del riesgo trombótico arterial, sobre todo con dosis altas y tratamientos largos; retención de líquidos e hipertensión; insuficiencia renal funcional en pacientes con IECA, ARA-II, diuréticos o hipovolemia; y reacciones cutáneas graves como el síndrome de Stevens-Johnson y la necrólisis epidérmica tóxica.
+Si tienes presión alta sin controlar, angina, un infarto o un derrame previo, el médico debe pensarlo con cuidado antes de formularlo. Lo mismo si vas a tomarlo por mucho tiempo y tienes diabetes, colesterol alto o fumas [1].
 
 ## Embarazo, lactancia y niños
 
-No se debe usar en el tercer trimestre del embarazo, porque puede dañar el corazón y el riñón del bebé y prolongar el parto. En el primer y segundo trimestre solo se usa si el médico lo considera claramente necesario. No se recomienda durante la lactancia.
-
-- Primer y segundo trimestre: no usar salvo que sea claramente necesario, con la dosis más baja y el menor tiempo.
-- Tercer trimestre: contraindicado por riesgo de cierre del ductus arterioso, hipertensión pulmonar y disfunción renal fetal, y de prolongación del parto.
-- Lactancia: no se recomienda.
+- **Primer y segundo trimestre:** no se usa, salvo que sea claramente necesario, con la dosis más baja y el menor tiempo posible [1].
+- **Tercer trimestre:** está contraindicado. Puede dañar el corazón, los pulmones y los riñones del bebé, y retrasar el parto [1].
+- **Si buscas un embarazo:** no se recomienda, porque puede afectar la fertilidad femenina [1].
+- **Lactancia:** no se recomienda [1].
+- **Menores de 16 años:** está contraindicado [1].
 
 ## Meloxicam en Colombia
 
-El Código Único de Medicamentos del INVIMA registra 60 registros sanitarios vigentes con meloxicam, sobre todo en tabletas, y también en solución inyectable y gel.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 58 registros sanitarios vigentes y activos con meloxicam [2]. La mayoría son tabletas; también hay cápsulas, solución inyectable, gel y gotas para los ojos.
 
 ## Qué dice la evidencia
 
-El metaanálisis de datos individuales de ensayos aleatorizados del grupo CNT mostró que los coxibs y el diclofenaco aumentan los eventos vasculares mayores en cerca de un tercio (razón de tasas 1,37 y 1,41) y que todos los AINE estudiados aumentan las complicaciones digestivas altas.
+Un metaanálisis de ensayos aleatorizados encontró que los coxibs y el diclofenaco aumentan cerca de un tercio los eventos graves del corazón y las arterias. También mostró que todos los antiinflamatorios estudiados aumentan las complicaciones del estómago y el duodeno [3].
 
-El meloxicam no se evaluó por separado en ese metaanálisis; la ficha técnica reconoce un ligero aumento del riesgo trombótico arterial con dosis altas y tratamientos prolongados, igual que con otros AINE.
-
-Su ventaja práctica es la toma única diaria; su límite es la dosis máxima de 15 mg, que no debe superarse aunque el dolor persista.
+Para el meloxicam no hay datos suficientes que descarten ese riesgo. Su ficha técnica advierte un ligero aumento de infarto o derrame, sobre todo con dosis altas y tratamientos largos [1].
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si el dolor no mejora en unos días, si se te hinchan las piernas, si orinas menos o si te sube la presión.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Ve a urgencias o llama a la línea 123 si tienes dolor en el pecho, dificultad para respirar, desmayo, sangrado, debilidad repentina o hinchazón de la cara o la garganta.
 
 ## Para profesionales
 
-Consulta la [monografía de meloxicam](/vademecum/meloxicam) del vademécum de Edvanta, con farmacocinética, interacciones y atención farmacéutica, y el grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion). Si estudias farmacología, revisa los [cursos de farmacología gratis](/articulos/cursos-de-farmacologia-gratis). El [curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta incluye la clase «AINE y paracetamol en el manejo del dolor: visión desde el SNC».
+La [monografía de meloxicam](/vademecum/meloxicam) del vademécum trae la farmacocinética, las interacciones y la atención farmacéutica.
 
 ## Preguntas frecuentes
 
 ### ¿El meloxicam es un relajante muscular?
 
-No. Es un antiinflamatorio. Los relajantes musculares, como el [metocarbamol](/articulos/metocarbamol-para-que-sirve), actúan sobre el sistema nervioso y producen sueño.
+No. Es un antiinflamatorio. Los relajantes musculares, como el [metocarbamol](/articulos/metocarbamol-para-que-sirve), son otro grupo de medicamentos.
 
 ### ¿Meloxicam o diclofenaco?
 
-Los dos son antiinflamatorios con riesgos parecidos. El meloxicam se toma una vez al día. Nunca se toman juntos. La elección depende de tus antecedentes y la hace el médico.
+Los dos son antiinflamatorios y no se toman juntos. El meloxicam se toma una vez al día [1]. El diclofenaco se asocia con más eventos del corazón [3]. La elección depende de tus antecedentes y la hace el médico.
 
 ### ¿Cuántos días puedo tomar meloxicam?
 
-Para una crisis de dolor, solo los días que indique el médico. En artritis puede indicarse por más tiempo, con controles de presión, riñón y estómago.
+En una crisis de artrosis se usa por poco tiempo: los días que indique el médico. En la artritis reumatoide puede formularse a largo plazo [1], con controles.
 
 ### ¿Puedo tomar meloxicam con acetaminofén?
 
-El [acetaminofén](/articulos/acetaminofen-para-que-sirve) no es un antiinflamatorio y no suma el mismo riesgo para el estómago. Aun así, consulta antes de combinar analgésicos.
+El [acetaminofén](/articulos/acetaminofen-para-que-sirve) no es un antiinflamatorio, así que no se considera duplicar un AINE. Aun así, consulta antes de combinar analgésicos.
 
 ### ¿Para qué sirve el meloxicam de 15 mg y el de 7,5 mg?
 
-Son la misma medicina en dos concentraciones; en Colombia se registran tabletas de 15 mg y de 7,5 mg. La de 7,5 mg se usa para empezar en una crisis de artrosis y en personas mayores con tratamientos largos; la de 15 mg, en artritis reumatoide o espondilitis, o cuando 7,5 mg no alcanza. En ningún caso se pasa de 15 mg al día.
+Es el mismo medicamento en dos concentraciones. El de 7,5 mg se usa para empezar en una crisis de artrosis y en personas mayores con tratamientos largos. El de 15 mg, en artritis reumatoide o espondilitis, o cuando 7,5 mg no alcanza [1].
 
 ### ¿Cada cuánto se toma el meloxicam?
 
-Una vez al día, porque su efecto dura muchas horas. Tomar una segunda tableta el mismo día no da más alivio y sí más riesgo.
+Una vez al día [1]. Si el dolor persiste, no tomes una segunda dosis ese día: consulta.
 
 ### ¿El meloxicam da sueño?
 
-El sueño no está entre sus efectos frecuentes; el efecto frecuente del sistema nervioso es el dolor de cabeza. Si sientes mucho sueño, revisa si tomas también un relajante muscular.
+Es poco frecuente: les pasa a menos de 1 de cada 100 personas. El efecto frecuente es el dolor de cabeza [1]. Si sientes sueño, mareo o visión borrosa, no conduzcas.
 
 ### ¿El meloxicam sirve para el dolor de cabeza o de muela?
 
-No son sus indicaciones aprobadas. Para un dolor ocasional, pregunta por opciones como el acetaminofén; para un dolor de muela, consulta al odontólogo.
+No son usos de su ficha técnica, que además no lo aconseja para un dolor agudo [1]. Pregunta por otra opción y, si es un dolor de muela, pide cita con odontología.
 
 ### ¿Hay meloxicam con protector gástrico?
 
-Sí. En Colombia hay productos que combinan el meloxicam con otros principios activos, entre ellos uno con esomeprazol, un protector del estómago. El protector reduce la irritación del estómago, pero no quita los riesgos del meloxicam para el riñón, la presión y el corazón.
+Sí. En Colombia hay productos con registro vigente que combinan meloxicam y esomeprazol [2]. El esomeprazol protege el estómago, pero no quita los riesgos del meloxicam para el riñón, la presión y el corazón.
 
 ## Artículos relacionados
 
-- [Monografía de Meloxicam en el vademécum](/vademecum/meloxicam)
+- [Artrosis: síntomas y tratamiento](/articulos/artrosis-sintomas-y-tratamiento)
 - [Diclofenaco: para qué sirve](/articulos/diclofenaco-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
-- [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Meloxicam Cinfa 15 mg comprimidos EFG, consultada el 16-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 16-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Meloxicam Cinfa 15 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Meloxicam Cinfa 15 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en junio de 2023 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+3. Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
 
 ## Sobre este artículo
 

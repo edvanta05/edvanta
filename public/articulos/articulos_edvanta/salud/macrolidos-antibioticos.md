@@ -1,112 +1,146 @@
-Los macrólidos son una familia de antibióticos que incluye la eritromicina, la claritromicina y la azitromicina. Se usan sobre todo en infecciones respiratorias, infecciones por bacterias atípicas, algunas infecciones de transmisión sexual y en pacientes alérgicos a la penicilina. Su principal limitación son las interacciones y la prolongación del QT.
+Los macrólidos son antibióticos como la azitromicina, la claritromicina, la eritromicina y la roxitromicina. Se usan en neumonías por bacterias atípicas, tos ferina, clamidia y faringitis por estreptococo cuando no se puede dar penicilina. Sus dos cuidados principales son el ritmo del corazón y las interacciones con otros medicamentos.
 
 > **En resumen**
-> - Actúan sobre la subunidad ribosomal 50S y frenan la síntesis de proteínas bacterianas.
-> - Cubren bacterias atípicas como *Mycoplasma*, *Chlamydia* y *Legionella*.
-> - La azitromicina tiene vida media larga y se usa en pautas cortas.
-> - La claritromicina inhibe CYP3A4 y tiene muchas interacciones.
-> - Pueden prolongar el QT y causar arritmias en pacientes de riesgo.
+> - Se unen a la subunidad 50S del ribosoma y frenan la síntesis de proteínas de la bacteria [1].
+> - Cubren bacterias que las penicilinas no alcanzan, como *Mycoplasma*, *Chlamydia* y *Legionella* [1].
+> - Claritromicina y eritromicina no se combinan con simvastatina ni lovastatina [2,3].
+> - Todos pueden alargar el intervalo QT, también la azitromicina [1].
+> - La OMS los clasifica en el grupo de Vigilancia por su riesgo de generar resistencia [4].
 
 ## Qué son y cómo actúan
 
-Los macrólidos son antibióticos de estructura macrocíclica. Se unen a la subunidad ribosomal 50S y bloquean la translocación de los aminoácidos durante la síntesis de proteínas. Son bacteriostáticos en la mayoría de los casos, aunque pueden ser bactericidas frente a algunos microorganismos a concentraciones altas [1,2].
+Su nombre viene del anillo grande de la molécula. Al unirse al ribosoma impiden que la bacteria siga armando proteínas. Por lo general frenan el crecimiento, es decir, son bacteriostáticos.
 
-La eritromicina fue el primer macrólido. La claritromicina y la azitromicina se desarrollaron para mejorar la absorción, la tolerancia digestiva y la vida media [1].
+Al compartir el sitio de unión, comparten también el problema: una bacteria resistente a un macrólido suele serlo a los demás, y a menudo a clindamicina [2].
 
-## Clasificación y ejemplos
+## Clasificación: los cuatro macrólidos y sus diferencias
 
-| Macrólido | Vida media | Características | Usos típicos |
+| Macrólido | Vida media | Lo que lo distingue | Usos en ficha técnica |
 |---|---|---|---|
-| Eritromicina | 1,5 a 2 horas | Más efectos digestivos e interacciones; se usa en algunas infecciones y en motilidad gastrointestinal | Tos ferina, infecciones por *Chlamydia*, alternativa en alérgicos |
-| Claritromicina | 3 a 4 horas | Buena absorción oral; inhibe CYP3A4; cubre *H. pylori* | Sinusitis, faringitis, neumonía, erradicación de *H. pylori* |
-| Azitromicina | 40 a 68 horas | Concentración intracelular alta; pautas cortas; menos interacciones | Neumonía, bronquitis, faringitis, clamidia, tos ferina |
-| Roxitromicina | 10 a 12 horas | Similar a claritromicina, menos disponible en algunos países | Infecciones respiratorias |
+| [Azitromicina](/articulos/azitromicina-para-que-sirve) | Cerca de 68 horas [1] | Se queda días en los tejidos; una toma al día por pocos días | Faringitis, sinusitis, otitis, neumonía, piel, clamidia y chancroide |
+| [Claritromicina](/articulos/claritromicina-para-que-sirve) | De 2 a 5 horas, según la dosis [2] | Inhibidor fuerte de CYP3A4: muchas interacciones | Respiratorias, piel, *Mycobacterium avium* y úlcera por *Helicobacter pylori* |
+| Eritromicina | Cerca de 2 horas [3] | Inhibidor moderado de CYP3A4; varias tomas al día | Tos ferina, difteria, eritrasma, *Campylobacter*, conjuntivitis neonatal por clamidia |
+| Roxitromicina | Unas 10 horas [5] | Inhibidor débil de CYP3A | Respiratorias, piel y uretritis no gonocócica |
 
-## Espectro e indicaciones
+## Para qué se usan
 
-Los macrólidos cubren grampositivos como *Streptococcus pyogenes* y *Streptococcus pneumoniae*, aunque la resistencia es frecuente. También cubren bacterias atípicas: *Mycoplasma pneumoniae*, *Chlamydia pneumoniae*, *Legionella pneumophila* y *Bordetella pertussis*. La azitromicina se usa en infecciones por *Chlamydia trachomatis* y en algunas infecciones por *Mycobacterium avium* [1,2].
+La lista de medicamentos esenciales de la OMS les da un lugar preciso, más corto que el de las fichas técnicas [6]:
 
-Indicaciones frecuentes:
+- **Clamidia:** azitromicina, junto con doxiciclina, entre las primeras opciones. Los CDC prefieren doxiciclina en adultos y dejan azitromicina como primera elección en el embarazo [7].
+- **Fiebre tifoidea, cólera y tracoma:** azitromicina.
+- **Neumonía grave de la comunidad:** claritromicina, siempre sumada a un betalactámico.
+- **Faringitis por estreptococo:** claritromicina o eritromicina, solo como segunda opción.
 
-- Faringitis y amigdalitis estreptocócica en alérgicos a penicilina.
-- Sinusitis y otitis media, cuando está indicado.
-- Neumonía adquirida en la comunidad, sola o en combinación.
-- Exacerbación de EPOC y bronquitis.
-- Tos ferina.
-- Infecciones por *Chlamydia* y otras infecciones de transmisión sexual.
-- Erradicación de *Helicobacter pylori*, con amoxicilina y un inhibidor de bomba de protones.
+La tos ferina también está entre sus usos: la ficha de eritromicina la incluye, tanto para tratar como para proteger a los contactos [3].
 
-No son la primera elección para infecciones urinarias, meningitis ni sepsis.
+### Dónde no ayudan
+
+- **Gripa, resfriado y casi toda bronquitis aguda:** son virales. Algunas fichas mencionan la bronquitis, pero eso no vuelve útil el antibiótico cuando no hay bacteria.
+- **Infección urinaria, meningitis y sepsis:** no son el tratamiento.
+- ***Helicobacter pylori* sin estudiar:** en América Latina, 12 de cada 100 cepas ya resistían la claritromicina [8]. La guía estadounidense de 2024 prefiere un esquema con bismuto por 14 días cuando no se conoce la sensibilidad [9].
 
 ## Resistencia
 
-La resistencia a macrólidos se debe sobre todo a cambios en el ARN ribosomal 23S (metilación por *erm* o mutaciones) y a bombas de expulsión. En *Streptococcus pneumoniae* y *Streptococcus pyogenes* la resistencia puede ser alta en algunas regiones, lo que limita su uso empírico [1,2]. Por eso, en infecciones graves se recomienda confirmar la sensibilidad.
+1. **Cambio del blanco.** La bacteria pone un grupo metilo en el ARN 23S del ribosoma y el antibiótico ya no se pega. Afecta a macrólidos, lincosamidas y estreptograminas B [1].
+2. **Bombas de expulsión.** Sacan el fármaco de la célula [1].
 
-## Efectos adversos
+Los dos mecanismos explican la resistencia del neumococo [10]. Como cambia de una ciudad a otra, la elección se apoya en los datos locales. Es una razón más para no usar azitromicina «por si acaso».
 
-- Náuseas, diarrea, dolor abdominal y sabor alterado; son más frecuentes con eritromicina [1,2].
-- Dolor de cabeza y mareo.
-- Prolongación del QT y arritmias ventriculares, especialmente con claritromicina y en pacientes con factores de riesgo.
-- Elevación de enzimas hepáticas y hepatitis colestásica.
-- Reacciones cutáneas, incluida la pustulosis exantemática generalizada aguda.
-- Colitis por *Clostridioides difficile*.
-- Ototoxicidad reversible con dosis altas, sobre todo en insuficiencia renal.
+## Efectos adversos de los macrólidos
+
+Una revisión Cochrane de 183 estudios midió cuántas personas de más tienen molestias frente a placebo [11]:
+
+| Efecto | Casos adicionales por cada 1.000 personas |
+|---|---|
+| Diarrea | 72 |
+| Dolor abdominal | 62 |
+| Náuseas | 47 |
+| Vómito | 23 |
+
+No encontró una diferencia clara entre un macrólido y otro. También puede cambiar el sabor de la comida.
+
+**Corazón.** Pueden alargar el QT y desencadenar una arritmia, *torsades de pointes*. Eritromicina y claritromicina están contraindicadas si hay QT largo, arritmia ventricular previa o potasio o magnesio bajos [2,3]. Con azitromicina se pide precaución [1]. Un estudio en Estados Unidos estimó 47 muertes cardiovasculares adicionales por cada millón de tratamientos con azitromicina frente a amoxicilina, y 245 en las personas con más riesgo cardiaco [12]. Es poco frecuente, pero no es cero.
+
+**Otros graves y raros:** hepatitis, reacciones severas en la piel, pérdida de audición y diarrea por *Clostridioides difficile* [1]. Azitromicina y eritromicina pueden empeorar la **miastenia grave** [1,3]. En bebés, la eritromicina se ha asociado con estenosis del píloro: si vomita o se irrita al comer, llama al médico [3].
 
 ## Interacciones
 
-La claritromicina y la eritromicina inhiben CYP3A4 y la glicoproteína P. La azitromicina tiene menos interacciones, aunque no está exenta [1,2].
+| Con | Qué pasa | Con cuál macrólido |
+|---|---|---|
+| Simvastatina, lovastatina | Daño muscular grave | Contraindicadas con claritromicina y eritromicina [2,3] |
+| Colchicina | Intoxicación, con muertes reportadas | Contraindicada con claritromicina [2]; con azitromicina puede subir [1] |
+| Ergotamina | Cierre peligroso de los vasos sanguíneos | Contraindicada con claritromicina, eritromicina y roxitromicina [2,3,5] |
+| Domperidona, pimozida, cisaprida | Arritmia | Contraindicadas con claritromicina [2]; pimozida y cisaprida, también con eritromicina y roxitromicina [3,5] |
+| Ticagrelor, ivabradina, ranolazina, midazolam por boca | Suben mucho sus niveles | Contraindicados con claritromicina [2] |
+| Amlodipino, nifedipino y similares | Presión baja y daño del riñón | Más riesgo con claritromicina que con azitromicina [13] |
+| Warfarina, dabigatrán, rivaroxabán | Más sangrado | Precaución con claritromicina y eritromicina [2,3]; dabigatrán, también con azitromicina [1] |
+| Insulina, glibenclamida y similares | Bajón de azúcar | Vigilar la glucosa con claritromicina [2] |
+| Digoxina | Suben sus niveles | Vigilar, también con azitromicina [1] |
 
-| Medicamento | Qué puede pasar |
-|---|---|
-| Simvastatina y lovastatina | Miopatía y rabdomiólisis; evitar con claritromicina |
-| Warfarina y anticoagulantes directos | Aumento del riesgo de sangrado |
-| Digoxina | Aumento de niveles y toxicidad |
-| Colchicina | Toxicidad grave; contraindicada con claritromicina |
-| Midazolam y triazolam | Sedación prolongada |
-| Fármacos que prolongan el QT | Mayor riesgo de torsades de pointes |
-| Estatinas metabolizadas por CYP3A4 | Revisar la dosis o cambiar de estatina |
+La azitromicina interactúa menos porque inhibe poco el CYP3A4, pero sí frena la glicoproteína P. «Menos interacciones» no significa «ninguna».
 
 ## Embarazo y lactancia
 
-La azitromicina se considera la opción más segura dentro del grupo y se usa en el embarazo cuando está indicada. La claritromicina y la eritromicina se reservan para situaciones en las que el beneficio supera el riesgo; la claritromicina no se recomienda en el primer trimestre. Durante la lactancia, la azitromicina es compatible; con claritromicina se recomienda suspender la lactancia según la ficha técnica [1,2].
+Los estudios sobre malformaciones no coinciden. Uno británico encontró más casos con macrólidos que con penicilinas en el primer trimestre [14]. Otro francés, con 140.708 embarazos expuestos, no vio aumento del total frente a amoxicilina, aunque no descarta un riesgo pequeño de espina bífida [15].
+
+- **Azitromicina:** es la que tiene más datos, con más de 7.000 embarazos estudiados. Se usa solo si es necesaria [1].
+- **Claritromicina:** no se recomienda sin sopesar beneficio y riesgo, sobre todo en los tres primeros meses. Algunos estudios vieron más abortos [2].
+- **Eritromicina:** solo si es estrictamente necesaria [3].
+- **Lactancia:** la ficha de claritromicina indica no usarla mientras se lacta [2]. Con azitromicina y eritromicina, el médico compara el beneficio con el riesgo; el bebé puede tener diarrea u hongos.
+
+Si ya tomaste uno sin saber del embarazo, no te alarmes ni lo suspendas por tu cuenta: consulta con tu médico para revisar tu caso.
 
 ## Cómo estudiar los macrólidos
 
-Recuerda tres diferencias:
-
-1. **Eritromicina:** más efectos digestivos e interacciones; se usa menos.
-2. **Claritromicina:** inhibe CYP3A4, cubre *H. pylori*, más interacciones y QT.
-3. **Azitromicina:** vida media larga, pautas cortas, menos interacciones, buena opción en embarazo.
+1. **Eritromicina:** la primera, vida media corta, tos ferina.
+2. **Claritromicina:** CYP3A4 fuerte. Antes de entregarla, revisa estatina, colchicina y anticoagulante.
+3. **Azitromicina:** vida media larga, pocas tomas. Pregunta por QT.
 
 ## Preguntas frecuentes
 
 ### ¿La azitromicina es un macrólido?
 
-Sí. Es un macrólido de vida media larga que se acumula en los tejidos y permite tratamientos de 3 a 5 días en muchas infecciones.
+Sí. Su vida media larga permite tratamientos cortos, porque sigue en los tejidos después de la última toma.
 
 ### ¿Puedo tomar claritromicina con simvastatina?
 
-No. La combinación aumenta el riesgo de miopatía y rabdomiólisis. El médico debe suspender la estatina o cambiar el antibiótico.
+No. Está contraindicado por el riesgo de daño muscular grave [2]. Avisa al médico para que decida si cambia el antibiótico o pausa la estatina.
 
 ### ¿Los macrólidos sirven para la gripa?
 
-No. No actúan contra virus; se usan solo cuando hay una infección bacteriana que lo justifica.
+No. La gripa es por virus y ningún antibiótico la acorta. Mira [para qué sirven los antibióticos](/articulos/antibioticos-para-que-sirven-tipos).
 
-### ¿Cuál es mejor en el embarazo?
+### ¿Sirven si soy alérgico a la penicilina?
 
-La azitromicina es la opción con más experiencia y se prefiere cuando está indicada. Consulta siempre con tu médico.
+Pueden ser una alternativa, porque su estructura es distinta. No son equivalentes en todas las infecciones: el médico decide según la bacteria y tu corazón.
 
-## Términos clave
+### ¿Cuál macrólido se usa en el embarazo?
 
-- Subunidad 50S, CYP3A4, QT, atípicos, azitromicina, resistencia.
+Azitromicina es la que tiene más experiencia, y solo cuando hace falta. La decisión es del médico que lleva el control prenatal.
+
+## Cuándo consultar de inmediato
+
+Llama al 123 si hay desmayo, palpitaciones fuertes, hinchazón de la cara o dificultad para respirar. Suspéndelo y consulta el mismo día por ojos amarillos, orina oscura o dolor muscular intenso. Ve a urgencias si salen ampollas en la piel. Este contenido es educativo y no reemplaza la consulta con tu médico.
 
 ## Fichas relacionadas
 
-- [Claritromicina: para qué sirve](/articulos/claritromicina-para-que-sirve)
-- [Azitromicina: para qué sirve](/articulos/azitromicina-para-que-sirve)
+- [Clindamicina: para qué sirve](/articulos/clindamicina-para-que-sirve)
 - [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
 
-## Fuentes
+## Referencias
 
-1. AEMPS-CIMA. Ficha técnica de Claritromicina Cinfa 500 mg comprimidos recubiertos con película EFG. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/67639/FT_67639.html)
-2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023. [Ver fuente](https://www.who.int/publications/i/item/9789240080379)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Zitromax 500 mg comprimidos recubiertos con película y Zitromax 250 mg cápsulas duras (azitromicina) [Internet]. Madrid: AEMPS; actualizada en julio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/61272/FT_61272.html)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Claritromicina Cinfa 500 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en marzo de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/67639/FT_67639.html)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eritromicina Normon 500 mg [Internet]. Madrid: AEMPS; actualizada en abril de 2023 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/39690/FT_39690.html)
+4. Organización Mundial de la Salud. The selection and use of essential medicines, 2025: WHO AWaRe (Access, Watch, Reserve) classification of antibiotics for evaluation and monitoring of use [Internet]. Ginebra: OMS; 5 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/publications/i/item/B09489)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Roxitromicina Sandoz [Internet]. Madrid: AEMPS; actualizada en diciembre de 2021 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64815/FT_64815.html)
+6. Organización Mundial de la Salud. Electronic Essential Medicines List (eEML) [base de datos en Internet]. Ginebra: OMS; edición de 2025 [citado 31 dic 2026]. Disponible en: [list.essentialmeds.org](https://list.essentialmeds.org/)
+7. Workowski KA, Bachmann LH, Chan PA, Johnston CM, Muzny CA, Park I, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187. doi: [10.15585/mmwr.rr7004a1](https://doi.org/10.15585/mmwr.rr7004a1). PMID: [34292926](https://pubmed.ncbi.nlm.nih.gov/34292926/).
+8. Camargo MC, García A, Riquelme A, Otero W, Camargo CA, Hernandez-García T, et al. The problem of Helicobacter pylori resistance to antibiotics: a systematic review in Latin America. Am J Gastroenterol. 2014;109(4):485-95. doi: [10.1038/ajg.2014.24](https://doi.org/10.1038/ajg.2014.24). PMID: [24589670](https://pubmed.ncbi.nlm.nih.gov/24589670/).
+9. Chey WD, Howden CW, Moss SF, Morgan DR, Greer KB, Grover S, et al. ACG Clinical Guideline: Treatment of Helicobacter pylori Infection. Am J Gastroenterol. 2024;119(9):1730-1753. doi: [10.14309/ajg.0000000000002968](https://doi.org/10.14309/ajg.0000000000002968). PMID: [39626064](https://pubmed.ncbi.nlm.nih.gov/39626064/).
+10. Zahari NIN, Engku Abd Rahman ENS, Irekeola AA, Ahmed N, Rabaan AA, Alotaibi J, et al. A Review of the Resistance Mechanisms for β-Lactams, Macrolides and Fluoroquinolones among Streptococcus pneumoniae. Medicina (Kaunas). 2023;59(11). doi: [10.3390/medicina59111927](https://doi.org/10.3390/medicina59111927). PMID: [38003976](https://pubmed.ncbi.nlm.nih.gov/38003976/).
+11. Hansen MP, Scott AM, McCullough A, Thorning S, Aronson JK, Beller EM, et al. Adverse events in people taking macrolide antibiotics versus placebo for any indication. Cochrane Database Syst Rev. 2019;1(1):CD011825. doi: [10.1002/14651858.CD011825.pub2](https://doi.org/10.1002/14651858.CD011825.pub2). PMID: [30656650](https://pubmed.ncbi.nlm.nih.gov/30656650/).
+12. Ray WA, Murray KT, Hall K, Arbogast PG, Stein CM. Azithromycin and the risk of cardiovascular death. N Engl J Med. 2012;366(20):1881-90. doi: [10.1056/NEJMoa1003833](https://doi.org/10.1056/NEJMoa1003833). PMID: [22591294](https://pubmed.ncbi.nlm.nih.gov/22591294/).
+13. Gandhi S, Fleet JL, Bailey DG, McArthur E, Wald R, Rehman F, et al. Calcium-channel blocker-clarithromycin drug interactions and acute kidney injury. JAMA. 2013;310(23):2544-53. doi: [10.1001/jama.2013.282426](https://doi.org/10.1001/jama.2013.282426). PMID: [24346990](https://pubmed.ncbi.nlm.nih.gov/24346990/).
+14. Fan H, Gilbert R, O'Callaghan F, Li L. Associations between macrolide antibiotics prescribing during pregnancy and adverse child outcomes in the UK: population based cohort study. BMJ. 2020;368:m331. doi: [10.1136/bmj.m331](https://doi.org/10.1136/bmj.m331). PMID: [32075790](https://pubmed.ncbi.nlm.nih.gov/32075790/).
+15. Tran A, Zureik M, Sibiude J, Miranda S, Drouin J, Marty L, et al. First-trimester exposure to macrolides and risk of major congenital malformations compared with amoxicillin: A French nationwide cohort study. PLoS Med. 2025;22(4):e1004576. doi: [10.1371/journal.pmed.1004576](https://doi.org/10.1371/journal.pmed.1004576). PMID: [40233106](https://pubmed.ncbi.nlm.nih.gov/40233106/).

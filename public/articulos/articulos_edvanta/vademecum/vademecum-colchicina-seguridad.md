@@ -45,20 +45,23 @@ Contraindicada en hipersensibilidad, embarazo, insuficiencia renal grave o hemod
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Claritromicina, eritromicina, telitromicina | Mayor toxicidad de la colchicina | Contraindicado durante y 14 días después [1] |
-| Itraconazol, ketoconazol y otros inhibidores del CYP3A4 | Mayor toxicidad | Evitar [1] |
-| Inhibidores de la glicoproteína P | Mayor exposición | Evitar [1] |
+| Itraconazol, ketoconazol, ritonavir y otros inhibidores del CYP3A4 | Mayor toxicidad | Contraindicado durante y 14 días después [1] |
+| Inhibidores de la glicoproteína P (azitromicina, verapamilo, diltiazem, ciclosporina) | Mayor exposición y riesgo de toxicidad | No usar en los 14 días posteriores a uno de ellos. Con azitromicina y ciclosporina, la ficha técnica pide además precaución si coinciden: consultar siempre antes de combinar [1] |
+| Estatinas, fibratos y digoxina | Pueden potenciar la miopatía | Vigilar dolor o debilidad muscular; suspender y consultar si aparecen [1] |
+| Jugo de toronja (pomelo) | Inhibe el CYP3A4 y puede aumentar la toxicidad | No tomarlo durante el tratamiento [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-Frecuentes: náuseas, vómitos y dolor abdominal. Las dosis elevadas pueden causar diarrea profusa y hemorragia digestiva [1].
+Frecuentes: náuseas, vómitos y dolor abdominal. Las dosis elevadas pueden causar diarrea profusa y hemorragia digestiva. También se han descrito neuropatía, miopatía, rabdomiólisis e insuficiencia de la médula ósea. Ante las primeras náuseas, vómitos, dolor abdominal o diarrea se interrumpe el tratamiento y se acude a urgencias [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: contraindicada; atraviesa la placenta [1].
+- Lactancia: se recomienda no usarla; pasa a la leche materna [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -87,3 +90,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Colchicina](/vademecum/colchicina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Colchicina Seid 1 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/33720/FT_33720.html](https://cima.aemps.es/cima/dochtml/ft/33720/FT_33720.html)

@@ -157,9 +157,9 @@ No por un olvido aislado. El control de TSH se hace según el calendario que te 
 - [Cómo planear tu rutina de levotiroxina si trabajas por turnos](/articulos/levotiroxina-trabajo-por-turnos)
 - [Cómo guardar la levotiroxina en casa](/articulos/como-guardar-levotiroxina)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Prospecto de Eutirox comprimidos, secciones 3 y 5. Consultado el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)
-2. MedlinePlus en español, Biblioteca Nacional de Medicina de EE. UU. Levotiroxina. Consultada el 12 de diciembre de 2026. [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
-3. American Thyroid Association. Thyroid Hormone Treatment. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/thyroid-hormone-treatment/)
-4. AEMPS, CIMA. Ficha técnica de Eutirox 100 microgramos, sección 4.6. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Prospecto de Eutirox comprimidos, secciones 3 y 5 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)
+2. MedlinePlus en español. Levotiroxina [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); [citado 12 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
+3. American Thyroid Association. Thyroid Hormone Treatment [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/thyroid-hormone-treatment/)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). AEMPS, CIMA. Ficha técnica: Eutirox 100 microgramos, sección 4.6 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)

@@ -37,7 +37,7 @@ La atención farmacéutica de Valsartán se apoya en su clase (Antagonista del r
 ## Indicaciones y contexto
 
 - Hipertensión arterial esencial en adultos y en niños y adolescentes de 6 a menos de 18 años [1].
-- Insuficiencia cardiaca sintomática [1].
+- Insuficiencia cardiaca sintomática en adultos que no toleran un IECA, o como adición al IECA si no toleran un betabloqueador y no se puede usar un antagonista del receptor de mineralocorticoides [1].
 - Infarto de miocardio reciente en pacientes clínicamente estables con insuficiencia cardiaca o disfunción sistólica del ventrículo izquierdo [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -103,3 +103,10 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Valsartán](/vademecum/valsartan), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Diovan 160 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/64473/FT_64473.html](https://cima.aemps.es/cima/dochtml/ft/64473/FT_64473.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+3. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+4. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

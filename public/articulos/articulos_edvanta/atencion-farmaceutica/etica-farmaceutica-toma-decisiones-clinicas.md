@@ -1,267 +1,220 @@
 ---
 title: "Ética farmacéutica en la toma de decisiones clínicas"
-meta_title: "Ética farmacéutica en la toma de decisiones clínicas"
-meta_description: "Principios de ética farmacéutica aplicados a la práctica clínica: autonomía, beneficencia, no maleficencia, justicia, consentimiento informado y dilemas éticos frecuentes."
+meta_title: "Ética farmacéutica: cómo decidir en casos difíciles"
+meta_description: "Ética farmacéutica para químicos farmacéuticos: método de seis pasos, autonomía, reserva y regalos en la ley colombiana, y casos difíciles resueltos."
 slug: "/articulos/etica-farmaceutica-toma-decisiones-clinicas"
 canonical: "https://edvanta.co/articulos/etica-farmaceutica-toma-decisiones-clinicas"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico reflexionando sobre un dilema ético en la práctica clínica"
-og_title: "Ética farmacéutica en la toma de decisiones clínicas"
-og_description: "Principios éticos aplicados a la práctica farmacéutica: dilemas, consentimiento y toma de decisiones."
+og_title: "Ética farmacéutica: cómo decidir en casos difíciles"
+og_description: "Ética farmacéutica para químicos farmacéuticos: método de seis pasos, autonomía, reserva y regalos en la ley colombiana, y casos difíciles resueltos."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Ética farmacéutica
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico reflexionando sobre un dilema ético en la práctica clínica](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Ética farmacéutica en la toma de decisiones clínicas
 
-La ética farmacéutica no es un complemento opcional de la práctica clínica: es su fundamento. Cada intervención del farmacéutico —desde recomendar un cambio de dosis hasta respetar la negativa de un paciente a tomar un medicamento— implica una decisión con dimensiones éticas. Conocer los principios, identificar los dilemas y disponer de un marco para resolverlos es parte esencial de la competencia profesional [1].
+La ética farmacéutica ayuda a decidir cuando la técnica no basta: el paciente dice que no, la familia pide callar o el incentivo empuja en otra dirección. Se resuelve con un método: reunir los hechos, nombrar los valores en choque, revisar la ley, comparar salidas y dejar constancia de la decisión.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Usar un método de seis pasos ante un dilema.
+- Saber qué dice la ley colombiana sobre autonomía, reserva, regalos y objeción de conciencia.
+- Distinguir un dilema ético de una falta clara a la norma.
+- Escribir una nota que explique por qué decidiste.
 
-1. [Principios de la bioética](#principios)
-2. [Código deontológico farmacéutico](#código)
-3. [Consentimiento informado](#consentimiento)
-4. [Confidencialidad y protección de datos](#confidencialidad)
-5. [Dilemas éticos frecuentes](#dilemas)
-6. [Toma de decisiones éticas](#toma-de-decisiones)
-7. [Caso clínico](#caso-clínico)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - En Colombia, el químico farmacéutico debe poner *por encima de todo* la salud y la seguridad de la comunidad [1].
+> - Nadie puede ser obligado a recibir un tratamiento contra su voluntad [2].
+> - Están prohibidos los regalos y dádivas de proveedores y laboratorios a los trabajadores de la salud [2].
+> - Se puede objetar por conciencia [3], pero sin abandonar al paciente: hay que asegurar que su atención continúe [4].
 
-## Principios de la bioética
+## ¿Cuáles son los principios?
 
-El marco de los cuatro principios de Beauchamp y Childress es el más utilizado en ética clínica [2]:
+Los cuatro clásicos son autonomía, beneficencia, no maleficencia y justicia. De la autonomía nacen el consentimiento informado, decir la verdad y la confidencialidad [5].
 
-### 1. Autonomía
+En Colombia no son solo teoría. La Ley 1164 de 2007 los pide a quien ejerce una profesión de la salud y agrega otros, como la veracidad, la igualdad y el mal menor [3].
 
-El paciente tiene derecho a tomar decisiones sobre su propia salud, incluyendo la aceptación o el rechazo de tratamientos. El farmacéutico debe:
+**Tabla 1.** De la palabra al mostrador
 
-- Respetar las decisiones del paciente, incluso cuando no las comparte
-- Proporcionar información completa y comprensible
-- No imponer sus propios valores o creencias
-- Evaluar la capacidad del paciente para decidir
+| Principio | Pregunta práctica | Ejemplo en la farmacia |
+|---|---|---|
+| Autonomía | ¿Entendió y decide sin presión? | Explicar y aceptar un «no» |
+| Beneficencia | ¿Qué le sirve a *esta* persona? | Atender primero lo que más la afecta |
+| No maleficencia | ¿Qué daño puede causar lo que hago, o lo que callo? | Llamar al médico ante una dosis peligrosa |
+| Justicia | ¿Trataría igual a otro en su lugar? | No saltarse la fila de un medicamento escaso por amistad |
+| Veracidad | ¿Dije lo que sé y lo que no sé? | Reconocer un error de dispensación |
 
-**Ejemplo:** Un paciente con diabetes rechaza la insulina por temor a las agujas. El farmacéutico debe explorar sus preocupaciones, ofrecer alternativas (plumas, dispositivos sin aguja) y respetar su decisión, documentando la información proporcionada.
+*Elaborada con la Ley 1164 de 2007 [3]. Los ejemplos son propios.*
 
-### 2. Beneficencia
+Un detalle de la norma suele pasarse por alto: también se responde por la *omisión* que pone en peligro a alguien [3]. Ver un problema y guardar silencio no es neutral.
 
-El farmacéutico debe actuar en beneficio del paciente, buscando su bienestar. Esto implica:
+> **¿Tus dilemas vienen de muestras, eventos o regalos?** El [curso de publicidad y promoción ética de medicamentos](/curso-de-publicidad-y-promocion-etica-de-medicamentos) de Edvanta trata qué se puede anunciar en Colombia, las muestras, los eventos y la revisión de campañas. Son 6 horas y cuesta COP 80.000 en los primeros 7 días; después, COP 114.000. Trae certificado de educación informal. Hay una primera unidad gratis para mirarla antes de comprar.
 
-- Seleccionar la intervención más efectiva
-- Priorizar los problemas de mayor impacto
-- Proponer intervenciones basadas en evidencia
-- No limitarse a "no hacer daño", sino buscar activamente el bien
+## ¿Es un dilema o es una falta?
 
-**Ejemplo:** Ante un paciente con múltiples PRM, priorizar aquellos que suponen un riesgo inminente (hipoglucemia, hemorragia) sobre los de menor impacto.
+No todo caso incómodo es un dilema. Hay dilema cuando dos valores legítimos chocan. Si la norma ya prohíbe algo, no se delibera: se deja de hacer.
 
-### 3. No maleficencia
+**Tabla 2.** Lo que la norma colombiana ya resolvió
 
-"Primum non nocere" (primero, no hacer daño). El farmacéutico debe evitar causar daño con sus acciones u omisiones:
-
-- No recomendar intervenciones cuyo riesgo supere al beneficio
-- No omitir intervenciones necesarias por comodidad o falta de tiempo
-- Evitar la iatrogenia por intervenciones precipitadas
-- Mantener la competencia profesional (la incompetencia causa daño)
-
-**Ejemplo:** Suspender bruscamente un betabloqueante puede causar taquicardia de rebote e isquemia. La desprescripción debe ser planificada y gradual.
-
-### 4. Justicia
-
-Los recursos sanitarios son limitados. El farmacéutico debe contribuir a una distribución equitativa:
-
-- No discriminar por edad, género, etnia, nivel socioeconómico
-- Considerar el costo-efectividad en las recomendaciones
-- Priorizar a los pacientes más vulnerables
-- No favorecer intereses comerciales sobre el bienestar del paciente
-
-**Ejemplo:** Recomendar un genérico igualmente efectivo en lugar de una marca cara cuando el paciente tiene barreras económicas.
-
-## Código deontológico farmacéutico
-
-La Federación Internacional Farmacéutica (FIP) establece principios éticos para la profesión [3]:
-
-| Principio | Implicación práctica |
+| Situación | Qué dice |
 |---|---|
-| El farmacéutico debe anteponer el bienestar del paciente | Las decisiones clínicas no deben estar condicionadas por incentivos económicos |
-| El farmacéutico debe respetar la autonomía del paciente | Informar, no imponer; obtener consentimiento |
-| El farmacéutico debe mantener la confidencialidad | Proteger los datos del paciente; no divulgar sin autorización |
-| El farmacéutico debe mantener la competencia profesional | Formación continua; reconocer los límites del propio conocimiento |
-| El farmacéutico debe colaborar con el equipo de salud | Comunicar hallazgos; respetar las competencias de otros profesionales |
-| El farmacéutico debe contribuir al uso racional de medicamentos | No dispensar sin indicación; promover la desprescripción cuando sea apropiado |
+| Cambiar el principio activo o la dosis formulada | Prohibido para el dispensador [6] |
+| Inducir a comprar un reemplazo de lo formulado | Prohibido para el dispensador [6] |
+| Contar a otros la condición de un paciente | Viola la reserva del dispensador [6] y el derecho a la intimidad [2] |
+| Recibir dinero, viajes o regalos de un laboratorio | Está prohibido otorgarlos [2] |
+| Promover un producto con dudas sobre su daño | Hay que abstenerse y denunciar [3] |
 
-## Consentimiento informado
+## ¿Cómo se decide paso a paso?
 
-El consentimiento informado no es un formulario: es un proceso de comunicación entre el profesional y el paciente.
+1. **Hechos.** ¿Qué pasa, qué tan urgente es y qué me falta saber?
+2. **Personas.** ¿Quién decide? ¿A quién más afecta?
+3. **Valores.** ¿Qué dos cosas buenas están chocando?
+4. **Límites.** ¿Qué dicen la ley y el procedimiento de la institución?
+5. **Salidas.** Escribe al menos tres. Si solo ves dos, falta conversar.
+6. **Decisión y nota.** Qué elegiste, por qué y cuándo lo revisas.
 
-### Elementos del consentimiento informado
+Una prueba rápida para el paso 5: ¿podrías explicar tu decisión, con calma, al paciente, a tu jefe y a un periodista? Si con alguno te incomoda, vuelve al paso 3.
 
-1. **Información:** explicar el servicio, sus beneficios, riesgos y alternativas
-2. **Comprensión:** verificar que el paciente ha entendido (teach-back)
-3. **Voluntariedad:** asegurar que la decisión es libre, sin coerción
-4. **Capacidad:** evaluar que el paciente puede tomar la decisión
-5. **Documentación:** registrar el consentimiento (verbal o escrito según normativa)
+El método es una adaptación docente de Edvanta. Si el caso es complejo, llévalo al comité de ética de tu institución. No tienes que decidir solo.
 
-### Cuándo se requiere consentimiento
+## Dilema 1. ¿Y si el paciente rechaza el tratamiento?
 
-| Situación | Tipo de consentimiento |
-|---|---|
-| SFT (seguimiento farmacoterapéutico) | Verbal o escrito (según normativa) |
-| Acceso a historia clínica | Escrito (protección de datos) |
-| Comunicación con otros profesionales | Verbal o escrito |
-| SPD (sistemas personalizados de dosificación) | Escrito (manipulación de medicamentos) |
-| Telefarmacia | Escrito (protección de datos, limitaciones) |
+*Los casos de esta página son ficticios, creados para enseñar. No corresponden a personas reales.*
 
-## Confidencialidad y protección de datos
+Hombre de 74 años con fibrilación auricular. No quiere anticoagulante «para no vivir pinchado».
 
-El farmacéutico accede a información sensible del paciente: diagnósticos, medicación, resultados de laboratorio, situación social. La confidencialidad es un deber ético y legal.
+**Qué choca.** Su autonomía y tu deseo de protegerlo de un ACV.
 
-### Reglas prácticas
+**Qué dice la ley.** Tiene derecho a información clara para decidir de forma libre, y a no ser obligado [2].
 
-- No comentar información de pacientes en espacios públicos
-- Proteger el acceso a los registros (contraseñas, bloqueo de pantalla)
-- Compartir información solo con profesionales implicados en la atención
-- Obtener autorización antes de contactar a familiares
-- Conocer y cumplir la normativa de protección de datos del país
+**Qué se hace.** Preguntar qué teme. Su «no» es a los controles de sangre, no a la prevención. Hay opciones que el médico puede valorar y que no piden ese control frecuente. Si aun así dice que no, se respeta, se le explican las señales de alarma y se deja la puerta abierta. Lo decide *informado*, que es distinto de haberlo dejado ir.
 
-## Dilemas éticos frecuentes
+## Dilema 2. ¿Y si me pide guardar un secreto peligroso?
 
-### Dilema 1: Autonomía vs. Beneficencia
+Conductor de bus de 38 años con epilepsia. Cuenta que dejó el medicamento y que tuvo una crisis la semana pasada. Pide que no le digas a nadie.
 
-**Situación:** Un paciente anciano rechaza un anticoagulante indicado para fibrilación auricular porque "no quiere complicarse la vida con análisis".
+**Qué choca.** La confidencialidad y la seguridad de otras personas.
 
-**Análisis:**
-- Autonomía: el paciente tiene derecho a rechazar el tratamiento
-- Beneficencia: el anticoagulante reduciría su riesgo de ictus
-- **Resolución:** explorar las razones del rechazo; ofrecer ACOD (no requieren análisis); educar sobre riesgos y beneficios; respetar la decisión final
+**Qué dice la ley.** La información de salud es reservada y solo se entrega con autorización o en los casos que prevé la ley [2]. A la vez, las decisiones personales se respetan siempre que no afecten desfavorablemente a los demás [3].
 
-### Dilema 2: Confidencialidad vs. Deber de proteger
+**Qué se hace.** Primero, él: una crisis reciente necesita atención médica hoy. Decirle con claridad que no debe conducir hasta que lo valoren. Preguntar por qué lo dejó; quizá fue el costo, el sueño o el miedo a perder el trabajo. Ofrecerle llamar juntos al médico.
 
-**Situación:** Un paciente epiléptico confiesa que no toma la medicación y ha tenido crisis. No quiere que se informe a su médico "porque le retirará el carnet de conducir".
+Si se niega, *no actúes por impulso*. Consulta ese mismo día con el área jurídica o el comité de ética si puedes revelar algo, a quién y cuánto. Esta guía no puede darte esa respuesta legal.
 
-**Análisis:**
-- Confidencialidad: el paciente confía en el farmacéutico
-- No maleficencia: el paciente puede causar un accidente (daño a sí mismo y a terceros)
-- **Resolución:** explicar que la seguridad vial es un bien superior; animar al paciente a comunicarlo él mismo; si se niega, valorar la obligación legal de informar (depende de la legislación local)
+## Dilema 3. ¿Le escondo la pastilla en la comida?
 
-### Dilema 3: Justicia vs. Lealtad al paciente
+Mujer de 82 años con demencia. Su hija pide triturar la risperidona en el jugo «porque la escupe», y se la da solo cuando la ve agitada.
 
-**Situación:** Un medicamento de alto costo está indicado para un paciente, pero el sistema de salud tiene restricciones de acceso. El farmacéutico conoce un "atajo" administrativo.
+**Qué choca.** El cuidado de la hija y el derecho de la madre a saber qué recibe.
 
-**Análisis:**
-- Lealtad al paciente: desea que reciba el mejor tratamiento
-- Justicia: el "atajo" puede perjudicar a otros pacientes con igual o mayor necesidad
-- **Resolución:** utilizar los canales establecidos; abogar por el paciente dentro del sistema; no recurrir a atajos que vulneren la equidad
+**Lo técnico va primero.** La ficha limita ese uso a la agresión *persistente* de la enfermedad de Alzheimer moderada a grave, cuando fallan las medidas sin medicamentos y hay riesgo de daño. Es por un máximo de seis semanas. También advierte mayor mortalidad en personas mayores con demencia [7]. Antes de preguntar *cómo* darla, hay que preguntar si *debe* seguir.
 
-### Dilema 4: Beneficencia vs. No maleficencia
+**Lo legal.** Un diagnóstico no borra la voluntad de una persona. La Ley 1996 de 2019 presume la capacidad de los adultos con discapacidad y pide interpretar sus preferencias, con apoyos si los necesita [8].
 
-**Situación:** Un paciente con dolor crónico solicita aumentar la dosis de opioides. El farmacéutico sospecha que hay tolerancia y riesgo de dependencia.
+**Lo ético.** Esconder un medicamento es polémico incluso entre expertos. Unos lo consideran siempre un engaño y otros, a veces, la opción menos mala [9]. No es una decisión de mostrador ni de una sola persona.
 
-**Análisis:**
-- Beneficencia: el paciente tiene dolor y necesita alivio
-- No maleficencia: aumentar la dosis puede causar dependencia, sedación, depresión respiratoria
-- **Resolución:** evaluar el dolor con escala validada; considerar rotación de opioides o adyuvantes; no aumentar la dosis sin reevaluación médica
+**Qué se hace.** No triturarla ni juzgar a la hija, que está agotada. Buscar por qué la escupe: sabor, dolor al tragar o simple rechazo. Pedir al médico una revisión pronta del tratamiento. Preguntar quién la reemplaza a ella para descansar.
 
-## Toma de decisiones éticas
+## Dilema 4. ¿Y si el error fue nuestro?
 
-### Marco de 4 pasos
+Entregaste metformina de 850 mg en lugar de 500 mg. El paciente la tomó cinco días y se siente bien.
 
-| Paso | Acción |
-|---|---|
-| 1. Identificar | Reconocer el dilema ético y los principios en conflicto |
-| 2. Analizar | Recopilar información; considerar las perspectivas de todos los implicados |
-| 3. Evaluar | Sopesar los principios en conflicto; consultar el código deontológico; buscar asesoría si es necesario |
-| 4. Decidir y documentar | Tomar una decisión razonada; documentar el proceso y la justificación |
+**Qué choca.** El miedo a las consecuencias y la veracidad.
 
-## Caso clínico
+**Qué se hace.** Llamar hoy. Decir qué pasó, sin excusas ni culpables; qué debe hacer ahora, tras hablar con el médico; y qué cambiará para que no se repita. Reportarlo por el canal interno. La ley te pide analizar tus acciones y asumir sus consecuencias [3]. Los sistemas que evitan que se repita están en [errores de medicación](/articulos/errores-medicacion-prevencion-sistemas).
 
-**Situación:** Mujer de 82 años con demencia moderada, vive en residencia. Su hija (cuidadora principal) solicita al farmacéutico que prepare un SPD con los medicamentos de su madre. Entre ellos está risperidona 1 mg/día, prescrita para "agitación". La hija comenta: "a veces está tranquila y no se la doy; otras veces la necesita".
+> «Le llamo porque cometimos un error en su entrega del lunes. Le dimos una tableta de una cantidad mayor. Quiero saber cómo se siente y contarle qué vamos a hacer».
 
-**Análisis ético:**
+## ¿Qué pasa con los incentivos comerciales?
 
-| Principio | Consideración |
-|---|---|
-| Autonomía | La paciente no tiene capacidad para decidir; la hija es la cuidadora |
-| Beneficencia | La risperidona puede reducir la agitación y el sufrimiento |
-| No maleficencia | Antipsicóticos en demencia aumentan mortalidad y riesgo de ACV (Criterios de Beers) |
-| Justicia | ¿Se han intentado medidas no farmacológicas antes del antipsicótico? |
+La influencia no siempre se nota. Una revisión sistemática encontró que el contacto con visitadores y la aceptación de regalos afectan la forma de prescribir de los médicos, y es probable que favorezcan un uso poco racional [10]. No hay razón para creer que en farmacia seamos inmunes.
 
-**Intervención:**
-1. Explicar a la hija los riesgos de los antipsicóticos en demencia
-2. La pauta "a demanda" no es adecuada para risperidona (debe ser pauta fija)
-3. Recomendar consulta con el médico para reevaluar la necesidad de risperidona
-4. Sugerir medidas no farmacológicas para la agitación (entorno tranquilo, musicoterapia, presencia de la hija)
-5. Si se mantiene risperidona, debe ser a dosis fija y con plan de revisión periódica
+Tres defensas útiles:
+
+- Declara tus conflictos antes de opinar en un comité.
+- Pide la evidencia, no el folleto. Aquí ayuda la [práctica basada en evidencia](/articulos/evidencia-cientifica-farmacia-practica-basada).
+- Si tu meta de ventas choca con el paciente, déjalo por escrito a tu jefe. La ley protege la autonomía profesional frente a la presión [2].
+
+## ¿Cómo queda escrito?
+
+> «Paciente rechaza anticoagulante por temor a controles. Expliqué riesgo de ACV y alternativas que puede valorar el médico; repitió la información con sus palabras. Mantiene su decisión. Autoriza informar al Dr. R. Le entregué señales de alarma. Nueva conversación el 14 de mayo».
+
+Cinco elementos: qué decidió, qué se le explicó, cómo sabes que entendió, qué autorizó y cuándo se revisa. No escribas juicios como «terco» o «no colabora».
+
+## Autoevaluación
+
+1. Un vecino pregunta si la señora del 302 toma medicamentos para el VIH. ¿Es un dilema?
+2. Un laboratorio te ofrece bonos por cambiar fórmulas a su marca. ¿Qué haces?
+3. Objetas entregar un medicamento por tus creencias y eres la única persona en el turno. ¿Qué debe pasar?
+
+**Respuestas.** 1: No. Es reserva: no se confirma ni se niega nada. 2: Lo rechazas y lo informas. Está prohibido y además pone en riesgo al paciente. 3: La atención debe continuar. Por eso la objeción se avisa *antes*, por escrito, para que la institución organice quién atiende.
 
 ## Preguntas frecuentes
 
-### ¿Puedo negarme a dispensar un medicamento por objeción de conciencia?
+### ¿Puedo negarme a dispensar por objeción de conciencia?
 
-La objeción de conciencia es un derecho reconocido en muchos países, pero tiene límites. Generalmente se aplica a la dispensación de anticonceptivos de emergencia o medicamentos para la interrupción del embarazo. No puede invocarse para negar atención por discriminación. Es importante conocer la regulación local y los protocolos institucionales.
+La Ley 1164 reconoce la objeción de conciencia al personal de salud [3]. La federación internacional pide asegurar la continuidad de la atención del paciente cuando hay un conflicto moral o religioso [4]. Hay reglas y sentencias propias para algunos servicios. Consulta a tu institución antes de que llegue el caso.
 
-### ¿Qué hago si detecto un error de un compañero?
+### ¿Hay un código de ética farmacéutica?
 
-Comunicarlo de forma constructiva y privada. El objetivo no es culpar, sino proteger al paciente y prevenir que el error se repita. Si el error ha causado daño, debe notificarse por los canales establecidos. Ocultar un error por lealtad mal entendida es éticamente incorrecto.
+La Ley 212 de 1995 obliga a observar las normas éticas de la profesión [1], y la Ley 1164 remite al código de cada una [3]. Pregunta por la versión vigente al Colegio Nacional de Químicos Farmacéuticos.
 
-### ¿Cómo manejo la presión comercial de la industria farmacéutica?
+### ¿Necesito consentimiento para hacer seguimiento farmacoterapéutico?
 
-La FIP establece que el farmacéutico no debe anteponer intereses comerciales al bienestar del paciente. Las decisiones clínicas deben basarse en evidencia, no en incentivos. La transparencia en las relaciones con la industria es un deber ético.
+Explica siempre en qué consiste y pide su acuerdo. Para tratar datos de salud, la regla general es la autorización explícita, con excepciones que señala la ley [11]. Déjalo por escrito.
 
-## Video recomendado
+### ¿Puedo contarle al hijo qué toma su papá?
 
-**"Ética en la práctica farmacéutica: casos y dilemas"** — Video que presenta dilemas éticos reales en farmacia comunitaria y hospitalaria, con análisis de los principios en conflicto.
+Con autorización del papá, sí. Sin ella, no por defecto, aunque el hijo pague la fórmula. Si el papá está presente, pregúntale a él.
 
-**"Consentimiento informado en farmacia: más allá del formulario"** — Tutorial sobre cómo obtener un consentimiento informado válido en los servicios farmacéuticos asistenciales.
+### ¿Existe capacitación en ética para farmacéuticos?
 
-## Conclusión
+La mejor formación usa casos y conversación. En Edvanta, el [curso de comunicación asertiva](/curso-de-comunicacion-asertiva) ayuda con las conversaciones difíciles, y el de [gestión de riesgos](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica), a aprender de los errores. Como educación continua, propón una reunión mensual con un caso propio y sin nombres.
 
-La ética farmacéutica no se aprende en un código: se ejerce en cada decisión clínica. Los cuatro principios —autonomía, beneficencia, no maleficencia y justicia— proporcionan un marco para analizar los dilemas, pero la decisión final requiere juicio profesional, sensibilidad al contexto y compromiso con el bienestar del paciente.
+## Lista de verificación ante un dilema
 
-El curso de [Gestión del riesgo de Edutin](https://edutin.com/sh-15970) complementa la formación ética con herramientas para la evaluación de riesgos en la toma de decisiones clínicas.
+- [ ] Separé hechos de opiniones.
+- [ ] Sé quién tiene derecho a decidir.
+- [ ] Nombré los dos valores que chocan.
+- [ ] Revisé si la norma ya lo resolvió.
+- [ ] Pensé en tres salidas.
+- [ ] Consulté si había riesgo para terceros.
+- [ ] Dejé nota con fecha de revisión.
 
-## Checklist de decisión ética
+## Límites de esta guía
 
-- [ ] Identificar el dilema y los principios en conflicto
-- [ ] Recopilar información relevante
-- [ ] Considerar la perspectiva del paciente
-- [ ] Consultar el código deontológico
-- [ ] Evaluar alternativas
-- [ ] Tomar una decisión razonada
-- [ ] Documentar el proceso
-- [ ] Reevaluar el resultado
+Es una orientación educativa y no un concepto jurídico. Las leyes se citan como aparecen hoy en las bases oficiales y tienen jurisprudencia que aquí no se analiza. El método de seis pasos no está validado.
 
-## Artículos relacionados
+## Para seguir aprendiendo
 
-- [Práctica farmacéutica basada en evidencia](/articulos/evidencia-cientifica-farmacia-practica-basada)
-- [Técnicas de entrevista farmacéutica para mejorar la adherencia](/articulos/entrevista-farmaceutica-tecnicas-comunicacion)
-- [Criterios de Beers: medicamentos inapropiados en adultos mayores](/articulos/farmacos-geriatricos-criterios-beers)
+- Lecturas: [técnicas de entrevista farmacéutica](/articulos/entrevista-farmaceutica-tecnicas-comunicacion), [criterios de Beers en adultos mayores](/articulos/farmacos-geriatricos-criterios-beers) y [qué es la atención farmacéutica](/articulos/que-es-atencion-farmaceutica).
+- Cursos: [catálogo de Edvanta](/cursos) y, en Edutin, [gestión del riesgo](https://edutin.com/sh-15970).
 
-## Referencias
-
-1. International Pharmaceutical Federation. FIP Statement of Professional Standards: Code of Ethics for Pharmacists. The Hague: FIP; 2014.
-2. Beauchamp TL, Childress JF. Principles of Biomedical Ethics. 8th ed. New York: Oxford University Press; 2019.
-3. International Pharmaceutical Federation. FIP Statement of Policy on Good Pharmacy Practice. The Hague: FIP; 2011.
-4. World Medical Association. World Medical Association Declaration of Helsinki: ethical principles for medical research involving human subjects. JAMA. 2013;310(20):2191-4. doi: [10.1001/jama.2013.281053](https://doi.org/10.1001/jama.2013.281053). PMID: [24141714](https://pubmed.ncbi.nlm.nih.gov/24141714/).
-5. American Pharmacists Association. Code of Ethics for Pharmacists. Washington, DC: APhA; 1994.
-6. Consejo General de Colegios Oficiales de Farmacéuticos. Código de Deontología de la Profesión Farmacéutica. Madrid: CGCOF; 2018.
+> **Sigue por donde más te cueste decidir.** Relación con la industria: [curso de publicidad y promoción ética](/curso-de-publicidad-y-promocion-etica-de-medicamentos), 6 horas, COP 80.000 en los primeros 7 días. Conversaciones difíciles: [comunicación asertiva](/curso-de-comunicacion-asertiva), 14 horas, COP 60.000 en el mismo plazo. Ambos dan certificado de educación informal. El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica), COP 100.000, incluye un capítulo de ética. Compáralos antes de comprar.
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. Los dilemas éticos deben analizarse en el contexto de la normativa de cada país y, cuando sea necesario, con asesoría especializada.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica, ni la asesoría jurídica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
+
+## Referencias
+
+1. Colombia. Congreso de la República. Ley 212 de 1995, por la cual se reglamenta la profesión de Químico Farmacéutico y se dictan otras disposiciones [Internet]. Diario Oficial 42.064; 26 oct 1995 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_0212_1995.html)
+2. Colombia. Congreso de la República. Ley 1751 de 2015, por medio de la cual se regula el derecho fundamental a la salud y se dictan otras disposiciones [Internet]. Diario Oficial 49.427; 16 feb 2015 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1751_2015.html)
+3. Colombia. Congreso de la República. Ley 1164 de 2007, por la cual se dictan disposiciones en materia del Talento Humano en Salud [Internet]. Diario Oficial 46.771; 4 oct 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/ley_1164_2007.htm)
+4. International Pharmaceutical Federation (FIP). FIP statement of professional standards: codes of ethics for pharmacists [Internet]. La Haya: FIP; ago 2014 [citado 31 dic 2026]. Disponible en: [fip.org](https://www.fip.org/file/1586)
+5. Varkey B. Principles of Clinical Ethics and Their Application to Practice. Med Princ Pract. 2021;30(1):17-28. doi: [10.1159/000509119](https://doi.org/10.1159/000509119). PMID: [32498071](https://pubmed.ncbi.nlm.nih.gov/32498071/).
+6. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Risperidona Cinfa 1 mg comprimidos (risperidona) [Internet]. Madrid: AEMPS; actualizada en junio de 2021 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/66929/FT_66929.html)
+8. Colombia. Congreso de la República. Ley 1996 de 2019, por medio de la cual se establece el régimen para el ejercicio de la capacidad legal de las personas con discapacidad mayores de edad [Internet]. Diario Oficial 51.057; 26 ago 2019 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1996_2019.html)
+9. Young JM, Unger D. Covert Administration of Medication to Persons with Dementia: Exploring Ethical Dimensions. J Clin Ethics. 2016;27(4):290-297. PMID: [28001136](https://pubmed.ncbi.nlm.nih.gov/28001136/).
+10. Fickweiler F, Fickweiler W, Urbach E. Interactions between physicians and the pharmaceutical industry generally and sales representatives specifically and their association with physicians' attitudes and prescribing habits: a systematic review. BMJ Open. 2017;7(9):e016408. doi: [10.1136/bmjopen-2017-016408](https://doi.org/10.1136/bmjopen-2017-016408). PMID: [28963287](https://pubmed.ncbi.nlm.nih.gov/28963287/).
+11. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)

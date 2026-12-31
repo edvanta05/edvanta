@@ -1,110 +1,130 @@
 # Cursos de gestión de proyectos con certificado: Google, Microsoft y opciones gratis (2026)
 
-En el sector salud y farmacéutico casi todo lo importante es un proyecto: obtener un registro sanitario, implementar un sistema de gestión de calidad, transferir un producto a otra planta, abrir un servicio farmacéutico o conducir un ensayo clínico. Quien sabe planear, coordinar y cerrar proyectos se vuelve indispensable. Esta guía reúne los cursos de gestión de proyectos con certificado de Coursera y Edutin Academy, explica cuál conviene según tu experiencia y cómo se aplica la disciplina en farmacia.
+Para empezar sin experiencia, el certificado de Google en Coursera es el más completo: siete cursos, unos seis meses y textos en español. Para probar sin pagar, el curso de Edutin toma cuatro semanas. Ninguno otorga la certificación PMP, que depende del Project Management Institute.
 
 > **En resumen**
 >
-> - Para empezar con un certificado reconocido: el Certificado Profesional de Gestión de Proyectos de Google, en Coursera y en español.
-> - Para quien trabaja con herramientas de Microsoft: el Certificado Profesional de Microsoft Project Management, en inglés.
-> - Para investigación clínica: la Especialización Clinical Project Management, en Coursera.
-> - Para empezar sin costo en español: Gestión de proyectos, en Edutin Academy.
+> - Google enseña desde cero y toca métodos tradicionales y ágiles. Las clases son en inglés, con traducción automática.
+> - Microsoft orienta su programa al examen PMP y también se dicta en inglés.
+> - Clinical Project Management es para profesionales que coordinan proyectos en clínicas. No es un curso de ensayos clínicos.
+> - En farmacia, combina el curso con uno técnico: calidad, validaciones o asuntos regulatorios.
 
-## Los cursos recomendados
+## Cursos de gestión de proyectos comparados
 
-| Curso | Plataforma | Idioma | Para quién | Inscribirte |
-|---|---|---|---|---|
-| [Certificado Profesional de Gestión de Proyectos de Google](/curso-de-certificado-profesional-de-gestion-de-proyectos-de-google) | Coursera | Español | Quien empieza y quiere un certificado reconocido | [Ver en Coursera](https://imp.i384100.net/ZV4jkX) |
-| [Certificado Profesional de Microsoft Project Management](/curso-de-certificado-profesional-de-microsoft-project-management) | Coursera | Inglés | Quien trabaja con herramientas de Microsoft | [Ver en Coursera](https://imp.i384100.net/vDb6Lv) |
-| [Especialización Clinical Project Management](/curso-de-especializacion-clinical-project-management) | Coursera | Inglés | Investigación clínica | [Ver en Coursera](https://imp.i384100.net/PzkdLe) |
-| [Gestión de proyectos](/curso-de-gestion-de-proyectos) | Edutin Academy | Español | Quien quiere empezar sin costo | [Ver en Edutin](https://edutin.com/sh-10262) |
+| Curso | Idioma | Contenido y duración | Inscribirte |
+|---|---|---|---|
+| [Certificado de Gestión de Proyectos de Google](/curso-de-certificado-profesional-de-gestion-de-proyectos-de-google) | Inglés, con español automático | 7 cursos; 6 meses a 10 horas por semana [1] | [Ver en Coursera](https://imp.i384100.net/ZV4jkX) |
+| [Certificado de Microsoft Project Management](/curso-de-certificado-profesional-de-microsoft-project-management) | Inglés, con español automático | 9 cursos; 4 meses a 10 horas por semana [2] | [Ver en Coursera](https://imp.i384100.net/vDb6Lv) |
+| [Clinical Project Management](/curso-de-especializacion-clinical-project-management) | Inglés | 4 cursos; 4 semanas a 10 horas por semana [3] | [Ver en Coursera](https://imp.i384100.net/PzkdLe) |
+| [Gestión de proyectos](/curso-de-gestion-de-proyectos) | Español | 4 unidades, 14 clases; 4 semanas | [Ver en Edutin](https://edutin.com/sh-10262) |
 
-En Coursera el acceso depende de las condiciones de la plataforma y el certificado tiene costo. En Edutin el curso se toma sin costo y el certificado es de pago.
+Son datos de las páginas oficiales, consultadas el 31 de diciembre de 2026. Coursera funciona con suscripción, así que terminar antes cuesta menos. En Edutin estudias sin pagar y el certificado se cobra aparte.
 
-## Qué se aprende en un curso de gestión de proyectos
+### Lo que conviene saber antes de pagar
 
-Los buenos cursos recorren el ciclo de vida completo de un proyecto:
+- **Google** anuncia más de 100 horas de formación que ayudan a prepararse para certificaciones como la CAPM [1]. Su página cita buenos resultados laborales, pero son encuestas a graduados de Estados Unidos. No los traslades a Colombia.
+- **Microsoft** incluye un proyecto final y repasa los dominios del examen PMP [2]. Usa Excel para los cronogramas.
+- **Clinical Project Management** dedica buena parte a comunicación, liderazgo y manejo de conflictos en equipos de salud [3]. Tenía apenas cinco reseñas cuando la consultamos.
+- **Edutin** compara metodologías: cascada, PRINCE2, Scrum, Kanban, Lean y Six Sigma. Da un panorama, no práctica con un proyecto completo.
 
-1. **Inicio:** definir el objetivo, el alcance, los interesados y el acta de constitución.
-2. **Planeación:** desglosar el trabajo, estimar tiempos y costos, armar el cronograma y planear los riesgos.
-3. **Ejecución:** coordinar al equipo, comunicar avances y gestionar proveedores.
-4. **Seguimiento y control:** comparar lo planeado con lo real, controlar cambios y tomar decisiones a tiempo.
-5. **Cierre:** entregar, documentar las lecciones aprendidas y liberar recursos.
+## Qué debes aprender en cualquier curso
 
-También presentan los enfoques predictivos (en cascada, con un plan detallado desde el inicio) y los ágiles (por entregas cortas e iterativas, como Scrum). En la industria farmacéutica conviven los dos: un proyecto de validación suele ser predictivo, mientras que el desarrollo de una herramienta digital interna puede ser ágil.
+1. **Definir:** qué problema resuelve el proyecto, qué queda fuera y quién aprueba.
+2. **Planear:** partes del trabajo, dependencias, fechas, costos y riesgos.
+3. **Ejecutar:** repartir, comunicar y destrabar.
+4. **Controlar:** comparar lo planeado con lo real y decidir a tiempo.
+5. **Cerrar:** entregar, archivar y anotar lo aprendido.
 
-Si nunca has estudiado el tema, lee primero [qué es la gestión de proyectos y cómo se aplica](/articulos/que-es-la-gestion-de-proyectos) y [cómo iniciar en gestión de proyectos](/articulos/como-iniciar-en-gestion-de-proyectos).
+También verás dos enfoques. En el predictivo, casi todo se define al comienzo. En el ágil, se entrega por partes y se corrige. Una calificación de equipos encaja mejor en el primero; una herramienta digital interna, en el segundo.
 
-## Proyectos típicos en el sector farmacéutico
+Si quieres las bases antes de inscribirte, lee [qué es la gestión de proyectos](/articulos/que-es-la-gestion-de-proyectos) y [cómo iniciar](/articulos/como-iniciar-en-gestion-de-proyectos).
 
-| Proyecto | Qué lo hace particular |
+## Gestión de proyectos en la industria y el servicio farmacéutico
+
+La investigación sobre este tema en farmacia es escasa. Un curso de dos semestres para estudiantes, con un proyecto real, mejoró lo que ellos percibían de su capacidad para gestionar proyectos y pensar de forma innovadora [4]. Es una autoevaluación, no una prueba de mejores resultados. En la industria, una revisión describe aplicaciones de inteligencia artificial a los proyectos farmacéuticos y advierte retos de integridad de datos y aceptación regulatoria [5].
+
+| Proyecto | Lo que suele atrasarlo | Curso técnico que lo complementa |
+|---|---|---|
+| Registro sanitario | Un requerimiento que llega cuando nadie lo esperaba | [Respuesta a Requerimientos del INVIMA](/curso-de-respuesta-a-requerimientos-del-invima) |
+| Validación de un proceso o equipo | Protocolos sin criterios de aceptación claros | [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) |
+| Sistema de calidad | Áreas que se enteran al final | [Gestión de Riesgos en la Calidad](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) |
+| Apertura de un servicio farmacéutico | Infraestructura, talento humano y habilitación en listas separadas | [Liderazgo y Trabajo en Equipo](/curso-de-liderazgo-y-trabajo-en-equipo) |
+| Compra o cambio de proveedor | Acuerdos que nadie dejó escritos | [Negociación y Persuasión](/curso-de-negociacion-y-persuasion) |
+
+Son cursos pagos de Edvanta, con la primera unidad gratis y certificado de educación informal. Durante los primeros siete días cuestan entre COP 80.000 y COP 120.000 según el curso; después, entre COP 114.000 y COP 171.000.
+
+¿Buscas investigación clínica? La guía correcta es la de [cursos de ensayos clínicos y buenas prácticas clínicas](/articulos/cursos-de-ensayos-clinicos-y-buenas-practicas-clinicas).
+
+## ¿Un curso te da la certificación PMP?
+
+No. La PMP y la CAPM las otorga el Project Management Institute después de revisar tu solicitud y de un examen. Un curso puede aportar horas de formación, nada más. No pudimos abrir la página del instituto para verificar los requisitos vigentes, así que no los repetimos aquí: consúltalos en pmi.org antes de pagar un curso pensando en esa meta.
+
+Regla práctica: si aún no has dirigido proyectos, pregunta primero por la CAPM, que es la de entrada.
+
+## Cómo practicar mientras estudias
+
+Elige algo pequeño y real. Por ejemplo, reducir de doce a cinco días la actualización de un procedimiento.
+
+### Ejemplo ficticio de plan en una página
+
+| Elemento | Contenido |
 |---|---|
-| Obtener o modificar un registro sanitario | Depende de tiempos regulatorios y de requerimientos del INVIMA |
-| Implementar un sistema de gestión de calidad | Involucra a toda la organización y exige cambio cultural |
-| Validar un proceso, un método o un equipo | Requiere protocolos, ejecución documentada e informes aprobados |
-| Transferir un producto a otra planta | Combina tecnología, calidad, regulatorio y producción |
-| Abrir o ampliar un servicio farmacéutico | Cruza infraestructura, habilitación, talento humano y compras |
-| Conducir un ensayo clínico | Tiene reclutamiento, centros, comités de ética y monitoría |
+| Objetivo | Actualizar 8 procedimientos de almacenamiento antes del 30 de abril |
+| Fuera del alcance | Procedimientos de dispensación |
+| Quién aprueba | Directora técnica |
+| Entregas | 2 procedimientos por semana, con capacitación al equipo |
+| Riesgo principal | La revisora sale a vacaciones el 15 de abril |
+| Respuesta | Nombrar una revisora suplente desde el inicio |
+| Cómo se cierra | Lista firmada, versiones anteriores retiradas y una nota de lo aprendido |
 
-En estos proyectos, el riesgo regulatorio y de calidad pesa tanto como el cronograma. Por eso conviene combinar un curso de gestión de proyectos con cursos técnicos. Estos cursos de Edvanta (primera unidad gratis) encajan bien:
+Para hacerlo basta una hoja de cálculo; los [cursos de Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud) te ayudan. Guarda ese plan: en una entrevista vale más que la lista de temas de un curso. El artículo [cómo ser gestor de proyectos sin experiencia](/articulos/como-ser-gestor-de-proyectos-sin-experiencia) sigue ese camino.
 
-- [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica)
-- [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones)
-- [Respuesta a Requerimientos del INVIMA](/curso-de-respuesta-a-requerimientos-del-invima)
-- [Liderazgo y Trabajo en Equipo](/curso-de-liderazgo-y-trabajo-en-equipo)
-- [Negociación y Persuasión](/curso-de-negociacion-y-persuasion)
+## Errores que atrasan proyectos regulados
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+- Prometer una fecha que depende de la autoridad sanitaria.
+- Invitar a calidad cuando ya todo está decidido.
+- Confundir una lista de tareas con un plan. Al plan se le ven dependencias, responsables y riesgos.
+- Aceptar cambios de palabra, sin evaluarlos ni registrarlos.
 
-## ¿Y la certificación PMP?
+## ¿Cuál elegir?
 
-La PMP (Project Management Professional) del Project Management Institute (PMI) es una de las certificaciones más pedidas en las vacantes de gerencia de proyectos. A diferencia de los cursos de esta guía, no se obtiene solo estudiando: exige experiencia demostrable dirigiendo proyectos, horas de formación en el tema y aprobar un examen. Para quien todavía no tiene esa experiencia, el PMI ofrece una certificación de entrada, la CAPM. Revisa siempre los requisitos vigentes en el sitio del PMI antes de planear tu ruta.
+- **Nunca has estudiado el tema:** Edutin primero. Si te engancha, Google.
+- **Trabajas en calidad o en asuntos regulatorios:** Google y un curso técnico de Edvanta.
+- **Coordinas un servicio clínico y lees inglés:** Clinical Project Management.
+- **Ya diriges proyectos y vas por la PMP:** Microsoft, después de confirmar requisitos.
 
-Un certificado profesional de Coursera es un buen primer paso: te da el vocabulario, las herramientas y un respaldo para tu hoja de vida mientras acumulas experiencia.
-
-## Cómo practicar si todavía no diriges proyectos
-
-- **Planea un proyecto real de tu trabajo:** por ejemplo, la actualización de un procedimiento o la organización de una auditoría interna. Haz su acta, su cronograma y su matriz de riesgos.
-- **Ofrécete como apoyo** en un proyecto de tu área: llevar las actas, el seguimiento o el control de cambios es aprendizaje directo.
-- **Usa herramientas gratuitas:** una hoja de cálculo bien hecha basta para un cronograma y un registro de riesgos. La guía de [cursos de Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud) te ayuda con eso.
-- **Documenta tus resultados:** cuánto tiempo se ahorró, qué riesgo se evitó, qué se entregó. Eso es lo que vas a contar en una entrevista.
-
-El artículo [cómo ser gestor de proyectos sin experiencia](/articulos/como-ser-gestor-de-proyectos-sin-experiencia) profundiza en esta ruta.
-
-## Errores frecuentes en los proyectos de salud
-
-- **Subestimar los tiempos regulatorios:** una respuesta del regulador o un requerimiento pueden mover todo el cronograma.
-- **No involucrar a calidad desde el inicio:** sumarla al final suele obligar a rehacer documentos y pruebas.
-- **Confundir la lista de tareas con el plan:** un plan incluye dependencias, responsables, riesgos y criterios de aceptación.
-- **No controlar los cambios:** en un entorno regulado, cada cambio debe evaluarse y documentarse.
-- **Olvidar las lecciones aprendidas:** el siguiente proyecto repetirá los mismos errores.
-
-## Para quién es cada ruta
-
-- **Profesional de la salud que empieza:** el certificado de Google o el curso de Edutin.
-- **Químico farmacéutico en calidad o regulatorio:** el certificado de Google más los cursos técnicos de Edvanta.
-- **Profesional en investigación clínica:** la Especialización Clinical Project Management y la guía de [cursos de ensayos clínicos](/articulos/cursos-de-ensayos-clinicos-y-buenas-practicas-clinicas).
-- **Quien ya dirige proyectos y busca la PMP:** cualquiera de los certificados te da horas de formación; confirma con el PMI cuáles cuentan.
-
-> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado de Edvanta; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Coursera ni Edutin Academy; confirma el precio y el certificado en cada plataforma.
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no imparte los cursos de Coursera ni de Edutin Academy; confirma precio y certificado en cada plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Cuál es el mejor curso de gestión de proyectos para empezar?
 
-El Certificado Profesional de Gestión de Proyectos de Google, en Coursera, está en español y está pensado para quien no tiene experiencia previa.
+El de Google si puedes dedicarle varios meses. El de Edutin si quieres una introducción corta en español.
 
-### ¿Hay cursos de gestión de proyectos gratis?
+### ¿Hay cursos de gestión de proyectos gratis con certificado?
 
-En Edutin Academy, el curso Gestión de proyectos se toma sin costo y el certificado es de pago.
+En Edutin el estudio es gratis y el certificado se paga. Desconfía de quien ofrezca una credencial reconocida sin evaluación ni costo.
 
-### ¿Un curso de Coursera me da la certificación PMP?
+### ¿El certificado de Google está en español?
 
-No. La PMP la otorga el PMI después de verificar experiencia y formación, y de aprobar un examen. Un curso puede aportar horas de formación.
-
-### ¿Para qué sirve la gestión de proyectos en farmacia?
-
-Para planear y controlar proyectos como registros sanitarios, validaciones, implementaciones de calidad, transferencias de tecnología y ensayos clínicos.
+La página está en español, pero indica que se enseña en inglés, con español automático. Mira una clase de muestra antes de suscribirte.
 
 ### ¿Qué es Clinical Project Management?
 
-Es la gestión de proyectos aplicada a la investigación clínica: planear, coordinar y controlar un ensayo clínico desde el protocolo hasta el cierre.
+En esta especialización es la coordinación de proyectos en clínicas y hospitales. En la industria la misma expresión suele referirse a ensayos clínicos, así que lee el temario.
+
+### ¿Un químico farmacéutico necesita la PMP?
+
+No para ejercer. Puede servirte si apuntas a gerencia de proyectos. Mira vacantes reales de tu ciudad y cuenta cuántas la piden.
+
+## Siguiente paso
+
+Hoy escribe el objetivo de un proyecto pequeño en una frase con número y fecha. Si no logras hacerlo, ese es el primer tema que debes estudiar.
+
+## Referencias
+
+1. Google Career Certificates. Certificado Profesional de Gestión de proyectos de Google [Internet]. Coursera; [citado 31 dic 2026]. Disponible en: [coursera.org](https://www.coursera.org/professional-certificates/google-project-management)
+2. Microsoft. Certificado Profesional de Microsoft Project Management [Internet]. Coursera; [citado 31 dic 2026]. Disponible en: [coursera.org](https://www.coursera.org/professional-certificates/microsoft-project-management)
+3. Creo Incubator. Programa especializado: Clinical Project Management [Internet]. Coursera; [citado 31 dic 2026]. Disponible en: [coursera.org](https://www.coursera.org/specializations/clinical-project-management)
+4. Portillo EC, Rothbauer K, Meyer J, Look K, Wopat M, Gruber S, et al. Impact of a novel project management course sequence on innovative thinking in pharmacy students. Curr Pharm Teach Learn. 2021;13(8):982-991. doi: [10.1016/j.cptl.2021.06.005](https://doi.org/10.1016/j.cptl.2021.06.005). PMID: [34294264](https://pubmed.ncbi.nlm.nih.gov/34294264/).
+5. Gujral G, Rajesh R, Jain Singhai N, Marla H, Hunashimarad K, Maheshwari R. Future trends and the role of artificial intelligence in pharmaceutical project management. Ann Pharm Fr. 2027;85(1):55-74. doi: [10.1016/j.pharma.2026.06.005](https://doi.org/10.1016/j.pharma.2026.06.005). PMID: [42269765](https://pubmed.ncbi.nlm.nih.gov/42269765/).

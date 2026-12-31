@@ -43,14 +43,27 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Crisis epilépticas: la decisión de continuar se valora caso por caso [1].
+- Síndrome de encefalopatía posterior reversible: interrumpir el tratamiento [1].
+- Advertir que acudan de inmediato si notan sangrado gastrointestinal, hematuria macroscópica u otros síntomas de sangrado [1].
+- Segundas neoplasias malignas primarias: vigilar, sobre todo, vejiga y colon [1].
+- Reacciones cutáneas graves, incluido el síndrome de Stevens-Johnson, y reacciones de hipersensibilidad con edema de cara, lengua o faringe [1].
+- La privación androgénica puede prolongar el QT: valorar el riesgo si hay antecedentes o medicamentos que también lo prolongan [1].
+- Precaución en insuficiencia renal grave y en enfermedad cardiovascular reciente: no se estudiaron [1].
+- Es un inductor enzimático potente: puede reducir de forma sustancial el efecto de muchos medicamentos comunes [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Sustratos del CYP3A, CYP2B6, CYP2C9 o CYP2C19 | Reducción sustancial de sus concentraciones y posible pérdida de efecto | Revisar la lista completa al iniciar [1] |
+| Sustratos del CYP3A, CYP2B6, CYP2C9 o CYP2C19 (antiepilépticos, atorvastatina, simvastatina, omeprazol, tacrolimus, antagonistas del calcio, levotiroxina) | Reducción sustancial de sus concentraciones y posible pérdida de efecto | Evitar o usar con precaución; vigilar el efecto o los niveles y ajustar la dosis [1] |
+| Warfarina y acenocumarol | Reducción marcada de su concentración | Evitar; si no se puede, controles adicionales del INR [1] |
+| Medicamentos que prolongan el QT (amiodarona, sotalol, metadona, moxifloxacino, antipsicóticos) | Suman riesgo de arritmia ventricular | Valorar con cuidado antes de combinar [1] |
+| Digoxina | Algunas pruebas (CMIA) dan resultados falsamente altos | Confirmar con otro método antes de cambiar la dosis [1] |
 | Inductores del CYP2C8 o CYP3A4 | El AUC de enzalutamida más el metabolito activo disminuyó un 37 % con rifampicina | No es necesario ajustar la dosis [1] |
+| Gemfibrozilo y otros inhibidores potentes del CYP2C8 | Aumentan mucho la exposición a la enzalutamida | Evitar; si no se puede, reducir la dosis [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,6 +72,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son el cansancio, los sofocos, la presión alta, las fracturas, las caídas y el dolor de cabeza [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Convulsiones o pérdida del conocimiento
+- Dolor en el pecho o síntomas de infarto
+- Dolor de cabeza intenso con confusión o cambios en la visión
+- Erupción extensa con ampollas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +111,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Enzalutamida](/vademecum/enzalutamida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Xtandi 40 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/113846002/FT_113846002.html](https://cima.aemps.es/cima/dochtml/ft/113846002/FT_113846002.html)

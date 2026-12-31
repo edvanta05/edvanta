@@ -1,180 +1,160 @@
-El enalapril es un medicamento para la presión alta y la insuficiencia cardiaca. Pertenece a los inhibidores de la enzima convertidora de angiotensina (IECA): relaja los vasos sanguíneos, baja la presión y disminuye el trabajo del corazón. Su efecto secundario más conocido es una tos seca y persistente, que aparece en una parte de las personas que lo toman.
+El enalapril es un medicamento que sirve para bajar la presión alta y tratar la insuficiencia cardiaca [1]. Relaja los vasos sanguíneos y le quita trabajo al corazón. Su efecto más conocido es una tos seca y persistente, que desaparece al dejar el medicamento. No puede usarse en el segundo ni en el tercer trimestre del embarazo.
 
 > **En resumen**
-> - Sirve para hipertensión, insuficiencia cardiaca y protección del riñón en algunos casos.
-> - La tos seca es frecuente; si te molesta, consulta: hay alternativas como el losartán.
-> - La hinchazón de labios, lengua o garganta es una urgencia.
-> - Está contraindicado en el embarazo.
+> - Sirve para la presión alta y la insuficiencia cardiaca [1].
+> - Puede causar tos seca. Si te molesta, consulta: hay alternativas, como el losartán.
+> - Si se te hinchan los labios, la lengua o la garganta, es una urgencia: línea 123.
+> - Si estás embarazada o buscas un embarazo, avísale al médico cuanto antes.
+> - Necesita controles del potasio y de la función del riñón.
 
 ## ¿Qué es el enalapril?
 
-El enalapril es un profármaco que se transforma en enalaprilat, un inhibidor potente de la enzima convertidora de angiotensina. Reduce la formación de angiotensina II y la secreción de aldosterona, y aumenta la bradicinina, lo que explica su eficacia y también su efecto adverso más característico: la tos seca. Se usa en hipertensión, en insuficiencia cardíaca sintomática y en la prevención de la insuficiencia cardíaca en pacientes con disfunción ventricular asintomática.
+Es un medicamento del grupo de los inhibidores de la enzima convertidora de angiotensina, o IECA. Bloquea una sustancia que aprieta los vasos sanguíneos. Al relajarlos, la presión baja [1].
 
 ## ¿Para qué sirve el enalapril?
 
-- [Hipertensión arterial](/articulos/presion-alta-sintomas-y-como-bajarla).
-- Insuficiencia cardiaca.
-- Después de un infarto, en algunos casos.
-- Protección del riñón en personas con diabetes o enfermedad renal con proteína en la orina, por indicación médica.
+Su ficha técnica lo indica para [1]:
 
-## Cómo funciona
+- Tratar la [hipertensión arterial](/articulos/presion-alta-sintomas-y-como-bajarla).
+- Tratar la insuficiencia cardiaca con síntomas.
+- Prevenir la insuficiencia cardiaca en personas sin síntomas cuyo corazón bombea con menos fuerza.
 
-Al inhibir la ECA, el enalapril reduce la angiotensina II y, con ella, la vasoconstricción y la secreción de aldosterona. El resultado es una disminución de la resistencia vascular periférica, una reducción de la retención de sodio y agua y un descenso de la presión arterial sin un aumento reflejo significativo de la frecuencia cardíaca.
-
-La ECA es la misma enzima que degrada la bradicinina, un péptido vasodilatador. Al inhibirla, el enalapril aumenta la bradicinina, lo que contribuye a su efecto vasodilatador pero también explica la tos seca y el angioedema que aparecen en algunos pacientes.
-
-En la insuficiencia cardíaca, el enalapril reduce la poscarga y la precarga, mejora la fracción de eyección y disminuye la activación neurohormonal que perpetúa la enfermedad.
+A veces también se usa para la enfermedad del riñón causada por la diabetes [2]. Pregúntale al médico cuál es el motivo en tu caso.
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Oral, alrededor del 60 %; los alimentos no afectan la absorción  |
-| Conversión | Se hidroliza a enalaprilat, el inhibidor activo de la ECA  |
-| Concentración máxima | Enalapril hacia 1 hora; enalaprilat hacia 4 horas  |
-| Semivida efectiva | Unas 11 horas para la acumulación de enalaprilat  |
-| Eliminación | Principalmente renal; el enalaprilato representa cerca del 40 % de la dosis en orina  |
-| Insuficiencia renal | Requiere ajuste de dosis según el aclaramiento de creatinina  |
+Empieza a bajar la presión alrededor de 1 hora después de la toma, y su mayor efecto se ve entre las 4 y las 6 horas. En las dosis recomendadas dura por lo menos 24 horas [1].
+
+El médico ajusta la dosis en las primeras semanas. Que no sientas nada no quiere decir que no funcione: la forma de saberlo es [medir la presión en casa](/articulos/como-tomar-la-presion-arterial-en-casa).
 
 ## Cómo se toma
 
-- Una o dos veces al día, según la indicación, con o sin comida.
-- A la misma hora todos los días.
-- La primera dosis puede causar mareo: tómala sentado o antes de acostarte si así te lo indican.
-- No lo suspendas sin consultar.
+La dosis la define tu médico. La ficha técnica indica para adultos [1]:
+
+| Situación | Inicio | Mantenimiento |
+| --- | --- | --- |
+| Presión alta | 5 a 20 mg al día, según el caso | 20 mg al día; máximo 40 mg |
+| Insuficiencia cardiaca | 2,5 mg, con vigilancia médica | Sube en 2 a 4 semanas; máximo 40 mg al día en dos tomas |
+
+- Puedes tomarlo con o sin comida [1], a la misma hora todos los días.
+- Si tomas diuréticos o tienes una enfermedad del riñón, se empieza con una dosis más baja [1].
+- Al inicio puede dar mareo, sobre todo al ponerte de pie. Levántate despacio.
+- No lo suspendas sin consultar, aunque la presión esté normal.
 
 ## Efectos secundarios
 
-- **Frecuentes:** tos seca, mareo, cansancio, dolor de cabeza.
-- **Importantes:** potasio alto, alteración de la función renal.
-- **Urgentes:** hinchazón de cara, labios, lengua o garganta (angioedema), con o sin dificultad para respirar. Busca atención de inmediato y no vuelvas a tomar ningún IECA.
+Según la ficha técnica [1]:
+
+- **Muy frecuentes (más de 1 de cada 10 personas):** mareo, tos, náuseas, visión borrosa y debilidad.
+- **Frecuentes:** dolor de cabeza, presión baja, desmayo, falta de aire, diarrea, dolor abdominal, erupción en la piel, alteración del gusto, cansancio y potasio alto.
+- **Graves:** hinchazón de la cara, los labios, la lengua o la garganta (angioedema), daño del riñón y daño del hígado.
+
+El angioedema puede aparecer en cualquier momento del tratamiento, incluso después de años. Llama a la línea 123. Si ya te pasó con un medicamento de este grupo, no puedes volver a tomar ninguno de ellos [1].
 
 ![Boca de un hombre con la lengua tan hinchada que sobresale entre los labios y no puede guardarla.](/img/clases/lengua-y-labios-con-angioedema-por-ieca.webp)
 
 *Angioedema en un hombre de 56 años que llevaba tres tomando perindopril, un medicamento del mismo grupo del enalapril. No hay ronchas en la piel. Es una urgencia, porque la hinchazón puede cerrar el paso del aire. Imagen: [Khalid M, Nafis S. Cureus. 2026;18(1):e100829, figura 1](https://doi.org/10.7759/cureus.100829). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
-Las reacciones adversas más frecuentes son mareo, cefalea, astenia, hipotensión, tos y elevación del potasio.
+## La tos del enalapril
 
-- Frecuentes: mareo, cefalea, síncope, alteración del gusto, hipotensión, tos, disnea, náuseas, diarrea, dolor abdominal, erupción, calambres musculares, fatiga e hiperpotasemia.
-- Poco frecuentes: hipotensión ortostática, palpitaciones, angina, infarto o accidente cerebrovascular por hipotensión excesiva, íleo, pancreatitis, vómitos, dispepsia, estreñimiento, sequedad de boca, prurito, urticaria, alopecia, disfunción renal, proteinuria e impotencia.
-- Raras: neutropenia, trombocitopenia, anemia hemolítica, angioedema, broncoespasmo, neumonía eosinofílica, insuficiencia hepática, hepatitis, ictericia, eritema multiforme, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, pénfigo y ginecomastia.
-- Muy raras: angioedema intestinal, SIADH y reacciones anafilactoides en diálisis con membranas de alto flujo.
+Es una tos seca y persistente que desaparece al suspender el tratamiento [1]. No es una alergia ni una infección, y los jarabes no corrigen la causa.
 
-La tos aparece en una proporción variable de pacientes, es seca, persistente y desaparece al suspender el medicamento. No es una alergia y no contraindica el uso de un ARA-II si se necesita bloquear el SRAA.
+Un análisis de 135 ensayos encontró que los medicamentos de este grupo causan cerca del doble de tos que un placebo. También causan unas tres veces más tos que los del grupo del [losartán](/articulos/losartan-para-que-sirve) [3].
+
+Si la tos te molesta, pide una cita. No dejes el medicamento por tu cuenta: el médico puede cambiarlo por uno de otro grupo.
 
 ## Interacciones
 
-- **Embarazo:** contraindicado; puede dañar al bebé. Consulta de inmediato si quedas embarazada.
-- **Suplementos de potasio, sustitutos de la sal con potasio y espironolactona:** riesgo de potasio alto.
-- **Antiinflamatorios** como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve): reducen su efecto y pueden afectar el riñón.
-- **Litio:** puede aumentar su concentración.
-- **Otros medicamentos para la presión:** se combinan con frecuencia, pero solo por indicación médica.
-- **Deshidratación** por vómito, diarrea o calor intenso: consulta, porque puede bajar mucho la presión.
-
-| Medicamento | Efecto | Qué hacer |
+| Medicamento o sustancia | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Suplementos de potasio, ahorradores de potasio, sustitutos de la sal | Aumentan el riesgo de hiperpotasemia | Evitar o monitorizar el potasio  |
-| Diuréticos tiazídicos o del asa | Pueden sumar hipotensión al inicio | Reducir o suspender el diurético antes de iniciar  |
-| Antiinflamatorios no esteroideos | Reducen el efecto antihipertensivo y aumentan el riesgo renal y de hiperpotasemia | Usar con precaución y vigilar la función renal  |
-| Litio | Aumenta el litio y su toxicidad | Evitar si es posible; si se usa, monitorizar  |
-| Sacubitrilo/valsartán | Riesgo de angioedema por inhibición dual de neprilisina y ECA | Contraindicado; respetar 36 horas entre uno y otro  |
-| Inhibidores de mTOR (sirolimus, everolimus, temsirolimus) | Mayor riesgo de angioedema | Vigilar y advertir  |
-| Oro inyectable | Reacciones nitritoides | Evitar o vigilar  |
-| Insulina y antidiabéticos orales | Pueden aumentar el efecto hipoglucemiante | Vigilar la glucemia al inicio  |
-| Alcohol | Potencia la hipotensión | Advertir al paciente  |
+| Suplementos de potasio, sal «dietética» con potasio y espironolactona | Potasio alto en la sangre [1] | Evitarlos, salvo que el médico los indique y controle el potasio |
+| [Trimetoprim-sulfametoxazol](/articulos/trimetoprim-sulfametoxazol-para-que-sirve), un antibiótico | Potasio alto en la sangre [1] | Avisar que tomas enalapril antes de empezarlo |
+| Antiinflamatorios como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) o el [naproxeno](/articulos/naproxeno-para-que-sirve) | Menos efecto sobre la presión, potasio alto y daño del riñón [1] | Consultar antes de tomarlos |
+| Diuréticos en dosis altas | Presión muy baja al empezar [1] | El médico ajusta las dosis |
+| Losartán y otros de su grupo, o aliskirén | Presión baja, potasio alto y daño del riñón [1] | No se recomienda combinarlos |
+| Sacubitrilo/valsartán | Riesgo de angioedema [1] | Contraindicado; esperar 36 horas entre uno y otro |
+| Litio | Puede llegar a niveles tóxicos [1] | Normalmente no se recomienda |
+| Insulina y medicamentos para la diabetes | Bajas de azúcar, sobre todo el primer mes [1] | Medir la glucosa con más frecuencia |
+| Alcohol | Baja más la presión [1] | Evitarlo o limitarlo |
 
 ## Quién no debe tomarlo
 
-Contraindicaciones de la ficha técnica:
+Está contraindicado si [1]:
 
-- Hipersensibilidad al enalapril, a otros IECA o a los excipientes.
-- Antecedentes de angioedema asociado con un IECA.
-- Angioedema hereditario o idiopático.
-- Segundo y tercer trimestre del embarazo.
-- Uso concomitante con aliskirén en diabetes o insuficiencia renal (filtrado glomerular menor de 60 ml/min/1,73 m²).
-- Uso con sacubitrilo/valsartán, o dentro de las 36 horas siguientes a su suspensión, por el riesgo de angioedema.
+- Eres alérgico al enalapril o a otro medicamento de su grupo, como el captopril.
+- Has tenido angioedema con un medicamento de este grupo, o tienes angioedema hereditario o sin causa conocida.
+- Estás en el segundo o el tercer trimestre del embarazo.
+- Tomas aliskirén y tienes diabetes o una enfermedad del riñón.
+- Tomas sacubitrilo/valsartán o lo tomaste en las últimas 36 horas.
 
-Advertencias principales:
-
-- Hipotensión sintomática, sobre todo con depleción de volumen, insuficiencia cardíaca grave o dosis altas de diuréticos.
-- Deterioro de la función renal en estenosis bilateral de la arteria renal, insuficiencia cardíaca grave o deshidratación.
-- Hiperpotasemia, especialmente con insuficiencia renal, diabetes, edad avanzada, ahorradores de potasio o suplementos.
-- Angioedema de cara, extremidades, labios, lengua, glotis o laringe; puede aparecer en cualquier momento y requiere suspensión inmediata.
-- Neutropenia y agranulocitosis, raras pero más frecuentes en enfermedad del colágeno, inmunosupresión o insuficiencia renal.
-- Tos seca persistente que desaparece al suspender el medicamento.
-- Ictericia colestásica o hepatitis, que obligan a suspender el IECA.
-- Hipoglucemia en pacientes diabéticos tratados con insulina o antidiabéticos orales, sobre todo al inicio.
+Cuéntale al médico si tienes estrechez de las arterias del riñón o de una válvula del corazón, trasplante de riñón, diálisis o una enfermedad del hígado [1].
 
 ## Embarazo, lactancia y niños
 
-- Embarazo: no se recomienda en el primer trimestre y está contraindicado en el segundo y tercero. La exposición fetal puede causar disminución de la función renal, oligohidramnios, retraso de la osificación del cráneo e hipotensión, insuficiencia renal e hiperpotasemia en el recién nacido.
-- Lactancia: pasa en concentraciones muy bajas a la leche. No se recomienda en prematuros ni en las primeras semanas posparto; en lactantes mayores puede considerarse si el tratamiento es necesario para la madre, con observación del niño.
-
-## La tos del enalapril
-
-Es una tos seca, como un cosquilleo en la garganta, que puede empezar días o meses después de iniciar el medicamento. No es peligrosa, pero puede ser muy molesta. No cede con jarabes. Si la tienes, consulta: el médico puede cambiarlo por un medicamento de otro grupo, como el [losartán](/articulos/losartan-para-que-sirve), que rara vez la produce. La tos suele desaparecer en unas semanas después del cambio.
+- **Primer trimestre:** no se recomienda. **Segundo y tercero:** está contraindicado, porque puede dañar el riñón y el cráneo del bebé [1].
+- **Si quedas embarazada,** llama a tu médico de inmediato para que lo cambie. No te quedes sin tratamiento para la presión.
+- **Lactancia:** pasa muy poco a la leche. No se recomienda en las primeras semanas después del parto ni si el bebé nació prematuro [1].
+- **Niños:** solo para presión alta, con poca experiencia y en mayores de 6 años. No se recomienda en recién nacidos [1].
 
 ## Controles
 
-Exámenes de función renal y potasio al inicio y periódicamente, y registro de la presión en casa.
+Tu médico te pedirá exámenes de función del riñón y de potasio antes y durante el tratamiento, sobre todo si eres mayor de 70 años, tienes diabetes o el riñón enfermo [1]. Lleva a la cita el registro de la presión que tomas en casa.
 
-## Evidencia y situación en Colombia
+## Enalapril en Colombia
 
-El enalapril cuenta con dos ensayos de la misma familia, SOLVD, que cambiaron el tratamiento de la insuficiencia cardíaca:
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 8 registros sanitarios vigentes y activos con enalapril, todos en tabletas de 5 o 20 mg [4]. No aparecía ninguna combinación activa con hidroclorotiazida.
 
-### SOLVD tratamiento
+## Qué dice la evidencia
 
-En 2.569 pacientes con insuficiencia cardíaca sintomática y fracción de eyección de 35 % o menos, el enalapril redujo la mortalidad total en un 16 % frente a placebo (35,2 % frente a 39,7 %) y la mortalidad cardiovascular en un 18 %. También redujo las muertes por insuficiencia cardíaca progresiva y las hospitalizaciones por empeoramiento de la enfermedad.
-
-### SOLVD prevención
-
-En 4.228 pacientes con disfunción ventricular izquierda asintomática, el enalapril redujo la aparición de insuficiencia cardíaca o la muerte en un 29 % (29,8 % frente a 38,6 %), y la muerte o hospitalización por insuficiencia cardíaca nueva o empeorada en un 20 %.
-
-Estos resultados son la base de la recomendación de los IECA en la insuficiencia cardíaca con fracción de eyección reducida. En hipertensión, el enalapril reduce la presión y los eventos cardiovasculares, pero no es el único IECA ni el único grupo de primera línea.
-
-- Colombia: el CUM registra múltiples presentaciones de enalapril, solo y en combinación con hidroclorotiazida.
-- Unión Europea: el enalapril está autorizado para las indicaciones descritas en la ficha técnica.
-- Estados Unidos: la FDA tiene etiquetas vigentes de enalapril y de sus combinaciones; las indicaciones pueden variar.
+- **Con insuficiencia cardiaca y síntomas:** en el estudio SOLVD murió el 35,2 % de quienes tomaron enalapril y el 39,7 % de quienes tomaron placebo. También hubo menos hospitalizaciones [5].
+- **Sin síntomas, pero con el corazón débil:** el enalapril redujo un 29 % el riesgo combinado de desarrollar insuficiencia cardiaca o morir. La reducción de las muertes por sí solas no fue concluyente [6].
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si tienes tos persistente, mareo que no pasa o la presión sigue alta. Consulta el mismo día si tienes vómito o diarrea fuertes: al deshidratarte, la presión puede bajar demasiado.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Llama a la línea 123 si hay hinchazón de la cara, los labios o la lengua, dificultad para respirar, desmayo, dolor en el pecho o debilidad de un lado del cuerpo.
 
 ## Para profesionales
 
-La monografía de [enalapril](/vademecum/enalapril) en el vademécum de Edvanta reúne la farmacología, la tos, el angioedema, los ensayos SOLVD y la atención farmacéutica con el modelo de Minnesota. El grupo de [medicamentos para la hipertensión](/vademecum/medicamentos-para-la-hipertension-arterial) lo compara con los otros grupos de primera línea.
+La [monografía de enalapril](/vademecum/enalapril) del vademécum reúne la farmacología, los ensayos y la atención farmacéutica.
 
 ## Preguntas frecuentes
 
 ### ¿Enalapril o losartán?
 
-Ambos bajan la presión y protegen el riñón. El enalapril es más antiguo y económico; el losartán produce menos tos. La elección depende de cada persona.
+Los dos bajan la presión por caminos parecidos. El losartán y los de su grupo causan menos tos [3]. No se toman juntos. La elección depende de tus enfermedades, tus exámenes y cómo los toleras.
 
 ### ¿Puedo tomar enalapril en la noche?
 
-Sí, si así te lo indican. Lo importante es la constancia.
+Sí, si así te lo indican. Lo importante es tomarlo todos los días a la misma hora.
 
 ### ¿Cuánto tarda en bajar la presión?
 
-Comienza a actuar en horas, pero el efecto completo puede tardar algunas semanas.
+Empieza en cerca de 1 hora y su mayor efecto llega entre las 4 y las 6 horas [1]. Encontrar la dosis que te sirve puede tomar varias semanas.
+
+### ¿Qué pasa si se me olvida una toma?
+
+Tómala cuando te acuerdes, salvo que ya casi sea la hora de la siguiente. No tomes dosis doble [2]. Si se te olvida con frecuencia, pídele ayuda a tu farmacéutico para organizar los horarios.
+
+### ¿El enalapril daña los riñones?
+
+En muchas personas se usa sin problema, pero puede empeorar la función del riñón. Pasa sobre todo con insuficiencia cardiaca grave, enfermedad del riñón, deshidratación o antiinflamatorios [1]. Por eso se hacen exámenes de control.
 
 ## Artículos relacionados
 
-- [Monografía de Enalapril en el vademécum](/vademecum/enalapril)
+- [Losartán: para qué sirve](/articulos/losartan-para-que-sirve)
 - [Medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta)
-- [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia)
+- [Presión alta: síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla)
 
-## Fuentes
+## Referencias
 
-- MedlinePlus en español. [Enalapril](https://medlineplus.gov/spanish/druginfo/meds/a686022-es.html).
-- Organización Mundial de la Salud. [Hipertensión](https://www.who.int/es/news-room/fact-sheets/detail/hypertension).
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html
-- Yusuf S, Pitt B, Davis CE, Hood WB, Cohn JN. Effect of enalapril on survival in patients with reduced left ventricular ejection fractions and congestive heart failure. N Engl J Med. 1991;325(5):293-302. doi: [10.1056/NEJM199108013250501](https://doi.org/10.1056/NEJM199108013250501). PMID: [2057034](https://pubmed.ncbi.nlm.nih.gov/2057034/).
-- Yusuf S, Pitt B, Davis CE, Hood WB Jr, Cohn JN. Effect of enalapril on mortality and the development of heart failure in asymptomatic patients with reduced left ventricular ejection fractions. N Engl J Med. 1992;327(10):685-91. doi: [10.1056/NEJM199209033271003](https://doi.org/10.1056/NEJM199209033271003). PMID: [1463530](https://pubmed.ncbi.nlm.nih.gov/1463530/).
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)
+2. MedlinePlus. Enalapril [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); actualizado el 15 de julio de 2017 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a686022-es.html)
+3. Hu Y, Liang L, Liu S, Kung JY, Banh HL. Angiotensin-converting enzyme inhibitor induced cough compared with placebo, and other antihypertensives: A systematic review, and network meta-analysis. J Clin Hypertens (Greenwich). 2023;25(8):661-688. doi: [10.1111/jch.14695](https://doi.org/10.1111/jch.14695). PMID: [37417783](https://pubmed.ncbi.nlm.nih.gov/37417783/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+5. Yusuf S, Pitt B, Davis CE, Hood WB, Cohn JN. Effect of enalapril on survival in patients with reduced left ventricular ejection fractions and congestive heart failure. N Engl J Med. 1991;325(5):293-302. doi: [10.1056/NEJM199108013250501](https://doi.org/10.1056/NEJM199108013250501). PMID: [2057034](https://pubmed.ncbi.nlm.nih.gov/2057034/).
+6. Yusuf S, Pitt B, Davis CE, Hood WB Jr, Cohn JN. Effect of enalapril on mortality and the development of heart failure in asymptomatic patients with reduced left ventricular ejection fractions. N Engl J Med. 1992;327(10):685-91. doi: [10.1056/NEJM199209033271003](https://doi.org/10.1056/NEJM199209033271003). PMID: [1463530](https://pubmed.ncbi.nlm.nih.gov/1463530/).
 
 ## Sobre este artículo
 

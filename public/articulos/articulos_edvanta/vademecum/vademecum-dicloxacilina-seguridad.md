@@ -41,7 +41,7 @@ Contraindicaciones [1,2]:
 - Hipersensibilidad a dicloxacilina, penicilinas u otros betalactámicos.
 - Antecedente de anafilaxia con penicilinas.
 
-Advertencias: mayor riesgo de erupción en mononucleosis infecciosa; vigilar colitis por C. difficile, nefritis intersticial y alteraciones hematológicas; la absorción incompleta con alimentos puede causar fallo terapéutico [1,2].
+Advertencias: mayor riesgo de erupción en mononucleosis infecciosa; vigilar colitis por C. difficile, nefritis intersticial y alteraciones hematológicas; la absorción incompleta con alimentos puede causar fallo terapéutico [1,2]. Puede quemar o ulcerar el esófago si se toma con poca agua o antes de acostarse. En insuficiencia renal puede acumularse y causar neurotoxicidad: considerar una dosis menor. En tratamientos largos, controlar hemograma, función renal y transaminasas [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -49,11 +49,11 @@ Advertencias: mayor riesgo de erupción en mononucleosis infecciosa; vigilar col
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Warfarina | Puede aumentar el INR | Controlar el INR [1] |
+| Warfarina | Reduce el INR: la dicloxacilina induce enzimas que la metabolizan. Tras un uso largo, más del 90 % quedó con INR menor de 2 | Riesgo de coágulos: avisar a quien formula y controlar el INR durante el tratamiento y al terminarlo [3] |
 | Metotrexato | Aumenta su toxicidad | Vigilar y ajustar [1] |
 | Probenecid | Aumenta la concentración de dicloxacilina | Considerar la interacción [1] |
-| Tetraciclinas y cloranfenicol | Posible antagonismo | Evitar combinaciones innecesarias [2] |
-| Antiácidos y alimentos | Reducen la absorción | Separar la toma [1] |
+| Tetraciclinas | Pueden antagonizar el efecto bactericida | Evitar el uso conjunto [1] |
+| Alimentos | Retrasan la absorción | Tomar 1 hora antes o 2 horas después de comer [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -69,8 +69,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: se considera compatible cuando está indicada; consultar siempre [1,2].
-- Lactancia: pasa a la leche en pequeñas cantidades; vigilar diarrea o candidiasis en el bebé [1].
+- Embarazo: no hay evidencia de daño, pero faltan estudios adecuados; usar solo si es claramente necesaria [1].
+- Lactancia: pasa a la leche; usar con precaución y vigilar diarrea o candidiasis en el bebé [1].
 - Fertilidad: no se han descrito efectos adversos [2].
 
 ## Cómo documentar una señal de seguridad
@@ -100,3 +100,9 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Dicloxacilina](/vademecum/dicloxacilina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Dicloxacillin sodium capsule [Internet]. Bethesda (MD): NLM; [actualizado 3 mar 2025; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04)
+3. Järvinen E, Dalgård Dunvald AC, Ernst MT, Hammer HS, Pötz O, Pottegård A, et al. Dicloxacillin-warfarin drug-drug interaction-A register-based study and in vitro investigations in 3D spheroid primary human hepatocytes. Br J Clin Pharmacol. 2023;89(8):2614-2624. doi: [10.1111/bcp.15738](https://doi.org/10.1111/bcp.15738). PMID: [37021780](https://pubmed.ncbi.nlm.nih.gov/37021780/).

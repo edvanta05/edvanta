@@ -50,6 +50,7 @@ Busca atención de inmediato si tienes [1]:
 - Tos, fiebre y falta de aire
 - Hinchazón generalizada, orina escasa o mareo
 - Fiebre con dolor abdominal o de espalda
+- Ronchas, hinchazón de la cara, dificultad para respirar o mareo después de la inyección
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -112,7 +113,7 @@ Sí, es el efecto más frecuente. Suele ceder en pocos días con analgésicos co
 
 Reduce el riesgo, pero la fiebre durante la quimioterapia sigue siendo una emergencia: consulta siempre.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Neulasta 6 mg solución inyectable, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/02227004/FT_02227004.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Neulasta 6 mg solución inyectable [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/02227004/FT_02227004.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

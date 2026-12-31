@@ -43,6 +43,18 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Perforación gastrointestinal y de la vesícula biliar, y fístulas [1].
+- Complicaciones graves de la cicatrización, incluidas complicaciones anastomóticas mortales [1].
+- Tromboembolismo arterial (infarto, accidente cerebrovascular) y venoso; el riesgo arterial es mayor con antecedente, diabetes o más de 65 años [1].
+- Hemorragia: no tratar a quien tuvo hemoptisis reciente; puede haber hemorragia pulmonar mortal en el cáncer de pulmón [1].
+- Fascitis necrosante, aneurismas y disecciones arteriales, y síndrome de encefalopatía posterior reversible [1].
+- Insuficiencia cardíaca, neutropenia con infección y reacciones a la perfusión, incluido el choque anafiláctico [1].
+- Osteonecrosis de la mandíbula: revisión odontológica previa y evitar procedimientos dentales invasivos con bifosfonatos intravenosos [1].
+- No está formulado para uso intravítreo: hubo reacciones oculares graves [1].
+- Hipertensión: mayor incidencia; tratarla de forma adecuada [1].
+- Proteinuria, con más riesgo en pacientes con antecedente de hipertensión [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -50,6 +62,10 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Otros antineoplásicos | Sin interacciones clínicamente relevantes en su farmacocinética | Sin ajuste [1] |
+| Cetuximab y panitumumab | Con bevacizumab y quimioterapia en cáncer colorrectal metastásico, menor supervivencia y más toxicidad | No combinar [1] |
+| Sunitinib | Anemia hemolítica microangiopática en ensayos de cáncer renal | Reversible al retirar ambos medicamentos; consultar a oncología [1] |
+| Bifosfonatos intravenosos | Suman riesgo de osteonecrosis de la mandíbula | Usar con precaución [1] |
+| Anticoagulantes en dosis plenas | Sin datos de seguridad si se tomaban antes de iniciar | Usar con precaución y vigilar el sangrado [1] |
 | Soluciones de glucosa | Incompatibles | Diluir solo en los vehículos que indica la ficha técnica [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -59,6 +75,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la presión alta, el cansancio, la diarrea, el dolor abdominal, la proteína en la orina, el sangrado nasal y las alteraciones de la cicatrización. Las reacciones más graves, aunque menos frecuentes, son las perforaciones del intestino, las hemorragias y las trombosis [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor abdominal intenso y repentino, con fiebre o vómito
+- Sangrado que no para, vómito con sangre, heces negras o tos con sangre
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire
+- Dolor de cabeza intenso, confusión, convulsiones o pérdida de visión
+- Una herida que no cierra o se abre
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +115,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Bevacizumab](/vademecum/bevacizumab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Avastin 25 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/04300001/FT_04300001.html](https://cima.aemps.es/cima/dochtml/ft/04300001/FT_04300001.html)

@@ -5,7 +5,7 @@ El oxaliplatino es una quimioterapia derivada del platino que se aplica por la v
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la diarrea, las náuseas y el vómito, entre otros.
-> - No se recomienda en el embarazo; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo.
+> - No se recomienda en el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y después: 15 meses las mujeres y 12 meses los hombres.
 
 ## Para qué sirve el oxaliplatino
 
@@ -57,6 +57,8 @@ Busca atención de inmediato si tienes [1]:
 - Diarrea o vómito que no te dejan tomar líquidos
 - Ronchas, enrojecimiento o dificultad para respirar durante la infusión
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Dolor abdominal intenso o sangre en las heces
+- Palpitaciones, mareo o desmayo
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -66,10 +68,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Avisa de cualquier hormigueo: el oncólogo puede ajustar la dosis [1].
 - Antes de cada ciclo te harán un hemograma para confirmar que tus defensas y plaquetas se han recuperado [1].
 - Toma los medicamentos contra las náuseas tal como te los indiquen, incluso antes de sentirlas.
+- No te apliques vacunas de virus vivos durante el tratamiento [1].
 
 ## Embarazo y lactancia
 
-No se recomienda en el embarazo; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicado durante la lactancia [1].
+No se recomienda en el embarazo; se debe usar anticoncepción eficaz durante el tratamiento y después: 15 meses las mujeres y 12 meses los hombres. Está contraindicado durante la lactancia [1].
 
 ## Oxaliplatino en Colombia
 
@@ -112,7 +115,7 @@ Suele mejorar después de terminar, pero puede persistir si se acumula. Avisar a
 
 Es la combinación de ácido folínico, fluorouracilo y oxaliplatino, muy usada en cáncer colorrectal.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Oxaliplatino Accord 5 mg/ml concentrado para solución para perfusión EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/72386/FT_72386.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Oxaliplatino Accord 5 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/72386/FT_72386.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

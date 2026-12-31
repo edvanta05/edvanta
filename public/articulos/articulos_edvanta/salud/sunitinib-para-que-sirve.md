@@ -54,6 +54,8 @@ Busca atención de inmediato si tienes [1]:
 - Dolor abdominal intenso
 - Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina
 - Cansancio extremo, frío o aumento de peso: puede bajar la tiroides
+- Ojos amarillos, orina oscura o dolor en el lado derecho del abdomen: puede haber daño del hígado
+- Dolor de cabeza muy fuerte, confusión, convulsiones o cambios en la visión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -63,6 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te harán controles de tiroides y del corazón [1].
 - Evita la toronja (pomelo) y su jugo [1].
 - Si olvidas una dosis, no tomes una doble: sigue la indicación de tu equipo.
+- Avisa antes de una cirugía o un procedimiento dental: puede afectar la cicatrización y el hueso de la mandíbula [1].
 
 ## Embarazo y lactancia
 
@@ -103,7 +106,7 @@ El esquema 4/2 permite recuperarse de los efectos secundarios manteniendo la efi
 
 Sí, con frecuencia. Mídela en casa y llévala a tus controles.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Sutent 12,5 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/06347001/FT_06347001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Sutent 12,5 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/06347001/FT_06347001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

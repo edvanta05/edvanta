@@ -23,13 +23,13 @@ import { fileURLToPath } from 'node:url';
 import {
   AREA_PACIENTES, AREA_VISITADORES, CATEGORIA_PACIENTES, CATEGORIA_VISITADORES, MIGRACION, MINUTOS, PRODUCTOS,
 } from './datos/cursos-de-producto.mjs';
+import { descripcion, esc, otroCurso } from './lib/ficha-de-producto.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const T = 'pr';
 const txt = (s) => { if (String(s).includes(`$${T}`)) throw new Error('El texto contiene la etiqueta de cadena'); return `$${T}t$${s}$${T}t$`; };
 const json = (o) => `$${T}j$${JSON.stringify(o)}$${T}j$::jsonb`;
 const arr = (xs) => `ARRAY[${xs.map((x) => txt(x)).join(', ')}]::text[]`;
-const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const nulo = (s) => (s == null ? 'NULL' : txt(s));
 
 /* Los cursos, en orden: por producto, primero el de visitadores. */
@@ -51,29 +51,6 @@ for (const c of CURSOS) {
   if (rep) throw new Error(`Clase repetida en ${c.title}: ${rep}`);
   for (const u of c.unidades) for (const cl of u.clases) if (!cl.objetivo) throw new Error(`Clase sin objetivo: ${cl.titulo}`);
 }
-
-const otroCurso = (c) => (c.publico === 'profesionales' ? c.producto.pacientes.title : c.producto.visitadores.title);
-
-const descripcion = (c, minutos) => {
-  const temario = c.unidades.map((u) => `<li><strong>${esc(u.titulo)}</strong>: ${u.clases.map((x) => esc(x.titulo.replace(/^Introducción al curso: /, ''))).join('; ')}.</li>`).join('');
-  const horas = minutos / 60;
-  const duracion = Number.isInteger(horas) ? `${horas} horas` : `${String(horas).replace('.', ',')} horas`;
-  if (c.publico === 'profesionales') {
-    return `<p>${esc(c.short)}</p>`
-      + `<h2>Objetivo</h2><p>${esc(c.objective)}</p>`
-      + `<h2>Para quién es</h2><p>${esc(c.audience)}</p>`
-      + `<h2>Cómo está organizado</h2><p>Cuatro unidades de tres clases (${duracion}). Cada clase abre con un caso, enseña con lectura citada en norma Vancouver con fuentes de los últimos cinco años, figuras de artículos científicos, diagramas y tablas, y cierra con un ejemplo resuelto, una práctica con pistas, un caso para decidir y un repaso. La última clase es un proyecto final: un plan de visita revisado contra la norma.</p>`
-      + `<h2>Temario</h2><ul>${temario}</ul>`
-      + `<h2>Para instituciones</h2><p>Laboratorios, distribuidoras y operadores logísticos pueden asignar este curso a toda su fuerza de visita desde el aula de Edvanta y seguir el avance de cada persona. El curso trata la molécula con su denominación común; el material de marca de cada laboratorio se dicta en un curso de empresa dentro del aula.</p>`
-      + `<h2>Curso hermano para pacientes</h2><p>${esc(otroCurso(c))}: la misma molécula explicada a quien la usa, en lenguaje sencillo, dentro de Edvanta Contigo.</p>`;
-  }
-  return `<p>${esc(c.short)}</p>`
-    + `<h2>Qué vas a lograr</h2><p>${esc(c.objective)}</p>`
-    + `<h2>Para quién es</h2><p>${esc(c.audience)}</p>`
-    + `<h2>Cómo está organizado</h2><p>Tres unidades de tres clases cortas (${duracion}), escritas en lenguaje sencillo, con imágenes, preguntas de repaso y un plan personal al final. Todo lo que dice está respaldado por fuentes científicas recientes.</p>`
-    + `<h2>Temario</h2><ul>${temario}</ul>`
-    + '<h2>Importante</h2><p>Este curso es educativo. No diagnostica, no reemplaza la consulta y no cambia tu tratamiento: cualquier cambio de dosis lo decide tu médico. Si tienes un síntoma de alarma, acude a urgencias.</p>';
-};
 
 const sql = [`-- ============================================================
 --  ${MIGRACION} — Cursos por producto: visitadores médicos y pacientes

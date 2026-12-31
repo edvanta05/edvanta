@@ -1,194 +1,174 @@
-El etoricoxib es un antiinflamatorio del grupo de los coxibs (inhibidores selectivos de la COX-2) que sirve para el dolor y la inflamación de la artrosis, la artritis reumatoide, la espondilitis anquilosante y el ataque agudo de gota, y para el dolor después de una cirugía dental. Se toma una vez al día. Irrita menos el estómago que otros antiinflamatorios, pero puede subir la presión y no debe usarse si tienes enfermedad del corazón.
+El etoricoxib es un antiinflamatorio que sirve para el dolor y la inflamación de la artrosis, la artritis reumatoide, la espondilitis anquilosante y el ataque agudo de gota [1]. También se usa pocos días después de una cirugía dental. Puede subir la presión, y está contraindicado si tienes una enfermedad del corazón o has tenido un derrame cerebral.
 
 > **En resumen**
-> - Cada uso tiene su dosis: 30, 60, 90 o 120 mg una vez al día.
-> - La dosis de 120 mg es para la gota aguda y solo por un máximo de 8 días.
-> - No se usa con presión alta no controlada, angina, infarto previo o insuficiencia cardiaca.
-> - No se usa en el embarazo ni en la lactancia.
-> - En Colombia se conoce como Arcoxia, entre otras marcas.
+> - Cada enfermedad tiene su dosis máxima: 60, 90 o 120 mg al día [1].
+> - Los 120 mg son solo para la gota aguda, por 8 días como máximo [1].
+> - No se usa con la presión mal controlada, infarto previo, angina ni insuficiencia cardiaca [1].
+> - No se usa en el embarazo, en la lactancia ni en menores de 16 años [1].
+> - No lo combines con ibuprofeno, naproxeno, diclofenaco ni otro antiinflamatorio [1].
 
 ## ¿Qué es el etoricoxib?
 
-El etoricoxib es un inhibidor selectivo de la COX-2 de una sola toma al día. Se usa en artrosis, artritis reumatoide, espondilitis anquilosante, gota aguda y dolor tras cirugía dental, cada indicación con su dosis máxima y, en el dolor agudo, con una duración limitada. Produce menos eventos digestivos altos que el diclofenaco, pero comparte el riesgo trombótico de los coxibs y puede subir la presión arterial. La atención farmacéutica se centra en la dosis por indicación, la presión arterial y el riesgo cardiovascular.
+Es un antiinflamatorio no esteroideo (AINE) del grupo de los coxibs, como el [celecoxib](/articulos/celecoxib-para-que-sirve). Frena la COX-2, una enzima que participa en el dolor y la inflamación, y casi no toca la COX-1, que ayuda a proteger el estómago.
+
+Alivia los síntomas. No cura la artrosis ni la artritis, no baja el ácido úrico y no reemplaza el tratamiento de fondo.
 
 ## ¿Para qué sirve el etoricoxib?
 
-Según su ficha técnica, se usa en adultos y mayores de 16 años para:
+En adultos y adolescentes desde los 16 años, su ficha técnica lo indica para [1]:
 
-- El dolor y la inflamación de la artrosis.
-- La artritis reumatoide y la espondilitis anquilosante.
-- El dolor y la inflamación del ataque agudo de gota.
-- El dolor moderado después de una cirugía dental, por pocos días.
+- [Artrosis](/articulos/artrosis-sintomas-y-tratamiento).
+- [Artritis reumatoide](/articulos/artritis-reumatoide-sintomas-tratamiento-y-medicamentos) y espondilitis anquilosante.
+- Ataque agudo de [gota](/articulos/gota-sintomas-y-tratamiento).
+- Dolor moderado después de una cirugía dental, por poco tiempo.
 
-## Cómo funciona
+No lo tomes para el dolor o la fiebre si se sospecha [dengue](/articulos/dengue-sintomas-de-alarma): los antiinflamatorios pueden favorecer un sangrado [2].
 
-Inhibe de forma dependiente de la dosis la COX-2, responsable de las prostaglandinas de la inflamación y el dolor, sin inhibir la COX-1 a dosis de hasta 150 mg al día.
+## Cómo se toma: 60, 90 y 120 mg
 
-La selectividad por la COX-2 se traduce en menos eventos digestivos altos que con un AINE clásico, pero la clase de los inhibidores selectivos de la COX-2 se asocia con un riesgo de eventos trombóticos, sobre todo infarto y accidente cerebrovascular.
+La dosis la define el médico según la enfermedad. La ficha técnica indica [1]:
+
+| Para qué | Dosis de referencia | Máximo |
+| --- | --- | --- |
+| Artrosis | 30 mg una vez al día | 60 mg al día |
+| Artritis reumatoide o espondilitis | 60 mg una vez al día | 90 mg al día |
+| Gota aguda | 120 mg una vez al día | 8 días |
+| Dolor después de una cirugía dental | 90 mg una vez al día | 3 días |
+
+- Una dosis mayor no ha demostrado aliviar más [1], y el riesgo para el corazón puede crecer con la dosis y el tiempo de uso.
+- Se toma con o sin comida. Con el estómago vacío puede actuar más rápido [1].
+- Con una enfermedad leve del hígado no se pasa de 60 mg al día; si es moderada, de 30 mg [1].
+- Mide tu presión antes de empezar, durante las dos primeras semanas y después de forma periódica [1].
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Biodisponibilidad oral | Cerca del 100 %  |
-| Concentración máxima | Alrededor de 1 hora en ayunas  |
-| Unión a proteínas | 92 %  |
-| Metabolismo | Extenso, por CYP; el CYP3A4 contribuye in vivo  |
-| Semivida | Unas 22 horas  |
-| Eliminación | 70 % en orina y 20 % en heces, como metabolitos  |
-
-## Cómo se toma
-
-La dosis la define tu médico según la enfermedad. Como referencia, la ficha técnica indica:
-
-| Para qué | Dosis | Máximo |
-|---|---|---|
-| Artrosis | 30 mg una vez al día (hasta 60 mg) | 60 mg al día |
-| Artritis reumatoide o espondilitis | 60 mg una vez al día (hasta 90 mg) | 90 mg al día |
-| Gota aguda | 120 mg una vez al día | 8 días |
-| Dolor tras cirugía dental | 90 mg una vez al día | 3 días |
-
-Una dosis alta no es «más fuerte para cualquier dolor»: aumenta los riesgos sin dar más alivio fuera de su indicación.
+Llega a su nivel más alto en la sangre cerca de 1 hora después de tomarlo en ayunas, y su efecto permite una sola toma al día [1]. Si no te alivia, no repitas la tableta: avísale al médico.
 
 ## Efectos secundarios
 
-Los frecuentes son hinchazón por retención de líquidos, presión alta, mareo, dolor de cabeza, palpitaciones, indigestión, dolor abdominal, náuseas y diarrea.
+Según la ficha técnica [1]:
 
-Busca atención de inmediato si tienes dolor de pecho, falta de aire, debilidad de un lado del cuerpo, heces negras, vómito con sangre, coloración amarilla de la piel o ampollas.
+- **Muy frecuente (más de 1 de cada 10 personas):** dolor de barriga.
+- **Frecuentes:** hinchazón, presión alta, palpitaciones, mareo, dolor de cabeza, acidez, náuseas, vómito, diarrea, estreñimiento, morados y cansancio.
+- **Menos frecuentes, pero graves:** infarto, derrame cerebral, insuficiencia cardiaca, úlcera o sangrado del estómago, daño del riñón o del hígado.
+- **Raros:** reacciones graves de la piel. La mayoría aparece en el primer mes.
 
-Frecuentes: edema y retención de líquidos, mareo, cefalea, hipertensión, palpitaciones, dispepsia, dolor abdominal, diarrea, náuseas, elevación de transaminasas y osteítis alveolar tras extracciones dentales.
+**No tomes más y busca atención** si tienes dolor en el pecho, falta de aire, hinchazón de los tobillos que empeora, piel amarilla, dolor fuerte de estómago, heces negras, brote en la piel o hinchazón de la cara [3].
 
-- Raras o tras la comercialización: infarto de miocardio, accidente cerebrovascular, insuficiencia cardiaca, crisis hipertensiva.
-- Úlcera, perforación y sangrado digestivo; hepatitis e insuficiencia hepática; fallo renal.
-- Angioedema, anafilaxia, síndrome de Stevens-Johnson y necrólisis epidérmica tóxica.
+## El corazón y la presión
+
+Es el punto que más pesa al decidir si puedes tomarlo.
+
+- La ficha advierte que puede subir la presión más que otros antiinflamatorios, sobre todo en dosis altas [1]. Un análisis de ensayos llegó a la misma conclusión [4].
+- Los coxibs aumentan cerca de un tercio el riesgo de un evento grave, como un infarto. En cifras: unos 3 casos más por cada 1.000 personas tratadas durante un año [5].
+- Si tienes diabetes, colesterol alto, presión alta o fumas, el médico debe valorar tu caso con más cuidado [1].
+- El etoricoxib no reemplaza la aspirina que te formularon para el corazón. No la dejes por tomarlo [1].
 
 ## Interacciones
 
-| Medicamento | Qué puede pasar |
-|---|---|
-| Warfarina | Sube el INR y el riesgo de sangrado  |
-| Medicamentos para la presión ([losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve)) y diuréticos | Menos efecto y más riesgo para el riñón  |
-| Aspirina en dosis bajas | Más úlceras del estómago  |
-| Anticonceptivos orales | Suben los niveles del estrógeno  |
-| Rifampicina | El etoricoxib pierde efecto  |
-
-No lo combines con otro antiinflamatorio como [ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve) o [diclofenaco](/articulos/diclofenaco-para-que-sirve).
-
-| Medicamento | Efecto | Qué hacer |
+| Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Warfarina | INR cerca de 13 % más alto | Controlar el INR al iniciar o cambiar la dosis  |
-| IECA, ARA-II, diuréticos | Menos efecto antihipertensivo y riesgo renal | Vigilar presión y función renal  |
-| Ácido acetilsalicílico a dosis bajas | Más úlceras y complicaciones digestivas | Valorar protección gástrica  |
-| Litio, metotrexato, digoxina | Aumentan sus concentraciones | Vigilar niveles y toxicidad  |
-| Anticonceptivos orales | Etinilestradiol 37 % a 60 % más alto | Considerar en la elección del anticonceptivo  |
-| Rifampicina | Etoricoxib 65 % más bajo | Puede perder eficacia  |
+| Otros antiinflamatorios o aspirina en dosis altas | Más úlceras y sangrados [1] | No combinar |
+| Aspirina en dosis bajas | Más riesgo de úlcera [1] | Pueden usarse juntos si el médico lo indica |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) y otros anticoagulantes | Sube el INR, cerca de 13 % [1] | Controlar el INR al empezar o cambiar la dosis |
+| [Losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve) y diuréticos | Menos efecto sobre la presión y riesgo para el riñón [1] | Medir la presión y no deshidratarse |
+| Litio | Sube su nivel [1] | Controlar el litio |
+| Metotrexato | Puede subir su nivel con 120 mg de etoricoxib [1] | Vigilar la toxicidad |
+| Ciclosporina o tacrolimus | Más daño del riñón [1] | Controlar la función del riñón |
+| Anticonceptivos orales y terapia hormonal | Sube el nivel de estrógeno [1] | Preguntar, sobre todo si has tenido trombos |
+| Rifampicina | El etoricoxib pierde efecto [1] | Hablar con el médico sobre otra opción |
 
 ## Quién no debe tomarlo
 
-No lo tomes si:
+Está contraindicado si [1]:
 
-- Tienes presión alta que no está controlada (por encima de 140/90 de forma constante).
-- Has tenido infarto, angina, accidente cerebrovascular o enfermedad de las arterias de las piernas.
+- Has tenido infarto, angina, derrame cerebral o mala circulación en las arterias de las piernas.
 - Tienes insuficiencia cardiaca.
-- Tienes úlcera o sangrado del estómago, colitis ulcerosa o enfermedad de Crohn.
-- Te dio asma, ronchas o hinchazón con aspirina u otro antiinflamatorio.
-- Estás embarazada o lactando, o tienes menos de 16 años.
-- Tienes enfermedad grave del hígado o del riñón.
+- Tu presión está siempre por encima de 140/90 y no se ha controlado.
+- Tienes una úlcera o un sangrado del estómago, colitis ulcerosa o enfermedad de Crohn.
+- La aspirina u otro antiinflamatorio te causó asma, ronchas o hinchazón.
+- Tienes una enfermedad grave del hígado o del riñón.
+- Estás embarazada, das pecho o tienes menos de 16 años.
 
-Está contraindicado en:
-
-- Úlcera péptica o hemorragia digestiva activas; enfermedad inflamatoria intestinal.
-- Broncoespasmo, pólipos nasales, angioedema o urticaria tras ácido acetilsalicílico u otros AINE.
-- Embarazo, lactancia y menores de 16 años.
-- Insuficiencia hepática grave (Child-Pugh ≥10) o aclaramiento de creatinina <30 ml/min.
-- Insuficiencia cardiaca NYHA II-IV, cardiopatía isquémica, enfermedad arterial periférica o cerebrovascular establecidas.
-- Hipertensión con cifras mantenidas por encima de 140/90 mm Hg no controlada.
-
-Advertencias: complicaciones digestivas altas, algunas mortales; riesgo trombótico de clase (infarto y accidente cerebrovascular); retención de líquidos, edema e hipertensión; deterioro renal; elevación de transaminasas en cerca del 1 % de los pacientes; y reacciones cutáneas graves muy raras.
+Tampoco se recomienda si estás buscando un embarazo [1].
 
 ## Embarazo, lactancia y niños
 
-Está contraindicado en el embarazo: si quedas embarazada durante el tratamiento, se suspende. Tampoco se recomienda en la lactancia.
-
-- Embarazo: contraindicado; si ocurre un embarazo durante el tratamiento, se suspende.
-- Lactancia: no se recomienda; se desconoce si pasa a la leche humana.
+- **Embarazo:** contraindicado. Si quedas embarazada mientras lo tomas, se suspende [1]. Llama a tu médico ese mismo día.
+- **Lactancia:** no debe usarse. No se sabe si pasa a la leche humana [1].
+- **Niños:** contraindicado en menores de 16 años [1].
 
 ## Etoricoxib en Colombia
 
-El Código Único de Medicamentos del INVIMA registra 56 registros sanitarios vigentes con etoricoxib, en tabletas.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 56 registros sanitarios vigentes y activos con etoricoxib, todos en tabletas. La mayoría son de 60, 90 o 120 mg; las de 30 mg son pocas [6]. Arcoxia es una de las marcas.
+
+Todas necesitan fórmula médica. Si en casa hay tabletas de 120 mg que sobraron de un ataque de gota, no las uses para otro dolor.
 
 ## Qué dice la evidencia
 
-El programa MEDAL comparó etoricoxib 60 o 90 mg con diclofenaco 150 mg en 34.701 pacientes con artrosis o artritis reumatoide durante un promedio de 18 meses. Los eventos trombóticos cardiovasculares fueron similares (1,24 frente a 1,30 por 100 pacientes-año; HR 0,95).
-
-En MEDAL, los eventos digestivos altos fueron menos con etoricoxib (0,67 frente a 0,97 por 100 pacientes-año; HR 0,69), pero las complicaciones digestivas graves fueron similares.
-
-El metaanálisis CNT mostró que los coxibs como clase aumentan los eventos vasculares mayores en cerca de un tercio frente a placebo. Por eso el etoricoxib no es una opción «más segura» para el corazón, sino una opción con menos dispepsia en pacientes sin riesgo cardiovascular.
+- **Artrosis:** en un análisis de 192 ensayos, el etoricoxib de 60 mg al día fue uno de los antiinflamatorios orales con más efecto sobre el dolor. Los autores no lo aconsejan para uso prolongado ni en personas con otras enfermedades. Como primera opción en la rodilla prefieren el [diclofenaco](/articulos/diclofenaco-para-que-sirve) en gel [7].
+- **Gota aguda:** alivió el dolor de forma parecida a la indometacina en una revisión de 24 ensayos [8].
+- **Después de una cirugía:** una dosis de 120 mg redujo el dolor a la mitad en 66 de cada 100 personas, frente a 12 de cada 100 con placebo [9]. En la cirugía dental, la dosis autorizada es de 90 mg [1].
+- **Estómago:** frente al diclofenaco hubo menos úlceras y sangrados en total, pero las complicaciones graves fueron similares. También fueron similares los infartos y trombos [10].
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si sigues con dolor después de unos días, si la presión sube o si necesitas tomarlo con frecuencia.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Llama a la línea 123 si hay dolor en el pecho, dificultad para respirar, hinchazón de la cara o la garganta, debilidad de un lado del cuerpo, dificultad para hablar, vómito con sangre o heces negras.
 
 ## Para profesionales
 
-Revisa la [monografía de etoricoxib](/vademecum/etoricoxib) con la evidencia del programa MEDAL y la atención farmacéutica, y el grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion). El [curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta incluye la clase «AINE y paracetamol en el manejo del dolor: visión desde el SNC».
+La [monografía de etoricoxib](/vademecum/etoricoxib) reúne la farmacocinética, el programa MEDAL y la atención farmacéutica. Está también el grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion).
 
 ## Preguntas frecuentes
 
-### ¿El etoricoxib es más fuerte que el ibuprofeno?
-
-No se trata de fuerza. Es más selectivo y suele irritar menos el estómago, pero tiene riesgos para el corazón y la presión. La elección depende de tus antecedentes.
-
-### ¿Puedo tomar etoricoxib si tengo la presión alta?
-
-Solo si está bien controlada y tu médico lo indica. Mídete la presión al empezar el tratamiento.
-
 ### ¿Para qué sirve el etoricoxib de 120 mg?
 
-Para el ataque agudo de gota, por un máximo de 8 días. No es la dosis para otros dolores.
-
-### ¿Etoricoxib o celecoxib?
-
-Los dos son coxibs con riesgos parecidos. Lee también [para qué sirve el celecoxib](/articulos/celecoxib-para-que-sirve).
+Para el ataque agudo de gota, por un máximo de 8 días [1]. No es la dosis para el dolor de espalda, de muela ni de rodilla.
 
 ### ¿Para qué sirve el etoricoxib de 90 mg?
 
-Para la artritis reumatoide y la espondilitis anquilosante cuando 60 mg no alivian lo suficiente, y para el dolor tras una cirugía dental, por un máximo de 3 días.
+Para la artritis reumatoide y la espondilitis cuando 60 mg no alcanzan, y para el dolor después de una cirugía dental, por un máximo de 3 días [1].
 
 ### ¿Para qué sirve el etoricoxib de 60 mg?
 
-Para la artritis reumatoide y la espondilitis anquilosante, y como dosis máxima en la artrosis cuando 30 mg no alcanzan.
+Es la dosis habitual en la artritis reumatoide y la espondilitis, y la máxima en la artrosis [1].
 
-### ¿Qué presentaciones hay en Colombia?
+### ¿El etoricoxib es más fuerte que el ibuprofeno?
 
-El INVIMA registra tabletas de etoricoxib de 30, 60, 90 y 120 mg. Cada concentración corresponde a un uso distinto; no cambies de una a otra sin indicación.
+Depende del dolor y de la dosis. Lo que más cambia es el riesgo. El [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) en dosis altas causa más complicaciones del estómago que los coxibs, y los dos pueden dañar el corazón [5]. Elige el médico según tus antecedentes.
+
+### ¿Puedo tomarlo si tengo la presión alta?
+
+Solo si está bien controlada y el médico lo sabe. Con cifras mantenidas por encima de 140/90 está contraindicado [1].
 
 ### ¿El etoricoxib da sueño?
 
-Puede producir mareo y dolor de cabeza, que están entre sus efectos frecuentes. Si te da mareo, evita manejar.
+Es poco frecuente, pero puede dar sueño o vértigo, y el mareo es frecuente. Si te pasa, no conduzcas [1].
 
-### ¿El etoricoxib es un AINE?
+### ¿Qué hago si se me olvida una toma?
 
-Sí. Es un antiinflamatorio no esteroideo del grupo de los coxibs, que bloquean de forma selectiva la COX-2.
+Sigue al día siguiente con tu horario normal. No tomes dosis doble [3].
 
 ## Artículos relacionados
 
-- [Monografía de Etoricoxib en el vademécum](/vademecum/etoricoxib)
-- [Celecoxib: farmacología](/vademecum/celecoxib)
-- [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
-- [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)
+- [Celecoxib: para qué sirve](/articulos/celecoxib-para-que-sirve)
+- [Meloxicam: para qué sirve](/articulos/meloxicam-para-que-sirve)
+- [Gota: síntomas y tratamiento](/articulos/gota-sintomas-y-tratamiento)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Etoricoxib Cinfa comprimidos recubiertos con película EFG, consultada el 16-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/80753/FT_80753.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 16-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Etoricoxib Cinfa 90 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/80753/FT_80753.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cannon CP, Curtis SP, FitzGerald GA, Krum H, Kaur A, Bolognese JA, et al. Cardiovascular outcomes with etoricoxib and diclofenac in patients with osteoarthritis and rheumatoid arthritis in the Multinational Etoricoxib and Diclofenac Arthritis Long-term (MEDAL) programme: a randomised comparison. Lancet. 2006;368(9549):1771-81. doi: [10.1016/S0140-6736(06)69666-9](https://doi.org/10.1016/S0140-6736%2806%2969666-9). PMID: [17113426](https://pubmed.ncbi.nlm.nih.gov/17113426/).
-- Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Etoricoxib Cinfa 90 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en octubre de 2020 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/80753/FT_80753.html)
+2. Organización Mundial de la Salud. Dengue y dengue grave [Internet]. Ginebra: OMS; [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/dengue-and-severe-dengue)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). CIMA. Prospecto: Etoricoxib Cinfa comprimidos recubiertos con película [Internet]. Madrid: AEMPS; revisado en octubre de 2020 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/80753/P_80753.html)
+4. Chan CC, Reid CM, Aw TJ, Liew D, Haas SJ, Krum H. Do COX-2 inhibitors raise blood pressure more than nonselective NSAIDs and placebo? An updated meta-analysis. J Hypertens. 2009;27(12):2332-41. doi: [10.1097/HJH.0b013e3283310dc9](https://doi.org/10.1097/HJH.0b013e3283310dc9). PMID: [19887957](https://pubmed.ncbi.nlm.nih.gov/19887957/).
+5. Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+7. da Costa BR, Pereira TV, Saadat P, Rudnicki M, Iskander SM, Bodmer NS, et al. Effectiveness and safety of non-steroidal anti-inflammatory drugs and opioid treatment for knee and hip osteoarthritis: network meta-analysis. BMJ. 2021;375:n2321. doi: [10.1136/bmj.n2321](https://doi.org/10.1136/bmj.n2321). PMID: [34642179](https://pubmed.ncbi.nlm.nih.gov/34642179/).
+8. Li M, Yu C, Zeng X. Comparative efficacy of traditional non-selective NSAIDs and selective cyclo-oxygenase-2 inhibitors in patients with acute gout: a systematic review and meta-analysis. BMJ Open. 2020;10(9):e036748. doi: [10.1136/bmjopen-2019-036748](https://doi.org/10.1136/bmjopen-2019-036748). PMID: [32912981](https://pubmed.ncbi.nlm.nih.gov/32912981/).
+9. Clarke R, Derry S, Moore RA. Single dose oral etoricoxib for acute postoperative pain in adults. Cochrane Database Syst Rev. 2014;2014(5):CD004309. doi: [10.1002/14651858.CD004309.pub4](https://doi.org/10.1002/14651858.CD004309.pub4). PMID: [24809657](https://pubmed.ncbi.nlm.nih.gov/24809657/).
+10. Cannon CP, Curtis SP, FitzGerald GA, Krum H, Kaur A, Bolognese JA, et al. Cardiovascular outcomes with etoricoxib and diclofenac in patients with osteoarthritis and rheumatoid arthritis in the Multinational Etoricoxib and Diclofenac Arthritis Long-term (MEDAL) programme: a randomised comparison. Lancet. 2006;368(9549):1771-81. doi: [10.1016/S0140-6736(06)69666-9](https://doi.org/10.1016/S0140-6736%2806%2969666-9). PMID: [17113426](https://pubmed.ncbi.nlm.nih.gov/17113426/).
 
 ## Sobre este artículo
 

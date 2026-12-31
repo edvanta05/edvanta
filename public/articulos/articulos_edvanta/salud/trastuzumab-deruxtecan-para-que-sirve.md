@@ -11,7 +11,7 @@ El trastuzumab deruxtecán es un conjugado anticuerpo-fármaco: un anticuerpo an
 
 Según su ficha técnica, el trastuzumab deruxtecán está indicado para [1]:
 
-- Cáncer de mama HER2 positivo no resecable o metastásico, después de otros tratamientos
+- Cáncer de mama HER2 positivo no resecable o metastásico, como primer tratamiento junto con pertuzumab o después de otros tratamientos
 - Cáncer de mama HER2 bajo o ultrabajo, según la ficha técnica
 - Cáncer de pulmón no microcítico con mutación activadora de HER2
 - Adenocarcinoma gástrico HER2 positivo avanzado
@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Puede dañar al feto. Mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y varios meses después, según la ficha técnica. No se debe amamantar durante el tratamiento ni un tiempo después [1].
+Puede dañar al feto. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. No se debe amamantar durante el tratamiento ni en los 7 meses siguientes a la última dosis [1].
 
 ## Trastuzumab deruxtecán en Colombia
 
@@ -108,7 +108,7 @@ No. Lleva una quimioterapia unida al anticuerpo y no son intercambiables.
 
 Porque puede causar enfermedad pulmonar intersticial. Detectarla temprano permite tratarla.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Enhertu 100 mg polvo para concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1201508001/FT_1201508001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enhertu 100 mg polvo para concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1201508001/FT_1201508001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

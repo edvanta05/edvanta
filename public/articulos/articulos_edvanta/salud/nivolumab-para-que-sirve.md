@@ -17,6 +17,7 @@ Según su ficha técnica, el nivolumab está indicado para [1]:
 - Linfoma de Hodgkin clásico
 - Cáncer de cabeza y cuello, carcinoma urotelial y cáncer de esófago
 - Carcinoma hepatocelular y cáncer colorrectal con inestabilidad de microsatélites
+- Cáncer de estómago, de la unión gastroesofágica o de esófago de tipo adenocarcinoma, con quimioterapia, en situaciones específicas
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -58,6 +59,7 @@ Busca atención de inmediato si tienes [1]:
 - Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
 - Erupción extensa, ampollas o llagas en la boca
 - Debilidad muscular, dolor en el pecho, palpitaciones o confusión
+- Escalofríos, fiebre, ronchas, mareo o dificultad para respirar durante la infusión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -115,7 +117,7 @@ Porque al activar el sistema inmune puede inflamar glándulas como la tiroides. 
 
 Es el efecto más frecuente. Coméntalo en cada cita: si es intenso o aparece con otros síntomas, puede indicar un problema de tiroides o de otra glándula.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Opdivo 10 mg/ml concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1151014001/FT_1151014001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Opdivo 10 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1151014001/FT_1151014001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

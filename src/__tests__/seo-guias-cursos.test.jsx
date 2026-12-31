@@ -58,7 +58,7 @@ describe('Guías de cursos por área', () => {
       const md = readFileSync(join(RAIZ, 'public', a.mdPath), 'utf8');
       expect(md, a.slug).toMatch(/## Preguntas frecuentes/);
       expect((md.match(/^### /gm) || []).length, a.slug).toBeGreaterThanOrEqual(4);
-      expect(md, a.slug).toMatch(/## Fuentes/);
+      expect(md, a.slug).toMatch(/## (Fuentes|Referencias)/);
     }
   });
 });

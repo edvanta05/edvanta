@@ -1,130 +1,143 @@
-La manzanilla en infusión se usa tradicionalmente para aliviar molestias digestivas leves —gases, sensación de pesadez, cólicos suaves— y para relajarse antes de dormir. La evidencia científica sobre estos usos es limitada, pero en las cantidades de una infusión es segura para la mayoría de los adultos. Puede causar alergia en personas sensibles a plantas de la misma familia y no debe aplicarse en los ojos.
+La manzanilla sirve, por uso tradicional, para aliviar molestias digestivas leves como hinchazón y cólicos suaves [1]. También podría mejorar un poco la calidad del sueño [2]. En las cantidades de una infusión es segura para la mayoría de las personas, pero puede causar alergia [3].
 
 > **En resumen**
-> - Como aromática es segura para la mayoría de las personas.
-> - Puede aliviar molestias digestivas leves y ayudar a relajarse; la evidencia es modesta.
-> - Evítala si eres alérgico a la ambrosía, la margarita, el crisantemo u otras plantas de la familia de las compuestas.
-> - No la uses para lavar los ojos: puede contaminarlos o irritarlos.
-> - No reemplaza el tratamiento de una enfermedad digestiva, ansiosa o del sueño.
+>
+> - Ayuda en molestias leves. No cura la gastritis, la ansiedad ni el insomnio.
+> - Evítala si eres alérgico a la ambrosía, la margarita, el crisantemo o la caléndula.
+> - No la pongas en los ojos.
+> - Si tomas warfarina u otro anticoagulante, pregunta antes: puede aumentar el riesgo de sangrado.
+> - **Urgencia:** ronchas con hinchazón de la cara o dificultad para respirar después de tomarla. Llama al 123.
 
 ## ¿Qué es la manzanilla?
 
-La manzanilla es una planta aromática cuya flor se usa en infusión. La especie más común es *Matricaria chamomilla*, también llamada manzanilla alemana. Contiene flavonoides como la apigenina, aceites esenciales y otros compuestos que le dan su aroma y sus efectos suaves.
+Es una planta cuya flor se toma en infusión. La más común es la manzanilla alemana (*Matricaria chamomilla* o *Matricaria recutita*). De ella habla este artículo.
 
-No es un medicamento de prescripción ni una cura: es una planta de uso tradicional, con evidencia limitada para la mayoría de las indicaciones. Su lugar es el alivio de molestias leves y el bienestar, no el tratamiento de una enfermedad.
+Existe otra, la manzanilla romana (*Chamaemelum nobile*). No es la misma planta, y no se debe tomar como medicamento durante el embarazo [4]. Revisa el nombre científico en la etiqueta.
 
-## ¿Para qué se usa?
+## Manzanilla: para qué sirve y qué dice la evidencia
 
-- **Digestión:** gases, pesadez y cólicos leves.
-- **Relajación y sueño:** una taza en la noche puede ser parte de una rutina para dormir. Algunos estudios pequeños sugieren una mejoría leve en la calidad del sueño o la ansiedad.
-- **Uso en la piel:** cremas con extracto de manzanilla se usan para irritaciones leves.
-- **Enjuague bucal:** se usa tradicionalmente para molestias leves de las encías.
+La Agencia Europea de Medicamentos acepta varios usos por su larga tradición, aunque no hay pruebas suficientes en ensayos clínicos [1]. Esto se sabe de cada uno:
 
-## Cómo funciona
+| Uso | Qué se sabe |
+| --- | --- |
+| Hinchazón y cólicos leves | Uso tradicional aceptado [1]. |
+| Llagas e irritación leve de la boca | Uso tradicional, en enjuague [1]. |
+| Irritaciones leves de la piel | Uso tradicional, en productos preparados [1]. |
+| Calidad del sueño | Mejoró en una revisión de 10 estudios, sobre todo al despertarse menos. No aumentó las horas de sueño [2]. |
+| Insomnio | Hay muy pocos estudios. El único incluido en una revisión no encontró beneficio [5]. |
+| Ansiedad generalizada | Extractos en cápsulas mostraron una mejoría modesta en estudios pequeños [6,7]. |
 
-Los flavonoides y aceites esenciales de la manzanilla tienen actividad antiinflamatoria y antiespasmódica suave en estudios de laboratorio. En personas, el efecto es modesto y variable: parte del beneficio de una infusión caliente también viene del calor, la pausa y la rutina.
+Dos aclaraciones:
 
-No hay evidencia suficiente para afirmar que la manzanilla “cura” la gastritis, la ansiedad o el insomnio. Puede ayudar a sentirse mejor en un momento concreto, pero no sustituye una evaluación ni un tratamiento.
+- Los estudios de ansiedad usaron extractos, no una taza de infusión. No son equivalentes.
+- Una mejoría pequeña no reemplaza el tratamiento de una enfermedad.
 
-## ¿Cuánto tarda en hacer efecto?
+## Cómo preparar la infusión de manzanilla
 
-Una infusión se toma en minutos y su efecto suave aparece poco después. No es un medicamento con una concentración estandarizada: la cantidad de compuestos activos varía según la planta, la preparación y el tiempo de reposo.
+1. Pon un sobre, o una cucharadita de flores secas, en una taza de agua recién hervida.
+2. Tapa y deja reposar de 5 a 10 minutos.
+3. Cuela y tómala el mismo día, sin mucho azúcar.
 
-Por eso no se puede hablar de una dosis exacta ni de una duración fija del efecto. Si el problema persiste o interfiere con tu vida diaria, no aumentes la cantidad de tazas: consulta.
+En adultos, el uso tradicional para molestias digestivas es de 3 a 4 tazas al día [8]. Más cantidad no significa más efecto. Si el malestar sigue después de una semana, consulta [1].
 
-## Cómo prepararla
+Guarda las flores secas en un envase cerrado, lejos de la humedad. No las uses si tienen moho o mal olor.
 
-Una cucharadita de flores secas (o un sobre) en una taza de agua caliente, reposando 5 a 10 minutos. Se puede tomar hasta unas 3 tazas al día. Evita endulzarla en exceso.
+## Quién no debe tomarla o debe preguntar antes
 
-Para uso en la piel, usa productos preparados y sigue las instrucciones del fabricante. No apliques infusiones caseras sobre heridas abiertas ni en los ojos.
+### Personas con alergias
 
-## Evidencia y límites
+No la uses si eres alérgico a la manzanilla o a plantas de su familia, como la ambrosía, el crisantemo, la caléndula o la margarita [3]. Se han descrito reacciones graves, algunas con riesgo para la vida [9].
 
-La investigación sobre la manzanilla incluye estudios pequeños y de calidad variable. Algunos ensayos sugieren mejoría en síntomas digestivos leves, ansiedad o calidad del sueño, pero los resultados no son concluyentes y no permiten recomendarla como tratamiento único.
+### Personas que toman medicamentos
 
-La evidencia es más sólida para su uso como bebida aromática y para el bienestar general que para indicaciones clínicas específicas. Si tomas un medicamento o tienes una enfermedad crónica, consulta antes de usarla a diario.
+- **Warfarina y otros anticoagulantes.** Una mujer de 70 años que tomaba warfarina tuvo hemorragias internas después de usar té y crema de manzanilla [10]. Es un caso aislado, pero la recomendación es preguntar antes. Mira [warfarina, dieta e INR](/articulos/warfarina-dieta-e-inr).
+- **Pastillas anticonceptivas.** Estudios iniciales sugieren que podría disminuir su efecto [3].
+- **Medicamentos para dormir o calmantes.** Podría sumar somnolencia [3].
+- **Medicamentos para evitar el rechazo de un trasplante de riñón.** Se han informado interacciones con dosis altas durante unos dos meses [8].
 
-## Precauciones
+También debes preguntar si tienes o tuviste cáncer de mama o de útero, porque podría tener un efecto parecido al de los estrógenos [3]. Conoce otras [interacciones de las plantas medicinales](/articulos/plantas-medicinales-interacciones-medicamentos).
 
-- **Alergias:** personas alérgicas a plantas de la familia de las compuestas (ambrosía, margaritas, crisantemos, caléndula) pueden reaccionar. Si aparecen ronchas, picazón en la boca o dificultad para respirar, suspende y consulta.
-- **Ojos:** las bolsitas o el agua de manzanilla en los ojos pueden contaminarse y causar o empeorar una conjuntivitis. Para molestias oculares, consulta.
-- **Anticoagulantes:** se han descrito casos de mayor efecto de la warfarina con el consumo abundante de manzanilla. Si tomas anticoagulantes, consulta antes de tomarla a diario.
-- **Sedantes y alcohol:** puede sumar un efecto leve de somnolencia.
-- **Embarazo:** el consumo ocasional como aromática suele considerarse aceptable, pero los extractos concentrados no se recomiendan. Consulta.
-- **Bebés:** no la uses en bebés pequeños sin indicación del pediatra.
+### Embarazo y lactancia
 
-## Embarazo, lactancia y niños
+Las fuentes no coinciden del todo. La agencia europea considera segura la infusión de manzanilla común [8]. El centro de medicina complementaria de Estados Unidos dice que se sabe poco [3]. Lo prudente es preguntar en tu control prenatal, y evitar los extractos concentrados y la manzanilla romana.
 
-En el embarazo y la lactancia, una infusión ocasional suele considerarse aceptable, pero no hay datos suficientes para recomendar extractos concentrados o suplementos. Consulta con tu equipo de salud.
+### Bebés y niños
 
-En niños, la manzanilla se ha usado tradicionalmente para molestias leves, pero no se debe reemplazar la evaluación pediátrica. Evita la miel en menores de un año y no uses preparaciones con alcohol.
+- No des infusiones a menores de 6 meses: su alimento es la leche [8].
+- La manzanilla sola no ha demostrado que sirva para los cólicos del bebé [3].
+- Nunca le pongas miel a un menor de un año, por el riesgo de botulismo [11].
+- En niños mayores, pregunta primero en la consulta.
 
-## Cómo elegir y conservar la manzanilla
+## ¿Se puede poner manzanilla en los ojos?
 
-Prefiere flores secas en un envase cerrado, con aroma fresco y sin signos de humedad o moho. Guarda la manzanilla en un lugar seco, fresco y oscuro, lejos del vapor de la cocina. Una infusión debe prepararse con agua caliente y consumirse en el momento; no la dejes reposar varias horas a temperatura ambiente.
+No. Lavarse los ojos con manzanilla ha causado conjuntivitis alérgica e hinchazón de los párpados [12]. Además, la infusión casera no es estéril y puede llevar microbios al ojo. No hay pruebas de que sirva para eso [13].
 
-Las presentaciones en cápsulas o extractos concentrados no son equivalentes a una taza de infusión. Su concentración varía y pueden tener más riesgo de interacciones o efectos adversos. Si decides usarlas, hazlo con orientación profesional.
+Si tienes el ojo rojo, con dolor, pus o visión borrosa, consulta.
 
-## Manzanilla en la piel y en la boca
+## Cuándo consultar y qué es una urgencia
 
-Las cremas con extracto de manzanilla se usan para irritaciones leves de la piel. No apliques infusiones caseras sobre heridas abiertas, quemaduras o eccema infectado, y suspende si aparece ardor, enrojecimiento o picazón.
+**Pide una cita si:**
 
-Para molestias leves de las encías se usa tradicionalmente como enjuague, pero no reemplaza el cepillado, el hilo dental ni la consulta odontológica. No la uses para lavar los ojos.
+- El malestar digestivo dura más de una semana o vuelve con frecuencia.
+- Bajas de peso sin buscarlo o te cuesta tragar.
+- La ansiedad o el insomnio afectan tu trabajo, tu estudio o tu ánimo.
+- Te salen ronchas o picazón al tomar manzanilla. Deja de tomarla.
 
-## Errores frecuentes
+**Llama al 123 o ve a urgencias si hay:**
 
-- **Usar la manzanilla como tratamiento único de una enfermedad.** No cura la gastritis, la ansiedad ni el insomnio.
-- **Aplicarla en los ojos.** El agua de manzanilla casera no es estéril y puede irritar o infectar.
-- **Aumentar la cantidad si no funciona.** Más tazas no significan más efecto y pueden causar molestias.
-- **Ignorar interacciones.** Con anticoagulantes, sedantes o alcohol conviene consultar.
-- **Comprar extractos concentrados sin revisar la etiqueta.** La concentración y la calidad varían mucho.
-
-## Cuándo consultar
-
-Dolor abdominal intenso, vómito persistente, sangre en las heces, heces negras, fiebre o pérdida de peso requieren valoración médica. También si la ansiedad, el insomnio o los síntomas digestivos persisten o afectan tu vida diaria.
-
-Si aparecen signos de alergia (ronchas, hinchazón de labios o lengua, dificultad para respirar), suspende la manzanilla y busca atención.
+- Dificultad para respirar, hinchazón de la cara o la lengua, o mareo intenso después de tomarla [14].
+- Dolor abdominal fuerte y repentino, o abdomen duro.
+- Vómito con sangre, o heces negras o con sangre [15].
+- Sangrado que no para, si tomas un anticoagulante.
 
 ## Preguntas frecuentes
 
 ### ¿La manzanilla sirve para la gastritis?
 
-Puede aliviar una molestia leve, pero no trata las causas de la gastritis, como la bacteria *Helicobacter pylori* o los antiinflamatorios.
+Puede calmar una molestia leve, pero no trata la causa. La gastritis puede deberse a una bacteria o a los antiinflamatorios. Lee [gastritis: síntomas, causas y tratamiento](/articulos/gastritis-sintomas-causas-tratamiento).
 
 ### ¿La manzanilla sirve para dormir?
 
-Puede ayudar a relajarse como parte de una rutina nocturna. Su efecto es suave.
+Puede ayudar un poco a descansar mejor, pero no se ha demostrado que trate el insomnio [2,5]. Si llevas semanas durmiendo mal, mira [qué hacer con el insomnio](/articulos/insomnio-que-hacer).
 
 ### ¿Puedo tomar manzanilla todos los días?
 
-Para la mayoría de los adultos sí, en cantidades moderadas, salvo que tomes anticoagulantes o tengas alergia.
+La mayoría de los adultos sanos puede tomarla en cantidades de alimento [3]. Si la necesitas a diario para un malestar, lo mejor es averiguar la causa.
 
 ### ¿La manzanilla sirve para la ansiedad?
 
-No reemplaza el tratamiento de un trastorno de ansiedad. Puede formar parte de una rutina de relajación, pero si la ansiedad interfiere con tu vida, consulta.
+Una taza puede ser parte de un momento de calma. No reemplaza la terapia ni los medicamentos. Conoce los [síntomas físicos de la ansiedad](/articulos/ansiedad-sintomas-fisicos).
 
-### ¿Puedo usar manzanilla en el embarazo?
+### ¿Cuánto tarda en hacer efecto?
 
-Una infusión ocasional suele considerarse aceptable. Evita extractos concentrados y consulta si tienes dudas o factores de riesgo.
+No hay un tiempo exacto. La cantidad de sustancias activas cambia según la planta y la preparación. Si no notas alivio, no aumentes las tazas: consulta.
 
-### ¿La manzanilla interactúa con medicamentos?
+### ¿Son mejores las cápsulas o los extractos?
 
-Puede aumentar el efecto de anticoagulantes como la warfarina y sumar somnolencia con sedantes. Consulta si tomas medicamentos de forma crónica.
-
-### ¿La manzanilla sirve para los ojos?
-
-No se recomienda lavar los ojos con manzanilla casera. Puede irritar o contaminar. Para molestias oculares, consulta.
+No necesariamente. Son más concentrados y no equivalen a una taza. Pregunta a tu médico o farmacéutico, sobre todo si tomas otros medicamentos.
 
 ## Artículos relacionados
 
-- [Gastritis: síntomas, causas y tratamiento](/articulos/gastritis-sintomas-causas-tratamiento)
-- [Cólicos: causas y manejo](/articulos/buscapina-para-que-sirve)
-- [Cómo dormir mejor: higiene del sueño](/articulos/valeriana-para-dormir)
+- [Buscapina: para qué sirve en los cólicos](/articulos/buscapina-para-que-sirve)
+- [Valeriana para dormir](/articulos/valeriana-para-dormir)
 
-## Fuentes
+## Referencias
 
-- MedlinePlus en español. [Manzanilla](https://medlineplus.gov/spanish/druginfo/natural/752.html).
-- National Center for Complementary and Integrative Health (NCCIH). [Chamomile](https://www.nccih.nih.gov/health/chamomile).
+1. Agencia Europea de Medicamentos (EMA), Comité de Medicamentos a base de Plantas. Manzanilla común, flor de Matricaria recutita L.: resumen para el público general [Internet]. EMA; 20 oct 2015 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/es/documents/herbal-summary/matricaria-flower-summary-public_es.pdf)
+2. Kazemi A, Shojaei-Zarghani S, Eskandarzadeh P, Hashempur MH. Effects of chamomile (Matricaria chamomilla L.) on sleep: A systematic review and meta-analysis of clinical trials. Complement Ther Med. 2024;84:103071. doi: [10.1016/j.ctim.2024.103071](https://doi.org/10.1016/j.ctim.2024.103071). PMID: [39106912](https://pubmed.ncbi.nlm.nih.gov/39106912/).
+3. National Center for Complementary and Integrative Health (NCCIH). Chamomile: usefulness and safety [Internet]. Bethesda (MD): NCCIH [citado 31 dic 2026]. Disponible en: [nccih.nih.gov](https://www.nccih.nih.gov/health/chamomile)
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Manzanilla Romana; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/natural/752.html)
+5. Hieu TH, Dibas M, Surya Dila KA, Sherif NA, Hashmi MU, Mahmoud M, et al. Therapeutic efficacy and safety of chamomile for state anxiety, generalized anxiety disorder, insomnia, and sleep quality: A systematic review and meta-analysis of randomized trials and quasi-randomized trials. Phytother Res. 2019;33(6):1604-1615. doi: [10.1002/ptr.6349](https://doi.org/10.1002/ptr.6349). PMID: [31006899](https://pubmed.ncbi.nlm.nih.gov/31006899/).
+6. Amsterdam JD, Li Y, Soeller I, Rockwell K, Mao JJ, Shults J. A randomized, double-blind, placebo-controlled trial of oral Matricaria recutita (chamomile) extract therapy for generalized anxiety disorder. J Clin Psychopharmacol. 2009;29(4):378-82. doi: [10.1097/JCP.0b013e3181ac935c](https://doi.org/10.1097/JCP.0b013e3181ac935c). PMID: [19593179](https://pubmed.ncbi.nlm.nih.gov/19593179/).
+7. Mao JJ, Xie SX, Keefe JR, Soeller I, Li QS, Amsterdam JD. Long-term chamomile (Matricaria chamomilla L.) treatment for generalized anxiety disorder: A randomized clinical trial. Phytomedicine. 2016;23(14):1735-1742. doi: [10.1016/j.phymed.2016.10.012](https://doi.org/10.1016/j.phymed.2016.10.012). PMID: [27912875](https://pubmed.ncbi.nlm.nih.gov/27912875/).
+8. European Medicines Agency (EMA), Committee on Herbal Medicinal Products. European Union herbal monograph on Matricaria recutita L., flos [Internet]. EMA; 7 jul 2015 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-matricaria-recutita-l-flos-first-version_en.pdf)
+9. Reider N, Sepp N, Fritsch P, Weinlich G, Jensen-Jarolim E. Anaphylaxis to camomile: clinical features and allergen cross-reactivity. Clin Exp Allergy. 2000;30(10):1436-43. doi: [10.1046/j.1365-2222.2000.00902.x](https://doi.org/10.1046/j.1365-2222.2000.00902.x). PMID: [10998021](https://pubmed.ncbi.nlm.nih.gov/10998021/).
+10. Segal R, Pilote L. Warfarin interaction with Matricaria chamomilla. CMAJ. 2006;174(9):1281-2. doi: [10.1503/cmaj.051191](https://doi.org/10.1503/cmaj.051191). PMID: [16636327](https://pubmed.ncbi.nlm.nih.gov/16636327/).
+11. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Botulismo en bebés; [revisado el 1 jul 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/001384.htm)
+12. Subiza J, Subiza JL, Alonso M, Hinojosa M, Garcia R, Jerez M, et al. Allergic conjunctivitis to chamomile tea. Ann Allergy. 1990;65(2):127-32. PMID: [2382873](https://pubmed.ncbi.nlm.nih.gov/2382873/).
+13. Rák T, Csutak A. Reevaluating the safety of chamomile poultices in ophthalmic care. Front Pharmacol. 2025;16:1580586. doi: [10.3389/fphar.2025.1580586](https://doi.org/10.3389/fphar.2025.1580586). PMID: [40421213](https://pubmed.ncbi.nlm.nih.gov/40421213/).
+14. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Anafilaxia; [revisado el 20 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000844.htm)
+15. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Dolor abdominal; [revisado el 13 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003120.htm)
 
 ## Sobre este artículo
 

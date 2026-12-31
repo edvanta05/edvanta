@@ -40,7 +40,7 @@ Para una comunidad, lo importante es explicar qué es Nitrofurantoína, a qué c
 
 Es bactericida. Su mecanismo no está bien establecido: inhibe varios sistemas enzimáticos bacterianos de gramnegativos y grampositivos. Tampoco están bien definidos los mecanismos de resistencia [1].
 
-Tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años [1]. No está indicada en la pielonefritis ni en la profilaxis de infecciones urinarias recurrentes [1].
+Tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años [1]. No está indicada en hombres, en la pielonefritis ni en la profilaxis de infecciones urinarias recurrentes [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -87,3 +87,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Nitrofurantoína](/vademecum/nitrofurantoina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Furantoína 50 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html](https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html)

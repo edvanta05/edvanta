@@ -43,14 +43,24 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Trombocitopenia, anemia y neutropenia; en mielofibrosis, interrumpir con plaquetas menores de 50.000/mm³ o neutrófilos menores de 500/mm³ [1].
+- Infecciones graves, incluidos la tuberculosis y el herpes zóster [1].
+- Hepatitis B: hacer la prueba antes de iniciar; se ha descrito aumento de la carga viral [1].
+- Leucoencefalopatía multifocal progresiva: suspender ante síntomas cognitivos o neurológicos nuevos hasta descartarla [1].
+- Cáncer de piel no melanoma, linfomas y otros tumores: examen periódico de la piel [1].
+- Trombosis e infarto o accidente cerebrovascular, observados con otro inhibidor de JAK y notificados con ruxolitinib: valorar en mayores de 65 años, fumadores y riesgo cardiovascular. También sube los lípidos [1].
+- Al suspenderlo, los síntomas de la mielofibrosis vuelven en cerca de una semana: no interrumpir por cuenta propia; valorar una reducción gradual [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inhibidores potentes del CYP3A4 o duales CYP2C9/3A4 (fluconazol) | Aumentan la exposición | Reducir la dosis según la ficha técnica [1] |
+| Inhibidores potentes del CYP3A4 (claritromicina, itraconazol, ritonavir) o duales CYP2C9/3A4 (fluconazol) | Aumentan la exposición | Reducir la dosis cerca de un 50 % y vigilar el hemograma; evitar dosis altas de fluconazol [1] |
 | Ketoconazol | La vida media pasó de 3,7 a 6,0 horas | Ajustar la dosis [1] |
+| Rifampicina, carbamazepina, fenitoína, hierba de San Juan | Reducen la exposición | Vigilar y ajustar la dosis [1] |
+| Dabigatrán, ciclosporina, rosuvastatina, digoxina | Puede subir su exposición | Separar las tomas y vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,6 +69,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la disminución de plaquetas y la anemia. También son frecuentes las infecciones urinarias, el herpes zóster, el mareo, el dolor de cabeza, el aumento de peso y el aumento del colesterol [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Sangrados o moretones sin causa
+- Ampollas dolorosas en una franja de la piel
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Confusión o problemas de memoria que empeoran
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +108,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Ruxolitinib](/vademecum/ruxolitinib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Jakavi 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/112773015/FT_112773015.html](https://cima.aemps.es/cima/dochtml/ft/112773015/FT_112773015.html)

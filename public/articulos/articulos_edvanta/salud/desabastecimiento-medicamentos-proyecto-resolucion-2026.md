@@ -1,61 +1,104 @@
-En julio de 2026 se conoció un proyecto de resolución del Ministerio de Salud y Protección Social para gestionar el desabastecimiento de medicamentos en Colombia. Propone cinco estados de abastecimiento, reportes obligatorios para toda la cadena —desde los titulares de registro hasta los gestores farmacéuticos—, alertas tempranas y compras centralizadas como medida excepcional. Es un borrador: sus disposiciones aún no son obligatorias.
+**Colombia ya tiene un reporte obligatorio de desabastecimiento de medicamentos.** La Resolución 1763 de 2026 creó el SISCAATS, donde IPS, EPS, gestores farmacéuticos, mayoristas y titulares informan las fallas de suministro [1]. El Ministerio de Salud señala el **1 de enero de 2027** como punto de partida de su implementación [2].
 
-> **En resumen**
-> - Cinco estados: no desabastecido, en riesgo, desabastecido, descontinuado y no disponible en un territorio.
-> - Reportes obligatorios de inventarios, unidades distribuidas e interrupciones.
-> - Plataforma pública de consulta y obligación de informar en los puntos de dispensación qué hay y qué no.
-> - Compras centralizadas solo cuando las medidas ordinarias no basten.
+Un segundo texto, el proyecto de resolución de julio de 2026, propone más: estados oficiales, consulta pública por punto de dispensación y compras centralizadas. Al 31 de diciembre de 2026 no encontramos su expedición, así que no obliga.
 
-## Los cinco estados propuestos
+Para el químico farmacéutico de un servicio, un gestor o un laboratorio, el cambio es práctico: alguien tiene que reportar, con datos correctos y a tiempo. El [curso de Asuntos Regulatorios Farmacéuticos en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia) ubica el desabastecimiento dentro del ciclo de vida del medicamento.
 
-| Estado | Qué significa | Quién lo declara |
+## Lo que ya es norma: SISCAATS
+
+SISCAATS significa Sistema de Información para la Centralización de Alertas de Abastecimiento de Tecnologías en Salud. Cubre medicamentos, gases medicinales, biológicos, radiofármacos y dispositivos médicos [1].
+
+| Quién reporta | Qué reporta | Cuándo |
 | --- | --- | --- |
-| No desabastecido | Oferta suficiente | Ministerio de Salud |
-| En riesgo de desabastecimiento | Oferta insuficiente previsible en 3 a 6 meses | Ministerio de Salud |
-| Desabastecido | Oferta insuficiente actual | Ministerio de Salud |
-| Descontinuado | El producto deja de comercializarse | Ministerio de Salud |
-| No disponible | Falta en un territorio concreto | Secretarías departamentales y distritales |
+| IPS con servicio farmacéutico habilitado, gestores, EPS y USPEC | Incidencias que afecten la entrega | Primeros 10 días calendario del mes siguiente; las críticas, en cualquier momento |
+| Titulares de registro e importadores | Disponibilidad e incidencias | Unidades para venta inmediata: primeros 8 días de cada mes |
+| Mayoristas y operadores logísticos | Disponibilidad e incidencias | Unidades para venta inmediata: primeros 8 días de cada mes |
 
-El Ministerio publicaría cada mes el estado nacional de los medicamentos.
+Los plazos son los del artículo 10 [1]. Tres reglas evitan errores:
 
-## Quiénes tendrían que reportar
+- **Si no hay incidencias, no se reporta.** Si las hay y no se reportan, el Ministerio informa el caso a la entidad de vigilancia.
+- **El caso se cierra.** Si a los tres meses no se ha marcado como solucionado, el sistema pide actualizarlo.
+- **Reportar no resuelve.** La gestión con el proveedor sigue siendo responsabilidad de quien reporta [1].
 
-Según el borrador, reportarían inventarios, unidades distribuidas, interrupciones de producción o logística, trámites sanitarios y problemas financieros:
+## Desde cuándo es obligatorio
 
-- Titulares de registro sanitario e importadores.
-- Mayoristas, distribuidores y operadores logísticos.
-- Entidades administradoras de planes de beneficios, EPS, IPS, regímenes especiales, la USPEC y gestores farmacéuticos.
+Hay dos lecturas y conviene conocer ambas.
 
-La Superintendencia Nacional de Salud recogería información sobre carteras en mora y deudas pendientes, un factor que el sector señala con frecuencia como causa de problemas de suministro.
+- **Según la resolución:** el módulo de incidencias debía empezar un mes después de la publicación, con dos meses más de transición. Se publicó en el Diario Oficial el 7 de septiembre de 2026 [1].
+- **Según la capacitación de diciembre a gestores:** la implementación «se entenderá a partir del 1 de enero de 2027» [2].
 
-## Herramientas para los pacientes
+Titulares, importadores y mayoristas van después. Sus módulos siguen en desarrollo y la obligación empieza dos meses después de habilitarlos. Mientras tanto, los titulares e importadores de medicamentos reportan la disponibilidad al INVIMA [3].
 
-- Una plataforma pública de consulta.
-- Alertas tempranas.
-- La obligación de que los dispensarios ambulatorios muestren si cada producto está disponible o agotado.
+## Qué debe tener listo el servicio farmacéutico
 
-## Compras centralizadas y comité
+1. **Responsable y suplente,** con usuario del SISPRO, que es la cuenta de acceso [4].
+2. **Calendario mensual** del día 1 al 10, y una regla para lo urgente.
+3. **Catálogo cruzado** con el código CUM o IUM.
+4. **Datos a la mano:** consumo promedio, órdenes de compra, cantidades recibidas y proveedor.
+5. **Archivo de prueba** cargado antes del primer reporte real.
+6. **Revisión de casos abiertos** cada mes, hasta cerrarlos.
+7. **Procedimiento escrito** que diga quién valida y dónde quedan los soportes.
 
-Las compras centralizadas serían una medida excepcional, cuando las acciones ordinarias no alcancen. El borrador también contempla la creación de un comité de abastecimiento, cuyo reglamento se expediría en tres meses, y un plazo de 18 meses para implementar por completo la herramienta tecnológica.
+El Ministerio recomienda varios de estos pasos en su plan de alistamiento [2] y publicó manuales para IPS, gestores y EPS [4].
 
-## Contexto
+## Lo que propone el proyecto de julio
 
-En abril de 2026, el Ministerio de Salud afirmó que no existía un desabastecimiento generalizado de medicamentos de salud mental y antiepilépticos, aunque reconoció casos puntuales con alternativas terapéuticas o posibilidad de importación. El INVIMA publica periódicamente listados de medicamentos con problemas de abastecimiento.
+El borrador define cinco estados [5]:
+
+| Estado propuesto | Qué significa | Quién lo declararía |
+| --- | --- | --- |
+| No desabastecido | La oferta alcanza en todo el país | Ministerio |
+| En riesgo de desabastecimiento | La oferta podría no alcanzar en 3 a 6 meses | Ministerio |
+| Desabastecido | No hay oferta para un producto ya aprobado y comercializado | Ministerio |
+| Descontinuado | Salió por falta de demanda o por una alerta sanitaria | Ministerio |
+| No disponible | Falta en un municipio o departamento, aunque haya en el país | Secretarías de salud |
+
+También pide que cada punto de dispensación muestre si el producto está «disponible» o «agotado» [5]. Las compras centralizadas serían una medida para situaciones excepcionales [5].
+
+## Dónde consultar hoy si un medicamento está desabastecido
+
+En el listado mensual del INVIMA. El más reciente es el de diciembre de 2026 y usa categorías algo distintas, como «en monitorización», que no significa que falte [6].
+
+## Por qué se desabastecen los medicamentos en Colombia
+
+Un estudio con registros del INVIMA encontró 173 principios activos o combinaciones en desabastecimiento. Las causas principales fueron problemas de manufactura y pocos proveedores [7].
 
 ![Cuatro columnas de colores con porcentajes. En la primera, de causa principal, el bloque más grande dice 37 por ciento, problemas de manufactura. En la segunda, de causa secundaria, el más grande dice 56 por ciento, pocos proveedores.](/img/clases/causas-de-desabastecimiento-en-colombia.webp)
 
-*Causas de los desabastecimientos en Colombia, según los registros del INVIMA que analizó un estudio. Se destacan los problemas de manufactura y el bajo número de proveedores. Imagen: [Sabogal De La Pava ML, Tucker EL. J Pharm Policy Pract. 2022;15:42, figura 1](https://doi.org/10.1186/s40545-022-00439-7). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+*Causas de los desabastecimientos en Colombia, según los registros del INVIMA que analizó un estudio. Imagen: [Sabogal De La Pava ML, Tucker EL. J Pharm Policy Pract. 2022;15:42, figura 1](https://doi.org/10.1186/s40545-022-00439-7). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
 
-## Qué significa para el servicio farmacéutico
-
-Si el proyecto se convierte en norma, los servicios farmacéuticos y los gestores tendrán nuevas obligaciones de reporte y de información al usuario. Los equipos de farmacia necesitarán procesos claros de inventario, rotación y comunicación. El curso en vivo de Edvanta [Operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico) trabaja la recepción, el almacenamiento y la rotación desde la práctica.
+Los episodios resueltos duraron en promedio 1,6 años, con mucha variación [7].
 
 ![Gráfico de barras con la duración en días de los desabastecimientos resueltos. La barra más alta, catorce, está entre cero y noventa días. A la derecha, encerrada en un óvalo rojo, otra barra reúne nueve casos de más de mil ochenta días.](/img/clases/duracion-de-los-desabastecimientos-en-colombia.webp)
 
 *Duración de los desabastecimientos ya resueltos en Colombia. Muchos pasaron en menos de tres meses, pero nueve duraron más de 1.080 días. Imagen: [Sabogal De La Pava ML, Tucker EL. J Pharm Policy Pract. 2022;15:42, figura 3](https://doi.org/10.1186/s40545-022-00439-7). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
 
-## Fuentes
+## Preguntas frecuentes
 
-- Consultorsalud. [Desabastecimiento de medicamentos en Colombia: Minsalud prepara nuevas alertas, reportes obligatorios y compras centralizadas](https://consultorsalud.com/minsalud-control-desabastecimiento-medicamentos/), 23 de julio de 2026.
-- INVIMA. [Desabastecimientos de medicamentos y productos biológicos](https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/desabastecimientos).
-- Ministerio de Salud y Protección Social. [Abastecimiento de medicamentos](https://www.minsalud.gov.co/salud/medicamentos-y-tecnologias/Paginas/desabastecimiento.aspx).
+### ¿Una droguería independiente debe reportar en el SISCAATS?
+
+La resolución no nombra a las droguerías minoristas entre los obligados. Sí nombra a las IPS con servicio farmacéutico habilitado y a los gestores [1]. Si la droguería dispensa como gestor de una EPS, revise su contrato y consulte al Ministerio.
+
+### ¿Se reportan los dispositivos médicos?
+
+Sí. La disponibilidad se reporta solo para los que el Ministerio priorice en un listado público [1].
+
+### ¿Los vitales no disponibles entran al sistema?
+
+Entran los importados para más de un paciente. Los pedidos para un paciente específico quedan por fuera [3].
+
+### ¿Hay cursos para preparar al equipo de farmacia?
+
+El [curso de Asuntos Regulatorios Farmacéuticos en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia) tiene 33 clases y 20 horas virtuales. Vale COP 100.000 en los primeros 7 días y COP 143.000 después, y entrega un certificado de educación informal. Para inventario, recepción y rotación, puede registrar su interés en [Operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico).
+
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza el texto oficial de las normas.*
+
+## Referencias
+
+1. Colombia. Ministerio de Salud y Protección Social. Resolución 1763 de 2026, por la cual se establece el Sistema de Información para la Centralización de Alertas de Abastecimiento de Tecnologías en Salud (SISCAATS) [Internet]. Diario Oficial 53.618; 7 sep 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1763-de-2026.pdf)
+2. Colombia. Ministerio de Salud y Protección Social. Capacitación SISCAATS para gestores farmacéuticos [Internet]. Bogotá: Minsalud; dic 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/pp-gf-siscaats-dic-2026.pdf)
+3. Colombia. Ministerio de Salud y Protección Social. Abecé del SISCAATS: preguntas frecuentes [Internet]. Bogotá: Minsalud; nov 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/abc-siscaats.pdf)
+4. Colombia. Ministerio de Salud y Protección Social. SISCAATS: acceso, videos, documentos técnicos y manuales [Internet]. Bogotá: Minsalud; 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://minsalud.gov.co/salud/medicamentos-y-tecnologias/Paginas/SISCAATS.aspx)
+5. Colombia. Ministerio de Salud y Protección Social. Proyecto de resolución por la cual se establecen medidas para el monitoreo y gestión del abastecimiento de medicamentos y dispositivos médicos [Internet]. Bogotá: Minsalud; jul 2026 [citado 31 dic 2026]. Disponible en: [consultorsalud.com](https://consultorsalud.com/wp-content/uploads/2026/07/OBS-PR-MEDIDAS-MONITOREO-Y-GESTION-ABASTECIMIENTO20260721consulta_20260721230638-1.pdf)
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Listado de abastecimiento y desabastecimiento de medicamentos: diciembre de 2026 [Internet]. Bogotá: INVIMA; dic 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/biblioteca/listado-de-abastecimiento-y-desabastecimiento-corte-a-diciembre-de-2026pdf)
+7. Sabogal De La Pava ML, Tucker EL. Drug shortages in low- and middle-income countries: Colombia as a case study. J Pharm Policy Pract. 2022;15(1):42. doi: [10.1186/s40545-022-00439-7](https://doi.org/10.1186/s40545-022-00439-7). PMID: [35698240](https://pubmed.ncbi.nlm.nih.gov/35698240/).

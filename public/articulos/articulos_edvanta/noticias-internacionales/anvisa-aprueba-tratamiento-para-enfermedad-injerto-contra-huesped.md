@@ -1,53 +1,68 @@
-**La Anvisa de Brasil aprobó el 5 de octubre de 2026 Niktimvo (axatilimab), un anticuerpo monoclonal para la enfermedad injerto contra huésped crónica en adultos y en niños de 40 kg o más, después de que fallaron al menos dos tratamientos sistémicos previos.**
+**La Anvisa de Brasil aprobó el 5 de octubre de 2026 Niktimvo (axatilimab) para la enfermedad crónica del injerto contra el huésped, en adultos y niños de 40 kg o más, cuando ya fallaron al menos dos tratamientos sistémicos [1].** En Colombia no tiene registro, aunque sí están registrados otros medicamentos que se usan en esta enfermedad [2].
 
-## Lo que aprobó la Anvisa
+Es un anticuerpo que se aplica en infusión y exige controlar enzimas en la sangre. Por eso el químico farmacéutico participa desde la validación. Quien quiera entender cómo se evalúa y se vigila un anticuerpo así puede empezar por el [curso de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos).
 
-- **Medicamento:** axatilimab (Niktimvo), un anticuerpo monoclonal.
-- **Para quién:** pacientes adultos y pediátricos con un peso igual o superior a 40 kg, con enfermedad injerto contra huésped crónica.
-- **Cuándo se usa:** después del fracaso de al menos dos líneas previas de terapia sistémica.
-- **Dosis estudiada:** 0,3 mg/kg cada dos semanas, la que mostró la mejor relación entre beneficio y riesgo.
+## Qué es la enfermedad injerto contra huésped crónica
 
-## La evidencia
+Es una complicación tardía del trasplante de médula ósea de un donante. Suele aparecer después de los 100 días. Las defensas que vienen del donante reconocen como extraños los tejidos del receptor y los atacan [1]. Cerca de la mitad de los pacientes deja de responder a los corticoides o no puede dejarlos [3].
 
-Con esa dosis, el estudio informó una tasa de respuesta global del 73,8 % en los primeros seis ciclos de tratamiento. La Anvisa la clasificó como una enfermedad rara, grave y debilitante.
+## Qué hace el axatilimab y qué demostró
 
-## Qué es la enfermedad injerto contra huésped
+Bloquea el receptor CSF1R, del que dependen monocitos y macrófagos que participan en la inflamación [4]. El estudio AGAVE-201 probó tres dosis en 241 pacientes:
 
-Aparece después de un trasplante alogénico de células madre hematopoyéticas (el conocido trasplante de médula ósea de un donante). Los linfocitos T del donante reconocen los tejidos del receptor como extraños y los atacan. La forma crónica es una complicación tardía: suele aparecer más de 100 días después del trasplante. Puede afectar la piel, la boca, los ojos, el hígado, los pulmones y otros órganos, y se asocia con una pérdida importante de calidad de vida y con mayor mortalidad.
+| Dosis | Respondieron | Suspendieron por efectos adversos |
+|---|---|---|
+| 0,3 mg/kg cada 2 semanas | 74 % | 6 % |
+| 1 mg/kg cada 2 semanas | 67 % | 22 % |
+| 3 mg/kg cada 4 semanas | 50 % | 18 % |
 
-## Por qué importa
+Fuente: AGAVE-201 [4]. **La dosis más baja funcionó mejor y se toleró mejor.** Es la que la Anvisa menciona al explicar su decisión [1]. No hubo un grupo con otro tratamiento, así que no se puede afirmar que sea superior a las demás opciones.
 
-Los pacientes que no responden a varias líneas de tratamiento tienen pocas alternativas. Una nueva opción con un mecanismo distinto amplía las posibilidades para un grupo con una necesidad médica no cubierta.
+## Qué controlar durante el tratamiento
 
-## El papel del químico farmacéutico
-
-Los pacientes trasplantados reciben muchos medicamentos a la vez: inmunosupresores, profilaxis de infecciones y tratamientos de soporte. El seguimiento farmacoterapéutico, la detección de interacciones y la educación al paciente son parte esencial de su cuidado.
+- **Enzimas.** La ficha de Estados Unidos pide medir AST, ALT, fosfatasa alcalina, CPK, amilasa y lipasa antes de empezar, cada dos semanas el primer mes y luego cada uno o dos meses hasta que se normalicen [5].
+- **Reacciones a la infusión.** Ocurrieron en el 18 %. Si ya hubo una, se premedica con antihistamínico y antipirético [5].
+- **Embarazo.** Puede dañar al feto. Se recomienda anticoncepción durante el tratamiento y 30 días después [5].
 
 ## Qué significa para Colombia
 
-La aprobación de la Anvisa aplica en Brasil. En Colombia, el registro sanitario se consulta en la [base del INVIMA](https://www.invima.gov.co/consulta-registros-sanitarios). Los pacientes trasplantados deben revisar sus opciones con el equipo de trasplante que los trata.
+Axatilimab y belumosudil, otra opción para casos que no responden, no aparecen en el listado de medicamentos vigentes [2]. Axatilimab tampoco figura entre las autorizaciones de importación como vital no disponible [6].
+
+Sí tienen registro vigente ruxolitinib (Jakavi, cuatro concentraciones) e ibrutinib (Imbruvica e Ibhetru) [2]. En el ensayo REACH3, ruxolitinib logró respuesta en el 49,7 % frente al 25,6 % con el mejor tratamiento disponible [3].
+
+**Antes de tramitar cualquiera de ellos:**
+
+1. Compruebe en el registro si la enfermedad injerto contra huésped está entre las indicaciones autorizadas.
+2. Documente qué líneas recibió el paciente y por qué fallaron.
+3. Revise interacciones con los antifúngicos azólicos, frecuentes después de un trasplante.
+4. Si se plantea importar axatilimab, verifique los criterios del Decreto 481 de 2004: entre ellos, que no haya sustitutos en el mercado [7].
 
 ## Preguntas frecuentes
 
-### ¿Qué es el axatilimab?
+### ¿Es lo mismo que el rechazo del trasplante?
 
-Es un anticuerpo monoclonal aprobado en Brasil para la enfermedad injerto contra huésped crónica después del fracaso de al menos dos tratamientos sistémicos.
+No. En el rechazo, el cuerpo del receptor ataca el injerto. Aquí son las células del donante las que atacan al receptor.
 
-### ¿Qué es la enfermedad injerto contra huésped crónica?
+### ¿Por qué el límite de 40 kg?
 
-Una complicación tardía del trasplante de médula ósea, en la que las células del donante atacan los tejidos del receptor.
+Es el peso mínimo de la indicación aprobada en Brasil y en Estados Unidos [1,5]. Por debajo no hay una dosis autorizada.
 
-### ¿Qué tan eficaz fue?
+### ¿Una reacción a un biológico se reporta?
 
-Con la dosis de 0,3 mg/kg cada dos semanas, la tasa de respuesta global fue del 73,8 % en los primeros seis ciclos.
+Sí, con el nombre comercial y el lote. Los pasos están en [cómo reportar un efecto adverso](/articulos/como-reportar-efecto-adverso-medicamento).
 
-## Fuentes primarias
+### ¿Qué capacitación ayuda a gestionar biológicos?
 
-- **Aprovado novo tratamento para doença do enxerto contra o hospedeiro.** Anvisa (Brasil). 5 de octubre de 2026. https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/aprovado-novo-tratamento-para-doenca-do-enxerto-contra-o-hospedeiro (consultado el 12 de noviembre de 2026).
+El [curso de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos) aborda inmunogenicidad, plan de gestión de riesgo y farmacovigilancia activa. Dura 20 horas virtuales, vale COP 100.000 en los primeros 7 días y COP 143.000 después, y certifica educación informal.
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Curso gratuito de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos)
-- [Cómo reportar un efecto adverso de un medicamento](/articulos/como-reportar-efecto-adverso-medicamento)
+1. Agência Nacional de Vigilância Sanitária (Anvisa). Aprovado novo tratamento para doença do enxerto contra o hospedeiro [Internet]. Brasília: Anvisa; 5 oct 2026 [citado 31 dic 2026]. Disponible en: [gov.br](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/aprovado-novo-tratamento-para-doenca-do-enxerto-contra-o-hospedeiro)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+3. Zeiser R, Polverelli N, Ram R, Hashmi SK, Chakraverty R, Middeke JM, et al. Ruxolitinib for Glucocorticoid-Refractory Chronic Graft-versus-Host Disease. N Engl J Med. 2021;385(3):228-238. doi: [10.1056/NEJMoa2033122](https://doi.org/10.1056/NEJMoa2033122). PMID: [34260836](https://pubmed.ncbi.nlm.nih.gov/34260836/).
+4. Wolff D, Cutler C, Lee SJ, Pusic I, Bittencourt H, White J, et al. Axatilimab in Recurrent or Refractory Chronic Graft-versus-Host Disease. N Engl J Med. 2024;391(11):1002-1014. doi: [10.1056/NEJMoa2401537](https://doi.org/10.1056/NEJMoa2401537). PMID: [39292927](https://pubmed.ncbi.nlm.nih.gov/39292927/).
+5. U.S. Food and Drug Administration (FDA). Niktimvo (axatilimab-csfr): prescribing information [Internet]. Silver Spring (MD): FDA; 2024 [citado 31 dic 2026]. Disponible en: [accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761411s000lbl.pdf)
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Autorizaciones de importación de medicamentos vitales no disponibles [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/sdmr-tfmf)
+7. Colombia. Ministerio de la Protección Social. Decreto 481 de 2004, por el cual se dictan normas tendientes a incentivar la oferta de medicamentos vitales no disponibles en el país [Internet]. Diario Oficial 45.466; 19 feb 2004 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0481_2004.htm)

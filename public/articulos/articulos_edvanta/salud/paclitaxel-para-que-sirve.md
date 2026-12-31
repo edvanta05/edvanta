@@ -5,7 +5,7 @@ El paclitaxel es una quimioterapia del grupo de los taxanos que se aplica por la
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la disminución de las defensas, la caída del cabello y el hormigueo o adormecimiento en manos y pies, entre otros.
-> - Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo.
+> - Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 6 meses después.
 
 ## Para qué sirve el paclitaxel
 
@@ -65,10 +65,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Avisa de cualquier hormigueo: si la neuropatía avanza, el oncólogo puede ajustar la dosis [1].
 - Lávate las manos con frecuencia, evita el contacto con personas con infecciones y pregunta antes de aplicarte cualquier vacuna.
 - Toma los medicamentos contra las náuseas tal como te los indiquen, incluso antes de sentirlas.
+- No te apliques vacunas de virus vivos durante el tratamiento ni en los 3 meses siguientes a la última dosis [1].
 
 ## Embarazo y lactancia
 
-Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicado durante la lactancia [1].
+Se sospecha que causa defectos congénitos graves; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y al menos 6 meses después. Está contraindicado durante la lactancia [1].
 
 ## Paclitaxel en Colombia
 
@@ -112,7 +113,7 @@ Muchas veces mejora con el tiempo después de terminar, pero puede persistir. Av
 
 Los dos son taxanos con mecanismos parecidos, pero se usan en esquemas distintos y tienen perfiles de efectos diferentes.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Paclitaxel Accord 6 mg/ml concentrado para solución para perfusión EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/73010/FT_73010.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Paclitaxel Accord 6 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73010/FT_73010.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

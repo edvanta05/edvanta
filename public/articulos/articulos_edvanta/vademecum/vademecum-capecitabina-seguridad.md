@@ -46,15 +46,26 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- La interacción con brivudina, un antiviral para el herpes zóster, puede ser mortal. Está contraindicada si se usa al mismo tiempo o se usó hace poco [1].
+- Contraindicada con déficit completo de DPD, con brivudina reciente o concomitante, en el embarazo y la lactancia, con citopenias graves e insuficiencia hepática o renal grave [1].
+- Diarrea: monitorizar y reponer líquidos y electrolitos; prevenir la deshidratación desde el inicio [1].
+- Síndrome mano-pie [1].
+- Cardiotoxicidad: infarto, angina y arritmias, más frecuentes con enfermedad coronaria previa [1].
+- Déficit parcial de DPD: riesgo de toxicidad grave; considerar una dosis inicial reducida [1].
+- Suspender ante una reacción grave de la piel, como el síndrome de Stevens-Johnson [1].
+- Lactancia: no amamantar durante el tratamiento ni en las 2 semanas siguientes a la última dosis [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Brivudina | Inhibe la DPD y aumenta la toxicidad de la fluoropirimidina, de forma potencialmente mortal | Contraindicada [1] |
+| Brivudina | Inhibe la DPD y aumenta la toxicidad de la fluoropirimidina, de forma potencialmente mortal | Contraindicada: esperar al menos 4 semanas entre el final de la brivudina y el inicio de la capecitabina [1] |
 | Warfarina y otros cumarínicos | El AUC de la S-warfarina aumentó un 57 % | Controlar el INR con frecuencia [1] |
 | Fenitoína y otros sustratos del CYP2C9 | Posible aumento de sus concentraciones | Vigilar los niveles [1] |
+| Alopurinol | Puede disminuir la eficacia del 5-fluorouracilo | Evitar la combinación [1] |
+| Ácido folínico y suplementos de ácido fólico | Puede aumentar la toxicidad de la capecitabina | Vigilar la toxicidad; no agregarlo sin indicación de oncología [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -63,6 +74,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, las náuseas, el vómito, las llagas en la boca, el cansancio y el síndrome mano-pie (enrojecimiento, dolor y descamación de palmas y plantas) [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Diarrea de más de 4 deposiciones al día por encima de lo habitual, o diarrea en la noche
+- Vómito que no permite tomar líquidos
+- Palmas o plantas dolorosas, hinchadas o con ampollas
+- Dolor en el pecho
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -97,3 +114,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Capecitabina](/vademecum/capecitabina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Capecitabina Glenmark 150 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/84871/FT_84871.html](https://cima.aemps.es/cima/dochtml/ft/84871/FT_84871.html)

@@ -1,19 +1,19 @@
 ---
 title: "Levotiroxina y antiácidos: horarios, omeprazol y qué revisar"
-meta_title: "Levotiroxina y antiácidos: cómo tomarlos"
-meta_description: "Antiácidos, sucralfato y omeprazol pueden reducir la absorción de levotiroxina. Cuántas horas separarlos según la ficha técnica y cuándo revisar la TSH."
+meta_title: "Levotiroxina y antiácidos: cuántas horas separarlos"
+meta_description: "Separa la levotiroxina 4 horas de los antiácidos con calcio, aluminio o magnesio. Qué pasa con el omeprazol, horarios de ejemplo y cuándo revisar la TSH."
 slug: "/articulos/levotiroxina-y-antiacidos"
 canonical: "https://edvanta.co/articulos/levotiroxina-y-antiacidos"
 category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-11-06"
-date_modified: "2026-12-12"
-reading_time: "10 minutos"
+date_modified: "2026-12-31"
+reading_time: "6 minutos"
 image: "/img/port-hipotiroidismo.jpg"
 image_alt: "Caja de omeprazol y frasco de levotiroxina sobre una mesa"
-og_title: "Levotiroxina y antiácidos: horarios, omeprazol y qué revisar"
-og_description: "Cómo organizar la levotiroxina con antiácidos, sucralfato y omeprazol sin suspender lo que necesitas."
+og_title: "Levotiroxina y antiácidos: cuántas horas separarlos"
+og_description: "Separa la levotiroxina 4 horas de los antiácidos con calcio, aluminio o magnesio. Qué pasa con el omeprazol, horarios de ejemplo y cuándo revisar la TSH."
 og_image: "/img/port-hipotiroidismo.jpg"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -24,108 +24,101 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** Karla Hernández — Química Farmacéutica  
 **Publicación:** 6 de noviembre de 2026  
-**Última actualización:** 12 de diciembre de 2026  
-**Tiempo de lectura:** 10 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 6 minutos
 
 ![Caja de omeprazol y frasco de levotiroxina sobre una mesa](/img/port-hipotiroidismo.jpg)
 
 # Levotiroxina y antiácidos: horarios, omeprazol y qué revisar
 
-**Los antiácidos y algunos medicamentos para la gastritis pueden hacer que absorbas menos levotiroxina, pero casi siempre se pueden usar juntos si se separan bien.** La ficha técnica de Eutirox pide tomar la levotiroxina al menos 2 horas antes de antiácidos con aluminio y del sucralfato [1], y advierte que el omeprazol y similares pueden reducir su absorción [1].
+**Toma la levotiroxina al menos 4 horas antes de los antiácidos con calcio, aluminio o magnesio, y del sucralfato** [1,2]. Con el omeprazol la guía europea aconseja esas mismas 4 horas, y además vigilar la TSH, porque su efecto dura todo el día. No suspendas ninguno por tu cuenta: casi siempre se pueden organizar.
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta médica. No suspendas un antiácido ni cambies la dosis de levotiroxina sin hablar con tu médico o tu químico farmacéutico.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. No cambies la dosis de levotiroxina ni suspendas un medicamento para el estómago sin preguntar.
 
 ## En resumen
 
-- **Antiácidos «de sobre o pastilla masticable»** (con aluminio, magnesio o calcio) y **sucralfato**: la levotiroxina va al menos 2 horas antes, según la ficha técnica [1]. MedlinePlus pide 4 horas para el carbonato de calcio [2].
-- **Omeprazol, esomeprazol, lansoprazol** (inhibidores de la bomba de protones): no se trata solo de horario; al bajar la acidez del estómago pueden reducir la absorción, y la ficha recomienda vigilar la función tiroidea [1].
-- **Simeticona** (para los gases) también aparece entre los productos que pueden interactuar [2].
-- **No suspendas nada por tu cuenta.** La gastritis y el reflujo también necesitan tratamiento; se trata de organizar los dos.
-- **Si empiezas o dejas un omeprazol de uso prolongado**, pregunta si necesitas un control de TSH.
+- **Pastillas masticables, sobres y jarabes para la acidez:** 4 horas después de la levotiroxina.
+- **Omeprazol, esomeprazol, lansoprazol, pantoprazol:** pregunta a qué hora tomarlos y cuándo repetir la TSH.
+- **Un antiácido suelto de vez en cuando** no arruina tu tratamiento. Usarlo casi todos los días sí hay que contarlo.
+- Lo que más se olvida decir en consulta es justo esto, porque se compra sin fórmula.
+- Vómito con sangre o heces negras: urgencias.
 
-## Por qué los antiácidos afectan la levotiroxina
+## ¿Cuál es el tuyo?
 
-Hay dos mecanismos distintos, y conviene entenderlos porque cada uno se maneja diferente.
+Mira la caja, donde dice «composición» o «principio activo»:
 
-**1. Unión directa en el intestino.** Los antiácidos clásicos contienen sales de aluminio, magnesio o calcio. Cuando coinciden con la levotiroxina, se unen a ella y forman complejos que el intestino no absorbe. Por eso la solución es de **horario**: si no coinciden, no hay unión.
-
-**2. Cambio de acidez del estómago.** La levotiroxina se disuelve y se absorbe mejor en un estómago ácido. Los inhibidores de la bomba de protones, como el omeprazol, reducen esa acidez durante muchas horas. Separar el horario ayuda poco, porque el efecto dura todo el día. Por eso, en este caso, la ficha técnica no da un número de horas, sino que recomienda **vigilar con regularidad la función tiroidea** mientras se usen juntos [1].
-
-## Tabla práctica: qué producto, qué hacer
-
-| Producto | Ejemplos de componentes | Qué indica la fuente oficial |
+| Dice… | Qué hace con la levotiroxina | Qué hacer |
 |---|---|---|
-| Antiácidos con aluminio | Hidróxido de aluminio | Levotiroxina al menos 2 h antes [1] |
-| Antiácidos con calcio | Carbonato de calcio | Al menos 2 h antes [1]; MedlinePlus: 4 h antes o después [2] |
-| Antiácidos con magnesio | Hidróxido de magnesio | Están entre los antiácidos que pueden interactuar [2]; sepáralos igual |
-| Protector gástrico | Sucralfato (contiene aluminio) | Levotiroxina al menos 2 h antes [1] |
-| Inhibidores de la bomba de protones | Omeprazol, esomeprazol, lansoprazol | Pueden reducir la absorción; vigilar la función tiroidea [1][2] |
-| Antiflatulentos | Simeticona | Puede interactuar [2]; sepárala de la levotiroxina |
+| **Carbonato de calcio** | Se le pega en el intestino | 4 horas de distancia [2] |
+| **Hidróxido de aluminio o de magnesio** | Igual | Levotiroxina 4 horas antes [1] |
+| **Sucralfato** | Igual | Levotiroxina 4 horas antes [1]. Se toma varias veces al día: pide el horario por escrito |
+| **Simeticona** (gases) | Se sospecha que también se le pega | La guía europea aconseja no juntarlos [1] |
+| **Omeprazol y otros «-prazol»** | Bajan el ácido que ayuda a disolver la tableta | Levotiroxina 4 horas antes [1] y control de TSH |
+| **Famotidina** | Una semana de uso no cambió la absorción en 10 personas sanas [3] | Avísalo si la usas a diario |
+| **Cimetidina** | Puede bajar la absorción | La guía aconseja cambiarla por otra [1] |
 
-Como química farmacéutica, mi consejo práctico es usar **4 horas** como margen para todos los antiácidos de contacto (aluminio, magnesio, calcio y sucralfato). Cumple con las dos fuentes y es fácil de recordar.
+Verás tiempos más cortos en algunos prospectos. La ficha española de Eutirox habla de 2 horas para el aluminio y el calcio [4]. Usar 4 cumple con todas las fuentes y es más fácil de recordar.
 
-## Cómo organizar el día si tienes gastritis o reflujo
+## ¿Qué tanto baja la absorción?
 
-Estos son ejemplos educativos. Tu médico puede indicarte otros horarios según tu caso.
+**Con calcio, se nota.** Veinte personas con hipotiroidismo tomaron carbonato de calcio **junto con** la levotiroxina durante tres meses. La TSH promedio subió de 1,6 a 2,7 y la hormona libre bajó. Al dejar el calcio, la hormona se recuperó [5]. En ocho voluntarios, tres tipos distintos de calcio redujeron la absorción entre 20 y 25 % [6].
 
-### Si tomas omeprazol una vez al día
+**Con omeprazol, los estudios no coinciden:**
 
-Muchas personas toman el omeprazol en ayunas, antes del desayuno, igual que la levotiroxina. Eso no significa que deban ir juntos en el mismo minuto. Una forma sencilla de ordenar la mañana:
+- En 19 personas que terminaron tres meses de omeprazol, la TSH casi no se movió: 2,28 al inicio y 2,30 al final [7].
+- La guía europea cita varios trabajos en los que quienes usan estos medicamentos por largo tiempo pueden necesitar más levotiroxina [1].
 
-| Hora | Qué tomar |
+¿Qué significa para ti? Que quizá no pase nada, o quizá sí. **La TSH lo aclara.** Por eso importa avisar cuando lo empiezas, y también cuando lo dejas.
+
+**Con simeticona**, los datos vienen de bebés. Dos bebés con hipotiroidismo tenían la TSH alta mientras usaban gotas para los cólicos, y se normalizó al quitarlas [8,9]. Si tu bebé toma levotiroxina, **pregunta antes de darle gotas para los gases**.
+
+## Horarios que funcionan
+
+Son ejemplos para llevar a tu consulta, no una orden.
+
+**Si usas antiácido de vez en cuando:**
+
+| Hora | Qué |
 |---|---|
-| 6:00 a. m. | Levotiroxina sola, con medio vaso de agua |
-| 6:30 a. m. | Omeprazol, si tu médico lo indicó antes del desayuno |
+| 6:00 a. m. | Levotiroxina con agua |
 | 7:00 a. m. | Desayuno |
+| Desde las 10:00 a. m. | Antiácido, si lo necesitas |
 
-Como el efecto del omeprazol sobre la acidez dura todo el día, lo importante aquí no es tanto el horario sino **avisarle a tu médico** que tomas ambos, para que tenga en cuenta tu TSH.
+**Si tomas omeprazol una vez al día:** muchas personas lo tienen formulado antes del desayuno, a la misma hora que la levotiroxina. Pregunta si puede pasar a **antes del almuerzo o de la cena**. Así quedan las 4 horas. Si no se puede mover, no pasa nada grave: mantén siempre el mismo orden y controla la TSH.
 
-### Si usas antiácidos «a demanda» cuando te arde el estómago
+**Si la acidez te despierta de madrugada:** un antiácido a las 4 de la mañana queda muy cerca de la tableta de las 6. Ese día, toma la levotiroxina más tarde, cuando se cumplan las 4 horas, y corre el desayuno. Si te pasa seguido, no es un problema de horario: consulta por el reflujo.
 
-Deja la levotiroxina en la mañana, en ayunas, y procura que el antiácido quede al menos 4 horas después. Si la acidez te despierta de madrugada, cuenta las horas: un antiácido a las 4:00 a. m. queda demasiado cerca de una levotiroxina a las 6:00 a. m. En ese caso conviene hablar con tu médico, porque la acidez nocturna frecuente merece su propia evaluación.
+**Si tomas la levotiroxina en la noche:** el antiácido de después de la cena es el que estorba. Quizá te convenga la mañana.
 
-### Si te formularon sucralfato
+**Un ejemplo** *(inventado)*: a Hernán le subió la TSH sin haber cambiado nada. «¿Nada?», le preguntaron en la farmacia. Recordó las pastillas masticables que se comía después del tinto. Las movió para después del almuerzo, y pidió cita por el ardor que tenía casi a diario. Su dosis no cambió hasta repetir el examen.
 
-El sucralfato suele indicarse varias veces al día y antes de las comidas, por lo que choca fácilmente con la levotiroxina. Pide que te ayuden a armar el horario completo por escrito.
+## ¿Y si no se puede separar?
 
-## Señales de que el antiácido está afectando tu tratamiento
+Hay levotiroxina en cápsula blanda y en solución. En 36 personas sanas, el omeprazol no cambió la absorción de la solución [10]. No significa que debas cambiar: pregunta si existe en tu país, cuánto cuesta y si te conviene. Después de [un cambio de marca o presentación](/articulos/cambio-de-marca-levotiroxina) se repite la TSH.
 
-- Tu TSH subió sin que hayas cambiado nada más.
-- Volvieron el cansancio, el frío, el estreñimiento o la piel seca.
-- Empezaste un omeprazol «por unos días» y ya llevas meses.
-- Tomas antiácidos casi a diario.
+## Cuida también el estómago
 
-Ninguna de estas señales significa que debas suspender algo. Significa que vale la pena revisar el plan con tu equipo. Si quieres entender tus resultados, lee [qué significan la TSH y la T4 libre](/articulos/tsh-y-t4-libre).
+- Los antiácidos sirven para molestias leves. **No son para todos los días** ni para síntomas fuertes, salvo que lo hayas hablado con tu médico [11].
+- Bajar de peso, si lo necesitas, y levantar la cabecera de la cama ayudan con el reflujo [11].
+- Si tomas omeprazol hace meses y nadie recuerda por qué, pregunta si todavía lo necesitas. **No lo cortes de golpe.**
 
-## Qué revisar en la caja de tu antiácido
-
-Los antiácidos de venta libre se compran sin pensarlo mucho, y por eso pasan desapercibidos en la consulta. Antes de tu próxima cita:
-
-1. Lee la composición: busca aluminio, magnesio, calcio, simeticona o sucralfato.
-2. Anota cuántas veces por semana lo usas.
-3. Revisa si tomas otro producto con calcio o hierro: también interfieren, como explico en [levotiroxina con hierro o calcio](/articulos/levotiroxina-hierro-calcio).
-4. Lleva la lista completa a la consulta.
-
-## Errores frecuentes
-
-- **Tomar la levotiroxina con el antiácido porque «es para el estómago»**: es justo la combinación que más reduce la absorción.
-- **Suspender el omeprazol de golpe** por miedo a la interacción: el reflujo puede empeorar. Cualquier cambio se hace con tu médico.
-- **Olvidar mencionar el antiácido de venta libre** en la consulta.
-- **Usar antiácidos todos los días durante meses** sin evaluación: la acidez persistente merece estudio.
-
-## Qué preguntarle a tu médico o químico farmacéutico
-
-1. ¿Este antiácido tiene aluminio, magnesio o calcio?
-2. ¿Cuántas horas debo separarlo de mi levotiroxina?
-3. Si tomo omeprazol todos los días, ¿necesito controlar la TSH con más frecuencia?
-4. ¿Por cuánto tiempo debo tomar el omeprazol?
-5. ¿Qué hago si la acidez me despierta en la noche?
-
-Si quieres profundizar en el manejo diario de tu tratamiento, el [curso de autocuidado de la tiroides](/curso-de-autocuidado-de-la-tiroides) dedica una clase a la levotiroxina y sus interacciones.
+Más información en [omeprazol: para qué sirve](/articulos/omeprazol-para-que-sirve) y en [gastritis: síntomas, causas y tratamiento](/articulos/gastritis-sintomas-causas-tratamiento).
 
 ## Cuándo consultar
 
-Consulta si los síntomas digestivos empeoran o no mejoran, si usas antiácidos casi a diario o si volvieron los síntomas de hipotiroidismo. Busca atención urgente si tienes heces negras, vómito con sangre, dolor abdominal intenso, dolor en el pecho, palpitaciones que no ceden o desmayo.
+**Llama a la línea 123 o ve a urgencias** si tienes:
+
+- vómito con sangre o que parece café molido, o heces negras y pegajosas;
+- dolor en el pecho, falta de aire, desmayo o latido irregular. **No supongas que es acidez.**
+
+**Pide cita pronto** si te duele o te cuesta tragar, vomitas seguido o bajas de peso sin explicación. Son señales de alarma del reflujo [12].
+
+**Avisa a quien te formula la levotiroxina** si:
+
+- vas a empezar o dejar omeprazol o sucralfato;
+- usas antiácidos varias veces por semana;
+- volvieron el cansancio, el frío o el estreñimiento;
+- estás en embarazo y tienes acidez. Si apenas te lo confirmaron, llama el mismo día.
 
 > **Guía relacionada — Guía digital de pago**  
 > **Levotiroxina sin sorpresas** incluye un capítulo de medicamentos y un semáforo para revisar interacciones frecuentes.  
@@ -133,37 +126,45 @@ Consulta si los síntomas digestivos empeoran o no mejoran, si usas antiácidos 
 
 ## Preguntas frecuentes
 
-### ¿El omeprazol afecta la levotiroxina?
+### ¿Puedo tomar levotiroxina y omeprazol juntos en ayunas?
 
-Puede reducir su absorción, porque disminuye la acidez del estómago y la levotiroxina se absorbe mejor en medio ácido. La ficha técnica de Eutirox recomienda vigilar con regularidad la función tiroidea cuando se usan juntos. No lo suspendas por tu cuenta: avisa a tu médico para que tenga en cuenta tu TSH en los controles.
+Lo recomendable es que no coincidan: la guía europea aconseja la levotiroxina al menos 4 horas antes [1]. Si te los formularon a la misma hora, no suspendas ninguno. Pregunta cómo acomodarlos.
 
-### ¿Cuántas horas debo separar la levotiroxina de un antiácido?
+### Ya me tomé el antiácido junto con la levotiroxina. ¿Repito la tableta?
 
-La ficha técnica pide tomar la levotiroxina al menos 2 horas antes de los antiácidos con aluminio y del sucralfato, y lo mismo para los productos con calcio. MedlinePlus recomienda 4 horas para el carbonato de calcio. Un margen práctico de 4 horas cumple con ambas fuentes y es fácil de recordar.
+No. No tomes otra dosis. Sigue mañana como siempre. Un día aislado casi no cambia nada.
 
-### ¿Puedo tomar la levotiroxina y el omeprazol en ayunas?
+### ¿La leche o el bicarbonato sirven para la acidez?
 
-Sí, muchas personas toman ambos antes del desayuno. Lo recomendable es tomar primero la levotiroxina, sola y con agua, y después el omeprazol según la indicación de tu médico. Como el efecto del omeprazol dura todo el día, lo más importante es que tu médico sepa que tomas los dos.
+La leche también interfiere con la levotiroxina si la tomas muy cerca [1]. El bicarbonato aumenta el sodio del cuerpo. Consulta antes de usarlo si tienes presión alta, insuficiencia cardiaca o enfermedad de los riñones, y nunca lo uses más de 2 semanas sin indicación [13].
 
-### ¿Los antiácidos de venta libre también interactúan?
+### ¿Tienen que subirme la dosis si tomo omeprazol?
 
-Sí. Muchos antiácidos de venta libre contienen carbonato de calcio, hidróxido de aluminio o de magnesio, y algunos traen simeticona. Todos pueden interferir con la levotiroxina si coinciden. Lee la etiqueta y menciona en la consulta cualquier antiácido que uses, aunque sea de vez en cuando.
+Solo si tu TSH lo muestra. Algunas personas no necesitan cambios.
 
-### ¿Tengo que cambiar la dosis de levotiroxina si tomo omeprazol?
+### ¿Los antiácidos naturales también cuentan?
 
-Solo si tu médico lo indica después de revisar tu TSH y tus síntomas. Algunas personas no notan diferencia y otras necesitan un ajuste. Por eso conviene hacer un control cuando empiezas o suspendes un omeprazol de uso prolongado, según lo que te indique tu médico.
+Sí. Muchos polvos y tabletas «naturales» traen calcio o magnesio. Lee la composición.
 
 ## Artículos relacionados
 
-- [Qué revisar si tomas levotiroxina junto con hierro o calcio](/articulos/levotiroxina-hierro-calcio)
-- [Cómo tomar la levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Qué preguntar sobre la levotiroxina y las comidas](/articulos/levotiroxina-con-comida)
-- [Olvidé tomar levotiroxina: qué hacer](/articulos/olvide-tomar-levotiroxina)
-- [Omeprazol: para qué sirve y cómo tomarlo](/articulos/omeprazol-para-que-sirve)
-- [Gastritis: síntomas, causas y tratamiento](/articulos/gastritis-sintomas-causas-tratamiento)
+- [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
+- [Levotiroxina con hierro o calcio](/articulos/levotiroxina-hierro-calcio)
+- [Alimentos y suplementos que interfieren con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
+- [Qué significan la TSH y la T4 libre](/articulos/tsh-y-t4-libre)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos, sección 4.5. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
-2. MedlinePlus en español, Biblioteca Nacional de Medicina de EE. UU. Levotiroxina. Consultada el 12 de diciembre de 2026. [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
-3. AEMPS, CIMA. Prospecto de Eutirox comprimidos, sección 2. Consultado el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)
+1. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Levotiroxina; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
+3. Ananthakrishnan S, Braverman LE, Levin RM, Magnani B, Pearce EN. The effect of famotidine, esomeprazole, and ezetimibe on levothyroxine absorption. Thyroid. 2008;18(5):493-8. doi: [10.1089/thy.2007.0381](https://doi.org/10.1089/thy.2007.0381). PMID: [18466075](https://pubmed.ncbi.nlm.nih.gov/18466075/).
+4. Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica: Eutirox comprimidos (levotiroxina sódica) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+5. Singh N, Singh PN, Hershman JM. Effect of calcium carbonate on the absorption of levothyroxine. JAMA. 2000;283(21):2822-5. doi: [10.1001/jama.283.21.2822](https://doi.org/10.1001/jama.283.21.2822). PMID: [10838651](https://pubmed.ncbi.nlm.nih.gov/10838651/).
+6. Zamfirescu I, Carlson HE. Absorption of levothyroxine when coadministered with various calcium formulations. Thyroid. 2011;21(5):483-6. doi: [10.1089/thy.2010.0296](https://doi.org/10.1089/thy.2010.0296). PMID: [21595516](https://pubmed.ncbi.nlm.nih.gov/21595516/).
+7. Abi-Abib Rde C, Vaisman M. Is it necessary to increase the dose of levothyroxine in patients with hypothyroidism who use omeprazole? Arq Bras Endocrinol Metabol. 2014;58(7):731-6. doi: [10.1590/0004-2730000002997](https://doi.org/10.1590/0004-2730000002997). PMID: [25372582](https://pubmed.ncbi.nlm.nih.gov/25372582/).
+8. Balapatabendi M, Harris D, Shenoy SD. Drug interaction of levothyroxine with infant colic drops. Arch Dis Child. 2011;96(9):888-9. doi: [10.1136/archdischild-2011-300333](https://doi.org/10.1136/archdischild-2011-300333). PMID: [21785118](https://pubmed.ncbi.nlm.nih.gov/21785118/).
+9. Çetin K, Donbaloğlu Z, Singin B, Bahar YF, Özdem S, Parlak M, et al. LEVOTHYROXINE-SIMETHICONE DRUG INTERACTION AND PRESENCE OF MACRO-TSH IN AN INFANT WITH CONGENITAL HYPOTHYROIDISM. Acta Endocrinol (Buchar). 2025;21(1):127-130. doi: [10.4183/aeb.2025.127](https://doi.org/10.4183/aeb.2025.127). PMID: [41798976](https://pubmed.ncbi.nlm.nih.gov/41798976/).
+10. Seng Yue C, Scarsi C, Bettazzi E, Mautone G, Celi FS, Ducharme M. Proton Pump Inhibitors Do Not Affect the Bioavailability of a Novel Liquid Formulation of Levothyroxine. Endocr Pract. 2024;30(6):513-520. doi: [10.1016/j.eprac.2024.03.388](https://doi.org/10.1016/j.eprac.2024.03.388). PMID: [38554774](https://pubmed.ncbi.nlm.nih.gov/38554774/).
+11. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Treatment for GER & GERD [Internet]. Bethesda (MD): NIDDK; [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment)
+12. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Symptoms & causes of GER & GERD [Internet]. Bethesda (MD): NIDDK; [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes)
+13. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Bicarbonato de sodio; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682001-es.html)

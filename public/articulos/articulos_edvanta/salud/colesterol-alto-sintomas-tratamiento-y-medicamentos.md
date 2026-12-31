@@ -1,179 +1,150 @@
-El colesterol es una grasa que el cuerpo necesita para funcionar, pero cuando sobra el colesterol «malo» se acumula en las paredes de las arterias y forma placas duras. El colesterol alto no duele ni se siente: se busca con un examen de sangre llamado perfil lipídico. Tratarlo baja la probabilidad de un ataque cardíaco y de un accidente cerebrovascular. Esta guía explica qué mide el perfil lipídico, qué cambios de vida ayudan, qué hacen las estatinas, por qué casi nunca se suspenden y qué molestias musculares hay que contar en consulta.
+Tener el colesterol alto no duele ni se siente: lo muestra un examen de sangre [1]. Lo importante no es solo el número, sino tu riesgo de infarto o accidente cerebrovascular. De ese riesgo depende tu meta, y de la meta depende si bastan los hábitos o si también necesitas un medicamento, casi siempre una estatina.
 
 > **En resumen**
-> - El colesterol es una grasa que el cuerpo necesita; el problema es tener demasiado colesterol malo en la sangre [1].
-> - No da ningún síntoma: se detecta con un examen de sangre llamado perfil lipídico, no sintiéndolo [1].
-> - Con los años, el exceso endurece las arterias y una placa que se rompe puede provocar un ataque cardíaco o un accidente cerebrovascular [1].
-> - El primer tratamiento son los cambios de estilo de vida: dejar de fumar, alimentación cardiosaludable, ejercicio y peso saludable [1].
-> - Cuando hacen falta medicamentos, las estatinas suelen ser los primeros, casi siempre de por vida, y no se dejan sin consultar [2].
+> - No hay una cifra ideal igual para todos. La meta de LDL baja cuando el riesgo sube [2].
+> - Con LDL de 190 o más, el tratamiento con estatina se recomienda sin esperar el cálculo del riesgo [3].
+> - La estatina es el primer medicamento. Si no alcanza, se le suma otro; lo habitual es la ezetimiba [2].
+> - Las estatinas se suspenden antes de un embarazo en la mayoría de los casos: avisa con tiempo.
+> - Dolor en el pecho o debilidad repentina de un lado: llama al 123.
 
-## Qué es el colesterol alto
+## ¿Qué quiere decir tu resultado?
 
-El colesterol es un tipo de grasa (un lípido) que el cuerpo necesita para funcionar apropiadamente. Hay colesterol «bueno» y «malo»: el LDL es el que con frecuencia se llama malo y el HDL, el bueno. Tener demasiado colesterol malo aumenta la probabilidad de enfermedad cardíaca, accidente cerebrovascular y otros problemas de salud [1].
+El perfil lipídico trae cuatro datos. Este orden ayuda a leerlo:
 
-En muchas personas los niveles anormales se deben en parte al estilo de vida: una dieta rica en grasa, el sobrepeso o la obesidad, la poca actividad física y el cigarrillo, que además baja el colesterol bueno [1]. También pueden influir otras enfermedades, algunos medicamentos y trastornos que se transmiten de padres a hijos [1].
+1. **LDL.** Es el que más pesa en la decisión. Se deposita en las arterias y forma placas.
+2. **No HDL.** Se obtiene restando el HDL al total. Reúne todas las partículas que tapan arterias.
+3. **Triglicéridos.** Otra grasa. Desde 500 mg/dL preocupa además la inflamación del páncreas [2].
+4. **HDL.** El llamado bueno. Orienta sobre el riesgo, pero no es la meta que se persigue con medicamentos.
 
-Con el tiempo, el colesterol alto puede llevar al endurecimiento de las arterias (ateroesclerosis): la grasa, el colesterol y otras sustancias se acumulan en las paredes y forman placas duras que estrechan las arterias. A veces una placa se rompe o se desprende, se forma un coágulo que bloquea el flujo de sangre y eso causa un ataque al corazón o un accidente cerebrovascular [1].
+En Colombia el informe suele venir en mg/dL. Verifica la unidad antes de comparar con cualquier tabla.
+
+La guía de Estados Unidos de 2026 agrega un examen nuevo para muchos: la lipoproteína(a), una vez en la vida adulta. Es heredada y ayuda a explicar infartos tempranos en la familia [2]. Pregunta si vale la pena en tu caso.
 
 ## Síntomas del colesterol alto
 
-MedlinePlus no describe ningún síntoma propio del colesterol alto: por sí mismo no duele ni avisa [1]. Lo que puede sentirse, con los años, son los problemas que aparecen cuando la placa ya estrechó las arterias:
+Por sí mismo no da ninguno. Ni el mareo, ni el dolor de nuca ni el cansancio sirven para saber si lo tienes alto. Las causas, los signos en la piel y cada cuánto hacerse el examen están en [colesterol alto: síntomas y causas](/articulos/colesterol-alto-sintomas-y-causas).
 
-- Endurecimiento de las arterias (ateroesclerosis), cuando la grasa, el colesterol y otras sustancias forman placas duras en sus paredes [1]
-- Enfermedad cardíaca y otros síntomas o problemas en distintas partes del cuerpo, porque con el tiempo las placas estrechan las arterias [1]
-- Ataque cardíaco, si una placa se rompe o se desprende y se forma un coágulo que bloquea el flujo de sangre [1]
-- Accidente cerebrovascular, por ese mismo coágulo que bloquea el paso de la sangre [1]
-- Estrechamiento de las arterias en otra parte del cuerpo, por ejemplo en las piernas [2]
+## Tu meta depende de tu riesgo
 
-Lo que sí se puede sentir desde el primer mes es el efecto del medicamento. Esas molestias no son un capricho: hay que contarlas en consulta [2].
+| Tu situación | Meta de LDL que propone la guía de 2026 |
+|---|---|
+| Ya tuviste un infarto, un ACV u otra enfermedad de las arterias y tu riesgo es muy alto | Menos de 55 mg/dL |
+| Tienes enfermedad de las arterias sin criterios de muy alto riesgo | Menos de 70 mg/dL |
+| Sin enfermedad de las arterias, con riesgo alto | Menos de 70 mg/dL |
+| Sin enfermedad de las arterias, con riesgo limítrofe o intermedio | Menos de 100 mg/dL |
 
-## Señales de alarma: cuándo consultar
+Son metas de referencia para conversar, tomadas de una revisión de la guía [2]. Un LDL de 110 puede ser aceptable para una persona y alto para otra que ya tuvo un infarto.
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
-
-- Dolor o sensibilidad en los músculos o en las articulaciones mientras tomas una estatina: cuéntaselo a tu proveedor de inmediato [2]
-- Debilidad [2]
-- Fiebre [2]
-- Orina oscura [2]
-- Cualquier otro síntoma nuevo desde que empezaste el medicamento [2]
-
-Si es una emergencia, llama a la línea 123.
-
-## Causas y factores de riesgo
-
-- Factores del estilo de vida: una dieta rica en grasa, el sobrepeso o la obesidad, la poca actividad física y fumar, que además reduce el colesterol bueno [1]
-- Otras enfermedades: diabetes, enfermedad renal, síndrome de ovario poliquístico, embarazo y otras afecciones que suben las hormonas femeninas, y la glándula tiroides hipoactiva [1]
-- Algunos medicamentos pueden elevar el colesterol: ciertos anticonceptivos, diuréticos, betabloqueadores y antidepresivos [1]
-- Varias enfermedades que se transmiten de padres a hijos llevan a niveles anormales y suelen ser más difíciles de controlar, como la hipercolesterolemia familiar y la hiperlipidemia familiar combinada [1]
-
-## Cómo se diagnostica
-
-- El examen se llama perfil lipídico y mide el colesterol total, el LDL (malo), el HDL (bueno) y los triglicéridos [1]
-- Las guías del Colegio Americano de Cardiología y la Asociación Americana del Corazón recomiendan que todas las personas se hagan su primer perfil lipídico a más tardar a los 19 años [1]
-- El seguimiento es cada 5 años en adultos con niveles normales, antes si cambian el peso o la alimentación, y con más frecuencia si hay colesterol elevado, diabetes, problemas renales o enfermedad cardíaca [1]
-- Las metas son individuales y se acuerdan con tu proveedor. En general se busca un colesterol total por debajo de 200 mg/dL, triglicéridos por debajo de 150 mg/dL y un HDL de 60 mg/dL o más; la meta de LDL es más baja cuanto más alto sea tu riesgo [1]
-- Si tus resultados son anormales, pueden pedirte además glucosa, pruebas de función renal y pruebas de tiroides para buscar la causa [1]. Si empiezas un medicamento o te cambian la dosis, es probable que te revisen el colesterol entre 4 y 12 semanas después y luego cada 6 a 12 meses [2]
+El riesgo se calcula con edad, sexo, presión, diabetes, función del riñón y cigarrillo. También suman los infartos tempranos en la familia y problemas del embarazo como la preeclampsia [2]. Cuéntalos aunque no te pregunten.
 
 ## Tratamiento del colesterol alto
 
-El primer paso siempre son los cambios de estilo de vida, y el medicamento se suma cuando el riesgo lo justifica. El plan lo define tu equipo contigo:
+### Hábitos: para todas las personas
 
-**Dejar de fumar.** MedlinePlus lo señala como el cambio más importante que puedes hacer para reducir tu riesgo de enfermedad cardíaca y de accidente cerebrovascular [1].
+- **Deja de fumar.** Es el cambio que más reduce el riesgo [1].
+- **Cambia el tipo de grasa.** Menos manteca, carnes grasas, embutidos y fritos; más aguacate, aceite vegetal, pescado y fríjoles. Ideas en [alimentos para bajar el colesterol](/articulos/alimentos-para-bajar-el-colesterol).
+- **Muévete** y baja de peso si lo necesitas.
+- **Busca otra causa.** El hipotiroidismo, la enfermedad renal, la diabetes y algunos medicamentos lo suben [1].
 
-**Alimentación saludable para el corazón.** Alimentos naturalmente bajos en grasa como verduras, frutas y granos integrales; coberturas, salsas y aderezos bajos en grasa; y evitar los alimentos ricos en grasa saturada [1].
+### ¿Cuándo se agrega un medicamento?
 
-**Ejercicio regular y peso saludable.** Hacer ejercicio con regularidad y bajar de peso si tienes sobrepeso u obesidad mejora tus niveles y ayuda a prevenir el ataque cardíaco [1].
+Suele recomendarse desde el principio si ya tuviste un infarto o un ACV, si tu LDL es de 190 o más, o si tienes entre 40 y 75 años y vives con diabetes, enfermedad renal desde la etapa 3 o VIH [3]. En las demás personas se decide con el riesgo calculado. Si el riesgo a diez años es bajo, pero el LDL está entre 160 y 189, la guía de 2026 también abre la puerta a tratarlo [3].
 
-**Medicamentos cuando hacen falta.** Tu proveedor puede recomendarlos si los cambios de estilo de vida no bastan, y la decisión depende de tu edad, de si tienes enfermedad cardíaca o diabetes, de si fumas o tienes sobrepeso y de tu presión arterial [1]. Eres más propenso a necesitarlos si ya tienes enfermedad cardíaca o diabetes, si tu riesgo es alto o si tu LDL es de 160 mg/dL o mayor [1].
+Esto cambió hace poco. Dos médicos pueden proponerte caminos algo distintos; pide que te muestren tu riesgo y cuánto bajaría con el tratamiento.
 
-**Sostener el tratamiento en el tiempo.** La mayoría de las veces el medicamento se toma por el resto de la vida. En algunos casos, cambiar el estilo de vida y perder el peso extra permite dejarlo, pero esa decisión es del equipo, no tuya: no dejes de tomarlo sin consultar primero [2].
+Un LDL muy alto con infartos tempranos en la familia hace pensar en hipercolesterolemia familiar. Se transmite de padres a hijos y puede causar infartos a edad temprana [4]. Pregunta quién más en tu familia debe hacerse el examen.
 
 ## Medicamentos para el colesterol alto
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+| Medicamento | Para qué se usa | Qué vigilar |
+|---|---|---|
+| Estatinas: [atorvastatina](/articulos/atorvastatina-para-que-sirve), [rosuvastatina](/articulos/rosuvastatina-para-que-sirve), simvastatina | Primer medicamento en casi todos los casos | Dolor o debilidad muscular; interacciones [5,6] |
+| Ezetimiba | Se suma a la estatina, o la reemplaza si no se tolera [7] | Dolor muscular; no se usa en el embarazo junto con estatina |
+| Ácido bempedoico | Otra opción en tableta si la estatina no se tolera o no alcanza | Puede subir el ácido úrico y desatar gota [8] |
+| Alirocumab, evolocumab | Inyección cada dos semanas o una vez al mes [9,10] | Molestias en el sitio de la inyección |
+| Inclisirán | Inyección cada seis meses después de las dos primeras [11] | Molestias en el sitio de la inyección |
 
-### Estatinas
+Las inyecciones se reservan para personas de muy alto riesgo o con hipercolesterolemia familiar que no llegan a la meta. Alirocumab y evolocumab ya demostraron que reducen los eventos cardiovasculares. Con inclisirán se sabe que baja el LDL, y los estudios sobre infartos aún no terminan [2].
 
-Bloquean la forma en que el hígado produce colesterol: bajan el LDL, suben el HDL y bajan los triglicéridos. Suelen ser el primer tratamiento y hay formas genéricas menos costosas; la mayoría se toma una vez al día y algunas marcas se toman con alimentos [2].
+### Con la estatina, ten presente esto
 
-- [Atorvastatina: para qué sirve, efectos secundarios y dolor muscular](/articulos/atorvastatina-para-que-sirve)
-- [Rosuvastatina: para qué sirve y efectos secundarios](/articulos/rosuvastatina-para-que-sirve)
-- Simvastatina
+- **Embarazo y lactancia.** Las fichas técnicas la contraindican en esas etapas [5,6]. Si ya estás embarazada, llama hoy a tu médico. Lo usual es suspenderla uno o dos meses antes de buscar el embarazo, con excepciones en personas de riesgo muy alto [2]. Pide un plan anticonceptivo si puedes quedar en embarazo.
+- **Avisa antes de tomar claritromicina, antimicóticos como el itraconazol u otros medicamentos nuevos.** Algunos suben la estatina en la sangre y aumentan el riesgo de daño muscular [5].
+- **¿Jugo de toronja?** Un vaso o una toronja no suelen ser problema [12]. Evita las cantidades grandes.
+- **Si te duelen los músculos,** no la dejes en silencio. Se puede cambiar de estatina, ajustar o combinar. Lee [efectos secundarios de las estatinas](/articulos/estatinas-efectos-secundarios).
 
-### Otros medicamentos que se añaden a la estatina
+## ¿Cómo saber si está funcionando?
 
-Se suman si tu riesgo es alto y la estatina no baja lo suficiente el LDL, o si no toleras las estatinas [1].
+No lo sentirás: se mide. El perfil se repite después de empezar o de cambiar el tratamiento; la pauta europea lo hace entre las 4 y las 6 semanas [2]. Luego los controles se espacian. Sal de la consulta con la orden del próximo. Guarda los resultados en una sola hoja con fecha, LDL y medicamento. Así se ve en segundos si estás en la meta.
 
-- Ezetimiba
-- Ácido bempedoico
+Si no la alcanzas, antes de cambiar nada responde con sinceridad cuántas tabletas olvidaste en el último mes.
 
-### Inhibidores de PCSK9
+## Cuándo consultar y cuándo ir a urgencias
 
-Son otra opción cuando el LDL sigue alto a pesar del tratamiento con estatina en personas de riesgo alto [1].
+**Llama al 123** ante estas señales, que pueden ser infarto o ACV:
 
-- Alirocumab
-- Evolocumab
-- Inclisiran
+- Dolor o presión en el pecho, sobre todo con sudor frío, náuseas o falta de aire [13].
+- Cara torcida, un brazo o una pierna sin fuerza, o dificultad para hablar, de forma repentina [14].
 
-## Colesterol alto: el tratamiento en Colombia
+**Consulta el mismo día** si tomas una estatina y tienes dolor muscular fuerte con debilidad, fiebre u orina oscura [12]. Puede ser un daño muscular grave, poco frecuente.
 
-En Colombia, el colesterol alto se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+**Pide cita** si hay molestias leves que no ceden, si quieres embarazarte o si se te va a acabar el medicamento.
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+## Seguir el tratamiento en Colombia
 
-## Vivir con el colesterol alto
+Las estatinas suelen formularse por tiempo largo. En tratamientos definitivos, la norma permite prescripciones de hasta doce meses [15]: pregunta si aplica a tu caso, para no pedir cita solo por la fórmula. Si te entregan incompleto, lo que falta debe llegar en máximo 48 horas a casa o al trabajo, si lo autorizas [16].
 
-- No dejes de tomar la estatina por tu cuenta, aunque tu colesterol ya esté en la meta: la mayoría de las personas la toma por el resto de la vida, y suspenderla es una decisión de tu equipo [2].
-- Si te duelen los músculos o las articulaciones, no lo aguantes en silencio ni lo asumas como «la edad»: cuéntaselo a tu proveedor de inmediato, porque hay cómo ajustar el tratamiento [2].
-- No abras las cápsulas ni partas o mastiques las tabletas, y lee la etiqueta: algunas marcas se toman con alimentos y otras con o sin alimentos [2].
-- Cuéntale a tu proveedor todos los medicamentos, suplementos, vitaminas y hierbas que tomas, y avísale antes de empezar cualquiera nuevo, porque algunos interactúan con las estatinas [2].
-- Sigue la dieta saludable mientras tomas el medicamento: la pastilla no reemplaza comer menos grasa, moverte, manejar el estrés y dejar de fumar [2].
+Para las inyecciones, tu especialista tendrá que explicar qué tomaste antes y por qué no alcanzó. Conserva tus exámenes y fórmulas. En [Contigo Alto Costo](/contigo/alto-costo) puedes ver cómo funcionará el acompañamiento para estos tratamientos.
 
-## Si cuidas a alguien con colesterol alto
+## Preguntas para la consulta
 
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Pregunta en cada cita por los dolores musculares o articulares y por los exámenes de sangre de control: son la forma de vigilar que el medicamento esté haciendo bien su trabajo [2].
+- [ ] ¿Cuál es mi riesgo a diez años y mi meta de LDL?
+- [ ] ¿Puedo intentar primero con hábitos? ¿Por cuánto tiempo?
+- [ ] ¿Alguno de mis medicamentos choca con la estatina?
+- [ ] ¿Necesito lipoproteína(a), tiroides o glucosa?
+- [ ] ¿Debe hacerse el examen mi familia?
 
-## Prevención y detección temprana
+En la [comunidad de colesterol alto](/comunidades/colesterol-alto) puedes ver cómo otras personas cambiaron su cocina y manejan las dudas con la estatina.
 
-- Dejar de fumar es el cambio más importante para reducir el riesgo de enfermedad cardíaca y accidente cerebrovascular [1].
-- Una alimentación saludable para el corazón, el ejercicio regular y un peso saludable ayudan a mantener los niveles en rango [1].
-- Los niños entre 9 y 11 años deben hacerse una prueba de colesterol una vez, para detectar la hipercolesterolemia familiar u otros problemas de lípidos [1].
-
-## Lista para tu próxima cita
-
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevo mi último perfil lipídico y sé de qué fecha es.
-- [ ] Anoté si he tenido dolores musculares o articulares desde que empecé el medicamento, y desde cuándo.
-- [ ] Pregunté cuál es mi meta de colesterol LDL y por qué es esa y no otra.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
-
-## Acompañamiento de Edvanta Contigo
-
-No tienes que entender todo esto en soledad.
-
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de colesterol alto](/comunidades/colesterol-alto).** Para sostener el tratamiento y los cambios de alimentación, y resolver dudas sobre las estatinas con un químico farmacéutico.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con colesterol alto? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) y el [vademécum de Edvanta](/vademecum/medicamentos-para-la-dislipidemia) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿Por qué no siento nada si tengo el colesterol alto?
+### ¿La estatina es para toda la vida?
 
-Porque el colesterol alto no produce síntomas propios. Lo que se siente, con los años, son las consecuencias: el endurecimiento de las arterias, la enfermedad cardíaca, el ataque cardíaco o el accidente cerebrovascular [1]. Por eso se busca con el perfil lipídico y no esperando a sentir algo.
+Suele ser un tratamiento largo, porque el efecto dura mientras la tomas. Si bajaste de peso o cambiaste mucho tus hábitos, plantea revisarla. No la dejes sin consultar primero [12].
 
-### ¿Tengo que tomar la estatina toda la vida?
+### Mi LDL ya está en la meta. ¿Puedo dejarla?
 
-La mayoría de las veces sí. MedlinePlus dice que casi siempre se necesita tomar este medicamento por el resto de la vida, y que en algunos casos cambiar el estilo de vida y perder el peso extra permite dejarlo. No dejes de tomarlo sin consultar primero con tu proveedor [2].
+Está en la meta gracias al tratamiento. Suspenderla por tu cuenta te devuelve al punto de partida.
 
-### Me duelen los músculos desde que tomo la estatina. ¿Qué hago?
+### ¿Sirven el omega 3 o el ajo en cápsulas?
 
-Contárselo a tu proveedor de inmediato. El dolor o la sensibilidad muscular o articular está entre los síntomas por los que MedlinePlus indica llamar al médico, junto con la debilidad, la fiebre y la orina oscura [2]. No suspendas el medicamento por tu cuenta: tu equipo decide si se ajusta o se cambia.
+No reemplazan el tratamiento. Los suplementos de aceite de pescado de venta libre no tienen la evidencia de los productos de prescripción estudiados [2]. Además, algunos suplementos interactúan con tus medicamentos.
 
-### ¿Puedo tomar jugo de toronja si tomo una estatina?
+### ¿Y si mi problema son los triglicéridos?
 
-En general no hay necesidad de evitar cantidades moderadas: MedlinePlus señala que se puede tomar un vaso de jugo de toronja o comer una toronja sin problemas [2]. Si tienes dudas sobre tu caso, pregúntale a tu químico farmacéutico.
+El enfoque cambia: azúcar, harinas y alcohol pesan más. Está explicado en [triglicéridos altos: qué hacer](/articulos/trigliceridos-altos-que-hacer).
 
-## Fuentes
+### ¿Los niños pueden tener colesterol alto?
 
-1. MedlinePlus en español. Niveles altos de colesterol en la sangre (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000403.htm)
-2. MedlinePlus en español. Cómo tomar las estatinas (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000748.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Sí, sobre todo si es de familia. Se sugiere un examen entre los 9 y los 11 años, y antes si hay infartos tempranos o colesterol muy alto en un familiar cercano [2].
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Niveles altos de colesterol en la sangre; [revisado el 21 jul 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000403.htm)
+2. Sabouret P, Mafrica D, Giamundo DM, Kalisz JP, Asher E, Atar D, et al. The 2026 ACC/AHA Dyslipidemia Guideline: A Critical and Transatlantic Perspective on Personalized Lipid Management. Life (Basel). 2026;16(9). doi: [10.3390/life16091470](https://doi.org/10.3390/life16091470). PMID: [42795336](https://pubmed.ncbi.nlm.nih.gov/42795336/).
+3. Anderson TS, Wilson LM, Sussman JB. Implications of the 2026 Dyslipidemia Guideline for Primary Prevention Statin Therapy. JAMA. 2026;336(7):557-564. doi: [10.1001/jama.2026.11246](https://doi.org/10.1001/jama.2026.11246). PMID: [42475062](https://pubmed.ncbi.nlm.nih.gov/42475062/).
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Hipercolesterolemia familiar; [revisado el 1 jun 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000392.htm)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cardyl 20 mg comprimidos recubiertos con película (atorvastatina) [Internet]. Madrid: AEMPS; actualizada en octubre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/61717/FT_61717.html)
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Rosuvastatina Cinfa 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en mayo de 2023 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/80213/FT_80213.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ezetimiba Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en abril de 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/80305/FT_80305.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Nilemdo 180 mg comprimidos recubiertos con película (ácido bempedoico) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1201425002/FT_1201425002.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Praluent 150 mg solución inyectable en pluma precargada (alirocumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1151031008/FT_1151031008.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Repatha 140 mg solución inyectable en pluma precargada (evolocumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1151016002/FT_1151016002.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Leqvio 284 mg solución inyectable en jeringa precargada (inclisirán) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1201494001/FT_1201494001.html)
+12. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Cómo tomar las estatinas; [revisado el 9 feb 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000748.htm)
+13. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Ataque cardíaco; [revisado el 14 jul 2024; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000195.htm)
+14. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Accidente cerebrovascular; [revisado el 16 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000726.htm)
+15. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)
+16. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)

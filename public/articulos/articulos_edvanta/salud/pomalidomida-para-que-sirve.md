@@ -55,6 +55,9 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Sangrados o moretones sin causa
 - Erupción extensa con ampollas
+- Piel u ojos amarillos, orina oscura o dolor abdominal
+- Hinchazón de la cara, los labios o la garganta, o dificultad para respirar
+- Confusión, cambios en la visión, el habla o la fuerza que empeoran
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -63,10 +66,12 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Aumenta el riesgo de trombosis: el médico decide si necesitas prevención [1].
 - No dones sangre, semen ni esperma durante el tratamiento ni un tiempo después [1].
 - Devuelve las cápsulas sobrantes a la farmacia [1].
+- Antes de empezar te harán pruebas de hepatitis B, porque puede reactivarse [1].
+- Puede causar mareo o confusión: evita conducir o usar máquinas si los sientes, y consulta antes de tomar otros medicamentos que den sueño o mareo [1].
 
 ## Embarazo y lactancia
 
-Se espera que cause malformaciones: está contraindicada en el embarazo. Las mujeres que pueden quedar embarazadas deben seguir el programa de prevención con anticoncepción y pruebas; los hombres deben usar preservativo. No se recomienda la lactancia [1].
+Se espera que cause malformaciones: está contraindicada en el embarazo. Las mujeres que pueden quedar embarazadas deben seguir el programa de prevención, con pruebas de embarazo y anticoncepción eficaz desde al menos 4 semanas antes del tratamiento hasta al menos 4 semanas después; los hombres deben usar preservativo durante el tratamiento y 7 días más. La decisión sobre la lactancia se toma con el médico, porque puede dañar al bebé [1].
 
 ## Pomalidomida en Colombia
 
@@ -109,7 +114,7 @@ Porque es pariente de la talidomida y puede causar malformaciones graves.
 
 Aumenta el riesgo. El médico decide si necesitas un medicamento preventivo.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Imnovid 3 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/113850003/FT_113850003.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imnovid 3 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/113850003/FT_113850003.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

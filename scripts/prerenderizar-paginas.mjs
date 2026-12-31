@@ -28,6 +28,7 @@ import { ebookEsDePacientes, guiaEsDePacientes, llevaAvisoEnElPie } from '../src
 import { faqDeTextoDePortada, htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
 import { GRUPOS, fechaDeFuentes } from './lib/fecha-de-fuentes.mjs';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
+import { TIENDA_DE_EBOOKS, descripcionSeoDeEbook, tituloSeoDeEbook } from '../src/lib/nombreDeEbook.js';
 import { mezclarArticulos, mezclarFichas, mezclarVademecum } from './lib/contenido-studio.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -189,8 +190,8 @@ for (const h of HERRAMIENTAS) {
     const hermanos = c.ebooks.filter((s) => s !== e.slug).map((s) => venta.find((x) => x.slug === s)).filter(Boolean);
     const indice = (e.indice || []).map((p) => `${p.unidad ? `<h3>${esc(p.unidad)}</h3>` : ''}<ol>${p.capitulos.map((t) => `<li>${esc(t)}</li>`).join('')}</ol>`).join('');
     escribir(`ebooks/${e.slug}.html`, pagina({
-      titulo: `${nombre(e)} | Ebook Edvanta`,
-      descripcion: e.descripcion,
+      titulo: tituloSeoDeEbook(e, c),
+      descripcion: descripcionSeoDeEbook(e),
       canonical,
       imagen: `${SITIO}${e.portada}`,
       jsonLd: [
@@ -225,14 +226,14 @@ for (const h of HERRAMIENTAS) {
   const porArea = new Map();
   for (const e of venta) porArea.set(e.area, [...(porArea.get(e.area) || []), e]);
   escribir('ebooks.html', pagina({
-    titulo: `Ebooks de farmacia y salud: ${venta.length} títulos | Edvanta`,
-    descripcion: `${venta.length} ebooks para químicos farmacéuticos, estudiantes y pacientes: farmacología clínica, calidad, marketing farmacéutico y salud. PDF con descarga inmediata.`,
+    titulo: TIENDA_DE_EBOOKS.titulo,
+    descripcion: TIENDA_DE_EBOOKS.descripcion(venta.length),
     canonical: `${SITIO}/ebooks`,
     jsonLd: [
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Ebooks de Edvanta', url: `${SITIO}/ebooks`, mainEntity: { '@type': 'ItemList', numberOfItems: venta.length, itemListElement: venta.slice(0, 30).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITIO}/ebooks/${e.slug}`, name: e.titulo })) } },
       migas([['Inicio', `${SITIO}/`], ['Ebooks', `${SITIO}/ebooks`]]),
     ],
-    cuerpo: `<main><h1>${venta.length} ebooks para aprender y cuidar mejor</h1><p>Farmacología clínica, calidad, marketing farmacéutico y guías para pacientes, en PDF para leer o imprimir. Pago con Mercado Pago y descarga en tu correo.</p>`
+    cuerpo: `<main><h1>${TIENDA_DE_EBOOKS.encabezado.join(' ')}</h1><p>${TIENDA_DE_EBOOKS.entrada} Pago con Mercado Pago y descarga en tu correo.</p>`
       + [...porArea.entries()].map(([area, lista]) => `<h2>${esc(area)}</h2><ul>${lista.map((e) => `<li><a href="/ebooks/${esc(e.slug)}">${esc(nombre(e))}</a> · ${pesos(e.precio)} COP</li>`).join('')}</ul>`).join('')
       + '</main>',
   }));
@@ -373,7 +374,7 @@ for (const g of GUIAS_VENTA) {
       migas([['Inicio', `${SITIO}/`], [marca.nombre, `${SITIO}${marca.inicio}`], [g.titulo, canonical]]),
     ],
     deSalud: guiaEsDePacientes(g),
-    cuerpo: `<main><h1>${esc(g.h1)}</h1><p>${esc(g.bajada)}</p><h2>¿Te pasa esto?</h2><ul>${g.dolores.map((d) => `<li>${esc(d)}</li>`).join('')}</ul><h2>Al terminar podrás</h2><ul>${g.logros.map((l) => `<li>${esc(l)}</li>`).join('')}</ul>${g.incluye ? `<h2>Qué incluye</h2>${g.incluye.map(([b, it]) => `<h3>${esc(b)}</h3><ul>${it.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}` : ''}<h2>Para quién es</h2><ul>${g.paraQuien.map((p) => `<li>${esc(p)}</li>`).join('')}</ul><p>Formato: ${esc(g.formato)}.</p>${precioVisible(datosDeGuia(g, { canonical, sitio: SITIO }).offers)}<p><a href="${esc(g.venta || g.pago)}">Ver en Hotmart</a></p>${marca.autora ? `<h2>Quién la escribió</h2><p>${esc(marca.autora)}</p>` : ''}${seo ? `<h2>${esCurso(g) ? 'El curso' : 'La guía'}, en pocas palabras</h2><p>${esc(seo.respuesta)}</p>` : ''}${lecturas.length ? `<h3>Empieza gratis: artículos sobre este tema</h3><ul>${lecturas.map((a) => `<li><a href="/articulos/${a.slug}">${esc(a.title)}</a></li>`).join('')}</ul>` : ''}<h2>Preguntas frecuentes</h2>${preguntas.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}${guiasRelacionadas(g, 4).length ? `<h2>Otras guías</h2><ul>${guiasRelacionadas(g, 4).map((r) => `<li><a href="/guia/${r.slug}">${esc(r.titulo)}</a></li>`).join('')}</ul>` : ''}<p><a href="/guias">Ver todas las guías</a></p></main>`,
+    cuerpo: `<main><h1>${esc(g.h1)}</h1><p>${esc(g.bajada)}</p>${g.aviso ? `<p>${esc(g.aviso)}</p>` : ''}<h2>¿Te pasa esto?</h2><ul>${g.dolores.map((d) => `<li>${esc(d)}</li>`).join('')}</ul><h2>Al terminar podrás</h2><ul>${g.logros.map((l) => `<li>${esc(l)}</li>`).join('')}</ul>${g.incluye ? `<h2>Qué incluye</h2>${g.incluye.map(([b, it]) => `<h3>${esc(b)}</h3><ul>${it.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}` : ''}<h2>Para quién es</h2><ul>${g.paraQuien.map((p) => `<li>${esc(p)}</li>`).join('')}</ul><p>Formato: ${esc(g.formato)}.</p>${precioVisible(datosDeGuia(g, { canonical, sitio: SITIO }).offers)}<p><a href="${esc(g.venta || g.pago)}">Ver en Hotmart</a></p>${marca.autora ? `<h2>Quién la escribió</h2><p>${esc(marca.autora)}</p>` : ''}${seo ? `<h2>${esCurso(g) ? 'El curso' : 'La guía'}, en pocas palabras</h2><p>${esc(seo.respuesta)}</p>` : ''}${lecturas.length ? `<h3>Empieza gratis: artículos sobre este tema</h3><ul>${lecturas.map((a) => `<li><a href="/articulos/${a.slug}">${esc(a.title)}</a></li>`).join('')}</ul>` : ''}<h2>Preguntas frecuentes</h2>${preguntas.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}${guiasRelacionadas(g, 4).length ? `<h2>Otras guías</h2><ul>${guiasRelacionadas(g, 4).map((r) => `<li><a href="/guia/${r.slug}">${esc(r.titulo)}</a></li>`).join('')}</ul>` : ''}<p><a href="/guias">Ver todas las guías</a></p></main>`,
   }));
   enSitemap.push({ ruta: `/guia/${g.slug}`, prioridad: '0.8' });
 }

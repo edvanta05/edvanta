@@ -24,7 +24,7 @@ El bictegravir bloquea la integrasa, la enzima con la que el virus inserta su ma
 Según la ficha técnica [1]:
 
 - Se toma por boca un comprimido una vez al día, con o sin comida
-- Los antiácidos y los suplementos de hierro o calcio pueden disminuir su absorción: pregunta cómo separarlos [1]
+- Los antiácidos y suplementos con magnesio o aluminio, y los suplementos de hierro, pueden disminuir su absorción: pregunta cómo separarlos. Los de calcio se pueden tomar a la vez [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -60,6 +60,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Muchos medicamentos, suplementos y productos naturales, como la hierba de San Juan, interactúan con los antirretrovirales: consulta antes de tomar cualquiera [1].
 - Si también tienes hepatitis B, no lo suspendas sin indicación: la hepatitis puede empeorar al dejarlo [1].
 - Puede aumentar el peso, los lípidos o la glucosa: te harán controles periódicos [1].
+- No se recomienda con carbamazepina, fenitoína, fenobarbital ni oxcarbazepina, usados para las convulsiones: avisa si tomas alguno [1].
 
 ## Embarazo y lactancia
 
@@ -94,7 +95,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -110,7 +111,7 @@ Sí, con o sin comida. Lo importante es tomarlo todos los días a una hora parec
 
 Tómala apenas lo recuerdes si han pasado pocas horas; si ya es casi la hora de la siguiente, sáltala. Confirma la pauta con tu equipo y no tomes dosis dobles.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Biktarvy 50 mg/200 mg/25 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1181289001/FT_1181289001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Biktarvy 50 mg/200 mg/25 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1181289001/FT_1181289001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

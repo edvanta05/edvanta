@@ -85,6 +85,7 @@ export default {
         { lista: [
           'La primera dosis se administra en perfusión de 90 minutos; si se tolera, las siguientes pueden pasar a 30 minutos [1].',
           'No se administra en bolo ni por vía subcutánea con esta formulación intravenosa [1].',
+          'Comprobar la etiqueta del vial: no es lo mismo que trastuzumab emtansina ni trastuzumab deruxtecán [1].',
           'En enfermedad metastásica se continúa hasta progresión; en cáncer de mama precoz, durante 1 año o hasta recaída [1].',
           'Si la fracción de eyección del ventrículo izquierdo cae 10 puntos o más y queda por debajo del 50 %, suspender y reevaluar en unas 3 semanas [1].',
           'Si se omite una dosis, el esquema de recuperación depende del tiempo transcurrido; revisar la ficha técnica antes de reprogramar [1].',
@@ -107,6 +108,7 @@ export default {
           'Toxicidad pulmonar: neumonitis, infiltrados, derrame pleural, síndrome de dificultad respiratoria aguda; puede ser grave y ocurrir de forma tardía.',
           'Embarazo: evitar; se han descrito oligohidramnios, hipoplasia renal y pulmonar fetal. Usar anticoncepción eficaz y evitar la lactancia hasta 7 meses después de la última dosis.',
           'No se debe administrar simultáneamente con antraciclinas en el cáncer de mama metastásico ni en la adyuvancia [1].',
+          'Después de terminar el trastuzumab, evitar si es posible las antraciclinas durante 7 meses, porque el medicamento persiste en la sangre [1].',
         ] },
       ],
     },

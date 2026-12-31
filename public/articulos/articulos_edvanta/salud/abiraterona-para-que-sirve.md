@@ -37,6 +37,7 @@ No se usa en caso de [1]:
 - Alergia a la abiraterona
 - Mujeres embarazadas o que puedan estarlo
 - Enfermedad grave del hígado (clase C de Child-Pugh)
+- Tratamiento con radio-223, otro medicamento para el cáncer de próstata
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
@@ -61,6 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te harán controles de presión, potasio y enzimas del hígado, más seguidos al inicio [1].
 - No suspendas la prednisona por tu cuenta [1].
 - Si tienes diabetes, vigila la glucosa con más frecuencia [1].
+- No se recomienda usar espironolactona, y se evitan la hierba de San Juan y algunos anticonvulsivantes, porque interfieren con el tratamiento [1].
 
 ## Embarazo y lactancia
 
@@ -107,7 +109,7 @@ Porque la abiraterona altera otras hormonas de las suprarrenales; la prednisona 
 
 Puede elevar las enzimas del hígado. Por eso se controlan con exámenes, sobre todo en los primeros meses.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Zytiga 500 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/111714003/FT_111714003.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Zytiga 500 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/111714003/FT_111714003.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

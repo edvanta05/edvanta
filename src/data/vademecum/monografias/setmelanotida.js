@@ -85,7 +85,7 @@ export default {
             ['4 en adelante (si la respuesta es insuficiente y 2 mg se tolera)', '3 mg', '0,3 ml'],
           ],
         } },
-        'En niños de 4 a menos de 6 años, y en las demás indicaciones, la ficha define pautas según la edad y el peso [1].',
+        'En niños de 4 a menos de 6 años, y en las demás indicaciones, la ficha define pautas según la edad y el peso. En la insuficiencia renal grave el escalado es más lento y empieza con dosis menores [1].',
       ],
     },
     {
@@ -95,10 +95,12 @@ export default {
         'La única contraindicación es la hipersensibilidad a los principios activos o a los excipientes [1]. Advertencias [1]:',
         { lista: [
           'Pigmentación de la piel: aumenta la pigmentación generalizada y oscurece los lunares previos; se recomienda una exploración de toda la piel antes de iniciar y una vez al año.',
+          'Enfermedad renal terminal: no debe administrarse; no se ha estudiado.',
           'Frecuencia cardiaca y presión arterial: controlarlas en cada visita, al menos cada 6 meses.',
           'Erecciones espontáneas: si una erección dura más de 4 horas, se requiere atención de urgencia por posible priapismo.',
           'Depresión: supervisarla en cada visita y considerar suspender si aparecen pensamientos o conductas suicidas.',
           'Obesidad hipotalámica con diabetes insípida central: riesgo de hipernatremia e hipovolemia, con vigilancia estrecha.',
+          'Obesidad hipotalámica con riesgo de insuficiencia suprarrenal: evaluar la función suprarrenal antes de iniciar; si ya existe, reponer glucocorticoides antes y vigilar fatiga, hipotensión, hipoglucemia y náuseas.',
           'Medicamentos concomitantes que puedan afectarse por cambios en el peso, el metabolismo, el cortisol o el estado nutricional: vigilarlos.',
           'Contiene alcohol bencílico, que podría acumularse y producir acidosis metabólica; se advierte en el embarazo y la lactancia.',
         ] },
@@ -127,7 +129,7 @@ export default {
       titulo: 'Embarazo y lactancia',
       bloques: [
         { lista: [
-          'Embarazo: no hay datos en humanos. En conejas gestantes, la menor ingesta materna causó efectos embriofetales. Como precaución, no se inicia en el embarazo ni si la paciente intenta quedar en embarazo [1].',
+          'Embarazo: no hay datos en humanos. En conejas gestantes, la menor ingesta materna causó efectos embriofetales. Como precaución, no se inicia en el embarazo ni si la paciente intenta quedar en embarazo. Si el embarazo ocurre durante el tratamiento, el médico decide: puede mantenerse con peso estable; si se sigue perdiendo peso, se suspende o se baja la dosis [1].',
           'Lactancia: se decide entre suspender la lactancia o el tratamiento según el beneficio para el niño y para la madre, con advertencia sobre el alcohol bencílico [1].',
         ] },
       ],

@@ -101,12 +101,12 @@ export default {
       bloques: [
         'La única contraindicación de la ficha técnica es la hipersensibilidad al principio activo o a los excipientes [1]. Las advertencias concentran el riesgo:',
         { lista: [
-          'Cetoacidosis diabética: puede aparecer con glucosa solo moderadamente elevada. Suspender ante náuseas, vómitos, dolor abdominal, sed intensa, disnea, confusión o fatiga inusual, y valorar cetonas [1].',
+          'Cetoacidosis diabética: puede aparecer con glucosa solo moderadamente elevada. Suspender ante náuseas, vómitos, dolor abdominal, sed intensa, disnea, confusión o fatiga inusual, valorar cetonas y buscar atención urgente. También se interrumpe si hay hospitalización por cirugía mayor o enfermedad aguda grave, y no se reinicia tras una cetoacidosis salvo que otra causa esté clara y resuelta [1].',
           'Depleción de volumen e hipotensión: vigilar en personas mayores, con diuréticos o con enfermedad cardiovascular; suspender temporalmente si hay pérdidas digestivas [1].',
           'Infecciones genitales por hongos y del tracto urinario, incluidas pielonefritis y urosepsis [1].',
           'Fascitis necrosante del perineo (gangrena de Fournier): rara, grave y potencialmente mortal; requiere cirugía y antibióticos urgentes [1].',
           'Amputaciones de miembros inferiores: se observó un aumento con otro inhibidor de SGLT2; recomendar cuidado de los pies [1].',
-          'Lesión hepática, aumento del hematocrito y cambios iniciales de creatinina [1].',
+          'Aumento del hematocrito y cambios iniciales de creatinina [1].',
           'La glucosa en orina será positiva por el mecanismo de acción [1].',
         ] },
       ],
@@ -121,6 +121,7 @@ export default {
             ['Diuréticos tiazídicos o del asa', 'Aumentan el riesgo de deshidratación e hipotensión', 'Vigilar la volemia y ajustar [1]'],
             ['Insulina y sulfonilureas', 'Aumentan el riesgo de hipoglucemia', 'Considerar reducir la dosis del secretagogo o de la insulina [1]'],
             ['Rifampicina y otros inductores', 'Reducen la exposición a dapagliflozina de forma modesta', 'No se recomienda ajuste de dosis; vigilar el control [1]'],
+            ['Litio', 'Puede aumentar su excreción renal y bajar sus niveles', 'Medir el litio con más frecuencia al iniciar o cambiar la dosis [1]'],
             ['Metformina, pioglitazona, sitagliptina, glimepirida, hidroclorotiazida, bumetanida, valsartán o simvastatina', 'No alteran de forma clínicamente significativa la farmacocinética', 'No requiere ajuste [1]'],
           ],
         } },
@@ -133,10 +134,10 @@ export default {
       bloques: [
         'Las reacciones más frecuentes en los estudios de diabetes tipo 2 fueron las infecciones genitales [1].',
         { lista: [
-          'Frecuentes: vulvovaginitis, balanitis y otras infecciones genitales; infección urinaria; hipoglucemia en combinación con insulina o sulfonilurea; aumento de la micción; disuria; sed; estreñimiento; prurito; exantema; aumento de lípidos, creatinina y hematocrito.',
-          'Poco frecuentes: hipovolemia, hipotensión, disuria y otras reacciones urinarias.',
-          'Raras: fascitis necrosante del perineo, cetoacidosis, nefritis tubulointersticial, angioedema.',
-          'Frecuencia no conocida: lesión hepática y otras reacciones poscomercialización.',
+          'Muy frecuentes: hipoglucemia en combinación con insulina o sulfonilurea. Frecuentes: vulvovaginitis, balanitis y otras infecciones genitales; infección urinaria; mareo; erupción; dolor de espalda; disuria; poliuria; dislipidemia; aumento del hematocrito.',
+          'Poco frecuentes: depleción de volumen, sed, estreñimiento, sequedad de boca, nicturia, infección por hongos, prurito genital, aumento de la creatinina y la urea al inicio, pérdida de peso.',
+          'Raras: cetoacidosis diabética.',
+          'Muy raras: fascitis necrosante del perineo, angioedema, nefritis tubulointersticial.',
         ] },
         'En los estudios DAPA-HF y DELIVER el perfil de seguridad fue consistente con el observado en diabetes [1,3,4].',
       ],

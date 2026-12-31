@@ -5,7 +5,7 @@ El fumarato de dimetilo es un inmunomodulador oral para la esclerosis múltiple.
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en neurología.
 > - Los más frecuentes son el enrojecimiento de la piel con calor (rubefacción, en el 35 %), la diarrea, las náuseas y el dolor abdominal.
-> - Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, se usa en el embarazo solo si es claramente necesario.
+> - Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, es preferible evitarlo en el embarazo y se usa solo si es claramente necesario.
 
 ## Para qué sirve el fumarato de dimetilo
 
@@ -51,6 +51,7 @@ Busca atención de inmediato si tienes [1]:
 - Confusión, cambios en la forma de pensar, pérdida de memoria, debilidad nueva de un lado, torpeza o cambios en la visión que empeoran durante días o semanas: pueden ser signos de leucoencefalopatía multifocal progresiva (LMP), una infección rara del cerebro. Avisa aunque creas que es un brote
 - Fiebre, escalofríos, tos persistente, ardor al orinar o cualquier signo de infección
 - Ronchas, hinchazón de la cara o dificultad para respirar
+- Piel u ojos amarillos, orina oscura o cansancio intenso
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -59,10 +60,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Tomarlo con comida reduce el enrojecimiento y las molestias digestivas [1].
 - Te harán hemogramas para vigilar los linfocitos, y controles de riñón e hígado [1].
 - Avisa si aparecen ampollas dolorosas en una franja de la piel (herpes zóster) [1].
+- No te apliques vacunas vivas durante el tratamiento, salvo que el neurólogo lo indique [1].
 
 ## Embarazo y lactancia
 
-Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, se usa en el embarazo solo si es claramente necesario. Se desconoce si pasa a la leche; la decisión se toma con el neurólogo [1].
+Hay datos de entre 300 y 1.000 embarazos expuestos; como medida de precaución, es preferible evitarlo en el embarazo y se usa solo si es claramente necesario. Se desconoce si pasa a la leche; la decisión se toma con el neurólogo [1].
 
 ## Cómo se guarda
 
@@ -109,7 +111,7 @@ Sí, con alimentos mejora la tolerancia.
 
 Porque puede bajarlos. Si bajan mucho por largo tiempo aumenta el riesgo de infecciones, incluida la LMP.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tecfidera 120 mg cápsulas duras gastrorresistentes, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/113837001/FT_113837001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tecfidera 120 mg cápsulas duras gastrorresistentes [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/113837001/FT_113837001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

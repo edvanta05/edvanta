@@ -42,6 +42,7 @@ Está contraindicado en [1]:
 - Tratamiento con inhibidores de la MAO o en los 14 días siguientes.
 - Epilepsia no controlada.
 - Tratamiento del síndrome de abstinencia a opiáceos.
+- Hipersensibilidad al tramadol o a los excipientes.
 
 Advertencias: tolerancia, dependencia física y psicológica y trastorno por consumo de opioides; depresión respiratoria con dosis altas o con depresores centrales; convulsiones con dosis altas o fármacos que bajan el umbral convulsivo; síndrome serotoninérgico, incluso en monoterapia; toxicidad en metabolizadores ultrarrápidos del CYP2D6; y sedación, coma o muerte con benzodiacepinas [1].
 
@@ -102,3 +103,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Tramadol](/vademecum/tramadol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tramadol Normon 50 mg cápsulas duras EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63910/FT_63910.html](https://cima.aemps.es/cima/dochtml/ft/63910/FT_63910.html)

@@ -159,7 +159,7 @@ describe('slugs de curso · base de datos y rutas', () => {
     // Curso propio: su búsqueda principal con «online gratis» en el título
     // (api/lib/seo-cursos-propios.js) y la promesa verdadera en la descripción.
     expect(html).toContain('<title>Curso de farmacoterapia en diabetes online gratis | Edvanta</title>');
-    expect(html).toContain('Gratis, a tu ritmo y con certificado verificable." />');
+    expect(html).toContain('con seguimiento farmacoterapéutico. Con certificado." />');
     expect(html).toContain('<link rel="canonical" href="https://edvanta.test/curso-de-farmacoterapia-de-la-diabetes"');
     expect(html).toContain('<meta property="og:url" content="https://edvanta.test/curso-de-farmacoterapia-de-la-diabetes"');
     expect(html).toContain('"@type":"Course"');
@@ -301,7 +301,7 @@ describe('slugs de curso · base de datos y rutas', () => {
     const r = await pedir('/api/paginas/catalogo');
     expect(r.status).toBe(200);
     const html = await r.text();
-    expect(html).toContain('<title>Cursos online de farmacia, calidad y regulatorios | Edvanta</title>');
+    expect(html).toContain('<title>Cursos de farmacia y capacitaciones online | Edvanta</title>');
     expect(html).toContain('<link rel="canonical" href="https://edvanta.test/cursos" />');
     expect(html).toContain('href="/curso-de-farmacoterapia-de-la-diabetes"');
     expect(html).toContain('href="/curso-de-farmacologia-cardiovascular-en-edutin"');

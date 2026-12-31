@@ -54,7 +54,7 @@ Es activa frente a Treponema pallidum, Streptococcus pyogenes y otros estreptoco
 | --- | --- |
 | Absorción | Intramuscular; liberación lenta desde el depósito [1] |
 | Concentración máxima | A las 12 a 24 horas de la inyección [1] |
-| Unión a proteínas | Alta [1] |
+| Unión a proteínas | Aproximadamente 60 % [1] |
 | Metabolismo | Hepático parcial [1] |
 | Semivida | La sal de depósito mantiene niveles detectables durante 2 a 4 semanas [1] |
 | Eliminación | Renal [1] |
@@ -98,3 +98,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Penicilina benzatínica](/vademecum/penicilina-benzatinica), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Bicillin L-A (penicillin G benzathine) injection, suspension [Internet]. Bethesda (MD): NLM; [actualizado 12 dic 2024; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04)

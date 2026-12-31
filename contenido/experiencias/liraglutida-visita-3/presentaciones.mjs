@@ -127,18 +127,19 @@ export const CARDIOVASCULAR = [
           'En diabetes tipo 2 con alto riesgo cardiovascular, redujo un 13 % los eventos cardiovasculares mayores.',
           'Redujo la muerte cardiovascular y la muerte por cualquier causa.',
           'Siempre con la población, la dosis de hasta 1,8 mg y el seguimiento de 3,5 a 5 años.',
+          'Indicación del INVIMA: reducir el riesgo de muerte cardiovascular en adultos con diabetes tipo 2 y alto riesgo, junto con otras medidas.',
         ],
-        fuentes: [2],
+        fuentes: [2, 7],
       },
       {
         titulo: 'No se puede decir',
         tono: 'alerta',
         puntos: [
-          'Que reduce los infartos por sí solos.',
+          'Que reduce los infartos o los ataques cerebrovasculares no fatales: el INVIMA aclara que no se ha demostrado.',
           'Que el beneficio es igual en todo paciente con diabetes, tenga o no enfermedad cardiovascular.',
           'Que protege la retina.',
         ],
-        fuentes: [1, 2],
+        fuentes: [1, 2, 7],
       },
       {
         titulo: 'El producto para el peso es otra historia',
@@ -163,7 +164,7 @@ export const CARDIOVASCULAR = [
         puntos: [
           'Población: adultos con diabetes tipo 2 y alto riesgo cardiovascular.',
           'Resultado: cociente de 0,87 en eventos mayores; 1,9 puntos menos en absoluto.',
-          'Límite: el infarto solo no fue significativo.',
+          'Límite: el infarto y el ataque cerebrovascular no fatales, por separado, no fueron significativos.',
         ],
         nota: 'Una frase con población, número y límite es verificable. Es la que un médico respeta.',
         fuentes: [2],
@@ -183,7 +184,7 @@ export const PESO = [
         titulo: 'Paso 1. Ubicar el punto de partida',
         puntos: [
           'Cuatro semanas de escalada: 0,6, 1,2, 1,8 y 2,4 mg.',
-          'Las 12 semanas se cuentan desde que el paciente está en 3,0 mg o en su dosis máxima tolerada.',
+          'Las 12 semanas se cuentan desde que el paciente adulto está en 3,0 mg.',
         ],
         fuentes: [2],
       },
@@ -191,19 +192,19 @@ export const PESO = [
         titulo: 'Paso 2. Calcular la respuesta',
         puntos: [
           'Adultos: porcentaje de peso perdido frente al peso inicial.',
-          'Niños y adolescentes: porcentaje de reducción del índice de masa corporal o de su puntaje z.',
+          'Menores de 18 años: la dosis de 3,0 mg no está aprobada en Colombia.',
         ],
-        nota: 'Ejemplo: de 100 a 97 kilos es un 3 %. De un índice de 35 a 34 es un 2,9 %.',
-        fuentes: [2],
+        nota: 'Ejemplo: de 100 a 97 kilos es un 3 %.',
+        fuentes: [2, 3],
       },
       {
         titulo: 'Paso 3. Comparar con el umbral',
         tono: 'alerta',
         puntos: [
           'Adultos: menos del 5 % del peso, la ficha indica suspender.',
-          'Menores de edad: menos del 4 % del índice o del puntaje z, suspender y reevaluar.',
+          'El INVIMA fija la misma regla en Colombia.',
         ],
-        fuentes: [2],
+        fuentes: [2, 3],
       },
       {
         titulo: 'Paso 4. Explicar lo que predice',
@@ -268,23 +269,26 @@ export const PESO = [
         fuentes: [2],
       },
       {
-        titulo: 'Adolescentes',
+        titulo: 'Adolescentes: uso no aprobado en Colombia',
+        tono: 'alerta',
         puntos: [
+          'El INVIMA limitó la dosis de 3,0 mg a mayores de 18 años. La ficha europea sí los incluye.',
           '251 adolescentes de 12 a 17 años, 56 semanas.',
           'El 43,25 % redujo su índice al menos un 5 %, frente al 18,73 %.',
           'Sin efectos sobre el crecimiento ni la pubertad; al suspender, el índice volvió a subir.',
         ],
-        fuentes: [2],
+        fuentes: [2, 3],
       },
       {
-        titulo: 'Niños de 6 a 11 años',
+        titulo: 'Niños de 6 a 11 años: uso no aprobado en Colombia',
+        tono: 'alerta',
         puntos: [
           'SCALE Kids: 82 niños, 56 semanas.',
           'Índice de masa corporal: menos 5,8 % con liraglutida y más 1,6 % con placebo.',
           'Efectos digestivos en el 80 % frente al 54 %; eventos serios en el 12 % frente al 8 %.',
         ],
-        nota: 'Cada producto tiene las indicaciones de su propio registro sanitario: no todos tienen indicación en menores de edad.',
-        fuentes: [3],
+        nota: 'Es evidencia para entender una pregunta, no un uso para ofrecer.',
+        fuentes: [3, 4],
       },
       {
         titulo: 'Frente a la semaglutida',
@@ -293,7 +297,7 @@ export const PESO = [
           'El 10 % o más lo perdieron el 70,9 % frente al 25,6 %.',
           'Efectos digestivos parecidos; abandonaron el 13,5 % y el 27,6 %.',
         ],
-        fuentes: [4],
+        fuentes: [5],
       },
       {
         titulo: 'El lugar en la clase',
@@ -302,7 +306,7 @@ export const PESO = [
           'Índice de masa corporal frente a placebo: liraglutida menos 2,00; semaglutida menos 4,20; tirzepatida menos 6,50.',
           'La OMS recomienda de forma condicional estas terapias a largo plazo en adultos, excepto en el embarazo.',
         ],
-        fuentes: [1, 6],
+        fuentes: [1, 7],
       },
       {
         titulo: 'Al suspender, el peso vuelve',
@@ -313,7 +317,7 @@ export const PESO = [
           'El 60 % de lo perdido vuelve al año; se estabilizaría en el 75,3 %.',
           'La curva fue parecida con liraglutida, semaglutida y tirzepatida.',
         ],
-        fuentes: [8, 9],
+        fuentes: [9, 10],
       },
       {
         titulo: 'La respuesta honesta',
@@ -323,7 +327,7 @@ export const PESO = [
           'La regla de las 12 semanas evita seguir un tratamiento que no sirve.',
         ],
         nota: 'Reconocer el lugar real del medicamento es lo que hace creíble al visitador.',
-        fuentes: [2, 4, 9],
+        fuentes: [2, 5, 10],
       },
     ],
   },

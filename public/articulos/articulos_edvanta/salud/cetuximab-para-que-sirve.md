@@ -62,6 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Usa protector solar y evita el sol directo: el cetuximab puede empeorar las reacciones de la piel [1].
 - Hidrata la piel y pregunta por tratamientos preventivos de la erupción.
 - Te controlarán el magnesio y otros electrolitos en sangre [1].
+- Avisa si eres alérgico a la carne roja o has tenido reacciones a picaduras de garrapatas: el riesgo de una reacción alérgica grave es mucho mayor [1].
 
 ## Embarazo y lactancia
 
@@ -108,7 +109,7 @@ Es un gen del tumor. Si tiene mutaciones, el cetuximab no funciona en cáncer co
 
 Sí, la hipomagnesemia es frecuente. Se controla en sangre y se repone si hace falta.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Erbitux 5 mg/ml solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/04281003/FT_04281003.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Erbitux 5 mg/ml solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/04281003/FT_04281003.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

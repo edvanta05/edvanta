@@ -56,6 +56,7 @@ Busca atención de inmediato si tienes [1]:
 - Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
 - Erupción extensa, ampollas o llagas en la boca
 - Debilidad muscular, dolor en el pecho, palpitaciones o confusión
+- Escalofríos, fiebre, ronchas, mareo o dificultad para respirar durante la infusión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -111,7 +112,7 @@ La fiebre está entre sus efectos frecuentes, pero también puede ser signo de i
 
 Depende del tumor y de la respuesta: puede ser un tiempo fijo o mientras haya beneficio y se tolere.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tecentriq 1200 mg concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1171220001/FT_1171220001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tecentriq 1200 mg concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171220001/FT_1171220001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

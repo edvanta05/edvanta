@@ -42,6 +42,9 @@ Contraindicada en [1]:
 - Infecciones víricas agudas: varicela, herpes simple, herpes zóster.
 - Tuberculosis latente o manifiesta.
 - Desde 8 semanas antes hasta 2 semanas después de una vacunación.
+- Salvo tratamiento sustitutivo o de urgencia: úlcera gástrica o duodenal, trastorno psiquiátrico conocido, glaucoma, queratitis herpética, linfadenopatía tras la vacuna BCG, infección bacteriana, micosis sistémica y poliomielitis.
+
+Advertencias: la retirada es gradual para evitar la insuficiencia suprarrenal aguda; en niños hay riesgo de retraso del crecimiento y de pancreatitis; puede ocultar o activar infecciones, y quien no ha tenido varicela debe evitar el contacto con enfermos; puede dar positivo en controles de dopaje [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -50,11 +53,12 @@ Contraindicada en [1]:
 | Medicamento o alimento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Carbamazepina, fenitoína, fenobarbital, rifampicina | Menos efecto del corticoide | Vigilar la respuesta [1] |
-| Ketoconazol, ritonavir, cobicistat, claritromicina | Más efecto y más reacciones adversas | Vigilar [1] |
+| Ketoconazol, ritonavir, cobicistat, claritromicina | Más efecto y más reacciones adversas | Evitar, salvo que el beneficio supere el riesgo; en ese caso, vigilar [1] |
 | AINE, salicilatos, alcohol | Más riesgo digestivo | Evitar o proteger [1] |
 | Diuréticos que eliminan potasio, digitálicos, anfotericina B | Hipopotasemia | Vigilar potasio [1] |
 | Anticoagulantes orales, antidiabéticos | Cambia su efecto | Vigilar INR y glucemia [1] |
 | Zumo de pomelo | Puede aumentar su concentración | Evitarlo [1] |
+| Vacunas | Menos respuesta; las de virus vivos pueden causar infección | Aplazar la vacunación [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -66,12 +70,13 @@ Frecuentes [1]:
 - Hiperglucemia, retención de sodio y agua, hipopotasemia e hipertensión.
 - Atrofia de la piel, estrías, acné, equimosis y retraso de la cicatrización.
 - Osteoporosis.
+- Menos frecuentes: infecciones, úlcera péptica, glaucoma y cataratas, diabetes, supresión suprarrenal, debilidad muscular y retraso del crecimiento en niños.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo y lactancia: la ficha técnica no recomienda su uso [1].
+- Embarazo y lactancia: la ficha técnica no recomienda su uso; en el embarazo, solo si es absolutamente necesario [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -100,3 +105,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Prednisolona](/vademecum/prednisolona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Estilsona 7 mg/ml gotas orales en suspensión [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/47546/FT_47546.html](https://cima.aemps.es/cima/dochtml/ft/47546/FT_47546.html)

@@ -17,6 +17,7 @@ const interestOptions = [
   ['examenes', 'Exámenes y seguimiento'],
   ['yodoterapia', 'Yodoterapia I-131'],
   ['bienestar', 'Bienestar emocional y organización'],
+  ['sin-especificar', 'Prefiero no decirlo'],
 ];
 
 export default function FstLeadForm({ selectedInterest = '', recommendation = '', compact = false }) {
@@ -84,7 +85,7 @@ export default function FstLeadForm({ selectedInterest = '', recommendation = ''
       setStatus('success');
       sessionStorage.setItem(LEAD_SESSION_KEY, '1');
       rememberLeadEmail(form.email);
-      trackEvent('lead_form_submit', { interest: form.interest, form: 'checklist_levotiroxina' });
+      trackEvent('lead_form_submit', { form: 'checklist_levotiroxina' });
       trackEvent('free_resource_download', { resource: 'checklist_levotiroxina' });
       trackLeadEvent('free_guide_requested', {
         email: form.email,
@@ -171,7 +172,7 @@ export default function FstLeadForm({ selectedInterest = '', recommendation = ''
           />
         </label>
         <label className="text-sm font-medium text-edvanta-deep">
-          Principal interés
+          Tema que te interesa
           <select
             required
             value={form.interest}
@@ -205,7 +206,7 @@ export default function FstLeadForm({ selectedInterest = '', recommendation = ''
           className="mt-1 h-4 w-4 rounded border-edvanta-strong text-edvanta-blue focus:ring-edvanta-blue"
         />
         <span>
-          He leído y autorizo el tratamiento de mis datos para recibir el recurso solicitado y comunicaciones educativas de Feliz Sin Tiroides. Consulta la{' '}
+          He leído y autorizo el tratamiento de mis datos para recibir el recurso solicitado y comunicaciones educativas de Feliz Sin Tiroides. El tema que elijo puede revelar mi salud: autorizo de forma expresa su uso para ese fin y sé que no estoy obligado a darlo. Consulta la{' '}
           <a href={PRIVACY_POLICY_URL} className="font-semibold text-edvanta-blue underline underline-offset-2">política de privacidad</a>.
         </span>
       </label>

@@ -52,7 +52,7 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicada en hipersensibilidad a la cetirizina, a la hidroxizina o a derivados piperazínicos, y en la enfermedad renal terminal [FT].',
-    { alerta: { tono: 'medio', titulo: 'Precauciones', texto: 'Retención urinaria (lesión medular, hiperplasia prostática), epilepsia o riesgo de convulsiones y consumo de alcohol [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Precauciones', texto: 'Retención urinaria (lesión medular, hiperplasia prostática), epilepsia o riesgo de convulsiones y consumo de alcohol. Suspenderla 3 días antes de una prueba cutánea de alergia, porque la altera [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Picor al suspender', texto: 'Al dejarla puede aparecer prurito o urticaria, a veces intensos [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [

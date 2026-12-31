@@ -47,8 +47,9 @@ No todas las personas los presentan. Si un efecto te molesta, coméntalo con tu 
 
 Busca atención de inmediato si tienes [1]:
 
-- Dos o más de estos síntomas juntos: fiebre, erupción, náuseas, vómito, diarrea, dolor abdominal, cansancio intenso, tos o falta de aire. Puede ser una reacción de hipersensibilidad: suspende y consulta de inmediato
+- Una erupción en la piel, aunque sea el único síntoma, o dos o más de estos juntos: fiebre; náuseas, vómito, diarrea o dolor abdominal; cansancio intenso o malestar; tos, dolor de garganta o falta de aire. Puede ser una reacción de hipersensibilidad: contacta de inmediato a tu médico o ve a urgencias, donde te dirán si debes suspenderlo
 - Fiebre, ganglios inflamados o síntomas de una infección en las primeras semanas: al recuperarse, las defensas pueden reaccionar contra infecciones ocultas
+- Dolor en el pecho o síntomas de infarto
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -58,6 +59,8 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Lleva la tarjeta de alerta que viene con el medicamento [1].
 - Tómalo todos los días y no lo suspendas por tu cuenta: los olvidos frecuentes permiten que el virus se vuelva resistente [1].
 - Puede aumentar el peso, los lípidos o la glucosa: te harán controles periódicos [1].
+- Si dejaste de tomarlo por cualquier motivo, no lo reinicies por tu cuenta: consulta primero, porque puede aparecer una reacción grave en pocas horas [1].
+- Algunos estudios lo relacionan con más infartos: cuéntale a tu médico si fumas o tienes presión alta, diabetes, colesterol alto o enfermedad del corazón [1].
 
 ## Embarazo y lactancia
 
@@ -88,7 +91,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -104,7 +107,7 @@ Consulta de inmediato. Si es una reacción de hipersensibilidad, se suspende y n
 
 Sí, existe en combinaciones con lamivudina y con dolutegravir, entre otras.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ziagen 20 mg/ml solución oral, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/99112002/FT_99112002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ziagen 20 mg/ml solución oral [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99112002/FT_99112002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

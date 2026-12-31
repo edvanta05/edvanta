@@ -4,8 +4,8 @@ La combinación de sofosbuvir y velpatasvir es un tratamiento oral contra la hep
 > - Sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años.
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en hepatología o infectología.
-> - En los estudios clínicos no se identificaron reacciones adversas propias del medicamento.
-> - Hay pocos datos en el embarazo; planea el tratamiento con tu médico.
+> - Lo más frecuente es dolor de cabeza, cansancio y náuseas; también puede causar erupción y, con menos frecuencia, hinchazón de la cara o la garganta.
+> - Hay pocos datos y, como precaución, no se recomienda en el embarazo; planea el tratamiento con tu médico.
 
 ## Para qué sirve la combinación de sofosbuvir y velpatasvir
 
@@ -39,7 +39,7 @@ Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o pr
 
 ## Efectos secundarios
 
-En los estudios clínicos no se identificaron reacciones adversas propias del medicamento. Las molestias que se describen con más frecuencia son el dolor de cabeza, el cansancio y las náuseas [1].
+Las molestias que se describen con más frecuencia son el dolor de cabeza, el cansancio y las náuseas, y en los estudios aparecieron con una frecuencia parecida con placebo. También puede causar erupción y, con menos frecuencia, hinchazón de la cara o la garganta (angioedema) [1].
 
 No todas las personas los presentan. Si un efecto te molesta, coméntalo con tu equipo tratante: muchas veces se puede manejar sin suspender el tratamiento.
 
@@ -50,6 +50,7 @@ Busca atención de inmediato si tienes [1]:
 - Latidos muy lentos, mareo intenso, desmayo o dolor en el pecho, sobre todo si tomas amiodarona
 - Piel u ojos amarillos, orina oscura o confusión
 - Mareo o temblor por glucosa baja, si tienes diabetes
+- Erupción con ampollas o descamación, o hinchazón de la cara, los labios o la garganta
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -62,7 +63,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Hay pocos datos en el embarazo; planea el tratamiento con tu médico. Se desconoce si pasa a la leche humana; en animales sí pasa, y la decisión se toma con el médico. Si se combina con ribavirina, el embarazo debe evitarse con métodos eficaces [1].
+Hay pocos datos y, como precaución, no se recomienda en el embarazo; planea el tratamiento con tu médico. No se debe usar durante la lactancia. Si se combina con ribavirina, el embarazo debe evitarse con métodos eficaces [1].
 
 ## Cómo se guarda
 
@@ -91,7 +92,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -107,7 +108,7 @@ Sí. Curarse no da inmunidad: evita las conductas de riesgo de transmisión.
 
 Los antiácidos y los protectores gástricos bajan la absorción del velpatasvir. Consulta antes de usarlos para separar los horarios o elegir otro.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Epclusa 400 mg/100 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1161116001/FT_1161116001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Epclusa 400 mg/100 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1161116001/FT_1161116001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

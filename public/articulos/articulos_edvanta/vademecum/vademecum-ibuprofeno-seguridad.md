@@ -40,9 +40,12 @@ Está contraindicado en [1]:
 
 - Asma, rinitis, urticaria o angioedema tras ácido acetilsalicílico u otros AINE.
 - Úlcera o hemorragia digestiva activa o recidivante, o previa por AINE.
+- Insuficiencia renal grave o hepática grave.
 - Insuficiencia cardiaca grave (NYHA IV) y tendencia aumentada al sangrado.
 - Deshidratación grave por vómito, diarrea o poca ingesta de líquidos.
 - Tercer trimestre del embarazo.
+
+Advertencias: puede enmascarar los síntomas de una infección; evitarlo en la varicela, por el riesgo de infección grave de la piel; más hemorragia digestiva en personas mayores; pequeño aumento del riesgo de infarto o ictus con dosis altas; reacciones cutáneas graves; y precaución en asma, enfermedad cardiaca, hepática o renal y con diuréticos [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -53,8 +56,13 @@ Está contraindicado en [1]:
 | Ácido acetilsalicílico a dosis bajas | Puede reducir su efecto antiagregante | Evitar el uso habitual conjunto [1] |
 | Warfarina, antiagregantes, ISRS, corticoides | Más hemorragia o úlcera | Evitar o vigilar [1] |
 | Otros AINE, incluidos coxibs | Más úlcera y hemorragia | No combinar [1] |
-| IECA, betabloqueadores, diuréticos | Menos efecto antihipertensivo y riesgo renal | Vigilar presión y función renal [1] |
-| Litio, metotrexato, digoxina, fenitoína | Aumentan sus niveles | Vigilar [1] |
+| IECA, ARA-II, betabloqueadores, diuréticos | Menos efecto antihipertensivo y riesgo renal; con ahorradores de potasio sube el potasio | Vigilar presión, función renal y potasio [1] |
+| Digoxina, fenitoína | Aumentan sus niveles | Vigilar [1] |
+| Metotrexato | Sube el metotrexato y su toxicidad | Evitar con dosis altas de metotrexato; con dosis bajas, vigilar el hemograma y la función renal [1] |
+| Litio | Sube el litio | Evitar, salvo que se controlen los niveles [1] |
+| Ciclosporina, tacrolimus | Más riesgo de daño renal | Vigilar de cerca la función renal [1] |
+| Sulfonilureas | Pueden causar hipoglucemia | Vigilar la glucemia [1] |
+| Voriconazol, fluconazol | Casi duplican la exposición al ibuprofeno | Considerar una dosis menor de ibuprofeno [1] |
 | Quinolonas | Más riesgo de convulsiones | Precaución [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -100,3 +108,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Ibuprofeno](/vademecum/ibuprofeno), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ibuprofeno Cinfamed 400 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html](https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html)

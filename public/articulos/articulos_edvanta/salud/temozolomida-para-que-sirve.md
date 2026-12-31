@@ -26,7 +26,7 @@ Según la ficha técnica [1]:
 
 - Se toma por boca, en la dosis y los días que define el oncólogo según la fase del tratamiento
 - Las cápsulas se tragan enteras con agua, sin abrir ni masticar
-- Se toma siempre en las mismas condiciones respecto a las comidas, como indique tu equipo [1]
+- Se toma en ayunas [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No debe usarse en el embarazo. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unos meses después; los hombres también deben evitar engendrar un hijo. La lactancia debe interrumpirse [1].
+No debe usarse en el embarazo. Se debe usar anticoncepción eficaz durante el tratamiento y después: al menos 6 meses las mujeres y al menos 3 meses los hombres. La lactancia debe interrumpirse [1].
 
 ## Temozolomida en Colombia
 
@@ -101,7 +101,7 @@ Porque durante la fase combinada con radioterapia aumenta el riesgo de una neumo
 
 No tomes otra ese día. Sigue con la dosis siguiente y avisa a tu equipo.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Temodal 100 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/98096015/FT_98096015.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Temodal 100 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/98096015/FT_98096015.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

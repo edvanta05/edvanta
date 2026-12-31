@@ -40,7 +40,7 @@ El celecoxib es un coxib de administración oral. La ficha técnica lo contraind
 
 Se une en un 97 % a las proteínas plasmáticas y su absorción aumenta cerca de un 20 % con comidas ricas en grasas [1].
 
-La selectividad reduce las complicaciones digestivas frente a los AINE clásicos, pero la ficha técnica advierte un aumento de eventos cardiovasculares graves, sobre todo infarto, por lo que se usa la dosis eficaz más baja durante el menor tiempo [1,4].
+La selectividad reduce las complicaciones digestivas frente a los AINE clásicos, pero la ficha técnica advierte un aumento de eventos cardiovasculares graves, sobre todo infarto, por lo que se usa la dosis eficaz más baja durante el menor tiempo [1,2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -100,3 +100,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Celecoxib](/vademecum/celecoxib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Celecoxib Cinfa 200 mg cápsulas duras EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/78565/FT_78565.html](https://cima.aemps.es/cima/dochtml/ft/78565/FT_78565.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).

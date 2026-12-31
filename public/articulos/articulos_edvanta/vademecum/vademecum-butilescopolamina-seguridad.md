@@ -39,9 +39,12 @@ La seguridad de Butilescopolamina (hioscina) se lee junto a su clase (Antiespasm
 Contraindicada en [1]:
 
 - Glaucoma de ángulo estrecho no tratado.
-- Hiperplasia prostática o retención urinaria por enfermedad uretroprostática.
+- Hipertrofia prostática y retención urinaria por patología uretroprostática.
 - Estenosis mecánica digestiva, estenosis de píloro, íleo paralítico u obstructivo y megacolon.
 - Taquicardia y miastenia grave.
+- Hipersensibilidad al principio activo o a algún excipiente.
+
+Si el dolor abdominal es grave, de origen desconocido o se acompaña de fiebre, vómito, cambios en las deposiciones, dolor a la palpación, hipotensión, desmayo o sangre en las heces, hay que consultar de inmediato [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -66,7 +69,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo y lactancia: evitar como precaución por datos limitados [1].
+- Embarazo: evitar como precaución por datos limitados [1].
+- Lactancia: los anticolinérgicos pueden inhibirla y no se excluye riesgo para el lactante; decidir caso a caso [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -95,3 +99,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Butilescopolamina (hioscina)](/vademecum/butilescopolamina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Buscapina 10 mg comprimidos recubiertos [Internet]. Madrid: AEMPS; revisión del texto: octubre de 2026 [citado 2 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/18221/FT_18221.html](https://cima.aemps.es/cima/dochtml/ft/18221/FT_18221.html)

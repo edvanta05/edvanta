@@ -172,7 +172,7 @@ La ficha técnica cuenta el consumo abundante de alcohol entre los factores que 
 - [Alimentos para bajar el colesterol](/articulos/alimentos-para-bajar-el-colesterol)
 - [Rosuvastatina: para qué sirve](/articulos/rosuvastatina-para-que-sirve)
 
-## Fuentes
+## Referencias
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Atorvastatina Cinfa comprimidos recubiertos con película EFG (revisión de octubre de 2024) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/69536/FT_69536.html](https://cima.aemps.es/cima/dochtml/ft/69536/FT_69536.html)
 2. MedlinePlus en español. Atorvastatina (actualizado el 15 mar 2026) [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 8 dic 2026]. Disponible en: [https://medlineplus.gov/spanish/druginfo/meds/a600045-es.html](https://medlineplus.gov/spanish/druginfo/meds/a600045-es.html)

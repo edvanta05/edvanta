@@ -1,19 +1,19 @@
 ---
 title: "Cómo organizar una rutina de levotiroxina"
-meta_title: "Rutina de levotiroxina: cómo organizar la toma diaria"
-meta_description: "Una rutina de levotiroxina útil es constante y realista. Aprende a elegir horario, separar café, comidas y suplementos, y preparar tu consulta."
+meta_title: "Cómo tomar levotiroxina correctamente, paso a paso"
+meta_description: "Levotiroxina con agua, en ayunas y 60 minutos antes del desayuno. Paso a paso, qué separar 4 horas, qué hacer si la olvidas y cuándo pedir ayuda."
 slug: "/articulos/como-tomar-levotiroxina-correctamente"
 canonical: "https://edvanta.co/articulos/como-tomar-levotiroxina-correctamente"
 category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-07"
-date_modified: "2026-11-06"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "6 minutos"
 image: "/img/port-hipotiroidismo.jpg"
 image_alt: "Tableta de levotiroxina junto a un vaso de agua y un reloj, como representación de una rutina constante"
-og_title: "Rutina de levotiroxina: cómo organizar la toma diaria"
-og_description: "Cómo elegir un horario, separar café, comidas y suplementos, registrar tu rutina y preparar preguntas para tu equipo de salud."
+og_title: "Cómo tomar levotiroxina correctamente, paso a paso"
+og_description: "Levotiroxina con agua, en ayunas y 60 minutos antes del desayuno. Paso a paso, qué separar 4 horas, qué hacer si la olvidas y cuándo pedir ayuda."
 og_image: "/img/port-hipotiroidismo.jpg"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -24,224 +24,154 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** Karla Hernández — Química Farmacéutica  
 **Publicación:** 7 de julio de 2026  
-**Última actualización:** 6 de noviembre de 2026  
-**Tiempo de lectura:** 12 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 6 minutos
 
 ![Tableta de levotiroxina junto a un vaso de agua y un reloj, como representación de una rutina constante](/img/port-hipotiroidismo.jpg)
 
 # Cómo organizar una rutina de levotiroxina
 
-Una rutina de levotiroxina que funciona no es la más perfecta: es la que puedes repetir casi todos los días. La base es tomar la dosis indicada, con agua, a una hora estable y separada de café, comidas y suplementos según la indicación de tu equipo de salud. No necesitas memorizar una lista infinita. Necesitas un ancla diaria, un lugar visible y un registro sencillo para saber qué cambió cuando algo no se siente igual.
+**Toma la levotiroxina una vez al día, con agua y el estómago vacío, y espera para comer: lo ideal son 60 minutos, y nunca menos de 30** [1]. El café también espera. El calcio, el hierro y los antiácidos van a 4 horas. Más que la hora exacta, importa hacerlo igual todos los días [2].
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. No modifiques la dosis, la marca, el horario prescrito ni suspendas la levotiroxina sin indicación de tu equipo tratante.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. No cambies la dosis, la marca ni suspendas la levotiroxina sin indicación de quien te trata.
 
-## Tabla de contenido
+## En resumen
 
-1. [La regla que importa: constancia, no perfección](#la-regla-que-importa-constancia-no-perfección)
-2. [Elige un ancla diaria](#elige-un-ancla-diaria)
-3. [Plan de siete pasos para armar tu rutina](#plan-de-siete-pasos-para-armar-tu-rutina)
-4. [Café, desayuno y suplementos: qué separar](#café-desayuno-y-suplementos-qué-separar)
-5. [Cómo se ve una semana real](#cómo-se-ve-una-semana-real)
-6. [Si olvidaste una dosis](#si-olvidaste-una-dosis)
-7. [Cómo registrar tu rutina](#cómo-registrar-tu-rutina)
-8. [Qué llevar a la consulta](#qué-llevar-a-la-consulta)
-9. [Cuándo consultar](#cuándo-consultar)
-10. [Preguntas frecuentes](#preguntas-frecuentes)
+- **Agua, tableta, una hora, desayuno.** Ese es todo el truco.
+- **¿Mañanas imposibles?** Puede ser al acostarte, 3 horas o más después de cenar [1].
+- **Si se te olvida, no dupliques.**
+- Si algo cambia (un medicamento nuevo, un embarazo, otro horario), avisa antes del próximo examen.
+- Los primeros días cuesta. En un par de semanas suele volverse costumbre.
 
-## La regla que importa: constancia, no perfección
+## Paso a paso
 
-La levotiroxina reemplaza la hormona que tu tiroides produce o producía [1,4]. Se toma una vez al día y su efecto depende de que la exposición sea relativamente estable. Por eso, la constancia importa más que la exactitud al minuto: misma dosis, misma forma de tomarla y un patrón parecido de un día a otro [1].
+1. **Lee la caja.** Confirma tu nombre, el nombre del medicamento y los microgramos (mcg). Que coincidan con la fórmula.
+2. **Sírvete un vaso de agua.** La tableta puede quedarse pegada en la garganta si la pasas en seco [3].
+3. **Tómala con el estómago vacío.** Solo agua: ni café, ni leche, ni jugo, ni aromática.
+4. **Pon un temporizador de una hora.** Báñate, vístete, alista a los niños.
+5. **Desayuna.** Aquí ya cabe el café.
+6. **Deja lo demás para después.** Calcio, hierro, magnesio, antiácidos y multivitamínico, 4 horas más tarde.
+7. **Marca que la tomaste.** Un chulo en el calendario evita la duda de «¿me la tomé?».
 
-La ATA lo resume así: lo más importante es tomarla de la misma manera todos los días [2]. Un día con café, otro con el desayuno y otro en ayunas hasta media mañana produce condiciones distintas. Si la rutina cambia, cambia también la cantidad de medicamento que se absorbe.
+Si te formularon **cápsulas**, trágalas enteras, sin masticar ni triturar [3].
 
-Esto no significa que tengas que vivir pendiente del reloj. Significa que conviene elegir un horario que puedas sostener y avisar a tu equipo cuando ese horario cambie de forma importante: un trabajo nocturno, un viaje, un ayuno, un embarazo o una cirugía.
+### ¿Y si no puedo tragar la tableta?
 
-### Un objetivo realista
+Se puede triturar y mezclar con 1 o 2 cucharaditas de **agua**. No con comida ni con fórmula de soya [3]. Prepárala en el momento, no la dejes lista desde la noche. Antes de hacerlo por costumbre, cuéntalo: hay otras presentaciones.
 
-Tu objetivo no es “nunca equivocarme”. Es:
+## ¿A qué hora es mejor?
 
-- tomar la dosis indicada casi todos los días;
-- usar agua al momento de tomarla;
-- respetar el intervalo que te indicaron antes de comer o de tomar otros productos;
-- anotar los cambios y las dudas;
-- consultar antes de modificar algo.
+La que puedas sostener. Estas dos funcionan:
 
-> **Guía relacionada — Guía digital de pago**  
-> **Levotiroxina sin sorpresas** es para personas que usan levotiroxina y quieren ordenar su rutina. Incluye un plan de 7 días y un capítulo para armarla.  
-> [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/levotiroxina-sin-sorpresas/X107038343S)
-
-## Elige un ancla diaria
-
-Un ancla es una acción que ya ocurre todos los días y a la que puedes asociar el medicamento. Puede ser despertarte, cepillarte los dientes, preparar el café o apagar la luz. La mejor ancla es la que no depende de que tengas que recordarla: ya forma parte de tu día.
-
-| Opción | Cómo se organiza | A quién puede servirle | Qué revisar |
-|---|---|---|---|
-| Mañana en ayunas | Tomarla al despertar, con agua, y esperar el intervalo indicado antes del desayuno | A quien desayuna en casa y tiene un horario relativamente estable | Que el café y el desayuno no se acerquen demasiado a la dosis |
-| Noche | Tomarla antes de acostarte, separada de la cena | A quien madruga, desayuna rápido o toma café muy temprano | Que la cena no sea muy cercana y que el horario sea constante |
-| Turnos rotativos | Elegir un momento que se repita en cada turno y anotarlo | A quien trabaja de noche o cambia de turno con frecuencia | Que el cambio de turno no altere la separación de comidas y suplementos |
-| Viaje | Llevar la dosis en el equipaje de mano y mantener el mismo intervalo | A quien viaja por trabajo o vacaciones | Zona horaria, receta y cantidad suficiente para los días fuera |
-
-La mañana en ayunas es la pauta más habitual y la que aparece en la información de MedlinePlus: tomarla una vez al día, con el estómago vacío, entre 30 y 60 minutos antes del desayuno [1]. La ATA también señala que la mañana es el momento típico, aunque tomar la dosis al acostarse puede ser una alternativa para algunas personas si se mantiene la constancia [2].
-
-**Ejemplo ilustrativo (ficticio, no es un caso real):** Ana trabaja en turnos rotativos y algunos días desayuna a las 4:00 p. m. Su ancla es el momento en que se despierta, sin importar la hora del reloj. Toma la levotiroxina con agua, espera el intervalo indicado y desayuna después. Los días que cambia de turno, anota la hora y evita tomar calcio o hierro cerca de la dosis. No cambia la dosis: solo cambia el contexto, y lo conversa en su próximo control.
-
-Lo importante es que la elección sea compatible con tu vida y con la indicación de tu equipo. Si tu horario cambia, no improvises un ajuste de dosis: cambia el horario y consulta si hace falta un control.
-
-## Plan de siete pasos para armar tu rutina
-
-1. **Confirma la indicación.** Revisa la receta o el prospecto: dosis, presentación, frecuencia y cualquier instrucción sobre alimentos o suplementos. Si algo no coincide, pregunta antes de empezar.
-2. **Elige un ancla.** Asocia la dosis a una acción que ya hagas todos los días. Escríbela en un lugar visible.
-3. **Prepara el espacio.** Deja la levotiroxina y un vaso de agua en el mismo lugar, fuera del alcance de niños y mascotas, y lejos del calor o la humedad.
-4. **Define el intervalo.** Anota cuánto tiempo debes esperar antes de comer o de tomar café, calcio, hierro u otros productos. Si no lo sabes, revisa el prospecto o pregunta a tu farmacéutico.
-5. **Separa los interferentes.** Ubica calcio, hierro, antiácidos y multivitamínicos en otro momento del día. La separación concreta depende del producto y de la indicación.
-6. **Deja un registro mínimo.** Anota hora, dosis, café o desayuno, suplementos y cualquier síntoma nuevo. No necesitas un diario extenso; con una línea al día es suficiente para detectar patrones.
-7. **Revisa cada cierto tiempo.** Si cambias de marca, presentación, horario, dieta o suplementos, anótalo y coméntalo en el próximo control.
-
-## Café, desayuno y suplementos: qué separar
-
-La interacción no significa que un alimento esté prohibido para siempre. En la mayoría de los casos, el problema es la proximidad con la dosis o un cambio brusco en el patrón habitual.
-
-| Producto o situación | Qué se sabe | Qué puedes hacer |
+| | En la mañana | Al acostarte |
 |---|---|---|
-| Café | Puede reducir o retrasar la absorción cuando se toma junto con la tableta o muy pronto después [3] | Tomar la levotiroxina con agua y dejar el café para después del intervalo indicado |
-| Desayuno | La comida en el estómago puede modificar la absorción [1,2,6] | Mantener un intervalo estable y evitar desayunos muy distintos cada día |
-| Calcio y hierro | Pueden reducir la absorción; MedlinePlus recomienda separarlos al menos cuatro horas de la levotiroxina [1]. La ATA también aconseja separar calcio, hierro, fibra y multivitamínicos en su orientación posoperatoria [5] | Ubicarlos en otro momento del día y avisar si empiezas o suspendes un suplemento |
-| Antiácidos e inhibidores de bomba | Pueden interactuar; el efecto depende del producto [1] | Revisar el horario con tu farmacéutico y no suspender por cuenta propia |
-| Fibra y soya | Pueden modificar la absorción en algunas personas [1] | No eliminar la fibra ni la soya sin indicación; mantener la ingesta estable y comentar cambios importantes |
-| Biotina | No es principalmente un problema de absorción, pero puede alterar pruebas de laboratorio [2] | Informar al laboratorio y al equipo si la usas, sobre todo en dosis altas |
-| Levotiroxina para bajar de peso | No debe usarse con ese fin; las dosis altas pueden causar problemas graves [1] | No modificar la dosis por cuenta propia ni usar el medicamento como fórmula para adelgazar |
+| **Cómo** | 60 minutos antes del desayuno | 3 horas o más después de la cena |
+| **Le sirve a** | Quien se levanta con algo de margen | Quien desayuna apenas se levanta o toma calcio temprano |
+| **No le conviene a** | Quien come de inmediato | Quien pica algo antes de dormir |
 
-La tabla es educativa. No sustituye la ficha técnica de tu presentación ni la indicación de tu equipo. Si tomas varios medicamentos, lleva la lista completa a la consulta o a la farmacia.
+En un ensayo, 90 personas la tomaron tres meses en la mañana y tres al acostarse. De noche, la TSH quedó un poco más baja, pero la calidad de vida fue igual [4]. Eso no significa que tengas que cambiar: si tu TSH está en la meta, **tu horario funciona**.
 
-## Cómo se ve una semana real
+Si quieres pasar de la mañana a la noche, háblalo primero y pregunta cuándo repetir el examen. Si trabajas de noche, mira [cómo organizarla con turnos](/articulos/levotiroxina-trabajo-por-turnos).
 
-No todos los días serán iguales. Una semana realista puede tener un día con viaje, otro con desayuno fuera de casa y otro con un olvido. Lo que ayuda es tener un plan para esos días, no una rutina rígida que se rompe al primer cambio.
+## Qué separar y cuánto
 
-| Día | Situación | Qué hacer |
-|---|---|---|
-| Lunes | Rutina habitual en casa | Tomar la dosis con agua y desayunar después del intervalo |
-| Martes | Desayuno fuera | Llevar la tableta contigo, tomarla con agua y pedir el desayuno para después del intervalo |
-| Miércoles | Suplemento de calcio nuevo | Separarlo al menos cuatro horas y anotar el cambio |
-| Jueves | Café muy temprano | Tomar la levotiroxina primero y esperar antes del café |
-| Viernes | Viaje | Llevar la dosis en el equipaje de mano y mantener el mismo patrón |
-| Sábado | Horario distinto | No duplicar; mantener el ancla y anotar el cambio |
-| Domingo | Revisión semanal | Mirar el registro y anotar dudas para la próxima consulta |
+| Qué | Cuánto esperar después de la tableta |
+|---|---|
+| Desayuno, café, té | 60 minutos ideal, 30 como mínimo |
+| Leche y yogur | 1 a 2 horas |
+| Calcio, hierro, multivitamínico | 4 horas |
+| Antiácidos con aluminio o magnesio, sucralfato | 4 horas |
+| Omeprazol y parecidos | Pregunta el orden. No lo suspendas por tu cuenta |
 
-Este ejemplo no es una prescripción. Sirve para mostrar que la rutina se adapta, no se abandona.
+Los tiempos vienen de la guía europea de 2025 [1]. La explicación de cada uno está en [alimentos y suplementos que interfieren](/articulos/alimentos-suplementos-levotiroxina), en [levotiroxina y café](/articulos/levotiroxina-y-cafe) y en [levotiroxina y antiácidos](/articulos/levotiroxina-y-antiacidos).
 
-## Si olvidaste una dosis
+## ¿Qué hago si se me olvida?
 
-Las fuentes públicas no dicen exactamente lo mismo, y esa diferencia es importante. MedlinePlus indica que debes tomar la dosis olvidada tan pronto como la recuerdes; si ya casi es hora de la siguiente, omitirla y continuar; y no tomar una dosis doble para compensar [1]. La ATA, en su información para pacientes, señala que tomar la dosis olvidada al recordarla es aceptable y que, en general, duplicar la dosis al día siguiente también es seguro [2].
+- **¿Te acordaste el mismo día?** Tómala. Si ya casi es la hora de la siguiente, sáltate la olvidada [3].
+- **¿Ya es el día siguiente?** Toma tu dosis normal. **No tomes doble** [5].
+- **¿Fueron más de una o dos?** Llama y pregunta [2].
 
-Como las recomendaciones no son idénticas, la conducta más segura es seguir la instrucción que te dio tu equipo o la que aparece en el prospecto de tu presentación. Si no la tienes clara:
+Un olvido no borra tu tratamiento: la hormona permanece bastante tiempo en el cuerpo [2]. Es posible que leas que duplicar al día siguiente es seguro. Algunas fuentes lo aceptan, pero otras no, y no es prudente si tienes una enfermedad del corazón. Lo explicamos en [qué hacer si olvidaste la levotiroxina](/articulos/olvide-tomar-levotiroxina).
 
-- no dupliques la dosis por iniciativa propia;
-- anota el olvido y el contexto;
-- si los olvidos se repiten, pide ayuda para simplificar la rutina;
-- si estás embarazada, tienes cáncer de tiroides, enfermedad cardiovascular o tomas varios medicamentos, consulta antes de decidir.
+## Trucos para no olvidarla
 
-Un olvido ocasional no se maneja igual que una semana de adherencia irregular. La constancia sostenida es la meta.
+- **Átala a algo que ya haces:** apagar la alarma, ir al baño, cepillarte.
+- **Deja un vaso con agua** en la mesa de noche. La caja, en un lugar seco y lejos del alcance de los niños.
+- **Alarma con nombre:** «Levotiroxina con agua» funciona mejor que «alarma».
+- **Fines de semana:** si duermes más, tómala al despertar y corre el desayuno, no la espera.
+- **Viajes:** llévala en el equipaje de mano. Mira [cómo viajar con levotiroxina](/articulos/viajar-con-levotiroxina).
 
-## Cómo registrar tu rutina
+**Un ejemplo** *(inventado)*: Ana se tomaba la tableta a la carrera con el tinto. La puso junto al cargador del celular, con un vaso de agua. Ahora apaga la alarma, la toma y se baña. Cuando sale de la casa ya pasó la hora. No cambió su dosis: cambió su mañana.
 
-Un registro mínimo puede ayudar a ver patrones que de otro modo se pierden. No necesitas escribir mucho. Puedes usar una libreta, una nota en el teléfono o una tabla imprimible.
+## ¿Cómo sé si la estoy tomando bien?
 
-| Día | Hora | Dosis indicada | Espera antes de comer | Café o desayuno | Suplementos | Síntomas o cambios | Pregunta para la consulta |
-|---|---|---|---|---|---|---|---|
-| Lunes |  |  |  |  |  |  |  |
-| Martes |  |  |  |  |  |  |  |
-| Miércoles |  |  |  |  |  |  |  |
-| Jueves |  |  |  |  |  |  |  |
-| Viernes |  |  |  |  |  |  |  |
+Por cómo te sientes y, sobre todo, por la TSH. Al empezar o cambiar la dosis, el examen se suele repetir entre 6 y 8 semanas después [6]. Antes de eso, el resultado engaña.
 
-También puedes usar un semáforo simple:
+Antes del examen, cuenta **la verdad**: si hubo olvidos, si la tomas con café o si empezaste calcio. Si no lo dices, pueden subirte la dosis sin que la necesites. Avisa también si tomas **biotina** (cabello y uñas): puede alterar el resultado, y la ATA pide suspenderla al menos 2 días antes [7].
 
-- **Verde:** tomé la dosis a tiempo y mantuve mi rutina habitual.
-- **Amarillo:** cambié la hora, el lugar o el contexto; lo anoté.
-- **Rojo:** olvidé u omití la dosis; lo anoté y revisaré si se repite.
+### Qué llevar a la consulta
 
-El semáforo no es una calificación moral. Es una herramienta para conversar con tu equipo con información concreta.
-
-## Qué llevar a la consulta
-
-Antes de tu próximo control, reúne:
-
-- la lista de medicamentos, con dosis y horarios;
-- suplementos, vitaminas y productos de herbolario;
-- la marca, concentración y presentación de la levotiroxina;
-- la fecha del último control de TSH y T4 libre, si la tienes;
-- los cambios de horario, dieta o suplementos desde la última visita;
-- tres preguntas concretas, por ejemplo: “¿Mi horario sigue siendo adecuado?”, “¿Debo separar algún producto nuevo?”, “¿Cuándo repito el control?”.
-
-Si usas una app o una libreta, lleva el resumen, no todo el historial. Lo importante es que puedas explicar qué cambió y qué necesitas saber.
+- La caja, para ver la marca y los microgramos.
+- A qué hora la tomas y cuánto esperas.
+- La lista de medicamentos y suplementos.
+- Cuántas dosis olvidaste el último mes.
 
 ## Cuándo consultar
 
-**Busca atención urgente** si presentas dolor torácico, palpitaciones persistentes, falta de aire o desmayo.
+**Llama a la línea 123 o ve a urgencias** si tienes dolor en el pecho, falta de aire, desmayo o latido muy rápido o irregular. También si alguien tomó muchas tabletas o si un niño se las tragó, aunque se vea bien.
 
-**Consulta a tu equipo de salud** si presentas:
+**Llama el mismo día** si te confirman un embarazo: muchas mujeres necesitan más dosis [6]. No la suspendas mientras te atienden.
 
-- temblor intenso, ansiedad marcada o insomnio que empeora;
-- síntomas de hipotiroidismo que persisten o aumentan;
-- cambios importantes de peso, embarazo o inicio de un nuevo medicamento;
-- olvidos frecuentes o dificultad para mantener la rutina;
-- signos de infección, fiebre alta o cualquier situación que te preocupe.
+**Pide cita** si:
 
-Si estás embarazada o planeas un embarazo, contacta a tu equipo cuanto antes: la dosis y el seguimiento suelen revisarse en ese contexto. No ajustes la levotiroxina por tu cuenta.
+- tienes temblor, nervios, insomnio o sudor que no tenías;
+- siguen el cansancio, el frío o el estreñimiento;
+- la olvidas seguido;
+- te cambiaron la marca o empezaste otro medicamento.
+
+> **Guía relacionada — Guía digital de pago**  
+> **Levotiroxina sin sorpresas** trae capítulos de alimentos, medicamentos y rutina, y un plan de 7 días para armar la tuya.  
+> [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/levotiroxina-sin-sorpresas/X107038343S) · [Comprar en Hotmart](https://pay.hotmart.com/X107038343S)
 
 ## Preguntas frecuentes
 
-### ¿Puedo tomar levotiroxina con café?
+### ¿Puedo tomarla con café?
 
-La forma más segura es tomarla con agua y dejar el café para después del intervalo que te hayan indicado. El café puede reducir o retrasar la absorción cuando se consume junto con la tableta o muy pronto después [3]. No necesitas eliminar el café; necesitas organizarlo.
+No. Tómala con agua y deja el café para después de la hora.
 
-### ¿Puedo tomarla en la noche?
+### ¿Puedo tomarla junto con otros medicamentos?
 
-Puede ser una alternativa para algunas personas, siempre que sea constante y esté separada de la cena. La ATA menciona la toma al acostarse como una opción para simplificar la rutina [2]. Si cambias de mañana a noche, coméntalo con tu equipo y pregunta si necesitas un control.
+Depende de cuáles. Pregunta en la farmacia con la lista en la mano. Mientras tanto, lo más sencillo es tomarla sola.
 
-### ¿Qué hago si olvido una dosis?
+### ¿Puedo partir la tableta?
 
-Sigue la indicación de tu equipo o el prospecto. MedlinePlus recomienda no duplicar la dosis; la ATA considera que duplicar al día siguiente puede ser seguro en general. Como no son idénticas, no decidas por tu cuenta si tienes dudas [1,2].
+Solo si te lo indicaron. Una mitad desigual cambia la dosis. Muchas veces existe la concentración exacta.
 
-### ¿Puedo cambiar la hora los fines de semana?
+### Me siento bien, ¿la puedo dejar?
 
-Lo ideal es mantener un patrón parecido. Un cambio ocasional puede no ser problemático, pero los cambios repetidos pueden volver la absorción más variable. Si tu fin de semana tiene otro horario, elige un ancla que también funcione esos días.
+No por tu cuenta. Te sientes bien porque la estás tomando.
 
-### ¿Necesito un pastillero?
+### ¿Sirve para bajar de peso?
 
-Puede ayudar si tomas varios medicamentos o si te cuesta recordar. No es obligatorio. Si lo usas, ten en cuenta que la levotiroxina debe mantenerse en su envase original, protegida del calor y la humedad, y que algunos pastilleros no son herméticos. Consulta al farmacéutico si tienes dudas sobre el almacenamiento.
+No debe usarse para eso. En dosis altas puede causar problemas graves, incluso mortales [3].
 
-### ¿La levotiroxina sirve para bajar de peso?
+### ¿La tomo el día del examen?
 
-No. La levotiroxina reemplaza una hormona; no es un tratamiento para la obesidad. Usarla en dosis altas puede causar problemas cardiacos, óseos y otros efectos graves [1]. Si tu preocupación es el peso, conversa con tu equipo sobre otras causas y opciones.
-
----
-
-> **Guía relacionada — Guía digital de pago**
->
-> **Levotiroxina sin sorpresas** es para personas que usan levotiroxina y quieren ordenar su rutina diaria. Organiza el tema en tres niveles: conceptos básicos, alimentos y medicamentos, y rutina diaria. Incluye un plan de 7 días y un capítulo para armar tu rutina.
->
-> [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/levotiroxina-sin-sorpresas/X107038343S) · [Comprar en Hotmart](https://pay.hotmart.com/X107038343S)
->
-> Precio observado en Hotmart el 6 de noviembre de 2026: COP 17.100. Confirma precio, garantía y condiciones en el checkout. La guía es un recurso educativo y no sustituye la valoración de tu equipo de salud.
+Pregunta en tu laboratorio o a quien te trata, y haz siempre lo mismo. Así los resultados se pueden comparar.
 
 ## Artículos relacionados
 
-- [Vivir sin tiroides después de una tiroidectomía: qué cambia y qué debes vigilar](/articulos/vivir-sin-tiroides)
-- [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
-- [Menú semanal para hipotiroidismo: cómo organizar las comidas](/articulos/menu-semanal-hipotiroidismo)
-
-*Próximamente en esta serie:* Hashimoto e hipotiroidismo; insomnio y tiroides. Se enlazarán cuando las URLs estén publicadas y aprobadas.
+- [Levotiroxina con comida: qué pasa y cómo organizarte](/articulos/levotiroxina-con-comida)
+- [Cómo guardar la levotiroxina en casa](/articulos/como-guardar-levotiroxina)
+- [Levotiroxina con hierro o calcio](/articulos/levotiroxina-hierro-calcio)
+- [Qué significan la TSH y la T4 libre](/articulos/tsh-y-t4-libre)
 
 ## Referencias
 
-1. MedlinePlus. Levothyroxine. Actualizado el 15 de febrero de 2019. [https://medlineplus.gov/druginfo/meds/a682461.html](https://medlineplus.gov/druginfo/meds/a682461.html)
-2. American Thyroid Association. Thyroid Hormone Treatment. [https://www.thyroid.org/thyroid-hormone-treatment/](https://www.thyroid.org/thyroid-hormone-treatment/)
-3. American Thyroid Association. Coffee interferes with the intestinal absorption of levothyroxine. [https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-1-issue-1/vol-1-issue-1-p-21/](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-1-issue-1/vol-1-issue-1-p-21/)
-4. American Thyroid Association. Hypothyroidism. [https://www.thyroid.org/hypothyroidism/](https://www.thyroid.org/hypothyroidism/)
-5. American Thyroid Association. Post Operative Expectations. [https://www.thyroid.org/post-operative-expectations/](https://www.thyroid.org/post-operative-expectations/)
-6. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).
-
-**Autora:** Karla Hernández, química farmacéutica y creadora de Feliz Sin Tiroides.  
-**Revisión editorial:** 6 de noviembre de 2026.  
-**Aviso:** contenido educativo. No sustituye la valoración, el diagnóstico ni el tratamiento de tu equipo de salud. No cambies la dosis, la marca ni el horario sin indicación profesional.
+1. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+2. American Thyroid Association. Thyroid hormone treatment [Internet]. Falls Church (VA): ATA; [citado 31 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/thyroid-hormone-treatment/)
+3. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Levotiroxina; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
+4. Bolk N, Visser TJ, Nijman J, Jongste IJ, Tijssen JG, Berghout A. Effects of evening vs morning levothyroxine intake: a randomized double-blind crossover trial. Arch Intern Med. 2010;170(22):1996-2003. doi: [10.1001/archinternmed.2010.436](https://doi.org/10.1001/archinternmed.2010.436). PMID: [21149757](https://pubmed.ncbi.nlm.nih.gov/21149757/).
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Prospecto: Eutirox comprimidos (levotiroxina sódica) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)
+6. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Hypothyroidism (underactive thyroid) [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism)
+7. American Thyroid Association. Thyroid function tests [Internet]. Falls Church (VA): ATA; [citado 31 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/thyroid-function-tests/)

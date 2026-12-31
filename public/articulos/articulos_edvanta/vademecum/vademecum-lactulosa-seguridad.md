@@ -38,6 +38,8 @@ La seguridad de Lactulosa se lee junto a su clase (Laxante osmótico) y su códi
 
 Contraindicada en hipersensibilidad, galactosemia y obstrucción o perforación digestiva o riesgo de perforación [1].
 
+Con las dosis altas de la encefalopatía hay que tener precaución en diabéticos por su contenido de azúcares; el uso prolongado o a dosis altas puede causar hipopotasemia e hipernatremia. Un dolor abdominal sin causa conocida se estudia antes de empezar [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -90,3 +92,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Lactulosa](/vademecum/lactulosa), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Duphalac 667 mg/ml solución oral [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/46197/FT_46197.html](https://cima.aemps.es/cima/dochtml/ft/46197/FT_46197.html)

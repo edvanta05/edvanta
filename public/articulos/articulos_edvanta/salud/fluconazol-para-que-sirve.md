@@ -1,133 +1,169 @@
+El fluconazol es un medicamento contra los hongos. Sirve sobre todo para la candidiasis de la vagina, la boca y el esófago, y para algunas infecciones graves, como la meningitis por criptococo [1]. No sirve para infecciones por bacterias ni por virus. Puede chocar con muchos medicamentos y no debe usarse en el embarazo sin indicación médica.
+
+> **En resumen**
+> - En la candidiasis vaginal sencilla suele bastar una dosis única de 150 mg [1,2].
+> - No todo flujo con picazón es por hongos. Si es tu primera vez o no mejora, consulta [3].
+> - Avisa si tomas warfarina, pastillas para el azúcar, estatinas o medicamentos para el corazón [1].
+> - En el embarazo se ha relacionado con más abortos espontáneos [1,4].
+> - No se combina con eritromicina [1].
+
 ## ¿Qué es el fluconazol?
 
-El fluconazol es un antifúngico triazólico que bloquea la síntesis del ergosterol del hongo. Por vía oral se absorbe más del 90 % y tiene una semivida de unas 30 horas, lo que permite tratar la candidiasis vaginal aguda con una sola cápsula de 150 mg. Su ficha técnica abarca desde infecciones graves, como la meningitis criptocócica y la candidiasis invasiva, hasta candidiasis de mucosas, balanitis, candidiasis vaginal recurrente y dermatomicosis. Se elimina por el riñón (80 % sin cambios), por lo que en dosis múltiples se ajusta según el aclaramiento de creatinina. Sus interacciones son el punto crítico: está contraindicado con fármacos que prolongan el QT metabolizados por el CYP3A4 y potencia anticoagulantes.
+Es un antifúngico del grupo de los azoles. Impide que el hongo fabrique ergosterol, una pieza de su membrana. Se absorbe bien y permanece varios días en el cuerpo. Por eso, en algunas infecciones basta una sola dosis.
 
 ## ¿Para qué sirve el fluconazol?
 
-El fluconazol es un antifúngico oral y sistémico que se usa en infecciones por hongos, sobre todo candidiasis y algunas infecciones por Cryptococcus. No sirve para infecciones bacterianas ni virales.
+Según su ficha técnica, en adultos se usa en [1]:
 
-Es eficaz en candidiasis vaginal, oral y esofágica, y en profilaxis o tratamiento de infecciones fúngicas en personas inmunosuprimidas, siempre con indicación médica.
+- **Candidiasis vaginal o del pene**, cuando la crema o los óvulos no son adecuados.
+- **Candidiasis de la boca y del esófago.**
+- **Hongos de la piel**, como el pie de atleta o la tiña, cuando no basta la crema.
+- **Hongos de las uñas**, si otros medicamentos no son apropiados.
+- **Infecciones graves**: cándida en la sangre, meningitis por criptococo y coccidioidomicosis.
+- **Prevención** en personas con defensas muy bajas.
 
-## Cómo funciona
+No se debe usar para la tiña de la cabeza [1].
 
-Inhibe la desmetilación del 14-alfa-lanosterol mediada por el citocromo P450 del hongo, etapa fundamental de la síntesis del ergosterol.
+## Fluconazol para la candidiasis vaginal
 
-## Cuánto tarda en hacer efecto
+Los síntomas típicos son picazón, ardor, dolor al orinar o en las relaciones y flujo blanco espeso, como requesón. Ninguno es exclusivo de los hongos [2,3]. Por eso conviene un examen si no estás segura.
 
-| Parámetro | Valor |
-| --- | --- |
-| Biodisponibilidad oral | Más del 90 %; los alimentos no la afectan  |
-| Concentración máxima | 0,5 a 1,5 horas en ayunas  |
-| Semivida | Unas 30 horas  |
-| Eliminación | Renal: 80 % sin modificar  |
+El tratamiento puede ser una cápsula de 150 mg o un antifúngico en crema u óvulos [2]. Los dos funcionan de forma parecida para aliviar los síntomas [5].
+
+**Si se repite.** Si tienes tres o más episodios en un año, necesitas un estudio, no más cápsulas por tu cuenta [2]. El médico puede pedir un cultivo y revisar si hay diabetes. A veces indica un tratamiento semanal por seis meses [1]. En un ensayo, 9 de cada 10 mujeres seguían sin síntomas a los 6 meses, pero al año eran 4 de cada 10 [6].
+
+### ¿La pareja también debe tomarlo?
+
+Por lo general no. La candidiasis no se considera una infección de transmisión sexual. Si tu pareja tiene picazón o brote en el pene, debe consultar [3].
 
 ## Cómo se toma
 
-- Se toma por vía oral, con o sin alimentos.
-- La dosis y la duración dependen del tipo de infección.
-- En candidiasis vaginal no complicada suele usarse una dosis única; en infecciones sistémicas el tratamiento es más prolongado.
-- No suspendas ni repitas dosis sin indicación.
+- La cápsula se traga entera, con o sin comida [1].
+- La duración cambia mucho: una sola dosis en la candidiasis vaginal, de 2 a 6 semanas en la piel y meses en las uñas [1].
+- Si son varias dosis y tienes enfermedad del riñón, puede que el médico la reduzca a la mitad [1].
+- Si olvidas una toma, tómala al recordarla. Si ya casi toca la siguiente, sáltala. No dobles la dosis [7].
+- No repitas la cápsula «por si acaso».
+
+## Cuánto tarda en hacer efecto
+
+Deberías sentirte mejor en los primeros días [7]. En la piel y las uñas tarda más, porque deben crecer sanas. Una uña de la mano puede necesitar de 3 a 6 meses, y una del pie, de 6 a 12 [1].
+
+Si el flujo o la picazón siguen, quizá no sea cándida o sea una cándida resistente. Consulta antes de repetir.
 
 ## Efectos secundarios
 
-- Náuseas, dolor abdominal, diarrea y ardor.
-- Dolor de cabeza.
-- Erupción cutánea.
-- Aumento de transaminasas.
-- Prolongación del QT y arritmias en personas de riesgo.
-- Reacciones cutáneas graves, muy raras.
+**Frecuentes:** dolor de cabeza, dolor abdominal, náuseas, vómito, diarrea, brote y enzimas del hígado altas [1].
 
-Frecuentes: cefalea, dolor abdominal, diarrea, náuseas, vómitos, elevación de transaminasas y fosfatasa alcalina y erupción. Se ha notificado DRESS.
+**Raros y graves** [1]: daño del hígado, reacciones graves de la piel, alergia fuerte y arritmias. El riesgo de arritmias aumenta con potasio bajo o insuficiencia cardiaca avanzada [1].
 
 ## Interacciones
 
-- Inhibe CYP2C9 y CYP3A4: aumenta niveles de warfarina, algunos antidiabéticos, estatinas, tacrolimús y otros.
-- Aumenta el QT con algunos antibióticos y antipsicóticos.
-- Revisar función hepática y renal en tratamientos prolongados.
-- No se recomienda en embarazo, sobre todo en dosis altas.
-- Evitar en personas con alergia a azoles.
+El fluconazol frena enzimas del hígado que eliminan otros medicamentos. El efecto dura 4 o 5 días después de la última dosis [1].
 
-| Medicamento | Efecto | Qué hacer |
+| Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Cisaprida, pimozida, quinidina, eritromicina | Prolongación del QT y arritmias | Contraindicado  |
-| Warfarina y otros anticoagulantes | Más tiempo de protrombina y sangrado | Vigilar el INR  |
-| Rifampicina | Reduce el área bajo la curva un 25 % | Considerar más dosis de fluconazol  |
+| Eritromicina, pimozida, quinidina, cisaprida | Arritmia grave [1] | Contraindicado |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) | Más sangrado [1] | Controlar el INR |
+| Glibenclamida y otras sulfonilureas | Baja de azúcar [1] | Medir la glucosa; ajustar |
+| [Atorvastatina](/articulos/atorvastatina-para-que-sirve), simvastatina | Daño muscular [1] | Avisar si hay dolor o debilidad |
+| [Losartán](/articulos/losartan-para-que-sirve) | Puede actuar menos [1] | Controlar la presión |
+| [Celecoxib](/articulos/celecoxib-para-que-sirve) | Sube en la sangre [1] | El médico puede reducirlo a la mitad |
+| Fenitoína, carbamazepina | Suben en la sangre [1] | Medir los niveles |
+| Tacrolimus, ciclosporina | Suben; riesgo para el riñón [1] | Medir los niveles |
+| Midazolam, fentanilo, metadona | Más sueño y respiración lenta [1] | Vigilancia médica |
+| Amiodarona | Más riesgo de arritmia [1] | Solo con control médico |
+| Rifampicina | Baja el fluconazol [1] | Puede necesitar más dosis |
+
+**Pastillas anticonceptivas:** es poco probable que les quite efecto [1].
 
 ## Quién no debe tomarlo
 
-Contraindicado en hipersensibilidad a fluconazol u otros azoles; con terfenadina si se usan dosis múltiples de 400 mg o más; y con fármacos que prolongan el QT metabolizados por el CYP3A4, como cisaprida, astemizol, pimozida, quinidina y eritromicina.
+- Personas con alergia al fluconazol u otros azoles [1].
+- Quienes toman eritromicina, pimozida, quinidina, cisaprida o astemizol [1].
+
+Informa si tienes enfermedad del hígado, del riñón o del corazón, o si naciste con el QT largo.
 
 ## Embarazo, lactancia y niños
 
-- Informar a la mujer en edad fértil del posible riesgo para el feto. Tras una dosis única se recomienda esperar una semana (5 a 6 semividas) antes de buscar un embarazo.
+- **Embarazo:** no se usa, salvo que sea claramente necesario [1]. En un estudio de Canadá con más de 300.000 embarazos, tomarlo al inicio se asoció con más abortos espontáneos, incluso con una dosis de 150 mg [4]. Un estudio así no prueba la causa, pero sí justifica la precaución. Hay cremas y óvulos que el médico puede indicar.
+- **Si ya lo tomaste y estás embarazada:** no te alarmes. Llama a tu médico y cuéntale la dosis y la fecha.
+- **Si buscas embarazo:** espera una semana después de una dosis única [1].
+- **Lactancia:** puedes seguir después de una dosis única de 150 mg. Con dosis repetidas o altas no se recomienda [1].
+- **Niños:** se usa en algunas infecciones, con dosis por peso y fórmula del pediatra [1].
 
-## Evidencia y situación en Colombia
+## Fluconazol en Colombia
 
-- Colombia: 39 registros sanitarios vigentes con el código ATC J02AC01; consulta del 16-nov-2026.
-- España: autorizado como Diflucan cápsulas y otras presentaciones.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 45 registros vigentes [8]:
 
-## Candidiasis vaginal: qué esperar del tratamiento
+- 30 en cápsulas, de 150 o 200 mg.
+- 2 en polvo para suspensión y 4 inyectables.
+- 9 en tabletas que también traen [secnidazol](/articulos/secnidazol-para-que-sirve), un medicamento para bacterias y parásitos.
 
-En la candidiasis vaginal no complicada, el fluconazol oral se usa con una dosis única de 150 mg. La mejoría del picor y del flujo suele empezar en uno a dos días, pero la molestia puede tardar varios días en desaparecer.
+Revisa la caja: las combinaciones traen menos fluconazol y no reemplazan a la cápsula de 150 mg.
 
-No repitas la dosis ni la tomes varias veces por semana sin indicación. Si los síntomas vuelven, son intensos, hay fiebre, dolor pélvico, mal olor o sangrado, o si estás embarazada, necesitas evaluación. La candidiasis recurrente requiere un estudio de causas y un plan distinto.
+## Qué dice la evidencia
 
-## Por qué las interacciones importan
-
-El fluconazol inhibe enzimas del hígado que metabolizan otros medicamentos. Eso puede aumentar el efecto y la toxicidad de anticoagulantes, algunos antidiabéticos, estatinas, tacrolimús, fenitoína y fármacos que prolongan el QT.
-
-Antes de tomarlo, informa todos tus medicamentos, incluidos los de venta libre y las plantas medicinales. Si tomas warfarina, el INR puede cambiar y necesita control. Si tienes enfermedad del hígado o del riñón, la dosis y la vigilancia pueden ser distintas.
+- **Cápsula o tratamiento vaginal:** una revisión Cochrane de 26 ensayos encontró poca o ninguna diferencia en el alivio. La vía oral probablemente elimina un poco mejor el hongo [5].
+- **Uñas del pie:** en otra revisión Cochrane, la terbinafina probablemente curó más que los azoles, el grupo del fluconazol [9].
 
 ## Cuándo consultar
 
-- Erupción extensa, ampollas o fiebre.
-- Ictericia, orina oscura o dolor abdominal intenso.
-- Palpitaciones o desmayo.
-- Si no mejora después del tratamiento indicado.
-- Si estás embarazada o planeas embarazo.
-- Si tomas anticoagulantes, estatinas o medicamentos para el ritmo cardíaco.
+**De inmediato, línea 123:** dificultad para respirar, hinchazón de la cara, desmayo, palpitaciones fuertes o ampollas en la piel.
 
-Este contenido es educativo y no reemplaza la consulta médica.
+**Deja de tomarlo y consulta el mismo día** si tienes piel u ojos amarillos, orina oscura, mucho cansancio, vómito que no para o un brote en la piel [1].
+
+**Pronto:**
+
+- Fiebre, dolor en la pelvis, mal olor, sangrado o llagas genitales.
+- Primera vez con estos síntomas, embarazo, diabetes o defensas bajas.
+- Sin mejoría en pocos días.
 
 ## Para profesionales
 
-Si eres profesional de la salud, consulta la [monografía de Fluconazol](/vademecum/fluconazol) del vademécum de Edvanta, con farmacología, interacciones, evidencia y atención farmacéutica. También puedes revisar el [grupo terapéutico](/vademecum/antimicoticos-antivirales-y-antiparasitarios) y los cursos de farmacología clínica.
+La [monografía de fluconazol](/vademecum/fluconazol) reúne farmacología, interacciones y atención farmacéutica, dentro del grupo de [antimicóticos, antivirales y antiparasitarios](/vademecum/antimicoticos-antivirales-y-antiparasitarios).
 
 ## Preguntas frecuentes
 
-### ¿El fluconazol sirve para hongos en las uñas?
+### ¿Para qué sirve el fluconazol de 150 mg?
 
-Puede usarse en algunos casos, pero no es la primera opción para todas las onicomicosis. La elección depende del hongo, las interacciones y la función hepática.
+Sobre todo para la candidiasis vaginal y la del pene, en una dosis única [1]. En hongos de la piel puede indicarse una vez por semana [1].
 
-### ¿Puedo tomar fluconazol y warfarina?
+### ¿Cuánto tarda en quitar la picazón?
 
-Requiere control del INR y revisión, porque aumenta el efecto anticoagulante. No lo combines sin indicación.
+Suele empezar a mejorar en los primeros días [7]. Si no cede, consulta en vez de repetir la dosis.
 
-### ¿Se puede usar en el embarazo?
+### ¿Sirve para hongos en las uñas?
 
-No se recomienda, sobre todo en dosis altas. Consulta siempre antes de usarlo.
+A veces, cuando no se pueden usar otros. Es una dosis semanal hasta que la uña crece sana [1]. Antes conviene confirmar que sea un hongo.
 
-### ¿Cuánto tarda en hacer efecto?
+### ¿Puedo tomarlo con la menstruación?
 
-Depende de la infección. La candidiasis vaginal puede mejorar en pocos días; las infecciones sistémicas requieren semanas y seguimiento.
+Sí. Se toma por la boca, y la menstruación no cambia su absorción.
+
+### ¿Puedo tomar alcohol?
+
+La ficha no describe una reacción entre los dos [1]. Pero ambos pueden afectar el hígado y dar náuseas. Es mejor evitarlo, sobre todo en tratamientos largos.
+
+### ¿Sirve para la infección urinaria?
+
+La mayoría son por bacterias, y ahí no funciona. Mira [Infección urinaria: síntomas y tratamiento](/articulos/infeccion-urinaria-sintomas-tratamiento).
 
 ## Artículos relacionados
 
-- [Monografía de Fluconazol en el vademécum](/vademecum/fluconazol)
-- [Clotrimazol: farmacología](/vademecum/clotrimazol)
-- [Warfarina: farmacología](/vademecum/warfarina)
-- [Antimicóticos, antivirales y antiparasitarios](/vademecum/antimicoticos-antivirales-y-antiparasitarios)
+- [Hongos en la piel: tipos, tratamiento y prevención](/articulos/hongos-en-la-piel-sintomas-y-tratamiento)
+- [Secnidazol: para qué sirve](/articulos/secnidazol-para-que-sirve)
 
-## Fuentes
+## Referencias
 
-- Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica de Diflucan 150 mg. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/58766/FT_58766.html)
-- Centers for Disease Control and Prevention. Fungal Diseases. [Ver fuente](https://www.cdc.gov/fungal/index.html)
-- U.S. Food and Drug Administration. Fluconazole: prescribing information. [Ver fuente](https://www.fda.gov/drugs/)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Diflucan 150 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/58766/FT_58766.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
-- Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Diflucan cápsulas duras (fluconazol) [Internet]. Madrid: AEMPS; actualizada en octubre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/58766/FT_58766.html)
+2. Workowski KA, Bachmann LH, Chan PA, Johnston CM, Muzny CA, Park I, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187. doi: [10.15585/mmwr.rr7004a1](https://doi.org/10.15585/mmwr.rr7004a1). PMID: [34292926](https://pubmed.ncbi.nlm.nih.gov/34292926/).
+3. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Candidiasis vaginal; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/001511.htm)
+4. Bérard A, Sheehy O, Zhao JP, Gorgui J, Bernatsky S, de Moura CS, et al. Associations between low- and high-dose oral fluconazole and pregnancy outcomes: 3 nested case-control studies. CMAJ. 2019;191(7):E179-E187. doi: [10.1503/cmaj.180963](https://doi.org/10.1503/cmaj.180963). PMID: [30782643](https://pubmed.ncbi.nlm.nih.gov/30782643/).
+5. Denison HJ, Worswick J, Bond CM, Grimshaw JM, Mayhew A, Gnani Ramadoss S, et al. Oral versus intra-vaginal imidazole and triazole anti-fungal treatment of uncomplicated vulvovaginal candidiasis (thrush). Cochrane Database Syst Rev. 2020;8(8):CD002845. doi: [10.1002/14651858.CD002845.pub3](https://doi.org/10.1002/14651858.CD002845.pub3). PMID: [32845024](https://pubmed.ncbi.nlm.nih.gov/32845024/).
+6. Sobel JD, Wiesenfeld HC, Martens M, Danna P, Hooton TM, Rompalo A, et al. Maintenance fluconazole therapy for recurrent vulvovaginal candidiasis. N Engl J Med. 2004;351(9):876-83. doi: [10.1056/NEJMoa033114](https://doi.org/10.1056/NEJMoa033114). PMID: [15329425](https://pubmed.ncbi.nlm.nih.gov/15329425/).
+7. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Fluconazol; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a690002-es.html)
+8. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+9. Kreijkamp-Kaspers S, Hawke K, Guo L, Kerin G, Bell-Syer SE, Magin P, et al. Oral antifungal medication for toenail onychomycosis. Cochrane Database Syst Rev. 2017;7(7):CD010031. doi: [10.1002/14651858.CD010031.pub2](https://doi.org/10.1002/14651858.CD010031.pub2). PMID: [28707751](https://pubmed.ncbi.nlm.nih.gov/28707751/).
 
 ## Sobre este artículo
 

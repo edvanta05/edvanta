@@ -1,170 +1,157 @@
-La dicloxacilina es un antibiótico de la familia de las penicilinas, resistente a la penicilinasa. Se usa sobre todo para infecciones de la piel y de los tejidos blandos causadas por *Staphylococcus aureus* sensible a la meticilina. Se toma con el estómago vacío y solo con fórmula médica.
+La dicloxacilina sirve para tratar infecciones causadas por estafilococos, unas bacterias comunes en la piel. Se usa sobre todo en celulitis, forúnculos, impétigo y heridas infectadas. Es un antibiótico de la familia de las penicilinas, se toma con el estómago vacío y necesita fórmula médica. No sirve para la gripa ni para otras infecciones por virus [1].
 
 > **En resumen**
-> - Sirve para infecciones de la piel, abscesos, celulitis, impétigo y algunas infecciones por estafilococos.
-> - Es una penicilina resistente a la betalactamasa, no un antibiótico de amplio espectro.
-> - Se toma cada 6 horas, preferiblemente con el estómago vacío.
-> - No sirve para infecciones virales ni para la gripa.
-> - Si eres alérgico a la penicilina, no la uses sin evaluación médica.
+> - Trata infecciones por estafilococos sensibles, sobre todo de la piel [2].
+> - Se toma cada 6 horas, 1 hora antes o 2 horas después de comer [1].
+> - Tómala con al menos medio vaso de agua y no te acuestes enseguida [2].
+> - Está contraindicada si eres alérgico a la penicilina [2].
+> - **Le quita efecto a la warfarina,** y eso aumenta el riesgo de coágulos. Avisa si la tomas [3].
 
 ## ¿Qué es la dicloxacilina?
 
-La dicloxacilina es una penicilina resistente a la penicilinasa que se usa en infecciones de piel, tejidos blandos y hueso causadas por Staphylococcus aureus sensible a meticilina. Se absorbe por vía oral y debe tomarse con el estómago vacío. Su espectro es estrecho y no cubre gramnegativos ni anaerobios. La atención farmacéutica se centra en la adherencia, la toma correcta, la alergia a betalactámicos y la vigilancia de reacciones cutáneas.
+Es una penicilina resistente a la penicilinasa. Esa es una sustancia que muchos estafilococos producen para destruir la penicilina común. La dicloxacilina la soporta, y por eso funciona donde otras penicilinas fallan [2].
+
+A cambio, solo cubre pocas bacterias. No es un antibiótico «más fuerte», sino uno más específico.
 
 ## ¿Para qué sirve la dicloxacilina?
 
-La dicloxacilina está indicada en infecciones causadas por cepas sensibles de estafilococos productores de penicilinasa:
+Está indicada en infecciones por estafilococos productores de penicilinasa que sean sensibles a ella [2]. Las más comunes son:
 
-- Infecciones de la piel y de los tejidos blandos: celulitis, abscesos, forúnculos, impétigo y heridas infectadas.
-- Infecciones óseas y articulares por estafilococos sensibles.
-- Algunas infecciones respiratorias, cuando el microorganismo es sensible y el médico lo indica.
-- Infecciones por estreptococos en pacientes alérgicos a otras penicilinas, según valoración.
+- **Celulitis:** piel roja, caliente, hinchada y dolorosa.
+- **Forúnculos y abscesos:** bolas con pus. Muchas veces lo principal es que el personal de salud los drene.
+- **Impétigo:** costras amarillas, frecuentes en niños.
+- **Heridas infectadas.**
+- **Mastitis:** infección del seno durante la lactancia [4].
 
-No cubre bacterias gramnegativas, anaerobias ni *Pseudomonas*. Por eso no se usa empíricamente para infecciones urinarias, abdominales o intrahospitalarias graves.
+**No sirve para:**
 
-## Cómo funciona
-
-La dicloxacilina se une a las proteínas fijadoras de penicilina e impide la síntesis de la pared bacteriana. La bacteria se lisa y muere. Su cadena lateral la protege de la penicilinasa que producen muchos estafilococos, lo que la hace útil frente a *S. aureus* sensible a meticilina.
-
-Como todas las penicilinas, se une a las proteínas fijadoras de penicilina (PBP) e inhibe la transpeptidación del peptidoglucano. La bacteria se lisa por activación de autolisinas.
-
-Es bactericida y su efecto depende del tiempo que la concentración libre se mantiene por encima de la CMI. Su espectro se limita sobre todo a estafilococos y estreptococos sensibles.
+- Gripa, resfriado y otras infecciones por virus [1].
+- Estafilococos resistentes a la meticilina (SARM), que no mejoran con estos antibióticos [5].
+- La mayoría de las infecciones urinarias, que son causadas por otro tipo de bacterias.
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Oral; se reduce con alimentos  |
-| Concentración máxima | Aproximadamente 0,5 a 1 hora  |
-| Unión a proteínas | Alta, principalmente albúmina  |
-| Metabolismo | Hepático parcial  |
-| Semivida | Aproximadamente 0,7 horas  |
-| Eliminación | Renal, principalmente por secreción tubular  |
+Llega a su nivel más alto en la sangre entre 1 y 1,5 horas después de tomarla [2], pero la infección tarda más en mejorar. La celulitis suele desaparecer con 7 a 10 días de antibiótico [6].
+
+Si en 2 o 3 días no ves mejoría, vuelve a consulta. Puede que la bacteria sea resistente o que haya que drenar un absceso. Si la mancha roja crece, la fiebre sigue o te sientes peor, no esperes.
+
+Un truco útil es marcar con un bolígrafo el borde del enrojecimiento, para ver si avanza [6].
 
 ## Cómo se toma
 
-La dosis la define el médico según el peso, la infección y la función renal. Como referencia, en adultos se usan 250 a 500 mg cada 6 horas; en niños, la dosis se calcula por peso y se reparte cada 6 horas.
+La dosis la define el médico según la infección y, en los niños, según el peso.
 
-- Tómala con el estómago vacío, al menos 1 hora antes o 2 horas después de comer.
-- Con el estómago lleno se absorbe menos y puede fallar.
-- Termina el tratamiento completo, aunque la lesión de la piel ya se vea mejor.
-- No la compartas ni la uses para otra persona.
+La ficha técnica de Estados Unidos indica en adultos 125 mg cada 6 horas para infecciones leves o moderadas y 250 mg cada 6 horas para las graves [2]. En infecciones de la piel por estafilococos también se usan 500 mg cuatro veces al día [7], que es la cápsula que se vende en Colombia [8]. Sigue la que diga tu fórmula.
+
+- Tómala con el estómago vacío, 1 hora antes o 2 horas después de comer [1].
+- Tómala sentado o de pie, con al menos 120 mL de agua. Si te acuestas enseguida, la cápsula puede irritar o herir el esófago [2].
+- Reparte las tomas en el día, a horas fijas. Usa alarmas.
+- Complétala aunque te sientas mejor. Si paras antes, la infección puede volver y la bacteria hacerse resistente [1].
+- Si olvidas una dosis, tómala al recordarla. Si ya casi toca la siguiente, sáltala. No dupliques [1].
+
+En la suspensión, agita el frasco y mide con la jeringa o el vaso dosificador, no con una cuchara de cocina.
 
 ## Efectos secundarios
 
-- Náuseas, vómito, diarrea, dolor abdominal y flatulencia.
-- Erupción cutánea, urticaria y picazón.
-- Candidiasis oral o vaginal.
-- Elevación de transaminasas.
-- Raros pero graves: anafilaxia, reacciones cutáneas graves, colitis por *Clostridioides difficile*, nefritis intersticial y alteraciones de la sangre.
+Los más comunes son náuseas, vómito, diarrea e irritación de la boca [1].
 
-Consulta de inmediato si aparecen dificultad para respirar, hinchazón de la cara o la garganta, ampollas, descamación, diarrea intensa o moretones sin causa.
+Los graves son poco comunes [2]:
 
-Las más frecuentes son náuseas, vómito, diarrea, dolor abdominal, flatulencia y erupción cutánea.
+- Reacción alérgica severa.
+- Diarrea intensa por *Clostridioides difficile*, que puede aparecer hasta dos meses después o más.
+- Heridas en el esófago.
+- Daño del riñón, del hígado o de la sangre, sobre todo en tratamientos largos.
 
-- Frecuentes: molestias digestivas, rash, urticaria y candidiasis.
-- Poco frecuentes: elevación de transaminasas, eosinofilia y anemia.
-- Raras: anafilaxia, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, nefritis intersticial y colitis pseudomembranosa.
+**Llama a la línea 123** si tienes ahogo, hinchazón de la cara o la garganta, o ronchas por todo el cuerpo.
 
 ## Interacciones
 
-| Medicamento o sustancia | Qué puede pasar |
-|---|---|
-| Warfarina | Puede aumentar el INR y el riesgo de sangrado  |
-| Metotrexato | Aumenta su toxicidad  |
-| Probenecid | Aumenta la concentración de dicloxacilina  |
-| Antiácidos y alimentos | Reducen la absorción; separar la toma  |
-| Tetraciclinas y cloranfenicol | Pueden antagonizar el efecto antibacteriano  |
-
-| Medicamento | Efecto | Qué hacer |
+| Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Warfarina | Puede aumentar el INR | Controlar el INR  |
-| Metotrexato | Aumenta su toxicidad | Vigilar y ajustar  |
-| Probenecid | Aumenta la concentración de dicloxacilina | Considerar la interacción  |
-| Tetraciclinas y cloranfenicol | Posible antagonismo | Evitar combinaciones innecesarias  |
-| Antiácidos y alimentos | Reducen la absorción | Separar la toma  |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) | Baja el INR y protege menos contra los coágulos [3] | Controlar el INR durante el tratamiento y al terminarlo |
+| Pastillas, parches, anillos e inyecciones anticonceptivas | Podrían perder eficacia [1] | Usar también condón mientras dure el tratamiento |
+| [Doxiciclina](/articulos/doxiciclina-para-que-sirve) y otras tetraciclinas | Pueden restarle efecto [2] | Evitar usarlas juntas |
+| Probenecid | Sube los niveles del antibiótico [2] | Avisar al médico |
+
+Sobre los anticonceptivos, un estudio danés no encontró más embarazos con las pastillas al usar dicloxacilina. Aun así, sus autores aconsejan un método de barrera hasta que haya más datos [9].
 
 ## Quién no debe tomarlo
 
-- Alergia a la dicloxacilina, a otras penicilinas o a los betalactámicos.
-- Antecedente de anafilaxia con penicilinas: no usar sin evaluación especializada.
-- Insuficiencia renal o hepática: puede requerir ajuste.
-- Embarazo y lactancia: consultar; se usa si el beneficio supera el riesgo.
-- Mononucleosis infecciosa: mayor riesgo de erupción cutánea.
+Está contraindicada si has tenido alergia a la dicloxacilina o a cualquier penicilina, como la [amoxicilina](/articulos/amoxicilina-para-que-sirve) [2].
 
-Contraindicaciones:
+Consulta antes si:
 
-- Hipersensibilidad a dicloxacilina, penicilinas u otros betalactámicos.
-- Antecedente de anafilaxia con penicilinas.
-
-Advertencias: mayor riesgo de erupción en mononucleosis infecciosa; vigilar colitis por C. difficile, nefritis intersticial y alteraciones hematológicas; la absorción incompleta con alimentos puede causar fallo terapéutico.
+- Has tenido reacciones a las cefalosporinas, como la cefalexina: puede haber alergia cruzada [2].
+- Tienes asma o muchas alergias [2].
+- Tienes una enfermedad del riñón: puede necesitarse una dosis menor [2].
 
 ## Embarazo, lactancia y niños
 
-Atraviesa la placenta y pasa a la leche materna en pequeñas cantidades. Se considera una opción cuando el beneficio supera el riesgo, pero la decisión es médica. En lactancia, vigilar diarrea o candidiasis en el bebé.
-
-- Embarazo: se considera compatible cuando está indicada; consultar siempre.
-- Lactancia: pasa a la leche en pequeñas cantidades; vigilar diarrea o candidiasis en el bebé.
-- Fertilidad: no se han descrito efectos adversos.
+- **Embarazo:** la experiencia con las penicilinas no ha mostrado daño al bebé, pero faltan estudios bien controlados. Se usa solo si hace falta [2].
+- **Lactancia:** se considera aceptable. Pasa muy poco a la leche. Consulta si el bebé tiene diarrea o manchas blancas en la boca [10].
+- **Niños:** la dosis se calcula por peso. No se recomienda una dosis para recién nacidos [2].
 
 ## Dicloxacilina en Colombia
 
-El CUM del INVIMA registra dicloxacilina en cápsulas y suspensiones. Verifica siempre el registro sanitario y la concentración antes de dispensar. Es un medicamento de prescripción médica.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 27 registros vigentes y activos: 16 en cápsulas de 500 mg y 11 en polvo para suspensión, casi todos de 250 mg por cada 5 mL [8].
+
+Los antibióticos se venden con fórmula médica. Usar los que sobraron de otra infección puede retrasar el tratamiento correcto y favorecer la [resistencia a los antibióticos](/articulos/antibioticos-uso-racional-resistencia).
 
 ## Qué dice la evidencia
 
-La dicloxacilina ha sido un pilar del tratamiento de infecciones estafilocócicas de piel y tejidos blandos desde antes de la era de la resistencia a meticilina.
-
-Su eficacia depende de la sensibilidad del S. aureus: en cepas resistentes a meticilina (MRSA) no es activa y se requieren alternativas como clindamicina, trimetoprim-sulfametoxazol o vancomicina según la gravedad.
-
-La toma con el estómago vacío es determinante: los alimentos reducen la absorción y pueden explicar fallos terapéuticos en infecciones cutáneas.
-
-- Es un medicamento de prescripción médica.
+- **Warfarina:** en 1.023 personas que la usaban, el INR bajó con dicloxacilina. Con tratamientos largos, más del 90 % quedó por debajo de 2, un nivel que protege menos [3].
+- **Piel:** una síntesis de revisiones Cochrane sobre celulitis y erisipela la incluye como opción oral de elección en adultos para estafilococos sensibles a la meticilina [7].
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+**Ve a urgencias** si la zona roja avanza rápido, el dolor es mucho más fuerte de lo que se ve, la piel se pone morada o con ampollas, o tienes fiebre alta, confusión o vómito que no para. También si la infección está alrededor del ojo.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+**Consulta el mismo día** si tienes diarrea intensa o con sangre, moretones sin causa, o si tienes diabetes o defensas bajas y aparece una infección de la piel.
 
 ## Para profesionales
 
-La dicloxacilina se estudia en las clases [Penicilinas: tipos y usos](/articulos/penicilinas-tipos-y-usos) y [Betalactámicos: clasificación](/articulos/betalactamicos-clasificacion). El grupo [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio) del vademécum reúne las monografías relacionadas. Para profundizar, revisa el curso *Stewardship Farmacéutico: PROA*.
+La [monografía de dicloxacilina](/vademecum/dicloxacilina) trae el espectro, la posología y la atención farmacéutica. Para comparar el grupo, lee [penicilinas: tipos y usos](/articulos/penicilinas-tipos-y-usos).
 
 ## Preguntas frecuentes
 
 ### ¿La dicloxacilina sirve para la infección urinaria?
 
-No es el tratamiento habitual. No cubre bien las bacterias gramnegativas que causan la mayoría de las infecciones urinarias.
+No es el tratamiento habitual. La mayoría de las infecciones urinarias las causan bacterias que este antibiótico no cubre.
 
-### ¿Puedo tomarla con leche?
+### ¿Puedo tomar dicloxacilina con leche o con comida?
 
-Mejor con agua y con el estómago vacío. La leche y los alimentos reducen su absorción.
+Mejor no. La comida retrasa su absorción [2]. Tómala con agua y el estómago vacío.
 
 ### ¿Es lo mismo que la amoxicilina?
 
-No. Ambas son penicilinas, pero la dicloxacilina resiste la penicilinasa y se usa sobre todo para estafilococos de la piel; la amoxicilina tiene un espectro distinto.
+No. Las dos son penicilinas, pero la dicloxacilina resiste la penicilinasa de los estafilococos y se usa sobre todo en la piel. La amoxicilina cubre otras bacterias. Si eres alérgico a una, no tomes la otra sin evaluación médica.
+
+### ¿Sirve para el dolor de muela?
+
+No quita el dolor. Una infección dental necesita que el odontólogo trate la causa, y él decide si hace falta un antibiótico y cuál.
 
 ### ¿Puedo tomar alcohol?
 
-No hay una interacción directa grave descrita, pero el alcohol puede empeorar la deshidratación y las molestias digestivas. Pregunta a tu médico.
+La ficha técnica no describe una interacción con el alcohol, pero beber puede empeorar las náuseas y retrasar tu recuperación. Lo más sensato es esperar a terminar.
 
 ## Artículos relacionados
 
-- [Monografía de Dicloxacilina en el vademécum](/vademecum/dicloxacilina)
+- [Amoxicilina: para qué sirve](/articulos/amoxicilina-para-que-sirve)
+- [Penicilina benzatínica: para qué sirve](/articulos/penicilina-benzatinica-para-que-sirve)
 - [Penicilinas: tipos y usos](/articulos/penicilinas-tipos-y-usos)
-- [Betalactámicos: clasificación](/articulos/betalactamicos-clasificacion)
 
-## Fuentes
+## Referencias
 
-1. DailyMed. Dicloxacillin sodium capsule. [Ver fuente](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca)
-2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023. [Ver fuente](https://www.who.int/publications/i/item/9789240080379)
-3. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 13-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-
-- National Library of Medicine (US). DailyMed: Dicloxacillin sodium capsule [Internet]. Bethesda (MD): NLM; [actualizado 3 mar 2025; citado 12 nov 2026]. Disponible en: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca
-- Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: https://www.who.int/publications/i/item/9789240080379
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+1. MedlinePlus en español. Dicloxacilina [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); revisado el 15 de mayo de 2026 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a685017-es.html)
+2. National Library of Medicine (US). DailyMed: Dicloxacillin sodium capsules [Internet]. Bethesda (MD): NLM; [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca)
+3. Järvinen E, Dalgård Dunvald AC, Ernst MT, Hammer HS, Pötz O, Pottegård A, et al. Dicloxacillin-warfarin drug-drug interaction-A register-based study and in vitro investigations in 3D spheroid primary human hepatocytes. Br J Clin Pharmacol. 2023;89(8):2614-2624. doi: [10.1111/bcp.15738](https://doi.org/10.1111/bcp.15738). PMID: [37021780](https://pubmed.ncbi.nlm.nih.gov/37021780/).
+4. Pevzner M, Dahan A. Mastitis While Breastfeeding: Prevention, the Importance of Proper Treatment, and Potential Complications. J Clin Med. 2020;9(8). doi: [10.3390/jcm9082328](https://doi.org/10.3390/jcm9082328). PMID: [32707832](https://pubmed.ncbi.nlm.nih.gov/32707832/).
+5. MedlinePlus en español. Staphylococcus aureus resistente a meticilina (SARM) [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.) [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/007261.htm)
+6. MedlinePlus en español. Celulitis [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); revisado en abril de 2025 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000855.htm)
+7. Oganesyan A, Sivesind T, Dellavalle R. From the Cochrane Library: Interventions for Cellulitis and Erysipelas. JMIR Dermatol. 2022;5(3):e37888. doi: [10.2196/37888](https://doi.org/10.2196/37888). PMID: [37632897](https://pubmed.ncbi.nlm.nih.gov/37632897/).
+8. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+9. Pottegård A, Broe A, Stage TB, Brøsen K, Hallas J, Damkier P. Use of Dicloxacillin and Risk of Pregnancy among Users of Oral Contraceptives. Basic Clin Pharmacol Toxicol. 2018;123(3):288-293. doi: [10.1111/bcpt.13000](https://doi.org/10.1111/bcpt.13000). PMID: [29504695](https://pubmed.ncbi.nlm.nih.gov/29504695/).
+10. Dicloxacillin. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000871](https://pubmed.ncbi.nlm.nih.gov/30000871/).
 
 ## Sobre este artículo
 

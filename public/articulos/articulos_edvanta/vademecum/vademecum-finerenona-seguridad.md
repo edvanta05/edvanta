@@ -37,6 +37,12 @@ Contraindicaciones [1]:
 
 Advertencias principales [1]:
 
+- Hiperpotasemia: fue la reacción adversa más frecuente (14,0 % frente a 6,9 % con placebo en los estudios de enfermedad renal). Vigilar potasio y TFGe; educar sobre síntomas y alimentos ricos en potasio.
+- No combinar con diuréticos ahorradores de potasio ni con otros antagonistas mineralocorticoides.
+- Evitar pomelo y su zumo: pueden aumentar la exposición.
+- No usar con inductores fuertes o moderados del CYP3A4 (rifampicina, carbamazepina, fenitoína, fenobarbital, hierba de San Juan, efavirenz): reducen la eficacia.
+- En insuficiencia hepática grave no se recomienda; en leve o moderada, precaución.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -46,7 +52,8 @@ Advertencias principales [1]:
 | Itraconazol, ketoconazol, claritromicina, ritonavir, cobicistat | Aumentan mucho la exposición a finerenona | Contraindicados [1] |
 | Rifampicina, carbamazepina, fenitoína, fenobarbital, hierba de San Juan | Reducen la exposición y la eficacia | No usar [1] |
 | Espironolactona, eplerenona, amilorida, triamtereno | Aumentan el riesgo de hiperpotasemia | No combinar [1] |
-| IECA, ARA-II, AINE, heparina, trimetoprim | Pueden subir el potasio | Vigilar potasio y función renal [1] |
+| Eritromicina, verapamilo, fluvoxamina y otros inhibidores moderados o débiles del CYP3A4 | Aumentan la exposición y el potasio | Vigilar el potasio al iniciar o cambiar la dosis [1] |
+| IECA, ARA-II, AINE, heparina, trimetoprim | Pueden subir el potasio | Vigilar potasio y función renal; con trimetoprim puede hacer falta interrumpirla por un tiempo [1] |
 | Pomelo y su zumo | Aumentan la exposición | Evitar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -55,10 +62,9 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 La hiperpotasemia es la reacción más frecuente y la que guía el seguimiento [1].
 
-- Muy frecuente: hiperpotasemia en ERC con DM2 (12,6 %).
-- Frecuentes: hiponatremia, hiperuricemia, hipotensión; en IC con FEVI ≥40 %, diarrea y estreñimiento.
-- Poco frecuentes: prurito, empeoramiento de la función renal, hipotensión sintomática.
-- Frecuencia no conocida: reacciones de hipersensibilidad.
+- Muy frecuente: hiperpotasemia en ERC con DM2 (14,0 %, frente a 6,9 % con placebo).
+- Frecuentes: hiponatremia, hiperuricemia, hipotensión, aumento de la creatinina; en ERC, prurito; en IC con FEVI ≥40 %, hiperpotasemia, diarrea, estreñimiento, deterioro renal y lesión renal aguda.
+- Poco frecuentes: disminución de la hemoglobina en ERC.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -96,3 +102,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Finerenona](/vademecum/finerenona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Kerendia 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 17 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1211616002/FT_1211616002.html](https://cima.aemps.es/cima/dochtml/ft/1211616002/FT_1211616002.html)

@@ -46,7 +46,9 @@ export default crearMonografia({
   indicaciones: ['Enfermedades inflamatorias y autoinmunes en adultos y niños a partir de 1 mes: asma bronquial, alteraciones alérgicas e inflamatorias, artritis reumatoide y otras colagenopatías, dermatitis y dermatosis [FT].'],
   posologia: [
     T(['Situación', 'Dosis'], [
-      ['Dosis general', '1 mg/kg/día (0,15 ml o 6 gotas por kg) en 2 tomas cada 12 horas [FT]'],
+      ['Dosis general', '1 mg/kg/día en 2 tomas, cada 12 horas [FT]'],
+      ['Paso a mililitros', 'Con la suspensión de 7 mg/ml de la ficha, 1 mg son 0,15 ml o 6 gotas [FT]. Las soluciones colombianas son de 1 mg/ml y de 3 mg/ml [CUM]: se calcula con la concentración del frasco'],
+      ['Alergias e inflamación, niños', '0,1 a 2 mg/kg/día, en 1 a 4 tomas [FT]'],
       ['Asma aguda, adultos y 12 a 17 años', '40 a 50 mg al día durante al menos 5 días [FT]'],
       ['Asma aguda, 1 mes a 11 años', '1 a 2 mg/kg/día, máximo 40 mg, durante 3 días [FT]'],
       ['Alergias e inflamación, adultos', '10 a 20 mg al día; hasta 60 mg en casos graves [FT]'],
@@ -72,25 +74,27 @@ export default crearMonografia({
       'Infecciones víricas agudas: varicela, herpes simple, herpes zóster.',
       'Tuberculosis latente o manifiesta.',
       'Desde 8 semanas antes hasta 2 semanas después de una vacunación.',
+      'Salvo tratamiento sustitutivo o de urgencia: úlcera gástrica o duodenal, trastorno psiquiátrico conocido, glaucoma, queratitis herpética, linfadenopatía tras la vacuna BCG, infección bacteriana, micosis sistémica y poliomielitis.',
     ]),
-    { alerta: { tono: 'alto', titulo: 'No suspender de golpe', texto: 'La retirada es gradual para evitar la insuficiencia suprarrenal aguda o el síndrome de retirada. En niños hay riesgo de retraso del crecimiento y de pancreatitis [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'No suspender de golpe', texto: 'La retirada es gradual para evitar la insuficiencia suprarrenal aguda o el síndrome de retirada. En niños hay riesgo de retraso del crecimiento y de pancreatitis. Puede ocultar o activar infecciones: quien no ha tenido varicela debe evitar el contacto con enfermos [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Excipientes y dopaje', texto: 'Contiene parahidroxibenzoato de metilo (E-218) y puede dar positivo en controles de dopaje [FT].' } },
   ],
   interacciones: [
     T(['Medicamento o alimento', 'Efecto', 'Qué hacer'], [
       ['Carbamazepina, fenitoína, fenobarbital, rifampicina', 'Menos efecto del corticoide', 'Vigilar la respuesta [FT]'],
-      ['Ketoconazol, ritonavir, cobicistat, claritromicina', 'Más efecto y más reacciones adversas', 'Vigilar [FT]'],
+      ['Ketoconazol, ritonavir, cobicistat, claritromicina', 'Más efecto y más reacciones adversas', 'Evitar, salvo que el beneficio supere el riesgo; en ese caso, vigilar [FT]'],
       ['AINE, salicilatos, alcohol', 'Más riesgo digestivo', 'Evitar o proteger [FT]'],
       ['Diuréticos que eliminan potasio, digitálicos, anfotericina B', 'Hipopotasemia', 'Vigilar potasio [FT]'],
       ['Anticoagulantes orales, antidiabéticos', 'Cambia su efecto', 'Vigilar INR y glucemia [FT]'],
       ['Zumo de pomelo', 'Puede aumentar su concentración', 'Evitarlo [FT]'],
+      ['Vacunas', 'Menos respuesta; las de virus vivos pueden causar infección', 'Aplazar la vacunación [FT]'],
     ]),
   ],
   adversas: [
     'Frecuentes [FT]:',
-    L(['Obesidad troncal y cara de luna llena.', 'Hiperglucemia, retención de sodio y agua, hipopotasemia e hipertensión.', 'Atrofia de la piel, estrías, acné, equimosis y retraso de la cicatrización.', 'Osteoporosis.']),
+    L(['Obesidad troncal y cara de luna llena.', 'Hiperglucemia, retención de sodio y agua, hipopotasemia e hipertensión.', 'Atrofia de la piel, estrías, acné, equimosis y retraso de la cicatrización.', 'Osteoporosis.', 'Menos frecuentes: infecciones, úlcera péptica, glaucoma y cataratas, diabetes, supresión suprarrenal, debilidad muscular y retraso del crecimiento en niños.']),
   ],
-  embarazo: [L(['Embarazo y lactancia: la ficha técnica no recomienda su uso [FT].'])],
+  embarazo: [L(['Embarazo y lactancia: la ficha técnica no recomienda su uso; en el embarazo, solo si es absolutamente necesario [FT].'])],
   evidencia: [
     'Su ficha técnica respalda ciclos cortos en la crisis de asma —3 días en niños, al menos 5 en adultos— y dosis bajas de mantenimiento en la artritis reumatoide [FT].',
     { triangulo: {
@@ -98,7 +102,7 @@ export default crearMonografia({
       centro: 'Dosis por peso',
       vertices: [
         { titulo: 'Peso', icono: 'Scale', texto: 'Calcular con el peso actual del niño [FT].' },
-        { titulo: 'Medida', icono: 'Pipette', texto: '6 gotas o 0,15 ml equivalen a 1 mg [FT].' },
+        { titulo: 'Medida', icono: 'Pipette', texto: 'Mirar la concentración del frasco: 6 gotas o 0,15 ml son 1 mg solo en la suspensión de 7 mg/ml [FT].' },
         { titulo: 'Duración', icono: 'CalendarClock', texto: 'En la crisis de asma infantil, 3 días [FT].' },
       ],
     } },

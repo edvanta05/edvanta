@@ -1,137 +1,161 @@
-La leucemia mieloide crónica es un cáncer de la sangre causado, en la mayoría de los casos, por una alteración llamada cromosoma Filadelfia. Los medicamentos dirigidos que se toman en pastillas cambiaron su pronóstico: muchas personas permanecen en remisión durante años. Esta guía te explica cómo funciona el tratamiento y qué cuidados necesita.
+La leucemia mieloide crónica (LMC) es un cáncer de la sangre que suele avanzar despacio. En la mayoría de las personas nace de un cambio genético llamado cromosoma Filadelfia. Se trata con pastillas que bloquean la proteína que ese cambio produce, y muchas personas pasan años en remisión. Aquí te contamos cómo tomarlas bien y qué controles necesitas.
 
 > **En resumen**
-> - Su causa suele ser el cromosoma Filadelfia, que produce una proteína anormal [1].
-> - La mayoría de las personas se diagnostican en la fase crónica, a veces sin síntomas [1].
-> - El tratamiento son pastillas que bloquean esa proteína, los inhibidores de tirosina cinasa [1].
-> - Muchas personas permanecen en remisión durante muchos años [1].
-> - La adherencia es clave: no suspendas el medicamento sin indicación.
+> - Muchas personas se enteran por un examen de sangre hecho por otra razón [1].
+> - El primer tratamiento casi siempre son pastillas, llamadas inhibidores de tirosina cinasa [1].
+> - La mayoría puede seguir en remisión muchos años mientras toma el medicamento [1].
+> - Cada pastilla tiene reglas distintas con la comida: conoce las de la tuya.
+> - No se hereda: el cromosoma Filadelfia no pasa de padres a hijos [2].
 
 ## Qué es la leucemia mieloide crónica
 
-Es un cáncer de la médula ósea en el que se producen demasiados glóbulos blancos. Su causa habitual es el cromosoma Filadelfia, una alteración que produce una proteína anormal que estimula la multiplicación de las células [1].
+La médula ósea es la fábrica de las células de la sangre. En la LMC produce demasiados glóbulos blancos anormales, que ocupan el lugar de las células sanas [2].
 
-Tiene tres fases: crónica, acelerada y crisis blástica. La fase crónica puede durar meses o años, con pocos síntomas o ninguno, y es cuando se diagnostica la mayoría de las personas [1].
+¿Por qué ocurre? Un trozo de un cromosoma se pasa a otro y forma el **cromosoma Filadelfia**. Ese cambio fabrica una proteína que da la orden de multiplicarse sin parar [2]. Los medicamentos actuales apagan esa orden.
+
+La enfermedad tiene tres fases [1]:
+
+- **Crónica.** Dura meses o años, con pocos síntomas o ninguno. Es cuando se diagnostica la mayoría.
+- **Acelerada.** Las células se multiplican más rápido.
+- **Blástica** o crisis blástica. Es la más seria y la más difícil de tratar.
+
+El objetivo del tratamiento es que sigas en la fase crónica y sin que la enfermedad se note.
 
 ## Síntomas de la leucemia mieloide crónica
 
-En la fase crónica puede no haber síntomas; muchas personas se diagnostican por un examen de sangre hecho por otra razón [1]. Cuando hay síntomas, pueden ser:
+A veces no hay ninguno. Cuando aparecen, pueden ser [2]:
 
-- Cansancio y debilidad
-- Sensación de llenura o dolor bajo las costillas del lado izquierdo, por crecimiento del bazo [1]
-- Fiebre y sudores en las fases más avanzadas [1]
-- Pérdida de peso
+- Mucho cansancio.
+- Pérdida de peso sin explicación.
+- Sudores nocturnos abundantes.
+- Fiebre.
+- Dolor o sensación de llenura debajo de las costillas del lado izquierdo, donde está el bazo.
 
-## Señales de alarma: cuándo consultar
+Si la enfermedad avanza puede haber dolor de huesos, moretones y pequeños puntos rojos en la piel [1].
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+## Cuándo consultar y cuándo ir a urgencias
 
-- Fiebre sin explicación o infecciones repetidas [1]
-- Sangrados o moretones sin causa [1]
-- Cansancio que empeora de forma marcada [1]
+**Llama a tu hematólogo** si vuelven los sudores, el cansancio o la llenura del lado izquierdo; si subes de peso muy rápido o te hinchas, porque puede ser retención de líquidos por el medicamento [3]; o si vomitas las pastillas o te vas a quedar sin ellas.
 
-Si es una emergencia, llama a la línea 123.
+**Ve a urgencias o llama a la línea 123** si tienes:
 
-## Causas y factores de riesgo
+- Fiebre de 38 °C o más, o escalofríos: durante el tratamiento de un cáncer debe revisarse sin esperar [4].
+- Un sangrado que no para.
+- Dolor en el pecho, falta de aire o un desmayo.
 
-- La causa habitual es el cromosoma Filadelfia, que no se hereda: aparece en las células de la médula a lo largo de la vida [1]
-- La exposición a radiación, por tratamientos antiguos o por un desastre nuclear, puede aumentar el riesgo [1]
+## Causas: qué se sabe y qué no
 
-## Cómo se diagnostica
+Haber recibido radiación fuerte hace años, por un tratamiento antiguo o un desastre nuclear, puede aumentar el riesgo. Aun así, la mayoría de las personas con LMC nunca estuvo expuesta [1].
 
-- Examen físico, que a menudo encuentra el bazo agrandado [1]
-- Hemograma, que muestra muchos glóbulos blancos con formas inmaduras y a veces plaquetas altas [1]
-- Biopsia de médula ósea y pruebas para detectar el cromosoma Filadelfia [1]
+No la causó algo que comiste ni el estrés. Tampoco hay un examen de tamizaje para personas sanas entre los que define la ruta de promoción y mantenimiento de la salud en Colombia [5].
+
+## Cómo se diagnostica y cómo se controla
+
+- **Hemograma.** Muestra muchos glóbulos blancos, varios de ellos inmaduros, y a veces plaquetas altas [1].
+- **Estudio de médula ósea y prueba del cromosoma Filadelfia.** Confirman el diagnóstico [1].
+- **PCR para BCR::ABL.** Mide cuánto queda del gen alterado, por mínimo que sea. En tus controles la verás como «respuesta molecular».
+
+Pide siempre una copia de ese último examen y anota la fecha. Es el que mejor te cuenta cómo vas.
 
 ## Tratamiento de la leucemia mieloide crónica
 
-El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
+- **Inhibidores de tirosina cinasa.** Son las pastillas dirigidas contra la proteína anormal, y casi siempre la primera opción [1].
+- **Quimioterapia.** A veces se usa al comienzo para bajar un conteo de glóbulos blancos muy alto [1].
+- **Trasplante de médula ósea.** Se considera si la enfermedad reaparece o empeora a pesar de las pastillas, o si se diagnostica en una fase avanzada [1].
 
-**Inhibidores de tirosina cinasa.** Son el primer tratamiento: pastillas que bloquean la proteína anormal. Con frecuencia llevan a una remisión rápida que puede durar muchos años [1].
+### ¿Se pueden dejar las pastillas algún día?
 
-**Suspensión vigilada.** En algunas personas con remisión profunda se puede dejar el medicamento sin que la leucemia regrese, siempre con seguimiento estricto [1].
-
-**Trasplante de médula ósea.** Se considera cuando la enfermedad reaparece o empeora a pesar del tratamiento [1].
+En algunas personas, sí. La ficha del nilotinib, por ejemplo, pide al menos 3 años de tratamiento y una respuesta molecular profunda y estable durante un año o más [6]. Lo decide el hematólogo y después se hacen controles frecuentes. Dejarlas por tu cuenta es otra cosa: puede hacer que la leucemia regrese.
 
 ## Medicamentos para la leucemia mieloide crónica
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+La información viene de la ficha técnica europea de cada uno; en Colombia rige el registro del INVIMA.
 
-### Inhibidores de tirosina cinasa
+| Medicamento | En qué situación se usa | Con la comida |
+|---|---|---|
+| [Imatinib](/articulos/imatinib-para-que-sirve) | Recién diagnosticada, y también en fase acelerada o blástica [3] | Con alimentos y un vaso grande de agua [3] |
+| [Nilotinib](/articulos/nilotinib-para-que-sirve) | Fase crónica recién diagnosticada; crónica o acelerada si otro tratamiento no funcionó o no se toleró [6] | **Sin** alimentos: nada de comer 2 horas antes ni 1 hora después [6] |
+| [Dasatinib](/articulos/dasatinib-para-que-sirve) | Fase crónica recién diagnosticada; cualquier fase si otro tratamiento no funcionó o no se toleró [7] | Con o sin alimentos, siempre a la misma hora del día [7] |
+| [Hidroxicarbamida (hidroxiurea)](/articulos/hidroxicarbamida-para-que-sirve) | Bajar rápido los glóbulos blancos antes del tratamiento principal, o cuando no hay otra alternativa [8] | Sigue la indicación de tu médico |
 
-- [Imatinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/imatinib-para-que-sirve)
-- [Nilotinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/nilotinib-para-que-sirve)
-- [Dasatinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/dasatinib-para-que-sirve)
+### Cuidados que pueden evitar un problema serio
 
-### Otros
+- **Nilotinib y corazón.** Tomarlo con comida o con ciertos medicamentos puede alterar el ritmo del corazón, con riesgo para la vida. También se han visto problemas de las arterias [6]. Cuenta si tienes enfermedad cardíaca, potasio bajo o desmayos.
+- **Toronja (pomelo).** Evítala con nilotinib y con dasatinib [6,7].
+- **Dasatinib y acidez.** El omeprazol y la famotidina pueden reducir su efecto [7]. No tomes nada para la gastritis sin preguntar.
+- **Dasatinib y falta de aire.** Puede acumular líquido alrededor del pulmón [7]. Si te falta el aire o tienes tos seca nueva, avisa.
+- **Hierba de San Juan.** Puede hacer que el imatinib falle [3].
+- **Levotiroxina.** Si te quitaron la tiroides, el imatinib puede hacer que la levotiroxina no te alcance: pide que controlen la TSH [3].
+- **Hepatitis B.** Estos medicamentos pueden reactivarla si la has tenido [6]. Pregunta si ya te hicieron la prueba.
+- **Embarazo.** No deben usarse sin una valoración especializada; con imatinib se han informado abortos y malformaciones, y no se debe dar pecho [3]. Se necesita un anticonceptivo eficaz durante el tratamiento y un tiempo después: con hidroxicarbamida también en los hombres, al menos 3 meses [8]. Si quieres tener hijos, díselo a tu médico con tiempo: es una conversación posible.
 
-- [Hidroxicarbamida (hidroxiurea): para qué sirve, cómo se toma y efectos secundarios](/articulos/hidroxicarbamida-para-que-sirve)
+## Cómo asegurar tus pastillas en Colombia
 
-## Leucemia mieloide crónica: el tratamiento en Colombia
+El tratamiento de la LMC es diario y por años, así que quedarse sin pastillas un fin de semana es un problema real. Conviene adelantarse.
 
-En Colombia, la leucemia mieloide crónica se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+1. Pide la nueva fórmula cuando te queden al menos dos semanas de tratamiento.
+2. Revisa en la farmacia el nombre, la concentración y la cantidad antes de irte.
+3. Si te entregan incompleto, deben llevarte lo que falta en máximo 48 horas a tu casa o trabajo, si lo autorizas [9].
+4. Si está fuera de la UPC y es para uso prolongado, una sola prescripción en MIPRES cubre las entregas sucesivas, sin autorizaciones adicionales [10].
+5. Si te cambian de marca o de laboratorio, pregunta a tu hematólogo si necesitas un control antes.
+6. Si se agotan los días y no hay respuesta, reclama en la EPS y llama a la Supersalud, 01 8000 513 700. Explica que se trata de un tratamiento contra el cáncer [11].
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Si un medicamento no está en el plan de beneficios, el médico lo formula por MIPRES, la herramienta del Ministerio de Salud para lo que no se financia con la UPC.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+La ley colombiana considera a las personas con cáncer sujetos de especial protección [12].
 
-## Vivir con la leucemia mieloide crónica
+## Vivir con leucemia mieloide crónica
 
-- Toma el medicamento todos los días a la misma hora: la adherencia es lo que mantiene la remisión.
-- Respeta las indicaciones de comida de tu medicamento: algunos se toman con alimentos y otros separados de ellos.
-- Evita la toronja y consulta antes de tomar otros medicamentos o productos naturales.
-- Asiste a los controles de sangre y de biología molecular: miden la respuesta [1].
+- **Une la pastilla a un hábito.** Una alarma, un pastillero o un calendario en la nevera funcionan. Si olvidas una dosis, no tomes doble: consulta qué hacer con tu medicamento.
+- **Cuenta los efectos que te molestan.** Muchas personas callan los calambres, la hinchazón o el cansancio, y terminan saltándose dosis. Muchas veces hay algo que ajustar.
+- **Habla de lo invisible.** Verte bien no significa que no sea difícil. Un grupo de apoyo ayuda a no sentirse solo [1].
 
-## Si cuidas a alguien con leucemia mieloide crónica
-
-- Acompaña a las citas y toma nota de las indicaciones: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos y los horarios, sobre todo los tratamientos orales.
-- Ayuda a llevar un registro de tomas y de efectos secundarios para cada control.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente y pedir relevo no es abandonar.
+Si acompañas a alguien con LMC, pregúntale cómo se siente con el tratamiento en lugar de «¿ya te la tomaste?». Funciona mejor que vigilar.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Conozco mi último resultado de respuesta molecular.
-- [ ] Sé cómo debo tomar mi medicamento respecto a las comidas.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿En qué fase estoy?
+- [ ] ¿Cuál fue mi última respuesta molecular y qué se espera para esta fecha?
+- [ ] ¿Cómo la tomo respecto a las comidas y qué hago si la vomito o la olvido?
+- [ ] ¿Alguno de mis otros medicamentos interfiere?
+- [ ] ¿Me revisaron la hepatitis B y el corazón?
+- [ ] ¿Podría ser candidato a suspenderla algún día?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Contigo Alto Costo](/contigo/alto-costo): químicos farmacéuticos que orientan sobre medicamentos de alto costo.
+- [Tu Ruta Oncológica](/contigo/oncologica/interes): deja tu interés y te avisamos cuando abra.
+- [Comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio): para los días previos a un resultado.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Tu Ruta Oncológica](/contigo/oncologica/interes).** Deja tu interés y te avisamos cuando abra la ruta de acompañamiento para pacientes en tratamiento oncológico y sus familias.
-- **[Comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio).** Para la ansiedad y el insomnio que pueden aparecer durante el diagnóstico y el tratamiento: herramientas y acompañamiento con reglas claras.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con leucemia mieloide crónica? En el curso de [Terapias Dirigidas en Oncología](/curso-de-terapias-dirigidas-en-oncologia) de Edvanta aprendes cómo actúan los inhibidores de cinasas y los anticuerpos monoclonales, sus biomarcadores y su seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después. Para profundizar, sigue con [Farmacología Oncológica](/curso-de-farmacologia-oncologica).
-
-Para el día a día de la dispensación, la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) y el [vademécum de Edvanta](/vademecum/imatinib) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta con tu hematólogo. No cambies ni suspendas tu tratamiento por tu cuenta.
 
 ## Preguntas frecuentes
 
 ### ¿La leucemia mieloide crónica tiene cura?
 
-Con los inhibidores de tirosina cinasa, la mayoría de las personas permanecen en remisión durante muchos años, y potencialmente de por vida, mientras toman el medicamento. En algunas se puede suspender con vigilancia estricta [1].
+Lo habitual es hablar de remisión: la mayoría puede mantenerla durante muchos años, quizá toda la vida, mientras toma el medicamento. En algunas personas se puede dejar sin que la leucemia vuelva [1].
 
 ### ¿Tengo que tomar el medicamento de por vida?
 
-Muchas personas lo toman por largo tiempo. La posibilidad de suspenderlo la evalúal hematólogo según la respuesta molecular [1].
+Muchas personas lo toman por tiempo indefinido. Suspenderlo es posible solo con una respuesta molecular profunda y sostenida, y con seguimiento del especialista [6].
 
 ### ¿La LMC es hereditaria?
 
-No. El cromosoma Filadelfia aparece en las células de la médula a lo largo de la vida; no se transmite a los hijos [1].
+No. El cromosoma Filadelfia aparece durante la vida en las células de la sangre y no se transmite a los hijos [2].
 
-## Fuentes
+### ¿Puedo trabajar y hacer ejercicio?
 
-1. MedlinePlus en español. Leucemia mielógena crónica (LMC) (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000570.htm)
-2. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Muchas personas siguen con su vida habitual en la fase crónica. Consulta qué actividad te conviene si tienes el bazo grande, las plaquetas bajas o mucho cansancio.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Leucemia mielógena crónica (LMC); [revisado el 29 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000570.htm)
+2. Instituto Nacional del Cáncer (EE. UU.). Tratamiento de la leucemia mielógena crónica: PDQ, versión para pacientes [Internet]. Bethesda (MD): NCI; 28 oct 2026 [citado 31 dic 2026]. Disponible en: [cancer.gov](https://www.cancer.gov/espanol/tipos/leucemia/paciente/tratamiento-lmc-pdq)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Glivec 100 mg comprimidos recubiertos con película (imatinib) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/01198008/FT_01198008.html)
+4. Instituto Nacional del Cáncer (EE. UU.). Infección y neutropenia durante el tratamiento del cáncer [Internet]. Bethesda (MD): NCI; [actualizado el 23 ene 2020; citado 31 dic 2026]. Disponible en: [cancer.gov](https://www.cancer.gov/espanol/cancer/tratamiento/efectos-secundarios/infecciones)
+5. Colombia. Ministerio de Salud y Protección Social. Resolución 3280 de 2018, por medio de la cual se adoptan los lineamientos técnicos y operativos de la Ruta Integral de Atención para la Promoción y Mantenimiento de la Salud [Internet]. Bogotá: Minsalud; 2 ago 2018 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3280-de-2018.pdf)
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tasigna 150 mg cápsulas duras (nilotinib) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/07422006/FT_07422006.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Sprycel 50 mg comprimidos recubiertos con película (dasatinib) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/06363005/FT_06363005.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Hydrea 500 mg cápsulas duras (hidroxicarbamida) [Internet]. Madrid: AEMPS; actualizada en febrero de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/61633/FT_61633.html)
+9. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+10. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)
+11. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)
+12. Colombia. Congreso de la República. Ley 1384 de 2010, por la cual se establecen las acciones para la atención integral del cáncer en Colombia (texto con las modificaciones de la Ley 2360 de 2024) [Internet]. Diario Oficial 47.685; 19 abr 2010 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1384_2010.html)

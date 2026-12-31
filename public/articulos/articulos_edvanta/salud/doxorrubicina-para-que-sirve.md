@@ -16,6 +16,7 @@ Según su ficha técnica, la doxorrubicina está indicado para [1]:
 - Cáncer de vejiga, por vía intravesical
 - Osteosarcoma, sarcoma de tejidos blandos y sarcoma de Ewing
 - Enfermedad de Hodgkin, linfoma no Hodgkin, leucemias agudas y mieloma múltiple avanzado
+- Cáncer de endometrio, de tiroides, tumor de Wilms y neuroblastoma, en etapas avanzadas o situaciones específicas
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -69,10 +70,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Asiste a los controles del corazón aunque no tengas síntomas [1].
 - Antes de cada ciclo te harán un hemograma para confirmar que tus defensas y plaquetas se han recuperado [1].
 - Toma los medicamentos contra las náuseas tal como te los indiquen, incluso antes de sentirlas.
+- No te apliques vacunas de virus vivos durante el tratamiento, y evita el contacto con personas vacunadas hace poco contra la polio [1].
 
 ## Embarazo y lactancia
 
-Se sospecha que causa malformaciones; no debe usarse en el embarazo salvo que sea claramente necesario. Las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el oncólogo. Está contraindicada durante la lactancia [1].
+Se sospecha que causa malformaciones; no debe usarse en el embarazo salvo que sea claramente necesario. Se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 7 meses las mujeres y al menos 4 meses los hombres. La lactancia está contraindicada durante el tratamiento y al menos dos semanas después de la última dosis [1].
 
 ## Doxorrubicina en Colombia
 
@@ -117,7 +119,7 @@ Puede hacerlo, sobre todo con dosis acumuladas altas. Por eso se vigila el coraz
 
 Sí, casi siempre. El cabello vuelve a crecer después del tratamiento.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Doxorubicina Accord 2 mg/ml concentrado para solución para perfusión EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/73266/FT_73266.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Doxorubicina Accord 2 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73266/FT_73266.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -1,89 +1,142 @@
 # Cursos de seguridad y salud en el trabajo (SST) gratis: curso de 50 horas y complementos
 
-En Colombia, la seguridad y salud en el trabajo tiene un curso que todo responsable del sistema debe hacer: el curso virtual de 50 horas del SG-SST. Es gratuito y lo ofrecen las ARL. Pero para trabajar bien en SST, o para manejar los riesgos de un laboratorio o una planta farmacéutica, ese curso es el punto de partida, no el final. Esta guía explica cómo funciona el curso obligatorio y qué cursos gratuitos lo complementan.
+El curso de seguridad y salud en el trabajo que exige la norma colombiana es el virtual de 50 horas del SG-SST. Es gratuito y tu ARL está obligada a ofrecerlo [1]. Los cursos de Edutin de esta guía también se estudian sin pagar y sirven para profundizar, pero no lo reemplazan.
 
 > **En resumen**
 >
-> - El curso virtual de 50 horas del SG-SST es gratuito por la Resolución 4927 de 2016; las ARL están obligadas a ofrecerlo.
-> - Para mantener vigente la certificación hay que hacer una actualización de 20 horas cada tres años.
-> - Los cursos de Edutin y Edvanta de esta guía complementan, pero no reemplazan, el curso de 50 horas.
+> - El curso de 50 horas es obligatorio para quien ejecuta, coordina o implementa el SG-SST, tenga o no licencia.
+> - Se mantiene vigente con una actualización certificada de 20 horas cada tres años.
+> - Con ese curso puedes ejecutar el sistema en una empresa pequeña de bajo riesgo, pero no diseñarlo.
+> - Exige que tu certificado quede registrado. Si no lo está, el Ministerio del Trabajo no lo reconoce.
 
 ## El curso de 50 horas del SG-SST
 
-La Resolución 4927 de 2016 del Ministerio del Trabajo estableció los parámetros de la capacitación virtual en el Sistema de Gestión de la Seguridad y Salud en el Trabajo. Lo esencial:
+### ¿Quién debe hacerlo?
 
-- **Es gratuito:** la norma lo define como capacitación virtual gratuita.
-- **Quién lo ofrece:** las Administradoras de Riesgos Laborales (ARL) están obligadas a ofrecerlo. También pueden hacerlo, entre otros, el SENA, las cajas de compensación familiar, instituciones de educación superior y gremios.
-- **Duración:** 50 horas, repartidas en cinco módulos.
-- **Certificado:** el oferente lo expide y lo registra en el aplicativo del Ministerio del Trabajo.
-- **Vigencia:** para mantener vigente la certificación, la persona debe hacer una actualización certificada de 20 horas cada tres años.
+El Decreto 1072 de 2015 lo pide a los responsables de ejecutar el Sistema de Gestión de la Seguridad y Salud en el Trabajo [2]. La Resolución 4927 aclara que obliga a quien ejecute, coordine o implemente el sistema en cualquier empresa, aunque ya tenga licencia. También está abierto a la ciudadanía [1], así que puedes tomarlo si estás buscando empleo.
 
-La resolución desarrolla el artículo 2.2.4.6.35 del Decreto 1072 de 2015, que exige esta capacitación a los responsables de la ejecución del SG-SST. Si no sabes dónde hacerla, pregunta en la ARL de tu empresa o consulta la oferta del SENA.
+### ¿Quién lo ofrece y qué enseña?
 
-## Cursos complementarios gratis
+Las ARL deben ofrecerlo. Pueden hacerlo, además, el SENA, las cajas de compensación, las instituciones de educación superior, las de educación para el trabajo con certificación de calidad, los gremios y algunas empresas, siempre que estén registrados ante el Ministerio [1].
 
-Una vez tienes el curso obligatorio, estos cursos te ayudan a profundizar en temas que el SG-SST toca de forma general:
+| Módulo | Horas |
+|---|---|
+| Organización del SG-SST | 5 |
+| Planificación | 20 |
+| Implementación | 15 |
+| Verificación | 5 |
+| Mejoramiento continuo | 5 |
 
-| Curso | Plataforma | Qué aporta |
+Cada módulo termina con una evaluación que debes aprobar para seguir [1].
+
+### ¿Qué puedes hacer con el certificado, y qué no?
+
+Aquí se equivoca mucha gente. Quien solo tiene el curso de 50 horas puede administrar y ejecutar el SG-SST en empresas de diez trabajadores o menos con riesgo I, II o III. No puede diseñarlo [3].
+
+| Empresa con riesgo I, II o III | Perfil mínimo para diseñar el sistema |
+|---|---|
+| Hasta 10 trabajadores | Técnico en SST con licencia, un año de experiencia y curso de 50 horas |
+| De 11 a 50 trabajadores | Tecnólogo en SST con licencia, dos años de experiencia y curso de 50 horas |
+
+Para empresas más grandes o de riesgo IV y V, quien diseña debe ser profesional en SST, o tener posgrado en el área, con licencia y el curso de 50 horas [3]. Una droguería de barrio suele estar en el primer grupo; confirma su clase de riesgo con la ARL.
+
+### ¿Cada cuánto se renueva?
+
+Cada tres años, con 20 horas. En abril de 2025 el Ministerio del Trabajo definió los temas de esa actualización y recordó tres condiciones [4]:
+
+- Debes demostrar que aprobaste antes el curso de 50 horas.
+- El oferente tiene que registrar tu certificado dentro de los quince días hábiles siguientes.
+- Un certificado sin registro no será reconocido.
+
+## Cursos de SST gratis en Edutin para complementar
+
+| Curso | Duración | Lo que trae | Inscribirte |
+|---|---|---|---|
+| [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) | 5 semanas | Sistema de gestión con enfoque ISO 45001:2018 | [Ver en Edutin](https://edutin.com/sh-13571) |
+| [Prevención de riesgos laborales (PRL)](/curso-de-prevencion-de-riesgos-laborales-prl) | 4 semanas | Tipos de riesgo, evaluación, elementos de protección e investigación de accidentes | [Ver en Edutin](https://edutin.com/sh-13572) |
+| [Manejo de sustancias químicas peligrosas](/curso-de-manejo-de-sustancias-quimicas-peligrosas) | 4 semanas | Identificación, almacenamiento, transporte y emergencias | [Ver en Edutin](https://edutin.com/sh-7431) |
+| [Manejo de materiales peligrosos](/curso-de-manejo-de-materiales-peligrosos) | 4 semanas | Etiquetado, almacenamiento, manipulación y emergencias | [Ver en Edutin](https://edutin.com/sh-11814) |
+| [Gestión ambiental](/curso-de-gestion-ambiental) | 5 semanas | Sistema de gestión según ISO 14001 | [Ver en Edutin](https://edutin.com/sh-13818) |
+| [Gestión del riesgo](/curso-de-gestion-del-riesgo) | 4 semanas | Identificación, análisis y tratamiento según ISO 31000 | [Ver en Edutin](https://edutin.com/sh-15970) |
+
+Consultamos cada página el 31 de diciembre de 2026. Están en español y el certificado se paga aparte. Alguno lleva la palabra «diplomado» en el nombre del certificado; aun así, es educación informal y no da licencia en SST.
+
+Los cursos de sustancias químicas y de materiales peligrosos se parecen bastante. Si trabajas en un laboratorio, toma el primero. Si trabajas en bodega o transporte, el segundo.
+
+## SST en laboratorios, plantas farmacéuticas y droguerías
+
+El riesgo que menos se ve es el polvo. En nueve plantas farmacéuticas se midió polvo inhalable entre 0,01 y 135 mg/m³. Las tareas más críticas fueron manuales y en sistemas abiertos: cargar, descargar y mover producto. Los autores proponen ventilación, contención y menos manipulación manual [5].
+
+| Lugar | Peligro frecuente | Pregunta para tu inspección |
 |---|---|---|
-| [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) | Edutin Academy | Identificación de peligros, evaluación de riesgos, medidas de control e inspecciones |
-| [Prevención de riesgos laborales (PRL)](/curso-de-prevencion-de-riesgos-laborales-prl) | Edutin Academy | El enfoque de prevención de riesgos para quien tiene personal a cargo |
-| [Manejo de sustancias químicas peligrosas](/curso-de-manejo-de-sustancias-quimicas-peligrosas) | Edutin Academy | Riesgo químico en laboratorios, almacenes y plantas |
-| [Manejo de materiales peligrosos](/curso-de-manejo-de-materiales-peligrosos) | Edutin Academy | Almacenamiento y manipulación de materiales peligrosos |
-| [Gestión ambiental](/curso-de-gestion-ambiental) | Edutin Academy | Residuos e impactos ambientales, que se gestionan junto con la SST |
-| [Gestión del riesgo](/curso-de-gestion-del-riesgo) | Edutin Academy | Metodologías para evaluar y priorizar riesgos |
+| Control de calidad | Solventes y ácidos | ¿Se almacenan juntos productos incompatibles? |
+| Pesaje y mezcla | Polvo de principios activos | ¿La tarea se hace en sistema abierto? |
+| Microbiología | Agentes biológicos | ¿Qué pasa si se rompe una placa? |
+| Central de mezclas | Medicamentos peligrosos | ¿Quién revisa la cabina y con qué frecuencia? |
+| Bodega y droguería | Cargas, caídas, posturas | ¿Lo más pesado está a la altura de la cintura? |
 
-En Edutin el curso se toma sin costo y el certificado es de pago.
+Para formación específica, Edvanta tiene [Buenas Prácticas de Laboratorio](/curso-de-buenas-practicas-de-laboratorio-bpl), con una unidad de bioseguridad y residuos peligrosos, y [Central de Mezclas](/curso-de-central-de-mezclas). Son cursos pagos, con la primera unidad gratis. Si te preocupan los residuos de principios activos entre productos, lee sobre [validación de limpieza](/articulos/cursos-gratis-validacion-de-limpieza).
 
-## SST en el sector farmacéutico
+## La idea que más vas a usar: la jerarquía de controles
 
-Un laboratorio farmacéutico combina riesgos que no se ven en una oficina: solventes inflamables, polvos de principios activos potentes, agentes biológicos en microbiología, cargas en bodega y trabajo en áreas limpias. Por eso conviene sumar formación específica:
+El Decreto 1072 ordena las medidas de prevención de mayor a menor fuerza [2]:
 
-- **Bioseguridad y residuos peligrosos:** el curso de Edvanta (primera unidad gratis) de [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) tiene una unidad de bioseguridad, residuos peligrosos y certificación BPL ante el INVIMA.
-- **Áreas limpias y estériles:** el curso de [Central de Mezclas](/curso-de-central-de-mezclas) trata el trabajo en preparaciones estériles.
-- **Riesgo químico y calidad:** la guía de [validación de limpieza](/articulos/cursos-gratis-validacion-de-limpieza) explica cómo se controlan los residuos de principios activos potentes entre productos.
+1. **Eliminar** el peligro.
+2. **Sustituir** por algo menos riesgoso.
+3. **Controles de ingeniería:** encerrar, aislar, ventilar.
+4. **Controles administrativos:** rotación, procedimientos, señales, capacitación.
+5. **Equipos y elementos de protección personal.**
 
-## Términos que debes dominar
+### Ejemplo con un caso ficticio
 
-- **Peligro y riesgo:** el peligro es la fuente de posible daño (un solvente inflamable); el riesgo combina la probabilidad de que ocurra y la gravedad de sus consecuencias.
-- **Matriz de peligros:** la herramienta para identificar peligros y valorar riesgos por proceso. En Colombia es muy usada la Guía Técnica Colombiana GTC 45.
-- **COPASST:** el Comité Paritario de Seguridad y Salud en el Trabajo, con representantes de la empresa y de los trabajadores. En las empresas pequeñas, esta función la cumple un vigía de SST.
-- **ARL:** la Administradora de Riesgos Laborales, que asesora a la empresa y cubre los accidentes y enfermedades laborales.
-- **Elementos de protección personal:** la última barrera de control, después de eliminar, sustituir, aislar o controlar el peligro.
+En una bodega, dos auxiliares reportan dolor de espalda por subir cajas de suero a un estante alto. ¿Qué propones?
 
-Entender esta jerarquía de controles es lo que más se evalúa en entrevistas para cargos de SST.
+- Respuesta débil: entregar fajas y dar una charla.
+- Respuesta mejor: bajar esas cajas a la altura de la cintura.
+- Respuesta más fuerte: pedir al proveedor cajas con menos unidades y usar un carro elevador.
 
-## Ruta para formarte en SST en tres meses
+La capacitación sigue siendo necesaria. Pero si tu única solución es pedirle a la gente que tenga cuidado, el peligro sigue ahí.
 
-1. **Mes 1:** el curso virtual de 50 horas del SG-SST con tu ARL o con un oferente autorizado.
-2. **Mes 2:** Seguridad y salud en el trabajo y Manejo de sustancias químicas peligrosas, en Edutin.
-3. **Mes 3:** si trabajas en laboratorio, BPL de Edvanta; si trabajas en operaciones, Prevención de riesgos laborales y Gestión ambiental.
+## Ruta de tres meses para formarte en SST
 
-Al final, aplica lo aprendido: haz una matriz de peligros de tu propia área de trabajo y propón tres controles. Es el mejor ejemplo para una entrevista.
+1. **Mes 1.** Haz el curso de 50 horas con tu ARL o con otro oferente registrado. Guarda el certificado y confirma el registro.
+2. **Mes 2.** Toma Prevención de riesgos laborales y el curso de sustancias químicas.
+3. **Mes 3.** Recorre tu área y escribe una matriz con diez peligros. Para cada uno, propone un control que no sea un elemento de protección personal.
+
+Si te interesa la gestión por procesos, sigue con [gestión de calidad por niveles](/articulos/cursos-de-gestion-de-calidad-por-niveles-en-edutin).
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Edutin. Confirma precio y certificado en la plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Dónde hago el curso de 50 horas del SG-SST gratis?
 
-Con tu ARL, que está obligada a ofrecerlo según la Resolución 4927 de 2016. También pueden ofrecerlo el SENA, cajas de compensación, universidades y otras entidades autorizadas.
+Con tu ARL, que está obligada a ofrecerlo. También puede darlo el SENA y otros oferentes registrados ante el Ministerio del Trabajo [1]. Desconfía de quien te cobre por un trámite rápido.
 
-### ¿Cada cuánto se renueva el curso de 50 horas?
+### ¿El curso de 50 horas me da licencia en SST?
 
-La certificación se mantiene vigente con una actualización certificada de 20 horas cada tres años.
+No. La licencia es otro trámite y se basa en tu formación en SST. En empresas de diez trabajadores o menos, con riesgo I a III, quien ejecuta el sistema no necesita licencia, pero sí el curso y un vínculo laboral con la empresa [1].
 
 ### ¿Un curso de SST de Edutin reemplaza el curso de 50 horas?
 
-No. El curso de 50 horas es el que exige la norma a los responsables del SG-SST. Los cursos de Edutin y Edvanta lo complementan con temas específicos.
+No. La norma define contenidos, oferentes registrados y un certificado que se reporta. Usa Edutin para aprender más, no para cumplir ese requisito.
 
-### ¿Qué curso de SST sirve para trabajar en un laboratorio farmacéutico?
+### ¿Qué curso de SST sirve para un laboratorio farmacéutico?
 
-Además del curso de 50 horas, uno de manejo de sustancias químicas peligrosas y el de Buenas Prácticas de Laboratorio, que incluye bioseguridad y manejo de residuos peligrosos.
+El de 50 horas como base, luego sustancias químicas peligrosas y, si haces ensayos, buenas prácticas de laboratorio con bioseguridad.
 
-### ¿Los cursos complementarios dan certificado?
+### ¿Cuál es la diferencia entre peligro y riesgo?
 
-Sí, como opción de pago en Edutin y como certificado verificable opcional en Edvanta (de COP 60.000 a COP 120.000 según el curso). El contenido se estudia gratis.
+El peligro es la fuente o situación que puede causar daño. El riesgo combina la probabilidad de que ocurra y la severidad de sus consecuencias [2]. El ácido es el peligro; la probabilidad de salpicarte y la gravedad de la quemadura forman el riesgo.
 
-## Fuentes
+## Siguiente paso
 
-- [Resolución 4927 de 2016 del Ministerio del Trabajo](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=91300)
-- [Resolución 4927 de 2016, compilación del normograma de la JEP](https://jurinfo.jep.gov.co/Normograma/Compilacion/docs/resolucion_mtra_4927_2016.htm)
+Llama hoy a tu ARL y haz dos preguntas: cómo te inscribes al curso virtual de 50 horas y dónde consultas que tu certificado quedó registrado. Con esas respuestas, el resto de la ruta es cuestión de calendario.
+
+## Referencias
+
+1. Colombia. Ministerio del Trabajo. Resolución 4927 de 2016, por la cual se establecen los parámetros y requisitos para desarrollar, certificar y registrar la capacitación virtual en el Sistema de Gestión de la Seguridad y Salud en el Trabajo [Internet]. Bogotá: Ministerio del Trabajo; 2016 [citado 31 dic 2026]. Disponible en: [alcaldiabogota.gov.co](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=91300)
+2. Colombia. Presidencia de la República. Decreto 1072 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Trabajo [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1072_2015.htm)
+3. Colombia. Ministerio del Trabajo. Resolución 312 de 2019, por la cual se definen los Estándares Mínimos del Sistema de Gestión de la Seguridad y Salud en el Trabajo SG-SST [Internet]. Diario Oficial 50.872; 19 feb 2019 [citado 31 dic 2026]. Disponible en: [alcaldiabogota.gov.co](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=82666)
+4. Colombia. Ministerio del Trabajo. Circular 47 de 2025: actualización de la capacitación virtual de carácter gratuito en el Sistema de Gestión de Seguridad y Salud en el Trabajo [Internet]. Bogotá: Ministerio del Trabajo; 22 abr 2025 [citado 31 dic 2026]. Disponible en: [normograma.mintic.gov.co](https://normograma.mintic.gov.co/mintic/compilacion/docs/circular_mintra_0047_2025.htm)
+5. Champmartin C, Clerc F. Inhalable dust measurements as a first approach to assessing occupational exposure in the pharmaceutical industry. J Occup Environ Hyg. 2014;11(2):85-92. doi: [10.1080/15459624.2013.843781](https://doi.org/10.1080/15459624.2013.843781). PMID: [24369930](https://pubmed.ncbi.nlm.nih.gov/24369930/).

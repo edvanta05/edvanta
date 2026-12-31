@@ -52,11 +52,11 @@ Es bactericida frente a Escherichia coli, Enterococcus faecalis y otras bacteria
 
 | Parámetro | Valor |
 | --- | --- |
-| Absorción | Oral; biodisponibilidad de aproximadamente 30 a 40 % [1] |
+| Absorción | Oral; biodisponibilidad de aproximadamente 33 a 53 % [1] |
 | Concentración máxima | 2 a 3 horas [1] |
 | Unión a proteínas | Baja [1] |
 | Metabolismo | No se metaboliza de forma relevante [1] |
-| Semivida | 5 a 6 horas [1] |
+| Semivida | Unas 4 horas; se prolonga en la insuficiencia renal [1] |
 | Eliminación | Renal, principalmente sin cambios [1] |
 | Alimentos | Pueden reducir la absorción; se recomienda separar [1] |
 
@@ -98,3 +98,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Fosfomicina](/vademecum/fosfomicina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Fosfomicina Abamed 3 g granulado para solución oral en sobres EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/80903/FT_80903.html](https://cima.aemps.es/cima/dochtml/ft/80903/FT_80903.html)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04)

@@ -36,7 +36,9 @@ La seguridad de Metoprolol se lee junto a su clase (Betabloqueador cardioselecti
 
 ## Advertencias y contraindicaciones
 
-Contraindicado en bloqueo AV de segundo o tercer grado, insuficiencia cardiaca descompensada, bradicardia sinusal relevante (menos de 45 a 50 latidos por minuto), enfermedad del nodo sinusal, trastornos graves de la circulación periférica, shock cardiogénico, feocromocitoma no tratado, hipotensión y asma bronquial [1].
+Contraindicado en bloqueo AV de segundo o tercer grado, insuficiencia cardiaca descompensada, bradicardia sinusal relevante (menos de 45 a 50 latidos por minuto), enfermedad del nodo sinusal, trastornos graves de la circulación periférica, shock cardiogénico, feocromocitoma no tratado, hipotensión, asma bronquial grave o antecedente de broncoespasmo grave, e infarto con pulso menor de 45 a 50, PR mayor de 0,24 segundos, sistólica menor de 100 mmHg o insuficiencia cardiaca grave [1]. Suspenderlo de golpe puede agravar la angina, sobre todo en enfermedad coronaria: se reduce de forma gradual en 1 a 3 semanas, con el médico [1].
+
+En general se evita en enfermedades broncoespásticas; solo con precaución, junto con un agonista beta-2, en casos leves o moderados sin otra opción. En diabetes puede enmascarar la taquicardia de la hipoglucemia. Puede agravar la angina de Prinzmetal y las reacciones anafilácticas. En feocromocitoma se da solo con un alfabloqueador ya iniciado [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -44,8 +46,16 @@ Contraindicado en bloqueo AV de segundo o tercer grado, insuficiencia cardiaca d
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inhibidores potentes del CYP2D6 | Más metoprolol, como un metabolizador lento | Precaución [1] |
+| Inhibidores potentes del CYP2D6: fluoxetina, paroxetina, bupropión, quinidina, propafenona, ritonavir, terbinafina, difenhidramina | Más metoprolol, como un metabolizador lento | Precaución [1] |
 | Otros antihipertensivos | Efecto aditivo | Vigilar presión [1] |
+| Verapamilo | Menor fuerza y frecuencia del corazón; por vía intravenosa, riesgo de paro cardiaco | No dar verapamilo intravenoso; por vía oral, vigilancia estrecha [1] |
+| Amiodarona, flecainida y otros antiarrítmicos | Bradicardia, bloqueo AV y paro cardiaco | Vigilar frecuencia y electrocardiograma [1] |
+| Digoxina | Bradicardia excesiva y más tiempo de conducción AV | Vigilar frecuencia cardiaca y PR [1] |
+| Clonidina | Hipertensión de rebote al retirarla | Suspender el metoprolol unos días antes que la clonidina [1] |
+| Insulina, sulfonilureas y otros antidiabéticos | Hipoglucemia más grave y con menos señales | Vigilar la glucosa y ajustar [1] |
+| AINE, incluidos los COX-2 | Menor efecto antihipertensivo | Vigilar la presión [1] |
+| Adrenalina, efedrina, fenilefrina, antigripales | Aumento de la presión | Evitar o vigilar [1] |
+| Rifampicina | Baja el metoprolol | Vigilar la respuesta [1] |
 | Otros betabloqueadores, incluso en colirio (timolol), IMAO | Más efecto | Vigilar de cerca [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -59,6 +69,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: datos limitados, sin malformaciones atribuidas en el primer trimestre; informar al médico al confirmarlo [1].
+- Solo si es claramente necesario y a la dosis más baja: puede reducir la perfusión de la placenta. Se interrumpe 2 a 3 días antes del parto por el riesgo de bradicardia e hipoglucemia en el recién nacido [1].
+- Lactancia: pasa a la leche en poca cantidad; vigilar en el lactante signos de bloqueo beta [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -87,3 +99,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Metoprolol](/vademecum/metoprolol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Lopresor 100 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/54503/FT_54503.html](https://cima.aemps.es/cima/dochtml/ft/54503/FT_54503.html)

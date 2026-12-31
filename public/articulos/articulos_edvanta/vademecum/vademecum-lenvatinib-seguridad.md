@@ -43,6 +43,18 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Hipertensión arterial: controlarla antes y durante; se han notificado complicaciones graves como la disección aórtica [1].
+- Proteinuria [1].
+- Prolongación del QT: interrumpir si supera 500 ms [1].
+- En el carcinoma hepatocelular, reacciones hepáticas como la encefalopatía hepática [1].
+- Hemorragias graves, a veces mortales: valorar la invasión de vasos grandes y tratar las varices esofágicas antes de iniciar en cirrosis [1].
+- Trombosis arterial (infarto, accidente cerebrovascular): suspender si ocurre; precaución si hubo una en los 6 meses previos [1].
+- Perforación del estómago o el intestino y fístulas, sobre todo con cirugía o radioterapia previas [1].
+- Insuficiencia cardiaca, falla renal por diarrea y deshidratación, y encefalopatía posterior reversible [1].
+- Hipotiroidismo: controlar la TSH antes y durante el tratamiento [1].
+- Mala cicatrización: valorar la suspensión temporal antes de una cirugía mayor. Osteonecrosis de la mandíbula: precaución con medicamentos que frenan la resorción del hueso [1].
+- Anticoncepción muy eficaz hasta al menos un mes después; con anticonceptivos orales, añadir un método de barrera [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -51,6 +63,8 @@ Advertencias principales:
 | --- | --- | --- |
 | Carboplatino y paclitaxel | Sin efecto significativo sobre la farmacocinética de ninguno | Sin ajuste [1] |
 | Sustratos del CYP3A4 y la gp-P (midazolam) | Sin cambios en sus concentraciones | No se esperan interacciones [1] |
+| Anticonceptivos hormonales orales | No se sabe si reduce su eficacia | Añadir un método de barrera [1] |
+| Medicamentos que prolongan el QT | Más riesgo de arritmia | Vigilar electrocardiograma y electrolitos [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,6 +73,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la presión alta, la diarrea, la disminución del apetito, la pérdida de peso, el cansancio, las náuseas y la proteína en la orina [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor de cabeza muy fuerte, confusión o cambios en la visión
+- Sangrado o heces negras
+- Dolor abdominal intenso
+- Falta de aire o hinchazón de piernas
+- Orina espumosa
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +113,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Lenvatinib](/vademecum/lenvatinib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Lenvima 10 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1151002002/FT_1151002002.html](https://cima.aemps.es/cima/dochtml/ft/1151002002/FT_1151002002.html)

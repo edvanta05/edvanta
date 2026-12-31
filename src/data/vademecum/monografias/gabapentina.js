@@ -57,18 +57,27 @@ export default crearMonografia({
       ['15 a 29', '150 a 600 mg [FT]'],
       ['Menos de 15', '150 a 300 mg [FT]'],
     ]),
-    'La dosis de 150 mg se da como 300 mg en días alternos. Para suspenderla, se reduce de forma gradual durante al menos una semana [FT].',
+    'Niños desde 6 años con epilepsia: 10 a 15 mg/kg al día al inicio y 25 a 35 mg/kg al día como dosis efectiva, en 3 tomas [FT]. Por debajo de 15 ml/min se reduce en proporción al aclaramiento. En hemodiálisis se añaden 200 a 300 mg después de cada 4 horas de diálisis; con anuria y sin tratamiento previo, carga de 300 a 400 mg y ninguna dosis los días sin diálisis [FT]. La dosis de 150 mg se da como 300 mg en días alternos. Para suspenderla, se reduce de forma gradual durante al menos una semana [FT].',
   ],
   contraindicaciones: [
     'Contraindicada solo en hipersensibilidad [FT].',
+    { lista: [
+      'Depresión respiratoria grave, también sin opioides: más riesgo en mayores, enfermedad respiratoria o neurológica e insuficiencia renal [FT].',
+      'Anafilaxia (dificultad para respirar, hinchazón de labios o garganta): suspender y acudir a urgencias [FT].',
+      'Pensamientos o conductas suicidas: vigilar y consultar de inmediato [FT].',
+      'Dependencia, abuso y síntomas de abstinencia, incluso con dosis terapéuticas; no suspender de golpe [FT].',
+      'Precaución en miastenia grave y en crisis de ausencia, que pueden empeorar; considerar suspenderla si hay pancreatitis aguda [FT].',
+      'Mareo y somnolencia: más caídas, sobre todo en mayores [FT].',
+    ] },
     { alerta: { tono: 'alto', titulo: 'Con opioides', texto: 'Se han notificado depresión respiratoria, sedación y muerte al combinarla con opioides y otros depresores, sobre todo en pacientes frágiles, mayores, con enfermedad respiratoria o polimedicados [FT].' } },
     { alerta: { tono: 'alto', titulo: 'Piel', texto: 'Reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica tóxica, DRESS): suspender de inmediato y no reiniciar [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['Opioides (morfina) y otros depresores', 'Depresión respiratoria y sedación', 'Vigilar de cerca; ajustar dosis [FT]'],
+    ['Opioides (morfina) y otros depresores', 'Depresión respiratoria y sedación; la morfina sube la gabapentina un 44 %', 'Vigilar de cerca; reducir la dosis de uno de los dos [FT]'],
+    ['Antiácidos con aluminio o magnesio', 'Reducen su absorción hasta un 24 %', 'Tomar la gabapentina 2 horas después [FT]'],
   ])],
-  adversas: ['La ficha técnica las lista por frecuencia a partir de los estudios en epilepsia y dolor neuropático; su influencia sobre la conducción puede ser reducida o moderada [FT].'],
-  embarazo: [L(['Embarazo: las mujeres en edad fértil y las que planean embarazo deben recibir asesoramiento especializado sobre el riesgo de las convulsiones y de los antiepilépticos [FT].'])],
+  adversas: ['Muy frecuentes: somnolencia, mareo, descoordinación (ataxia), fatiga, fiebre e infección viral. Su influencia sobre la conducción puede ser reducida o moderada [FT].'],
+  embarazo: [L(['Embarazo: las mujeres en edad fértil y las que planean embarazo deben recibir asesoramiento especializado sobre el riesgo de las convulsiones y de los antiepilépticos [FT].', 'Primer trimestre: puede usarse si es necesario. Vigilar al recién nacido por síndrome de abstinencia, sobre todo si también hubo opioides [FT].', 'Lactancia: pasa a la leche; usar solo si el beneficio supera claramente el riesgo [FT].'])],
   evidencia: [
     { barras: {
       titulo: 'Dosis diaria máxima según la función renal',

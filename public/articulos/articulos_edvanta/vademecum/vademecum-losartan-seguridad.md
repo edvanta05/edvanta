@@ -39,10 +39,17 @@ La seguridad de Losartán se lee junto a su clase (Antagonista selectivo del rec
 Contraindicaciones de la ficha técnica [1]:
 
 - Hipersensibilidad al losartán o a los excipientes.
-- Segundo y tercer trimestre del embarazo.
+- Embarazo: contraindicado en el segundo y tercer trimestre; tampoco se inicia ni se recomienda en el primero, y se cambia antes si se planea un embarazo.
 - Insuficiencia hepática grave.
 
 Advertencias principales [1]:
+
+- Angioedema: se ha descrito en cara, labios, garganta, lengua y, rara vez, en el intestino. Suspender y no reintroducir si ocurre.
+- Hipotensión y alteraciones hidroelectrolíticas en pacientes con depleción de volumen o sodio; corregir antes de iniciar o usar una dosis menor.
+- Hiperpotasemia, sobre todo en insuficiencia renal, diabetes o insuficiencia cardíaca, y con ahorradores de potasio, suplementos o sustitutos de la sal.
+- Deterioro de la función renal en estenosis bilateral de la arteria renal o estenosis de un riñón único, insuficiencia cardíaca grave o deshidratación.
+- No se recomienda el bloqueo dual del SRAA con un IECA o aliskirén; aumenta el riesgo de hipotensión, hiperpotasemia y daño renal.
+- En pacientes con cardiopatía isquémica o enfermedad cerebrovascular, una caída excesiva de la presión puede precipitar un infarto o un accidente cerebrovascular.
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -51,11 +58,13 @@ Advertencias principales [1]:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Suplementos de potasio, ahorradores de potasio, sustitutos de la sal con potasio | Aumentan el riesgo de hiperpotasemia | Evitar o monitorizar el potasio [1] |
+| Trimetoprim (solo o con sulfametoxazol) y heparina | Aumentan el potasio | Evitar o monitorizar el potasio [1] |
 | Antiinflamatorios no esteroideos, incluidos los COX-2 | Reducen el efecto antihipertensivo y aumentan el riesgo de daño renal e hiperpotasemia | Usar con precaución, hidratar y vigilar la función renal [1] |
 | Litio | Aumenta las concentraciones de litio y su toxicidad | Evitar si es posible; si se usa, monitorizar el litio [1] |
 | Fluconazol | Inhibe la CYP2C9 y reduce la exposición al metabolito activo | Considerar la relevancia clínica y vigilar la presión [1] |
 | Rifampicina | Induce enzimas y reduce la concentración del metabolito activo | Vigilar la respuesta antihipertensiva [1] |
 | Aliskirén | Bloqueo dual del SRAA con más hiperpotasemia y daño renal | Contraindicado en diabetes o insuficiencia renal; evitar en general [1] |
+| IECA (enalapril y otros) | Bloqueo dual: más hipotensión, hiperpotasemia y daño renal | No se recomienda usarlos juntos [1] |
 | Otros antihipertensivos, antidepresivos tricíclicos, antipsicóticos, baclofeno | Pueden sumar hipotensión | Ajustar y advertir al paciente [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -105,3 +114,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Losartán](/vademecum/losartan), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Losartán Cinfa 50 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html](https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html)

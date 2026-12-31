@@ -5,7 +5,7 @@ El daratumumab es un medicamento biológico: un anticuerpo monoclonal contra la 
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en hematología.
 > - Los más frecuentes son las reacciones a la infusión, el cansancio y las náuseas, entre otros.
-> - No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después.
 
 ## Para qué sirve el daratumumab
 
@@ -62,7 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y unos meses después. La decisión sobre la lactancia se toma con el médico [1].
+No se recomienda en el embarazo; las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. La decisión sobre la lactancia se toma con el médico [1].
 
 ## Daratumumab en Colombia
 
@@ -105,7 +105,7 @@ Sí, existe una presentación bajo la piel que acorta el tiempo de aplicación.
 
 No, es un anticuerpo monoclonal. Se combina con otros medicamentos del mieloma.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Darzalex 20 mg/ml concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1161101001/FT_1161101001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Darzalex 20 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1161101001/FT_1161101001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

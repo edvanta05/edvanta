@@ -36,7 +36,9 @@ La seguridad de Fluconazol se lee junto a su clase (Antifúngico triazólico sis
 
 ## Advertencias y contraindicaciones
 
-La monografía desarrolla las advertencias en la sección de contraindicaciones y advertencias.
+Contraindicado en hipersensibilidad a fluconazol u otros azoles; con terfenadina si se usan dosis múltiples altas de fluconazol; y con fármacos que prolongan el QT metabolizados por el CYP3A4, como cisaprida, astemizol, pimozida, quinidina y eritromicina [1].
+
+Advertencias: daño hepático grave, raro pero a veces mortal (suspender y consultar ante cansancio intenso, falta de apetito, náusea persistente, vómito o piel amarilla); reacciones cutáneas graves; anafilaxia; prolongación del QT; insuficiencia suprarrenal; y hemorragias con warfarina. Precaución en enfermedad renal o hepática [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -44,8 +46,13 @@ La monografía desarrolla las advertencias en la sección de contraindicaciones 
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Cisaprida, pimozida, quinidina, eritromicina | Prolongación del QT y arritmias | Contraindicado [1] |
+| Cisaprida, astemizol, pimozida, quinidina, eritromicina | Prolongación del QT y arritmias | Contraindicado [1] |
+| Halofantrina; amiodarona | Prolongación del QT y arritmias | Evitar la halofantrina; precaución con amiodarona [1] |
 | Warfarina y otros anticoagulantes | Más tiempo de protrombina y sangrado | Vigilar el INR [1] |
+| Atorvastatina, simvastatina, fluvastatina | Más riesgo de miopatía y rabdomiólisis | Vigilar dolor muscular y CK; suspender la estatina si suben [1] |
+| Sulfonilureas | Hipoglucemia | Vigilar la glucemia y reducir la sulfonilurea [1] |
+| Fenitoína, carbamazepina, tacrolimus, ciclosporina, sirolimus | Suben sus niveles y su toxicidad | Medir niveles y ajustar la dosis [1] |
+| Fentanilo, metadona, midazolam, triazolam | Más sedación y depresión respiratoria; hubo una muerte con fentanilo | Vigilar de cerca y ajustar la dosis [1] |
 | Rifampicina | Reduce el área bajo la curva un 25 % | Considerar más dosis de fluconazol [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -59,6 +66,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Informar a la mujer en edad fértil del posible riesgo para el feto. Tras una dosis única se recomienda esperar una semana (5 a 6 semividas) antes de buscar un embarazo [1].
+- Embarazo: estudios observacionales muestran más abortos espontáneos y, en el primer trimestre, más malformaciones musculoesqueléticas y cardiacas. No usar en dosis habituales salvo necesidad clara, ni en dosis altas o prolongadas salvo infección que amenace la vida [1].
+- Lactancia: puede mantenerse después de una dosis única baja; no se recomienda con dosis repetidas o altas [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -87,3 +96,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Fluconazol](/vademecum/fluconazol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Diflucan 150 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/58766/FT_58766.html](https://cima.aemps.es/cima/dochtml/ft/58766/FT_58766.html)

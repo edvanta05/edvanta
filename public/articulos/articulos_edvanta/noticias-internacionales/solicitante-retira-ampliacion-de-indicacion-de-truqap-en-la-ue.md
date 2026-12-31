@@ -1,45 +1,82 @@
-**La empresa titular de Truqap (capivasertib) retiró ante la EMA su solicitud para ampliar el uso del medicamento al cáncer de próstata metastásico sensible a la hormonoterapia con deficiencia de PTEN.** El retiro se informó en el resumen de la reunión del comité de medicamentos humanos (CHMP) del 12 al 15 de octubre de 2026.
+AstraZeneca retiró el 16 de septiembre de 2026 la solicitud para usar Truqap (capivasertib) en la Unión Europea contra el cáncer de próstata metastásico recién diagnosticado, sensible a hormonas y con deficiencia de PTEN. La EMA iba en camino de rechazarla: consideró que los beneficios no superaban los riesgos. **Su uso en cáncer de mama sigue igual** [1].
 
-## Lo que pasó
+> **En resumen**
+> - El medicamento retrasó la progresión, pero la mejoría fue pequeña.
+> - Hubo más efectos graves y más abandonos que con placebo.
+> - En octubre se publicaron datos nuevos de supervivencia. No cambian la decisión.
+> - En Colombia, el capivasertib no aparece con registro vigente.
 
-- **Medicamento:** Truqap (capivasertib).
-- **Indicación que se pedía:** cáncer de próstata metastásico que responde a la hormonoterapia, en tumores cuyas células carecen de la proteína PTEN.
-- **Decisión:** la empresa retiró la solicitud antes de la opinión del comité. La EMA no detalla el motivo en su resumen.
-- **Lo que no cambia:** las indicaciones ya autorizadas de Truqap en la Unión Europea siguen vigentes.
+## ¿Qué objetó la EMA?
 
-## Qué es el capivasertib
+Su opinión provisional se apoyó en tres puntos [1]:
 
-Es un inhibidor de AKT, una proteína de la vía PI3K/AKT que impulsa la supervivencia y el crecimiento de las células tumorales. Cuando el tumor pierde PTEN, una proteína que normalmente frena esa vía, la señal queda activada en exceso. La idea de la solicitud era aprovechar esa dependencia en un grupo específico de pacientes con cáncer de próstata.
+1. La mejoría en el tiempo sin progresión era estadísticamente significativa, pero pequeña y de importancia clínica incierta.
+2. No había datos suficientes para saber si las personas vivían más.
+3. Los efectos adversos graves y las suspensiones fueron más frecuentes.
 
-## Qué enseña este caso
+La compañía reconoció que, con los datos disponibles, la agencia no podría concluir que el beneficio superaba el riesgo [1].
 
-La medicina de precisión depende de biomarcadores: identificar a los pacientes cuyo tumor tiene una alteración concreta. Pero no basta con que el mecanismo sea lógico; el regulador exige que el beneficio clínico quede demostrado con claridad en ese grupo. Cuando la evidencia no alcanza, las empresas a veces retiran la solicitud para volver con más datos.
+## ¿Qué mostró CAPItello-281?
 
-## Qué significa para Colombia
+El estudio asignó a 1.012 personas a capivasertib o placebo, sumado a abiraterona y privación androgénica [2].
 
-La decisión se refiere a la Unión Europea. En Colombia, las indicaciones de cada medicamento son las de su registro sanitario ante el INVIMA, que se consulta en la [base de registros](https://www.invima.gov.co/consulta-registros-sanitarios).
+| Resultado | Capivasertib | Placebo |
+|---|---|---|
+| Mediana sin progresión radiográfica [2] | 33,2 meses | 25,7 meses |
+| Diarrea [2] | 51,9 % | 8,0 % |
+| Glucosa alta [2] | 38,0 % | 12,9 % |
+| Erupción en la piel [2] | 35,4 % | 7,0 % |
+
+## ¿Qué se supo después del retiro?
+
+El 23 de octubre se publicó un análisis de supervivencia: una mediana de 57,4 meses con capivasertib y 46,5 con placebo [3]. Suena decisivo, pero hay que leerlo con freno. Fue un análisis **no planeado de antemano**, descriptivo, y con datos de supervivencia maduros solo en un 42 %. Sirve para generar una hipótesis y justificar el seguimiento, no para declarar un beneficio demostrado.
+
+No encontramos una nueva solicitud ante la EMA después de esa publicación.
+
+## ¿Qué enseña a la farmacia oncológica?
+
+Los efectos frecuentes de esta clase se pueden anticipar. Un inhibidor de AKT interfiere con la señal de la insulina, y de ahí la hiperglucemia. Ante cualquier tratamiento de este tipo conviene:
+
+- Revisar glucosa y antecedente de diabetes antes de empezar.
+- Explicar cuándo llamar por diarrea, sed intensa, vómito o ronchas.
+- Buscar interacciones con inhibidores e inductores de CYP3A.
+- Confirmar el resultado de la prueba molecular y la indicación aprobada.
+
+La vía PI3K/AKT/mTOR es uno de los primeros temas del [curso de terapias dirigidas en oncología](/curso-de-terapias-dirigidas-en-oncologia) para químicos farmacéuticos.
+
+## ¿Qué significa para Colombia?
+
+El capivasertib no figura en el listado vigente del INVIMA [4]. No hay un cambio que aplicar en la dispensación. El caso es útil para un comité que recibe una petición excepcional: muestra que un resultado positivo en un ensayo puede no bastar para un regulador.
+
+## Capacitación en terapias dirigidas
+
+El curso de Edvanta está hecho para químicos farmacéuticos de oncología, auditoría o alto costo. Tiene 20 horas virtuales, por COP 100.000 en los primeros 7 días y COP 143.000 después, con certificado de educación informal.
 
 ## Preguntas frecuentes
 
-### ¿Qué es el capivasertib?
+### ¿Truqap se retiró del mercado europeo?
 
-Un inhibidor de AKT, una proteína que impulsa el crecimiento de las células tumorales.
+No. Se retiró la solicitud para próstata. Su uso autorizado en cáncer de mama continúa [1].
 
 ### ¿Qué es la deficiencia de PTEN?
 
-La pérdida de una proteína que frena la vía PI3K/AKT; sin ella, la señal de crecimiento queda activada en exceso.
+Es la pérdida de una proteína que frena el crecimiento celular. Se busca en el tumor con una prueba de laboratorio.
 
-### ¿Truqap deja de estar autorizado?
+### ¿Afecta a quienes están en el ensayo?
 
-No. Se retiró solo la solicitud de una nueva indicación.
-
-## Fuentes primarias
-
-- **Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 October 2026.** European Medicines Agency (EMA). https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2026 (consultado el 12 de noviembre de 2026).
+La compañía informó que no hay consecuencias para ellos [1]. Las dudas se resuelven con el médico del estudio.
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
 
 ## Contenido relacionado
 
-- [Curso gratuito de Terapias Dirigidas en Oncología](/curso-de-terapias-dirigidas-en-oncologia)
-- [Noticia: la FDA aprueba talazoparib con enzalutamida](/articulos/fda-aprueba-talazoparib-con-enzalutamida-en-cancer-de-prostata-hrr-mutado)
+- [Curso de Terapias Dirigidas en Oncología](/curso-de-terapias-dirigidas-en-oncologia)
+- [La FDA aprueba talazoparib con enzalutamida](/articulos/fda-aprueba-talazoparib-con-enzalutamida-en-cancer-de-prostata-hrr-mutado)
+- [Retiro de la solicitud de Ibrance para cáncer HER2 positivo](/articulos/solicitante-retira-ampliacion-de-indicacion-de-ibrance-en-la-ue)
+
+## Referencias
+
+1. European Medicines Agency (EMA). Truqap (capivasertib): withdrawal of application to change the marketing authorisation. Questions and answers, EMA/227813/2026 [Internet]. Ámsterdam: EMA; actualizado el 23 nov 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/variation/truqap)
+2. Fizazi K, Clarke NW, De Santis M, Uemura H, Fay AP, Karadurmus N, et al. Capivasertib plus abiraterone in PTEN-deficient metastatic hormone-sensitive prostate cancer: CAPItello-281 phase III study. Ann Oncol. 2026;37(1):53-68. doi: [10.1016/j.annonc.2025.10.004](https://doi.org/10.1016/j.annonc.2025.10.004). PMID: [41120017](https://pubmed.ncbi.nlm.nih.gov/41120017/).
+3. Fizazi K, Clarke NW, De Santis M, Uemura H, Fay AP, Karadurmus N, et al. Capivasertib plus abiraterone in PTEN-deficient de novo metastatic hormone-sensitive prostate cancer: updated survival analysis from CAPItello-281. Ann Oncol. 2027;38(1):100-108. doi: [10.1016/j.annonc.2026.10.097](https://doi.org/10.1016/j.annonc.2026.10.097). PMID: [42918424](https://pubmed.ncbi.nlm.nih.gov/42918424/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

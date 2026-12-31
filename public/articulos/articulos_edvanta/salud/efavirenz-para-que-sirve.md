@@ -5,13 +5,13 @@ El efavirenz es un antirretroviral del grupo de los inhibidores no nucleósidos 
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en infectología.
 > - Los más frecuentes son la erupción, el mareo y los sueños anormales, entre otros.
-> - Se han reportado defectos del tubo neural con esquemas que contienen efavirenz.
+> - Se han reportado defectos del tubo neural con esquemas que contienen efavirenz: no debe usarse en el embarazo salvo que la situación clínica lo requiera.
 
 ## Para qué sirve el efavirenz
 
 Según su ficha técnica, el efavirenz está indicado para [1]:
 
-- Infección por VIH-1 en adultos, adolescentes y niños desde los 3 años, en combinación con otros antirretrovirales
+- Infección por VIH-1 en adultos, adolescentes y niños mayores de 3 meses que pesen al menos 3,5 kg, en combinación con otros antirretrovirales. Los comprimidos no son para niños de menos de 40 kg
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -53,6 +53,8 @@ Busca atención de inmediato si tienes [1]:
 - Convulsiones
 - Erupción con ampollas, fiebre o llagas
 - Piel u ojos amarillos
+- Confusión, lentitud para pensar o dificultad para caminar, aunque lleves meses o años con el tratamiento
+- Palpitaciones o desmayo
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -61,10 +63,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Tómalo todos los días y no lo suspendas por tu cuenta: los olvidos frecuentes permiten que el virus se vuelva resistente [1].
 - Muchos medicamentos, suplementos y productos naturales, como la hierba de San Juan, interactúan con los antirretrovirales: consulta antes de tomar cualquiera [1].
 - Evita conducir o manejar máquinas si te sientes mareado o somnoliento.
+- Avisa si tomas anticoagulantes, metadona, medicamentos para las convulsiones o para el ritmo del corazón: puede cambiar su efecto o su riesgo [1].
 
 ## Embarazo y lactancia
 
-Se han reportado defectos del tubo neural con esquemas que contienen efavirenz. Se deben usar siempre métodos de barrera junto con otro anticonceptivo, durante el tratamiento y unas semanas después por su larga vida media. Para evitar la transmisión del VIH, se recomienda no amamantar [1].
+Se han reportado defectos del tubo neural con esquemas que contienen efavirenz: no debe usarse en el embarazo salvo que la situación clínica lo requiera. Se deben usar siempre métodos de barrera junto con otro anticonceptivo, durante el tratamiento y 12 semanas después, por su larga vida media. Pasa a la leche: la lactancia debe interrumpirse y, para evitar la transmisión del VIH, se recomienda no amamantar [1].
 
 ## Efavirenz en Colombia
 
@@ -91,7 +94,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -107,7 +110,7 @@ Suelen mejorar en las primeras semanas. Si persisten o te afectan el ánimo, con
 
 No es lo recomendado: con comida sube su concentración y sus efectos. Se toma con el estómago vacío.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Efavirenz Aurovitas 600 mg comprimidos recubiertos con película EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/79191/FT_79191.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Efavirenz Aurovitas 600 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/79191/FT_79191.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

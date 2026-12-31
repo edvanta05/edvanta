@@ -1,145 +1,174 @@
-La clindamicina es un antibiótico que frena la fabricación de proteínas en las bacterias. Se usa para infecciones de la piel, de los dientes, de la garganta por estreptococo, de los pulmones, de los huesos y para la vaginosis bacteriana, entre otras. En Colombia se consigue en cápsulas, inyección, crema vaginal, óvulos y gel. Solo con fórmula médica.
+La clindamicina es un antibiótico que sirve para infecciones por bacterias de la piel, los dientes, la garganta, los pulmones y los huesos, y para la vaginosis bacteriana [1]. Suele elegirse cuando otros antibióticos no se pueden usar, por ejemplo por alergia a la penicilina [1]. Si te da diarrea fuerte mientras la usas, consulta ese mismo día.
 
 > **En resumen**
-> - Toma las cápsulas enteras con un vaso lleno de agua y no te acuestes en los 30 minutos siguientes: así evitas irritar el esófago.
-> - El efecto adverso que más vigilar es la diarrea: puede ser una colitis por *Clostridioides difficile*.
-> - Si alguna vez tuviste colitis por antibióticos, no debes tomarla.
-> - Se puede tomar con las comidas.
-> - Puede ser una opción cuando hay alergia a la penicilina, pero la decisión es médica.
+> - La cápsula se toma con un vaso lleno de agua, y no te acuestas en los 30 minutos siguientes [1].
+> - Puede causar una infección grave del intestino, incluso después de terminarla.
+> - No la uses si ya tuviste colitis por antibióticos [1].
+> - Los óvulos y la crema vaginal debilitan el condón de látex [2,3].
+> - No sirve para la gripa ni para otros virus [4].
 
 ## ¿Qué es la clindamicina?
 
-La clindamicina es una lincosamida semisintética derivada de la lincomicina. Penetra bien en hueso y tejidos, y se usa en infecciones de piel, dentales, faríngeas por estreptococo, pulmonares, óseas y ginecológicas. Sus puntos críticos son la diarrea por Clostridioides difficile, la esofagitis por la cápsula y las reacciones cutáneas graves.
+Es un antibiótico del grupo de las lincosamidas. Impide que las bacterias fabriquen sus proteínas y así dejan de multiplicarse [1]. No es una penicilina, y por eso puede ser una opción si eres alérgico a ella.
 
 ## ¿Para qué sirve la clindamicina?
 
-Según su ficha técnica, la clindamicina oral se usa en adultos para infecciones graves por microorganismos sensibles:
+En **cápsulas**, la ficha técnica la indica para [1]:
 
-- Neumonía adquirida en la comunidad por *Staphylococcus aureus*, neumonía por aspiración, empiema y absceso pulmonar.
-- Faringoamigdalitis aguda por estreptococo del grupo A.
-- Infecciones odontógenas (de los dientes).
 - Infecciones de la piel y los tejidos blandos.
-- Osteomielitis.
+- Infecciones que empiezan en los dientes.
+- Amigdalitis por estreptococo.
+- Algunas neumonías y abscesos del pulmón.
+- Infección de los huesos (osteomielitis).
 - Vaginosis bacteriana y enfermedad inflamatoria pélvica.
-- Neumonía por *Pneumocystis jirovecii* y encefalitis por toxoplasma en personas con VIH.
+- Algunas infecciones en personas con VIH, junto con otros medicamentos.
 
-En niños mayores de 1 mes también se usa, por ejemplo, en la sinusitis aguda.
+En **óvulos o crema vaginal**, para la vaginosis bacteriana [2,3]. En **gel o solución para la piel**, para el [acné](/articulos/acne-sintomas-y-tratamiento).
 
-## Cómo funciona
+No es la primera elección para la mayoría de estas infecciones. Se reserva para cuando los antibióticos habituales no son adecuados o ya fallaron [1].
 
-Se une a la subunidad 50S del ribosoma bacteriano y bloquea las primeras etapas de la síntesis de proteínas.
+## Cómo se toma: 300 mg
 
-Se une a la subunidad 50S del ribosoma bacteriano e inhibe las primeras etapas de la síntesis proteica, bloqueando la unión del ribosoma y la traducción.
+La dosis la define tu médico. Estas son de referencia para adultos:
 
-También tiene propiedades bloqueantes neuromusculares, que pueden potenciar otros bloqueantes.
+| Forma | Para qué | Dosis de referencia |
+| --- | --- | --- |
+| Cápsulas de 300 mg | Infecciones en general | 600 a 1.800 mg al día, en 2 a 4 tomas, casi siempre de 7 a 14 días [1] |
+| Cápsulas de 300 mg | Amigdalitis por estreptococo | 300 mg dos veces al día por 10 días [1] |
+| Óvulos de 100 mg | Vaginosis bacteriana | Un óvulo al acostarse por 3 noches [2] |
+| Crema vaginal al 2 % | Vaginosis bacteriana | Un aplicador lleno al acostarse, de 3 a 7 noches [3] |
+
+**Para la cápsula:**
+
+- Trágala entera, con un vaso lleno de agua [1].
+- Quédate sentado o de pie al menos 30 minutos [4]. Si se queda en el esófago, puede quemarlo.
+- Se puede tomar con las comidas [1].
+- Completa los días formulados, aunque te sientas mejor [4].
+- **Si olvidas una dosis**, tómala cuando te acuerdes. Si ya casi es hora de la siguiente, sáltala. No tomes doble [4].
+
+**Para los óvulos o la crema:**
+
+- Evita las relaciones sexuales, los tampones y las duchas vaginales durante el tratamiento [2,3].
+- No confíes en el condón de látex ni en el diafragma hasta 72 horas después de terminar [2,3]. La guía de los CDC habla de 5 días con la crema [5].
 
 ## Cuánto tarda en hacer efecto
 
-- Absorción oral no influida de forma cuantificable por los alimentos, aunque la comida la retrasa algo.
-- Semivida de 1,5 a 3,5 horas, que puede prolongarse en la insuficiencia renal o hepática grave.
-- Concentraciones respecto al suero: cerca del 40 % en hueso, 50 % en líquido sinovial, 50 a 90 % en líquido pleural y 50 a 100 % en leche materna.
-
-## Cómo se toma
-
-La dosis la define tu médico. Como referencia, en adultos la ficha técnica indica de 600 a 1.800 mg al día repartidos en 2, 3 o 4 tomas, según la gravedad y el lugar de la infección, durante 7 a 14 días en general. En la faringoamigdalitis por estreptococo se usan 300 mg dos veces al día durante 10 días.
-
-- Traga la cápsula entera con un vaso lleno de agua y espera al menos 30 minutos antes de acostarte, para evitar esofagitis y úlceras del esófago.
-- Se puede tomar con las comidas: los alimentos casi no cambian su absorción.
+Deberías sentirte mejor en los primeros días [4]. Si no mejoras o empeoras, vuelve a consultar.
 
 ## Efectos secundarios
 
-- Frecuentes: diarrea, dolor abdominal, colitis seudomembranosa y erupción en la piel.
-- Menos frecuentes: náuseas, vómito, ronchas.
-- Raros pero graves: reacciones graves de la piel (síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, DRESS), úlcera del esófago y alteraciones de la sangre.
+| Frecuencia | Con las cápsulas [1] |
+| --- | --- |
+| Frecuentes | Diarrea, dolor de barriga, colitis y cambios en los exámenes del hígado |
+| Poco frecuentes | Náuseas, vómito, brote y ronchas |
+| No se sabe con qué frecuencia | Llagas en el esófago, sabor extraño, infección vaginal, alergia grave, ampollas en la piel y daño del riñón |
 
-Las más comunes son diarrea, dolor abdominal, colitis seudomembranosa y erupción maculopapular; también náuseas, vómito y urticaria. Son graves y menos frecuentes las reacciones cutáneas severas, la esofagitis y las alteraciones hematológicas.
+Con los óvulos lo más común son los hongos vaginales, la molestia vaginal, el dolor de cabeza y la diarrea [2].
 
-## Interacciones
-
-| Medicamento | Qué pasa |
-|---|---|
-| Relajantes musculares de la anestesia (bloqueantes neuromusculares) | La clindamicina puede potenciar su efecto  |
-| Rifampicina y otros inductores potentes de la CYP3A4 | Pueden reducir su eficacia  |
-
-| Fármaco | Efecto | Manejo |
-| --- | --- | --- |
-| Bloqueantes neuromusculares | Potenciación del bloqueo | Precaución en anestesia  |
-| Inductores potentes de la CYP3A4 (rifampicina) | Posible pérdida de eficacia | Vigilar la respuesta  |
-
-## Quién no debe tomarlo
-
-- Alergia a la clindamicina o a la lincomicina.
-- Antecedente de colitis asociada a antibióticos.
-- Precaución en enfermedad inflamatoria intestinal (Crohn o colitis ulcerosa).
-
-Contraindicada con hipersensibilidad a clindamicina o lincomicina y con antecedente de colitis asociada a antibióticos.
-
-- Diarrea asociada a Clostridioides difficile, desde leve hasta colitis mortal; suspender ante la sospecha.
-- Esofagitis y úlcera esofágica si no se sigue la forma de administración.
-- Reacciones cutáneas graves: Stevens-Johnson, necrólisis epidérmica tóxica, DRESS y pustulosis exantemática aguda generalizada.
-- Precaución en enfermedad inflamatoria intestinal.
-
-## Embarazo, lactancia y niños
-
-Atraviesa la placenta. En el segundo y el tercer trimestre no se ha asociado con más malformaciones, pero no hay estudios suficientes en el primer trimestre, por lo que solo se usa en el embarazo si es estrictamente necesaria. Pasa a la leche materna y puede causar diarrea, sangre en las heces o erupción en el bebé; no obliga a suspender la lactancia, pero es preferible otro medicamento si es posible.
-
-Atraviesa la placenta. En el segundo y el tercer trimestre no se ha asociado con más anomalías congénitas, pero faltan estudios en el primero: solo se usa si es estrictamente necesaria. Pasa a la leche y puede afectar la flora del lactante; no obliga a suspender la lactancia, pero es preferible otra opción.
+**Deja de usarla y ve a urgencias** si se te hinchan la cara o la garganta, te cuesta respirar, tienes ampollas o la piel se pela [4].
 
 ## La diarrea: cuándo preocuparse
 
-Todos los antibióticos alteran la flora del intestino, y la clindamicina puede favorecer el crecimiento de *Clostridioides difficile*, que produce toxinas y una colitis que puede ser grave, también después de terminar el tratamiento. Si aparece diarrea intensa, con sangre o moco, fiebre o dolor abdominal, suspende y consulta de inmediato. No tomes antidiarreicos por tu cuenta.
+Los antibióticos alteran las bacterias buenas del intestino. Eso permite que crezca *Clostridioides difficile*, que produce toxinas y puede causar una colitis grave [1]. De los antibióticos estudiados fuera del hospital, la clindamicina fue la que más se asoció con esta infección [6].
 
-## En Colombia
+- **Diarrea leve:** toma líquidos y avísale al médico.
+- **Diarrea muy líquida, con sangre o moco, fiebre o dolor fuerte:** suspéndela y consulta de inmediato, aunque ya hayas terminado el tratamiento.
+- **No tomes loperamida** ni otro medicamento que frene el intestino: están contraindicados en esta colitis [1].
 
-El Código Único de Medicamentos del INVIMA registra 61 registros sanitarios vigentes que contienen clindamicina, sola o combinada, en crema vaginal, óvulos, cápsulas, solución inyectable y gel tópico.
+## Interacciones
+
+| Medicamento | Qué puede pasar | Qué hacer |
+| --- | --- | --- |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) o acenocumarol | Sube el INR o hay sangrado [1] | Controlar el INR con frecuencia |
+| Relajantes musculares de la anestesia | Su efecto dura más [1] | Avisar al anestesiólogo |
+| Rifampicina | La clindamicina puede perder efecto [1] | Vigilar la respuesta |
+| Vacuna oral contra la fiebre tifoidea | La vacuna no funciona [1] | Separarlas al menos 3 días |
+
+## Quién no debe usarla
+
+Está contraindicada si [1]:
+
+- Eres alérgico a la clindamicina o a la lincomicina.
+- Has tenido colitis por antibióticos.
+
+Esto vale también para los óvulos y la crema [2,3]. Si tienes enfermedad de Crohn o colitis ulcerosa, el médico debe decidir con más cuidado [1].
+
+## Embarazo, lactancia y niños
+
+- **Embarazo:** en el segundo y el tercer trimestre no se ha visto un aumento de malformaciones. En el primero faltan estudios. Se usa solo si es claramente necesaria [1].
+- **Lactancia:** pasa a la leche y puede causar diarrea, sangre en las heces o brote en el bebé. No obliga a dejar de amamantar, pero se prefiere otro medicamento [1].
+- **Niños:** la dosis se calcula por el peso, y las cápsulas solo son para quien puede tragarlas [1]. Los óvulos y la crema no se han estudiado en menores de 16 años [2,3].
+
+## Clindamicina en Colombia
+
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 61 registros sanitarios vigentes y activos con clindamicina [7]:
+
+- **Cápsulas** de 300 mg, para tomar.
+- **Óvulos, cápsulas vaginales y cremas vaginales:** la mayoría trae además un antimicótico, como clotrimazol o ketoconazol.
+- **Gel y solución para la piel:** los geles vienen combinados con adapaleno o peróxido de benzoílo.
+- **Inyección**, de uso en hospital o clínica.
+
+Lee bien la caja. Una cápsula vaginal no se traga, y un producto combinado trata cosas distintas de la clindamicina sola. Todas necesitan fórmula médica.
 
 ## Qué dice la evidencia
 
-El principal mecanismo de resistencia es la mutación o la metilación del ARN 23S de la subunidad 50S, el sitio de unión del antibiótico; con menos frecuencia, la modificación del fármaco y las bombas de expulsión. Alcanza en hueso cerca del 40 % de la concentración sérica, y la ficha técnica la indica en osteomielitis e infecciones odontógenas.
-
-En Estados Unidos se comercializa como Cleocin.
+- **Piel:** en un ensayo con 524 personas, curó a 80 de cada 100, un resultado similar al de trimetoprim-sulfametoxazol [8].
+- **Vaginosis bacteriana:** la guía de los CDC pone la crema al 2 % por 7 noches entre las primeras opciones, junto con el [metronidazol](/articulos/metronidazol-para-que-sirve). Las cápsulas y los óvulos quedan como alternativa [5].
+- **Acné:** la guía estadounidense de 2024 recomienda los antibióticos en la piel, combinados con otros tratamientos que actúen distinto [9].
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+**Pide una cita** si no mejoras en unos días, si duele al tragar, si aparece flujo o picazón vaginal nueva, o si estás embarazada.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+**Ve a urgencias o llama al 123** si hay diarrea con sangre, fiebre alta, hinchazón de la cara o la garganta, o dificultad para respirar.
 
 ## Para profesionales
 
-Por su riesgo de diarrea por *C. difficile* y de esofagitis, la dispensación de clindamicina es un buen momento para educar al paciente. Revisa su monografía en el [vademécum de Edvanta](/vademecum), el curso [Stewardship Farmacéutico: PROA](/guia/stewardship-farmaceutico-proa) y, para orientar sobre la diarrea por antibióticos, la [Guía de probióticos](/guia/guia-de-probioticos).
+La [monografía de clindamicina](/vademecum/clindamicina) reúne el espectro, la resistencia inducible, las interacciones y la atención farmacéutica.
 
 ## Preguntas frecuentes
 
-### ¿La clindamicina sirve para las muelas?
+### ¿Para qué sirve la clindamicina de 300 mg?
 
-Sí, está indicada en infecciones odontógenas, pero no reemplaza el tratamiento del odontólogo, que suele ser necesario para resolver la causa.
+Para infecciones por bacterias de la piel, los dientes, la garganta, los pulmones y los huesos, cuando el médico no puede usar otro antibiótico o este falló [1].
+
+### ¿La clindamicina sirve para la infección de muela?
+
+Sí, está indicada en infecciones de origen dental [1]. No reemplaza al odontólogo: hay que tratar el diente o drenar el absceso.
+
+### ¿Para qué sirven los óvulos de clindamicina?
+
+Para la vaginosis bacteriana, que da un flujo gris con mal olor. No sirven para los hongos. Al contrario, pueden favorecerlos [2]. Por eso muchos productos traen además un antimicótico.
+
+### ¿Puedo tomarla si soy alérgico a la penicilina?
+
+Puede ser una opción [1]. Cuéntale al médico qué reacción tuviste, porque de eso depende la elección.
+
+### ¿Puedo tomar alcohol con clindamicina?
+
+La ficha técnica no describe una interacción [1]. Aun así, el alcohol irrita el estómago y puede empeorar la diarrea. Mejor evítalo mientras dure el tratamiento.
 
 ### ¿Por qué no puedo acostarme después de tomarla?
 
-Porque la cápsula puede quedarse en el esófago e irritarlo. Tómala con un vaso lleno de agua y espera 30 minutos.
-
-### ¿Qué hago si me da diarrea?
-
-Si es leve, mantente hidratado y avisa al médico. Si es intensa, con sangre, moco, fiebre o dolor, suspende y consulta de inmediato.
-
-### ¿Sirve si soy alérgico a la penicilina?
-
-Puede ser una alternativa en algunas infecciones, pero el médico debe decidir según el tipo de infección y de alergia.
+Porque la cápsula puede quedarse en el esófago y causar una llaga, sobre todo con poca agua [1].
 
 ## Artículos relacionados
 
-- [Monografía de Clindamicina en el vademécum](/vademecum/clindamicina)
+- [Metronidazol: para qué sirve](/articulos/metronidazol-para-que-sirve)
+- [Antibióticos: para qué sirven y cuándo no usarlos](/articulos/antibioticos-para-que-sirven-tipos)
+- [Acné: tipos, causas y tratamiento](/articulos/acne-sintomas-y-tratamiento)
 
-## Fuentes
+## Referencias
 
-1. AEMPS-CIMA. Ficha técnica de Dalacin 150 mg cápsulas duras. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/49152/FT_49152.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 13-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Dalacin 150 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/49152/FT_49152.html
-- National Library of Medicine (US). DailyMed: Cleocin Phosphate (clindamycin phosphate) injection, solution [Internet]. Bethesda (MD): NLM; [actualizado 29 oct 2026; citado 12 nov 2026]. Disponible en: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=184acaee-6129-479e-850f-d89575b8b391
-- National Center for Biotechnology Information. PubChem Compound Summary for CID 446598, Clindamycin [Internet]. Bethesda (MD): National Library of Medicine (US); [citado 12 nov 2026]. Disponible en: https://pubchem.ncbi.nlm.nih.gov/compound/446598
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Dalacin 300 mg cápsulas duras (clindamicina) [Internet]. Madrid: AEMPS; actualizada en julio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/58783/FT_58783.html)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Dalacin 100 mg óvulos (clindamicina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62911/FT_62911.html)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Dalacin 20 mg/g crema vaginal (clindamicina) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60034/FT_60034.html)
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Clindamicina; actualizado el 15 de mayo de 2026 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682399-es.html)
+5. Workowski KA, Bachmann LH, Chan PA, Johnston CM, Muzny CA, Park I, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187. doi: [10.15585/mmwr.rr7004a1](https://doi.org/10.15585/mmwr.rr7004a1). PMID: [34292926](https://pubmed.ncbi.nlm.nih.gov/34292926/).
+6. Deshpande A, Pasupuleti V, Thota P, Pant C, Rolston DD, Sferra TJ, et al. Community-associated Clostridium difficile infection and antibiotics: a meta-analysis. J Antimicrob Chemother. 2013;68(9):1951-61. doi: [10.1093/jac/dkt129](https://doi.org/10.1093/jac/dkt129). PMID: [23620467](https://pubmed.ncbi.nlm.nih.gov/23620467/).
+7. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+8. Miller LG, Daum RS, Creech CB, Young D, Downing MD, Eells SJ, et al. Clindamycin versus trimethoprim-sulfamethoxazole for uncomplicated skin infections. N Engl J Med. 2015;372(12):1093-103. doi: [10.1056/NEJMoa1403789](https://doi.org/10.1056/NEJMoa1403789). PMID: [25785967](https://pubmed.ncbi.nlm.nih.gov/25785967/).
+9. Reynolds RV, Yeung H, Cheng CE, Cook-Bolden F, Desai SR, Druby KM, et al. Guidelines of care for the management of acne vulgaris. J Am Acad Dermatol. 2024;90(5):1006.e1-1006.e30. doi: [10.1016/j.jaad.2023.12.017](https://doi.org/10.1016/j.jaad.2023.12.017). PMID: [38300170](https://pubmed.ncbi.nlm.nih.gov/38300170/).
 
 ## Sobre este artículo
 

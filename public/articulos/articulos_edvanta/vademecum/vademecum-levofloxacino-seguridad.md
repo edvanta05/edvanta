@@ -40,12 +40,12 @@ Contraindicaciones y precauciones [1,2]:
 
 - Hipersensibilidad a quinolonas.
 - Antecedente de tendinopatía por quinolonas.
-- Miastenia grave: puede empeorar.
-- Epilepsia o trastornos convulsivos.
-- Prolongación del QT, hipopotasemia o uso de otros fármacos que prolongan el QT.
-- Embarazo, lactancia y menores de 18 años: solo en indicaciones específicas.
+- Miastenia grave: no se recomienda; se han notificado muertes y necesidad de respirador.
+- Epilepsia. Precaución extrema si hay predisposición a convulsiones.
+- Prolongación del QT, hipopotasemia, enfermedad cardiaca o uso de otros fármacos que prolongan el QT: precaución.
+- Embarazo, lactancia, y niños o adolescentes en crecimiento: contraindicado.
 
-Advertencias: tendinitis y rotura de tendones, neuropatía periférica, reacciones del sistema nervioso central, disglucemia, aneurisma y disección de aorta, colitis por C. difficile y reacciones cutáneas graves [1,2].
+Advertencias: tendinitis y rotura de tendones, neuropatía periférica, reacciones del sistema nervioso central, disglucemia, aneurisma y disección de aorta, colitis por C. difficile y reacciones cutáneas graves [1,2]. Suspenderlo de inmediato ante dolor o hinchazón de un tendón, hormigueo o debilidad, cambios psiquiátricos, convulsiones, ictericia, alteración de la glucosa o ampollas en la piel. Dolor repentino en el abdomen, el pecho o la espalda, o falta de aire aguda: ir a urgencias por el riesgo de aneurisma o disección de la aorta y de daño de las válvulas cardiacas. El daño puede durar meses o años y ser irreversible [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -53,12 +53,14 @@ Advertencias: tendinitis y rotura de tendones, neuropatía periférica, reaccion
 
 | Medicamento o sustancia | Efecto | Qué hacer |
 | --- | --- | --- |
-| Antiácidos, hierro, calcio, zinc, sucralfato | Reducen la absorción | Separar al menos 2 horas [1] |
+| Antiácidos con magnesio o aluminio, hierro, zinc, sucralfato | Reducen la absorción | Separar al menos 2 horas; el sucralfato, 2 horas después del levofloxacino [1] |
 | Warfarina | Aumento del INR | Controlar el INR [1] |
-| Corticoides | Mayor riesgo de tendinopatía | Vigilar [1] |
+| Corticoides | Mayor riesgo de rotura de tendón y de aneurisma de aorta | Evitar el uso conjunto [1] |
 | Fármacos que prolongan el QT | Mayor riesgo de arritmias | Evitar combinaciones de riesgo [1] |
 | Antidiabéticos | Disglucemia | Vigilar glucemia [1] |
-| AINE | Mayor riesgo de convulsiones | Precaución [1] |
+| AINE, teofilina | Mayor riesgo de convulsiones | Precaución [1] |
+| Ciclosporina | Su semivida aumenta cerca de un tercio | Vigilar [1] |
+| Probenecid, cimetidina | Reducen la eliminación renal del levofloxacino | Precaución en insuficiencia renal [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -74,9 +76,9 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: no se recomienda salvo que no exista alternativa y el beneficio supere el riesgo [1].
-- Lactancia: se excreta en la leche; evitar o suspender la lactancia durante el tratamiento [1].
-- Niños y adolescentes: reservado para indicaciones específicas y valoración especializada [1,2].
+- Embarazo: contraindicado, por el riesgo de daño en los cartílagos en desarrollo [1].
+- Lactancia: contraindicado; no hay datos suficientes sobre su paso a la leche [1].
+- Niños y adolescentes en crecimiento: contraindicado [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -105,3 +107,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Levofloxacino](/vademecum/levofloxacino), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Levofloxacino Cinfa 500 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/75614/FT_75614.html](https://cima.aemps.es/cima/dochtml/ft/75614/FT_75614.html)
+2. National Library of Medicine (US). DailyMed: Levofloxacin tablet, film coated (etiqueta de la FDA con recuadro de advertencia sobre reacciones adversas graves) [Internet]. Bethesda (MD): NLM; [actualizado 9 nov 2026; citado 17 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5)

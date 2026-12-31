@@ -1,7 +1,7 @@
 ---
 title: "Qué es Feliz Sin Tiroides y quién está detrás"
-meta_title: "Feliz Sin Tiroides: qué es y quién es Karla Hernández"
-meta_description: "Feliz Sin Tiroides es el programa educativo de Karla Hernández para personas con condiciones tiroideas. Conoce su enfoque, sus recursos y sus límites."
+meta_title: "Qué es Feliz Sin Tiroides y quién es Karla Hernández"
+meta_description: "Feliz Sin Tiroides es el programa educativo de la química farmacéutica Karla Hernández. Qué encuentras, qué cuesta, por dónde empezar y qué límites tiene."
 slug: "/articulos/feliz-sin-tiroides-programa-edvanta"
 canonical: "https://edvanta.co/articulos/feliz-sin-tiroides-programa-edvanta"
 category: "Feliz Sin Tiroides"
@@ -9,11 +9,11 @@ author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-11-06"
 date_modified: "2026-11-06"
-reading_time: "8 minutos"
+reading_time: "5 minutos"
 image: "/img/feliz-sin-tiroides-hero-v2.webp"
 image_alt: "Karla Hernández, química farmacéutica, en un espacio de educación para pacientes"
-og_title: "Qué es Feliz Sin Tiroides y quién está detrás"
-og_description: "El programa educativo de Karla Hernández para personas con hipotiroidismo, Hashimoto, tiroidectomía y otras condiciones tiroideas."
+og_title: "Qué es Feliz Sin Tiroides y quién es Karla Hernández"
+og_description: "Feliz Sin Tiroides es el programa educativo de la química farmacéutica Karla Hernández. Qué encuentras, qué cuesta, por dónde empezar y qué límites tiene."
 og_image: "/img/feliz-sin-tiroides-hero-v2.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -25,93 +25,137 @@ robots: "index, follow"
 **Autora:** Karla Hernández — Química Farmacéutica  
 **Publicación:** 6 de noviembre de 2026  
 **Última actualización:** 6 de noviembre de 2026  
-**Tiempo de lectura:** 8 minutos
+**Tiempo de lectura:** 5 minutos
 
 ![Karla Hernández, química farmacéutica, en un espacio de educación para pacientes](/img/feliz-sin-tiroides-hero-v2.webp)
 
 # Qué es Feliz Sin Tiroides y quién está detrás
 
-**Feliz Sin Tiroides es el programa educativo de Karla Hernández para personas que viven con una condición tiroidea y para quienes las acompañan.** Reúne artículos, guías digitales y herramientas para entender el diagnóstico, organizar el tratamiento y preparar mejores preguntas para el equipo de salud. No es un consultorio, no diagnostica y no promete curas.
+**Feliz Sin Tiroides es el programa educativo de Karla Hernández, química farmacéutica clínica, para personas con una enfermedad de la tiroides y quienes las acompañan.** Reúne artículos con fuentes, guías digitales de pago, herramientas de registro y una comunidad. Es parte de Edvanta. No es un consultorio, no diagnostica y no promete curas.
 
-Karla Hernández es **química farmacéutica, educadora y creadora de Feliz Sin Tiroides**. Su perfil público de productora aparece verificado en Hotmart, la plataforma donde se alojan las guías del programa [1]. También es cofundadora de Edvanta, la empresa de educación farmacéutica que aloja este espacio.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. No cambies dosis, marca ni horario de tu tratamiento por algo que leas aquí.
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración, el diagnóstico ni el tratamiento de tu equipo de salud. No modifiques dosis, marcas ni horarios sin indicación profesional.
+## En resumen
 
-## Qué encontrarás en Feliz Sin Tiroides
+- **Leer los artículos no cuesta nada.** Las guías son de pago y se compran en Hotmart.
+- Puedes empezar por tu pregunta de hoy: abajo hay un mapa.
+- La comunidad es para compartir experiencias, no para recibir diagnóstico.
+- Quien escribe también vende las guías. Te lo decimos para que lo tengas presente.
+- Ante una urgencia, línea 123. Aquí nadie puede atenderla.
 
-| Recurso | Para qué sirve | Dónde está |
+## ¿Para quién es?
+
+- Para ti, si te acaban de decir que tienes **hipotiroidismo**, **Hashimoto** o **hipertiroidismo**.
+- Si te **quitaron la tiroides** o te van a operar.
+- Si tuviste **cáncer de tiroides** y estás en controles.
+- Si **acompañas** a alguien y no sabes qué decir ni qué hacer.
+
+## Qué vas a encontrar
+
+| Recurso | Para qué sirve | ¿Cuesta? |
 |---|---|---|
-| Artículos educativos | Explicar términos, síntomas, tratamiento y seguimiento con fuentes | `/articulos` y las páginas de enfermedades |
-| Guías digitales | Profundizar en un tema con un índice y ejercicios prácticos | Catálogo de guías y Hotmart |
-| Herramientas | Registrar síntomas, sueño, emociones o preguntas | `/fst-app` y recursos descargables |
-| Comunidad | Acompañamiento entre personas que viven situaciones parecidas | Enlace de la comunidad FST |
-| Atención farmacéutica | Orientación educativa individual, cuando esté disponible | Sección de atención del programa |
+| [Artículos](/articulos) | Entender síntomas, exámenes, medicamentos y comida, con las fuentes al final | No |
+| [Guías digitales](/feliz-sin-tiroides#ebooks) | Profundizar en un tema con índice, planes y plantillas | Sí, en Hotmart |
+| [Mi espacio](/fst-app) | Anotar levotiroxina, laboratorios, síntomas, citas y preguntas | Pide crear una cuenta |
+| [Comunidad](/feliz-sin-tiroides#comunidad) | Hablar por WhatsApp con otras personas que viven algo parecido | Consulta en la página |
+| [Atención farmacéutica](/feliz-sin-tiroides#atencion) | Una videollamada para revisar tus medicamentos y tus dudas | Pregunta las condiciones antes de agendar |
 
-El programa no sustituye la consulta médica. Su función es ayudarte a **entender mejor la información** que recibes y a **llegar a la consulta con preguntas concretas**.
+**Cuida tus datos.** En un grupo no publiques tu cédula, tu dirección ni fotos de exámenes con tu nombre.
 
-## Quién es Karla Hernández
+## ¿Quién está detrás?
 
-Karla es química farmacéutica y educadora. Su trabajo se centra en traducir información de salud a un lenguaje claro, con fuentes verificables y sin promesas milagrosas. En Hotmart firma las guías de Feliz Sin Tiroides y mantiene un perfil de productora verificado [1].
+Karla Melissa Hernández Salcedo es química farmacéutica clínica, egresada de la Universidad del Atlántico. Dirige la línea editorial y la revisión clínica de Edvanta. Su [perfil de autora](/autores/karla-hernandez) cuenta sus áreas de trabajo y sus criterios.
 
-En este sitio no se afirman títulos, sedes, alianzas ni historias clínicas que no estén publicadas o autorizadas. La experiencia personal de Karla se incorporará a los contenidos cuando ella apruebe el texto y decida cómo presentarla. La evidencia clínica se sostiene con fuentes independientes, no con la experiencia de una persona.
+Una química farmacéutica conoce los medicamentos: cómo se toman, con qué se cruzan y qué efectos vigilar. **No es quien te diagnostica ni quien te formula.** Eso le toca a tu médica o médico.
 
-## Qué hace Feliz Sin Tiroides
+## ¿Cómo se escriben los artículos?
 
-- **Explica** qué significan TSH, T4 libre, Hashimoto, tiroidectomía o yodoterapia.
-- **Ordena** la información para que no tengas que empezar de cero en cada consulta.
-- **Prepara** preguntas y registros que puedes llevar a tu equipo de salud.
-- **Diferencia** la educación de la atención clínica.
-- **Señala límites** cuando un tema requiere valoración individual.
+- Los datos de salud llevan un número que te conduce a su fuente. Puedes abrirla y comprobarlo.
+- Se prefieren guías clínicas, fichas técnicas y estudios publicados.
+- Si algo no está demostrado, se dice así.
+- Los ejemplos con nombres son **inventados** y lo indican.
 
-## Qué no hace Feliz Sin Tiroides
+Lee más en la [política editorial](/politica-editorial) y en la [política de revisión clínica](/politica-de-revision-clinica). Si ves un error, avísanos. Corregir es parte del trabajo.
 
-- No diagnostica ni interpreta tus resultados como si fuera tu médico.
-- No cambia dosis, marcas ni horarios de levotiroxina.
-- No promete curar el hipotiroidismo, la tiroiditis de Hashimoto ni el cáncer de tiroides.
-- No garantiza pérdida de peso ni cambios de laboratorio.
-- No sustituye la atención de urgencia.
+## Lo que no hacemos
 
-Si tienes dolor torácico, palpitaciones persistentes, falta de aire, desmayo o cualquier síntoma que te preocupe, busca atención médica urgente.
+- No diagnosticamos ni interpretamos tus resultados como si fuera una consulta.
+- No cambiamos dosis ni marcas.
+- No prometemos curar el hipotiroidismo, Hashimoto ni el cáncer.
+- No prometemos que bajarás de peso ni que tu TSH cambiará con una guía.
+- No reemplazamos una atención de urgencias.
 
-## Cómo empezar sin perderte
+La mayoría de los problemas de tiroides son permanentes, y la mayoría de quienes toman hormona tiroidea la necesitan de por vida [1]. **Desconfía de quien te ofrezca dejarla**, aunque lo diga con mucho cariño.
 
-1. **Si acabas de recibir un diagnóstico,** empieza por [Me diagnosticaron hipotiroidismo: ¿por dónde empiezo?](/articulos/recien-diagnosticado-con-hipotiroidismo).
-2. **Si tu duda es la levotiroxina,** revisa [Cómo organizar una rutina de levotiroxina](/articulos/como-tomar-levotiroxina-correctamente).
-3. **Si vives sin tiroides,** lee [Vivir sin tiroides después de una tiroidectomía](/articulos/vivir-sin-tiroides).
-4. **Si buscas una guía,** usa el selector de guías o revisa la sección de ebooks de la landing.
-5. **Si no sabes qué elegir,** escribe a Karla por WhatsApp y explica tu duda en una frase.
+## ¿Por dónde empiezo?
+
+| Si hoy te preguntas… | Lee esto |
+|---|---|
+| «Me acaban de diagnosticar, ¿y ahora?» | [Recién diagnosticado con hipotiroidismo](/articulos/recien-diagnosticado-con-hipotiroidismo) |
+| «¿Cómo me tomo la pastilla?» | [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente) |
+| «¿Qué significan mis exámenes?» | [TSH y T4 libre](/articulos/tsh-y-t4-libre) |
+| «¿Puedo tomar café?» | [Levotiroxina y café](/articulos/levotiroxina-y-cafe) |
+| «Me quitaron la tiroides» | [Vivir sin tiroides](/articulos/vivir-sin-tiroides) |
+| «Tengo Hashimoto, ¿dejo el gluten?» | [Hashimoto y gluten](/articulos/hashimoto-y-gluten) |
+| «Alguien que quiero está enfermo» | [Cómo acompañar a alguien sin tiroides](/articulos/como-acompanar-a-alguien-sin-tiroides) |
+
+**Un consejo:** lee **un** artículo, anota **dos** preguntas y llévalas a tu próxima cita. No tienes que entenderlo todo esta semana.
+
+**Un ejemplo** *(inventado)*: Teresa salió de la consulta con una fórmula y la palabra «hipotiroidismo» en un papel. Esa noche leyó solo cómo tomar la tableta. Anotó dos dudas: el calcio que toma para los huesos y cuándo repetir el examen. En el control las resolvió en cinco minutos.
+
+## ¿Necesito comprar una guía?
+
+No para empezar. Muchas dudas quedan resueltas con los artículos.
+
+Una guía puede servirte si quieres todo un tema ordenado en un solo lugar. Por ejemplo, la de recién diagnosticados propone un plan para los primeros 90 días [2], y la de levotiroxina trae capítulos de alimentos, medicamentos y rutina [3].
+
+Antes de pagar, compara en [qué guía elegir según lo que necesitas](/articulos/que-guia-de-feliz-sin-tiroides-elegir) y revisa [cómo comprar y recibir la guía](/articulos/como-comprar-guias-feliz-sin-tiroides).
+
+## Cuándo no esperar a leer
+
+**Llama a la línea 123 o ve a urgencias** si tienes dolor en el pecho, falta de aire, latido muy rápido o irregular, desmayo, confusión o mucha somnolencia. Si tomas levotiroxina, el dolor en el pecho y el latido irregular se avisan siempre al médico [4].
+
+**Llama el mismo día** a quien te trata si te confirman un embarazo [5].
+
+**Pide cita** si tus síntomas cambiaron, si dejaste de tomar el tratamiento, si planeas un embarazo o si no sabes cuándo te toca el próximo control.
 
 > **Guía relacionada — Guía digital de pago**  
-> El catálogo de Feliz Sin Tiroides reúne guías para diagnóstico, levotiroxina, alimentación, Hashimoto, sueño, emociones y caída del cabello.  
+> El catálogo de Feliz Sin Tiroides reúne guías sobre diagnóstico, levotiroxina, alimentación, Hashimoto, sueño, emociones y caída del cabello.  
 > [Ver el catálogo de guías](/feliz-sin-tiroides#ebooks)
 
 ## Preguntas frecuentes
 
-### ¿Feliz Sin Tiroides es de Karla Hernández?
-
-Sí. Karla Hernández es la creadora del programa y firma las guías que se venden en Hotmart. Su perfil de productora aparece verificado en la plataforma [1].
-
 ### ¿Feliz Sin Tiroides reemplaza a mi médico?
 
-No. Es un programa educativo. No diagnostica, no ajusta dosis y no reemplaza la valoración de tu equipo de salud.
+No. Te ayuda a entender lo que te dicen y a llegar con mejores preguntas.
 
-### ¿Las guías son para personas sin tiroides?
+### ¿Es solo para personas operadas?
 
-Algunas sí. La guía de manejo de síntomas incluye a personas post-tiroidectomía y a personas con cáncer de tiroides. Revisa el índice y la descripción antes de comprar.
+No. El nombre habla de vivir sin tiroides, pero también hay contenido para hipotiroidismo, Hashimoto, hipertiroidismo y personas que acompañan.
 
-### ¿Dónde compro las guías?
+### ¿Me pueden decir por WhatsApp qué dosis tomar?
 
-Las guías se venden en Hotmart. Desde la ficha de cada guía puedes ver el contenido y pasar al checkout cuando esté disponible.
+No. La dosis la decide quien te formula, con tus exámenes y tu historia. Si te la ofrecen en un grupo, no la sigas.
+
+### ¿Quién paga este contenido?
+
+El programa vende guías digitales y servicios propios. Por eso los enlaces a esas guías dicen que son de pago.
+
+### ¿Puedo compartir un artículo con mi familia?
+
+Sí, comparte el enlace. Así verán siempre la versión más reciente y sus fuentes.
 
 ## Artículos relacionados
 
-- [Me diagnosticaron hipotiroidismo: ¿por dónde empiezo?](/articulos/recien-diagnosticado-con-hipotiroidismo)
-- [Cómo organizar una rutina de levotiroxina](/articulos/como-tomar-levotiroxina-correctamente)
-- [Vivir sin tiroides después de una tiroidectomía](/articulos/vivir-sin-tiroides)
+- [Qué guía de Feliz Sin Tiroides elegir](/articulos/que-guia-de-feliz-sin-tiroides-elegir)
+- [Cómo comprar y acceder a una guía](/articulos/como-comprar-guias-feliz-sin-tiroides)
+- [Preguntas para tu control de hipotiroidismo](/articulos/preguntas-control-hipotiroidismo)
+- [Diferencia entre hipotiroidismo e hipertiroidismo](/articulos/diferencia-hipotiroidismo-e-hipertiroidismo)
 
 ## Referencias
 
-1. Hotmart. Ficha pública de “Guía completa para recién diagnosticados con hipotiroidismo”, productora Karla Hernandez. https://hotmart.com/es/marketplace/productos/guia-completa-para-recien-diagnosticados-con-hipotiroidismo/C107034583V
-2. American Thyroid Association. Hypothyroidism. https://www.thyroid.org/hypothyroidism/
-3. MedlinePlus. Levothyroxine. https://medlineplus.gov/druginfo/meds/a682461.html
-4. Feliz Sin Tiroides. Landing del programa. https://edvanta.co/feliz-sin-tiroides
+1. American Thyroid Association. Thyroid hormone treatment [Internet]. Falls Church (VA): ATA; [citado 31 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/thyroid-hormone-treatment/)
+2. Hotmart. Guía completa para recién diagnosticados con hipotiroidismo, de Karla Hernandez: ficha del producto [Internet]. Hotmart; [citado 31 dic 2026]. Disponible en: [hotmart.com](https://hotmart.com/es/marketplace/productos/guia-completa-para-recien-diagnosticados-con-hipotiroidismo/C107034583V)
+3. Hotmart. Levotiroxina sin sorpresas, de Karla Hernandez: ficha del producto [Internet]. Hotmart; [citado 31 dic 2026]. Disponible en: [hotmart.com](https://hotmart.com/es/marketplace/productos/levotiroxina-sin-sorpresas/X107038343S)
+4. MedlinePlus Drug Information [Internet]. Bethesda (MD): National Library of Medicine (US). Levothyroxine; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/druginfo/meds/a682461.html)
+5. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Hypothyroidism (underactive thyroid) [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism)

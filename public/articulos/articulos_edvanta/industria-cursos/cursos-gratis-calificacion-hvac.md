@@ -1,110 +1,159 @@
 # Cursos de calificación de HVAC y áreas limpias para la industria farmacéutica
 
-El sistema de calefacción, ventilación y aire acondicionado (HVAC) es el que mantiene el aire de una planta farmacéutica limpio, a la temperatura y humedad correctas y con las presiones que evitan que los contaminantes pasen de un área a otra. Si el HVAC falla, falla la protección del producto. Por eso se diseña, se califica y se monitorea con el mismo rigor que un equipo de producción, y entenderlo es una ventaja para cualquier profesional de calidad, validaciones o ingeniería.
+Un curso de calificación HVAC te enseña a leer un informe de aire: cambios por hora, presiones, filtros y partículas. No necesitas ser ingeniero. Como químico farmacéutico de calidad, validación o producción, te toca decidir si un área se puede usar. Compara los cursos y practica con el informe de una sala que casi cumple.
 
 > **En resumen**
 >
-> - El HVAC controla partículas, presiones diferenciales, temperatura, humedad y flujos de aire entre áreas.
-> - La clasificación de salas limpias se hace con la norma ISO 14644-1, y en estériles con los grados A, B, C y D del Anexo 1 de las GMP de la Unión Europea.
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Validaciones y Calificaciones, que te da la base de calificación aplicable al HVAC.
+> - El sistema de aire se califica con las mismas cuatro etapas que un equipo: DQ, IQ, OQ y PQ.
+> - En estériles, la norma colombiana pide de 10 a 15 pascales entre áreas de distinto grado y prueba de fugas de los filtros HEPA cada 6 a 12 meses.
+> - Una sala puede pasar el conteo de partículas y aun así tener dos hallazgos.
+> - Para la base de calificación en español: Validaciones y Calificaciones, de Edvanta, COP 120.000 en los primeros siete días.
 
-## Qué hace el HVAC en una planta farmacéutica
+## Cursos de HVAC y áreas limpias comparados
 
-- **Filtra el aire** con prefiltros y filtros de alta eficiencia (HEPA) para controlar las partículas.
-- **Mantiene presiones diferenciales** entre áreas: el aire fluye de lo más limpio a lo menos limpio, o se contiene cuando se manejan productos potentes.
-- **Renueva el aire** con un número definido de cambios por hora para diluir y retirar los contaminantes.
-- **Controla temperatura y humedad**, que afectan tanto al producto como a la comodidad del personal.
-- **Protege al operario** en procesos con polvos o principios activos peligrosos.
+| Curso | Te conviene si… | Precio | Ver |
+|---|---|---|---|
+| **Validaciones y Calificaciones**, Edvanta | Escribes, ejecutas o apruebas protocolos | COP 120.000 los primeros 7 días; COP 171.000 después | [Ver el curso](/curso-de-validaciones-y-calificaciones) |
+| **BPM en la Industria Farmacéutica**, Edvanta | Necesitas entender la planta completa | Igual | [Ver el curso](/curso-de-bpm-en-la-industria-farmaceutica) |
+| **Central de Mezclas**, Edvanta | Trabajas con preparaciones estériles en un hospital | Igual | [Ver el curso](/curso-de-central-de-mezclas) |
+| HVAC Design for Cleanroom Facilities | Te interesa el diseño del sistema, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/Ag5xzN) |
 
-La OMS publicó una guía de buenas prácticas para sistemas HVAC en productos no estériles, que es una referencia útil para plantas de formas sólidas y líquidas.
+En los de Edvanta la primera unidad es gratis y el certificado, de educación informal, está incluido.
 
-## Clasificación de áreas limpias
+**¿Cuál comprar?** Si vas a revisar informes de calificación, Validaciones y Calificaciones. Ninguno de los cursos de Edvanta es de ingeniería de aire: te preparan para exigir, revisar y decidir, no para calcular ductos. Si tu trabajo es diseñar la instalación, busca un curso técnico como el de Udemy y confirma antes el temario.
 
-| Referencia | Cómo clasifica |
+## Qué pide la norma en Colombia
+
+El manual de BPM de la Resolución 1160 de 2016 trae, para productos estériles, valores que conviene saber de memoria [1]:
+
+| Qué se mide | Qué dice |
 |---|---|
-| ISO 14644-1 | Por concentración máxima de partículas en el aire, en clases ISO 1 a 9 |
-| Anexo 1 de las GMP de la Unión Europea | Grados A, B, C y D para la fabricación de estériles, con límites de partículas y de microorganismos |
+| Presión entre áreas de distinto grado | De 10 a 15 pascales, aproximadamente |
+| Presión entre áreas del mismo grado | Mínimo 5 pascales |
+| Cambios de aire en grados B, C y D | La guía de inspección pregunta por 20 o más por hora, o un número adecuado y justificado |
+| Fugas en filtros HEPA instalados | Cada 6 meses recomendado, máximo 12 |
+| Velocidad en flujo unidireccional (grado A) | De 0,36 a 0,54 m/s, como referencia |
+| Recuperación después de trabajar | Alrededor de 15 a 20 minutos |
 
-Un área se clasifica en reposo, con los equipos instalados y sin personal, y en operación, con el proceso funcionando. El grado A corresponde a las zonas de operaciones de alto riesgo, como el llenado aséptico.
+Estos son los límites de partículas de 0,5 micras por metro cúbico, según la misma norma [1]:
 
-## Las pruebas de calificación del HVAC
-
-1. **Caudal de aire y cambios por hora** en cada sala.
-2. **Presiones diferenciales** entre áreas y su estabilidad.
-3. **Integridad de los filtros HEPA instalados**, con un aerosol de prueba aguas arriba y un fotómetro o contador aguas abajo.
-4. **Conteo de partículas** para clasificar la sala.
-5. **Tiempo de recuperación:** cuánto tarda la sala en volver a su clase después de una contaminación.
-6. **Visualización de flujos de aire**, con humo, en las zonas críticas de estériles.
-7. **Temperatura y humedad** en los puntos representativos.
-
-Estas pruebas siguen la lógica general de calificación de diseño, instalación, operación y desempeño, explicada en la guía de [validación de equipos](/articulos/cursos-gratis-validacion-de-equipos).
-
-## Cursos de calificación y validación en Edvanta
-
-| Curso | Dónde | Costo |
+| Grado | En reposo | En operación |
 |---|---|---|
-| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [BPM en la Industria Farmacéutica](/curso-de-bpm-en-la-industria-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Central de Mezclas](/curso-de-central-de-mezclas) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| A | 3.520 | 3.520 |
+| B | 3.520 | 352.000 |
+| C | 352.000 | 3.520.000 |
+| D | 3.520.000 | No definido |
 
-El curso de Central de Mezclas es útil si trabajas con preparaciones estériles en un servicio farmacéutico, donde las áreas limpias y las cabinas también se califican.
+«En reposo» es con los equipos funcionando y sin personas. «En operación», con el personal y el proceso.
 
-## Curso de HVAC en otra plataforma
+¿Y fuera de Colombia? El Anexo 1 europeo pide 10 pascales como mínimo entre grados distintos, y recalificar cada 6 meses los grados A y B y cada 12 los C y D [2]. Para productos **no estériles**, la referencia es la guía de la OMS sobre sistemas de aire [3]. No copies los números de estériles en una planta de tabletas sin analizar el riesgo.
 
-| Curso | Plataforma | Enlace |
-|---|---|---|
-| HVAC Design for Cleanroom Facilities | Udemy | [Ver curso](https://trk.udemy.com/Ag5xzN) |
+## Caso resuelto: una sala grado C que casi cumple
 
-> **Contenido editorial:** el enlace puede ser de afiliado. Edvanta no dicta ese curso; su acceso, precio y certificado los define la plataforma.
+Datos ficticios. La sala mide 6,0 × 4,5 × 2,7 metros y se comunica con un pasillo grado D. El proveedor entrega este informe con la frase «CUMPLE»:
 
-## Monitoreo: el HVAC se vigila todos los días
+| Prueba | Resultado |
+|---|---|
+| Caudal de aire | 1.380 m³ por hora |
+| Presión en la sala | 27 pascales |
+| Presión en el pasillo | 19 pascales |
+| Partículas de 0,5 micras, en reposo | 286.000 por m³ |
+| Recuperación | 17 minutos |
+| Fugas en filtros | Sin fugas |
 
-La calificación demuestra que el sistema funciona; el monitoreo demuestra que sigue funcionando. Un programa típico incluye:
+### Paso 1: calcula los cambios de aire
 
-- **Lectura continua o diaria de presiones diferenciales**, con alarmas.
-- **Registro de temperatura y humedad** en las áreas críticas.
-- **Monitoreo de partículas**, continuo en las zonas de grado A.
-- **Monitoreo microbiológico** del aire y las superficies, coordinado con el laboratorio de microbiología.
-- **Recalificación periódica**, con una frecuencia basada en el riesgo.
+- Volumen: 6,0 × 4,5 × 2,7 = **72,9 m³**.
+- Cambios por hora: 1.380 ÷ 72,9 = **18,9**.
 
-Cuando una alarma salta, se evalúa el impacto en los productos fabricados durante el evento. La guía de [microbiología farmacéutica](/articulos/cursos-gratis-microbiologia-farmaceutica) explica cómo se investiga un resultado ambiental fuera de límite.
+Está por debajo de 20. No es una falla automática, porque la norma admite otro número si es adecuado y se justifica. Pero el informe no trae justificación. Para llegar a 20 harían falta 20 × 72,9 = **1.458 m³ por hora**.
 
-## Fallas que se encuentran en inspecciones
+### Paso 2: resta las presiones
 
-- Presiones diferenciales invertidas durante el cambio de turno o al abrir puertas.
-- Filtros HEPA sin prueba de integridad después de un cambio.
-- Alarmas configuradas con límites que nadie justificó.
-- Mapeos de temperatura que no incluyen los puntos más calientes del almacén.
-- Cambios en el sistema sin control de cambios ni evaluación del impacto.
+27 − 19 = **8 pascales**. Entre un grado C y uno D se esperan de 10 a 15. Primer hallazgo claro.
 
-## Para quién es un curso de HVAC
+El proveedor había escrito «presión positiva: cumple». Era cierto y no bastaba.
 
-Para químicos farmacéuticos de calidad y validaciones, ingenieros de mantenimiento y proyectos, y supervisores de producción en plantas de estériles. No necesitas diseñar el sistema, pero sí entender sus pruebas, leer sus informes y saber cuándo un cambio puede afectar el producto.
+### Paso 3: compara lo demás
+
+- Partículas: 286.000 es menos que 352.000. **Cumple.**
+- Recuperación: 17 minutos. **Cumple.**
+- Filtros sin fugas. **Cumple.** Verifica la fecha y que se haya probado también el marco.
+
+### Paso 4: decide
+
+> **Conclusión:** la sala no se aprueba para uso. La diferencia de presión con el pasillo (8 pascales) está por debajo de lo exigido y los cambios de aire (18,9 por hora) no tienen justificación. Se abre desviación, se solicita ajuste del caudal y se repiten presiones, cambios de aire, partículas y recuperación.
+
+¿Por qué repetir partículas, si habían pasado? Porque al mover el caudal cambia el comportamiento de toda la sala.
+
+### Lo que hace bueno a un revisor
+
+No fue saber de ventiladores. Fue hacer una división, una resta y leer la norma. El informe decía «CUMPLE» y nadie había hecho las cuentas.
+
+## Tres preguntas para el proveedor antes de contratar
+
+Un buen informe empieza en la cotización. Pregunta:
+
+1. ¿El informe trae los datos crudos y los certificados de calibración de los instrumentos, o solo la palabra «cumple»?
+2. ¿Contra qué documento comparan? Debe decir la resolución colombiana o tu especificación, no solo «ISO».
+3. ¿Qué hacen si una prueba falla? La respuesta que buscas es «le avisamos ese mismo día», no «ajustamos y repetimos».
+
+## Qué pruebas revisar en cada etapa
+
+- **DQ.** El diseño define grado, presiones y dirección del aire de cada sala.
+- **IQ.** Los filtros instalados son los comprados, los sensores están calibrados y los planos coinciden con la realidad.
+- **OQ.** Caudal, presiones, fugas, flujo con humo, temperatura, humedad y alarmas.
+- **PQ.** Partículas y microbiología con el personal trabajando, durante varios días.
+
+Si estos términos son nuevos para ti, empieza por la guía de [calificación de equipos](/articulos/cursos-gratis-validacion-de-equipos).
+
+## Después de calificar: vigilar
+
+Calificar muestra que el sistema puede funcionar. Vigilar muestra que funciona hoy. Revisa:
+
+1. **Presión con alarma** y un límite que alguien haya justificado.
+2. **Qué pasa al abrir la puerta.** ¿Cuánto tarda en volver? La alarma debe avisar sin sonar todo el día.
+3. **Tendencia, no solo el dato.** Una presión que baja 1 pascal cada mes anuncia un filtro saturado.
+4. **Control de cambios** antes de mover un equipo grande o un muro.
+5. **Resultados microbiológicos.** La guía de [microbiología farmacéutica](/articulos/cursos-gratis-microbiologia-farmaceutica) explica cómo investigar un resultado fuera de límite.
+
+## Plan de dos semanas
+
+- **Días 1 a 3.** Consigue el plano de presiones de tu planta y dibuja con flechas hacia dónde va el aire.
+- **Días 4 a 7.** Toma un informe viejo y recalcula cambios de aire y diferencias de presión.
+- **Días 8 a 11.** Escribe una conclusión de cinco líneas como la del ejemplo.
+- **Días 12 a 14.** Propón un límite de alerta para una sala y defiéndelo con datos.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Udemy. Confirma idioma, precio y certificado en su página.
 
 ## Preguntas frecuentes
 
-### ¿Qué es la calificación de HVAC?
+### ¿Qué significa HVAC?
 
-Es la evidencia documentada de que el sistema de aire de una planta farmacéutica está bien diseñado, instalado y funcionando, y que mantiene las condiciones de limpieza, presión, temperatura y humedad que requiere el proceso.
+Son las siglas en inglés de calefacción, ventilación y aire acondicionado.
+
+### ¿Cómo se calculan los cambios de aire por hora?
+
+Divides el caudal de aire, en metros cúbicos por hora, entre el volumen de la sala, en metros cúbicos.
+
+### ¿Cada cuánto se prueban los filtros HEPA?
+
+En estériles, la norma colombiana recomienda cada 6 meses y no pasar de 12. También después de cambiar o reparar el filtro.
 
 ### ¿Qué norma clasifica las áreas limpias?
 
-La norma ISO 14644-1 clasifica por concentración de partículas. Para estériles, el Anexo 1 de las GMP de la Unión Europea define los grados A, B, C y D.
+La ISO 14644, a la que remite la Resolución 1160 de 2016. Los grados A, B, C y D vienen de las normas de fabricación de estériles.
 
-### ¿Qué es la prueba de integridad de filtros HEPA?
+### ¿Hay cursos gratis de HVAC farmacéutico?
 
-Es la prueba que confirma que el filtro instalado y su sello no tienen fugas. Se hace al instalar el filtro y de forma periódica.
+En Edvanta es gratis la primera unidad de cada curso. El curso completo, con certificado, es pago.
 
-### ¿Hay cursos gratis de calificación de HVAC?
+## Siguiente paso
 
-En Edvanta, Validaciones y Calificaciones te da la base de calificación y se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Para el diseño de HVAC existen cursos especializados en otras plataformas.
+Busca el último informe de tu área y haz las dos cuentas: la división y la resta. Después empieza la primera unidad gratis de [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones). El curso completo cuesta COP 120.000 en los primeros siete días e incluye certificado.
 
-### ¿Por qué importan las presiones diferenciales?
+## Referencias
 
-Porque definen hacia dónde se mueve el aire. Una presión invertida puede llevar contaminantes de un área sucia a una limpia o liberar polvos potentes hacia los pasillos.
-
-## Fuentes
-
-- [ISO — ISO 14644-1, clasificación de la limpieza del aire por concentración de partículas](https://www.iso.org/standard/53394.html)
-- [Comisión Europea — EudraLex volumen 4, GMP (Anexo 1)](https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en)
-- [OMS — Guía de BPM para sistemas HVAC en productos farmacéuticos no estériles (TRS 1010, anexo 8)](https://www.who.int/publications/m/item/annex-8-trs-1010)
+1. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)
+2. Comisión Europea. EudraLex, volumen 4: good manufacturing practice, Annex 1: manufacture of sterile medicinal products [Internet]. Bruselas: Comisión Europea; 2022 [citado 31 dic 2026]. Disponible en: [health.ec.europa.eu](https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf)
+3. World Health Organization. Guidelines on heating, ventilation and air-conditioning systems for non-sterile pharmaceutical products. En: WHO Expert Committee on Specifications for Pharmaceutical Preparations: fifty-second report. WHO Technical Report Series, No. 1010, Annex 8 [Internet]. Ginebra: WHO; 2018 [citado 31 dic 2026]. Disponible en: [cdn.who.int](https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/production/trs1010-annex8-who-gmp-heating-ventilation-airconditioning.pdf)

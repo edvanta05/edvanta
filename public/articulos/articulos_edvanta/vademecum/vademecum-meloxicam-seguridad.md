@@ -44,7 +44,7 @@ Está contraindicado en [1]:
 - Insuficiencia hepática grave, insuficiencia renal grave no dializada e insuficiencia cardiaca grave.
 - Hemorragia digestiva, hemorragia cerebrovascular u otros trastornos hemorrágicos.
 
-Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento del tratamiento; ligero aumento del riesgo trombótico arterial, sobre todo con dosis altas y tratamientos largos; retención de líquidos e hipertensión; insuficiencia renal funcional en pacientes con IECA, ARA-II, diuréticos o hipovolemia; y reacciones cutáneas graves como el síndrome de Stevens-Johnson y la necrólisis epidérmica tóxica [1].
+Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento del tratamiento; ligero aumento del riesgo trombótico arterial, sobre todo con dosis altas y tratamientos largos; retención de líquidos e hipertensión; insuficiencia renal funcional en pacientes con IECA, ARA-II, diuréticos o hipovolemia; hiperpotasemia; exantema fijo medicamentoso, que obliga a no volver a usarlo; y reacciones cutáneas graves como el síndrome de Stevens-Johnson y la necrólisis epidérmica tóxica. No es adecuado para aliviar un dolor agudo [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -56,6 +56,9 @@ Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento 
 | ISRS, antiagregantes, corticoides | Más riesgo de hemorragia o úlcera | Precaución y protector gástrico en riesgo [1] |
 | IECA, ARA-II, diuréticos | Menos efecto antihipertensivo y riesgo de insuficiencia renal aguda | Hidratar y controlar la función renal [1] |
 | Litio | Aumento de litio hasta valores tóxicos | No recomendado [1] |
+| Ciclosporina, tacrolimus | Más daño renal | Controlar la función renal, sobre todo en mayores [1] |
+| Pemetrexed | Menor eliminación del pemetrexed, con más toxicidad | Suspender el meloxicam desde 5 días antes hasta 2 días después; no recomendado si la función renal está más reducida [1] |
+| Ahorradores de potasio, sales de potasio, trimetoprim | Más riesgo de potasio alto | Controlar el potasio [1] |
 | Sulfonilureas, nateglinida | Más concentración de ambos por CYP2C9 | Vigilar la glucosa [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -66,7 +69,7 @@ Las más frecuentes son digestivas (dispepsia, náuseas, vómito, dolor abdomina
 
 - Poco frecuentes: hemorragia digestiva oculta o visible, anemia y angioedema [1].
 - Raras o muy raras: úlcera y perforación digestiva, asma en alérgicos a la aspirina, leucopenia, trombocitopenia, hepatitis, insuficiencia renal aguda, síndrome de Stevens-Johnson y necrólisis epidérmica tóxica [1].
-- En un metaanálisis de ensayos con AINE, todos aumentaron las complicaciones digestivas altas; el riesgo depende del fármaco y de la dosis [3].
+- En un metaanálisis de ensayos con AINE, todos aumentaron las complicaciones digestivas altas; el riesgo depende del fármaco y de la dosis [2].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -75,6 +78,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 - Primer y segundo trimestre: no usar salvo que sea claramente necesario, con la dosis más baja y el menor tiempo [1].
 - Tercer trimestre: contraindicado por riesgo de cierre del ductus arterioso, hipertensión pulmonar y disfunción renal fetal, y de prolongación del parto [1].
 - Lactancia: no se recomienda [1].
+- Fertilidad: puede reducir la fertilidad femenina; no se recomienda si se busca un embarazo o se estudia una infertilidad [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -103,3 +107,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Meloxicam](/vademecum/meloxicam), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Meloxicam Cinfa 15 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html](https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).

@@ -40,42 +40,46 @@ Según la ficha técnica europea, la finerenona está indicada en adultos para [
 
 La finerenona tiene tres estudios pivotales que sostienen sus indicaciones:
 
-En 5.674 adultos con diabetes tipo 2 y ERC, la finerenona redujo el objetivo compuesto de fallo renal, caída sostenida de la TFGe o muerte renal (HR 0,82; IC 95 % 0,73-0,93). También redujo un objetivo cardiovascular secundario (HR 0,86) [3].
+- FIDELIO-DKD: ERC en diabetes tipo 2.
+- FIGARO-DKD: prevención cardiovascular.
+- FINEARTS-HF: insuficiencia cardíaca con FEVI ≥40 %.
 
-En 7.352 adultos con diabetes tipo 2 y ERC más leve, la finerenona redujo el objetivo cardiovascular compuesto de muerte cardiovascular, infarto, accidente cerebrovascular u hospitalización por insuficiencia cardíaca (HR 0,87; IC 95 % 0,76-0,98) [4].
+En 5.674 adultos con diabetes tipo 2 y ERC, la finerenona redujo el objetivo compuesto de fallo renal, caída sostenida de la TFGe o muerte renal (HR 0,82; IC 95 % 0,73-0,93). También redujo un objetivo cardiovascular secundario (HR 0,86) [2].
+
+En 7.352 adultos con diabetes tipo 2 y ERC más leve, la finerenona redujo el objetivo cardiovascular compuesto de muerte cardiovascular, infarto, accidente cerebrovascular u hospitalización por insuficiencia cardíaca (HR 0,87; IC 95 % 0,76-0,98) [3].
 
 ## Situación regulatoria
 
-- Colombia: el CUM registra presentaciones de finerenona [6].
+- Colombia: el CUM registra presentaciones de finerenona [4].
 - Unión Europea: Kerendia está autorizado para ERC con albuminuria en diabetes tipo 2 y para insuficiencia cardíaca con FEVI ≥40 % [1].
 - Estados Unidos: la FDA tiene etiquetas vigentes para ERC asociada a diabetes tipo 2 y para insuficiencia cardíaca con FEVI ≥40 % [1].
 
 ## Atención farmacéutica
 
-La finerenona es un medicamento de control: el potasio manda. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [7].
+La finerenona es un medicamento de control: el potasio manda. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [5].
 
 | Necesidad | Qué revisar con la finerenona |
 | --- | --- |
 | Indicación | ERC con albuminuria en DM2 o IC con FEVI ≥40 % [1] |
 | Efectividad | Albuminuria, TFGe, síntomas cardíacos y presión [1] |
 | Seguridad | Potasio, TFGe, interacciones CYP3A4 y adherencia [1] |
-| Adherencia | Miedo a la hiperpotasemia, costo y número de pastillas [7] |
+| Adherencia | Miedo a la hiperpotasemia, costo y número de pastillas [5] |
 
 | Categoría de PRF | Situación típica | Intervención |
 | --- | --- | --- |
-| Necesita farmacoterapia adicional | ERC con albuminuria sin finerenona ni SGLT2 | Proponer al prescriptor [1,2] |
+| Necesita farmacoterapia adicional | ERC con albuminuria sin finerenona ni SGLT2 | Proponer al prescriptor [1,6] |
 | Interacción | Claritromicina o itraconazol | Evitar; proponer alternativa [1] |
-| Incumplimiento | Abandono por miedo al potasio | Explicar el control y la meta [7] |
+| Incumplimiento | Abandono por miedo al potasio | Explicar el control y la meta [5] |
 
 ## Experiencia farmacoterapéutica
 
-La finerenona añade otra pastilla a un tratamiento que ya incluye presión, glucosa y riñón. La carga y el miedo al potasio explican abandonos [7,8].
+La finerenona añade otra pastilla a un tratamiento que ya incluye presión, glucosa y riñón. La carga y el miedo al potasio explican abandonos [5,7].
 
-- Cuántas pastillas toma al día y a qué hora; si la carga le resulta manejable [7].
+- Cuántas pastillas toma al día y a qué hora; si la carga le resulta manejable [5].
 - Si ha tenido potasio alto y qué le explicaron [1].
 - Si come con frecuencia alimentos ricos en potasio o usa sales sustitutas [1].
 - Si toma antibióticos, antifúngicos o hierbas sin consultar [1].
-- Qué espera del tratamiento: «no llegar a diálisis», «no volver al hospital» [8].
+- Qué espera del tratamiento: «no llegar a diálisis», «no volver al hospital» [7].
 
 ## Cómo convertir la monografía en seguimiento
 
@@ -104,3 +108,13 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Finerenona](/vademecum/finerenona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Kerendia 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 17 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1211616002/FT_1211616002.html](https://cima.aemps.es/cima/dochtml/ft/1211616002/FT_1211616002.html)
+2. Bakris GL, Agarwal R, Anker SD, Pitt B, Ruilope LM, Rossing P, et al. Effect of finerenone on chronic kidney disease outcomes in type 2 diabetes. N Engl J Med. 2020;383(23):2219-2229. doi: [10.1056/NEJMoa2025845](https://doi.org/10.1056/NEJMoa2025845). PMID: [33264825](https://pubmed.ncbi.nlm.nih.gov/33264825/).
+3. Pitt B, Filippatos G, Agarwal R, Anker SD, Bakris GL, Rossing P, et al. Cardiovascular events with finerenone in kidney disease and type 2 diabetes. N Engl J Med. 2021;385(24):2252-2263. doi: [10.1056/NEJMoa2110956](https://doi.org/10.1056/NEJMoa2110956). PMID: [34449181](https://pubmed.ncbi.nlm.nih.gov/34449181/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 17 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117-S314. doi: [10.1016/j.kint.2023.10.018](https://doi.org/10.1016/j.kint.2023.10.018).
+7. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

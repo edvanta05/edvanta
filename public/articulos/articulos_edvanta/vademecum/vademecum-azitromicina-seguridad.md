@@ -38,6 +38,8 @@ La seguridad de Azitromicina se lee junto a su clase (Antibiótico macrólido) y
 
 Contraindicada en hipersensibilidad a la azitromicina, la eritromicina u otros macrólidos o cetólidos [1].
 
+Advertencias: prolongación del QT con riesgo de torsade de pointes, sobre todo con QT largo, potasio o magnesio bajos, bradicardia, insuficiencia cardiaca grave o edad avanzada; hepatitis fulminante; reacciones cutáneas graves; colitis por Clostridioides difficile, incluso mortal; empeoramiento de la miastenia grave; y selección de resistencias por su permanencia prolongada en el cuerpo [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -45,6 +47,11 @@ Contraindicada en hipersensibilidad a la azitromicina, la eritromicina u otros m
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Digoxina, colchicina (sustratos de glicoproteína P) | Aumenta su exposición | Vigilar toxicidad [1] |
+| Warfarina | Casos de aumento del efecto anticoagulante | Controlar el tiempo de protrombina [1] |
+| Dabigatrán | Más riesgo de hemorragia | Precaución [1] |
+| Atorvastatina | Casos de rabdomiólisis | Precaución; consultar ante dolor muscular [1] |
+| Ciclosporina | Puede subir su concentración | Vigilar niveles y ajustar [1] |
+| Derivados del cornezuelo (ergotamina) | Riesgo teórico de ergotismo | No usar juntos [1] |
 | Sustratos del CYP3A4 de margen estrecho | Posible inhibición débil | Precaución [1] |
 | Fármacos que prolongan el QT | Más riesgo de arritmia | Precaución [1] |
 
@@ -58,7 +65,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: no hay estudios bien controlados, pero en estudios observacionales con más de 7.000 embarazos expuestos la mayoría no sugiere más malformaciones importantes [1].
+- Embarazo: no hay estudios bien controlados, pero en estudios observacionales con más de 7.000 embarazos expuestos la mayoría no sugiere más malformaciones importantes. Usarla solo si es clínicamente necesaria [1].
+- Lactancia: pasa en buena cantidad a la leche; puede causar diarrea, hongos en la boca o alergia en el bebé. Se decide con el médico [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -87,3 +95,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Azitromicina](/vademecum/azitromicina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Zitromax 500 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/61272/FT_61272.html](https://cima.aemps.es/cima/dochtml/ft/61272/FT_61272.html)

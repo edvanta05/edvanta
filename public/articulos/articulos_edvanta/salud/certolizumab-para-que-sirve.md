@@ -66,6 +66,9 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Si tienes EPOC o eres fumador, coméntalo: la ficha técnica pide precaución [1].
 - Lleva contigo la tarjeta de información para el paciente y muéstrala en urgencias o en cualquier consulta [1].
+- Se han notificado linfomas y otros cánceres, incluidos los de piel, en personas que usan este grupo de medicamentos: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
+- Si lo recibes durante el embarazo, avisa al pediatra: no se recomiendan las vacunas vivas, como la BCG, en el bebé durante al menos los 5 meses siguientes a tu última dosis [1].
+- Si eres alérgico al látex, avisa antes de usarlo: el protector de la aguja puede contenerlo [1].
 
 ## Embarazo y lactancia
 
@@ -100,7 +103,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -116,7 +119,7 @@ Sí, como todos los anti-TNF. Avisa ante fiebre, tos persistente o cualquier inf
 
 Es el polietilenglicol unido al fragmento de anticuerpo. Prolonga su permanencia en el cuerpo.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Cimzia 200 mg solución inyectable en jeringa precargada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/109544001/FT_109544001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cimzia 200 mg solución inyectable en jeringa precargada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/109544001/FT_109544001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

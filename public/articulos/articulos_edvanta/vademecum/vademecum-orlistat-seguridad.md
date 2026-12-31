@@ -47,6 +47,8 @@ Advertencias de la ficha técnica [1]:
 - Anticoagulantes orales: vigilar los parámetros de coagulación.
 - Hiperoxaluria y nefropatía por oxalato, que pueden llevar a insuficiencia renal, sobre todo con enfermedad renal crónica o hipovolemia.
 - Hipotiroidismo o pérdida de su control, de forma rara, posiblemente por menor absorción de yodo o levotiroxina.
+- Hepatitis, que puede ser grave: hay fallecimientos y trasplantes de hígado notificados. Suspender y consultar de urgencia si aparecen piel u ojos amarillos, orina oscura o dolor en el lado derecho del abdomen [1,2].
+- Cálculos en la vesícula y pancreatitis, notificados después de la comercialización.
 - Antiepilépticos: menor absorción, con riesgo de convulsiones.
 - Antirretrovirales para el VIH: posible menor absorción y eficacia.
 - No se recomienda junto con ciclosporina.
@@ -114,3 +116,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Orlistat](/vademecum/orlistat), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Xenical 120 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html](https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html)
+2. National Library of Medicine (US). DailyMed: Xenical (orlistat) capsule [Internet]. Bethesda (MD): NLM; [actualizado 3 nov 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e)

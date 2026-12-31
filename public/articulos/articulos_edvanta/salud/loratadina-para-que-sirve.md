@@ -1,122 +1,154 @@
-La loratadina es un antihistamínico que sirve para aliviar los síntomas de las alergias: estornudos, picor y goteo nasal, ojos llorosos y con picazón, y ronchas o urticaria en la piel. En adultos se toma una vez al día y, a diferencia de los antialérgicos más antiguos, en la mayoría de las personas no produce sueño.
+La loratadina es un antialérgico que sirve para aliviar los estornudos, la nariz que gotea, la picazón de los ojos y la nariz, y las ronchas de la urticaria [1,2]. En adultos, la dosis habitual es de 10 mg una vez al día. En la mayoría de las personas no da sueño.
 
 > **En resumen**
-> - Sirve para rinitis alérgica, conjuntivitis alérgica y urticaria.
-> - En adultos y mayores de 12 años la dosis habitual es de 10 mg una vez al día.
-> - Rara vez da sueño, pero a algunas personas sí.
-> - No sirve para la congestión de la gripa ni para una reacción alérgica grave.
+> - Sirve para la rinitis alérgica y la urticaria [1].
+> - Empieza a actuar entre 1 y 3 horas después, y dura más de 24 horas [1].
+> - Da sueño a cerca de 1 de cada 100 personas más que el placebo [1].
+> - Se evita por precaución en el embarazo, y no se recomienda en la lactancia [1].
+> - No sirve para una reacción alérgica grave: eso es una urgencia.
 
 ## ¿Qué es la loratadina?
 
-La loratadina es un antihistamínico de segunda generación con actividad selectiva sobre los receptores H1 periféricos. Se toma una vez al día, empieza a actuar en 1 a 3 horas y su metabolito activo, la desloratadina, tiene una semivida de 28 horas. Su ficha técnica la indica en el tratamiento sintomático de la rinitis alérgica en adultos y niños desde 6 años con más de 30 kg. Su gran ventaja es la baja sedación: en los ensayos, la somnolencia apareció en el 1,2 % de los adultos. Solo necesita ajuste en la insuficiencia hepática grave y debe suspenderse 48 horas antes de las pruebas cutáneas de alergia.
+Es un antihistamínico de segunda generación. Bloquea la histamina, la sustancia que causa los síntomas de la alergia [2]. Alivia, pero no cura la alergia ni quita la causa.
+
+Funciona fuera del cerebro en la mayor parte de las personas, y por eso da menos sueño que los antialérgicos antiguos.
 
 ## ¿Para qué sirve la loratadina?
 
-- **Rinitis alérgica:** estornudos, picor y goteo nasal por polvo, ácaros, pólenes o mascotas.
-- **Conjuntivitis alérgica:** ojos rojos, llorosos y con picazón.
-- **Urticaria:** ronchas que pican.
-- **Picor por picaduras** de insectos, en algunos casos.
+- **[Rinitis alérgica](/articulos/rinitis-alergica-sintomas-tratamiento-y-medicamentos):** estornudos, nariz que gotea y picazón en la nariz o la garganta [2].
+- **Ojos** rojos, llorosos o con picazón por alergia [2].
+- **Urticaria crónica:** ronchas que pican, sin una causa clara [1].
 
-## Cómo funciona
+No baja la fiebre, no trata la gripa y no reemplaza los medicamentos para el asma.
 
-Bloquea de forma selectiva los receptores H1 periféricos de la histamina, lo que alivia los síntomas de la rinitis alérgica.
+## Cómo se toma
+
+| Quién | Dosis de referencia [1] |
+| --- | --- |
+| Adultos y mayores de 12 años | 10 mg una vez al día |
+| Niños desde 6 años, con más de 30 kg | 10 mg una vez al día |
+| Niños menores de 6 años o de 30 kg o menos | Jarabe, con la dosis que indique el pediatra |
+| Enfermedad grave del hígado, con más de 30 kg | Se empieza con 10 mg un día sí y otro no |
+
+- Se toma con o sin comida [1].
+- Con enfermedad del riñón o edad avanzada no se cambia la dosis [1].
+- En el jarabe, mide con la jeringa o la cuchara dosificadora, no con una de cocina.
+- Si olvidas una dosis, tómala cuando te acuerdes. Si ya casi es hora de la siguiente, sáltala. No tomes doble [2].
+- Consulta si a los 7 días no mejoras o empeoras [1].
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Inicio del efecto | 1 a 3 horas  |
-| Metabolismo | CYP3A4 y CYP2D6; metabolito activo: desloratadina  |
-| Semivida | 8,4 horas la loratadina y 28 horas la desloratadina  |
+Entre 1 y 3 horas. Llega a su máximo entre las 8 y las 12 horas, y dura más de un día [1]. Por eso basta con una toma diaria.
 
 ## Efectos secundarios
 
-Dolor de cabeza, cansancio, boca seca y, ocasionalmente, malestar estomacal. Son poco frecuentes y leves.
+En los estudios con adultos, los efectos que aparecieron más que con el placebo fueron sueño (1,2 %), dolor de cabeza (0,6 %), más apetito (0,5 %) e insomnio (0,1 %) [1].
 
-## Interacciones
+En niños de 2 a 12 años fueron dolor de cabeza, nerviosismo y cansancio [1].
 
-| Medicamento | Efecto | Qué hacer |
-| --- | --- | --- |
-| Ketoconazol, eritromicina, cimetidina | Suben sus concentraciones, sin cambios clínicos significativos en los estudios | Vigilar  |
-| Otros inhibidores del CYP3A4 o del CYP2D6 | Posible aumento de concentraciones | Vigilar  |
-| Alcohol | Sin potenciación en los estudios | Sin restricción específica  |
+Muy rara vez hay palpitaciones, mareo, náuseas, boca seca o una reacción alérgica grave al medicamento [1].
 
-## Quién no debe tomarlo
-
-Contraindicada en hipersensibilidad al principio activo o a los excipientes. Contiene lactosa.
-
-## Embarazo, lactancia y niños
-
-- Embarazo: evitar como precaución.
-- Lactancia: pasa a la leche; no se recomienda.
-
-## Cómo tomarla
-
-- Una vez al día, con o sin comida.
-- En adultos y niños mayores de 12 años, la dosis habitual es 10 mg al día. En niños más pequeños se usa el jarabe con la dosis según la edad y el peso, por indicación profesional.
-- Para alergias de temporada funciona mejor tomada de forma regular durante la época de síntomas.
-- En personas con enfermedad hepática grave la dosis puede necesitar ajuste.
+**Deja de tomarla y ve a urgencias** si tienes dificultad para respirar o tragar, o hinchazón de la cara, los labios o la garganta [2,3]. Si solo tienes brote o ronchas, no la tomes más y llama a tu médico ese mismo día [2].
 
 ## ¿La loratadina da sueño?
 
-Es un antihistamínico de segunda generación: pasa poco al cerebro, por eso en la mayoría de las personas no produce somnolencia. Aun así, algunas sí la sienten. Si te pasa, evita manejar o usar máquinas hasta conocer cómo te afecta y no la combines con alcohol.
+A la mayoría, no. En las pruebas de conducción no redujo la capacidad de manejar, pero muy rara vez una persona siente sueño [1]. Prueba primero cómo te cae antes de conducir.
 
-## Loratadina y otros antialérgicos
+La clorfeniramina y la difenhidramina, que vienen en muchos antigripales, dan mucho más sueño.
 
-| Medicamento | Generación | Sueño |
+## Interacciones
+
+| Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Loratadina, desloratadina, fexofenadina | Segunda | Poco frecuente |
-| Cetirizina | Segunda | Algo más frecuente que la loratadina |
-| Clorfeniramina, difenhidramina | Primera | Frecuente |
+| Ketoconazol, eritromicina y cimetidina | Sube el nivel de loratadina, sin cambios importantes en los estudios [1] | Consultar si notas más efectos |
+| Desloratadina, cetirizina u otro antialérgico | Se repite el mismo efecto | No sumar dos sin indicación |
+| Antigripales | Varios ya traen loratadina [4] | Leer la etiqueta para no tomar doble |
+| Alcohol | No aumentó su efecto en los estudios [1] | Prudencia si te da sueño |
 
-Algunos productos combinan loratadina con un descongestionante (como la pseudoefedrina). Esos sí pueden subir la presión, causar insomnio o palpitaciones: evítalos si eres hipertenso o tienes problemas del corazón, y consulta antes.
+**Pruebas de alergia en la piel:** la loratadina puede ocultar el resultado. Se suspende al menos 48 horas antes [1]. Pregunta el plazo exacto donde te harán la prueba.
 
-## Cuándo no basta un antialérgico
+## Quién no debe tomarla
 
-Busca atención de urgencia si, tras una picadura, un alimento o un medicamento, aparecen hinchazón de labios, lengua o garganta, dificultad para respirar, voz ronca, mareo o desmayo. Es una anafilaxia y requiere adrenalina, no loratadina.
+- Quien es alérgico a la loratadina o a algún componente [1].
+- Las tabletas de la ficha técnica traen lactosa: no son para quien tiene una intolerancia hereditaria a la galactosa [1].
 
-Consulta también si las ronchas duran más de seis semanas, si la alergia nasal no mejora o si tienes asma.
+Pregunta antes si tienes una enfermedad del hígado o del riñón [2].
 
-## Evidencia y situación en Colombia
+## Embarazo, lactancia y niños
 
-Su ficha técnica la sitúa como un antihistamínico con influencia nula o insignificante sobre la conducción, aunque muy raramente puede causar somnolencia.
+- **Embarazo:** los datos de más de 1.000 embarazos no muestran malformaciones. Aun así, la ficha técnica prefiere evitarla por precaución [1]. Consulta antes de tomarla.
+- **Lactancia:** pasa a la leche, y la ficha técnica no la recomienda [1].
+- **Niños:** en menores de 2 años no hay datos de seguridad [1]. No se la des sin que el pediatra la indique.
 
-- Colombia: 33 registros sanitarios vigentes con el código ATC R06AX13; consulta del 16-nov-2026.
-- España: autorizada como Clarityne 10 mg comprimidos.
+## Loratadina en Colombia
+
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 42 registros sanitarios vigentes y activos con loratadina: 33 con ella sola y 9 combinada [4].
+
+- **Sola:** tabletas de 10 mg, cápsulas de 10 mg, y jarabe o solución de 1 mg por ml.
+- **Combinada:** antigripales con acetaminofén y fenilefrina, y jarabes con un broncodilatador.
+
+La fenilefrina puede subir la presión. Si tienes la presión alta o una enfermedad del corazón, pregunta antes de tomar un antigripal.
+
+La desloratadina es otro medicamento: es la sustancia activa en que el cuerpo convierte la loratadina [1]. No tomes las dos.
+
+## Qué dice la evidencia
+
+- **Rinitis:** los aerosoles nasales con corticoide alivian más que los antialérgicos en tableta [5]. La guía internacional más reciente los recomienda por delante de los antialérgicos orales [6]. Si la loratadina no te basta, pregunta por ellos.
+- **Urticaria:** la guía internacional pone a los antihistamínicos de segunda generación como primer tratamiento [7]. Un análisis de 54 estudios encontró que varios alivian; para reducir las ronchas, la ebastina superó a la loratadina [8].
+
+No subas la dosis por tu cuenta si las ronchas siguen. Ese paso lo decide el médico.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si las ronchas duran más de seis semanas, si la alergia te quita el sueño o si tienes silbidos en el pecho.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+**Llama a la línea 123** si después de una picadura, un alimento o un medicamento se hinchan los labios, la lengua o la garganta, cuesta respirar, cambia la voz o hay desmayo. Es una anafilaxia, una emergencia [3]. No esperes a que actúe la loratadina.
 
 ## Para profesionales
 
-Si eres profesional de la salud, consulta la [monografía de Loratadina](/vademecum/loratadina) del vademécum de Edvanta, con farmacología, interacciones, evidencia y atención farmacéutica. También puedes revisar el [grupo terapéutico](/vademecum/alergia-y-vias-respiratorias) y los cursos de farmacología clínica.
+La [monografía de loratadina](/vademecum/loratadina) reúne la farmacología, las interacciones y la atención farmacéutica. Está también el grupo de [alergia y vías respiratorias](/vademecum/alergia-y-vias-respiratorias).
 
 ## Preguntas frecuentes
 
+### ¿Para qué sirve la loratadina de 10 mg?
+
+Para aliviar la rinitis alérgica y la urticaria en adultos y en niños desde 6 años que pesen más de 30 kg [1].
+
 ### ¿La loratadina sirve para la gripa?
 
-No trata la gripa. Puede aliviar los estornudos, pero no la congestión ni la fiebre. Lee [qué tomar para la gripa](/articulos/gripa-resfriado-o-covid-diferencias).
+No. Puede bajar un poco los estornudos, pero no quita la fiebre, la congestión ni el virus. Lee [cómo diferenciar la gripa, el resfriado y el COVID-19](/articulos/gripa-resfriado-o-covid-diferencias).
 
 ### ¿Puedo tomar loratadina todos los días?
 
-En alergias persistentes, el médico puede indicarla por periodos prolongados. Si la necesitas casi a diario, consulta para buscar la causa y otras opciones, como los esteroides nasales.
+El médico puede indicarla por temporadas largas. En los estudios no perdió efecto después de 28 días [1]. Si la necesitas casi a diario, consulta para buscar la causa.
 
-### ¿Se puede tomar en el embarazo?
+### ¿La loratadina sirve para la tos?
 
-Consulta antes. En algunos casos el médico considera aceptable su uso, pero la decisión es individual.
+Solo si la tos viene de una alergia que hace gotear la nariz hacia la garganta. Si dura más de dos semanas, consulta.
 
-## Fuentes
+### ¿Loratadina o cetirizina: cuál es mejor?
 
-- MedlinePlus en español. [Loratadina](https://medlineplus.gov/spanish/druginfo/meds/a697038-es.html).
-- MedlinePlus en español. [Alergia](https://medlineplus.gov/spanish/allergy.html).
+Alivian de forma parecida a muchas personas. La cetirizina puede dar algo más de sueño. Elige con tu médico o farmacéutico, y no tomes las dos a la vez.
 
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Clarityne 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/58518/FT_58518.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
-- Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).
+### ¿La loratadina engorda?
+
+El aumento de peso se ha reportado, pero no se sabe con qué frecuencia ocurre [1]. En los estudios, el apetito aumentó en 5 de cada 1.000 personas más que con placebo [1].
+
+## Artículos relacionados
+
+- [Rinitis alérgica: síntomas, tratamiento y medicamentos](/articulos/rinitis-alergica-sintomas-tratamiento-y-medicamentos)
+- [Gripa, resfriado o COVID-19: diferencias](/articulos/gripa-resfriado-o-covid-diferencias)
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Loratadina Normon 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63784/FT_63784.html)
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Loratadina; actualizado el 15 de abril de 2026 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a697038-es.html)
+3. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Anafilaxia; [revisado el 20 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000844.htm)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+5. Torres MI, Gil-Mata S, Bognanni A, Ferreira-da-Silva R, Yepes-Nuñez JJ, Lourenço-Silva N, et al. Intranasal Versus Oral Treatments for Allergic Rhinitis: A Systematic Review With Meta-Analysis. J Allergy Clin Immunol Pract. 2024;12(12):3404-3418. doi: [10.1016/j.jaip.2024.09.001](https://doi.org/10.1016/j.jaip.2024.09.001). PMID: [39251016](https://pubmed.ncbi.nlm.nih.gov/39251016/).
+6. Vieira RJ, Sousa-Pinto B, Bousquet J, Schünemann HJ, Zuberbier T, Bognanni A, et al. Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments. Allergy. 2026;81(6):1947-1970. doi: [10.1111/all.70305](https://doi.org/10.1111/all.70305). PMID: [41877472](https://pubmed.ncbi.nlm.nih.gov/41877472/).
+7. Zuberbier T, Abdul Latiff AH, Abuzakouk M, Aquilina S, Asero R, Baker D, et al. The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria. Allergy. 2022;77(3):734-766. doi: [10.1111/all.15090](https://doi.org/10.1111/all.15090). PMID: [34536239](https://pubmed.ncbi.nlm.nih.gov/34536239/).
+8. Li Z, Zhang J, Zheng Y, Zhang M, Du W, Zhang Y, et al. Second-generation H1 antihistamines for the treatment of chronic urticaria: a network meta-analysis. Front Med (Lausanne). 2026;13:1880701. doi: [10.3389/fmed.2026.1880701](https://doi.org/10.3389/fmed.2026.1880701). PMID: [42662818](https://pubmed.ncbi.nlm.nih.gov/42662818/).
 
 ## Sobre este artículo
 

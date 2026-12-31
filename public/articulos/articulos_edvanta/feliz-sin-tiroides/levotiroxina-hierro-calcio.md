@@ -173,7 +173,7 @@ Aplica la misma regla el día que lo tomes: déjalo lejos de la levotiroxina. Un
 - [Qué preguntar sobre la levotiroxina y las comidas](/articulos/levotiroxina-con-comida)
 - [Cómo guardar la levotiroxina en casa](/articulos/como-guardar-levotiroxina)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos, secciones 4.2, 4.4 y 4.5. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
-2. MedlinePlus en español, Biblioteca Nacional de Medicina de EE. UU. Levotiroxina. Consultada el 12 de diciembre de 2026. [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos, secciones 4.2, 4.4 y 4.5 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+2. MedlinePlus en español. Levotiroxina [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); [citado 12 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)

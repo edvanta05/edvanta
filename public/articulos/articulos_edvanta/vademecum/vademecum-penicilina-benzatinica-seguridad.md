@@ -40,8 +40,10 @@ Contraindicaciones [1,2]:
 
 - Hipersensibilidad a penicilina o a otros betalactámicos.
 - Antecedente de anafilaxia con penicilina.
+- Nunca por vía intravenosa ni mezclada con soluciones intravenosas: se han descrito paro cardiorrespiratorio y muerte.
+- No inyectar dentro ni cerca de una arteria o de un nervio: puede causar daño neurológico permanente, gangrena o síndrome de Nicolau. No usar la cara anterolateral del muslo.
 
-Advertencias: anafilaxia, reacción de Jarisch-Herxheimer, reacción de Hoigné por inyección intravascular accidental, neurotoxicidad con dosis altas o insuficiencia renal, y dolor local intenso [1,2].
+Advertencias: anafilaxia, reacción de Jarisch-Herxheimer, reacción de Hoigné por inyección intravascular accidental, neurotoxicidad con dosis altas o insuficiencia renal, y dolor local intenso; también reacciones cutáneas graves (síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, DRESS) y diarrea por Clostridioides difficile, incluso más de dos meses después [1,2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -100,3 +102,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Penicilina benzatínica](/vademecum/penicilina-benzatinica), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Bicillin L-A (penicillin G benzathine) injection, suspension [Internet]. Bethesda (MD): NLM; [actualizado 12 dic 2024; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04)

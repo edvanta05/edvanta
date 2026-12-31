@@ -16,7 +16,7 @@ export default {
   estiloCitas: 'vancouver',
   duracion: 30,
   bienvenida: {
-    texto: 'Te damos la bienvenida a la cuarta clase del Curso de interferón alfa-2b en colirio para visitadores médicos. Con ella empiezas la segunda unidad, dedicada al medicamento. Hoy vas a ver qué es el interferón alfa-2b, cómo llega su señal al núcleo de la célula y cómo produce sus tres efectos. Al final sabrás explicar por qué actúa despacio, por qué se tolera tan bien y por qué necesita un sistema inmune que funcione.',
+    texto: 'Te damos la bienvenida a la cuarta clase del Curso de interferón alfa-2b en colirio para visitadores médicos. Con ella empiezas la segunda unidad, dedicada al medicamento. Hoy vas a ver qué es el interferón alfa-2b, cómo llega su señal al núcleo de la célula y cómo produce sus tres efectos. Al final sabrás explicar por qué actúa despacio, por qué suele irritar menos que los quimioterápicos y por qué necesita un sistema inmune que funcione.',
   },
   objetivo: 'Al terminar vas a poder explicar cómo actúa el interferón alfa-2b y qué consecuencias tiene su mecanismo en la clínica.',
   gancho: {
@@ -62,7 +62,7 @@ export default {
       { titulo: 'La señal', icono: 'GitBranch', nodos: ['Receptor de dos piezas', 'Enzimas JAK', 'Proteínas STAT al núcleo'] },
       { titulo: 'Efecto directo', icono: 'Target', nodos: ['Frena la división', 'Apoptosis', 'Menos vasos nuevos'] },
       { titulo: 'Efecto inmune', icono: 'Shield', nodos: ['Células asesinas naturales', 'Linfocitos T', 'Necesita inmunidad'] },
-      { titulo: 'En la consulta', icono: 'Stethoscope', nodos: ['Actúa despacio', 'Irrita poco', 'Proteína frágil'] },
+      { titulo: 'En la consulta', icono: 'Stethoscope', nodos: ['Actúa despacio', 'Irrita menos', 'Proteína frágil'] },
     ],
   },
   secciones: [
@@ -104,7 +104,7 @@ export default {
     {
       titulo: 'Lo que la farmacología explica en la consulta',
       parrafos: [
-        'El mecanismo también explica el ritmo. El interferón no destruye la lesión de golpe: pone a trabajar a la célula y a las defensas. En los estudios, la lesión tarda en promedio unos cuatro meses en desaparecer con las gotas [2,5]. Saberlo evita que el médico o el paciente abandonen el tratamiento antes de tiempo.',
+        'El mecanismo también explica el ritmo. El interferón no destruye la lesión de golpe: pone a trabajar a la célula y a las defensas. En los estudios, la lesión tarda en promedio unos cuatro meses en desaparecer con las gotas [2,5]. Pero despacio no quiere decir esperar sin límite. En la serie de Miami, una de cada cinco lesiones no resolvió y pasó a otras gotas o a cirugía [5]. Si no hay respuesta, reevaluar le corresponde al oftalmólogo.',
         'Explica además la tolerancia. Al ser una molécula propia del cuerpo, irrita menos que los quimioterápicos [2]. En la serie de 143 pacientes, los efectos más comunes fueron ojo rojo leve, en cerca de 19 de cada 100, y dolor, en unos 11 [5].',
         'Y explica su fragilidad. Como toda proteína, el interferón natural es poco estable y el cuerpo lo degrada rápido [1]. Para alargar su vida se le une una cadena de polietilenglicol, lo que se llama pegilación [1]. La forma pegilada del alfa-2a es más estable y dura más que el alfa-2b [2]. Un grupo coreano la usó en gotas en ocho pacientes, con buena tolerancia, pero esa evidencia es todavía muy pequeña [7].',
         'Esa fragilidad es la razón por la que el colirio de interferón se prepara en una farmacia especializada y se guarda en nevera [2]. Por lo mismo tiene una fecha límite de uso corta. Es el tema de la próxima clase.',
@@ -113,7 +113,7 @@ export default {
     {
       titulo: 'Tu explicación en un minuto',
       parrafos: [
-        'Con todo esto, Andrés vuelve donde la residente. Primero aclara que el interferón alfa-2b no es un quimioterápico clásico: es una citocina que actúa sobre la célula y sobre las defensas [1,2]. Luego resume la vía en una frase: receptor, enzimas JAK, proteínas STAT y genes. Después nombra los tres efectos y su consecuencia: actúa despacio, irrita poco y necesita un sistema inmune que funcione [2,5].',
+        'Con todo esto, Andrés vuelve donde la residente. Primero aclara que el interferón alfa-2b no es un quimioterápico clásico: es una citocina que actúa sobre la célula y sobre las defensas [1,2]. Luego resume la vía en una frase: receptor, enzimas JAK, proteínas STAT y genes. Después nombra los tres efectos y su consecuencia: actúa despacio, suele irritar menos que los quimioterápicos y necesita un sistema inmune que funcione [2,5].',
         'Fíjate en lo que no dice. No dice que cura el cáncer ni que es mejor que otras opciones. Tampoco atribuye todo al efecto antiviral, porque la evidencia no lo respalda [6]. Hablar con esta precisión es lo que hace que un oftalmólogo vuelva a escucharte.',
       ],
     },
@@ -186,7 +186,7 @@ export default {
     pasos: [
       { titulo: 'Ubicar la molécula', accion: 'Explica que el interferón alfa-2b es una citocina recombinante, casi idéntica a una que el cuerpo produce.', porque: 'Así lo describen las revisiones de 2022 [1,2].' },
       { titulo: 'Resumir la vía', accion: 'Dice en una frase: se une al receptor, activa las enzimas JAK, las proteínas STAT llegan al núcleo y encienden genes.', porque: 'Es la vía principal descrita para el alfa-2b [1,3].' },
-      { titulo: 'Responder por qué irrita poco', accion: 'Cuenta que, al ser una molécula propia del cuerpo, irrita menos que los quimioterápicos.', porque: 'Es la explicación que da la literatura de su buena tolerancia [2].' },
+      { titulo: 'Responder por qué irrita menos', accion: 'Cuenta que, al ser una molécula propia del cuerpo, irrita menos que los quimioterápicos.', porque: 'Es la explicación que da la literatura de su buena tolerancia [2].' },
       { titulo: 'Responder cómo destruye el tumor', accion: 'Explica que frena la división, lleva a la apoptosis y atrae linfocitos y células asesinas a la lesión.', porque: 'Son sus efectos directos e indirectos [1,5].' },
     ],
     conclusion: 'La residente queda con una explicación correcta y breve. Andrés no exageró nada y dejó claro que el efecto depende de las defensas del paciente.',
@@ -229,19 +229,19 @@ export default {
     { error: 'Presentar el alfa-2a como un equivalente probado del alfa-2b en gotas.', correccion: 'Difieren en un aminoácido y la evidencia en gotas con el alfa-2a es mucho más escasa [1,2].' },
   ],
   comprueba: [
-    { objetivo: 1, pregunta: '¿Por qué el interferón alfa-2b suele irritar poco el ojo?', respuesta: 'Porque es una versión de una molécula que el propio cuerpo produce.' },
+    { objetivo: 1, pregunta: '¿Por qué el interferón alfa-2b suele irritar menos que los quimioterápicos?', respuesta: 'Porque es una versión de una molécula que el propio cuerpo produce.' },
     { objetivo: 1, pregunta: '¿Qué aminoácido distingue al alfa-2b del alfa-2a?', respuesta: 'La arginina de la posición 23; el alfa-2a tiene lisina.' },
     { objetivo: 2, pregunta: '¿Cuál es la secuencia de la vía principal del interferón?', respuesta: 'Receptor, enzimas JAK, proteínas STAT, núcleo y genes estimulados por interferón.' },
     { objetivo: 3, pregunta: '¿Qué hace el efecto antiproliferativo?', respuesta: 'Detiene la división de la célula tumoral, la lleva a la apoptosis y frena los vasos nuevos.' },
     { objetivo: 3, pregunta: '¿Qué células activa el efecto inmunomodulador?', respuesta: 'Células dendríticas, macrófagos, células asesinas naturales y linfocitos T.' },
     { objetivo: 4, pregunta: '¿Qué pacientes respondieron menos en el estudio de 143 pacientes?', respuesta: 'Los que tenían alguna alteración del sistema inmune.' },
-    { objetivo: 5, pregunta: '¿Qué tres consecuencias clínicas resume Andrés?', respuesta: 'Que actúa despacio, que irrita poco y que necesita un sistema inmune que funcione.' },
+    { objetivo: 5, pregunta: '¿Qué tres consecuencias clínicas resume Andrés?', respuesta: 'Que actúa despacio, que suele irritar menos que los quimioterápicos y que necesita un sistema inmune que funcione.' },
   ],
   resumen: [
     'El interferón alfa-2b es una citocina recombinante que se diferencia del alfa-2a en un solo aminoácido [1,2].',
     'Se une a su receptor, activa las enzimas JAK y las proteínas STAT, que encienden cientos de genes en el núcleo [1,3].',
     'Tiene efectos antiproliferativo, antiviral e inmunomodulador que se refuerzan entre sí [1,2].',
-    'Necesita un sistema inmune que funcione, actúa despacio e irrita poco [2,5].',
+    'Necesita un sistema inmune que funcione, actúa despacio y suele irritar menos que los quimioterápicos [2,5].',
   ],
   referencias: [XIONG, YEOH, SHI, TSATSOS, SRIPAWADKUL, GHAFFARI, PARK],
   keywords: ['farmacología del interferón alfa-2b', 'mecanismo de acción del interferón', 'vía JAK-STAT', 'interferón alfa-2a y alfa-2b', 'genes estimulados por interferón', 'inmunomodulador', 'neoplasia escamosa de la superficie ocular', 'interferón en colirio', 'visitador médico'],

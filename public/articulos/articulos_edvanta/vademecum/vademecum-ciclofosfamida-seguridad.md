@@ -46,14 +46,33 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Urotoxicidad: cistitis hemorrágica, hematuria, necrosis o fibrosis vesical; puede obligar a suspender [1].
+- Mesna o hidratación intensa con diuresis forzada reducen la toxicidad vesical [1].
+- Mielosupresión e infecciones, incluida la fiebre neutropénica [1].
+- Riesgo de cáncer secundario, sobre todo de las vías urinarias y leucemia, incluso años después [1].
+- Reactivación de infecciones latentes, incluidas la tuberculosis y las hepatitis virales [1].
+- Corazón: miocarditis, derrame pericárdico, arritmias e insuficiencia cardiaca; mayor riesgo con dosis altas, edad avanzada, radioterapia del corazón o antraciclinas [1].
+- Pulmón: neumonitis y fibrosis, a veces tardías [1].
+- Enfermedad venooclusiva del hígado, sobre todo en la preparación para trasplante [1].
+- Hiponatremia por secreción inadecuada de hormona antidiurética [1].
+- Fertilidad: puede causar esterilidad en ambos sexos; informar antes de iniciar sobre la preservación [1].
+- Anticoncepción durante el tratamiento y 12 meses después en mujeres, 6 meses en hombres [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inductores o inhibidores del CYP2B6, 2C9, 2C19 y 3A4 | Cambian la activación y la toxicidad | Revisar la combinación [1] |
+| Inductores o inhibidores del CYP2B6, 2C9, 2C19 y 3A4 (azólicos, ciprofloxacino, ritonavir, rifampicina, hierba de San Juan, toronja) | Cambian la activación, la eficacia y la toxicidad | Revisar la combinación [1] |
 | Medicamentos que aumentan la toxicidad | Pueden aumentar la probabilidad o la gravedad de los efectos tóxicos | Valorar riesgo y beneficio [1] |
+| Alopurinol, tiazidas, zidovudina, clozapina | Más depresión de la médula ósea | Vigilar el hemograma [1] |
+| Antraciclinas, trastuzumab, citarabina, radioterapia del corazón | Más toxicidad cardiaca | Vigilar la función cardiaca [1] |
+| Amiodarona | Más toxicidad pulmonar | Vigilar tos y falta de aire [1] |
+| Warfarina | Su efecto puede subir o bajar | Controlar el INR [1] |
+| Sulfonilureas | Pueden bajar más el azúcar | Vigilar la glucosa [1] |
+| Succinilcolina | Apnea prolongada | Avisar al anestesiólogo si recibió ciclofosfamida en los 10 días previos [1] |
+| Vacunas vivas | Riesgo de infección por la vacuna y menor respuesta | No aplicar sin la valoración del equipo tratante [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -62,6 +81,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la disminución de las defensas, la caída del cabello, las náuseas, el vómito, la fiebre y las infecciones. También puede irritar la vejiga y causar sangre en la orina [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Sangre en la orina, dolor o ardor al orinar
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Tos o falta de aire nuevas
+- Piel u ojos amarillos o hinchazón del abdomen
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -96,3 +120,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Ciclofosfamida](/vademecum/ciclofosfamida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ciclofosfamida Dr. Reddys 500 mg/ml concentrado para solución inyectable y para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/86548/FT_86548.html](https://cima.aemps.es/cima/dochtml/ft/86548/FT_86548.html)

@@ -42,6 +42,10 @@ Al inhibir la ECA, el enalapril reduce la angiotensina II y, con ella, la vasoco
 
 Según la ficha técnica europea, el enalapril está indicado en [1]:
 
+- Tratamiento de la hipertensión arterial.
+- Tratamiento de la insuficiencia cardíaca sintomática.
+- Prevención de la insuficiencia cardíaca sintomática en pacientes con disfunción ventricular izquierda asintomática y fracción de eyección de 35 % o menos.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -88,3 +92,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Enalapril](/vademecum/enalapril), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)

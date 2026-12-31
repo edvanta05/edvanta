@@ -1,19 +1,19 @@
 ---
 title: "Vinagre de manzana: ¿ayuda realmente al metabolismo tiroideo?"
-meta_title: "Vinagre de manzana y tiroides: evidencia, usos y precauciones"
-meta_description: "Evidencia sobre vinagre de manzana y metabolismo, cómo consumirlo de forma segura, posibles interacciones y precauciones para personas con enfermedad tiroidea."
+meta_title: "Vinagre de manzana y tiroides: qué dice la evidencia"
+meta_description: "El vinagre de manzana no trata el hipotiroidismo ni acelera el metabolismo. Qué muestra la evidencia sobre azúcar y peso, y qué riesgos tiene tomarlo."
 slug: "/articulos/vinagre-de-manzana-tiroides"
 canonical: "https://edvanta.co/articulos/vinagre-de-manzana-tiroides"
 category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
-reading_time: "9 minutos"
+date_modified: "2026-12-31"
+reading_time: "5 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Botella de vinagre de manzana junto a una cuchara y una manzana"
-og_title: "Vinagre de manzana: ¿ayuda realmente al metabolismo tiroideo?"
-og_description: "Análisis de la evidencia sobre vinagre de manzana y metabolismo, cómo consumirlo de forma segura y qué precauciones tomar."
+og_title: "Vinagre de manzana y tiroides: qué dice la evidencia"
+og_description: "El vinagre de manzana no trata el hipotiroidismo ni acelera el metabolismo. Qué muestra la evidencia sobre azúcar y peso, y qué riesgos tiene tomarlo."
 og_image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -24,208 +24,130 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 9 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 5 minutos
 
 ![Botella de vinagre de manzana junto a una cuchara y una manzana](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # Vinagre de manzana: ¿ayuda realmente al metabolismo tiroideo?
 
-El vinagre de manzana es uno de esos productos que oscila entre el alimento tradicional y el suplemento de moda. Se le atribuyen propiedades que van desde la pérdida de peso hasta la "desintoxicación" del organismo, y en el contexto tiroideo circulan afirmaciones sobre su capacidad para "acelerar el metabolismo" o "equilibrar las hormonas". Este artículo examina la evidencia disponible, los posibles beneficios reales y las precauciones que toda persona con una enfermedad tiroidea debe conocer.
+**No: el vinagre de manzana no trata el hipotiroidismo ni acelera el metabolismo.** No encontramos ningún ensayo que muestre cambios en la TSH o en los anticuerpos. Puede bajar un poco el azúcar después de comer [1] y quizá algo de peso a corto plazo [2], con estudios limitados. Tomado como bebida, puede desgastar los dientes [3].
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. El vinagre de manzana no sustituye la levotiroxina ni ningún otro medicamento prescrito. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. El vinagre no sustituye la levotiroxina ni los medicamentos para la diabetes.
 
-## Tabla de contenido
+## En resumen
 
-1. [Composición del vinagre de manzana](#composición-del-vinagre-de-manzana)
-2. [Evidencia sobre metabolismo y control glucémico](#evidencia-sobre-metabolismo-y-control-glucémico)
-3. [¿Tiene algún efecto sobre la tiroides?](#tiene-algún-efecto-sobre-la-tiroides)
-4. [Beneficios potenciales reales](#beneficios-potenciales-reales)
-5. [Cómo consumirlo de forma segura](#cómo-consumirlo-de-forma-segura)
-6. [Riesgos y precauciones](#riesgos-y-precauciones)
-7. [Interacción con la levotiroxina](#interacción-con-la-levotiroxina)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+- En la **ensalada**, disfrútalo. No necesitas tomarlo en vaso.
+- **No tomes la levotiroxina con vinagre**: solo con agua.
+- Evítalo como bebida si tienes reflujo, gastritis, úlcera o el estómago se te vacía lento.
+- Si usas insulina, digoxina o diuréticos, pregunta antes.
+- Un estudio de 2024 sobre vinagre y peso **fue retirado** por la revista que lo publicó.
 
-## Composición del vinagre de manzana
+## Lo que se promete y lo que se sabe
 
-El vinagre de manzana se produce mediante la fermentación de los azúcares de la manzana. En una primera etapa, las levaduras convierten los azúcares en alcohol; en una segunda, las bacterias acéticas transforman el alcohol en ácido acético, el principal componente activo del vinagre.
-
-### Componentes principales
-
-| Componente | Concentración aproximada | Función |
-|---|---|---|
-| Ácido acético | 5-6% | Responsable del sabor ácido y de la mayoría de los efectos metabólicos |
-| Agua | 94-95% | Base del vinagre |
-| Potasio | 11 mg por cucharada | Electrolito |
-| Magnesio | 1 mg por cucharada | Mineral traza |
-| Polifenoles | Variable | Antioxidantes derivados de la manzana |
-| "La madre" | Sedimento visible | Bacterias acéticas y celulosa; no filtrada en versiones orgánicas |
-
-El vinagre de manzana orgánico, sin filtrar y con "la madre" contiene bacterias acéticas y pequeñas cantidades de enzimas y proteínas. Sin embargo, no hay evidencia de que estos componentes adicionales confieran beneficios clínicamente significativos en comparación con el vinagre filtrado.
-
-## Evidencia sobre metabolismo y control glucémico
-
-### Control de la glucemia postprandial
-
-El efecto mejor documentado del vinagre de manzana es su capacidad para reducir la respuesta glucémica después de las comidas. Varios estudios han encontrado que consumir vinagre junto con una comida rica en carbohidratos puede disminuir el pico de glucosa postprandial en un 20-30% [1].
-
-El mecanismo propuesto incluye:
-- Retraso del vaciamiento gástrico.
-- Inhibición parcial de enzimas que digieren carbohidratos (amilasa, disacaridasas).
-- Aumento de la captación de glucosa por el músculo esquelético.
-
-### Efecto sobre el peso corporal
-
-Algunos estudios sugieren que el consumo diario de vinagre podría contribuir a una modesta pérdida de peso (1-2 kg en 12 semanas) cuando se combina con una alimentación equilibrada [2]. Sin embargo, el efecto es pequeño y no sustituye cambios sostenibles en la alimentación y la actividad física.
-
-### ¿"Acelera el metabolismo"?
-
-No hay evidencia de que el vinagre de manzana acelere el metabolismo basal ni aumente el gasto energético de forma clínicamente significativa. El término "acelerar el metabolismo" es una simplificación que no refleja la complejidad de la regulación metabólica.
-
-## ¿Tiene algún efecto sobre la tiroides?
-
-### Lo que NO hace el vinagre de manzana
-
-- **No estimula la producción de hormonas tiroideas.**
-- **No reemplaza la levotiroxina.**
-- **No reduce los anticuerpos tiroideos.**
-- **No revierte el daño de la glándula tiroides.**
-- **No "desintoxica" la tiroides** (la tiroides no acumula toxinas que necesiten ser eliminadas con vinagre).
-
-### Lo que podría hacer indirectamente
-
-El beneficio potencial del vinagre de manzana para personas con enfermedades tiroideas es indirecto y está relacionado con:
-
-1. **Control glucémico:** Las personas con hipotiroidismo tienen mayor riesgo de resistencia a la insulina y diabetes tipo 2. El vinagre podría ayudar a moderar la respuesta glucémica como parte de una estrategia integral.
-2. **Digestión:** Algunas personas reportan que el vinagre diluido antes de las comidas ayuda con la sensación de pesadez digestiva, común en el hipotiroidismo.
-3. **Saciedad:** Podría contribuir a una mayor sensación de saciedad, lo cual es relevante para personas que experimentan aumento de peso asociado al hipotiroidismo.
-
-Estos efectos son modestos, indirectos y no específicos para la tiroides. No justifican presentar el vinagre de manzana como un "tratamiento para la tiroides".
-
-## Beneficios potenciales reales
-
-| Beneficio | Nivel de evidencia | Relevancia para la tiroides |
-|---|---|---|
-| Reducción de glucemia postprandial | Moderado | Indirecta (riesgo metabólico en hipotiroidismo) |
-| Mejora de sensibilidad a la insulina | Limitado | Indirecta |
-| Modesta contribución a la pérdida de peso | Limitado | Indirecta (manejo de peso en hipotiroidismo) |
-| Propiedades antimicrobianas (uso tópico) | Moderado (in vitro) | No relevante para la función tiroidea |
-| Mejora de la digestión (autoreporte) | Sin evidencia controlada | Indirecta (síntomas digestivos en hipotiroidismo) |
-
-## Cómo consumirlo de forma segura
-
-Si decides incorporar vinagre de manzana como parte de tu alimentación, sigue estas pautas:
-
-### Dilución obligatoria
-
-**Nunca bebas vinagre de manzana sin diluir.** El ácido acético puede erosionar el esmalte dental, irritar la garganta y el esófago, y causar quemaduras en la mucosa.
-
-**Preparación segura:**
-- 1-2 cucharadas de vinagre de manzana (15-30 ml)
-- 1 vaso grande de agua (250-350 ml)
-- Opcional: 1 cucharadita de miel o stevia para mejorar el sabor
-
-### Mejor momento para consumirlo
-
-- **Antes de las comidas principales:** 15-20 minutos antes del almuerzo o la cena puede ayudar con la respuesta glucémica.
-- **Nunca junto con la levotiroxina:** El ácido podría alterar la disolución de la tableta.
-
-### Frecuencia
-
-1-2 veces al día es suficiente. No se recomienda exceder 2 cucharadas diarias (30 ml).
-
-### Protección dental
-
-- Bebe la mezcla con un pitillo o pajilla para minimizar el contacto con los dientes.
-- Enjuaga la boca con agua después de beberla.
-- No te cepilles los dientes inmediatamente después (el esmalte está temporalmente reblandecido por el ácido); espera al menos 30 minutos.
-
-## Riesgos y precauciones
-
-### Erosión dental
-
-El ácido acético desmineraliza el esmalte dental. El consumo frecuente y sin protección puede causar erosión dental irreversible.
-
-### Irritación esofágica y gástrica
-
-El vinagre sin diluir puede causar esofagitis química y gastritis. Las personas con reflujo gastroesofágico, úlcera péptica o gastritis deben evitar el vinagre de manzana o consultar antes de usarlo.
-
-### Hipopotasemia
-
-El consumo excesivo y prolongado de vinagre se ha asociado con casos de hipopotasemia (niveles bajos de potasio en sangre) [3]. Esto es particularmente relevante para personas que toman diuréticos o medicamentos que afectan el potasio.
-
-### Interacción con medicamentos
-
-| Medicamento | Posible interacción |
+| Promesa | Lo que se sabe |
 |---|---|
-| Insulina y sulfonilureas | El vinagre puede potenciar el efecto hipoglucemiante |
-| Digoxina | La hipopotasemia inducida por vinagre puede aumentar la toxicidad de la digoxina |
-| Diuréticos (furosemida, hidroclorotiazida) | Riesgo aditivo de hipopotasemia |
-| Laxantes estimulantes | Riesgo aditivo de hipopotasemia |
+| «Activa la tiroides» | No hay ensayos que lo muestren |
+| «Baja la TSH o los anticuerpos» | No encontramos ningún estudio en personas |
+| «Limpia la tiroides de toxinas» | La tiroides no necesita limpiezas |
+| «Baja el azúcar» | Algo, sobre todo tras las comidas. No reemplaza el tratamiento |
+| «Adelgaza» | Quizá un poco, a corto plazo y con dudas |
+| «La madre del vinagre cura» | No encontramos pruebas en personas |
 
-### Retraso del vaciamiento gástrico
+## ¿Ayuda con el azúcar?
 
-En personas con gastroparesia (retraso del vaciamiento gástrico), que puede ocurrir en el hipotiroidismo severo, el vinagre podría empeorar el problema al retrasar aún más el vaciamiento.
+Es donde hay más estudios. Al juntar varios ensayos, tomar vinagre con la comida redujo la subida de glucosa e insulina de después [1].
 
-## Interacción con la levotiroxina
+En diabetes tipo 2, una revisión de 2025 reunió siete estudios y encontró mejoras en la glucosa en ayunas y en la hemoglobina glicosilada [4]. Son pocos y pequeños. Una guía de tratamiento no se cambia con eso, y tampoco tus medicamentos.
 
-No existe una interacción directa bien documentada entre el vinagre de manzana y la levotiroxina. Sin embargo, por precaución:
+## ¿Ayuda a bajar de peso?
 
-- **No tomes vinagre de manzana junto con la levotiroxina.** El ambiente ácido podría alterar la disolución de la tableta.
-- **Espera al menos 1-2 horas** después de la levotiroxina antes de consumir vinagre.
-- **No uses vinagre de manzana como vehículo para tomar la tableta.** La levotiroxina debe tomarse con agua.
+Una revisión de 2025 juntó 10 ensayos con 789 personas y encontró una reducción del peso a corto plazo, de hasta 12 semanas [2]. Hay que leerla con cuidado: **incluye un estudio de Líbano que después fue retirado** por la revista que lo publicó ([aviso oficial, en inglés](https://pmc.ncbi.nlm.nih.gov/articles/PMC12957198/)). Había valores poco creíbles, dudas sobre los datos y ningún registro previo del ensayo. Sus resultados ya no deben usarse como prueba.
 
-### Horario sugerido
+Si aumentaste de peso con hipotiroidismo, lo primero es confirmar que la TSH esté en la meta. Aquí explicamos [los cambios de peso con hipotiroidismo](/articulos/cambios-de-peso-e-hipotiroidismo).
 
-| Hora | Actividad |
-|---|---|
-| 6:30 a. m. | Levotiroxina con agua |
-| 7:30 a. m. | Desayuno |
-| 12:15 p. m. | Vinagre de manzana diluido (15 min antes del almuerzo) |
-| 7:15 p. m. | Vinagre de manzana diluido (15 min antes de la cena) |
+## Los riesgos de tomarlo
 
-Para más información, consulta [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente).
+- **Dientes.** En un ensayo de 8 semanas, quienes tomaron vinagre diluido dos veces al día tuvieron 18 % más desgaste dental. Con el grupo de comparación no pasó [3]. **Diluirlo no lo evitó.**
+- **Esófago y garganta.** Es un ácido. Se ha publicado una lesión del esófago con tabletas de vinagre. Al analizar ocho productos, las etiquetas no eran confiables [5].
+- **Estómago lento.** En 10 personas con diabetes tipo 1 y gastroparesia (el estómago se vacía despacio), el vinagre lo hizo todavía más lento [6]. Eso complica acertar con la insulina.
+- **Potasio bajo.** Se describió un caso de potasio bajo y osteoporosis en una persona que tomaba grandes cantidades [7]. Es un solo caso, pero importa si usas diuréticos o digoxina.
+
+## ¿Interfiere con la levotiroxina?
+
+No encontramos ningún estudio que los haya probado juntos. **Que no haya estudios no significa que sea seguro mezclarlos.**
+
+Haz lo simple:
+
+1. Toma la levotiroxina **con agua**, en ayunas.
+2. Espera idealmente **60 minutos**, y como mínimo 30, antes de desayunar o beber otra cosa [8].
+3. Deja el vinagre para la ensalada del almuerzo.
+
+Aquí está el paso a paso: [cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente).
+
+## Cómo usarlo en la comida
+
+La cocina es el mejor lugar para el vinagre. Da sabor con poca sal, y eso ayuda si cuidas la presión.
+
+- **Vinagreta rápida:** aceite, un chorrito de vinagre, mostaza y hierbas. Para lechuga, repollo o tomate.
+- **Cebolla encurtida** para acompañar lentejas o pescado.
+- **Un toque al final** en guisos o en la salsa del pollo.
+
+Si aun así decides tomarlo como bebida, consúltalo primero. No hay una cantidad comprobada para personas con enfermedad de la tiroides, y por eso no te damos una receta.
+
+**Un ejemplo** *(inventado)*: Nelson tomaba cada mañana un vaso de agua con vinagre «para el metabolismo» y, encima, la levotiroxina. Tenía ardor y los dientes sensibles. En el control vieron que la TSH no estaba en la meta. Volvió al agua sola para la tableta, pasó el vinagre a la ensalada y repitió el examen en la fecha que le dieron.
+
+## Cuándo consultar
+
+**Llama a la línea 123 o ve a urgencias** si después de tomarlo tienes:
+
+- dolor fuerte al tragar, no puedes pasar saliva o sientes algo atorado;
+- vómito con sangre o heces negras;
+- debilidad intensa, latido irregular o desmayo;
+- azúcar muy bajo con confusión, si usas insulina.
+
+**Pide cita** si tienes ardor frecuente, sensibilidad en los dientes, glucosa fuera de meta o si subes de peso sin explicación.
+
+> **Guía relacionada — Guía digital de pago**  
+> **Aprende a comer con hipotiroidismo** explica cómo armar el plato y qué errores son comunes, sin lista de prohibidos.  
+> [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/interacciones-con-la-levotiroxina-lo-que-debes-evitar-y-como-protegerte/N100606654K) · [Comprar en Hotmart](https://pay.hotmart.com/N100606654K)
 
 ## Preguntas frecuentes
 
-### ¿El vinagre de manzana ayuda a bajar la TSH?
+### ¿Puedo tomar vinagre de manzana con hipotiroidismo?
 
-No hay evidencia de que el vinagre de manzana reduzca los niveles de TSH. La TSH se normaliza con la dosis adecuada de levotiroxina, no con vinagre.
+En la comida, sí. Como bebida diaria no lo recomendamos: el beneficio es pequeño, no es para la tiroides y puede dañar los dientes.
 
-### ¿Puedo tomar vinagre de manzana en ayunas?
+### ¿Es mejor en pastillas o gomitas?
 
-Si tu levotiroxina es nocturna, puedes tomar vinagre diluido en ayunas por la mañana. Si tu levotiroxina es matutina, espera al menos 1-2 horas después de la dosis.
+No. En un análisis de ocho marcas de tabletas, ni siquiera era claro que tuvieran vinagre de manzana [5].
 
-### ¿El vinagre de manzana en cápsulas es mejor?
+### ¿Sirve en ayunas?
 
-Las cápsulas de vinagre de manzana no tienen ventajas demostradas sobre el vinagre líquido diluido. Además, algunas cápsulas pueden contener dosis variables o aditivos no declarados. Si decides usar cápsulas, elige productos con certificación de pureza.
+No hay prueba de que en ayunas sea mejor. Además, a esa hora toca la levotiroxina.
 
-### ¿El vinagre de manzana interfiere con la absorción de yodo?
+### ¿Me cepillo los dientes después?
 
-No hay evidencia de que el vinagre de manzana interfiera con la absorción de yodo. Sin embargo, después de una tiroidectomía total, el yodo dietario no reemplaza la levotiroxina.
+Primero enjuágate con agua. Pregunta en tu próxima cita de odontología cuánto esperar para el cepillado y si ya hay desgaste.
 
-### ¿Puedo usar vinagre de manzana para cocinar?
+### ¿Lo puedo usar si tengo diabetes?
 
-Sí, el uso culinario del vinagre de manzana en aderezos, marinadas y salsas es seguro y no requiere las mismas precauciones que el consumo directo. La cantidad ingerida en una preparación culinaria es menor y está tamponada por otros alimentos.
-
-## Conclusión
-
-El vinagre de manzana es un alimento tradicional con algunos beneficios documentados para el control glucémico, pero no tiene efectos directos sobre la función tiroidea. Las afirmaciones de que "acelera el metabolismo", "equilibra las hormonas" o "desintoxica la tiroides" carecen de respaldo científico.
-
-Si decides consumirlo, hazlo diluido, con moderación, separado de tu levotiroxina y como parte de una alimentación equilibrada. No esperes que el vinagre de manzana haga el trabajo que corresponde a tu medicación, tu alimentación y tu estilo de vida.
-
-Para aprender más sobre alimentación y tiroides, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
+En las comidas normales, sí. Si quieres tomarlo a diario, avisa antes: podría sumarse al efecto de tus medicamentos.
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
-- [Infusión de jengibre y cúrcuma: propiedades y precauciones](/articulos/infusion-jengibre-curcuma-tiroides)
-- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
+- [Batidos para la tiroides: qué esperar](/articulos/batido-antiinflamatorio-tiroides)
+- [Alimentos y suplementos que interfieren con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
+- [Cómo evaluar consejos de alimentación para Hashimoto](/articulos/como-evaluar-consejos-de-alimentacion-para-hashimoto)
 
 ## Referencias
 
-1. Johnston CS, Kim CM, Buller AJ. Vinegar improves insulin sensitivity to a high-carbohydrate meal in subjects with insulin resistance or type 2 diabetes. Diabetes Care. 2004;27(1):281-2. doi: [10.2337/diacare.27.1.281](https://doi.org/10.2337/diacare.27.1.281). PMID: [14694010](https://pubmed.ncbi.nlm.nih.gov/14694010/).
-2. Kondo T, Kishi M, Fushimi T, Ugajin S, Kaga T. Vinegar intake reduces body weight, body fat mass, and serum triglyceride levels in obese Japanese subjects. Biosci Biotechnol Biochem. 2009;73(8):1837-43. doi: [10.1271/bbb.90231](https://doi.org/10.1271/bbb.90231). PMID: [19661687](https://pubmed.ncbi.nlm.nih.gov/19661687/).
-3. Lhotta K, Höfle G, Gasser R, Finkenstedt G. Hypokalemia, hyperreninemia and osteoporosis in a patient ingesting large amounts of cider vinegar. Nephron. 1998;80(2):242-3. doi: [10.1159/000045180](https://doi.org/10.1159/000045180). PMID: [9736833](https://pubmed.ncbi.nlm.nih.gov/9736833/).
+1. Shishehbor F, Mansoori A, Shirani F. Vinegar consumption can attenuate postprandial glucose and insulin responses; a systematic review and meta-analysis of clinical trials. Diabetes Res Clin Pract. 2017;127:1-9. doi: [10.1016/j.diabres.2017.01.021](https://doi.org/10.1016/j.diabres.2017.01.021). PMID: [28292654](https://pubmed.ncbi.nlm.nih.gov/28292654/).
+2. Castagna A, Ferro Y, Noto FR, Bruno R, Aragao Guimaraes A, Pujia C, et al. Effect of Apple Cider Vinegar Intake on Body Composition in Humans with Type 2 Diabetes and/or Overweight: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nutrients. 2025;17(18). doi: [10.3390/nu17183000](https://doi.org/10.3390/nu17183000). PMID: [41010525](https://pubmed.ncbi.nlm.nih.gov/41010525/).
+3. Anderson S, Gonzalez LA, Jasbi P, Johnston CS. Evidence That Daily Vinegar Ingestion May Contribute to Erosive Tooth Wear in Adults. J Med Food. 2021;24(8):894-896. doi: [10.1089/jmf.2020.0108](https://doi.org/10.1089/jmf.2020.0108). PMID: [33297831](https://pubmed.ncbi.nlm.nih.gov/33297831/).
+4. Arjmandfard D, Behzadi M, Sohrabi Z, Mohammadi Sartang M. Effects of apple cider vinegar on glycemic control and insulin sensitivity in patients with type 2 diabetes: A GRADE-assessed systematic review and dose-response meta-analysis of controlled clinical trials. Front Nutr. 2025;12:1528383. doi: [10.3389/fnut.2025.1528383](https://doi.org/10.3389/fnut.2025.1528383). PMID: [39949546](https://pubmed.ncbi.nlm.nih.gov/39949546/).
+5. Hill LL, Woodruff LH, Foote JC, Barreto-Alcoba M. Esophageal injury by apple cider vinegar tablets and subsequent evaluation of products. J Am Diet Assoc. 2005;105(7):1141-4. doi: [10.1016/j.jada.2005.04.003](https://doi.org/10.1016/j.jada.2005.04.003). PMID: [15983536](https://pubmed.ncbi.nlm.nih.gov/15983536/).
+6. Hlebowicz J, Darwiche G, Björgell O, Almér LO. Effect of apple cider vinegar on delayed gastric emptying in patients with type 1 diabetes mellitus: a pilot study. BMC Gastroenterol. 2007;7:46. doi: [10.1186/1471-230X-7-46](https://doi.org/10.1186/1471-230X-7-46). PMID: [18093343](https://pubmed.ncbi.nlm.nih.gov/18093343/).
+7. Lhotta K, Höfle G, Gasser R, Finkenstedt G. Hypokalemia, hyperreninemia and osteoporosis in a patient ingesting large amounts of cider vinegar. Nephron. 1998;80(2):242-3. doi: [10.1159/000045180](https://doi.org/10.1159/000045180). PMID: [9736833](https://pubmed.ncbi.nlm.nih.gov/9736833/).
+8. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).

@@ -5,7 +5,7 @@ El irinotecán es una quimioterapia inhibidora de la topoisomerasa I que se apli
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la diarrea (temprana o tardía), las náuseas y el vómito, entre otros.
-> - Fue embriotóxico y teratógeno en animales: no se usa en el embarazo y se debe usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - Fue embriotóxico y teratógeno en animales: no se usa en el embarazo, y se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis, 6 meses las mujeres y 3 meses los hombres.
 
 ## Para qué sirve el irinotecán
 
@@ -39,6 +39,8 @@ No se usa en caso de [1]:
 - Lactancia
 - Bilirrubina más de tres veces por encima de lo normal
 - Uso de hierba de San Juan
+- Médula ósea muy deprimida o estado general muy deteriorado
+- Vacunas de virus vivos, como la de la fiebre amarilla, durante el tratamiento y los 6 meses siguientes
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
@@ -68,7 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Fue embriotóxico y teratógeno en animales: no se usa en el embarazo y se debe usar anticoncepción eficaz durante el tratamiento y unos meses después. Pasa a la leche, por lo que la lactancia debe interrumpirse [1].
+Fue embriotóxico y teratógeno en animales: no se usa en el embarazo, y se debe usar anticoncepción eficaz durante el tratamiento y después de la última dosis, 6 meses las mujeres y 3 meses los hombres. Pasa a la leche, por lo que la lactancia está contraindicada [1].
 
 ## Irinotecán en Colombia
 
@@ -111,7 +113,7 @@ Son síntomas durante la infusión como sudoración, cólicos y salivación. Se 
 
 Es la combinación de ácido folínico, fluorouracilo e irinotecán, usada en cáncer colorrectal.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Irinotecán Glenmark 20 mg/ml concentrado para solución para perfusión EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/88929/FT_88929.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Irinotecán Glenmark 20 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/88929/FT_88929.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

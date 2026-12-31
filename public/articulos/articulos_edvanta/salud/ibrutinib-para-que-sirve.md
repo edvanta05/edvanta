@@ -60,12 +60,13 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Avisa antes de cualquier cirugía o procedimiento: suele suspenderse unos días antes y después por el riesgo de sangrado [1].
 - No tomes toronja (pomelo) ni su jugo, ni naranja amarga, ni hierba de San Juan [1].
-- Si tomas anticoagulantes, antiagregantes o suplementos como aceite de pescado o vitamina E, avisa [1].
+- No debe combinarse con warfarina ni con otros anticoagulantes de ese grupo. Avisa si usas cualquier otro anticoagulante o antiagregante, y evita los suplementos de aceite de pescado y vitamina E [1].
 - Mide tu presión arterial: puede subir [1].
+- Antes de empezar te harán pruebas de hepatitis B, porque puede reactivarse [1].
 
 ## Embarazo y lactancia
 
-No debe usarse en el embarazo. Las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y unos meses después. Debe suspenderse la lactancia durante el tratamiento [1].
+No debe usarse en el embarazo. Las mujeres en edad fértil deben usar anticoncepción muy eficaz durante el tratamiento y hasta 3 meses después. Debe suspenderse la lactancia durante el tratamiento [1].
 
 ## Cómo se guarda
 
@@ -112,7 +113,7 @@ Al inicio es frecuente un aumento temporal de linfocitos en sangre, porque salen
 
 La ficha técnica pide evitar la toronja y la naranja amarga. La naranja dulce común no está en esa advertencia; pregunta ante la duda.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Imbruvica 140 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/114945001/FT_114945001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imbruvica 140 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114945001/FT_114945001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

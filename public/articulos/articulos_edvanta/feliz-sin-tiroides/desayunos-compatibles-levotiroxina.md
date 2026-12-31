@@ -1,19 +1,19 @@
 ---
 title: "7 desayunos compatibles con la levotiroxina: ricos, fáciles y seguros"
-meta_title: "7 desayunos compatibles con levotiroxina: recetas y horarios"
-meta_description: "Desayunos que puedes comer después de tu dosis de levotiroxina, respetando el tiempo de espera. Con recetas, tiempos y valor nutricional."
+meta_title: "7 desayunos con levotiroxina: recetas y cuánto esperar"
+meta_description: "Siete desayunos para quienes toman levotiroxina, con ingredientes de Colombia, calorías calculadas y el tiempo de espera después de la tableta."
 slug: "/articulos/desayunos-compatibles-levotiroxina"
 canonical: "https://edvanta.co/articulos/desayunos-compatibles-levotiroxina"
 category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
-reading_time: "11 minutos"
+date_modified: "2026-12-31"
+reading_time: "8 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Desayuno saludable con avena, frutas y frutos secos junto a un reloj"
-og_title: "7 desayunos compatibles con la levotiroxina"
-og_description: "Desayunos seguros, nutritivos y fáciles de preparar que respetan el tiempo de espera después de tu dosis de levotiroxina."
+og_title: "7 desayunos con levotiroxina: recetas y cuánto esperar"
+og_description: "Siete desayunos para quienes toman levotiroxina, con ingredientes de Colombia, calorías calculadas y el tiempo de espera después de la tableta."
 og_image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -24,341 +24,188 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 11 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 8 minutos
 
 ![Desayuno saludable con avena, frutas y frutos secos junto a un reloj](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # 7 desayunos compatibles con la levotiroxina: ricos, fáciles y seguros
 
-Uno de los desafíos más comunes para las personas que toman levotiroxina es organizar el desayuno. La regla es clara: la tableta se toma con agua, en ayunas, y se debe esperar antes de comer. Pero una vez transcurrido ese intervalo, ¿qué desayuno es compatible con el tratamiento? Aquí te presentamos 7 opciones diseñadas para ser nutritivas, deliciosas y respetuosas con tu medicación.
+**Cualquier desayuno común sirve si tomas levotiroxina, siempre que esperes una hora después de la tableta.** Media hora es lo mínimo [1]. Lo que importa es la espera, no una lista especial. Aquí tienes siete desayunos fáciles, con ingredientes de mercado colombiano y sus cifras calculadas.
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta médica ni de nutrición. No cambies la dosis ni el horario de la levotiroxina sin hablarlo con tu equipo de salud. Si tienes diabetes, pregunta qué porción de avena, arepa y fruta te conviene.
 
-## Tabla de contenido
+## En resumen
 
-1. [Reglas básicas para el desayuno](#reglas-básicas-para-el-desayuno)
-2. [Tabla de tiempos de espera](#tabla-de-tiempos-de-espera)
-3. [Desayuno 1: Avena con frutos rojos y semillas](#desayuno-1-avena-con-frutos-rojos-y-semillas)
-4. [Desayuno 2: Tostadas de aguacate con huevo](#desayuno-2-tostadas-de-aguacate-con-huevo)
-5. [Desayuno 3: Bowl de yogur vegetal con granola casera](#desayuno-3-bowl-de-yogur-vegetal-con-granola-casera)
-6. [Desayuno 4: Tortilla de espinaca y champiñones](#desayuno-4-tortilla-de-espinaca-y-champiñones)
-7. [Desayuno 5: Panqueques de avena y plátano](#desayuno-5-panqueques-de-avena-y-plátano)
-8. [Desayuno 6: Batido verde post-levotiroxina](#desayuno-6-batido-verde-post-levotiroxina)
-9. [Desayuno 7: Wrap de huevo y vegetales](#desayuno-7-wrap-de-huevo-y-vegetales)
-10. [Preguntas frecuentes](#preguntas-frecuentes)
+- **Orden de la mañana:** agua, tableta, una hora de espera, desayuno.
+- Con la espera hecha, puedes comer huevo, arepa, pan, avena, fruta, leche o queso.
+- **No van en el desayuno:** las tabletas de calcio y de hierro. Necesitan 4 horas de distancia [2].
+- La soya, mejor en otra comida.
+- Desayunar parecido y a la misma hora vale más que desayunar perfecto.
 
-## Reglas básicas para el desayuno
+## ¿Por qué hay que esperar?
 
-Antes de ver las recetas, recordemos los principios fundamentales:
+Porque la comida estorba. En un estudio con 48 voluntarios, tomar la hormona junto con un desayuno completo redujo entre 38 y 40 % lo que llegó a la sangre [3]. No es que un huevo «dañe» la tableta: es que con el estómago lleno entra menos.
 
-1. **La levotiroxina se toma con agua, en ayunas.**
-2. **Espera el intervalo recomendado** (generalmente 30-60 minutos según indicación médica).
-3. **Evita en el desayuno inmediato:** suplementos de calcio, hierro, magnesio en dosis altas, café sin intervalo, batidos de proteína de soya.
-4. **No necesitas eliminar grupos de alimentos completos.** La clave es la separación horaria, no la prohibición.
-5. **Mantén un patrón estable:** si tu desayuno es similar cada día, la absorción de levotiroxina será más predecible.
+¿Desayunaste antes un día? No pasa nada grave. No tomes otra tableta. Mañana retomas tu horario.
 
-Para una guía completa, consulta [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente).
+Hay más detalle en [levotiroxina con comida](/articulos/levotiroxina-con-comida). Y si tu problema es el tinto, mira [levotiroxina y café](/articulos/levotiroxina-y-cafe).
 
-## Tabla de tiempos de espera
+## La mañana, con reloj
 
-| Alimento o bebida | Tiempo mínimo de espera sugerido |
+| Hora de ejemplo | Qué haces |
 |---|---|
-| Agua (para tomar la tableta) | Inmediato |
-| Desayuno general | 30-60 minutos (según indicación médica) |
-| Café | 45-60 minutos |
-| Lácteos (leche, yogur) | 45-60 minutos |
-| Suplementos de calcio o hierro | 4 horas |
-| Fibra concentrada (suplementos) | 3-4 horas |
+| 5:45 a. m. | Suena la alarma. Tableta con un vaso lleno de agua |
+| 5:45 a 6:45 a. m. | Baño, ropa, lonchera. Solo agua |
+| 6:45 a. m. | Desayuno con café o leche, si te gustan |
+| Desde las 9:45 a. m. | Calcio o hierro, si te los formularon. Muchas personas los dejan para el almuerzo |
 
-## Desayuno 1: Avena con frutos rojos y semillas
+**Truco para los que salen corriendo:** deja la tableta y un vaso lleno de agua en la mesa de noche, tómatela sentada apenas despiertes y llévate el desayuno 1 o el 7.
 
-**Tiempo de preparación:** 10 minutos  
-**Ideal para:** Días en que necesitas energía sostenida
+## Los siete desayunos, comparados
 
-### Ingredientes (1 porción)
+Son **estimaciones por porción**, calculadas con la tabla de alimentos del Departamento de Agricultura de Estados Unidos [4]. No incluyen café ni azúcar.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Avena en hojuelas | 1/2 taza (40 g) |
-| Agua o bebida de almendra sin azúcar | 1 taza (250 ml) |
-| Arándanos frescos o congelados | 1/3 taza (50 g) |
-| Fresas en rodajas | 1/3 taza (50 g) |
-| Semillas de chía | 1 cucharadita (5 g) |
-| Canela en polvo | 1/2 cucharadita |
-| Miel (opcional) | 1 cucharadita |
+| Desayuno | Tiempo | Calorías | Proteína | Fibra |
+|---|---|---|---|---|
+| 1. Avena con leche, fresas y chía | 10 min | 330 | 13 g | 8 g |
+| 2. Tostadas con aguacate y huevo | 10 min | 375 | 17 g | 9 g |
+| 3. Yogur con banano, avena y almendras | 5 min | 310 | 12 g | 5 g |
+| 4. Tortilla de espinaca y champiñones con arepa | 15 min | 345 | 18 g | 3 g |
+| 5. Panqueques de avena y banano | 15 min | 280 | 10 g | 6 g |
+| 6. Batido de piña, espinaca y yogur | 5 min | 225 | 10 g | 3 g |
+| 7. Rollo de huevo y verduras para llevar | 10 min | 330 | 12 g | 8 g |
 
-### Preparación
+### 1. Avena con leche, fresas y chía
 
-1. Cocina la avena con el agua o la bebida de almendra a fuego medio, removiendo ocasionalmente, durante 5-7 minutos.
-2. Sirve en un bowl y decora con los frutos rojos, las semillas de chía y la canela.
-3. Añade miel si deseas un toque dulce adicional.
+- 1/2 taza de avena en hojuelas (40 g)
+- 1 vaso de leche (200 ml)
+- 1 taza pequeña de fresas picadas (100 g)
+- 1 cucharadita de chía (5 g) y canela
 
-### Valor nutricional estimado
+Cocina la avena con la leche a fuego medio entre 5 y 7 minutos. Agrega la chía al final y sirve con las fresas. **Para llevar:** déjala mezclada en la nevera desde la noche, sin cocinar.
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 280 kcal |
-| Fibra | 8 g |
-| Proteína | 7 g |
-| Magnesio | 80 mg |
-| Antioxidantes | Alto (frutos rojos) |
+### 2. Tostadas con aguacate y huevo
 
-### ¿Por qué es compatible?
+- 2 tajadas de pan integral
+- 1/2 aguacate pequeño (70 g)
+- 1 huevo
+- Limón y pimienta
 
-La avena no interfiere con la levotiroxina cuando se consume 45-60 minutos después de la dosis. Los frutos rojos aportan antioxidantes sin interferir. Las semillas de chía están en cantidad moderada (1 cucharadita), lo que minimiza el riesgo de interferencia por fibra.
+Cocina el huevo como te guste, con la yema firme. Aplasta el aguacate con limón y úntalo en el pan caliente. El aguacate ya da cremosidad, así que sobra la mantequilla.
 
-## Desayuno 2: Tostadas de aguacate con huevo
+### 3. Yogur con banano, avena y almendras
 
-**Tiempo de preparación:** 10 minutos  
-**Ideal para:** Días en que necesitas un desayuno salado y saciante
+- 1 vaso de yogur natural sin azúcar (200 g)
+- 2 cucharadas de avena tostada (20 g)
+- 1/2 banano
+- Unas 8 almendras (10 g)
 
-### Ingredientes (1 porción)
+Tuesta la avena en una sartén seca, dos o tres minutos. Sirve todo junto. Es el más rápido. ¿Y el calcio del yogur? No es un problema una hora después de la tableta.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Pan integral o de centeno | 2 rebanadas |
-| Aguacate maduro | 1/2 unidad |
-| Huevo | 1 unidad |
-| Limón | Unas gotas |
-| Sal y pimienta | Al gusto |
-| Chile en hojuelas (opcional) | Al gusto |
+### 4. Tortilla de espinaca y champiñones con arepa
 
-### Preparación
+- 2 huevos
+- 1 taza de espinaca (30 g)
+- 1/2 taza de champiñones (50 g) y 2 cucharadas de cebolla
+- 1 cucharadita de aceite
+- 1 arepa pequeña (60 g)
 
-1. Tuesta las rebanadas de pan.
-2. Aplasta el aguacate con un tenedor y añade gotas de limón, sal y pimienta.
-3. Unta el aguacate sobre las tostadas.
-4. Cocina el huevo al gusto (revuelto, pochado, estrellado) sin exceso de aceite.
-5. Coloca el huevo sobre las tostadas y decora con chile en hojuelas si lo deseas.
+Sofríe la cebolla y los champiñones. Suma la espinaca hasta que baje. Agrega los huevos batidos y cocina a fuego bajo hasta que cuajen por completo. Es el que más proteína trae.
 
-### Valor nutricional estimado
+### 5. Panqueques de avena y banano
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 350 kcal |
-| Proteína | 14 g |
-| Grasas saludables | 18 g |
-| Fibra | 7 g |
-| Magnesio | 60 mg |
+*Rinde 2 porciones.*
 
-### ¿Por qué es compatible?
+- 1 taza de avena (80 g)
+- 1 banano maduro
+- 1 huevo
+- 1/4 de taza de leche (60 ml)
+- Canela y 1/2 cucharadita de polvo de hornear
+- 1 cucharadita de aceite para la sartén
 
-El aguacate es rico en magnesio y grasas saludables. El huevo aporta proteína de alta calidad y selenio, un mineral importante para la conversión de T4 a T3. El pan integral aporta fibra en cantidad moderada.
+Licúa todo menos el aceite. Cocina porciones pequeñas, 2 o 3 minutos por lado. Lo que sobre se guarda en la nevera y se recalienta al otro día. Con fruta encima no necesitan miel.
 
-## Desayuno 3: Bowl de yogur vegetal con granola casera
+### 6. Batido de piña, espinaca y yogur
 
-**Tiempo de preparación:** 5 minutos  
-**Ideal para:** Mañanas con prisa
+- 1 vaso de yogur natural (200 g)
+- 2/3 de taza de piña (100 g)
+- 1 taza de espinaca (30 g)
+- 1 cucharada de linaza molida (10 g)
 
-### Ingredientes (1 porción)
+Licúa y toma enseguida, sin colar. El yogur le da proteína: con solo fruta y agua te daría hambre pronto. No «limpia» ni desinflama nada. Es un desayuno, y ya es bastante.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Yogur de coco o almendra sin azúcar | 3/4 taza (180 ml) |
-| Granola casera (avena, nueces, coco) | 1/4 taza (30 g) |
-| Plátano en rodajas | 1/2 unidad |
-| Almendras fileteadas | 1 cucharada (10 g) |
-| Coco rallado sin azúcar | 1 cucharadita |
+### 7. Rollo de huevo y verduras para llevar
 
-### Preparación
+- 1 tortilla integral mediana (45 g)
+- 1 huevo revuelto
+- Espinaca, tomate picado y 1/4 de aguacate
+- 1 cucharadita de aceite
 
-1. Sirve el yogur vegetal en un bowl.
-2. Añade la granola, el plátano, las almendras y el coco.
-3. Disfruta inmediatamente.
+Rellena, enrolla apretado y envuelve en papel. Si no lo vas a comer pronto, mételo a la nevera: con huevo no debe pasar más de 2 horas afuera, o 1 hora si hace más de 32 °C [5].
 
-### Valor nutricional estimado
+## ¿Y los desayunos de siempre?
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 320 kcal |
-| Proteína | 8 g |
-| Fibra | 6 g |
-| Magnesio | 90 mg |
-| Calcio | 200 mg (yogur de almendra fortificado) |
+También. Calentado de fríjol con huevo, changua, caldo con papa, arepa con queso, tamal del domingo. Una hora después de la tableta, ninguno está prohibido por la tiroides.
 
-### ¿Por qué es compatible?
+Dos ajustes sirven para la salud en general: suma una fruta entera en vez de jugo y deja el embutido para algunos días.
 
-Usamos yogur vegetal (sin lácteos) para evitar el calcio de la leche cerca de la dosis. Si tu levotiroxina fue hace más de 1 hora, el yogur de leche también es aceptable. La granola casera permite controlar el azúcar.
+**Un ejemplo** *(inventado)*: Doña Elvira desayunaba changua a las 6:00 y tomaba la tableta a las 6:00, juntas. En vez de cambiar la changua, puso la alarma a las 5:00, se toma la tableta y vuelve a acostarse. Le avisó a su médica, porque al absorber mejor la hormona podía necesitar un nuevo control.
 
-## Desayuno 4: Tortilla de espinaca y champiñones
+Haz lo mismo: si llevas años tomándola con comida, **pregunta antes de cambiar**. Tu dosis puede estar ajustada a esa costumbre.
 
-**Tiempo de preparación:** 12 minutos  
-**Ideal para:** Desayunos de fin de semana
+## Lo que sí conviene mirar
 
-### Ingredientes (1 porción)
+- **Fibra concentrada.** El salvado, el psilio y la fibra en polvo pueden reducir la absorción [3]. La avena y el pan integral caben bien después de la espera. Si vas a pasar de poca a mucha fibra, coméntalo.
+- **Soya.** La bebida, el tofu y los batidos de soya, para el almuerzo [6].
+- **Multivitamínico.** Muchos traen calcio o hierro. Va con el almuerzo o la cena.
+- **Cereales de caja y bebidas vegetales «fortificados».** Llevan calcio o hierro agregado. Respeta la hora completa y mira que no traigan mucho azúcar.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Huevos | 2 unidades |
-| Espinaca fresca | 1 taza (30 g) |
-| Champiñones laminados | 1/2 taza (50 g) |
-| Cebolla picada | 2 cucharadas |
-| Aceite de oliva | 1 cucharadita |
-| Sal, pimienta y orégano | Al gusto |
+## Cuándo consultar
 
-### Preparación
+**Pide cita** si tu TSH sube y baja sin explicación, si no logras cumplir la espera, si la tableta te da náuseas en ayunas o si amaneces sin hambre y estás perdiendo peso.
 
-1. Saltea la cebolla y los champiñones en aceite de oliva hasta que estén dorados.
-2. Añade la espinaca y cocina hasta que se marchite (1-2 minutos).
-3. Bate los huevos con sal, pimienta y orégano.
-4. Vierte los huevos sobre los vegetales en la sartén.
-5. Cocina a fuego medio-bajo hasta que cuaje. Puedes doblarla o dejarla abierta.
+**Urgencias o línea 123:** dolor en el pecho, falta de aire o latido muy rápido o irregular [6].
 
-### Valor nutricional estimado
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 280 kcal |
-| Proteína | 18 g |
-| Hierro | 4 mg |
-| Magnesio | 50 mg |
-| Selenio | 30 mcg |
-
-### ¿Por qué es compatible?
-
-Los huevos son una excelente fuente de selenio. La espinaca cocida reduce su contenido de oxalatos. Sin lácteos añadidos, este desayuno no interfiere con la levotiroxina.
-
-## Desayuno 5: Panqueques de avena y plátano
-
-**Tiempo de preparación:** 15 minutos  
-**Ideal para:** Un antojo dulce sin remordimientos
-
-### Ingredientes (2 porciones, 6 panqueques pequeños)
-
-| Ingrediente | Cantidad |
-|---|---|
-| Avena en hojuelas | 1 taza (80 g) |
-| Plátano maduro | 1 unidad |
-| Huevo | 1 unidad |
-| Bebida de almendra sin azúcar | 1/4 taza (60 ml) |
-| Canela | 1 cucharadita |
-| Polvo de hornear | 1/2 cucharadita |
-| Aceite de coco (para cocinar) | 1 cucharadita |
-
-### Preparación
-
-1. Licúa todos los ingredientes hasta obtener una mezcla homogénea.
-2. Calienta una sartén antiadherente con un poco de aceite de coco.
-3. Vierte pequeñas porciones de la mezcla y cocina 2-3 minutos por lado.
-4. Sirve con fruta fresca y un hilo de miel.
-
-### Valor nutricional estimado (3 panqueques)
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 310 kcal |
-| Fibra | 7 g |
-| Proteína | 10 g |
-| Potasio | 450 mg |
-| Magnesio | 70 mg |
-
-### ¿Por qué es compatible?
-
-Sin harina refinada, sin lácteos y sin soya. El plátano aporta dulzor natural y potasio. La avena integral proporciona fibra y energía sostenida.
-
-## Desayuno 6: Batido verde post-levotiroxina
-
-**Tiempo de preparación:** 5 minutos  
-**Ideal para:** Quienes prefieren beber el desayuno
-
-### Ingredientes (1 porción)
-
-| Ingrediente | Cantidad |
-|---|---|
-| Espinaca fresca | 1 taza (30 g) |
-| Piña en trozos | 1/2 taza (80 g) |
-| Pepino | 1/4 unidad |
-| Jengibre fresco | 1 rodaja pequeña |
-| Semillas de lino molidas | 1 cucharada (10 g) |
-| Agua de coco sin azúcar | 1 taza (250 ml) |
-
-### Preparación
-
-1. Coloca todos los ingredientes en la licuadora.
-2. Licúa hasta obtener una textura homogénea.
-3. Sirve inmediatamente.
-
-### Valor nutricional estimado
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 180 kcal |
-| Fibra | 7 g |
-| Omega-3 (ALA) | 2 g |
-| Vitamina C | 45 mg |
-| Magnesio | 70 mg |
-
-### ¿Por qué es compatible?
-
-Este batido está formulado sin soya, sin lácteos y con una cantidad moderada de fibra. La piña y el jengibre aportan propiedades antiinflamatorias. Para más recetas de batidos, consulta nuestra [Guía de Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides).
-
-## Desayuno 7: Wrap de huevo y vegetales
-
-**Tiempo de preparación:** 10 minutos  
-**Ideal para:** Un desayuno portátil
-
-### Ingredientes (1 porción)
-
-| Ingrediente | Cantidad |
-|---|---|
-| Tortilla integral o de maíz | 1 unidad |
-| Huevo revuelto | 1 unidad |
-| Espinaca fresca | 1/2 taza (15 g) |
-| Tomate en cubos | 1/4 taza |
-| Aguacate en láminas | 1/4 unidad |
-| Sal y pimienta | Al gusto |
-
-### Preparación
-
-1. Revuelve el huevo en una sartén antiadherente.
-2. Calienta la tortilla en un comal o sartén.
-3. Coloca el huevo, la espinaca, el tomate y el aguacate sobre la tortilla.
-4. Enrolla firmemente y disfruta.
-
-### Valor nutricional estimado
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 300 kcal |
-| Proteína | 12 g |
-| Fibra | 5 g |
-| Grasas saludables | 14 g |
-| Magnesio | 55 mg |
+> **Guía relacionada — Guía digital de pago**  
+> **Aprende a comer con hipotiroidismo** explica cómo armar el plato y los errores más comunes, sin una lista de prohibidos.  
+> [Ver qué incluye la guía](/guia/aprende-a-comer-con-hipotiroidismo)
 
 ## Preguntas frecuentes
 
-### ¿Puedo desayunar inmediatamente después de la levotiroxina?
+### ¿Qué desayuno es mejor para el hipotiroidismo?
 
-No se recomienda. La presencia de alimentos en el estómago puede reducir la absorción de levotiroxina. Espera el intervalo indicado por tu médico (generalmente 30-60 minutos).
+El que puedas repetir y te deje satisfecha hasta media mañana. Con proteína, fruta y una harina que te guste es suficiente. No hay un desayuno que trate la tiroides.
 
-### ¿Qué pasa si un día desayuno antes?
+### ¿Puedo comer fruta mientras pasa la hora?
 
-Un día aislado probablemente no tendrá consecuencias clínicas, pero la repetición de este patrón puede reducir la absorción y hacer que la TSH aumente. La consistencia es clave.
+No, la fruta también es comida. En ese rato, solo agua.
 
-### ¿Puedo tomar café en el desayuno?
+### ¿Puedo saltarme el desayuno?
 
-Sí, siempre que haya pasado el intervalo de espera desde la levotiroxina. No tomes la tableta con café. Espera 45-60 minutos y luego disfruta tu café con el desayuno.
+Puedes desayunar más tarde si no tienes hambre. Si quieres hacer ayunos largos, háblalo antes, sobre todo si tomas medicamentos para la diabetes.
 
-### ¿Debo evitar los lácteos en el desayuno?
+### Tomo la levotiroxina de noche. ¿Tengo que esperar para desayunar?
 
-No necesariamente. Si esperaste 45-60 minutos después de la levotiroxina, un desayuno con lácteos es aceptable para la mayoría de las personas. Si tu TSH es inestable, consulta con tu médico si debes separar más los lácteos.
+No. Si la tomas al acostarte, con 3 horas o más después de la cena [1], por la mañana desayunas cuando quieras. El calcio y el hierro siguen lejos de la tableta.
 
-## Conclusión
+### ¿Estos desayunos sirven para bajar de peso?
 
-Desayunar de forma compatible con la levotiroxina no significa renunciar al sabor ni a la nutrición. Con un poco de planificación, puedes disfrutar de desayunos variados, deliciosos y seguros. La clave está en respetar el tiempo de espera, evitar los interferentes principales cerca de la dosis y mantener un patrón estable.
-
-Para más ideas de comidas compatibles con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
+Son desayunos normales, no una dieta. El peso depende de todo el día y de que la dosis esté bien ajustada. Mira [cambios de peso e hipotiroidismo](/articulos/cambios-de-peso-e-hipotiroidismo).
 
 ## Artículos relacionados
 
-- [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
-- [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
-- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
-- [Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides)
+- [Levotiroxina con comida: cuánto esperar](/articulos/levotiroxina-con-comida)
+- [Cómo tomar la levotiroxina](/articulos/como-tomar-levotiroxina-correctamente)
+- [Alimentos y suplementos que pueden interferir](/articulos/alimentos-suplementos-levotiroxina)
+- [Menú semanal si tienes hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
+- [10 meriendas para el resto del día](/articulos/snacks-saludables-tiroides)
 
 ## Referencias
 
-1. American Thyroid Association. Thyroid Hormone Treatment. <a href="https://www.thyroid.org/thyroid-hormone-treatment/" target="_blank" rel="noopener noreferrer">https://www.thyroid.org/thyroid-hormone-treatment/</a>
-2. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).
+1. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+2. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Hypothyroidism; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/article/000353.htm)
+3. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).
+4. U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy [base de datos en Internet]. Washington (DC): USDA; abril de 2018 [citado 31 dic 2026]. Disponible en: [fdc.nal.usda.gov](https://fdc.nal.usda.gov/download-datasets/)
+5. U.S. Food and Drug Administration. Safe food handling [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling)
+6. MedlinePlus Drug Information [Internet]. Bethesda (MD): National Library of Medicine (US). Levothyroxine; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/druginfo/meds/a682461.html)

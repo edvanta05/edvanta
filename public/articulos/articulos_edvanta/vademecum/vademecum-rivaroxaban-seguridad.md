@@ -38,11 +38,19 @@ Contraindicaciones de la ficha técnica [1]:
 
 - Hipersensibilidad al rivaroxabán o a los excipientes.
 - Hemorragia activa clínicamente significativa.
-- Enfermedad hepática asociada a coagulopatía.
+- Enfermedad hepática asociada a coagulopatía, incluida la cirrosis Child-Pugh B y C.
 - Lesiones con alto riesgo de sangrado, como úlcera gastrointestinal activa o hemorragia intracraneal reciente.
 - Embarazo y lactancia.
 
 Advertencias principales [1]:
+
+- Hemorragia: puede ser grave o fatal. Valorar el riesgo y suspender ante un sangrado significativo.
+- Sangrado gastrointestinal: el riesgo parece mayor que con warfarina en algunos estudios; vigilar en pacientes con antecedentes.
+- Cirugía y anestesia neuraxial: suspender antes de procedimientos según el riesgo y el aclaramiento; un hematoma espinal puede causar parálisis.
+- Prótesis valvulares mecánicas: no usar; el estudio en esa población se detuvo por un exceso de eventos.
+- Síndrome antifosfolipídico con trombosis previa, sobre todo triple positivo: no se recomienda por posible aumento de trombosis [1].
+- Interacciones con inhibidores o inductores potentes de CYP3A4 y P-gp [1].
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Rivaroxabán](/vademecum/rivaroxaban).
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -50,7 +58,9 @@ Advertencias principales [1]:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Ketoconazol, itraconazol, ritonavir | Inhiben CYP3A4 y P-gp y aumentan la exposición | Evitar su uso conjunto [1] |
+| Ketoconazol, itraconazol, voriconazol, posaconazol, ritonavir | Inhiben CYP3A4 y P-gp y aumentan la exposición | Evitar su uso conjunto [1] |
+| Otros anticoagulantes (heparinas, warfarina, apixabán, dabigatrán) | Suman el riesgo de sangrado | Contraindicado, salvo en el cambio controlado de uno a otro [1] |
+| Dronedarona | Información clínica limitada | Evitar su uso conjunto [1] |
 | Rifampicina, carbamazepina, fenitoína, hierba de San Juan | Inducen CYP3A4 y P-gp y reducen la exposición | Evitar; si no es posible, valorar otra anticoagulación [1] |
 | AINE y ácido acetilsalicílico | Aumentan el riesgo de sangrado | Evitar o usar con precaución [1] |
 | Clopidogrel y otros antiplaquetarios | Mayor riesgo de sangrado | Valorar el balance y la duración [1] |
@@ -62,9 +72,9 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 La hemorragia es la reacción más importante. Las más frecuentes son epistaxis, equimosis, hematuria, menorragia y sangrado gastrointestinal [1].
 
-- Frecuentes: anemia, hemorragia, hematoma, epistaxis, dolor abdominal, dispepsia, diarrea y aumento de transaminasas.
-- Poco frecuentes: trombocitopenia, taquicardia, prurito, erupción cutánea y hemorragia intracraneal.
-- Raras: reacciones anafilácticas, angioedema, hemorragia retroperitoneal y hemorragia fatal.
+- Frecuentes: anemia, hemorragia, hematoma, epistaxis, dolor abdominal, dispepsia, diarrea, prurito, exantema y aumento de transaminasas.
+- Poco frecuentes: trombocitopenia, taquicardia, reacciones alérgicas, urticaria y hemorragia intracraneal.
+- Raras: ictericia, colestasis, hepatitis y hemorragia muscular. Muy raras: anafilaxia, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y DRESS. Frecuencia no conocida: nefropatía relacionada con anticoagulantes.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -101,3 +111,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Rivaroxabán](/vademecum/rivaroxaban), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Xarelto 20 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/08472018/FT_08472018.html](https://cima.aemps.es/cima/dochtml/ft/08472018/FT_08472018.html)

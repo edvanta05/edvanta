@@ -85,8 +85,10 @@ export default {
           filas: [
             ['Casos leves o tratamientos prolongados', '75 a 100 mg al día [1]'],
             ['Dosis máxima recomendada', '100 a 150 mg al día en 2 o 3 tomas [1]'],
+            ['Factores de riesgo cardiovascular o insuficiencia cardiaca NYHA I', 'Solo tras valorarlo con cuidado; máximo 100 mg al día si dura más de 4 semanas [1]'],
             ['Dismenorrea primaria', '50 a 200 mg al día, con dosis inicial de 50 a 100 mg [1]'],
             ['Personas mayores', 'Sin ajuste, pero con la dosis eficaz más baja [1]'],
+            ['Menores de 14 años', 'No se recomienda [1]'],
           ],
         } },
         { lista: [
@@ -108,6 +110,11 @@ export default {
           'Tercer trimestre del embarazo.',
         ] },
         'Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento; aumento del riesgo trombótico arterial; retención de líquidos y edema; elevación de enzimas hepáticas; reacciones cutáneas graves muy raras; y exacerbación del asma [1].',
+        { lista: [
+          'Suspender de inmediato si hay hemorragia digestiva o úlcera [1].',
+          'Dolor de pecho, falta de aire, debilidad o dificultad para hablar: acudir de inmediato a urgencias [1].',
+          'En tratamientos prolongados, controlar la función hepática [1].',
+        ] },
       ],
     },
     {
@@ -121,9 +128,13 @@ export default {
             ['Otros AINE, corticoides', 'Más efectos digestivos', 'No combinar AINE [1]'],
             ['Diuréticos, betabloqueadores, IECA', 'Menos efecto antihipertensivo y más nefrotoxicidad', 'Controlar presión y función renal [1]'],
             ['Litio, digoxina, metotrexato, fenitoína', 'Aumentan sus concentraciones o su toxicidad', 'Vigilar niveles [1]'],
+            ['Metotrexato en las 24 horas previas o posteriores', 'Sube el metotrexato y su toxicidad', 'Precaución: consultar al equipo tratante [1]'],
             ['Ahorradores de potasio, ciclosporina, tacrolimus, trimetoprim', 'Hiperpotasemia', 'Controlar el potasio [1]'],
-            ['Voriconazol (inhibidor del CYP2C9)', 'Aumenta mucho el diclofenaco', 'Reducir la dosis [1]'],
+            ['Ciclosporina', 'Más daño renal', 'Usar dosis menores de diclofenaco [1]'],
+            ['Voriconazol (inhibidor del CYP2C9)', 'Aumenta mucho el diclofenaco', 'Precaución [1]'],
             ['Quinolonas', 'Casos aislados de convulsiones', 'Precaución [1]'],
+            ['Antidiabéticos', 'Casos aislados de hipoglucemia e hiperglucemia', 'Controlar la glucemia [1]'],
+            ['Colestiramina y colestipol', 'Menos absorción y menos efecto', 'Vigilar eficacia [1]'],
           ],
         } },
       ],
@@ -146,7 +157,8 @@ export default {
         { lista: [
           'Primer y segundo trimestre: solo si es estrictamente necesario, con la menor dosis y duración; desde la semana 20 puede causar oligohidramnios [1].',
           'Tercer trimestre: contraindicado [1].',
-          'Lactancia: no se recomienda; pasa a la leche en pequeñas cantidades [1].',
+          'Lactancia: no debe administrarse; pasa a la leche en pequeñas cantidades [1].',
+          'Fertilidad: puede alterar la fertilidad femenina; no se recomienda en mujeres que intentan concebir [1].',
         ] },
       ],
     },

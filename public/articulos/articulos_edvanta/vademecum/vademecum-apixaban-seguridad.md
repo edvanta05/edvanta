@@ -40,9 +40,17 @@ Contraindicaciones de la ficha técnica [1]:
 - Hemorragia activa clínicamente significativa.
 - Enfermedad hepática asociada a coagulopatía.
 - Lesiones con alto riesgo de sangrado, como úlcera gastrointestinal activa o hemorragia intracraneal reciente.
-- Embarazo y lactancia.
+- Tratamiento conjunto con otro anticoagulante (heparinas, fondaparinux, warfarina, rivaroxabán, dabigatrán), salvo en el cambio de un anticoagulante a otro o la heparina necesaria para mantener un catéter o durante una ablación.
 
 Advertencias principales [1]:
+
+- Hemorragia: puede ser grave o fatal. Valorar el riesgo y suspender ante sangrado significativo.
+- Anemia: puede aparecer o empeorar; controlar hemograma si hay síntomas.
+- Cirugía y anestesia neuraxial: suspender antes de procedimientos según el riesgo y el aclaramiento; un hematoma espinal puede causar parálisis.
+- Insuficiencia renal: revisar el aclaramiento antes de iniciar y al menos una vez al año.
+- Prótesis valvulares mecánicas: no usar; el estudio en esa población se detuvo por un exceso de eventos.
+- Síndrome antifosfolipídico con trombosis previa, sobre todo triple positivo: no se recomienda por posible aumento de trombosis [1].
+- Interacciones con inhibidores o inductores potentes de CYP3A4 y P-gp [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,7 +60,8 @@ Advertencias principales [1]:
 | --- | --- | --- |
 | Ketoconazol, itraconazol, voriconazol, posaconazol | Inhiben CYP3A4 y P-gp y aumentan la exposición | No se recomienda su uso conjunto [1] |
 | Ritonavir y otros inhibidores potentes de la proteasa | Aumentan la exposición | No se recomienda su uso conjunto [1] |
-| Rifampicina, carbamazepina, fenitoína, hierba de San Juan | Inducen CYP3A4 y P-gp y reducen la exposición | Evitar; si no es posible, valorar otra anticoagulación [1] |
+| Rifampicina, carbamazepina, fenitoína, hierba de San Juan | Inducen CYP3A4 y P-gp y reducen la exposición | No usar para tratar la trombosis venosa o la embolia pulmonar, porque puede fallar; en las demás indicaciones, precaución o valorar otra anticoagulación [1] |
+| Otros anticoagulantes (heparinas, warfarina, rivaroxabán, dabigatrán) | Suman el riesgo de sangrado | Contraindicado, salvo en el cambio controlado de uno a otro [1] |
 | AINE y ácido acetilsalicílico | Aumentan el riesgo de sangrado | Evitar o usar con precaución [1] |
 | Clopidogrel y otros antiplaquetarios | Mayor riesgo de sangrado | Valorar el balance y la duración [1] |
 | ISRS e IRSN | Mayor riesgo de sangrado | Vigilar y considerar alternativas [1] |
@@ -64,15 +73,15 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 La hemorragia es la reacción más importante. Las más frecuentes son epistaxis, equimosis, hematuria, menorragia y sangrado gastrointestinal [1].
 
 - Frecuentes: anemia, hemorragia, hematoma, epistaxis, náuseas y aumento de transaminasas.
-- Poco frecuentes: trombocitopenia, urticaria, prurito, elevación de bilirrubina y hemorragia intracraneal.
-- Raras: reacciones anafilácticas, angioedema, hemorragia retroperitoneal y hemorragia fatal.
+- Poco frecuentes: trombocitopenia, hipersensibilidad y anafilaxia, prurito, elevación de bilirrubina y hemorragia intracraneal.
+- Raras: hemorragia retroperitoneal y del tracto respiratorio. Frecuencia no conocida: angioedema y nefropatía relacionada con anticoagulantes.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: contraindicado. Los datos en humanos son limitados y el fármaco atraviesa la placenta; se prefiere un anticoagulante con más experiencia, como la heparina de bajo peso molecular [1].
-- Lactancia: contraindicado; se desconoce si pasa a la leche humana y no se puede excluir un riesgo para el lactante [1].
+- Embarazo: es preferible evitarlo. No hay datos en mujeres embarazadas; los estudios en animales no mostraron daño [1].
+- Lactancia: se desconoce si pasa a la leche humana (en animales sí pasa) y no se puede excluir un riesgo; se decide entre interrumpir la lactancia o el tratamiento [1].
 - Fertilidad: los estudios en animales no muestran efectos sobre la fertilidad [1].
 
 ## Cómo documentar una señal de seguridad
@@ -102,3 +111,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Apixabán](/vademecum/apixaban), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Eliquis 5 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/111691009/FT_111691009.html](https://cima.aemps.es/cima/dochtml/ft/111691009/FT_111691009.html)

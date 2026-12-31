@@ -42,6 +42,12 @@ Reduce la secreción ácida al inhibir de forma específica y reversible la bomb
 
 La ficha técnica lo indica en adultos para [1]:
 
+- **Úlcera:** Duodenal; Gástrica; Prevención de recidivas.
+- **H. pylori:** Con dos antibióticos; Pauta de 7 días.
+- **AINE:** Úlcera por AINE; Prevención en pacientes de riesgo.
+- **Reflujo:** Esofagitis; Mantenimiento; ERGE sintomática.
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Omeprazol](/vademecum/omeprazol).
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -88,3 +94,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Omeprazol](/vademecum/omeprazol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Omeprazol Cinfa 20 mg cápsulas duras gastrorresistentes EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html](https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html)

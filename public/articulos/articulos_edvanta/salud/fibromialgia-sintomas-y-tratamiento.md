@@ -1,57 +1,99 @@
-## ¿Qué es la fibromialgia?
+La fibromialgia es una enfermedad crónica que causa dolor en muchas partes del cuerpo durante más de tres meses, con cansancio, mal sueño y problemas para concentrarse [1]. No daña las articulaciones ni se ve en los exámenes, pero el dolor es real. El tratamiento con mejor respaldo es el ejercicio gradual [2].
 
-La fibromialgia es una condición crónica de dolor generalizado, fatiga y alteración del sueño, con frecuencia acompañada de dificultad para concentrarse y sensibilidad aumentada al dolor. No hay inflamación ni daño articular que explique los síntomas, pero el dolor es real y medible en la experiencia de quien lo vive.
+> **En resumen**
+>
+> - La padecen entre 2 y 4 de cada 100 personas, sobre todo mujeres [3].
+> - No hay un examen que la confirme. Las pruebas sirven para buscar otras causas del dolor [4].
+> - No tiene cura conocida, pero los síntomas se pueden controlar [3].
+> - Los medicamentos ayudan a algunas personas y su efecto suele ser pequeño [5]. No reemplazan el movimiento, el sueño ni la terapia.
 
-Se considera un trastorno de la percepción y el procesamiento del dolor: el sistema nervioso amplifica señales que en otras personas no producirían tanto malestar. El estrés, el sueño deficiente y los eventos difíciles influyen, pero no significan que la persona «se lo invente».
+## Síntomas de la fibromialgia
 
-## Síntomas
+El síntoma central es un dolor que cambia de lugar y de fuerza. Puede sentirse sordo y constante, o como un ardor, y parecer que sale de las articulaciones aunque estén sanas [1]. Muchas personas tienen además [1,3]:
 
-- Dolor difuso en músculos y articulaciones, más de tres meses.
-- Cansancio que no mejora con descanso.
-- Sueño no reparador.
-- Rigidez matutina.
-- Dificultad para concentrarse o «niebla mental».
-- Dolores de cabeza, colon irritable, vejiga irritable o ansiedad.
-- Sensibilidad al tacto, al frío o a los esfuerzos.
+- cansancio que no se quita al dormir;
+- rigidez al levantarse;
+- fallas de memoria o de concentración, la llamada «fibroniebla»;
+- dolor de cabeza o migraña;
+- [colon irritable](/articulos/colon-irritable-sintomas-y-dieta), reflujo o vejiga irritable;
+- hormigueo en manos y pies;
+- ansiedad o ánimo bajo.
 
-Los síntomas varían de una persona a otra. No hay una prueba de laboratorio que la diagnostique; el diagnóstico es clínico y requiere descartar otras causas.
+Los síntomas van y vienen. Hay temporadas mejores y otras en que todo empeora, conocidas como brotes [4]. El frío, la humedad y el estrés pueden aumentar el dolor [1].
 
-## Cómo se diagnostica
+## ¿Por qué duele si los exámenes salen normales?
 
-El médico evalúa la historia, la distribución del dolor, el sueño, el ánimo y los síntomas asociados. Se piden exámenes para descartar hipotiroidismo, anemia, deficiencia de vitamina D, artritis inflamatoria, polimialgia y otras enfermedades cuando hay señales que lo sugieren.
+No se conoce la causa. Los investigadores creen que el sistema nervioso procesa de otra manera las señales de dolor y las hace más fuertes [1]. No es una enfermedad inflamatoria ni autoinmune [3].
 
-Criterios como los de la American College of Rheumatology ayudan a ordenar el diagnóstico, pero no sustituyen el juicio clínico. El diagnóstico oportuno evita años de estudios innecesarios y de mensajes que minimizan el dolor.
+Es más probable si un familiar cercano la tiene, si pasaste por un hecho muy estresante, después de ciertas infecciones o si ya tienes artritis reumatoide o lupus [4]. Que el estrés influya no significa que el dolor sea imaginario.
 
-## Tratamiento: varias piezas, no una pastilla
+## Cómo se diagnostica la fibromialgia
 
-1. **Educación.** Entender que el dolor es real y que el sistema nervioso está sensibilizado reduce el miedo y mejora la adherencia.
-2. **Ejercicio gradual.** Aeróbico suave (caminar, bicicleta, natación) y fuerza progresiva. Empezar muy bajo y subir despacio; el objetivo es sostener, no «rendir».
-3. **Sueño.** Horarios regulares, poca cafeína por la tarde, tratamiento de la apnea si existe.
-4. **Terapia psicológica.** La terapia cognitivo-conductual y las intervenciones de aceptación tienen evidencia para el dolor y la discapacidad.
-5. **Medicamentos en casos seleccionados:** duloxetina, milnaciprán, pregabalina o gabapentina, amitriptilina a dosis bajas. No todos responden y los efectos adversos importan.
-6. **Tratamiento de los síntomas asociados:** colon irritable, migraña, ansiedad, insomnio.
+El médico reconoce el conjunto: dolor generalizado por lo menos durante tres meses, junto con mal sueño, fatiga o problemas de memoria. Ya no hace falta que encuentre «puntos dolorosos» al presionar [1].
 
-Los opioides no están recomendados para la fibromialgia: no suelen mejorar la función y añaden riesgos.
+Puede pedir análisis de sangre para buscar enfermedades que se parecen, como la anemia por falta de hierro o el hipotiroidismo [4]. Si roncas mucho o te despiertas ahogado, también conviene estudiar la apnea del sueño [1].
 
-## Lo que no ayuda
+Se puede tener fibromialgia y otra enfermedad a la vez. Por eso los criterios actuales no obligan a descartar todo lo demás para hacer el diagnóstico [6].
 
-- Buscar una causa única y hacer estudios sin indicación.
-- Reposo prolongado.
-- Dietas extremas o suplementos «milagro».
-- Mensajes del tipo «es solo estrés» o «tienes que aguantar».
-- Cambiar de tratamiento cada semana sin dar tiempo a evaluar.
+### Fibromialgia y tiroides
 
-## Fibromialgia y tiroides
+El [hipotiroidismo](/enfermedades/hipotiroidismo) puede dar síntomas parecidos o presentarse junto con la fibromialgia [1]. Si la tiroides ya está controlada y el dolor sigue, vale la pena volver a preguntar por el dolor, en lugar de cambiar la dosis de levotiroxina por tu cuenta.
 
-El hipotiroidismo puede causar cansancio y dolores musculares, y a veces se confunde con fibromialgia. Si hay síntomas tiroideos, conviene revisar TSH y T4 libre. Tener una tiroides tratada no descarta fibromialgia, y tener fibromialgia no descarta un problema tiroideo.
+## Tratamiento de la fibromialgia
 
-## Cuándo consultar
+La guía europea propone ir por pasos: entender la enfermedad y moverse primero; después, según lo que más te afecte, terapia psicológica, medicamentos o rehabilitación [2].
 
-- Dolor generalizado que dura más de tres meses.
-- Fatiga que limita el trabajo o las actividades diarias.
-- Sueño no reparador persistente.
-- Nuevos síntomas neurológicos, fiebre, pérdida de peso o dolor localizado intenso.
-- Si tienes pensamientos de desesperanza o de hacerte daño.
+### Ejercicio, de menos a más
+
+Fue la única medida que esa guía recomendó con fuerza [2]. En una revisión de 167 ensayos, casi todos los tipos de ejercicio redujeron el dolor, excepto los de solo estiramiento. El de fuerza también mejoró el cansancio y el sueño [7].
+
+¿Cuánto? Los autores de una revisión de 17 ensayos sugieren ejercicio aeróbico dos o tres veces por semana, entre 25 y 40 minutos, empezando suave y subiendo la intensidad a lo largo de 6 a 12 semanas [8]. Si hoy solo puedes caminar cinco minutos, empieza por cinco. Un fisioterapeuta puede ayudarte a armar el plan.
+
+### Terapia psicológica
+
+No se ofrece porque el dolor «esté en la cabeza». La terapia cognitivo-conductual y la atención plena mejoraron el dolor, el sueño y el ánimo en los estudios, aunque no el cansancio [7]. El beneficio es modesto.
+
+### Sueño
+
+Acuéstate y levántate a la misma hora, y evita las pantallas antes de dormir [3]. En [insomnio: qué hacer](/articulos/insomnio-que-hacer) hay más ayuda.
+
+### Medicamentos
+
+Se consideran cuando el dolor es fuerte o el sueño está muy alterado [2]. Siempre con fórmula médica:
+
+| Grupo | Qué se sabe |
+| --- | --- |
+| Duloxetina | Aprobada para fibromialgia en Estados Unidos [3]. Puede ayudar a algunas personas; certeza baja [5] |
+| Pregabalina | Aprobada en Estados Unidos [3]. Podría mejorar el sueño [5]. La guía británica pide no iniciarla para el dolor crónico primario, que incluye la fibromialgia [9] |
+| Amitriptilina | Podría mejorar el sueño; certeza baja [5] |
+| Vitamina D | Poco o ningún efecto en el dolor [5] |
+| Opioides | No se recomiendan [3]. No hay pruebas de que sirvan y deben evitarse [1] |
+
+Las autoridades no están de acuerdo entre sí: la agencia europea no ha aprobado ningún medicamento para la fibromialgia por falta de pruebas suficientes [5]. Otro medicamento que verás en internet, el milnacipran, no aparece en la lista vigente del INVIMA que consultamos [10].
+
+**Antes de empezar, cuéntale al médico qué más tomas y si puedes quedar en embarazo.** La pregabalina con opioides u otros sedantes puede frenar la respiración, y en el embarazo puede causar malformaciones [11]. La duloxetina está contraindicada con insuficiencia del hígado, enfermedad grave del riñón o presión alta sin controlar, y con los antidepresivos IMAO, la fluvoxamina o el [ciprofloxacino](/articulos/ciprofloxacino-para-que-sirve) [12].
+
+Si ya tomas uno de estos medicamentos, no lo dejes de golpe. Pregunta a los dos o tres meses si de verdad te está sirviendo.
+
+## Lo que suele hacer daño
+
+- El reposo largo.
+- Repetir exámenes sin una razón nueva.
+- Los suplementos y dietas que prometen quitar el dolor.
+- Escuchar que «no tienes nada». Si te lo dicen, busca otra opinión.
+
+## Cuándo consultar y qué es una urgencia
+
+**Pide una cita** si llevas semanas con dolor en varias partes, cansancio constante o mal sueño, aunque ya tengas exámenes normales. También si tienes el diagnóstico y aparece algo distinto: una articulación hinchada, fiebre, pérdida de peso o un dolor nuevo en un solo lugar. No todo dolor es por la fibromialgia.
+
+**Llama al 123 o ve a urgencias** si tienes:
+
+- dolor o presión en el pecho, sobre todo con falta de aire, sudor o náuseas [13];
+- debilidad repentina en un lado del cuerpo o dificultad para hablar [14];
+- dolor de espalda con pérdida de fuerza u hormigueo en las dos piernas, adormecimiento en la entrepierna o cambios para orinar [15];
+- ganas de hacerte daño y sientes que puedes hacerlo ya.
+
+Vivir con dolor agota. Si necesitas hablar con alguien, la **línea 106** es gratuita, confidencial y atiende a toda hora [16].
 
 Este contenido es educativo y no reemplaza la consulta médica.
 
@@ -59,23 +101,35 @@ Este contenido es educativo y no reemplaza la consulta médica.
 
 ### ¿La fibromialgia es una enfermedad mental?
 
-No. Es una condición de dolor crónico con mecanismos biológicos y psicosociales. La ansiedad y la depresión pueden acompañarla, pero no la explican por sí solas.
+No. Es una enfermedad de dolor crónico en la que participa el sistema nervioso [3]. La ansiedad y la depresión pueden acompañarla y también merecen tratamiento.
 
-### ¿Tiene cura?
+### ¿La fibromialgia se cura?
 
-No hay una cura única. Muchas personas mejoran con educación, ejercicio, sueño y tratamiento de los síntomas asociados. El objetivo es recuperar función y calidad de vida.
+Hoy no se conoce una cura [4]. Los síntomas a veces mejoran y a veces duran meses o años [1]. La meta es que el dolor mande menos en tu día.
 
-### ¿El ejercicio no me va a empeorar?
+### ¿El ejercicio me puede empeorar?
 
-Al principio puede aumentar la sensación de esfuerzo. La clave es empezar con una dosis muy baja y subir de forma progresiva. Un fisioterapeuta o un entrenador con experiencia puede ayudar.
+El dolor puede subir con la actividad [1], sobre todo si empiezas muy fuerte. Por eso se empieza con poco y se aumenta despacio. Si al día siguiente quedas en cama, baja la cantidad, no lo abandones.
 
-### ¿Puedo trabajar con fibromialgia?
+### ¿Qué médico trata la fibromialgia?
 
-Muchas personas sí, con ajustes. El tipo de trabajo, los horarios, el descanso y el apoyo del entorno influyen. Si hay limitaciones, conviene documentarlas con el equipo de salud y buscar adaptaciones.
+Puedes empezar por medicina general, que puede hacer el diagnóstico y el plan inicial. El reumatólogo ayuda cuando hay dudas o se sospecha artritis o lupus.
 
-## Fuentes
+## Referencias
 
-- American College of Rheumatology. Fibromyalgia. [Ver fuente](https://rheumatology.org/fibromyalgia)
-- National Institute of Arthritis and Musculoskeletal and Skin Diseases. Fibromyalgia. [Ver fuente](https://www.niams.nih.gov/health-topics/fibromyalgia)
-- European League Against Rheumatism. EULAR recommendations for the management of fibromyalgia. [Ver fuente](https://www.eular.org/recommendations_management_fibromyalgia)
-- Centers for Disease Control and Prevention. Fibromyalgia. [Ver fuente](https://www.cdc.gov/arthritis/about/fibromyalgia.html)
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Fibromialgia; [revisado el 28 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000427.htm)
+2. Macfarlane GJ, Kronisch C, Dean LE, Atzeni F, Häuser W, Fluß E, et al. EULAR revised recommendations for the management of fibromyalgia. Ann Rheum Dis. 2017;76(2):318-328. doi: [10.1136/annrheumdis-2016-209724](https://doi.org/10.1136/annrheumdis-2016-209724). PMID: [27377815](https://pubmed.ncbi.nlm.nih.gov/27377815/).
+3. American College of Rheumatology. Fibromyalgia [Internet]. Atlanta (GA): ACR; actualizado en febrero de 2025 [citado 31 dic 2026]. Disponible en: [rheumatology.org](https://rheumatology.org/patients/fibromyalgia)
+4. National Health Service (NHS). Fibromyalgia [Internet]. Londres: NHS; revisado el 14 oct 2026 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/fibromyalgia/)
+5. Zeraatkar D, Lima JP, Kirsh S, Ling M, Movahed H, Li H, et al. Drug treatments for fibromyalgia: systematic review and network meta-analysis of randomised trials. BMJ Med. 2026;5(1):e002902. doi: [10.1136/bmjmed-2026-002902](https://doi.org/10.1136/bmjmed-2026-002902). PMID: [42851751](https://pubmed.ncbi.nlm.nih.gov/42851751/).
+6. Wolfe F, Clauw DJ, Fitzcharles MA, Goldenberg DL, Häuser W, Katz RL, et al. 2016 Revisions to the 2010/2011 fibromyalgia diagnostic criteria. Semin Arthritis Rheum. 2016;46(3):319-329. doi: [10.1016/j.semarthrit.2016.08.012](https://doi.org/10.1016/j.semarthrit.2016.08.012). PMID: [27916278](https://pubmed.ncbi.nlm.nih.gov/27916278/).
+7. Kundakci B, Kaur J, Goh SL, Hall M, Doherty M, Zhang W, et al. Efficacy of nonpharmacological interventions for individual features of fibromyalgia: a systematic review and meta-analysis of randomised controlled trials. Pain. 2022;163(8):1432-1445. doi: [10.1097/j.pain.0000000000002500](https://doi.org/10.1097/j.pain.0000000000002500). PMID: [34813518](https://pubmed.ncbi.nlm.nih.gov/34813518/).
+8. Casanova-Rodríguez D, Ranchal-Sánchez A, Rodríguez RB, Jurado-Castro JM. Aerobic Exercise Prescription for Pain Reduction in Fibromyalgia: A Systematic Review and Meta-Analysis. Eur J Pain. 2025;29(2):e4783. doi: [10.1002/ejp.4783](https://doi.org/10.1002/ejp.4783). PMID: [39805734](https://pubmed.ncbi.nlm.nih.gov/39805734/).
+9. National Institute for Health and Care Excellence (NICE). Chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management of chronic primary pain. NICE guideline NG193 [Internet]. Londres: NICE; 7 abr 2021 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng193/chapter/Recommendations)
+10. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Lyrica 100 mg (pregabalina) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/104279015/FT_104279015.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Duloxetina Cinfamed 60 mg cápsulas duras gastrorresistentes [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/86282/FT_86282.html)
+13. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Dolor torácico; [revisado el 28 abr 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003079.htm)
+14. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Accidente cerebrovascular; [revisado el 16 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000726.htm)
+15. National Health Service (NHS). Back pain [Internet]. Londres: NHS; revisado el 5 mar 2026 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/back-pain/)
+16. Ministerio de Salud y Protección Social (Colombia). Línea 106 [Internet]. Bogotá: Minsalud; [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx)

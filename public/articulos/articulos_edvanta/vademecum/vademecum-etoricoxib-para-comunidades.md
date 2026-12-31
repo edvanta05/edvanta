@@ -38,9 +38,13 @@ Para una comunidad, lo importante es explicar qué es Etoricoxib, a qué clase p
 
 ## Qué puedes explicar
 
-La selectividad por la COX-2 se traduce en menos eventos digestivos altos que con un AINE clásico, pero la clase de los inhibidores selectivos de la COX-2 se asocia con un riesgo de eventos trombóticos, sobre todo infarto y accidente cerebrovascular [1,3,4].
+La selectividad por la COX-2 se traduce en menos eventos digestivos altos que con un AINE clásico, pero la clase de los inhibidores selectivos de la COX-2 se asocia con un riesgo de eventos trombóticos, sobre todo infarto y accidente cerebrovascular [1,2,3].
 
 En adultos y mayores de 16 años, la ficha técnica lo indica para [1]:
+
+- Alivio sintomático de la artrosis, la artritis reumatoide y la espondilitis anquilosante.
+- Dolor e inflamación de la artritis gotosa aguda.
+- Tratamiento a corto plazo del dolor moderado tras cirugía dental.
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -88,3 +92,9 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Etoricoxib](/vademecum/etoricoxib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Etoricoxib Cinfa 90 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/80753/FT_80753.html](https://cima.aemps.es/cima/dochtml/ft/80753/FT_80753.html)
+2. Cannon CP, Curtis SP, FitzGerald GA, Krum H, Kaur A, Bolognese JA, et al. Cardiovascular outcomes with etoricoxib and diclofenac in patients with osteoarthritis and rheumatoid arthritis in the Multinational Etoricoxib and Diclofenac Arthritis Long-term (MEDAL) programme: a randomised comparison. Lancet. 2006;368(9549):1771-81. doi: [10.1016/S0140-6736(06)69666-9](https://doi.org/10.1016/S0140-6736%2806%2969666-9). PMID: [17113426](https://pubmed.ncbi.nlm.nih.gov/17113426/).
+3. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).

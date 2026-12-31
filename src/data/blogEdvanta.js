@@ -51,9 +51,9 @@ export const BLOG_EDVANTA = [
   post({
     slug: 'que-es-edvanta',
     title: '¿Qué es Edvanta? La plataforma de educación farmacéutica nacida en Medellín',
-    description: 'Edvanta es una empresa colombiana de educación farmacéutica con sede en Medellín: cinco escuelas para profesionales, Edvanta Contigo para pacientes y programas para instituciones.',
+    description: 'Edvanta es una empresa colombiana con sede en Medellín: cursos para químicos farmacéuticos y regentes, educación para pacientes y programas para equipos.',
     readingTime: '5 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Foto real del equipo de Edvanta en Medellín (no de banco de imágenes), con luz natural y algún elemento reconocible de la ciudad al fondo.', 'Equipo de químicos farmacéuticos de Edvanta en Medellín'],
       ['1', 'Lo que hace Edvanta, en tres frentes', 'Ilustración simple con las tres puertas del sitio: Profesionales, Pacientes e Instituciones, con los colores de la marca.', 'Las tres puertas de Edvanta: profesionales, pacientes e instituciones'],
@@ -65,7 +65,7 @@ export const BLOG_EDVANTA = [
     title: 'La historia de Edvanta: químicos farmacéuticos de Medellín que decidieron enseñar distinto',
     description: 'Cómo un grupo de químicos farmacéuticos de Medellín, apasionados por la inteligencia artificial y el marketing, creó Edvanta para enseñar a decidir y no a repetir.',
     readingTime: '6 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Foto real de los fundadores conversando alrededor de una mesa con café (un tinto), en un espacio de Medellín.', 'Fundadores de Edvanta conversando en Medellín'],
       ['1', 'El problema que no nos dejaba dormir', 'Composición que muestre el caos: un PDF largo de norma, un chat lleno de reenvíos y una persona confundida (ilustración, no foto de pacientes).', 'Ilustración de la sobrecarga de información normativa'],
@@ -85,7 +85,7 @@ export const BLOG_EDVANTA = [
   post({
     slug: 'marketing-farmaceutico-con-criterio',
     title: 'Marketing con criterio farmacéutico: así comunica Edvanta la salud sin prometer milagros',
-    description: 'Las reglas de comunicación de Edvanta: nada de promesas de resultados, cifras inventadas ni testimonios falsos, y lo propio separado de lo ajeno.',
+    description: 'Marketing farmacéutico con ética para químicos farmacéuticos: reglas de comunicación, norma colombiana, cómo revisar un mensaje y cursos para aprender.',
     readingTime: '5 min',
     imagenes: [
       ['portada', null, 'Foto del equipo grabando contenido educativo (celular en trípode, guion en mano) en Medellín.', 'Equipo de Edvanta creando contenido educativo'],
@@ -115,7 +115,7 @@ export const BLOG_EDVANTA = [
   post({
     slug: 'cuanto-cuesta-certificado-edvanta',
     title: '¿Cuánto cuesta un certificado de Edvanta? Precio, qué incluye y cómo pagarlo',
-    description: 'En los cursos propios de Edvanta el contenido es gratis y el certificado cuesta de COP 60.000 a COP 120.000 según el nivel del curso, en un pago único con Mercado Pago o PayPal.',
+    description: 'El certificado va incluido en el curso: COP 60.000 a 120.000 en los primeros 7 días y 86.000 a 171.000 después. Qué incluye y cómo pagarlo.',
     readingTime: '5 min',
     imagenes: [
       ['portada', null, 'Captura de la ficha de un curso con el bloque del precio del curso completo con certificado y el botón de carrito.', 'Ficha de curso de Edvanta con el precio del certificado'],
@@ -134,7 +134,7 @@ export const BLOG_EDVANTA = [
   post({
     slug: 'como-se-disena-un-curso-en-edvanta',
     title: 'Así se diseña un curso en Edvanta: casos reales, taxonomía de Bloom y rúbricas',
-    description: 'Cada unidad tiene una actividad basada en un caso, un quiz ordenado según Bloom y un foro de interacción; cada curso, un proyecto integrador sobre un solo caso.',
+    description: 'Cómo diseña Edvanta un curso para químicos farmacéuticos: casos, quizzes según Bloom, rúbricas conocidas desde el inicio y fuentes que puedes revisar.',
     readingTime: '6 min',
     imagenes: [
       ['portada', null, 'Foto del equipo frente a un tablero con el mapa de un curso: decisión final, casos, quizzes y proyecto.', 'Equipo de Edvanta diseñando un curso'],
@@ -147,7 +147,7 @@ export const BLOG_EDVANTA = [
     title: 'Tres puertas, una misión: Edvanta para profesionales, pacientes e instituciones',
     description: 'Cinco escuelas para profesionales, Edvanta Contigo para pacientes y programas con evidencia para instituciones, bajo un mismo criterio farmacéutico.',
     readingTime: '5 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Collage de tres fotos reales: un profesional estudiando, una paciente leyendo una guía y un equipo en capacitación.', 'Profesionales, pacientes e instituciones en Edvanta'],
       ['1', 'Profesionales: cinco escuelas para decidir mejor', 'Gráfico con las cinco escuelas y un ícono para cada una.', 'Las cinco escuelas de Edvanta'],
@@ -168,7 +168,7 @@ export const BLOG_EDVANTA = [
     title: 'Edvanta para instituciones: capacitar equipos de salud con evidencia y trazabilidad',
     description: 'Programas de capacitación para hospitales, IPS, EPS y empresas, con casos, rúbricas, seguimiento por persona y certificados verificables incluidos.',
     readingTime: '5 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Foto de una sesión de capacitación con un equipo de salud (con autorización de las personas), proyector con una clase del aula.', 'Capacitación institucional con Edvanta'],
       ['1', 'Cómo trabajamos con una institución', 'Diagrama de los seis pasos del programa institucional.', 'Pasos de un programa de capacitación institucional de Edvanta'],
@@ -177,7 +177,7 @@ export const BLOG_EDVANTA = [
   post({
     slug: 'aprender-con-casos-edvanta',
     title: 'Aprender con casos: por qué en Edvanta no te pedimos memorizar normas',
-    description: 'En el trabajo nadie pregunta una definición: aparece un caso y hay que decidir. Así usa Edvanta los casos en clases, actividades y proyectos.',
+    description: 'Así usa Edvanta los casos en sus cursos para químicos farmacéuticos: en las clases, las actividades y el proyecto final. Con lo que dice la evidencia.',
     readingTime: '5 min',
     imagenes: [
       ['portada', null, 'Foto de una persona resolviendo un caso con la norma impresa, resaltador y notas.', 'Profesional resolviendo un caso de estudio de Edvanta'],
@@ -198,7 +198,7 @@ export const BLOG_EDVANTA = [
     title: 'Preguntas frecuentes sobre Edvanta: todo lo que la gente nos pregunta',
     description: 'Qué es Edvanta, quién la fundó, cuánto cuesta y cuánto dura un certificado, cómo se verifica, qué acredita y cómo se enseña, en un solo lugar.',
     readingTime: '5 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Imagen de marca de Edvanta con el texto «Preguntas frecuentes» y el logo oficial (sin modificarlo).', 'Preguntas frecuentes sobre Edvanta'],
     ],
@@ -211,19 +211,19 @@ export const BLOG_EDVANTA = [
  * cambia aquí `image` e `imageAlt`.
  */
 const SEO = {
-  'que-es-edvanta': ['¿Qué es Edvanta? Educación farmacéutica desde Medellín', 'Edvanta es una empresa colombiana de educación farmacéutica con sede en Medellín: escuelas para profesionales, pacientes e instituciones.', '/img/og-edvanta.png', 'Portada de Edvanta, plataforma de educación farmacéutica'],
+  'que-es-edvanta': ['¿Qué es Edvanta? Educación farmacéutica desde Medellín', 'Edvanta es una empresa colombiana con sede en Medellín: cursos para químicos farmacéuticos y regentes, educación para pacientes y programas para equipos.', '/img/og-edvanta.png', 'Portada de Edvanta, plataforma de educación farmacéutica'],
   'historia-de-edvanta': ['Historia de Edvanta: químicos farmacéuticos de Medellín', 'La historia de Edvanta: un grupo de químicos farmacéuticos de Medellín, expertos en IA y marketing, que decidió enseñar a decidir y no a repetir.', '/img/comunidad/encuentro-comunidad-farmaceutica.webp', 'Químicos farmacéuticos conversando alrededor de una mesa'],
   'edvanta-e-inteligencia-artificial': ['Cómo usa Edvanta la inteligencia artificial', 'En Edvanta la IA ayuda a buscar, ordenar y redactar borradores; la verdad técnica la deciden químicos farmacéuticos con fuentes verificables.', '/img/clinico-digital.jpg', 'Profesional de la salud trabajando con herramientas digitales'],
-  'marketing-farmaceutico-con-criterio': ['Marketing farmacéutico con ética: el criterio de Edvanta', 'Las reglas de comunicación de Edvanta: sin promesas de resultados, sin cifras ni testimonios inventados y con lo propio separado de lo ajeno.', '/img/escuelas/marketing.webp', 'Escuela de Marketing y Comunicación Farmacéutica de Edvanta'],
+  'marketing-farmaceutico-con-criterio': ['Marketing farmacéutico con ética: el criterio de Edvanta', 'Marketing farmacéutico con ética para químicos farmacéuticos: reglas de comunicación, norma colombiana, cómo revisar un mensaje y cursos para aprender.', '/img/escuelas/marketing.webp', 'Escuela de Marketing y Comunicación Farmacéutica de Edvanta'],
   'vigencia-certificados-edvanta': ['Vigencia de los certificados de Edvanta', 'Los certificados de Edvanta no se vencen: quedan vigentes salvo revocación y se verifican en línea. Qué significa la vigencia y cuándo actualizarte.', '/img/certificado/sello-edvanta.png', 'Sello de certificación de Edvanta'],
   'como-verificar-certificado-edvanta': ['Cómo verificar un certificado de Edvanta', 'Escanea el QR o escribe el código EDV-XXXX-XXXX en edvanta.co/certificados: verás titular, curso, fecha y estado, sin exponer el documento.', '/img/empresas/panel-capacitacion-edvanta.webp', 'Panel de seguimiento de capacitación de Edvanta'],
-  'cuanto-cuesta-certificado-edvanta': ['Cuánto cuesta un certificado de Edvanta: desde COP 60.000', 'En los cursos propios de Edvanta el contenido es gratis y el certificado cuesta de COP 60.000 a COP 120.000 según el nivel del curso, en un pago único.', '/img/fotos/equipo-carrera-farmaceutica-movil.webp', 'Profesional farmacéutico consultando su curso en el celular'],
+  'cuanto-cuesta-certificado-edvanta': ['Cuánto cuesta un certificado de Edvanta: desde COP 60.000', 'El certificado va incluido en el curso: COP 60.000 a 120.000 en los primeros 7 días y 86.000 a 171.000 después. Qué incluye y cómo pagarlo.', '/img/fotos/equipo-carrera-farmaceutica-movil.webp', 'Profesional farmacéutico consultando su curso en el celular'],
   'certificados-edvanta-educacion-informal': ['Qué acredita un certificado de Edvanta: educación informal', 'Los cursos de Edvanta son educación informal según el Decreto 1075 de 2015: acreditan la aprobación de un curso de actualización, no un título.', '/img/escuelas/regulatorios.webp', 'Escuela de Asuntos Regulatorios de Edvanta'],
-  'como-se-disena-un-curso-en-edvanta': ['Cómo se diseña un curso en Edvanta: casos y Bloom', 'Cada unidad tiene una actividad con un caso, un quiz ordenado según Bloom y un foro de interacción; cada curso, un proyecto integrador.', '/img/fotos/equipo-carrera-farmaceutica.webp', 'Equipo farmacéutico en formación'],
+  'como-se-disena-un-curso-en-edvanta': ['Cómo se diseña un curso en Edvanta: casos y Bloom', 'Cómo diseña Edvanta un curso para químicos farmacéuticos: casos, quizzes según Bloom, rúbricas conocidas desde el inicio y fuentes que puedes revisar.', '/img/fotos/equipo-carrera-farmaceutica.webp', 'Equipo farmacéutico en formación'],
   'edvanta-profesionales-pacientes-instituciones': ['Edvanta para profesionales, pacientes e instituciones', 'Cinco escuelas para profesionales, Edvanta Contigo para pacientes y programas con evidencia para instituciones, con un mismo criterio farmacéutico.', '/img/contigo/aulas-contigo.webp', 'Espacios de aprendizaje de Edvanta'],
   'feliz-sin-tiroides-programa-edvanta': ['Feliz Sin Tiroides: el programa para pacientes de Edvanta', 'Feliz Sin Tiroides es el programa educativo de Edvanta para personas con condiciones de la tiroides y sus cuidadores, con fuentes y sin promesas.', '/img/feliz-sin-tiroides-hero-v2.webp', 'Programa educativo Feliz Sin Tiroides'],
   'edvanta-para-instituciones': ['Edvanta para instituciones: capacitación con evidencia', 'Programas para hospitales, IPS, EPS y empresas, con casos, rúbricas, seguimiento por persona y certificados verificables incluidos.', '/img/empresas/capacitacion-equipo-farmaceutico.webp', 'Capacitación de un equipo farmacéutico'],
-  'aprender-con-casos-edvanta': ['Aprender con casos: el método de Edvanta', 'En el trabajo nadie pregunta una definición: aparece un caso y hay que decidir. Así usa Edvanta los casos en clases, actividades y proyectos.', '/img/escuelas/salud.webp', 'Escuela de Salud y Farmacia Clínica de Edvanta'],
+  'aprender-con-casos-edvanta': ['Aprender con casos: el método de Edvanta', 'Así usa Edvanta los casos en sus cursos para químicos farmacéuticos: en las clases, las actividades y el proyecto final. Con lo que dice la evidencia.', '/img/escuelas/salud.webp', 'Escuela de Salud y Farmacia Clínica de Edvanta'],
   'certificado-edvanta-en-linkedin': ['Cómo agregar tu certificado de Edvanta a LinkedIn', 'Agrega tu certificado a LinkedIn desde el aula, enlaza su verificación en tu hoja de vida y cuenta el caso que resolviste para aprobarlo.', '/img/empresas/seleccion-revisando-perfiles.webp', 'Revisión de perfiles profesionales en un proceso de selección'],
   'preguntas-frecuentes-sobre-edvanta': ['Preguntas frecuentes sobre Edvanta', 'Qué es Edvanta, quién la fundó, cuánto cuesta y cuánto dura un certificado, cómo se verifica y qué acredita, en un solo lugar.', '/img/fotos/servicio-farmaceutico-recepcion.webp', 'Servicio farmacéutico atendiendo a sus usuarios'],
 };

@@ -5,7 +5,7 @@ El pemetrexed es una quimioterapia antifolato que se aplica por la vena. Sirve p
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Lo más frecuente es la disminución de glóbulos y plaquetas.
-> - Se sospecha que causa defectos congénitos graves; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - Se sospecha que causa defectos congénitos graves; se debe usar anticoncepción eficaz durante el tratamiento y después, 6 meses las mujeres y 3 meses los hombres.
 
 ## Para qué sirve el pemetrexed
 
@@ -65,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Se sospecha que causa defectos congénitos graves; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después. La lactancia debe interrumpirse [1].
+Se sospecha que causa defectos congénitos graves; se debe usar anticoncepción eficaz durante el tratamiento y después, 6 meses las mujeres y 3 meses los hombres. La lactancia está contraindicada [1].
 
 ## Pemetrexed en Colombia
 
@@ -108,7 +108,7 @@ Porque algunos antiinflamatorios disminuyen su eliminación por el riñón y aum
 
 Está indicado en el de tipo no escamoso y en el mesotelioma pleural.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Alimta 100 mg polvo para concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/04290002/FT_04290002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Alimta 100 mg polvo para concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/04290002/FT_04290002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

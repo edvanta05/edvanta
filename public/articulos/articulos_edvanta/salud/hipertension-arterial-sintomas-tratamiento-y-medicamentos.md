@@ -1,173 +1,144 @@
-La hipertensión arterial es tener la presión de la sangre alta de forma sostenida. Casi nunca se siente, y por eso muchas personas la descubren tarde, cuando ya afectó el corazón, los riñones o los ojos. Esta guía explica cómo se mide bien la presión en casa, cómo se diagnostica, qué grupos de medicamentos existen y por qué no se dejan de tomar cuando la presión baja.
+La hipertensión arterial es tener la presión alta de forma sostenida, casi siempre sin sentir nada [1]. Se confirma con varias mediciones, no con una sola. Se controla con menos sal, movimiento y, muchas veces, con dos medicamentos a la vez. Aquí tienes un plan para las primeras semanas después del diagnóstico.
 
 > **En resumen**
-> - La mayoría de las veces no da ningún síntoma: se detecta midiendo la presión, no sintiéndola [1].
-> - Es alta cuando uno o los dos números son de 130/80 mm Hg o más la mayoría de las veces [1].
-> - Antes de confirmar el diagnóstico te pedirán mediciones fuera del consultorio: en casa, en la farmacia o en otro sitio [1].
-> - Se trata con cambios en el estilo de vida y, cuando hacen falta, con medicamentos de varios grupos [2].
-> - Nunca cambies la dosis ni suspendas el tratamiento por tu cuenta: habla primero con tu equipo de salud [2].
+> - Sentirte bien no significa que la presión esté bien: hay que medirla [1].
+> - La guía de 2025 de las sociedades de cardiología de Estados Unidos propone una meta general menor de 130/80 [2]. La tuya la fija tu médico.
+> - Empezar con dos medicamentos en una sola tableta es lo habitual cuando la presión llega a 140/90 [2]. No quiere decir que estés grave.
+> - Enalapril y losartán no se toman juntos ni se usan en el embarazo.
+> - Presión muy alta con dolor en el pecho, confusión o debilidad de un lado: llama al 123.
 
-## Qué es la hipertensión arterial
+## Qué es y por qué se trata si no duele
 
-La presión arterial mide la fuerza que ejerce la sangre contra las paredes de las arterias cuando el corazón la bombea. Se escribe con dos números, por ejemplo 120/80 mm Hg: el de arriba es la presión sistólica y el de abajo, la diastólica [1].
+La presión empuja las arterias por dentro. Cuando está alta durante años daña el corazón, el cerebro, los riñones y los ojos, y puedes no enterarte [1]. El tratamiento busca evitar un infarto, un accidente cerebrovascular o una falla renal. Quitar un síntoma no es su objetivo.
 
-La presión es normal cuando está por debajo de 120/80 mm Hg la mayoría de las veces. Es alta (hipertensión) cuando uno o los dos números son de 130/80 mm Hg o más la mayoría de las veces. Si el número de arriba está entre 120 y 129 y el de abajo es menor de 80, se llama presión arterial elevada [1].
+En Colombia hay unos 6,7 millones de personas con este diagnóstico en el sistema de salud [3].
 
-A la hipertensión se le dice «el asesino silencioso» porque casi nunca da síntomas: una persona puede llegar a tener enfermedad del corazón o problemas en los riñones sin saber que su presión estaba alta. Si no se trata, aumenta la probabilidad de un accidente cerebrovascular, un ataque cardíaco, insuficiencia cardíaca, enfermedad renal o muerte prematura [1].
+Casi nunca hay una causa única. Aumentan el riesgo la edad, la familia, el exceso de sal, el alcohol, el tabaco, el peso, el estrés y la diabetes [1].
 
-## Síntomas de la hipertensión arterial
+## Síntomas de la hipertensión
 
-En la mayoría de los casos no hay síntomas: la presión alta se detecta cuando alguien la mide [1]. Cuando la presión sube muchísimo, una forma peligrosa llamada hipertensión maligna sí puede dar señales:
+Lo normal es no tener ninguno. El dolor de cabeza fuerte, el vómito, la confusión, los cambios en la visión y el sangrado por la nariz se describen en la hipertensión maligna, una forma peligrosa y poco frecuente [1]. No esperes a sentirlos para medirte. Más detalles en [presión alta: síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla).
 
-- Dolor de cabeza fuerte [1]
-- Náuseas o vómitos [1]
-- Confusión [1]
-- Cambios en la visión [1]
-- Sangrado por la nariz [1]
+## Primera semana: confirma con mediciones en casa
 
-Que no sientas nada no quiere decir que la presión esté controlada. La única forma de saberlo es medirla.
+El diagnóstico no se cierra con una toma en consulta. Se piden mediciones fuera del consultorio [1], porque a algunas personas se les sube solo allí.
 
-## Señales de alarma: cuándo consultar
+1. Consigue un tensiómetro digital de brazo, validado y con el brazalete de tu talla.
+2. Siéntate tranquilo cinco minutos antes [1].
+3. Anota fecha, hora y los dos números.
+4. Lleva el aparato y la libreta a la cita.
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+No te guíes por el reloj inteligente: la guía pide evitar los dispositivos sin brazalete mientras no demuestren más precisión [2]. El paso a paso está en [cómo tomar la presión en casa](/articulos/como-tomar-la-presion-arterial-en-casa).
 
-- Dolor de cabeza fuerte, con náuseas o vómito [1]
-- Confusión [1]
-- Cambios en la visión [1]
-- Sangrado por la nariz [1]
-- Si mides la presión en casa y sigue alta, comunícate de inmediato con tu equipo de salud [1]
+## Los exámenes de base
 
-Si es una emergencia, llama a la línea 123.
+Con el diagnóstico se piden hemograma, sodio, potasio, calcio, creatinina, perfil lipídico, glucosa o A1C, TSH, parcial de orina y albúmina en orina. Se repiten por lo menos una vez al año [2]. Un electrocardiograma ayuda a ver el corazón.
 
-## Causas y factores de riesgo
-
-- En la mayoría de las personas no se encuentra una causa: se llama hipertensión esencial [1]
-- El riesgo aumenta con la edad, porque los vasos sanguíneos se vuelven más rígidos [1]
-- Tener obesidad, consumir demasiada sal, tomar alcohol (más de 1 trago al día en mujeres y más de 2 en hombres), fumar o consumir tabaco, y estar con frecuencia estresado o ansioso [1]
-- Tener antecedentes de hipertensión en la familia o tener diabetes [1]
-- A veces la causa es otra enfermedad o un medicamento (hipertensión secundaria): enfermedad renal crónica, trastornos de las glándulas suprarrenales, apnea obstructiva del sueño, embarazo o preeclampsia, y medicamentos como los anticonceptivos, los corticosteroides o algunos para el resfriado [1]
-
-## Cómo se diagnostica
-
-- Tu proveedor mide la presión varias veces antes de diagnosticar hipertensión: es normal que varíe según la hora del día [1]
-- Antes del diagnóstico final te pedirá que te midas la presión fuera del consultorio y del hospital: en casa, en la farmacia o en otro lugar [1]
-- Todos los adultos mayores de 18 años deben controlarse la presión periódicamente; a partir de los 40 años se recomienda una vez al año [1]
-- Un examen físico busca signos de enfermedad del corazón y daño en los ojos [1]
-- Se piden exámenes de colesterol, de diabetes y de riñón y, según el caso, un electrocardiograma o una ecocardiografía [1]
+Cuenta también qué tomas. Los antigripales con descongestionante, los analgésicos como el ibuprofeno, algunos anticonceptivos, los corticoides y el alcohol suben la presión [1,2].
 
 ## Tratamiento de la hipertensión arterial
 
-El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
+### Lo que haces tú
 
-**Una meta acordada con tu equipo.** Tú y tu proveedor fijan juntos tu meta de presión, según tu edad y tus otras enfermedades. Si tienes diabetes, problemas del corazón o tuviste un accidente cerebrovascular, la meta suele ser menor de 120 a 130/80 mm Hg [1].
+| Cambio | Meta de la guía |
+|---|---|
+| Sal | Menos de 2.300 mg de sodio al día; lo ideal, menos de 1.500 mg |
+| Ejercicio | 150 minutos a la semana de actividad moderada, más fuerza dos días |
+| Alcohol | Lo mejor es no tomar |
+| Comida | Más verduras, frutas y granos (dieta DASH) |
+| Peso | Bajar si hay sobrepeso |
 
-**Cambios en el estilo de vida.** Alimentación cardiosaludable con potasio y fibra, al menos 150 minutos de ejercicio aeróbico de moderado a vigoroso por semana, menos sal, menos alcohol, no fumar, bajar el estrés y mantener un peso saludable [1].
+Las metas vienen de la guía de 2025 [2]. No mires solo el salero: los embutidos, los caldos en cubo, los paquetes y los enlatados también traen sal. Ideas concretas en [alimentos para bajar la presión](/articulos/alimentos-para-bajar-la-presion-alta).
 
-**Medicamentos.** Se recomiendan cuando la presión se mantiene en 130/80 mm Hg o más. Casi siempre se empieza con uno solo; en la etapa 2 pueden ser dos o más, y es frecuente combinar grupos distintos [2].
+La sal con potasio ayuda a algunas personas. Está desaconsejada si tienes enfermedad renal o tomas medicamentos que retienen potasio, como losartán o enalapril, salvo que tu médico lo controle [2].
 
-**Medición en casa.** Las lecturas que te tomas en casa pueden reflejar mejor tu presión real que las del consultorio. Consigue un tensiómetro de buena calidad, con el manguito del tamaño adecuado y lector digital, y practica la técnica con tu equipo [1].
+### Cuándo se agregan medicamentos
+
+- **140/90 o más:** se recomiendan desde el inicio, junto con los cambios de hábitos. Se prefieren dos en una sola tableta [2].
+- **Entre 130/80 y 139/89:** se usan de entrada si hay enfermedad del corazón, diabetes, enfermedad renal o riesgo alto. Si el riesgo es bajo, se intenta primero con hábitos durante tres a seis meses [2].
 
 ## Medicamentos para la hipertensión arterial
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+Cuatro grupos son la primera opción [2]:
 
-### Diuréticos tiazídicos (las «pastillas de agua»)
+| Grupo | Ejemplo | Lo que puedes notar o debes vigilar |
+|---|---|---|
+| IECA | [Enalapril](/articulos/enalapril-para-que-sirve) | Tos seca que no se quita [4] |
+| ARA II | [Losartán](/articulos/losartan-para-que-sirve) | Control de potasio y riñón [5] |
+| Calcioantagonistas | [Amlodipino](/articulos/amlodipino-para-que-sirve) | Tobillos hinchados, sofocos [6] |
+| Diuréticos tiazídicos | [Hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve) | Sodio bajo; protégete del sol y avisa de lesiones nuevas en la piel [7] |
 
-Ayudan a los riñones a eliminar sal del cuerpo, así los vasos sanguíneos no tienen que contener tanto líquido [2].
+Los betabloqueadores, como el atenolol, no son la primera elección, salvo que haya enfermedad coronaria o insuficiencia cardíaca [2]. Si ya tomas uno, no lo cortes de golpe [2].
 
-- [Hidroclorotiazida: para qué sirve, cómo se toma y efectos secundarios](/articulos/hidroclorotiazida-para-que-sirve)
+Los grupos completos y lo que no se debe mezclar están en [medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta).
 
-### Inhibidores de la enzima convertidora de angiotensina (IECA)
+### Tres reglas que evitan problemas
 
-Reducen la producción de angiotensina II y relajan los vasos sanguíneos [2].
+- **Enalapril y losartán no van juntos.** La combinación aumenta el daño [2,5].
+- **Si buscas un embarazo o ya estás embarazada, avisa hoy.** El enalapril, el losartán, el atenolol y la espironolactona deben evitarse en esa etapa [2]. Existen otras opciones. Lee sobre [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+- **Para un dolor, pregunta antes de tomar ibuprofeno o naproxeno.** Pueden restarle efecto a tu tratamiento [8].
 
-- [Enalapril: para qué sirve y por qué produce tos](/articulos/enalapril-para-que-sirve)
+## Cuándo consultar y cuándo ir a urgencias
 
-### Bloqueadores de los receptores de angiotensina II (ARA II)
+**Llama al 123** si la presión está muy alta y además hay dolor en el pecho, dificultad para respirar, confusión, cambios en la visión, convulsión o debilidad en la cara, un brazo o una pierna [9].
 
-Disminuyen la acción de la angiotensina II y relajan los vasos sanguíneos [2].
+**Si marca más de 180/120 y te sientes bien,** siéntate, espera y repite. Si sigue así, comunícate con tu médico ese mismo día. Se ajusta el tratamiento de forma ambulatoria [2]. No tomes pastillas de más para bajarla rápido. Mira qué hacer en una [crisis hipertensiva](/articulos/crisis-hipertensiva-que-hacer).
 
-- [Losartán para qué sirve, cómo se toma y efectos secundarios](/articulos/losartan-para-que-sirve)
+**Si estás embarazada, el límite es más bajo.** Una presión de 160/110 o más que se repite a los 15 minutos es una urgencia, aunque te sientas bien [2].
 
-### Bloqueadores de los canales del calcio
+**Pide cita** si tus registros en casa siguen por encima de la meta, si te mareas al ponerte de pie o si un efecto secundario te molesta. Hay alternativas; no tienes que aguantarlo ni suspenderlo.
 
-Relajan los vasos sanguíneos reduciendo el calcio que entra a las células de su pared [2].
+## Que no te falte el medicamento
 
-- [Amlodipino: para qué sirve, cómo se toma y efectos secundarios](/articulos/amlodipino-para-que-sirve)
-
-## Hipertensión arterial: el tratamiento en Colombia
-
-En Colombia, la hipertensión arterial se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con la hipertensión arterial
-
-- Antes de medirte la presión, vacía la vejiga, siéntate con la espalda apoyada, los pies en el suelo y las piernas sin cruzar, y quédate relajado al menos cinco minutos [1].
-- Anota cada medición con su fecha y su hora, y lleva el tensiómetro a tus citas para que tu equipo verifique que funciona bien [1].
-- Baja la sal: sigue la cantidad que te indique tu equipo, toma suficiente agua y suma alimentos con potasio y fibra [1].
-- Muévete al menos 150 minutos por semana, busca formas de bajar el estrés y, si fumas o consumes tabaco, deja de hacerlo [1].
-- No cambies la dosis ni suspendas el medicamento por tu cuenta, aunque la presión ya esté en la meta. Si tienes efectos secundarios, cuéntaselo a tu equipo cuanto antes para que valore un cambio [2].
-
-## Si cuidas a alguien con hipertensión arterial
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Acompaña la rutina de medición en casa y ayuda a llevar el registro: un promedio de varios días dice más que una sola cifra.
+- Pregunta en tu EPS por el programa de riesgo cardiovascular: allí te miden, te formulan y te repiten exámenes.
+- Pide la fórmula antes de que se termine la caja. Pon una alarma diez días antes.
+- Si te entregan menos de lo formulado, lo pendiente debe llegar en máximo 48 horas a tu casa o trabajo, con tu autorización [10].
+- Si no pasa, reclama en la EPS y luego en la Supersalud, 01 8000 513 700 [11].
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
+- [ ] ¿Cuál es mi meta y con qué número en casa debo llamar?
+- [ ] ¿Puedo tomar mis dos medicamentos en una sola tableta?
+- [ ] ¿Ya me hicieron creatinina, potasio y albúmina en orina?
+- [ ] ¿Puede ser que otro medicamento me esté subiendo la presión?
+- [ ] ¿Cuándo nos volvemos a ver?
 
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevo el registro de mis mediciones en casa, con la fecha y la hora de cada una.
-- [ ] Llevo mi tensiómetro para que mi equipo verifique que mide bien.
-- [ ] Sé cuál es mi meta de presión arterial y desde cuándo la tengo.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+En la [comunidad de hipertensión arterial](/comunidades/hipertension-arterial) hay personas aprendiendo a medir y a cocinar con menos sal. Si vives con alguien hipertenso, el mejor apoyo es que la olla sea la misma para todos.
 
-## Acompañamiento de Edvanta Contigo
-
-No tienes que entender todo esto en soledad.
-
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de hipertensión arterial](/comunidades/hipertension-arterial).** Para medir bien en casa, sostener el tratamiento y comer con menos sal, con acompañamiento de un químico farmacéutico.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con hipertensión arterial? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Problemas farmacoterapéuticos](/guia/problemas-farmacoterapeuticos) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿Por qué a la hipertensión le dicen «el asesino silencioso»?
+### ¿La hipertensión se cura?
 
-Porque en la mayoría de los casos no da ningún síntoma. Una persona puede llegar a tener enfermedad del corazón o problemas en los riñones sin saber que su presión estaba alta: se detecta midiéndola, no sintiéndola [1].
+Por lo general no, pero se controla con medicamentos y hábitos [1]. Cuando se conoce una causa, como la apnea del sueño o un problema hormonal, tratarla puede mejorar mucho la presión.
 
-### Si mi presión ya está normal, ¿puedo dejar el medicamento?
+### ¿Puedo dejar las pastillas si ya salgo en 120/80?
 
-No por tu cuenta. Casi siempre la presión está normal porque el medicamento está haciendo su trabajo. Nunca cambies la dosis ni dejes de tomarlo sin hablar primero con tu proveedor [2].
+No por tu cuenta. Ese número suele ser el resultado del tratamiento. Si llevas tiempo así y bajaste de peso, plantéalo en la cita.
 
-### ¿Cuál debe ser mi presión?
+### ¿Por qué me mandaron dos medicamentos si apenas empiezo?
 
-Depende de tu edad y de los problemas de salud que tengas, así que es una meta individual que acuerdas con tu proveedor. En general, una presión normal está por debajo de 120/80 mm Hg la mayoría de las veces [1].
+Porque actúan por caminos distintos y se alcanza la meta en menos tiempo. En una sola tableta es más fácil no olvidarlos [2].
 
-### ¿Es normal necesitar más de un medicamento?
+### ¿Los medicamentos para la presión dañan los riñones?
 
-Sí. Con frecuencia un solo medicamento no basta para controlar la presión y se necesitan dos o más, a veces de grupos distintos para que se complementen [2].
+Lo que más los daña es la presión alta. Con algunos se controlan potasio y creatinina al inicio y en los chequeos, para detectar cualquier cambio a tiempo [5].
 
-## Fuentes
+### ¿Tomar agua o limón baja la presión?
 
-1. MedlinePlus en español. Presión arterial alta en adultos - hipertensión (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000468.htm)
-2. MedlinePlus en español. Medicamentos antihipertensivos (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/007484.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+No reemplazan el tratamiento. Comer con menos sal y moverte sí tienen efecto demostrado [2].
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Presión arterial alta en adultos - hipertensión; [revisado el 13 feb 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000468.htm)
+2. Jones DW, Ferdinand KC, Taler SJ, Johnson HM, Shimbo D, Abdalla M, et al. 2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2025;152(11):e114-e218. doi: [10.1161/CIR.0000000000001356](https://doi.org/10.1161/CIR.0000000000001356). PMID: [40811497](https://pubmed.ncbi.nlm.nih.gov/40811497/).
+3. Cuenta de Alto Costo. Día mundial de la hipertensión 2026 [Internet]. Bogotá: CAC; 17 may 2026 [citado 31 dic 2026]. Disponible en: [cuentadealtocosto.org](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-hipertension-2026/)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: amlodipino cinfa 5 mg comprimidos [Internet]. Madrid: AEMPS; jul 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: hidroclorotiazida Normon comprimidos [Internet]. Madrid: AEMPS; dic 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/90833/FT_90833.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ibuprofeno Cinfamed 400 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en noviembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html)
+9. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Hipertensión maligna; [revisado el 1 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000491.htm)
+10. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+11. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)

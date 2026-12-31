@@ -49,28 +49,31 @@ Según la ficha técnica europea, el losartán está indicado en [1]:
 
 El losartán tiene dos ensayos pivotales que marcaron su lugar en la práctica:
 
+- LIFE: hipertensión con hipertrofia ventricular izquierda.
+- RENAAL: nefropatía diabética.
+
 La presión arterial bajó de forma similar en los dos grupos. Después de 4,8 años, el losartán redujo el objetivo combinado de muerte cardiovascular, accidente cerebrovascular e infarto de miocardio en un 13 % frente a atenolol, y el accidente cerebrovascular en un 25 % [2].
 
 Un matiz importante: en el subgrupo de pacientes de raza negra, el losartán no mostró el mismo beneficio frente a atenolol y el riesgo de eventos fue mayor. Los resultados de LIFE no se pueden extrapolar sin más a todos los pacientes [1,2].
 
 ## Situación regulatoria
 
-- Colombia: el CUM registra múltiples presentaciones de losartán, solo y en combinación con hidroclorotiazida, de distintos titulares [4].
+- Colombia: el CUM registra múltiples presentaciones de losartán, solo y en combinación con hidroclorotiazida, de distintos titulares [3].
 - Unión Europea: el losartán está autorizado para las indicaciones descritas en la ficha técnica [1].
 - Estados Unidos: la FDA tiene etiquetas vigentes de losartán y de sus combinaciones; las indicaciones pueden variar respecto a Europa [1].
 
-La disponibilidad de genéricos hace que el precio varíe; la equivalencia terapéutica entre presentaciones autorizadas es responsabilidad del regulador, no del mostrador [4].
+La disponibilidad de genéricos hace que el precio varíe; la equivalencia terapéutica entre presentaciones autorizadas es responsabilidad del regulador, no del mostrador [3].
 
 ## Atención farmacéutica
 
-Con el losartán, la atención farmacéutica se centra en la indicación, la función renal, el potasio y la adherencia. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [5].
+Con el losartán, la atención farmacéutica se centra en la indicación, la función renal, el potasio y la adherencia. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [4].
 
 | Necesidad | Qué revisar con el losartán |
 | --- | --- |
 | Indicación | Hipertensión confirmada, nefropatía diabética, insuficiencia cardíaca o hipertrofia ventricular izquierda; descartar embarazo y duplicaciones [1] |
 | Efectividad | Presión en consultorio y en casa, tiempo desde el inicio, adherencia y combinación actual [1] |
 | Seguridad | Potasio, creatinina, presión, síntomas de hipotensión, tos, angioedema y medicamentos que retienen potasio [1] |
-| Adherencia | Costo, número de tabletas, horario, creencias y efectos adversos [5] |
+| Adherencia | Costo, número de tabletas, horario, creencias y efectos adversos [4] |
 
 | Categoría de PRF | Situación típica | Intervención |
 | --- | --- | --- |
@@ -78,17 +81,17 @@ Con el losartán, la atención farmacéutica se centra en la indicación, la fun
 | Medicamento inefectivo | No alcanza la meta a pesar de una dosis adecuada y buena adherencia | Revisar la combinación y remitir para un cambio [1] |
 | Reacción adversa | Hiperpotasemia, deterioro renal o hipotensión | Ajustar dosis, revisar interacciones y remitir [1] |
 | Reacción adversa | Angioedema | Suspender de inmediato y no reintroducir [1] |
-| Incumplimiento | Suspensión por costo, olvido o por sentirse bien | Simplificar el esquema y explicar el objetivo [5] |
+| Incumplimiento | Suspensión por costo, olvido o por sentirse bien | Simplificar el esquema y explicar el objetivo [4] |
 | Farmacoterapia innecesaria | Duplicación con otro ARA-II o con un IECA | Detectar y comunicar al prescriptor [1] |
 
 ## Experiencia farmacoterapéutica
 
-La forma en que la persona vive el medicamento explica muchos abandonos que la fórmula no muestra [5,6].
+La forma en que la persona vive el medicamento explica muchos abandonos que la fórmula no muestra [4,5].
 
 - El miedo a que “el losartán dañe el riñón”: conviene explicar que el control de la presión y la proteinuria protegen el riñón, y que la creatinina se vigila precisamente para ajustar el tratamiento [1].
 - La idea de que “si me siento bien, no lo necesito”: la hipertensión no duele y el beneficio se ve a largo plazo [1].
 - El temor a la tos: el losartán produce menos tos que los IECA, pero no está exento de otros efectos [1].
-- El costo y la desconfianza hacia los genéricos: revisar la equivalencia y el precio sin descalificar la marca [4].
+- El costo y la desconfianza hacia los genéricos: revisar la equivalencia y el precio sin descalificar la marca [3].
 - La automedicación con antiinflamatorios, descongestionantes o suplementos de potasio, que pueden subir la presión o el potasio [1].
 
 ## Cómo convertir la monografía en seguimiento
@@ -118,3 +121,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Losartán](/vademecum/losartan), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Losartán Cinfa 50 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html](https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html)
+2. Dahlöf B, Devereux RB, Kjeldsen SE, Julius S, Beevers G, de Faire U, et al. Cardiovascular morbidity and mortality in the Losartan Intervention For Endpoint reduction in hypertension study (LIFE): a randomised trial against atenolol. Lancet. 2002;359(9311):995-1003. doi: [10.1016/S0140-6736(02)08089-3](https://doi.org/10.1016/S0140-6736%2802%2908089-3). PMID: [11937178](https://pubmed.ncbi.nlm.nih.gov/11937178/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

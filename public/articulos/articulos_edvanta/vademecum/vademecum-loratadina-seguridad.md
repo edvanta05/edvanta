@@ -38,6 +38,8 @@ La seguridad de Loratadina se lee junto a su clase (Antihistamínico H1 de segun
 
 Contraindicada en hipersensibilidad al principio activo o a los excipientes. Contiene lactosa [1].
 
+Advertencias: evaluar su uso en insuficiencia hepática grave y suspenderla al menos 48 horas antes de las pruebas cutáneas de alergia, porque puede falsear el resultado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -52,13 +54,13 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 ## Reacciones adversas
 
-La monografía describe las reacciones adversas en su sección específica.
+Las más frecuentes en adultos fueron somnolencia (1,2 %), cefalea (0,6 %), aumento del apetito (0,5 %) e insomnio (0,1 %); en niños, cefalea, nerviosismo y fatiga. Muy raras: hipersensibilidad con angioedema y anafilaxia, mareo, convulsión, taquicardia, palpitación, función hepática anormal, erupción y alopecia. También puede aumentar el peso [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: evitar como precaución [1].
+- Embarazo: más de 1.000 embarazos expuestos no mostraron malformaciones ni toxicidad fetal; aun así, es preferible evitarla como precaución [1].
 - Lactancia: pasa a la leche; no se recomienda [1].
 
 ## Cómo documentar una señal de seguridad
@@ -88,3 +90,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Loratadina](/vademecum/loratadina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Clarityne 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/58518/FT_58518.html](https://cima.aemps.es/cima/dochtml/ft/58518/FT_58518.html)

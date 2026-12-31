@@ -1,175 +1,156 @@
-La penicilina benzatínica es una penicilina de acción prolongada que se administra por inyección intramuscular. Se usa sobre todo para la sífilis y para prevenir la fiebre reumática. No se toma por vía oral y no debe administrarse por vía intravenosa.
+La penicilina benzatínica es un antibiótico inyectable de efecto prolongado. Sirve sobre todo para tratar la sífilis, algunas infecciones de garganta por estreptococo y para prevenir nuevos ataques de fiebre reumática [1]. Se aplica en el músculo, nunca en la vena. Necesita fórmula médica y personal de salud que sepa atender una reacción alérgica.
 
 > **En resumen**
-> - Una sola inyección intramuscular mantiene niveles durante días o semanas.
-> - Es el tratamiento de elección para la sífilis en la mayoría de las etapas.
-> - También se usa para prevenir la fiebre reumática.
-> - No se inyecta por vía intravenosa.
-> - Puede causar dolor en el sitio de la inyección y una reacción de Jarisch-Herxheimer al inicio del tratamiento de la sífilis.
+> - Es el tratamiento de primera elección de la sífilis temprana, con una sola aplicación [2].
+> - Es el único que la OMS recomienda para la sífilis en el embarazo [2].
+> - Está contraindicada si eres alérgico a la penicilina [1].
+> - Aplicada en la vena por error puede causar la muerte [3].
+> - Un poco de fiebre en las primeras 24 horas del tratamiento de la sífilis puede ser una reacción esperada [4].
 
 ## ¿Qué es la penicilina benzatínica?
 
-La penicilina benzatínica es una sal de depósito de penicilina G que se administra por vía intramuscular. Mantiene concentraciones durante días o semanas y es el tratamiento de elección para la sífilis y la profilaxis de la fiebre reumática. Sus riesgos principales son la anafilaxia, la reacción de Jarisch-Herxheimer y las reacciones locales. La atención farmacéutica incluye verificar la alergia, la vía, la dosis, la adherencia a la profilaxis y la educación sobre la sífilis y sus parejas.
+Es una forma de penicilina que el músculo va soltando poco a poco. Por eso una sola inyección actúa durante días o semanas, aunque con niveles bajos en la sangre [3].
+
+Eso la hace útil contra bacterias muy sensibles, como las que causan la sífilis y la faringitis por estreptococo. No sirve contra los virus ni para infecciones graves que necesitan niveles altos.
+
+También la verás escrita como penicilina G benzatínica o bencilpenicilina benzatina.
 
 ## ¿Para qué sirve la penicilina benzatínica?
 
-Está indicada en:
+Según su ficha técnica, está indicada para [1]:
 
-- Sífilis primaria, secundaria y latente, según el esquema indicado por el médico.
-- Sífilis tardía benigna y neurosífilis, en esquemas específicos.
-- Prevención de la fiebre reumática recurrente en pacientes con antecedente de fiebre reumática.
-- Algunas infecciones estreptocócicas, cuando se requiere una penicilina de acción prolongada.
+- Tratar la sífilis primaria, secundaria y latente.
+- Tratar la faringitis y la amigdalitis por bacterias sensibles.
+- Tratar la erisipela, una infección de la piel.
+- Prevenir nuevos ataques de fiebre reumática.
 
-No se usa para infecciones virales ni para infecciones que requieren penicilina intravenosa en dosis altas.
-
-## Cómo funciona
-
-La penicilina benzatínica es una sal de penicilina G que se absorbe lentamente desde el músculo. Libera penicilina durante un período prolongado, lo que mantiene concentraciones útiles y permite esquemas de una inyección o de inyecciones espaciadas. Inhibe la síntesis de la pared bacteriana y es bactericida frente a *Treponema pallidum* y estreptococos sensibles.
-
-La penicilina G se une a las proteínas fijadoras de penicilina e inhibe la transpeptidación del peptidoglucano. La bacteria se lisa y muere; el efecto es bactericida y depende del tiempo por encima de la CMI.
-
-Es activa frente a Treponema pallidum, Streptococcus pyogenes y otros estreptococos sensibles. No cubre estafilococos productores de penicilinasa ni gramnegativos.
-
-## Cuánto tarda en hacer efecto
-
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Intramuscular; liberación lenta desde el depósito  |
-| Concentración máxima | A las 12 a 24 horas de la inyección  |
-| Unión a proteínas | Alta  |
-| Metabolismo | Hepático parcial  |
-| Semivida | La sal de depósito mantiene niveles detectables durante 2 a 4 semanas  |
-| Eliminación | Renal  |
-
-## Efectos secundarios
-
-- Dolor, inflamación y endurecimiento en el sitio de la inyección.
-- Fiebre, escalofríos, malestar y dolor de cabeza.
-- Erupción cutánea, urticaria y picazón.
-- Reacción de Jarisch-Herxheimer: fiebre, escalofríos, dolor muscular y taquicardia en las primeras horas del tratamiento de la sífilis; suele ser autolimitada.
-- Raros pero graves: anafilaxia, reacciones cutáneas graves, convulsiones por dosis altas o insuficiencia renal, y reacción de Hoigné (ansiedad, alucinaciones y alteraciones del ritmo cardiaco por inyección accidental en un vaso).
-
-Las más frecuentes son dolor, inflamación y endurecimiento en el sitio de la inyección.
-
-- Frecuentes: dolor local, fiebre, malestar y cefalea.
-- Poco frecuentes: urticaria, rash y reacción de Jarisch-Herxheimer.
-- Raras: anafilaxia, reacción de Hoigné, convulsiones, neuropatía y reacciones cutáneas graves.
-
-## Interacciones
-
-| Medicamento | Qué puede pasar |
-|---|---|
-| Warfarina | Puede alterar el INR; controlar  |
-| Metotrexato | Aumenta su toxicidad  |
-| Probenecid | Aumenta y prolonga la concentración de penicilina  |
-| Tetraciclinas y cloranfenicol | Pueden antagonizar el efecto  |
-| Aminoglucósidos | No se mezclan en la misma jeringa; pueden inactivarse  |
-
-| Medicamento | Efecto | Qué hacer |
-| --- | --- | --- |
-| Warfarina | Puede alterar el INR | Controlar el INR  |
-| Metotrexato | Aumenta su toxicidad | Vigilar y ajustar  |
-| Probenecid | Aumenta y prolonga la penicilina | Considerar la interacción  |
-| Tetraciclinas y cloranfenicol | Posible antagonismo | Evitar combinaciones innecesarias  |
-| Aminoglucósidos | No mezclar en la misma jeringa | Administrar por separado  |
-
-## Quién no debe tomarlo
-
-- Alergia a la penicilina o a otros betalactámicos.
-- Antecedente de anafilaxia con penicilina.
-- Insuficiencia renal grave: puede requerir ajuste.
-- Embarazo: es el tratamiento de elección para la sífilis en el embarazo, con supervisión médica.
-- Lactancia: compatible; vigilar diarrea o candidiasis en el bebé.
-
-Contraindicaciones:
-
-- Hipersensibilidad a penicilina o a otros betalactámicos.
-- Antecedente de anafilaxia con penicilina.
-
-Advertencias: anafilaxia, reacción de Jarisch-Herxheimer, reacción de Hoigné por inyección intravascular accidental, neurotoxicidad con dosis altas o insuficiencia renal, y dolor local intenso.
-
-## Embarazo, lactancia y niños
-
-La penicilina benzatínica es el tratamiento de elección para la sífilis en el embarazo, porque previene la sífilis congénita. Pasa a la leche en pequeñas cantidades y se considera compatible con la lactancia. Si hay alergia, el médico debe evaluar la desensibilización o una alternativa.
-
-- Embarazo: es el tratamiento de elección para la sífilis y previene la sífilis congénita.
-- Lactancia: pasa en pequeñas cantidades y se considera compatible; vigilar diarrea o candidiasis en el bebé.
-- Fertilidad: no se han descrito efectos adversos.
+**No es el tratamiento de la neurosífilis,** es decir, la que llega al cerebro, los ojos o los oídos. En ese caso se usa otra penicilina, por la vena [4].
 
 ## Cómo se administra
 
-La dosis y el intervalo los define el médico. Como referencia:
+La aplica personal de salud, con una inyección profunda en el glúteo [3]. El médico define la dosis. Estos son los esquemas de referencia para adultos:
 
-| Indicación | Esquema orientativo en adultos |
-|---|---|
-| Sífilis primaria, secundaria o latente temprana | 2,4 millones de unidades intramusculares en dosis única |
-| Sífilis latente tardía o de duración desconocida | 2,4 millones de unidades intramusculares una vez por semana durante 3 semanas |
-| Neurosífilis | Dosis y esquema hospitalario según el protocolo; no se sustituye por la pauta ambulatoria |
-| Profilaxis de fiebre reumática | 1,2 millones de unidades intramusculares cada 3 a 4 semanas |
+| Indicación | Esquema |
+| --- | --- |
+| Sífilis primaria, secundaria o latente temprana | 2.400.000 unidades, una sola vez [4] |
+| Sífilis latente tardía o de tiempo desconocido | 2.400.000 unidades cada semana, por 3 semanas [4] |
+| Faringitis o amigdalitis por estreptococo | 1.200.000 unidades, una sola vez [1] |
+| Prevención de la fiebre reumática | 1.200.000 unidades cada 3 a 4 semanas [1] |
 
-- Se administra por inyección intramuscular profunda, generalmente en el glúteo.
-- No se administra por vía intravenosa.
-- Antes de la inyección se debe preguntar por alergia a la penicilina.
-- En la sífilis, las parejas sexuales también deben evaluarse y tratarse.
+**Antes de la inyección** di si has tenido ronchas, hinchazón o ahogo con penicilina, amoxicilina o cefalosporinas. Algunos productos traen derivados de soya o maní: avisa si eres alérgico a ellos [1].
+
+**Después** quédate en el servicio de salud el tiempo que te indiquen. Las reacciones graves suelen empezar pronto.
+
+**No dejes pasar las citas.** En la sífilis tardía y en la fiebre reumática la protección depende de recibir todas las dosis a tiempo.
+
+## Cuánto tarda en hacer efecto
+
+Se libera lentamente desde el músculo. En la sífilis, los síntomas pueden desaparecer sin tratamiento aunque la infección siga [2], así que verte bien no demuestra que ya estás curado. Eso se confirma con los exámenes de sangre de control que te ordene el médico.
+
+En la fiebre reumática no se siente un efecto: su función es evitar otro ataque.
+
+## Efectos secundarios
+
+- **Los más comunes:** dolor y sensibilidad en el sitio de la inyección. En un ensayo los tuvo el 76 % de quienes recibieron una dosis [5].
+- **Frecuentes:** náuseas, diarrea e infección por hongos [1].
+- **Raros y graves:** reacción alérgica severa, reacciones de la piel, convulsiones y diarrea severa por *Clostridioides difficile* [1]. Esta última puede aparecer hasta dos meses después o más [3].
+
+**Reacción de Jarisch-Herxheimer.** Al empezar el tratamiento de la sífilis puedes tener fiebre, dolor de cabeza y dolor muscular en las primeras 24 horas. No es una alergia a la penicilina [4]. Si estás embarazada y te pasa, o si tienes contracciones o el bebé se mueve menos, ve a urgencias [4].
+
+**Llama a la línea 123** si hay ahogo, hinchazón de la cara o la garganta, ronchas por todo el cuerpo, desmayo o confusión. Pide atención inmediata si la pierna queda fría, pálida, morada o sin fuerza después de la inyección: es muy raro, pero puede ser un daño de los vasos o los nervios [3].
+
+## Interacciones
+
+| Medicamento | Qué puede pasar | Qué hacer |
+| --- | --- | --- |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) | Más efecto anticoagulante y riesgo de sangrado [1] | Controlar el INR |
+| Metotrexato | Puede aumentar su toxicidad [1] | Evitar la combinación si es posible |
+| [Doxiciclina](/articulos/doxiciclina-para-que-sirve) y otras tetraciclinas | Pueden restarle efecto a la penicilina [3] | Evitar usarlas juntas |
+| Probenecid | Sube y prolonga los niveles de penicilina [3] | Avisar al médico |
+
+## Quién no debe recibirla
+
+Está contraindicada si [1]:
+
+- Eres alérgico a la penicilina, por ejemplo a la amoxicilina o la dicloxacilina.
+- Has tenido una reacción inmediata o grave a una cefalosporina: el médico debe evaluarlo antes.
+- Eres alérgico a la soya o al maní, si el producto los contiene.
+
+Avisa si tienes asma, muchas alergias o una enfermedad del riñón, porque puede necesitarse otra dosis o más vigilancia.
+
+Muchas personas creen ser alérgicas y no lo son. Si no estás seguro, cuéntale al médico qué te pasó, hace cuánto y con qué medicamento.
+
+## Embarazo, lactancia y niños
+
+- **Embarazo:** la sífilis sin tratamiento puede causar la muerte del bebé o sífilis congénita. La penicilina benzatínica es el único medicamento que previene el contagio de la madre al bebé [2].
+- **Embarazo y alergia:** se recomienda la desensibilización, un proceso en el hospital que permite recibir la penicilina de forma segura [4].
+- **Lactancia:** pasa a la leche [1]. Consulta si el bebé tiene diarrea, hongos en la boca o ronchas.
+- **Niños:** se usa, con dosis según el peso [1].
+
+## Sífilis: también hay que tratar a la pareja
+
+Las parejas sexuales deben saberlo y ser evaluadas. Quien tuvo contacto sexual en los 90 días antes del diagnóstico de una sífilis temprana debe tratarse, incluso si su examen sale negativo [4].
+
+Evita las relaciones sexuales hasta que el médico te diga que es seguro. Haber tenido sífilis no te protege: puedes volver a infectarte.
 
 ## Penicilina benzatínica en Colombia
 
-El CUM del INVIMA registra penicilina benzatínica en polvo para suspensión inyectable. Es un medicamento de uso institucional y requiere fórmula médica y personal entrenado para la administración.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 8 registros sanitarios vigentes y activos, todos en polvo para inyección, de 1.200.000 y 2.400.000 unidades [6].
 
 ## Qué dice la evidencia
 
-La penicilina benzatínica sigue siendo el estándar para la sífilis porque mantiene concentraciones treponemicidas durante el tiempo necesario y previene la transmisión maternoinfantil.
-
-En la profilaxis de la fiebre reumática, las inyecciones cada 3 a 4 semanas reducen las recurrencias y la progresión de la valvulopatía.
-
-La adherencia a la profilaxis es un determinante mayor de la eficacia; la atención farmacéutica puede mejorar el cumplimiento y la continuidad.
-
-- Es un medicamento de uso institucional y requiere personal entrenado.
+- **Sífilis temprana:** en un ensayo con 249 personas, una dosis funcionó igual de bien que tres [5].
+- **Prevención de la fiebre reumática:** una revisión Cochrane encontró que la inyección probablemente evita más recaídas que los antibióticos por boca [7].
+- **Daño leve de las válvulas por fiebre reumática en niños:** a los 2 años avanzó en el 0,8 % de quienes recibieron la inyección y en el 8,2 % de quienes no [8].
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si te salen llagas en los genitales, la boca o el ano, aunque no duelan, o ronchas en las palmas y las plantas: así puede empezar la sífilis [2]. También si tuviste relaciones con alguien que tiene sífilis.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Consulta el mismo día si la fiebre dura más de 24 horas, si el sitio de la inyección se pone rojo, caliente o con pus, o si tienes diarrea con sangre.
 
 ## Para profesionales
 
-La penicilina benzatínica se estudia en la clase [Penicilinas: tipos y usos](/articulos/penicilinas-tipos-y-usos) y en [Betalactámicos: clasificación](/articulos/betalactamicos-clasificacion). El grupo [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio) reúne las monografías relacionadas. Para la sífilis y la fiebre reumática, revisa las guías nacionales y el curso *Stewardship Farmacéutico: PROA*.
+La [monografía de penicilina benzatínica](/vademecum/penicilina-benzatinica) trae las indicaciones, la administración y la atención farmacéutica. Para comparar el grupo, lee [penicilinas: tipos y usos](/articulos/penicilinas-tipos-y-usos).
 
 ## Preguntas frecuentes
 
 ### ¿La penicilina benzatínica duele?
 
-Sí, la inyección intramuscular puede doler y dejar una zona sensible. El dolor suele mejorar en pocos días.
+Sí. El dolor y la sensibilidad en el sitio son muy comunes [5] y suelen mejorar en pocos días. Pregunta en el servicio qué puedes tomar si te molesta mucho.
 
 ### ¿Puedo recibirla si soy alérgico a la penicilina?
 
-No sin evaluación médica. La alergia debe verificarse antes de la inyección; en algunos casos se requiere desensibilización.
+No sin evaluación médica. La alergia es una contraindicación [1]. Según tu caso, el médico puede usar otro antibiótico o hacer una desensibilización en el hospital.
 
-### ¿Cuánto dura el efecto?
+### ¿Cuánto dura el efecto de la penicilina benzatínica?
 
-Depende de la dosis y de la indicación. En la profilaxis de fiebre reumática se repite cada 3 o 4 semanas.
+Actúa durante días o semanas. Por eso en la sífilis temprana basta una dosis [4] y en la fiebre reumática se repite cada 3 a 4 semanas [1].
 
 ### ¿Es normal tener fiebre después de la inyección?
 
-Puede ser parte de la reacción de Jarisch-Herxheimer en el tratamiento de la sífilis. Si la fiebre es alta, hay dificultad para respirar o una erupción grave, busca atención urgente.
+En el tratamiento de la sífilis puede ser la reacción de Jarisch-Herxheimer, en las primeras 24 horas [4]. Si la fiebre dura más, hay ahogo o aparecen ronchas, busca atención.
+
+### ¿Por cuántos años se aplica para la fiebre reumática?
+
+Depende de si el corazón quedó afectado. La ficha técnica habla de al menos 5 años o hasta los 21 años de edad, y de más tiempo si hay daño del corazón [1]. Tu cardiólogo define cuándo parar.
 
 ## Artículos relacionados
 
-- [Monografía de Penicilina benzatínica en el vademécum](/vademecum/penicilina-benzatinica)
 - [Penicilinas: tipos y usos](/articulos/penicilinas-tipos-y-usos)
-- [Betalactámicos: clasificación](/articulos/betalactamicos-clasificacion)
+- [Dicloxacilina: para qué sirve](/articulos/dicloxacilina-para-que-sirve)
+- [Uso racional de antibióticos y resistencia](/articulos/antibioticos-uso-racional-resistencia)
 
-## Fuentes
+## Referencias
 
-1. DailyMed. Bicillin L-A (penicillin G benzathine) injection, suspension. [Ver fuente](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16)
-2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023. [Ver fuente](https://www.who.int/publications/i/item/9789240080379)
-3. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 13-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-
-- National Library of Medicine (US). DailyMed: Bicillin L-A (penicillin G benzathine) injection, suspension [Internet]. Bethesda (MD): NLM; [actualizado 12 dic 2024; citado 12 nov 2026]. Disponible en: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16
-- Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: https://www.who.int/publications/i/item/9789240080379
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Benzetacil 1.200.000 UI polvo y disolvente para suspensión inyectable (bencilpenicilina benzatina) [Internet]. Madrid: AEMPS; actualizada en junio de 2023 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/55835/FT_55835.html)
+2. Organización Mundial de la Salud. Sífilis [Internet]. Ginebra: OMS; 29 de mayo de 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/syphilis)
+3. National Library of Medicine (US). DailyMed: Bicillin L-A (penicillin G benzathine injectable suspension) [Internet]. Bethesda (MD): NLM; actualizada en junio de 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16)
+4. Workowski KA, Bachmann LH, Chan PA, Johnston CM, Muzny CA, Park I, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187. doi: [10.15585/mmwr.rr7004a1](https://doi.org/10.15585/mmwr.rr7004a1). PMID: [34292926](https://pubmed.ncbi.nlm.nih.gov/34292926/).
+5. Hook EW 3rd, Dionne JA, Workowski K, McNeil CJ, Taylor SN, Batteiger TA, et al. One Dose versus Three Doses of Benzathine Penicillin G in Early Syphilis. N Engl J Med. 2025;393(9):869-878. doi: [10.1056/NEJMoa2401802](https://doi.org/10.1056/NEJMoa2401802). PMID: [40902161](https://pubmed.ncbi.nlm.nih.gov/40902161/).
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+7. Bray JJ, Thompson S, Seitler S, Ali SA, Yiu J, Salehi M, et al. Long-term antibiotic prophylaxis for prevention of rheumatic fever recurrence and progression to rheumatic heart disease. Cochrane Database Syst Rev. 2024;9(9):CD015779. doi: [10.1002/14651858.CD015779](https://doi.org/10.1002/14651858.CD015779). PMID: [39312290](https://pubmed.ncbi.nlm.nih.gov/39312290/).
+8. Beaton A, Okello E, Rwebembera J, Grobler A, Engelman D, Alepere J, et al. Secondary Antibiotic Prophylaxis for Latent Rheumatic Heart Disease. N Engl J Med. 2022;386(3):230-240. doi: [10.1056/NEJMoa2102074](https://doi.org/10.1056/NEJMoa2102074). PMID: [34767321](https://pubmed.ncbi.nlm.nih.gov/34767321/).
 
 ## Sobre este artículo
 

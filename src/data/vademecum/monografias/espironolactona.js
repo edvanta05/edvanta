@@ -43,6 +43,7 @@ export default crearMonografia({
     T(['Indicación', 'Dosis'], [
       ['Hipertensión esencial', '50 a 100 mg al día; hasta 200 mg, en intervalos de 2 semanas [FT]'],
       ['Insuficiencia cardiaca grave', '25 mg una vez al día si el potasio y la creatinina lo permiten; puede subir a 50 mg [FT]'],
+      ['Persona mayor o insuficiencia renal leve', '25 mg al día; en días alternos según la función renal, y solo con potasio menor de 5,0 mmol/l [FT]'],
     ]),
     { barras: {
       titulo: 'Dosis diaria según la indicación (mg)',
@@ -65,9 +66,13 @@ export default crearMonografia({
     ['IECA, ARA-II', 'Hiperpotasemia', 'Vigilar potasio [FT]'],
     ['AINE', 'Hiperpotasemia y menos efecto', 'Evitar o vigilar [FT]'],
     ['Eplerenona', 'Doble bloqueo de la aldosterona', 'Contraindicado [FT]'],
+    ['Trimetoprim-sulfametoxazol', 'Hiperpotasemia que puede ser grave', 'Evitar o controlar el potasio de cerca; consultar otra opción [FT]'],
+    ['Mitotano', 'Puede reducir los niveles de mitotano', 'No usar juntos [FT]'],
+    ['Abiraterona', 'Puede aumentar el antígeno prostático en cáncer de próstata', 'No se recomienda [FT]'],
+    ['Litio y digoxina', 'Aumenta el riesgo de toxicidad por litio y la semivida de la digoxina', 'Controlar los niveles [FT]'],
   ])],
-  adversas: ['La ginecomastia es la más frecuente, sobre todo en tratamientos de 2 a 7 meses; con dosis de hasta 100 mg aparece en el 13 % y suele revertir al suspender [FT].'],
-  embarazo: [L(['Embarazo: datos limitados; toxicidad reproductiva en animales por su efecto antiandrogénico [FT].'])],
+  adversas: ['La ginecomastia es la más frecuente, sobre todo en tratamientos de 2 a 7 meses; con dosis de hasta 100 mg aparece en el 13 % y suele revertir al suspender [FT]. La hiperpotasemia también es muy frecuente. Las reacciones cutáneas graves (síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, DRESS) y la agranulocitosis se han descrito: obligan a suspender y consultar de urgencia [FT].'],
+  embarazo: [L(['Embarazo: no debe usarse, salvo que el beneficio justifique el riesgo; hay datos limitados y toxicidad reproductiva en animales por su efecto antiandrogénico [FT].', 'Lactancia: no debe usarse; su metabolito activo, la canrenona, pasa a la leche materna. Se decide entre interrumpir la lactancia o el tratamiento [FT].'])],
   evidencia: [
     'Su pauta en la insuficiencia cardiaca grave proviene del estudio RALES, citado en la ficha técnica, con controles de potasio y creatinina [FT].',
     { triangulo: {

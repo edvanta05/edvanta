@@ -38,14 +38,16 @@ La seguridad de Desloratadina se lee junto a su clase (Antihistamínico H1 de se
 
 Contraindicada en hipersensibilidad a la desloratadina, a los excipientes o a la loratadina [1].
 
+Precaución en insuficiencia renal grave y en personas con antecedentes personales o familiares de crisis convulsivas; si aparece una crisis, valorar suspenderla [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Eritromicina, ketoconazol | Estudiados en ensayos de interacción | Vigilar [1] |
-| Alcohol | Estudiado en ensayos de interacción | Prudencia hasta conocer la respuesta [1] |
+| Eritromicina, ketoconazol | Sin interacción clínicamente relevante en los ensayos | No requiere ajuste [1] |
+| Alcohol | No aumentó su efecto en un ensayo, pero hay casos de intolerancia e intoxicación | Precaución [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -87,3 +89,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Desloratadina](/vademecum/desloratadina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Aerius 5 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/00160009/FT_00160009.html](https://cima.aemps.es/cima/dochtml/ft/00160009/FT_00160009.html)

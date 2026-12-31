@@ -1,7 +1,7 @@
-El ipilimumab es una inmunoterapia: un anticuerpo monoclonal que bloquea el CTLA-4. Sirve para tratar el melanoma y, junto con nivolumab, el cáncer de riñón, de pulmón, el mesotelioma, el cáncer de esófago y el hepatocelular. Sus efectos inmunológicos, sobre todo en el intestino, son más frecuentes que con los anti-PD-1.
+El ipilimumab es una inmunoterapia: un anticuerpo monoclonal que bloquea el CTLA-4. Sirve para tratar el melanoma y, junto con nivolumab, el cáncer de riñón, de pulmón, el mesotelioma, el cáncer de esófago, el hepatocelular y algunos colorrectales. Sus efectos inmunológicos, sobre todo en el intestino, son más frecuentes que con los anti-PD-1.
 
 > **En resumen**
-> - Sirve para tratar el melanoma y, junto con nivolumab, el cáncer de riñón, de pulmón, el mesotelioma, el cáncer de esófago y el hepatocelular.
+> - Sirve para tratar el melanoma y, junto con nivolumab, el cáncer de riñón, de pulmón, el mesotelioma, el cáncer de esófago, el hepatocelular y algunos colorrectales.
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la diarrea, la erupción y el picor, entre otros.
@@ -11,8 +11,8 @@ El ipilimumab es una inmunoterapia: un anticuerpo monoclonal que bloquea el CTLA
 
 Según su ficha técnica, el ipilimumab está indicado para [1]:
 
-- Melanoma avanzado, solo o con nivolumab
-- Carcinoma de células renales, cáncer de pulmón no microcítico, mesotelioma pleural, carcinoma escamoso de esófago y carcinoma hepatocelular, con nivolumab según la ficha técnica
+- Melanoma avanzado en adultos y adolescentes desde los 12 años, solo o con nivolumab
+- Carcinoma de células renales, cáncer de pulmón no microcítico, mesotelioma pleural, carcinoma escamoso de esófago, carcinoma hepatocelular y cáncer colorrectal con dMMR o MSI-H, con nivolumab según la ficha técnica
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -53,6 +53,7 @@ Busca atención de inmediato si tienes [1]:
 - Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
 - Erupción extensa, ampollas o llagas en la boca
 - Más deposiciones de lo habitual, aunque sean pocas: la colitis puede avanzar rápido
+- Debilidad muscular, hormigueo que avanza, párpados caídos, confusión o rigidez de cuello
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -61,6 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Los efectos inmunológicos pueden aparecer semanas o meses después de una dosis, incluso al terminar: avisa siempre que recibiste inmunoterapia [1].
 - Lleva contigo la tarjeta de información para el paciente [1].
 - Te harán controles de hígado, riñón y tiroides [1].
+- Avisa si tienes un órgano trasplantado: el ipilimumab puede aumentar el riesgo de rechazo [1].
 
 ## Embarazo y lactancia
 
@@ -97,7 +99,7 @@ Consulta la [monografía de ipilimumab](/vademecum/ipilimumab) del vademécum de
 
 ### ¿Ipilimumab y nivolumab juntos?
 
-Sí, en varios tumores se combinan. La combinación es más eficaz en algunos casos, pero tiene más efectos inmunológicos.
+Sí, en varios tumores se combinan. La combinación causa más efectos inmunológicos, así que la vigilancia es más estrecha.
 
 ### ¿Por qué me preguntan tanto por la diarrea?
 
@@ -107,7 +109,7 @@ Porque la colitis es uno de sus efectos más importantes y tratarla a tiempo evi
 
 Es un receptor que frena a los linfocitos T. El ipilimumab lo bloquea para activar la respuesta contra el tumor.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Yervoy 5 mg/ml concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/11698001/FT_11698001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Yervoy 5 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/11698001/FT_11698001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

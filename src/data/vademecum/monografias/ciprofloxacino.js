@@ -49,25 +49,37 @@ export default {
     { id: 'posologia', titulo: 'Posología', bloques: [
       { lista: [
         'Cistitis aguda no complicada: 250 a 500 mg dos veces al día durante 3 días; en mujeres premenopáusicas puede usarse una dosis única de 500 mg [1].',
+        'Pielonefritis aguda no complicada y cistitis complicada: 500 mg dos veces al día durante 7 días [1].',
+        'Insuficiencia renal: con depuración de 30 a 60 ml/min, 250 a 500 mg cada 12 horas; por debajo de 30 ml/min, 250 a 500 mg cada 24 horas [1].',
         'Las demás indicaciones tienen dosis y duraciones propias en la ficha técnica [1].',
         'Si no hay mejoría a los 3 días, replantear el tratamiento [1].',
         'Separarlo 1 a 2 horas antes o 4 horas después de cationes multivalentes; no tomarlo con lácteos ni jugos enriquecidos con minerales [1].',
       ] },
     ] },
     { id: 'contraindicaciones-y-advertencias', titulo: 'Contraindicaciones y advertencias', bloques: [
-      'Contraindicado con hipersensibilidad a quinolonas y junto con tizanidina [1].',
+      'Contraindicado con hipersensibilidad a quinolonas y junto con tizanidina. Debe evitarse en quien ya tuvo una reacción grave con una quinolona [1].',
       { lista: [
         'Reacciones graves, incapacitantes, prolongadas y potencialmente irreversibles en tendones, articulaciones, nervios, psiquis y sentidos [1].',
         'Tendinitis y rotura de tendones, desde las primeras 48 horas y hasta meses después; más riesgo en ancianos, insuficiencia renal, trasplante y uso de corticoides [1].',
+        'Ante el primer signo de tendinitis (dolor o hinchazón), suspenderlo y no usar corticoides [1].',
         'Aneurisma y disección aórticos, y regurgitación valvular cardiaca [1].',
+        'Dolor repentino en el abdomen, el pecho o la espalda, falta de aire o palpitaciones nuevas: acudir de inmediato a urgencias [1].',
         'Prolongación del QT y torsade de pointes [1].',
         'Disglucemias: hipoglucemia e hiperglucemia [1].',
+        'Puede desencadenar convulsiones; precaución en epilepsia y en miastenia grave, que puede empeorar [1].',
+        'Diarrea grave o persistente, incluso semanas después: sospechar colitis asociada a antibióticos [1].',
+        'Evitar en la deficiencia de glucosa-6-fosfato deshidrogenasa, por riesgo de hemólisis, y protegerse del sol, por fotosensibilidad [1].',
       ] },
     ] },
     { id: 'interacciones', titulo: 'Interacciones', bloques: [
       { tabla: { columnas: ['Fármaco', 'Efecto', 'Manejo'], filas: [
         ['Tizanidina', 'Cmáx 7 veces y AUC 10 veces mayores; hipotensión y sedación', 'Contraindicado [1]'],
+        ['Metotrexato', 'Menor eliminación renal del metotrexato, con riesgo de toxicidad', 'No se recomienda usarlos juntos [1]'],
+        ['Warfarina y otros antagonistas de la vitamina K', 'Mayor efecto anticoagulante', 'Controlar el INR con frecuencia durante el tratamiento y justo después [1]'],
         ['Teofilina', 'Concentraciones más altas, con toxicidad potencialmente mortal', 'Vigilar niveles y ajustar [1]'],
+        ['Fenitoína', 'Sus niveles pueden subir o bajar', 'Vigilar los niveles [1]'],
+        ['Ciclosporina', 'Aumento transitorio de la creatinina', 'Controlar la creatinina dos veces por semana [1]'],
+        ['Sildenafilo', 'Aproximadamente el doble de concentración de sildenafilo', 'Precaución [1]'],
         ['Clozapina, olanzapina, ropinirol, duloxetina', 'Mayor concentración por inhibición de la CYP1A2', 'Vigilar [1]'],
         ['Cationes multivalentes, sevelamer, sucralfato, antiácidos', 'Menor absorción del ciprofloxacino', 'Separar las tomas [1]'],
         ['Fármacos que prolongan el QT', 'Más riesgo de arritmias', 'Precaución [1]'],

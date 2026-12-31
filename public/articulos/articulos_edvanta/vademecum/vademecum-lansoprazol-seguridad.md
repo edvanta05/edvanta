@@ -41,6 +41,8 @@ Contraindicado en hipersensibilidad y con atazanavir [1].
 - Riesgo de fracturas de cadera, muñeca y columna con dosis altas y tratamientos de más de un año [1].
 - Posible nefritis tubulointersticial aguda [1].
 - Mayor riesgo de infección por Clostridioides difficile [1].
+- Hipomagnesemia grave en tratamientos largos: fatiga, tetania, delirio, convulsiones, mareo o arritmia. Medir el magnesio antes y durante el tratamiento prolongado, sobre todo con digoxina o diuréticos [1].
+- Antes de tratar una úlcera gástrica, descartar un tumor maligno: el alivio puede ocultarlo y retrasar el diagnóstico [1].
 - Lupus eritematoso cutáneo subagudo, muy infrecuente [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -50,17 +52,22 @@ Contraindicado en hipersensibilidad y con atazanavir [1].
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Atazanavir | Su AUC y Cmáx bajan cerca de 90 % | Contraindicado [1] |
+| Nelfinavir | Baja su concentración y puede perder efecto contra el VIH | No se recomienda [1] |
 | Ketoconazol, itraconazol | Concentraciones bajas | Evitar [1] |
 | Tacrolimus | Sube hasta 81 % | Vigilar niveles [1] |
 | Fluvoxamina | El lansoprazol sube hasta cuatro veces | Considerar reducir la dosis [1] |
 | Digoxina | Sube su concentración | Vigilar [1] |
+| Metotrexato en dosis altas | Sus niveles suben y duran más, con riesgo de toxicidad | Considerar suspender el lansoprazol por un tiempo [1] |
+| Warfarina | Casos de aumento del INR, con riesgo de hemorragia | Controlar el INR al iniciar y al suspender [1] |
+| Rifampicina, hierba de San Juan | Bajan mucho la concentración de lansoprazol | Vigilar la eficacia [1] |
+| Sucralfato y antiácidos | Bajan la absorción del lansoprazol | Tomar el lansoprazol al menos una hora después [1] |
 | Teofilina | Baja su concentración | Vigilar eficacia [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-Frecuentes: náuseas, diarrea, dolor de estómago, estreñimiento, vómito, flatulencia, boca o garganta seca, pólipos benignos de glándulas fúndicas, cefalea, mareo, aumento de enzimas hepáticas, urticaria y fatiga [1].
+Frecuentes: náuseas, diarrea, dolor de estómago, estreñimiento, vómito, flatulencia, boca o garganta seca, pólipos benignos de glándulas fúndicas, cefalea, mareo, aumento de enzimas hepáticas, urticaria, prurito, erupción cutánea y fatiga [1].
 
 - Graves: shock anafiláctico, síndrome de Stevens-Johnson y necrólisis epidérmica tóxica [1].
 
@@ -98,3 +105,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Lansoprazol](/vademecum/lansoprazol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Pro-Ulco 15 mg cápsulas gastrorresistentes (lansoprazol) [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62984/FT_62984.html](https://cima.aemps.es/cima/dochtml/ft/62984/FT_62984.html)

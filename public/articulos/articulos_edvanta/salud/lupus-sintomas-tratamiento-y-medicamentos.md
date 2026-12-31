@@ -1,192 +1,177 @@
-El lupus eritematoso sistémico es una enfermedad autoinmune: el sistema de defensa ataca por error tejidos sanos y puede afectar la piel, las articulaciones, los riñones, el cerebro y otros órganos. Es una de las enfermedades que más cambia de una persona a otra, y por eso dos personas con el mismo diagnóstico pueden vivirlo de forma muy distinta. No tiene cura, pero el tratamiento controla los síntomas y hoy el pronóstico es mejor que hace unos años. Esta guía explica cómo se diagnostica, qué medicamentos existen, por qué el sol importa tanto y qué se sabe sobre el embarazo.
+El lupus eritematoso sistémico es una enfermedad autoinmune: las defensas atacan por error tejidos sanos, como la piel, las articulaciones o los riñones [1]. No tiene cura, pero sí tratamiento. La meta es que esté dormido, con el mínimo de síntomas y de corticoides, y proteger los órganos antes de que se dañen.
 
 > **En resumen**
-> - Es una enfermedad autoinmune en la que las defensas atacan tejidos sanos: piel, articulaciones, riñones, cerebro y otros órganos [1].
-> - Los síntomas varían de una persona a otra y van y vienen; todas las personas con lupus tienen dolor e hinchazón de las articulaciones en algún momento [1].
-> - Casi todas las personas con lupus tienen una prueba de anticuerpos antinucleares (ANA) positiva, pero un ANA positivo por sí solo no significa que haya lupus [1].
-> - No tiene cura: el objetivo del tratamiento es controlar los síntomas, y casi todas las personas necesitan hidroxicloroquina de forma indefinida [1].
-> - Muchas mujeres con lupus pueden quedar embarazadas y tener un bebé sano, pero el embarazo se planea con el equipo tratante [1].
+> - La hidroxicloroquina se recomienda para todas las personas con lupus, salvo que haya una razón para no usarla [2].
+> - Los corticoides ayudan en las crisis. La idea es usarlos el menor tiempo posible [3].
+> - El riñón puede afectarse sin doler. Por eso el examen de orina se repite aunque te sientas bien.
+> - El embarazo es posible, pero se planea: hay medicamentos del lupus que causan malformaciones.
+> - No es contagioso.
 
-## Qué es el lupus
+## Qué significa tener lupus
 
-El lupus eritematoso sistémico (LES) es una enfermedad autoinmunitaria: el sistema inmunitario del cuerpo ataca por error el tejido sano. Puede afectar la piel, las articulaciones, los riñones, el cerebro y otros órganos [1].
+Va por temporadas. Hay **brotes**, cuando los síntomas empeoran, y **remisión**, cuando se calman. Cada persona lo vive distinto, así que comparar tu caso con el de una conocida suele asustar más de lo que ayuda.
 
-Su causa no es clara. Puede estar vinculada con factores genéticos, ambientales y hormonales, y con ciertos medicamentos [1]. Es mucho más frecuente en mujeres que en hombres, casi de 10 a 1, y aunque puede aparecer a cualquier edad, se presenta con más frecuencia en mujeres jóvenes [1].
-
-Es tan distinto en cada persona porque depende de qué parte del cuerpo está comprometida: algunas personas solo tienen síntomas en la piel, lo que se llama lupus discoide, y otras tienen compromiso del riñón, de la sangre o del sistema nervioso [1]. Por eso cada persona necesita una evaluación propia de qué tan activa está la enfermedad, qué órganos afecta y qué tratamiento necesita [1].
+Es más común en mujeres. Entre 2012 y 2016 los registros de salud de Colombia contaron 41.804 personas con este diagnóstico, 89 % de ellas mujeres [4]. También les da a hombres y niños.
 
 ## Síntomas del lupus
 
-Los síntomas varían de persona a persona y pueden aparecer y desaparecer. Todas las personas con lupus tienen dolor e hinchazón de las articulaciones en algún momento, sobre todo en los dedos, las manos, las muñecas y las rodillas [1]. Otros síntomas comunes son:
+- Dolor e hinchazón en manos, muñecas o rodillas.
+- Cansancio que no se quita con descanso.
+- Manchas en la piel, a veces en forma de mariposa sobre mejillas y nariz, que empeoran con el sol.
+- Úlceras en la boca y caída del cabello.
+- Fiebre sin otra causa.
+- Dolor en el pecho al respirar hondo [1].
 
-- Una erupción en forma de mariposa sobre las mejillas y el tabique de la nariz, que aparece en casi la mitad de las personas con lupus y puede empeorar con el sol [1]
-- Sensibilidad a la luz del sol [1]
-- Cansancio y sensación general de malestar [1]
-- Fiebre sin ninguna otra causa [1]
-- Úlceras en la boca, caída del cabello y pérdida de peso [1]
-- Dolor de pecho al respirar profundo y ganglios inflamados [1]
+La mariposa aparece solo en cerca de la mitad de las personas [1]. No tenerla no descarta la enfermedad.
 
-Según la parte del cuerpo afectada pueden sumarse otros signos: dolor de cabeza, entumecimiento, hormigueo o cambios de memoria y personalidad; dolor abdominal, náuseas y vómitos; hinchazón de las piernas; dedos que cambian de color con el frío (fenómeno de Raynaud); o alteraciones de la sangre como anemia y bajo conteo de glóbulos blancos o de plaquetas [1].
+## ANA positivo no siempre es lupus
 
-## Señales de alarma: cuándo consultar
+Casi todas las personas con lupus tienen anticuerpos antinucleares, o ANA. Pero un ANA positivo, solo, no hace el diagnóstico [1]. El reumatólogo junta síntomas, examen físico y laboratorio.
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+| Examen | Qué responde |
+|---|---|
+| Hemograma | ¿Están bajos los glóbulos o las plaquetas? |
+| Anti-ADN y complemento | ¿Está activa la enfermedad? |
+| Orina y proteína en orina | ¿Se está afectando el riñón? |
+| Creatinina | ¿Cómo está filtrando? |
+| Anticuerpos antifosfolípidos | ¿Hay más riesgo de coágulos o de pérdidas del embarazo? |
 
-- Cualquier síntoma nuevo, o un síntoma que empeora: en el lupus esa es la razón principal para comunicarte con tu equipo sin esperar la próxima cita [1]
-- Dolor de pecho al respirar profundo, o dificultad para respirar [1]
-- Convulsiones, debilidad, cambios en la visión o cambios de memoria o de personalidad [1]
-- Hinchazón de las piernas, orina espumosa o con sangre, o presión arterial alta: pueden indicar compromiso del riñón [1][2]
-- Hinchazón, dolor o enrojecimiento de una pierna, o moretones y sangrados fáciles: el lupus puede causar coágulos y bajar las plaquetas [1]
+## Cuando el lupus llega al riñón
 
-Si es una emergencia, llama a la línea 123.
+Se llama nefritis lúpica. Le ocurre a cerca de 4 de cada 10 personas con lupus [5]. Sus señales son orina espumosa o con sangre, hinchazón y presión alta [6]. Al comienzo puede no dar ninguna, y ahí es donde el examen hace la diferencia.
 
-## Causas y factores de riesgo
+Si hay proteína en la orina de forma persistente, pueden proponerte una **biopsia de riñón**. Sirve para saber qué tipo de nefritis es y escoger el tratamiento [6]. Pregunta cuánto reposo necesitas después y qué señales vigilar.
 
-- La causa no es clara; pueden influir factores genéticos, ambientales, hormonales y ciertos medicamentos [1]
-- Es casi 10 veces más frecuente en mujeres que en hombres [1]
-- Puede aparecer a cualquier edad, pero se presenta con más frecuencia en mujeres jóvenes [1]
-- La enfermedad tiende a estar más activa durante los primeros años después del diagnóstico y en personas menores de 40 años [1]
+## Tratamiento del lupus: cómo se arma
 
-## Cómo se diagnostica
-
-- No hay un único examen que lo confirme: las sociedades estadounidense y europea de reumatología publicaron criterios de clasificación que combinan síntomas, hallazgos del examen físico y exámenes de laboratorio [1]
-- Anticuerpos antinucleares (ANA): casi todas las personas con lupus los tienen positivos, pero tener un ANA positivo por sí solo no significa que se tenga lupus [1]
-- Exámenes básicos: hemograma completo con diferencial, creatinina en la sangre, análisis de orina y radiografía de tórax [1]
-- Según el caso se añaden el panel de ANA, el complemento (C3 y C4), los anticuerpos contra el ADN de doble cadena, la proteína C reactiva, la velocidad de sedimentación y los anticuerpos antifosfolípidos con el anticoagulante lúpico [1]
-- Cuando se sospecha compromiso del riñón se hace una biopsia renal, que muestra la extensión del daño y ayuda a guiar el tratamiento [1][2]
-
-## Tratamiento del lupus
-
-El lupus no tiene cura: el objetivo del tratamiento es controlar los síntomas. Cada persona necesita que su equipo evalúe qué tan activa está la enfermedad, qué parte del cuerpo está afectada y qué forma de tratamiento necesita [1].
-
-**Hidroxicloroquina, la base del tratamiento.** Es un medicamento que también se usa para tratar la malaria y que en el lupus se emplea de forma prolongada: casi todas las personas con lupus la requieren de manera indefinida [1].
-
-**Tratamiento de las formas leves.** Antiinflamatorios no esteroides para los síntomas de las articulaciones y la pleuresía, siempre consultados antes con tu proveedor; corticosteroides en dosis bajas para la piel y la artritis; cremas con corticosteroides para las erupciones; y metotrexato cuando se busca reducir la cantidad de corticosteroide [1].
-
-**Tratamiento de las formas graves.** Cuando el lupus afecta el sistema nervioso, los riñones u otros órganos se usan corticosteroides en dosis altas e inmunosupresores. También se usan si la persona no mejora con los corticosteroides o si los síntomas empeoran al dejarlos [1].
-
-**Biológicos.** El belimumab, el rituximab y el anifrolumab son medicamentos biológicos que pueden ser útiles en algunas personas [1].
-
-**Cuidado del resto del cuerpo.** Protegerse del sol, recibir atención preventiva para el corazón, mantener las vacunas al día, hacerse pruebas para detectar adelgazamiento de los huesos (osteoporosis), evitar el cigarrillo y beber cantidades mínimas de alcohol hacen parte del tratamiento, no son un extra [1].
+1. **Una base para todos:** hidroxicloroquina y protección del sol.
+2. **Un puente en los brotes:** corticoides, que se van bajando.
+3. **Un ahorrador de corticoides:** inmunosupresores o biológicos. Las guías recientes piden empezarlos pronto cuando hacen falta, no como último recurso [3].
 
 ## Medicamentos para el lupus
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+### Hidroxicloroquina
 
-### Antipalúdicos
+Reduce la actividad de la enfermedad y se asocia con menos muertes [5]. La respuesta suele tardar semanas o meses [7]. No la dejes porque «no hace nada».
 
-Casi todas las personas con lupus la reciben de forma indefinida [1].
+El miedo más común es la vista. Con la dosis que hoy se recomienda, el riesgo de daño en la retina es menor de 2 % en los primeros diez años [8]. Se vigila así: un examen de base al empezar y uno anual a más tardar desde el quinto año, o antes si hay más riesgo [8]. Avisa si ves borroso, con destellos o con manchas en el centro.
 
-- Hidroxicloroquina
+También puede bajar el azúcar, incluso sin tener diabetes [7]. Sudor frío, temblor o confusión se consultan. También los cambios de ánimo o las ideas de hacerte daño, sobre todo en el primer mes [7].
 
-### Corticosteroides
+### Corticoides
 
-En dosis bajas para los síntomas de la piel y de las articulaciones; en dosis altas, para el lupus grave. También existen cremas con corticosteroides para las erupciones [1].
-
-- [Prednisona: para qué sirve y efectos secundarios](/articulos/prednisona-para-que-sirve)
-
-### Antiinflamatorios no esteroides (AINE)
-
-Se usan para los síntomas de las articulaciones y la pleuresía. Habla con tu proveedor antes de tomarlos [1].
-
-- [Ibuprofeno: para qué sirve, dosis y precauciones](/articulos/ibuprofeno-para-que-sirve)
-- [Naproxeno: para qué sirve y en qué se diferencia del ibuprofeno](/articulos/naproxeno-para-que-sirve)
+La [prednisona](/articulos/prednisona-para-que-sirve) actúa rápido, y por eso se usa en los brotes. A largo plazo puede afectar huesos, azúcar, presión y peso. Pregunta por tu plan para reducirla. **Nunca la cortes de golpe:** el cuerpo puede quedarse sin su propio cortisol [9].
 
 ### Inmunosupresores
 
-Se usan en el lupus grave y en la nefritis lúpica. Por su toxicidad, la ciclofosfamida se limita a un ciclo corto [1][2].
+| Medicamento | Para qué se suele usar | Alerta importante |
+|---|---|---|
+| Metotrexato | Piel y articulaciones | Prohibido en el embarazo y la lactancia; exige anticonceptivo durante el tratamiento y al menos seis meses después. Se toma **una vez por semana**: a diario, por error, puede causar la muerte [10] |
+| Azatioprina | Mantener el control | No combinar con alopurinol sin que el médico ajuste la dosis [11] |
+| Micofenolato | Nefritis y casos moderados a graves | Causa abortos y malformaciones: si puedes quedar embarazada, exige un anticonceptivo muy eficaz. No se usa en la lactancia [12] |
+| [Ciclofosfamida](/articulos/ciclofosfamida-para-que-sirve) | Órganos en peligro | Puede causar esterilidad [13]: pregunta antes de empezar |
 
-- Metotrexato
-- Micofenolato
-- Azatioprina
-- [Ciclofosfamida: para qué sirve, cómo se administra y efectos secundarios](/articulos/ciclofosfamida-para-que-sirve)
+Con todos se piden exámenes de sangre periódicos y se vigilan las infecciones. Varios se usan en lupus con respaldo de las guías aunque su ficha técnica no lo mencione. Es una práctica conocida; tu médico puede explicártela.
 
-### Biológicos
+### Biológicos y otros
 
-Pueden ser útiles en algunas personas; quién los recibe lo decide el reumatólogo [1].
+- **[Belimumab](/articulos/belimumab-para-que-sirve)** y **anifrolumab,** cuando la enfermedad sigue activa con el tratamiento estándar [14,15]. Con belimumab, avisa de inmediato si aparecen depresión o ideas de hacerte daño [14]. El anifrolumab aumenta el riesgo de herpes zóster [15].
+- **[Rituximab](/articulos/rituximab-para-que-sirve),** en casos que no responden a otros [2].
+- **Voclosporina,** para la nefritis, junto con micofenolato [16].
 
-- [Belimumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/belimumab-para-que-sirve)
-- [Rituximab: para qué sirve, cómo se administra y efectos secundarios](/articulos/rituximab-para-que-sirve)
-- Anifrolumab
+Que existan no significa que todos estén disponibles en Colombia. Pregúntalo antes de ilusionarte o de gastar.
 
-## Lupus: el tratamiento en Colombia
+### ¿Y el ibuprofeno?
 
-En Colombia, el lupus se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+El [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) y el [naproxeno](/articulos/naproxeno-para-que-sirve) alivian el dolor articular, pero pueden dañar el riñón. Habla con tu médico antes de tomarlos [1]. Si tienes nefritis, no los uses por tu cuenta.
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Si un medicamento no está en el plan de beneficios, el médico lo formula por MIPRES, la herramienta del Ministerio de Salud para lo que no se financia con la UPC.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+## Embarazo, anticonceptivos y lupus
 
-## Vivir con el lupus
+Muchas mujeres con lupus tienen bebés sanos [1]. El mejor momento es con la enfermedad tranquila y con medicamentos compatibles con el embarazo [17].
 
-- Protégete del sol todos los días: usa ropa que cubra, anteojos de sol y bloqueador solar, porque la luz del sol puede desencadenar o empeorar la erupción y los síntomas [1].
-- Avisa de cualquier síntoma nuevo o que empeore: así se detecta a tiempo un brote o el compromiso de un órgano nuevo [1].
-- Cuida tu corazón y tus huesos: el lupus exige atención preventiva cardiovascular y pruebas para detectar adelgazamiento de los huesos [1].
-- No fumes y bebe cantidades mínimas de alcohol: hacen parte del tratamiento, no son solo una recomendación general [1].
-- Mantén tus vacunas al día y pregunta a tu equipo cuáles puedes recibir mientras usas inmunosupresores o biológicos [1].
+- **Antes de buscarlo,** pide una cita para revisar tus medicamentos. El micofenolato, el metotrexato y la ciclofosfamida deben cambiarse con tiempo.
+- **La hidroxicloroquina suele continuarse.** En estudios con embarazadas con lupus se asoció con menos preeclampsia y menos partos prematuros [18].
+- **Si ya estás embarazada,** llama hoy mismo a tu médico. No dejes todo por tu cuenta: un brote también es un riesgo.
+- **Anticonceptivos:** si tienes anticuerpos antifosfolípidos, pregunta por métodos sin estrógenos, por el riesgo de coágulos.
 
-## Si cuidas a alguien con lupus
+## Lo que ayuda todos los días
 
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Ayuda a sostener la protección solar y los controles: en el lupus, el sol y los síntomas nuevos son las dos cosas que más conviene no dejar pasar [1].
+- **Sol:** bloqueador, sombrero y manga larga, también en días nublados.
+- **Vacunas:** revísalas con tu médico. Si tomas inmunosupresores, las de virus vivos suelen evitarse. La de influenza figura en Colombia para personas con defensas bajas por estos tratamientos [19].
+- **Cigarrillo:** dejarlo protege el corazón, que en el lupus tiene más riesgo.
+- **Energía:** reparte las tareas y descansa antes de agotarte.
+- **Productos «para subir las defensas»:** no los tomes sin consultar. En el lupus, las defensas ya están demasiado activas.
 
-## Prevención y detección temprana
+## Cuándo consultar y cuándo ir a urgencias
 
-- No se conoce una forma de prevenir el lupus, pero tratarlo bien ayuda a prevenir la nefritis lúpica, su complicación del riñón [2].
-- El análisis de orina y la creatinina de los controles buscan el daño del riñón antes de que dé síntomas [1][2].
+**Llama al 123 o ve a urgencias** con dolor en el pecho, falta de aire, convulsión, confusión, debilidad de un lado del cuerpo o una pierna hinchada y dolorosa.
 
-## Lista para tu próxima cita
+**Consulta el mismo día** con fiebre, sobre todo si tomas corticoides o inmunosupresores. No esperes a ver si pasa: puede ser un brote o una infección, y se tratan de forma distinta.
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
+**Pide cita pronto** si la orina está espumosa u oscura, si se hinchan los pies o la cara, o si vuelven las manchas y el dolor.
 
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Anoté los síntomas nuevos o que empeoraron desde la última cita, y en qué parte del cuerpo.
-- [ ] Sé cuándo fue mi último análisis de orina y mi última creatinina.
-- [ ] Si pienso en un embarazo, lo pregunto en esta cita y no después.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+## El tratamiento en Colombia
 
-## Acompañamiento de Edvanta Contigo
+La hidroxicloroquina y los inmunosupresores se toman por años. Una vez definido el tratamiento, la fórmula puede cubrir hasta 12 meses [20]; pregunta si aplica en tu caso.
 
-No tienes que entender todo esto en soledad.
+Si te entregan incompleto, el faltante debe llegarte en máximo 48 horas a casa o al trabajo, con tu autorización [21]. Si no llega, reclama ante la Supersalud: 01 8000 513 700 [22].
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-- **[Comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio).** Para la ansiedad y el insomnio que pueden acompañar una enfermedad crónica: herramientas y acompañamiento con reglas claras.
+### Lleva estas preguntas
 
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
+- [ ] ¿Qué órganos tengo comprometidos hoy?
+- [ ] ¿Cuándo fue mi último examen de proteína en orina?
+- [ ] ¿Cuál es el plan para bajar los corticoides?
+- [ ] ¿Cuándo me toca oftalmología?
+- [ ] ¿Qué hago si tengo fiebre un fin de semana?
+- [ ] ¿Tengo anticuerpos antifosfolípidos?
 
-## Para profesionales de la salud
+El diagnóstico puede traer rabia, miedo o tristeza, y la fatiga no siempre la entienden los demás. En las comunidades de [salud mental](/comunidades/salud-mental) y de [ansiedad e insomnio](/comunidades/ansiedad-e-insomnio) puedes hablarlo.
 
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con lupus? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) y el [vademécum de Edvanta](/vademecum/corticoides-sistemicos) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿El lupus tiene cura?
+### ¿El lupus es un cáncer?
 
-No. El lupus no tiene cura y el objetivo del tratamiento es controlar los síntomas. El resultado para las personas con lupus ha mejorado en los últimos años y muchas tienen síntomas leves, pero la mayoría necesita medicamentos durante mucho tiempo [1].
+No. Es una enfermedad autoinmune. Algunos medicamentos, como la ciclofosfamida, se usan en las dos y de ahí viene la confusión.
 
-### ¿Por qué el lupus es tan distinto en cada persona?
+### ¿Lo van a heredar mis hijos?
 
-Porque los síntomas dependen de qué parte del cuerpo está afectada, y eso cambia de una persona a otra: algunas solo tienen síntomas en la piel y otras tienen compromiso del riñón, de la sangre o del sistema nervioso. Los síntomas además van y vienen [1].
+Los genes influyen, pero no bastan. Que una madre tenga lupus no significa que su hijo lo tendrá.
 
-### ¿Puedo quedar embarazada si tengo lupus?
+### ¿Puedo dejar la hidroxicloroquina si estoy bien?
 
-Muchas mujeres con lupus pueden quedar embarazadas y dar a luz un bebé saludable. El buen resultado es más probable en quienes reciben el tratamiento adecuado y no tienen problemas cardíacos o renales graves. Tanto el lupus como algunos de sus medicamentos pueden dañar al feto, así que MedlinePlus recomienda hablar con tu proveedor antes de quedar embarazada y, si ya lo estás, buscar un proveedor especializado en lupus y embarazo [1].
+Estar bien suele ser señal de que funciona. Casi todas las personas la necesitan de forma indefinida [1]. Si te preocupa un efecto, háblalo antes de parar.
 
-### ¿Tener un ANA positivo quiere decir que tengo lupus?
+### ¿Hay una dieta para el lupus?
 
-No. Casi todas las personas con lupus tienen un ANA positivo, pero tener un ANA positivo por sí solo no significa que se tenga la enfermedad: el diagnóstico combina síntomas, examen físico y varios exámenes [1].
+Ninguna lo controla. Sirve comer variado, con poca sal si hay daño en el riñón o presión alta.
 
-## Fuentes
+### ¿Se puede trabajar y hacer ejercicio?
 
-1. MedlinePlus en español. Lupus eritematoso sistémico (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000435.htm)
-2. MedlinePlus en español. Nefritis lúpica (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000481.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+En general, sí, con ajustes durante los brotes. El movimiento suave ayuda al cansancio y a los huesos.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Lupus eritematoso sistémico; [revisado el 28 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000435.htm)
+2. Fanouriakis A, Kostopoulou M, Andersen J, Aringer M, Arnaud L, Bae SC, et al. EULAR recommendations for the management of systemic lupus erythematosus: 2023 update. Ann Rheum Dis. 2024;83(1):15-29. doi: [10.1136/ard-2023-224762](https://doi.org/10.1136/ard-2023-224762). PMID: [37827694](https://pubmed.ncbi.nlm.nih.gov/37827694/).
+3. Sammaritano LR, Askanase A, Bermas BL, Dall'Era M, Duarte-García A, Hiraki LT, et al. 2025 American College of Rheumatology (ACR) Guideline for the Treatment of Systemic Lupus Erythematosus. Arthritis Care Res (Hoboken). 2026;78(7):815-839. doi: [10.1002/acr.25690](https://doi.org/10.1002/acr.25690). PMID: [41182321](https://pubmed.ncbi.nlm.nih.gov/41182321/).
+4. Fernández-Ávila DG, Bernal-Macías S, Rincón-Riaño DN, Gutiérrez Dávila JM, Rosselli D. Prevalence of systemic lupus erythematosus in Colombia: data from the national health registry 2012-2016. Lupus. 2019;28(10):1273-1278. doi: [10.1177/0961203319864168](https://doi.org/10.1177/0961203319864168). PMID: [31354025](https://pubmed.ncbi.nlm.nih.gov/31354025/).
+5. Siegel CH, Sammaritano LR. Systemic Lupus Erythematosus: A Review. JAMA. 2024;331(17):1480-1491. doi: [10.1001/jama.2024.2315](https://doi.org/10.1001/jama.2024.2315). PMID: [38587826](https://pubmed.ncbi.nlm.nih.gov/38587826/).
+6. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Nefritis lúpica; [revisado el 2 sep 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000481.htm)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Dolquine 200 mg comprimidos recubiertos (hidroxicloroquina) [Internet]. Madrid: AEMPS; actualizada en octubre de 2023 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/74904/FT_74904.html)
+8. Rosenbaum JT, Costenbader KH, Desmarais J, Ginzler EM, Fett N, Goodman SM, et al. American College of Rheumatology, American Academy of Dermatology, Rheumatologic Dermatology Society, and American Academy of Ophthalmology 2020 Joint Statement on Hydroxychloroquine Use With Respect to Retinal Toxicity. Arthritis Rheumatol. 2021;73(6):908-911. doi: [10.1002/art.41683](https://doi.org/10.1002/art.41683). PMID: [33559327](https://pubmed.ncbi.nlm.nih.gov/33559327/).
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Dacortín 2,5 mg comprimidos (prednisona) [Internet]. Madrid: AEMPS; actualizada en enero de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/24612/FT_24612.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imeth 10 mg/0,4 ml solución inyectable en jeringa precargada (metotrexato) [Internet]. Madrid: AEMPS; actualizada en junio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/79580/FT_79580.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imurel 50 mg comprimidos recubiertos con película (azatioprina) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/50043/FT_50043.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: CellCept 250 mg cápsulas (micofenolato de mofetilo) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/96005001/FT_96005001.html)
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ciclofosfamida Dr. Reddys 500 mg/ml concentrado para solución inyectable y para perfusión (ciclofosfamida) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/86548/FT_86548.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Benlysta 200 mg solución inyectable en pluma precargada (belimumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/111700004/FT_111700004.html)
+15. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Saphnelo 300 mg concentrado para solución para perfusión (anifrolumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1211623001/FT_1211623001.html)
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Lupkynis 7,9 mg cápsulas blandas (voclosporina) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1221678001/FT_1221678001.html)
+17. Sammaritano LR, Bermas BL, Chakravarty EE, Chambers C, Clowse MEB, Lockshin MD, et al. 2020 American College of Rheumatology Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases. Arthritis Rheumatol. 2020;72(4):529-556. doi: [10.1002/art.41191](https://doi.org/10.1002/art.41191). PMID: [32090480](https://pubmed.ncbi.nlm.nih.gov/32090480/).
+18. Zhu Q, Wang J, Sun Q, Xie Z, Li R, Yang Z, et al. Effect of hydroxychloroquine on pregnancy outcome in patients with SLE: a systematic review and meta-analysis. Lupus Sci Med. 2024;11(2). doi: [10.1136/lupus-2024-001239](https://doi.org/10.1136/lupus-2024-001239). PMID: [39477333](https://pubmed.ncbi.nlm.nih.gov/39477333/).
+19. Ministerio de Salud y Protección Social (Colombia). Lineamiento nacional de vacunación contra la influenza estacional, cepa sur 2026 [Internet]. Bogotá: MinSalud; 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/lineamiento-nal-vacunacion-influenza-estacional-cepa-sur-2026.pdf)
+20. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)
+21. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+22. Superintendencia Nacional de Salud (Colombia). Líneas de atención al ciudadano [Internet]. Bogotá: Supersalud; [citado 31 dic 2026]. Disponible en: [supersalud.gov.co](https://www.supersalud.gov.co/es-co/atencion-ciudadano/contactenos)

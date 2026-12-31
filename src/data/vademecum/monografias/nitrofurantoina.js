@@ -20,7 +20,7 @@ export default {
     ['Duración máxima', '7 días; los tratamientos prolongados están contraindicados [1]'],
     ['Función renal', 'Contraindicada con aclaramiento de creatinina menor de 45 ml/min [1]'],
     ['Comida', 'Los alimentos aumentan su absorción [1]'],
-    ['Colombia', '5 registros sanitarios vigentes, todos de 100 mg [3]'],
+    ['Colombia', '8 registros sanitarios vigentes, de 50 y 100 mg [3]'],
   ],
   secciones: [
     { id: 'farmacoquimica', titulo: 'Farmacoquímica', bloques: [
@@ -41,7 +41,7 @@ export default {
       'Con función renal disminuida aumenta el riesgo de efectos adversos como la neuropatía periférica, y la ficha técnica fija un límite de aclaramiento de creatinina [1].',
     ] },
     { id: 'indicaciones', titulo: 'Indicaciones', bloques: [
-      'Tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años [1]. No está indicada en la pielonefritis ni en la profilaxis de infecciones urinarias recurrentes [1].',
+      'Tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años [1]. No está indicada en hombres, en la pielonefritis ni en la profilaxis de infecciones urinarias recurrentes [1].',
     ] },
     { id: 'posologia', titulo: 'Posología', bloques: [
       { lista: [
@@ -49,7 +49,7 @@ export default {
         'Niñas mayores de 6 años y adolescentes: 5 a 7 mg/kg al día en cuatro tomas, sin superar la dosis del adulto, durante 5 a 7 días [1].',
         'Aclaramiento de creatinina de 30 a 44 ml/min: solo ante sospecha o antecedente de multirresistencia, valorando el beneficio y el riesgo [1].',
       ] },
-      'En Colombia las presentaciones registradas son de 100 mg [3]; la pauta debe ajustarse a la presentación dispensada.',
+      'En Colombia hay presentaciones registradas de 50 y 100 mg [3]; la pauta debe ajustarse a la presentación dispensada.',
     ] },
     { id: 'contraindicaciones-y-advertencias', titulo: 'Contraindicaciones y advertencias', bloques: [
       { lista: [
@@ -57,10 +57,11 @@ export default {
         'Reacciones pulmonares agudas, subagudas y crónicas (neumonitis, fibrosis); la función pulmonar puede quedar comprometida de forma permanente [1].',
         'Hepatotoxicidad grave con tratamientos prolongados [1].',
         'Neuropatía periférica, sobre todo con insuficiencia renal, diabetes, alcoholismo o edad avanzada [1].',
+        'Interrumpir ante los primeros síntomas pulmonares, hepáticos, de alergia o neurológicos, como hormigueo: el daño puede ser irreversible [1].',
       ] },
     ] },
     { id: 'interacciones', titulo: 'Interacciones', bloques: [
-      'La ficha técnica consultada no destaca interacciones de manejo frecuente; los alimentos aumentan su absorción [1]. Revisar siempre la función renal y otros fármacos con potencial neurotóxico o hepatotóxico.',
+      'Los antiácidos con trisilicato de magnesio reducen su absorción: separar al menos 2 horas. El probenecid reduce su eliminación renal. La acetazolamida y lo que alcaliniza la orina (citrato de potasio, bicarbonato de sodio) reducen su actividad, y las quinolonas pueden ser antagónicas: evitar la combinación. Los alimentos aumentan su absorción [1]. Revisar siempre la función renal y otros fármacos con potencial neurotóxico o hepatotóxico.',
     ] },
     { id: 'reacciones-adversas', titulo: 'Reacciones adversas', bloques: [
       { lista: [
@@ -75,7 +76,7 @@ export default {
       'Su principal valor clínico es conservar actividad frente a uropatógenos multirresistentes, incluidos productores de BLEE y carbapenemasas, en la cistitis [1]. Ese valor depende de respetar su indicación (cistitis), la duración corta y el límite de función renal [1].',
     ] },
     { id: 'regulacion', titulo: 'Situación regulatoria', bloques: [
-      'Colombia: 5 registros sanitarios vigentes, en cápsulas y tabletas de 100 mg [3]. En Estados Unidos existe como macrocristales y monohidrato (Macrobid) [4].',
+      'Colombia: 8 registros sanitarios vigentes, en cápsulas y tabletas de 50 y 100 mg [3]. En Estados Unidos existe como macrocristales y monohidrato (Macrobid) [4].',
     ] },
     { id: 'atencion-farmaceutica', titulo: 'Atención farmacéutica (modelo de Minnesota)', destacado: true, bloques: [
       { tabla: { columnas: ['Necesidad', 'Qué revisar'], filas: [

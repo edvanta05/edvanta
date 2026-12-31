@@ -1,65 +1,129 @@
-El ayuno intermitente sí puede ayudar a bajar de peso, pero no por un efecto especial: funciona porque, al comer en una ventana de tiempo más corta, muchas personas terminan comiendo menos. Los estudios que lo comparan con una dieta convencional con las mismas calorías muestran resultados parecidos. Es una herramienta útil para algunas personas y no recomendable para otras.
+El ayuno intermitente puede ayudar a bajar de peso, pero no más que una dieta corriente. Funciona porque, al tener menos horas para comer, muchas personas comen menos. En una revisión Cochrane de 2026 no hubo una diferencia importante frente a los consejos de alimentación habituales. Si usas insulina, estás en embarazo o has tenido un trastorno alimentario, no es para ti sin supervisión.
 
 > **En resumen**
-> - Los esquemas más comunes son 16:8 (comer en 8 horas) y 5:2 (dos días de muy pocas calorías).
-> - Ayuda a bajar de peso en la medida en que reduce lo que comes.
-> - No supera a una dieta tradicional bien hecha, pero a algunas personas les resulta más fácil.
-> - No es para embarazadas, menores de edad, personas con trastornos alimentarios ni para quien usa insulina sin supervisión.
+>
+> - No acelera el metabolismo ni «desintoxica»: ayuda si terminas comiendo menos.
+> - Los esquemas más usados son 14:10, 16:8 y 5:2.
+> - Vale la pena si te resulta más fácil que contar porciones. Si te da ansiedad por la comida, déjalo.
+> - **Con insulina o sulfonilureas (como la glibenclamida), saltarte comidas puede bajarte el azúcar de forma peligrosa.**
+> - **Desmayo, confusión o convulsión en ayunas: llama al 123.**
+
+## ¿Funciona? Lo que muestran los estudios
+
+**Frente a una dieta corriente, da casi igual.** Cochrane reunió 22 estudios con 1.995 adultos con sobrepeso u obesidad. La diferencia de peso con quienes recibieron consejos de alimentación fue de un tercio de punto porcentual [1]. En una persona de 80 kilos, eso es menos de medio kilo.
+
+**Frente a no hacer nada, ayuda un poco.** Quienes ayunaron bajaron cerca de 3 de cada 100 kilos de su peso más que quienes seguían igual [1].
+
+**Ningún esquema gana con claridad.** Otra revisión, con 99 ensayos, vio una ventaja pequeña del ayuno en días alternos, de algo más de un kilo. En los estudios de seis meses o más ya no se notó [2].
+
+**¿Y el azúcar o el colesterol?** Los resultados se parecieron a los de una dieta con menos calorías, y la hemoglobina glicosilada no cambió [2].
+
+Queda mucho por saber. Casi todos los estudios son cortos y Cochrane calificó la certeza como baja [1].
 
 ## Tipos de ayuno intermitente
 
-| Esquema | Cómo funciona |
-| --- | --- |
-| 16:8 | Ayunas 16 horas (incluida la noche) y comes durante 8. Por ejemplo, de 10 a. m. a 6 p. m. |
-| 14:10 | Versión más suave: 14 horas de ayuno y 10 de comida. Buena forma de empezar. |
-| 5:2 | Comes normalmente cinco días y dos días no consecutivos consumes alrededor de 500 a 600 kcal. |
-| Días alternos | Alternas días normales con días de muy poca comida. Es el más difícil de sostener. |
+| Esquema | En qué consiste | Qué tan difícil es |
+| --- | --- | --- |
+| 12:12 | Comes de 7 a. m. a 7 p. m. | Es casi una noche normal |
+| 14:10 | Comes en 10 horas, por ejemplo de 8 a. m. a 6 p. m. | Llevadero |
+| 16:8 | Comes en 8 horas, por ejemplo de 10 a. m. a 6 p. m. | Exige saltarse el desayuno o la cena |
+| 5:2 | Dos días a la semana, no seguidos, con muy pocas calorías | Cuesta en días de trabajo |
+| Días alternos | Un día comes normal y al otro, muy poco | El más duro de sostener |
 
-Durante el ayuno se permiten agua, café negro y aromáticas sin azúcar.
+Los ayunos de más de 24 horas y los «ayunos de agua» son otra cosa. No los hagas por tu cuenta.
 
-## Qué dice la evidencia
+En las horas de ayuno puedes tomar agua, aromáticas y café negro sin azúcar.
 
-Los ensayos clínicos muestran que el ayuno intermitente produce una pérdida de peso similar a la de una restricción calórica continua cuando ambas aportan la misma energía. Algunas personas lo encuentran más práctico porque no tienen que pensar en porciones todo el día; otras sienten mucha hambre y terminan comiendo de más en la ventana de alimentación.
+## Cómo probarlo sin hacerte daño
 
-Los posibles beneficios sobre el azúcar en sangre, la presión o el colesterol parecen ir de la mano con la pérdida de peso, y no son exclusivos de este método. Los efectos a largo plazo todavía se estudian.
+1. **Revisa primero la lista de abajo.** Si apareces en ella, habla antes con tu médico.
+2. **Empieza por 12 horas,** contando la noche. Si te sientes bien, sube a 14.
+3. **Llena el plato, no solo el reloj.** Ocho horas de comida rápida no sirven. Usa este [menú semanal con el método del plato](/articulos/menu-semanal-saludable-para-bajar-de-peso).
+4. **Incluye proteína** en cada comida: huevo, pollo, pescado, fríjol o lenteja.
+5. **Toma líquidos** aunque no tengas hambre. Una parte del agua del día viene de la comida.
+6. **Ponle fecha de revisión.** Al mes, pregúntate si duermes bien, si tienes energía y si puedes seguir así un año. Si la respuesta es no, elige otro camino.
 
-## Cómo hacerlo bien
+Si buscas algo más flexible, el [déficit calórico](/articulos/deficit-calorico-como-calcularlo) explica cómo reducir sin horarios.
 
-1. **Empieza suave:** prueba 12 horas de ayuno nocturno y avanza a 14 o 16 si te sientes bien.
-2. **Lo que comes sigue importando:** una ventana de 8 horas llena de ultraprocesados no da resultados. Usa el [método del plato](/articulos/menu-semanal-saludable-para-bajar-de-peso).
-3. **Incluye proteína en la primera comida** para controlar el hambre.
-4. **Hidrátate:** la sensación de hambre a veces es sed.
-5. **Evalúa a las 4 semanas:** si duermes mal, tienes atracones o te sientes débil, no es tu método.
+## Quién no debe ayunar sin supervisión
 
-## Quién no debería hacer ayuno intermitente
+**No lo hagas si:**
 
-- Mujeres embarazadas o en lactancia.
-- Niños y adolescentes.
-- Personas con antecedentes de anorexia, bulimia o atracones.
-- Personas con diabetes que usan insulina o medicamentos que bajan el azúcar (como las sulfonilureas), salvo con indicación y control médico, por el riesgo de hipoglucemia.
-- Personas con enfermedades crónicas, bajo peso o que toman medicamentos que deben ir con comida: consulta antes.
+- estás en embarazo o lactando;
+- eres menor de 18 años;
+- tienes o tuviste anorexia, bulimia o atracones;
+- tienes bajo peso o perdiste peso sin buscarlo.
 
-Si tomas [levotiroxina](/articulos/como-tomar-levotiroxina-correctamente), el ayuno puede ayudarte a respetar el tiempo de espera antes del desayuno, pero no cambies el horario del medicamento sin consultarlo.
+**Consulta antes si:**
 
-## Efectos secundarios frecuentes
+- **Tienes diabetes.** El mayor riesgo es una baja de azúcar, sobre todo con insulina, sulfonilureas o glinidas. En la diabetes tipo 1 el riesgo es mayor, porque bajar demasiado la insulina puede causar una cetoacidosis [3]. En la tipo 2, los pocos estudios que hay sugieren que comer en menos horas puede ser seguro, **siempre que se vigilen y ajusten los medicamentos** [4].
+- **Tomas dapagliflozina, empagliflozina o diuréticos.** Hacen perder líquido, y con el ayuno te puedes deshidratar [3]. Además, con las dos primeras, comer muy poco aumenta el riesgo de cetoacidosis, a veces sin que el azúcar esté muy alto [5].
+- **Tuviste un infarto o un derrame hace poco.** Una baja de presión por falta de líquido es peligrosa [3].
+- **Tienes enfermedad renal o cálculos,** o tomas pastillas que van con comida.
+- **Eres mayor de 70 años** o has perdido fuerza.
 
-Hambre e irritabilidad los primeros días, dolor de cabeza, cansancio, dificultad para concentrarse y estreñimiento. Suelen mejorar en una o dos semanas. Mareo, palpitaciones o desmayo son motivo para suspender y consultar.
+**No cambies ni suspendas medicamentos para poder ayunar.** Lleva el horario que quieres probar y pide que lo revisen.
+
+Si tomas [levotiroxina](/articulos/como-tomar-levotiroxina-correctamente), sigue con tu misma hora y en ayunas, con agua.
+
+## Efectos molestos y señales de alarma
+
+Los primeros días son comunes el hambre, la irritabilidad, el dolor de cabeza, el cansancio y el estreñimiento. Si pasan dos semanas y no mejoran, ese método no te sirve.
+
+**Si tienes diabetes y sientes temblor, sudor frío, hambre intensa o confusión:**
+
+1. Deja el ayuno ya. Mídete el azúcar si puedes, sin perder tiempo.
+2. Toma media taza de jugo o media lata de gaseosa que **no** sea dietética [6].
+3. Vuelve a medirte a los 15 minutos y repite si sigue baja.
+4. Cuando mejores, come algo y avisa a tu médico.
+
+**Llama al 123 si la persona se desmaya, convulsiona o no puede tragar.** No le des nada por la boca.
+
+**Ve a urgencias también si hay** vómito que no para, respiración rápida, mucha sed con dolor de abdomen, dolor en el pecho o un desmayo, aunque no tengas diabetes.
+
+### Cuando el problema es la relación con la comida
+
+En un estudio con 491 adultos, quienes ayunaban tenían más señales de trastorno alimentario ocho meses después [7]. No prueba que el ayuno las cause, pero es un aviso.
+
+**Busca ayuda si** piensas en comida todo el día, comes hasta sentirte mal al romper el ayuno, vomitas o te castigas con más horas. Habla con tu médico o con psicología. Si tienes ideas de hacerte daño, llama a la línea 106 donde exista, o al 123.
+
+Quienes comparten sus avances y tropiezos con el peso se encuentran en la [comunidad de obesidad](/comunidades/obesidad).
+
+Este contenido es educativo y no reemplaza la consulta médica.
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto se baja con el ayuno 16:8?
 
-Depende de cuánto reduzcas en total. En los estudios, la pérdida suele estar en el mismo rango que una dieta convencional: alrededor de medio kilo por semana en promedio, con mucha variación entre personas.
+No hay una cifra para todos. En los estudios se baja lo mismo que con otras dietas, y depende de cuánto reduzcas y de si puedes seguir.
 
 ### ¿El café rompe el ayuno?
 
-El café negro sin azúcar ni leche aporta muy pocas calorías y se acepta en la mayoría de los esquemas.
+Negro y sin azúcar, casi no aporta calorías. Con leche, azúcar o panela, sí cuenta como comida.
+
+### ¿Es mejor saltarse el desayuno o la cena?
+
+En una revisión de ensayos, comer más temprano se relacionó con una pérdida de peso algo mayor [8]. La diferencia fue pequeña: elige lo que se acomode a tu trabajo y a tu familia.
+
+### ¿Voy a perder músculo?
+
+Al bajar de peso con cualquier método se pierde algo de músculo. Ayudan la proteína y los ejercicios de fuerza.
 
 ### ¿Puedo hacer ejercicio en ayunas?
 
-Muchas personas pueden hacer ejercicio suave o moderado en ayunas. Si tienes diabetes o te mareas, no lo hagas sin consultar.
+Si estás sano, una caminata suele estar bien. Para si te mareas. Con insulina o sulfonilureas no lo hagas sin un plan de tu médico.
 
-## Fuentes
+### ¿Tomar metformina me impide ayunar?
 
-- Organización Mundial de la Salud. [Obesidad y sobrepeso](https://www.who.int/es/news-room/fact-sheets/detail/obesity-and-overweight).
-- National Institute on Aging (NIH). [Research on intermittent fasting shows health benefits](https://www.nia.nih.gov/news/research-intermittent-fasting-shows-health-benefits).
+Sola rara vez baja demasiado el azúcar [3], pero no te saltes tomas para acomodar el horario. Pregunta cómo repartirlas.
+
+## Referencias
+
+1. Garegnani LI, Oltra G, Ivaldi D, Burgos MA, Andrenacci PJ, Rico S, et al. Intermittent fasting for adults with overweight or obesity. Cochrane Database Syst Rev. 2026;2(2):CD015610. doi: [10.1002/14651858.CD015610.pub2](https://doi.org/10.1002/14651858.CD015610.pub2). PMID: [41692034](https://pubmed.ncbi.nlm.nih.gov/41692034/).
+2. Semnani-Azad Z, Khan TA, Chiavaroli L, Chen V, Bhatt HA, Chen A, et al. Intermittent fasting strategies and their effects on body weight and other cardiometabolic risk factors: systematic review and network meta-analysis of randomised clinical trials. BMJ. 2025;389:e082007. doi: [10.1136/bmj-2024-082007](https://doi.org/10.1136/bmj-2024-082007). PMID: [40533200](https://pubmed.ncbi.nlm.nih.gov/40533200/).
+3. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Fasting safely with diabetes [Internet]. Bethesda (MD): NIDDK [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/fasting-safely-with-diabetes)
+4. Uldal S, Clemmensen KKB, Persson F, Færch K, Quist JS. Is Time-Restricted Eating Safe in the Treatment of Type 2 Diabetes?-A Review of Intervention Studies. Nutrients. 2022;14(11). doi: [10.3390/nu14112299](https://doi.org/10.3390/nu14112299). PMID: [35684097](https://pubmed.ncbi.nlm.nih.gov/35684097/).
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Jardiance 10 mg comprimidos recubiertos con película (empagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html)
+6. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Concentración baja de glucosa en la sangre (hipoglucemia) [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia)
+7. He J, Chen X, Cui T, Xiao Y, Barnhart WR, Wang Y, et al. Engagement in Intermittent Fasting is Prospectively Associated With Higher Body Mass Index, Higher Eating Disorder Psychopathology, and Lower Intuitive Eating in Chinese Adults. Int J Eat Disord. 2025;58(1):225-237. doi: [10.1002/eat.24322](https://doi.org/10.1002/eat.24322). PMID: [39530408](https://pubmed.ncbi.nlm.nih.gov/39530408/).
+8. Liu HY, Eso AA, Cook N, O'Neill HM, Albarqouni L. Meal Timing and Anthropometric and Metabolic Outcomes: A Systematic Review and Meta-Analysis. JAMA Netw Open. 2024;7(11):e2442163. doi: [10.1001/jamanetworkopen.2024.42163](https://doi.org/10.1001/jamanetworkopen.2024.42163). PMID: [39485353](https://pubmed.ncbi.nlm.nih.gov/39485353/).

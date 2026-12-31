@@ -35,7 +35,7 @@ export default {
       tipo: 'revista', despuesDe: 4, src: '/img/clases/exito-clinico-del-tratamiento-topico-frente-a-la-cirugia.webp', ancho: 669, alto: 355,
       credito: { fuente: 'Kozma K, Dömötör ZR, Csutak A, et al. Sci Rep. 2022;12:14221, figura 2', url: 'https://doi.org/10.1038/s41598-022-18545-6', licencia: 'CC BY 4.0' },
       alt: 'Gráfico de bosque con cuatro estudios que comparan el tratamiento tópico con la cirugía. Todas las líneas cruzan el valor de 1 y el rombo del total también: no hay diferencia en el éxito clínico.',
-      pie: 'Cuatro estudios, una conclusión: 77 de 79 pacientes con gotas y 79 de 80 con cirugía lograron el éxito clínico. «Favours topical pharmacotherapy» significa a favor del tratamiento tópico y «favours surgical excision», a favor de la cirugía [2].',
+      pie: 'Cuatro estudios, una conclusión: 77 de 79 pacientes con gotas y 79 de 80 con cirugía lograron el éxito clínico, aunque el estudio más grande solo incluyó casos tratados con éxito. «Favours topical pharmacotherapy» significa a favor del tratamiento tópico y «favours surgical excision», a favor de la cirugía [2].',
     },
   ],
   activacion: [
@@ -89,8 +89,8 @@ export default {
     {
       titulo: 'El interferón alfa-2b, según la literatura',
       parrafos: [
-        'Ahora el tercero, el que vas a presentar. El interferón alfa-2b es una proteína del sistema inmune. Frena la división de las células tumorales, frena la formación de vasos y ayuda al sistema inmune a reconocer el tumor [1]. Por eso necesita un sistema inmune que funcione. En pacientes inmunosuprimidos se pueden preferir los otros dos medicamentos [1].',
-        'El esquema más descrito en gotas es de un millón de unidades internacionales por mililitro, cuatro veces al día. Se sigue hasta que la lesión desaparece y luego uno a tres meses más. En promedio, la lesión tarda unos cuatro meses en resolverse [1]. El colirio de este curso tiene 5 millones de unidades en 5 mililitros, es decir, esa misma concentración. Un estudio encontró que un millón por mililitro funciona igual que tres millones, con menos efectos adversos [1].',
+        'Ahora el tercero, por el que te pueden preguntar. El interferón alfa-2b es una proteína del sistema inmune. Frena la división de las células tumorales, frena la formación de vasos y ayuda al sistema inmune a reconocer el tumor [1]. Por eso necesita un sistema inmune que funcione. En pacientes inmunosuprimidos se pueden preferir los otros dos medicamentos [1].',
+        'El esquema más descrito en gotas es de un millón de unidades internacionales por mililitro, cuatro veces al día. Se sigue hasta que la lesión desaparece y luego uno a tres meses más. En promedio, la lesión tarda unos cuatro meses en resolverse [1]. Un estudio encontró que un millón por mililitro funciona igual que tres millones, con menos efectos adversos [1].',
         '¿Qué tan bien funciona según la literatura? Como tratamiento principal en gotas, logra la resolución en 81 a 100 de cada 100 pacientes. Las recurrencias van de 0 a 5 de cada 100 [1]. Es el mejor tolerado de los tres. Sus molestias suelen ser irritación leve, ojo rojo y conjuntivitis folicular, y la mayoría desaparecen al suspenderlo [1]. También se usa en inyección debajo de la conjuntiva. Esa vía resuelve más rápido, pero puede dar fiebre, escalofríos y malestar pasajeros [1].',
         'También tiene límites, y debes decirlos. Necesita farmacia magistral y nevera. Es el más costoso de los tres y no está disponible en todas partes [1,3]. En Estados Unidos, un mes de tratamiento costaba unos 800 dólares [5]. Y como se aplica cuatro veces al día durante meses, la adherencia del paciente es un reto real [1].',
       ],
@@ -98,9 +98,9 @@ export default {
     {
       titulo: 'Cara a cara: lo que muestran las comparaciones',
       parrafos: [
-        'Veamos ahora las comparaciones. Un metaanálisis de 2022 comparó las gotas con la cirugía. No encontró diferencias en el éxito clínico ni en la recurrencia [2]. En los cuatro estudios que sumó, 77 de 79 pacientes con gotas y 79 de 80 operados lograron la resolución [2]. La recurrencia rondó los 10 de cada 100 con ambas opciones [2].',
+        'Veamos ahora las comparaciones. Un metaanálisis de 2022 comparó las gotas con la cirugía. No encontró diferencias en el éxito clínico ni en la recurrencia [2]. En los cuatro estudios que sumó, 77 de 79 pacientes con gotas y 79 de 80 operados lograron la resolución [2]. Esas cifras se leen con cuidado, porque el estudio más grande solo incluyó pacientes tratados con éxito [2]. La recurrencia fue parecida: 4 de 79 con gotas y 6 de 78 con cirugía [2].',
         '¿Y entre los medicamentos? Los tres logran tasas parecidas de resolución y recurrencia. Cambian en costo y en efectos adversos [3]. En un estudio con unos cien pacientes, el interferón resolvió 81 de cada 100 lesiones y el fluorouracilo 96. Pero las recurrencias fueron de 5 frente a 11 de cada 100 [2]. En otro, interferón y mitomicina resolvieron 23 de 26 y 23 de 25 lesiones [2]. Con la mitomicina, los efectos adversos fueron mucho más frecuentes: 88 de cada 100, frente a 12 con interferón [1].',
-        'En los efectos adversos, la cirugía tampoco sale gratis. El ojo seco fue más frecuente tras la cirugía, en 59 de cada 100 pacientes. El ojo rojo predominó con la mitomicina, en 44 de cada 100 [2]. En dos estudios con interferón, cerca de 13 de cada 100 pacientes tuvieron síntomas generales, sobre todo parecidos a una gripa [2].',
+        'En los efectos adversos, la cirugía tampoco sale gratis. Tras la cirugía hubo ojo seco en 59 de cada 100 pacientes, en un solo estudio; con interferón, en 34 de cada 100 [2]. El ojo rojo predominó con la mitomicina, en 44 de cada 100 [2]. En dos estudios con interferón, cerca de 13 de cada 100 pacientes tuvieron síntomas generales, sobre todo parecidos a una gripa [2].',
         'Una advertencia sobre estos números. Casi todos vienen de estudios retrospectivos, con pocos pacientes y seguimientos distintos [2]. No hay ensayos grandes que comparen directamente los tres medicamentos [1]. Por eso la conclusión honesta es esta: ninguna opción ha demostrado ser superior, y algunos pacientes necesitan combinarlas [3].',
       ],
     },
@@ -185,7 +185,7 @@ export default {
       pregunta: '¿Qué encontró el metaanálisis de 2022 al comparar las gotas con la cirugía?',
       opciones: [
         { texto: 'Ninguna diferencia en éxito ni en recurrencia.', correcta: true, retro: 'Exacto. Con estudios pequeños y retrospectivos, ninguna opción fue superior [2].' },
-        { texto: 'Que la cirugía tenía muchas más recurrencias que las gotas.', correcta: false, retro: 'La recurrencia rondó los 10 de cada 100 con ambas opciones [2].' },
+        { texto: 'Que la cirugía tenía muchas más recurrencias que las gotas.', correcta: false, retro: 'La recurrencia fue parecida: 4 de 79 pacientes con gotas y 6 de 78 con cirugía [2].' },
         { texto: 'Que las gotas fracasaban en la mitad de los pacientes tratados.', correcta: false, retro: 'No. En los estudios sumados, 77 de 79 pacientes con gotas lograron la resolución [2].' },
       ],
     },
@@ -242,7 +242,7 @@ export default {
     opciones: [
       { texto: 'Que la mitomicina es eficaz y rápida, pero más tóxica, y que se elige caso por caso.', correcta: true, retro: 'Correcto. Es exacto y no desprestigia otra opción [1,7].' },
       { texto: 'Que está de acuerdo y que por eso es mejor usar siempre el interferón.', correcta: false, retro: 'Exagera y desprestigia otra opción. La evidencia no muestra un medicamento superior [3,7].' },
-      { texto: 'Que no sabe nada de mitomicina porque no es su producto.', correcta: false, retro: 'Un visitador científico conoce las opciones que compiten con la suya [1].' },
+      { texto: 'Que no sabe nada de mitomicina porque no es su producto.', correcta: false, retro: 'Un visitador científico conoce todas las opciones de tratamiento [1].' },
     ],
   },
   errores: [
@@ -250,7 +250,7 @@ export default {
     { error: 'Omitir el costo y la nevera cuando se habla del interferón.', correccion: 'Es el más costoso, necesita farmacia magistral y refrigeración [1,3].' },
     { error: 'Presentar la cirugía como una opción del pasado.', correccion: 'Sigue siendo preferida en lesiones pequeñas, únicas o con diagnóstico incierto, y no fue inferior en el metaanálisis [1,2].' },
     { error: 'Ignorar el sistema inmune del paciente.', correccion: 'El interferón necesita un sistema inmune que funcione; en inmunosuprimidos se pueden preferir los otros [1].' },
-    { error: 'Hablar mal de otros medicamentos para destacar el propio.', correccion: 'La norma prohíbe desprestigiar a otros productos [7].' },
+    { error: 'Hablar mal de otros medicamentos para destacar uno.', correccion: 'La norma prohíbe desprestigiar a otros productos [7].' },
   ],
   comprueba: [
     { objetivo: 1, pregunta: '¿Qué margen de tejido sano pide la técnica sin contacto?', respuesta: 'Al menos 4 milímetros, seguidos de crioterapia en los bordes.' },

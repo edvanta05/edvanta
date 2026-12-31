@@ -1,49 +1,58 @@
-**La Anvisa de Brasil participó en la «Operación Alto Costo» de la Policía Civil del Distrito Federal, que desarticuló una organización que robaba medicamentos de alto costo para cáncer, enfermedades autoinmunes y pacientes trasplantados, y los devolvía al mercado con facturas falsas.** La operación se realizó el 17 de abril de 2026, y la Anvisa actualizó su comunicado el 27 de octubre.
+**El 17 de abril de 2026 la policía del Distrito Federal de Brasil y la Anvisa desarticularon una red que robaba medicamentos de alto costo y los devolvía al mercado con facturas falsas [1].** La agencia actualizó su nota en octubre. El caso deja una lección para cualquier farmacia u hospital: una factura no demuestra de dónde salió el medicamento.
 
-## Lo que se encontró
+La defensa está en la recepción técnica y en la calificación de proveedores, dos tareas del [curso de Aseguramiento de la Calidad Farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica).
 
-- **El esquema:** una organización hurtaba y robaba medicamentos de alto costo de una distribuidora ubicada en el Aeropuerto Internacional de Brasilia.
-- **Qué medicamentos:** productos para el tratamiento del cáncer y de enfermedades autoinmunes, y medicamentos para personas trasplantadas.
-- **Cómo volvían al mercado:** con facturas sin respaldo («notas frías»), muchas veces sin registro de entrada de la mercancía.
-- **Las cifras:** 17 órdenes de allanamiento y 5 órdenes de detención preventiva. En un solo robo, en marzo, se desviaron 493 cajas de un medicamento para una enfermedad autoinmune, valoradas en unos 4 millones de reales.
+## Qué se sabe del caso
 
-## Por qué es un riesgo para los pacientes
+- La operación, llamada Alto Custo, cumplió 17 órdenes de allanamiento y cinco de prisión preventiva [1].
+- Los productos salían de una distribuidora en el aeropuerto de Brasilia. Eran para cáncer, enfermedades autoinmunes y personas trasplantadas [1].
+- En un solo robo, en marzo, se llevaron 493 cajas avaluadas en unos 4 millones de reales [1].
+- Según la prensa local, participaban empleados de la propia distribuidora y parte de la mercancía iba a hospitales [2].
 
-Un medicamento robado sale de la cadena legal de distribución, y con eso se pierde la garantía de cómo se transportó y almacenó. Muchos medicamentos de alto costo son biológicos que requieren cadena de frío: si se rompe, el producto puede perder eficacia sin que se note a simple vista. Además, los medicamentos desviados pueden mezclarse con falsificados.
+El delegado a cargo advirtió que muchos de estos medicamentos son sensibles a la temperatura y pueden degradarse si se guardan mal [2]. Ese es el riesgo que no se ve en la caja.
 
-## Lecciones para la cadena de suministro
+## Por qué un producto auténtico también puede ser peligroso
 
-- **Comprar solo a proveedores autorizados** y calificados.
-- **Verificar la documentación** de cada compra, incluido el origen de los productos.
-- **Desconfiar de precios muy por debajo del mercado** en medicamentos de alto costo.
-- **Mantener la trazabilidad** por lote, para poder actuar ante una alerta.
-- **Reportar** cualquier oferta sospechosa a la autoridad sanitaria.
+Un medicamento robado puede ser original y aun así no servir. Se rompió la cadena que garantizaba su conservación. En Colombia, además, el que no proviene del titular o de un distribuidor autorizado se considera **fraudulento** [3].
 
-## Qué significa para Colombia
+Ya pasó aquí. En agosto de 2024 el INVIMA alertó por el hurto en Cundinamarca de cuatro unidades de Keytruda (lote A104130) y una de Isentress (lote X028329) [4].
 
-El caso ocurrió en Brasil, pero el riesgo existe en toda la región. En Colombia, los medicamentos solo deben comprarse a establecimientos autorizados, y las alertas por productos fraudulentos o de origen ilegal se publican en el sitio del INVIMA. El registro sanitario se consulta en la [base de registros](https://www.invima.gov.co/consulta-registros-sanitarios).
+## Qué revisar en la recepción técnica
+
+La Resolución 1403 de 2007 pide comparar los documentos, inspeccionar el producto y levantar un acta [5]. En medicamentos de alto costo conviene ser más estricto:
+
+1. **Origen.** Pida al proveedor el soporte que lo conecta con el titular o el importador. Confírmelo por un canal distinto al del vendedor.
+2. **Lote, vencimiento y registro.** Deben coincidir en la caja, el envase, la factura y la consulta del INVIMA.
+3. **Temperatura.** Sin registro de transporte, un producto refrigerado se pone en cuarentena.
+4. **Precio y urgencia.** Un descuento grande, un pago a otra cuenta o una entrega «solo por hoy» son señales de alarma.
+5. **Alertas.** Busque el lote en las alertas sanitarias antes de ingresarlo.
+
+Si algo no cuadra, no lo devuelva sin más: podría terminar en otra institución. Aíslelo, documente con fotos e informe. La norma obliga a reportar a la autoridad los productos fraudulentos o alterados [3].
 
 ## Preguntas frecuentes
 
-### ¿Qué fue la Operación Alto Costo?
+### ¿Hubo pacientes afectados en Brasil?
 
-Una operación de la Policía Civil del Distrito Federal de Brasil, con participación de la Anvisa, contra una organización que robaba medicamentos de alto costo.
+La nota de la Anvisa no informa daños a pacientes [1]. Tampoco publica una lista de lotes.
 
-### ¿Por qué es peligroso un medicamento robado?
+### ¿Se puede usar un medicamento recuperado de un robo?
 
-Porque pierde la garantía de transporte y almacenamiento adecuados y puede mezclarse con productos falsificados.
+No por decisión de la farmacia. El destino lo definen la autoridad y el titular del registro.
 
-### ¿Cómo evitar comprar medicamentos de origen ilegal?
+### ¿Cómo evito compras de riesgo?
 
-Comprando solo a proveedores autorizados y verificando la documentación y la trazabilidad de cada lote.
+Trabaje con una lista de proveedores calificados y con reglas de excepción escritas. Amplíe el tema en [logística farmacéutica y cadena de suministro](/articulos/cursos-de-logistica-farmaceutica-y-cadena-de-suministro) y en [cadena de frío de medicamentos](/articulos/cadena-de-frio-medicamentos).
 
-## Fuentes primarias
+### ¿Qué formación ayuda a montar estos controles?
 
-- **Anvisa participa de ação que desarticulou esquema de desvio de medicamentos no DF.** Anvisa (Brasil). Publicado el 17 de abril de 2026 y actualizado el 27 de octubre de 2026. https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-participa-de-acao-que-desarticulou-esquema-de-desvio-de-medicamentos-no-df (consultado el 12 de noviembre de 2026).
+El [curso de Aseguramiento de la Calidad Farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica) enseña a calificar proveedores, investigar desviaciones y manejar alertas y retiros. Es virtual, de 20 horas; cuesta COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal.
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la asesoría regulatoria ni jurídica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Artículo: cursos de logística farmacéutica y cadena de suministro](/articulos/cursos-de-logistica-farmaceutica-y-cadena-de-suministro)
-- [Artículo: cadena de frío de medicamentos](/articulos/cadena-de-frio-medicamentos)
+1. Agência Nacional de Vigilância Sanitária (Anvisa). Anvisa participa de ação que desarticulou esquema de desvio de medicamentos no DF [Internet]. Brasília: Anvisa; 17 abr 2026 [citado 31 dic 2026]. Disponible en: [gov.br](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-participa-de-acao-que-desarticulou-esquema-de-desvio-de-medicamentos-no-df)
+2. Correio Braziliense. Esquema de desvio de remédios usados no tratamento de câncer é alvo de operação [Internet]. Brasília: Correio Braziliense; 17 abr 2026 [citado 31 dic 2026]. Disponible en: [correiobraziliense.com.br](https://www.correiobraziliense.com.br/cidades-df/2026/04/7399996-esquema-de-desvio-de-remedios-usados-no-tratameno-de-cancer-e-alvo-de-operacao.html)
+3. Colombia. Ministerio de Salud. Decreto 677 de 1995, por el cual se reglamenta parcialmente el Régimen de Registros y Licencias, el Control de Calidad y el Régimen de Vigilancia Sanitaria de medicamentos y otros productos [Internet]. Bogotá: Ministerio de Salud; 1995 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0677_1995.htm)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 261-2024: hurto de los productos Isentress 400 mg, lote X028329, y Keytruda 100 mg, lote A104130 [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/hurto-del-productos-isentress-400mg-lote-x028329-y-keytruda-100mg-lote-a104130)
+5. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)

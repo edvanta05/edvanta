@@ -52,7 +52,7 @@ export default {
           filas: [
             ['Absorción', 'Intramuscular; liberación lenta desde el depósito [1]'],
             ['Concentración máxima', 'A las 12 a 24 horas de la inyección [1]'],
-            ['Unión a proteínas', 'Alta [1]'],
+            ['Unión a proteínas', 'Aproximadamente 60 % [1]'],
             ['Metabolismo', 'Hepático parcial [1]'],
             ['Semivida', 'La sal de depósito mantiene niveles detectables durante 2 a 4 semanas [1]'],
             ['Eliminación', 'Renal [1]'],
@@ -86,11 +86,12 @@ export default {
             ['Sífilis primaria, secundaria o latente temprana', '2,4 millones de unidades IM en dosis única [1,2]'],
             ['Sífilis latente tardía o desconocida', '2,4 millones de unidades IM una vez por semana durante 3 semanas [1,2]'],
             ['Profilaxis de fiebre reumática', '1,2 millones de unidades IM cada 3 a 4 semanas [1,2]'],
+            ['Faringitis estreptocócica', 'Adultos: 1,2 millones de unidades IM en dosis única; niños de menos de 27 kg: 300.000 a 600.000 unidades [1]'],
             ['Sífilis congénita', 'Según peso y protocolo hospitalario [1]'],
           ],
         } },
         { lista: [
-          'Inyección intramuscular profunda en el glúteo; nunca por vía intravenosa [1].',
+          'Inyección intramuscular profunda en el cuadrante superior externo del glúteo o en la zona ventroglútea; nunca por vía intravenosa [1].',
           'No se debe mezclar con otros medicamentos en la misma jeringa [1].',
           'Verificar alergia a penicilina antes de la administración [1,2].',
         ] },
@@ -104,8 +105,10 @@ export default {
         { lista: [
           'Hipersensibilidad a penicilina o a otros betalactámicos.',
           'Antecedente de anafilaxia con penicilina.',
+          'Nunca por vía intravenosa ni mezclada con soluciones intravenosas: se han descrito paro cardiorrespiratorio y muerte.',
+          'No inyectar dentro ni cerca de una arteria o de un nervio: puede causar daño neurológico permanente, gangrena o síndrome de Nicolau. No usar la cara anterolateral del muslo.',
         ] },
-        'Advertencias: anafilaxia, reacción de Jarisch-Herxheimer, reacción de Hoigné por inyección intravascular accidental, neurotoxicidad con dosis altas o insuficiencia renal, y dolor local intenso [1,2].',
+        'Advertencias: anafilaxia, reacción de Jarisch-Herxheimer, reacción de Hoigné por inyección intravascular accidental, neurotoxicidad con dosis altas o insuficiencia renal, y dolor local intenso; también reacciones cutáneas graves (síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, DRESS) y diarrea por Clostridioides difficile, incluso más de dos meses después [1,2].',
       ],
     },
     {

@@ -1,4 +1,4 @@
-El dolutegravir es un antirretroviral del grupo de los inhibidores de la integrasa. Sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales. Es uno de los antirretrovirales más usados en los esquemas de primera línea.
+El dolutegravir es un antirretroviral del grupo de los inhibidores de la integrasa. Sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales.
 
 > **En resumen**
 > - Sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales.
@@ -24,7 +24,7 @@ Bloquea la integrasa del VIH, la enzima que el virus usa para insertar su materi
 Según la ficha técnica [1]:
 
 - Se toma por boca, una o dos veces al día según el caso, con o sin comida
-- Si tomas antiácidos o suplementos de calcio, hierro o magnesio, toma el dolutegravir 2 horas antes o 6 horas después; si lo tomas con comida, el calcio, el hierro y el magnesio pueden ir a la vez [1]
+- Si tomas antiácidos o suplementos de calcio, hierro o magnesio, toma el dolutegravir 2 horas antes o 6 horas después; si lo tomas con comida, los suplementos de calcio, hierro o magnesio pueden ir a la vez, pero los antiácidos con aluminio o magnesio no [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -58,6 +58,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Tómalo todos los días y no lo suspendas por tu cuenta: los olvidos frecuentes permiten que el virus se vuelva resistente [1].
 - Muchos medicamentos, suplementos y productos naturales, como la hierba de San Juan, interactúan con los antirretrovirales: consulta antes de tomar cualquiera [1].
 - Puede aumentar el peso, los lípidos o la glucosa: te harán controles periódicos [1].
+- Avisa si tomas metformina, rifampicina o medicamentos para las convulsiones: puede ser necesario ajustar las dosis [1].
 
 ## Embarazo y lactancia
 
@@ -92,7 +93,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -108,7 +109,7 @@ La ficha técnica permite usarlo cuando está indicado, con datos de más de 1.0
 
 El aumento de peso puede ocurrir con el tratamiento antirretroviral. Coméntalo en tus controles.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tivicay 50 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/113892001/FT_113892001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tivicay 50 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/113892001/FT_113892001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

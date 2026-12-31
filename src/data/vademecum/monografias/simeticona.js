@@ -36,6 +36,9 @@ export default crearMonografia({
     T(['Situación', 'Dosis'], [
       ['Adultos', '80 mg (2 comprimidos de 40 mg) tres veces al día, después de las comidas principales [FT]'],
       ['Máximo diario', '480 mg (12 comprimidos de 40 mg) [FT]'],
+      ['Duración máxima', '10 días [FT]'],
+      ['Cómo tomarla', 'Masticar bien los comprimidos antes de tragarlos [FT]'],
+      ['Niños', 'Esta presentación no se recomienda; existen presentaciones pediátricas, con su propia dosis [FT]'],
     ]),
     { barras: {
       titulo: 'Dosis habitual frente a dosis máxima diaria',

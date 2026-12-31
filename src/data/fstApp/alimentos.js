@@ -484,7 +484,7 @@ export function unknownFoodResponse(query) {
     id: 'desconocido',
     name: query,
     general: 'No tengo información específica registrada para este alimento en mi base de conocimiento.',
-    levo: { level: 'verde', text: 'Sin datos específicos de interacción con levotiroxina. Si es un alimento nuevo para ti, obsérvalo y conversa cualquier duda con tu equipo de salud.' },
+    levo: { level: 'amarillo', text: 'No tengo datos de su interacción con la levotiroxina, y eso no quiere decir que sea seguro. Si es un suplemento, una planta o un producto natural, pregunta a tu médico o a tu químico farmacéutico antes de tomarlo.' },
     supplements: 'Sin datos específicos. Revisa la etiqueta si es un producto procesado o un suplemento.',
     lowIodine: 'Si estás en dieta baja en yodo, revisa la etiqueta: busca sal yodada, algas, yodo o "yoduro" en los ingredientes.',
     tips: ['Si es un producto envasado, revisa la lista de ingredientes.', 'Registra cómo te sientes después de consumirlo si tienes dudas.', 'Lleva la etiqueta o el producto a tu próxima consulta.'],

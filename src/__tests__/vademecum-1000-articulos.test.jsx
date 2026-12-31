@@ -79,7 +79,19 @@ describe('1000 artículos de vademécum, cursos y comunidades', () => {
 
   it('los artículos de vademécum no reproducen unidades de dosis', () => {
     for (const a of VADEMECUM_ARTICULOS_1000.filter((x) => x.fuente === 'vademecum')) {
-      expect(UNIDAD_DOSIS.test(leer(a)), a.slug).toBe(false);
+      // La lista de referencias nombra el producto de la ficha técnica («… 50 mg comprimidos»): no es una dosis.
+      const [cuerpo, referencias] = leer(a).split(/^## Referencias$/m);
+      expect(UNIDAD_DOSIS.test(cuerpo), a.slug).toBe(false);
+      expect(referencias, `${a.slug}: sin lista de referencias`).toBeTruthy();
+    }
+  });
+
+  it('cada cita del vademécum tiene su referencia, en orden de aparición (Vancouver)', () => {
+    for (const a of VADEMECUM_ARTICULOS_1000.filter((x) => x.fuente === 'vademecum')) {
+      const [cuerpo, referencias] = leer(a).split(/^## Referencias$/m);
+      const orden = [...new Set([...cuerpo.matchAll(/\[(\d+(?:,\d+)*)\](?!\()/g)].flatMap(([, g]) => g.split(',').map(Number)))];
+      const lista = [...referencias.matchAll(/^(\d+)\. /gm)].map(([, n]) => Number(n));
+      expect(orden, a.slug).toEqual(lista);
     }
   });
 

@@ -1,279 +1,198 @@
 ---
 title: "Método Cornell: la técnica definitiva para tomar apuntes que sí recuerdas"
-meta_title: "Método Cornell para tomar apuntes | Edvanta"
-meta_description: "Aprende el método Cornell paso a paso: cómo dividir tu hoja, qué escribir en cada sección, cómo hacer el resumen y cómo usar tus apuntes para estudiar activamente."
+meta_title: "Método Cornell: cómo tomar apuntes, plantilla y ejemplo"
+meta_description: "Aprende el método Cornell con plantilla, pasos y un ejemplo real de farmacología. Convierte tus apuntes en preguntas y estudia sin releer lo mismo."
 slug: "/articulos/metodo-cornell-toma-de-apuntes"
 canonical: "https://edvanta.co/articulos/metodo-cornell-toma-de-apuntes"
 category: "Técnicas de estudio"
 author: "Edvanta"
 author_url: "/autores/edvanta"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "10 minutos"
-og_title: "Método Cornell: la técnica definitiva para tomar apuntes | Edvanta"
-og_description: "Aprende el método Cornell paso a paso: cómo dividir tu hoja, qué escribir en cada sección, cómo hacer el resumen y cómo usar tus apuntes para estudiar activamente."
+date_modified: "2026-12-31"
+reading_time: "7 minutos"
+og_title: "Método Cornell: cómo tomar apuntes, plantilla y ejemplo"
+og_description: "Aprende el método Cornell con plantilla, pasos y un ejemplo real de farmacología. Convierte tus apuntes en preguntas y estudia sin releer lo mismo."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-## Tabla de contenidos
+El método Cornell divide la hoja en tres zonas: notas a la derecha, preguntas a la izquierda y un resumen abajo. Tomas las notas en clase, escribes las preguntas el mismo día y después tapas las notas para responder de memoria. Esa última parte es la que te hace aprender.
 
-1. [Introducción](#introducción)
-2. [Qué es el método Cornell](#qué-es-el-método-cornell)
-3. [La plantilla Cornell explicada](#la-plantilla-cornell-explicada)
-4. [Paso a paso: cómo tomar apuntes con Cornell](#paso-a-paso-cómo-tomar-apuntes-con-cornell)
-5. [Ejemplo real con contenido de farmacología](#ejemplo-real-con-contenido-de-farmacología)
-6. [Cómo usar tus apuntes para estudiar activamente](#cómo-usar-tus-apuntes-para-estudiar-activamente)
-7. [Estadísticas de retención](#estadísticas-de-retención)
-8. [Errores comunes y cómo evitarlos](#errores-comunes-y-cómo-evitarlos)
-9. [Adaptación digital del método Cornell](#adaptación-digital-del-método-cornell)
-10. [Recursos complementarios](#recursos-complementarios)
-11. [Preguntas frecuentes](#preguntas-frecuentes)
-12. [Referencias](#referencias)
-13. [Nota de transparencia](#nota-de-transparencia)
+Al terminar esta lectura podrás:
 
-## Introducción
+- dibujar la plantilla en un minuto;
+- convertir una clase en preguntas de examen;
+- repasar sin releer todo el cuaderno;
+- adaptar el método a una práctica o a una reunión de trabajo.
 
-¿Alguna vez has pasado horas tomando apuntes para luego darte cuenta de que no recuerdas casi nada? No eres el único. La mayoría de los estudiantes copian información de forma pasiva, sin procesarla realmente. El método Cornell, desarrollado por el profesor Walter Pauk de la Universidad de Cornell en la década de 1940, transforma la toma de apuntes en un sistema activo de aprendizaje que ha demostrado mejorar la retención hasta en un 40%.
+> **En resumen**
+>
+> - Lo creó Walter Pauk, profesor de educación de la Universidad de Cornell [1].
+> - Su valor está en la columna de preguntas, no en las líneas.
+> - Autoevaluarse tiene más respaldo científico que releer o subrayar [2].
+> - Cinco preguntas buenas por página bastan.
 
-Este método no solo te ayuda a organizar la información durante la clase, sino que convierte tus apuntes en una herramienta de estudio lista para usar. Si quieres complementar esta técnica con otras estrategias de aprendizaje, te recomendamos el [curso de Técnicas de estudio de Edutin](https://edutin.com/sh-15968).
+## ¿Qué es el método Cornell?
 
-## Qué es el método Cornell
+Es una forma de tomar apuntes que ya trae incluido el repaso. Pauk la explicó en su libro *How to Study in College* [1]. Hoy se recomienda también en la formación médica [3].
 
-El método Cornell es un sistema de toma de apuntes que divide la página en secciones con funciones específicas. No se trata solo de un formato, sino de un proceso completo que incluye la captura de información, la elaboración de preguntas, el resumen y la revisión activa.
+**Tabla 1.** Las zonas de la hoja.
 
-### Los tres pilares del método
-
-| Pilar | Descripción | Beneficio |
-|-------|-------------|-----------|
-| Organización | La página se divide en zonas con propósito definido | Reduce el caos visual y facilita la revisión |
-| Procesamiento | Obliga a formular preguntas y resumir con tus palabras | Activa el pensamiento crítico durante la clase |
-| Recuperación activa | El formato permite tapar la columna de notas y autoexaminarte | Refuerza las conexiones neuronales |
-
-La [neurociencia](https://edutin.com/sh-15973) respalda este enfoque: cuando generas preguntas sobre el material y te autoexaminas, estás fortaleciendo las vías de recuperación de la memoria, lo que hace que la información sea más accesible durante un examen.
-
-## La plantilla Cornell explicada
-
-La hoja Cornell se divide en cuatro zonas:
+| Zona | Dónde va | Cuándo se llena | Para qué sirve |
+|---|---|---|---|
+| Encabezado | Arriba | Antes de la clase | Tema, fecha y materia |
+| Notas | Derecha, la más ancha | Durante la clase | Ideas, ejemplos y dudas |
+| Preguntas o pistas | Izquierda | El mismo día | Tu autoexamen |
+| Resumen | Abajo | Al terminar | Lo esencial en cuatro líneas |
 
 ```
-+-------------------------------------------+
-| TÍTULO / TEMA Y FECHA                     |
-+----------------------+--------------------+
-|                      |                    |
-| COLUMNA DE PISTAS    | ÁREA DE NOTAS     |
-| (Preguntas, ideas    | (Apuntes tomados  |
-|  clave, palabras     |  durante la clase |
-|  clave)              |  o lectura)       |
-|                      |                    |
-| 6-7 cm               | 14-15 cm          |
-|                      |                    |
-+----------------------+--------------------+
-| RESUMEN (4-5 líneas al final de la página)|
-+-------------------------------------------+
++-----------------------------------------------+
+| TEMA                                    FECHA |
++----------------+------------------------------+
+|                |                              |
+|  PREGUNTAS     |  NOTAS                       |
+|  (después de   |  (durante la clase)          |
+|   la clase)    |                              |
+|                |                              |
++----------------+------------------------------+
+| RESUMEN: cuatro líneas con tus palabras       |
++-----------------------------------------------+
 ```
 
-### Función de cada zona
+En una hoja carta, deja unos 6 cm para las preguntas y el resto para las notas. No necesita ser exacto.
 
-**Zona de título (superior)**
-- Tema de la clase o lectura
-- Fecha
-- Asignatura o curso
-- Número de página (si usas varias hojas)
+## ¿Funciona de verdad?
 
-**Columna de notas (derecha, 70% del ancho)**
-- Es el área principal donde escribes durante la clase.
-- Usa frases cortas, abreviaturas y símbolos.
-- No intentes escribir todo: captura ideas principales, definiciones, fórmulas y ejemplos.
-- Deja espacio entre ideas para añadir información después.
+Seamos claros: circulan tablas que prometen «90 % de retención con Cornell». No encontramos un estudio que las respalde. Lo que sí está estudiado son sus ingredientes.
 
-**Columna de pistas (izquierda, 30% del ancho)**
-- Se completa después de la clase, idealmente dentro de las 24 horas siguientes.
-- Escribe preguntas que las notas de la derecha respondan.
-- Anota palabras clave, conceptos o fórmulas.
-- Estas preguntas serán tu herramienta de autoexamen.
+- **Preguntarte de memoria.** En un experimento con textos, releer ganó a los cinco minutos. A los dos días y a la semana ganó, por mucho, quien se había puesto a prueba [4].
+- **Repartir los repasos.** Una revisión en carreras de la salud reunió 63 experimentos sobre repaso espaciado y recuperación; en 43 hubo un beneficio significativo [5].
+- **Subrayar y releer.** Son las técnicas más usadas y de las menos útiles [2].
 
-**Zona de resumen (inferior)**
-- Se completa al final de la sesión de estudio.
-- Resume la página completa en 4 o 5 líneas con tus propias palabras.
-- Responde a la pregunta: "¿De qué trata realmente esta página?"
-- Si no puedes resumirlo, no lo has entendido bien.
+Cornell te lleva a las dos primeras. Si dibujas la hoja pero nunca tapas las notas, es solo una hoja con líneas.
 
-## Paso a paso: cómo tomar apuntes con Cornell
+## ¿Cómo se usa paso a paso?
 
-### Fase 1: Durante la clase (captura)
+### 1. Durante la clase: captura
 
-1. **Prepara tu hoja** antes de que empiece la clase. Dibuja las líneas o usa una plantilla preimpresa.
-2. **Escribe en la columna derecha** usando el formato de esquema o párrafos cortos.
-3. **Usa abreviaturas consistentes**: por ej., "farmaco" para farmacocinética, "RAM" para reacciones adversas a medicamentos.
-4. **Captura ejemplos**: si el profesor resuelve un problema o da un caso clínico, anótalo completo.
-5. **Marca dudas** con un signo de interrogación (?) para investigarlas después.
+- Escribe ideas, no frases completas.
+- Copia entero el ejemplo que resuelve el profesor.
+- Marca con «?» lo que no entendiste.
+- Deja un renglón entre temas.
 
-### Fase 2: Después de la clase (procesamiento, dentro de 24 horas)
+### 2. El mismo día: pregunta
 
-1. **Relee tus notas** y subraya los conceptos más importantes.
-2. **Completa la columna izquierda** con preguntas que tus notas respondan.
-3. **Rellena huecos**: si hay algo que no entendiste, búscalo en el libro de texto o pregunta.
-4. **Escribe el resumen** en la parte inferior con tus propias palabras.
+Lee tus notas y escribe a la izquierda preguntas que ellas respondan. Cambia los títulos por preguntas:
 
-### Fase 3: Sesión de estudio (recuperación activa)
+- «Efectos adversos» es un título.
+- «¿Por qué el enalapril puede dar tos?» es una pregunta.
 
-1. **Tapa la columna derecha** con una hoja o tu mano.
-2. **Lee cada pregunta** de la columna izquierda.
-3. **Intenta responder** en voz alta o por escrito.
-4. **Destapa y verifica** tu respuesta contra las notas.
-5. **Marca las preguntas fallidas** para repasarlas con más frecuencia.
+### 3. Al terminar: resume
 
-### Fase 4: Repaso espaciado
+Cuatro líneas, sin mirar. Si no puedes, ya sabes qué estudiar.
 
-Revisa tus apuntes Cornell en intervalos crecientes: al día siguiente, a los 3 días, a la semana, al mes. Este calendario de repasos está basado en la curva del olvido de Ebbinghaus. Para profundizar, consulta nuestro artículo sobre [repetición espaciada y memoria a largo plazo](/articulos/repeticion-espaciada-memoria-largo-plazo).
+### 4. En el repaso: tapa y responde
 
-## Ejemplo real con contenido de farmacología
+Cubre las notas, lee cada pregunta y responde en voz alta. Marca las que fallaste. En el siguiente repaso, empieza por esas.
 
-A continuación, un ejemplo de apuntes Cornell aplicados a una clase de farmacología sobre antihipertensivos. Si te interesa esta área, el [curso de Farmacología cardiovascular de Edutin](https://edutin.com/sh-20799) cubre estos temas en profundidad.
+### 5. En la semana: espacia
 
-```
-TEMA: Antihipertensivos - IECA y ARA II
-FECHA: 17/07/2026
-ASIGNATURA: Farmacología clínica
+Una forma sencilla: mañana, en tres días, en una semana y en un mes. Puedes organizarlo con [repetición espaciada](/articulos/repeticion-espaciada-memoria-largo-plazo).
 
-+------------------------+------------------------------------------+
-| PREGUNTAS / PISTAS     | NOTAS                                    |
-+------------------------+------------------------------------------+
-| ¿Mecanismo de acción   | IECA: inhiben enzima convertidora de     |
-| de los IECA?           | angiotensina (ECA).                       |
-|                        | Bloquean paso Angiotensina I → II.       |
-|                        | ↓ Angiotensina II = ↓ vasoconstricción   |
-|                        | y ↓ secreción de aldosterona.            |
-|                        | También ↑ bradicinina (vasodilatador).   |
-+------------------------+------------------------------------------+
-| ¿Fármacos IECA         | - Captopril (primer IECA, vida ½ corta)  |
-| representativos?       | - Enalapril (profármaco, vida ½ larga)   |
-|                        | - Lisinopril (no es profármaco)          |
-|                        | - Ramipril (estudios HOPE, prevención    |
-|                        |   cardiovascular)                        |
-+------------------------+------------------------------------------+
-| ¿Efecto adverso        | Tos seca (10-20% de pacientes) por       |
-| característico?        | acumulación de bradicinina.              |
-|                        | Angioedema (raro pero grave).            |
-|                        | Hiperpotasemia.                          |
-+------------------------+------------------------------------------+
-| ¿En qué se diferencian | ARA II: bloquean el receptor AT1 de     |
-| los ARA II?            | angiotensina II directamente.            |
-|                        | No afectan la bradicinina → NO producen  |
-|                        | tos seca.                                |
-|                        | Ej: Losartán, Valsartán, Candesartán.   |
-+------------------------+------------------------------------------+
-| RESUMEN: Los IECA bloquean la conversión de Angiotensina I a II, reduciendo la |
-| vasoconstricción. Su principal efecto adverso es la tos seca por acumulación de |
-| bradicinina. Los ARA II bloquean el receptor AT1 directamente, evitando la tos. |
-| Ambos son primera línea en hipertensión, especialmente en pacientes con        |
-| diabetes o enfermedad renal crónica.                                            |
-+-------------------------------------------------------------------------------+
-```
+## Ejemplo completo: una clase de antihipertensivos
 
-## Cómo usar tus apuntes para estudiar activamente
+**Tabla 2.** Apuntes Cornell sobre IECA y ARA-II.
 
-### Técnica de autoexamen con Cornell
+| Preguntas | Notas |
+|---|---|
+| ¿Qué enzima frenan los IECA? | La enzima convertidora de angiotensina. Menos angiotensina II, menos vasoconstricción y menos aldosterona |
+| ¿Por qué pueden dar tos? | Esa enzima también degrada la bradicinina, que se acumula |
+| ¿Qué reacción obliga a consultar de inmediato? | Angioedema: hinchazón de cara, labios o lengua. Quien ya lo tuvo con un IECA no debe recibirlos [6] |
+| ¿En qué se diferencia el losartán? | Bloquea el receptor AT1. No inhibe la enzima que degrada la bradicinina, y da menos tos que los IECA [7] |
+| ¿Qué examen se vigila en los dos? | Potasio y función renal |
 
-1. **Cubre la columna derecha** completamente.
-2. **Lee la primera pregunta** de la columna izquierda.
-3. **Responde en voz alta**, como si le estuvieras explicando el tema a un compañero.
-4. **Destapa y compara** tu respuesta con las notas.
-5. **Califica tu respuesta**: verde (correcta y completa), amarillo (incompleta), rojo (incorrecta).
-6. **Repite** con todas las preguntas de la página.
-7. **Vuelve a estudiar** solo las preguntas marcadas en amarillo y rojo.
+**Resumen.** Los IECA frenan la formación de angiotensina II; los ARA-II bloquean su receptor. Los dos bajan la presión y pueden subir el potasio. La tos es más propia de los IECA. No se combinan de rutina.
 
-### Integración con otras técnicas
+Observa que cada pregunta podría salir en un parcial. Ese es el objetivo.
 
-El método Cornell se potencia cuando lo combinas con:
+## ¿Cómo escribo buenas preguntas?
 
-- **Técnica Feynman**: después de autoexaminarte, intenta explicar el concepto como si se lo contaras a un niño de 5 años. Si no puedes, vuelve a estudiar. Lee nuestro artículo sobre la [técnica Feynman](/articulos/tecnica-feynman-explicar-para-aprender).
-- **Mapas mentales**: usa el resumen de cada página Cornell como nodo inicial de un mapa mental que conecte todos los temas de la unidad. Consulta nuestra guía de [mapas mentales y conceptuales](/articulos/mapas-mentales-y-conceptuales-para-estudiar).
-- **Repetición espaciada**: programa revisiones de tus apuntes Cornell en intervalos de 1, 3, 7, 14 y 30 días.
+**Tabla 3.** De una nota débil a una pregunta útil.
 
-## Estadísticas de retención
+| Si anotaste… | No escribas | Escribe |
+|---|---|---|
+| Una definición | ¿Qué es la vida media? | ¿Qué pasa con la vida media si baja el aclaramiento? |
+| Una lista | ¿Cuáles son las BPM? | ¿Qué falla si no se verifica la limpieza de línea? |
+| Una fórmula | ¿Cuál es la fórmula? | ¿Cuándo no puedo usar esta fórmula? |
+| Una norma | ¿Qué dice la norma? | ¿Quién responde y con qué registro lo prueba? |
 
-Diversos estudios han medido la efectividad del método Cornell frente a otras técnicas de toma de apuntes:
+## ¿A mano o en computador?
 
-| Método de estudio | Retención a 24 horas | Retención a 1 semana | Retención a 1 mes |
-|-------------------|---------------------|----------------------|-------------------|
-| Solo escuchar | 5% | 2% | 1% |
-| Apuntes lineales (copiar todo) | 35% | 20% | 10% |
-| Apuntes Cornell (sin repaso) | 50% | 30% | 15% |
-| Apuntes Cornell + repaso activo | 75% | 60% | 45% |
-| Cornell + repaso espaciado | 90% | 80% | 70% |
+Un estudio famoso decía que escribir a mano era mejor. Al repetirlo, quienes usaron computador copiaron más palabras textuales, pero **no** rindieron peor. Tampoco hubo diferencia al reunir ocho estudios parecidos [8].
 
-*Fuente: Adaptado de Pauk & Owens (2011) y estudios complementarios sobre recuperación activa.*
+Usa el medio que te permita pensar. Dos cuidados en el computador: no transcribas todo y apaga las notificaciones. OneNote, Notion o una tabla en Word sirven para armar la plantilla. Busca que puedas ocultar la columna de notas.
 
-La diferencia es contundente: el método Cornell por sí solo ya supera a los apuntes lineales, pero cuando se combina con repaso activo y espaciado, la retención a un mes se multiplica por 7 respecto a simplemente copiar todo.
+## ¿Sirve en el trabajo?
 
-El [curso de Aprender a aprender de Edutin](https://edutin.com/sh-15969) dedica un módulo completo a la evidencia científica detrás de estas técnicas de estudio.
+Mucho. En una capacitación de buenas prácticas, la izquierda se llena con preguntas para tu área: «¿Nuestro registro tiene este dato?». En una reunión, la izquierda es para pendientes y responsables.
 
-## Errores comunes y cómo evitarlos
+**Un límite importante.** Tus apuntes personales no son un registro oficial. En un laboratorio o servicio farmacéutico, los datos van en el formato aprobado, en el momento en que ocurren. Lo explicamos en los [principios ALCOA de integridad de datos](/articulos/principios-alcoa-integridad-datos).
 
-| Error | Consecuencia | Solución |
-|-------|-------------|----------|
-| Escribir todo textualmente | Sobrecarga cognitiva, no procesas la información | Captura solo ideas principales y ejemplos |
-| No completar la columna de pistas | Pierdes la herramienta de autoexamen | Reserva 10 minutos después de cada clase |
-| Hacer resúmenes demasiado largos | El resumen pierde su función de síntesis | Limítate a 4-5 líneas por página |
-| No repasar los apuntes | La curva del olvido elimina la mayor parte en 48 horas | Programa repasos en tu calendario |
-| Usar el método solo para algunas materias | No desarrollas el hábito | Aplica Cornell a todas tus asignaturas durante 21 días |
-| No dejar espacio entre ideas | No puedes añadir aclaraciones después | Deja un renglón en blanco entre cada idea principal |
+## Errores que le quitan utilidad
 
-## Adaptación digital del método Cornell
+- **Copiar la diapositiva.** Ya la tienes. Anota lo que el profesor dijo y no estaba escrito.
+- **Dejar las preguntas para el fin de semana.** Se te olvida qué quisiste decir.
+- **Preguntas de sí o no.** Se responden sin saber.
+- **Pasar en limpio.** Usa ese tiempo para responder.
+- **No marcar los fallos.** Terminas repasando lo que ya sabes.
 
-Si prefieres tomar apuntes en tableta o computadora, existen varias opciones:
+## Caso para practicar: diez páginas y un parcial el viernes
 
-### Aplicaciones con plantilla Cornell integrada
+*Caso ficticio con fines docentes.*
 
-- **Notability (iPad)**: incluye plantilla Cornell en su galería de formatos.
-- **GoodNotes (iPad)**: permite importar plantillas Cornell personalizadas.
-- **OneNote**: puedes crear una plantilla Cornell con tablas y guardarla como predeterminada.
-- **Notion**: existe la plantilla "Cornell Notes System" en la comunidad.
+Andrés tiene diez páginas de farmacocinética y las ha leído tres veces. Siente que se las sabe. Hoy es lunes y el parcial es el viernes. ¿Qué le propones?
 
-### Plantillas descargables
-
-Puedes encontrar plantillas Cornell gratuitas en formato PDF para imprimir. Busca "Cornell notes template PDF" y elige la que mejor se adapte a tu estilo (con o sin líneas, con o sin margen de color).
-
-## Recursos complementarios
-
-- [Curso de Técnicas de estudio en Edutin](https://edutin.com/sh-15968): aprende el método Cornell y otras técnicas de estudio.
-- [Curso de Aprender a aprender en Edutin](https://edutin.com/sh-15969): profundiza en la ciencia del aprendizaje.
-- [Curso de Lectura rápida en Edutin](https://edutin.com/sh-15970): complementa tus apuntes con lectura eficiente.
-- [Curso de Memoria y concentración en Edutin](https://edutin.com/sh-15971): mejora tu capacidad de retención.
-- [Curso de Neurociencia en Edutin](https://edutin.com/sh-15973): entiende cómo tu cerebro procesa y almacena información.
-- [Curso de Psicología del aprendizaje en Edutin](https://edutin.com/sh-15972): explora las teorías del aprendizaje que respaldan el método Cornell.
-
-En Edvanta también ofrecemos:
-- [Curso de Gestión de Calidad](/curso-de-gestion-de-calidad): aplica sistemas de documentación estructurada.
-- [Ruta de Calidad y Auditoría](/rutas/aseguramiento-de-calidad-desde-cero): donde la organización de información es clave.
+**Análisis.** Releer aumenta la confianza, no el recuerdo a largo plazo [4]. Propuesta: el lunes escribe cinco preguntas por página. El martes responde las 50 sin mirar y marca los fallos. El miércoles practica solo esos fallos y resuelve ejercicios. El jueves repite todo, mezclado. El viernes lee los resúmenes.
 
 ## Preguntas frecuentes
 
-### ¿El método Cornell sirve para todas las materias?
+### ¿Sirve para matemáticas o química?
 
-Sí. En materias numéricas como matemáticas o química, la columna de notas se usa para escribir el procedimiento paso a paso, y la columna de pistas para anotar la fórmula o el concepto que justifica cada paso. En materias teóricas como historia o derecho, las notas capturan eventos, fechas y argumentos, mientras las pistas se convierten en preguntas de relación causa-efecto.
-
-### ¿Cuánto tiempo toma acostumbrarse al método?
-
-La mayoría de los estudiantes reportan sentirse cómodos después de 2 a 3 semanas de uso consistente. Las primeras sesiones pueden sentirse más lentas porque estás pensando en el formato, pero una vez que se vuelve hábito, la velocidad de toma de apuntes se equipara a la de los apuntes lineales, con la ventaja de que son mucho más útiles para estudiar.
-
-### ¿Puedo usar el método Cornell en reuniones de trabajo?
-
-Absolutamente. El método Cornell es excelente para reuniones: en la columna de notas capturas los puntos tratados y decisiones; en la columna de pistas anotas preguntas pendientes o acciones que debes tomar; y el resumen te sirve como minuta ejecutiva para compartir con tu equipo.
+Sí. A la derecha va el ejercicio resuelto; a la izquierda, por qué se hizo cada paso. Al repasar, tapa y resuelve de nuevo.
 
 ### ¿Qué hago si el profesor habla muy rápido?
 
-Usa más abreviaturas de lo normal. Concéntrate en capturar la estructura (ideas principales) y deja espacio para rellenar detalles después. Puedes complementar con una grabación de audio (con permiso del profesor) para completar las notas en la fase de procesamiento.
+Captura la estructura y los ejemplos. Completa después con el libro o un compañero. Si quieres grabar, pide permiso.
+
+### ¿Cuántas preguntas por página?
+
+Entre tres y siete. Si salen veinte, estás copiando la página en forma de pregunta.
+
+### ¿Puedo pedirle las preguntas a una inteligencia artificial?
+
+Puede ayudarte con preguntas extra. Escribe primero las tuyas y comprueba las respuestas en tu libro: esas herramientas se equivocan.
+
+## Lista de verificación
+
+- [ ] Encabezado con tema y fecha
+- [ ] Notas cortas, con ejemplos completos
+- [ ] Entre tres y siete preguntas, escritas el mismo día
+- [ ] Resumen de cuatro líneas sin mirar
+- [ ] Repaso con las notas tapadas
+
+## Para seguir aprendiendo
+
+Combina Cornell con la [técnica Feynman](/articulos/tecnica-feynman-explicar-para-aprender) para los temas difíciles y con [mapas conceptuales](/articulos/mapas-mentales-y-conceptuales-para-estudiar) para unir varias clases. Si quieres llevar el orden de tus notas al trabajo, el [curso de buenas prácticas de documentación farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica) enseña a registrar datos que resisten una auditoría. Dura 20 horas y cuesta COP 120.000 si compras al inscribirte o en los primeros 7 días, con certificado de educación informal. La primera unidad se ve sin costo.
+
+*Contenido educativo. El ejemplo de medicamentos es para estudiar y no reemplaza la consulta médica.*
 
 ## Referencias
 
-- Pauk, W., & Owens, R. J. Q. (2011). *How to Study in College*. Cengage Learning.
-- Dunlosky, J., et al. (2013). Improving Students' Learning With Effective Learning Techniques. *Psychological Science in the Public Interest*, 14(1), 4-58.
-- Roediger, H. L., & Karpicke, J. D. (2006). Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention. *Psychological Science*, 17(3), 249-255.
-- Karpicke, J. D., & Blunt, J. R. (2011). Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping. *Science*, 331(6018), 772-775.
-
-## Nota de transparencia
-
-Este artículo contiene enlaces de afiliado a cursos de Edutin. Si te inscribes a través de estos enlaces, Edvanta puede recibir una comisión sin costo adicional para ti. Esto nos permite mantener y crear contenido gratuito de calidad. Los cursos recomendados han sido seleccionados por su relevancia temática y calidad pedagógica, no por la comisión que generan. Edvanta no es responsable del contenido, la disponibilidad o las certificaciones emitidas por plataformas de terceros. Siempre verifica los detalles del curso directamente en la plataforma del proveedor antes de inscribirte.
+1. Cornell University Learning Strategies Center. The Cornell Note Taking System [Internet]. Ithaca (NY): Cornell University [citado 31 dic 2026]. Disponible en: [lsc.cornell.edu](https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/)
+2. Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology. Psychol Sci Public Interest. 2013;14(1):4-58. doi: [10.1177/1529100612453266](https://doi.org/10.1177/1529100612453266). PMID: [26173288](https://pubmed.ncbi.nlm.nih.gov/26173288/).
+3. Saran M, Krentz Gober M, McCarty EB. An introduction to the Cornell Note system. Ear Nose Throat J. 2022;101(9 suppl):37S-41S. doi: [10.1177/01455613221146457](https://doi.org/10.1177/01455613221146457). PMID: [36548929](https://pubmed.ncbi.nlm.nih.gov/36548929/).
+4. Roediger HL, Karpicke JD. Test-enhanced learning: taking memory tests improves long-term retention. Psychol Sci. 2006;17(3):249-55. doi: [10.1111/j.1467-9280.2006.01693.x](https://doi.org/10.1111/j.1467-9280.2006.01693.x). PMID: [16507066](https://pubmed.ncbi.nlm.nih.gov/16507066/).
+5. Trumble E, Lodge J, Mandrusiak A, Forbes R. Systematic review of distributed practice and retrieval practice in health professions education. Adv Health Sci Educ Theory Pract. 2024;29(2):689-714. doi: [10.1007/s10459-023-10274-3](https://doi.org/10.1007/s10459-023-10274-3). PMID: [37615780](https://pubmed.ncbi.nlm.nih.gov/37615780/).
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
+8. Urry HL, Crittle CS, Floerke VA, Leonard MZ, Perry CS 3rd, Akdilek N, et al. Don't Ditch the Laptop Just Yet: A Direct Replication of Mueller and Oppenheimer's (2014) Study 1 Plus Mini Meta-Analyses Across Similar Studies. Psychol Sci. 2021;32(3):326-339. doi: [10.1177/0956797620965541](https://doi.org/10.1177/0956797620965541). PMID: [33539228](https://pubmed.ncbi.nlm.nih.gov/33539228/).

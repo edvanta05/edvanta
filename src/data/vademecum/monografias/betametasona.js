@@ -68,16 +68,19 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicada en hipersensibilidad y en infecciones sistémicas sin tratamiento antiinfeccioso adecuado [FT].',
-    { alerta: { tono: 'alto', titulo: 'Retirada gradual', texto: 'La suspensión se hace de forma escalonada para evitar la insuficiencia suprarrenal [FT].' } },
-    { alerta: { tono: 'medio', titulo: 'Precauciones', texto: 'Úlcera, diabetes, hipertensión, glaucoma, osteoporosis, trastornos psiquiátricos, contacto con varicela o sarampión y controles de dopaje [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Retirada gradual', texto: 'La suspensión se hace de forma escalonada para evitar la insuficiencia suprarrenal. Los ciclos de menos de 10 días no la necesitan [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Precauciones', texto: 'Úlcera, diabetes, hipertensión, glaucoma, osteoporosis, trastornos psiquiátricos, contacto con varicela o sarampión y controles de dopaje. Puede ocultar una infección y reactivar tuberculosis, amebiasis o estrongiloidosis: se descartan antes. Precaución si se sospecha feocromocitoma. Visión borrosa: consultar al oftalmólogo [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Fármacos que inducen torsades de pointes, antiarrítmicos', 'Más riesgo si baja el potasio', 'Vigilar potasio y ECG [FT]'],
     ['Diuréticos hipopotasemiantes, digitálicos', 'Hipopotasemia y toxicidad digitálica', 'Vigilar potasio [FT]'],
     ['AINE, salicilatos, alcohol', 'Más riesgo digestivo', 'Evitar o proteger [FT]'],
     ['Insulina, metformina, sulfonilureas', 'Hiperglucemia', 'Ajustar con el médico [FT]'],
-    ['Inductores e inhibidores del CYP3A4, macrólidos', 'Cambian sus concentraciones', 'Vigilar [FT]'],
-    ['Vacunas vivas atenuadas', 'Riesgo de enfermedad vacunal', 'Evitar [FT]'],
+    ['Inductores del CYP3A4 (rifampicina, fenitoína, carbamazepina)', 'Menos efecto', 'Vigilar y ajustar [FT]'],
+    ['Inhibidores del CYP3A4 (ketoconazol, itraconazol, ritonavir, cobicistat), macrólidos', 'Más efectos adversos sistémicos', 'Evitar, salvo que el beneficio supere el riesgo [FT]'],
+    ['Anticoagulantes orales, heparina', 'Cambia su efecto y aumenta el riesgo de sangrado', 'Reforzar los controles [FT]'],
+    ['Antiácidos', 'Menos absorción del corticoide', 'Separar más de 2 horas [FT]'],
+    ['Vacunas vivas atenuadas', 'Riesgo de enfermedad generalizada, que puede ser mortal', 'No administrar con dosis inmunosupresoras; usar vacuna inactivada si existe [FT]'],
   ])],
   adversas: [
     'Frecuentes: euforia, insomnio y agitación [FT].',

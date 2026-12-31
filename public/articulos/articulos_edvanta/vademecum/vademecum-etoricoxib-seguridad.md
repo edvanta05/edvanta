@@ -41,10 +41,11 @@ Está contraindicado en [1]:
 - Úlcera péptica o hemorragia digestiva activas; enfermedad inflamatoria intestinal.
 - Broncoespasmo, pólipos nasales, angioedema o urticaria tras ácido acetilsalicílico u otros AINE.
 - Embarazo, lactancia y menores de 16 años.
+- Insuficiencia hepática grave o insuficiencia renal grave.
 - Insuficiencia cardiaca NYHA II-IV, cardiopatía isquémica, enfermedad arterial periférica o cerebrovascular establecidas.
 - Hipertensión con cifras mantenidas por encima de 140/90 mm Hg no controlada.
 
-Advertencias: complicaciones digestivas altas, algunas mortales; riesgo trombótico de clase (infarto y accidente cerebrovascular); retención de líquidos, edema e hipertensión; deterioro renal; elevación de transaminasas en cerca del 1 % de los pacientes; y reacciones cutáneas graves muy raras [1].
+Advertencias: complicaciones digestivas altas, algunas mortales; riesgo trombótico de clase (infarto y accidente cerebrovascular); retención de líquidos, edema e hipertensión; deterioro renal; elevación de transaminasas en cerca del 1 % de los pacientes; y reacciones cutáneas graves muy raras, sobre todo en el primer mes: suspender ante la primera erupción o lesión en las mucosas. Se usa la dosis más baja durante el menor tiempo posible, no reemplaza al ácido acetilsalicílico cardioprotector y puede ocultar la fiebre. Corregir la deshidratación antes de empezar [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,10 +53,11 @@ Advertencias: complicaciones digestivas altas, algunas mortales; riesgo trombót
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Warfarina | INR cerca de 13 % más alto | Controlar el INR al iniciar o cambiar la dosis [1] |
+| Warfarina y otros anticoagulantes orales | INR cerca de 13 % más alto con warfarina | Controlar el INR al iniciar o cambiar la dosis [1] |
 | IECA, ARA-II, diuréticos | Menos efecto antihipertensivo y riesgo renal | Vigilar presión y función renal [1] |
-| Ácido acetilsalicílico a dosis bajas | Más úlceras y complicaciones digestivas | Valorar protección gástrica [1] |
+| Ácido acetilsalicílico | Más úlceras y complicaciones digestivas | Se puede con la dosis baja cardioprotectora, vigilando; no se recomienda con dosis mayores ni con otros AINE [1] |
 | Litio, metotrexato, digoxina | Aumentan sus concentraciones | Vigilar niveles y toxicidad [1] |
+| Ciclosporina, tacrolimus | Más daño renal | Controlar la función renal [1] |
 | Anticonceptivos orales | Etinilestradiol 37 % a 60 % más alto | Considerar en la elección del anticonceptivo [1] |
 | Rifampicina | Etoricoxib 65 % más bajo | Puede perder eficacia [1] |
 
@@ -74,7 +76,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: contraindicado; si ocurre un embarazo durante el tratamiento, se suspende [1].
-- Lactancia: no se recomienda; se desconoce si pasa a la leche humana [1].
+- Mujeres que intentan concebir: no se recomienda [1].
+- Lactancia: contraindicado; se desconoce si pasa a la leche humana [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -103,3 +106,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Etoricoxib](/vademecum/etoricoxib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Etoricoxib Cinfa 90 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/80753/FT_80753.html](https://cima.aemps.es/cima/dochtml/ft/80753/FT_80753.html)

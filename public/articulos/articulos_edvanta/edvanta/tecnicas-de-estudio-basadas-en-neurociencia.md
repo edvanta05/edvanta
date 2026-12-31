@@ -1,22 +1,20 @@
 ---
 title: "Técnicas de estudio basadas en neurociencia: lo que dice la ciencia"
-meta_title: "Técnicas de estudio basadas en neurociencia: cómo aprende el cerebro"
-meta_description: "Qué dice la neurociencia sobre cómo aprende el cerebro: plasticidad neuronal, sueño y consolidación, ejercicio y memoria, alimentación y rendimiento cognitivo. Cifras y estudios actualizados."
+meta_title: "Técnicas de estudio basadas en neurociencia: qué funciona"
+meta_description: "Técnicas de estudio con respaldo científico, mitos frecuentes y un plan semanal para químicos farmacéuticos que estudian farmacología y trabajan."
 slug: "/articulos/tecnicas-de-estudio-basadas-en-neurociencia"
 canonical: "https://edvanta.co/articulos/tecnicas-de-estudio-basadas-en-neurociencia"
 category: "Técnicas de estudio"
 author: "Edvanta"
 author_url: "/autores/edvanta"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "11 minutos"
-og_title: "Técnicas de estudio basadas en neurociencia"
-og_description: "Descubre qué dice la ciencia sobre cómo aprende el cerebro y aplica técnicas de estudio basadas en evidencia."
+og_title: "Técnicas de estudio basadas en neurociencia: qué funciona"
+og_description: "Técnicas de estudio con respaldo científico, mitos frecuentes y un plan semanal para químicos farmacéuticos que estudian farmacología y trabajan."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
-
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Técnicas de estudio](/articulos?categoria=tecnicas-de-estudio) > Neurociencia del aprendizaje
 
 **Categoría:** Técnicas de estudio
 **Autor:** Edvanta · Equipo editorial
@@ -25,191 +23,158 @@ robots: "index, follow"
 
 # Técnicas de estudio basadas en neurociencia: lo que dice la ciencia
 
-Durante décadas, las técnicas de estudio se transmitieron por tradición: subrayar, releer, resumir. La neurociencia moderna ha revelado que muchas de esas prácticas son ineficientes y que el cerebro aprende siguiendo reglas biológicas precisas. Este artículo resume lo que la ciencia sabe sobre cómo aprende el cerebro y cómo aplicar ese conocimiento para estudiar mejor.
+**Las técnicas de estudio con mejor respaldo son dos: intentar recordar sin mirar y repartir los repasos en varios días.** Una revisión de diez técnicas les dio la calificación más alta [1]. Subrayar y releer, que es lo que más hacemos, quedaron entre las de menor utilidad.
 
-> **Aviso editorial:** Este artículo resume hallazgos científicos con fines educativos. La aplicación de estas técnicas no garantiza resultados específicos y debe adaptarse a cada persona.
+## En resumen
 
-## Tabla de contenido
-
-1. [Plasticidad neuronal: tu cerebro cambia cuando aprendes](#plasticidad-neuronal)
-2. [Sueño y consolidación de la memoria](#sueno-y-consolidacion)
-3. [Ejercicio físico y rendimiento cognitivo](#ejercicio-fisico)
-4. [Alimentación y cerebro](#alimentacion-y-cerebro)
-5. [Atención y memoria de trabajo](#atencion-y-memoria)
-6. [Estrés y aprendizaje](#estres-y-aprendizaje)
-7. [Técnicas con respaldo científico](#tecnicas-con-respaldo)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
-
-## Plasticidad neuronal: tu cerebro cambia cuando aprendes
-
-La plasticidad neuronal es la capacidad del cerebro para modificar sus conexiones en respuesta a la experiencia. Cada vez que aprendes algo nuevo, tus neuronas forman nuevas sinapsis o fortalecen las existentes. Este proceso, llamado potenciación a largo plazo (LTP), es la base biológica de la memoria.
-
-### Datos clave
-
-- El cerebro humano tiene aproximadamente 86 mil millones de neuronas.
-- Cada neurona puede formar hasta 10,000 conexiones sinápticas.
-- La plasticidad es mayor en la infancia pero continúa durante toda la vida adulta.
-- El hipocampo, estructura clave para la memoria, puede generar nuevas neuronas incluso en adultos (neurogénesis).
-
-### Implicación para el estudio
-
-La plasticidad requiere repetición y sueño. No basta con leer algo una vez: necesitas exponerte al material en múltiples ocasiones, idealmente en contextos diferentes. Cada repaso fortalece las conexiones sinápticas.
-
-El [curso de neurociencia](https://edutin.com/sh-15973) profundiza en los mecanismos biológicos del aprendizaje y la memoria.
-
-## Sueño y consolidación de la memoria
-
-El sueño no es un estado pasivo: es cuando el cerebro consolida lo aprendido durante el día. Durante el sueño profundo (ondas lentas) y el sueño REM, el hipocampo "reproduce" los patrones de actividad neuronal del día y los transfiere a la corteza para almacenamiento a largo plazo.
-
-### Lo que dice la investigación
-
-| Hallazgo | Fuente |
-|---|---|
-| Dormir después de estudiar mejora la retención en un 20-40% | Walker, 2017 |
-| La privación de sueño reduce la capacidad de aprendizaje nuevo en un 40% | Nature, 2018 |
-| El sueño REM está asociado con la creatividad y la resolución de problemas | Science, 2019 |
-| Las siestas de 60-90 minutos mejoran la memoria declarativa | Journal of Sleep Research, 2020 |
-| Dormir menos de 6 horas por noche durante una semana reduce el rendimiento cognitivo equivalente a 0.10% de alcohol en sangre | Sleep, 2021 |
-
-### Recomendaciones prácticas
-
-- **Duerme 7-9 horas** la noche después de estudiar material nuevo.
-- **Estudia antes de dormir:** el material revisado en las 2 horas previas al sueño se consolida mejor.
-- **Evita pantallas 1 hora antes de dormir:** la luz azul suprime la melatonina.
-- **Toma siestas estratégicas** de 20-30 minutos después de sesiones intensas de estudio.
-
-## Ejercicio físico y rendimiento cognitivo
-
-El ejercicio aeróbico aumenta el flujo sanguíneo al cerebro, estimula la liberación de BDNF (factor neurotrófico derivado del cerebro) y promueve la neurogénesis en el hipocampo.
-
-### Efectos medibles
-
-- 30 minutos de ejercicio aeróbico moderado mejoran la atención y la memoria de trabajo durante 2-3 horas.
-- El ejercicio regular (3-4 veces por semana) aumenta el volumen del hipocampo en un 2% anual (previene la atrofia).
-- Estudiantes que hacen ejercicio antes de un examen obtienen en promedio un 10-15% mejor rendimiento.
-
-### Plan de ejercicio para estudiantes
-
-| Día | Actividad | Duración | Mejor momento |
-|---|---|---|---|
-| Lunes | Caminata rápida | 30 min | Antes de estudiar |
-| Miércoles | Natación o bicicleta | 40 min | Entre sesiones |
-| Viernes | Yoga o estiramientos | 30 min | Al final del día |
-| Fin de semana | Deporte en equipo | 60 min | Cualquier momento |
-
-## Alimentación y cerebro
-
-El cerebro consume aproximadamente el 20% de la energía del cuerpo a pesar de representar solo el 2% del peso corporal. Lo que comes afecta directamente tu capacidad de aprender.
-
-### Nutrientes clave para el cerebro
-
-| Nutriente | Función | Fuentes |
+| Técnica | Respaldo | Cómo se hace |
 |---|---|---|
-| Omega-3 (DHA) | Estructura de membranas neuronales | Pescado graso, nueces, semillas de chía |
-| Glucosa | Combustible principal del cerebro | Frutas, cereales integrales |
-| Antioxidantes | Protección contra estrés oxidativo | Arándanos, té verde, cacao |
-| Vitaminas B | Síntesis de neurotransmisores | Huevos, legumbres, vegetales de hoja verde |
-| Hierro | Transporte de oxígeno al cerebro | Carnes magras, espinaca, lentejas |
-| Agua | Hidratación (deshidratación reduce rendimiento) | Agua, infusiones |
+| Practicar el recuerdo | Alto | Cierra el libro y responde preguntas |
+| Repartir los repasos | Alto | Vuelve al tema a los días, no a los minutos |
+| Mezclar temas parecidos | Moderado | Alterna fármacos o problemas que se confunden |
+| Explicar el porqué | Moderado | Pregúntate «¿por qué ocurre esto?» |
+| Releer, subrayar y resumir | Bajo | Úsalos solo para preparar las preguntas |
 
-### Lo que debes evitar mientras estudias
+La clasificación viene de la revisión de Dunlosky y sus colegas [1].
 
-- **Exceso de azúcar refinada:** picos de glucosa seguidos de caídas que producen fatiga mental.
-- **Comidas muy pesadas:** desvían flujo sanguíneo al sistema digestivo.
-- **Alcohol:** interfiere con la consolidación de memoria durante el sueño.
-- **Exceso de cafeína:** más de 400 mg/día (4 tazas) puede aumentar la ansiedad.
+## Para químicos farmacéuticos que estudian y trabajan
 
-El [curso de nutrición](https://edutin.com/sh-9356) explica en detalle cómo la alimentación afecta todas las funciones del organismo, incluido el cerebro.
+Mecanismos, interacciones, ajustes de dosis, normas. El químico farmacéutico no tiene un problema de inteligencia, sino de volumen y de tiempo. Por eso conviene estudiar menos horas seguidas y más veces.
 
-## Atención y memoria de trabajo
+Si quieres aplicar estas técnicas a un tema concreto, Edvanta tiene cursos de farmacología de 20 horas, por ejemplo el [curso de farmacología cardiovascular](/curso-de-farmacologia-cardiovascular). Cada uno cuesta COP 100.000 durante los primeros siete días y COP 143.000 después. El certificado va incluido.
 
-La atención es el filtro que decide qué información entra a tu cerebro. Sin atención, no hay aprendizaje. La memoria de trabajo es el espacio mental donde manipulas información conscientemente.
+## Primero, una aclaración sobre la «neurociencia»
 
-### Límites de la memoria de trabajo
+Casi todo lo que sabemos sobre cómo estudiar mejor viene de la **psicología cognitiva**: experimentos en los que un grupo estudia de una forma y otro de otra. Las imágenes del cerebro ayudan a entender el mecanismo, pero rara vez dicen qué hacer un martes por la noche.
 
-- Capacidad: 5-9 elementos simultáneos (número mágico de Miller).
-- Duración: 15-30 segundos sin repaso.
-- La multitarea reduce el rendimiento hasta en un 40%.
+Además circulan muchos mitos sobre el cerebro en la educación, algunos nacidos de lecturas equivocadas de estudios reales [2]. Dos ejemplos:
 
-### Estrategias basadas en evidencia
+- **«Soy visual» o «soy auditivo».** No hay base suficiente para adaptar la enseñanza a estilos de aprendizaje [3]. Un análisis de 2024 halló un beneficio pequeño y poco consistente; sus autores concluyen que no justifica adoptarlo [4].
+- **«Nacen neuronas nuevas cuando estudias».** Un estudio encontró neurogénesis en el hipocampo adulto [5] y otro casi no la detectó [6]. Es un debate abierto, no una técnica.
 
-- **Técnica Pomodoro:** 25 minutos de atención intensa, 5 de descanso. Respeta los límites de la atención sostenida.
-- **Ambiente sin distracciones:** el cerebro tarda 15-25 minutos en recuperar la concentración después de una interrupción.
-- **Estudiar en bloques:** alterna materias diferentes para evitar la interferencia proactiva.
+## 1. Practicar el recuerdo
 
-El [curso de memoria y concentración](https://edutin.com/sh-15971) ofrece ejercicios prácticos para fortalecer estas capacidades.
+En un experimento clásico, unos estudiantes releyeron un texto y otros intentaron recordarlo. A los cinco minutos ganaron los que releyeron. A los dos días y a la semana ganaron los que se habían puesto a prueba [7].
 
-## Estrés y aprendizaje
+Eso explica una sensación conocida: releer se siente bien **hoy** y falla el día del examen.
 
-El estrés crónico eleva el cortisol, que en niveles altos y sostenidos daña las neuronas del hipocampo y reduce la neurogénesis. El estrés agudo moderado, en cambio, puede mejorar la atención y la consolidación de memoria.
+El efecto también aparece en clases reales. Un metaanálisis de 222 estudios, con más de 48.000 estudiantes, encontró una mejora media de 0,50 desviaciones estándar [8]. Y en otro trabajo, recordar enseñó más que hacer mapas conceptuales con el texto delante [9].
 
-### Efectos del estrés en el aprendizaje
+**Hazlo así:** al terminar una página, ciérrala. Escribe tres preguntas. Contéstalas mañana sin mirar.
 
-| Nivel de estrés | Efecto |
+## 2. Repartir los repasos
+
+Una revisión de 317 experimentos confirmó la ventaja de separar las sesiones [10]. ¿Cuánto? Depende de cuándo necesites el dato. Un estudio con más de 1.350 personas encontró que el intervalo conveniente crece con el plazo [11]:
+
+| Si necesitas recordarlo en… | Separa los repasos cerca de… |
 |---|---|
-| Bajo-moderado | Mejora atención y consolidación |
-| Moderado-alto | Reduce memoria de trabajo |
-| Alto crónico | Daño hipocampal, reduce aprendizaje |
-| Estrés durante el examen | Bloqueo, no puedes recordar lo que sabes |
+| Una semana | 1 a 3 días |
+| Un año | 3 a 5 semanas |
 
-### Técnicas de manejo
+No son fechas exactas. La idea es repasar cuando ya cuesta un poco.
 
-- **Respiración 4-7-8:** inhala 4 segundos, retén 7, exhala 8. Reduce cortisol en minutos.
-- **Meditación mindfulness:** 10 minutos diarios reducen la ansiedad y mejoran la atención.
-- **Ejercicio:** el más efectivo reductor de estrés con respaldo científico.
+## 3. Mezclar lo que se confunde
 
-## Técnicas con respaldo científico
+Estudiar un grupo completo de fármacos y luego otro parece ordenado. Alternarlos ayuda a ver diferencias. Un metaanálisis halló un beneficio moderado, mayor cuando las categorías se parecen, y menor o incluso negativo al aprender palabras sueltas [12].
 
-Basado en el metaanálisis de Dunlosky et al. (2013) y estudios posteriores:
+**Úsalo para** distinguir dos clases de antihipertensivos. **No lo uses para** una lista de nombres que apenas conoces.
 
-| Técnica | Efectividad | Evidencia |
-|---|---|---|
-| Práctica de recuperación (active recall) | Alta | Sólida |
-| Práctica distribuida (spaced repetition) | Alta | Sólida |
-| Elaboración (explicar con tus palabras) | Alta | Moderada |
-| Autoexplicación | Alta | Moderada |
-| Práctica intercalada | Moderada | Moderada |
-| Mapas conceptuales | Moderada | Limitada |
-| Subrayar y releer | Baja | Sólida (no funciona) |
-| Resumir | Baja | Limitada |
+## 4. Dormir
 
-Las técnicas más recomendadas por la ciencia son las que exigen esfuerzo cognitivo: recuperar información de la memoria, explicar conceptos con tus propias palabras y distribuir el estudio en el tiempo. Las técnicas pasivas (releer, subrayar) dan una falsa sensación de dominio.
+El sueño ayuda a conservar lo aprendido, y el sueño profundo parece tener un papel importante [13]. ¿Qué pasa si trasnochas?
 
-El [curso de técnicas de estudio](https://edutin.com/sh-15968) enseña a aplicar estas estrategias de forma práctica y personalizada.
+- Una noche sin dormir **antes** de aprender perjudica de forma moderada [14].
+- Una noche sin dormir **después** también, aunque menos [14].
+
+Los autores advierten que muchos estudios eran pequeños y que hay sesgo de publicación. Aun con esa cautela, cambiar sueño por lectura es mal negocio.
+
+## 5. Moverse
+
+Una sesión de ejercicio cercana al estudio mejoró la memoria a largo plazo en un metaanálisis. El entrenamiento de semanas o meses no mostró ese mismo efecto en la memoria [15]. Camina si te gusta; no esperes milagros.
+
+## 6. Cuidar la atención
+
+- **Una cosa a la vez.** Pasar de una tarea a otra tiene un costo en tiempo y errores, incluso cuando el cambio se anuncia [16].
+- **Poca información junta.** La memoria de trabajo maneja alrededor de cuatro bloques, no siete [17]. Agrupa.
+- **Pausas.** Los descansos cortos reducen el cansancio, pero en promedio no subieron el rendimiento de forma clara [18].
+
+¿Y el método Pomodoro? En un estudio con 87 universitarios, las pausas programadas se asociaron con menos fatiga que las decididas sobre la marcha, con un avance similar [19]. Otro, con 94, vio que la fatiga subía más rápido con Pomodoro y no encontró diferencias de productividad [20]. Úsalo si te ayuda a empezar.
+
+## Plan de una semana
+
+Ejemplo **ficticio** para estudiar tres medicamentos, con 30 minutos diarios.
+
+| Día | Qué haces |
+|---|---|
+| Lunes | Lees el primero y escribes cinco preguntas |
+| Martes | Respondes sin mirar; lees el segundo |
+| Miércoles | Mezclas preguntas de los dos |
+| Jueves | Lees el tercero; repites lo que fallaste |
+| Viernes | Explicas en voz alta las diferencias entre los tres |
+| Sábado | Descansas |
+| Domingo | Simulacro de quince preguntas |
+
+Las preguntas valen más si se parecen a tu trabajo. «¿Qué le preguntarías a un paciente antes de entregarlo?» enseña más que «defina el mecanismo».
+
+## Errores frecuentes
+
+1. Confundir familiaridad con memoria: reconocerlo no es saberlo.
+2. Dejar los repasos para la última semana.
+3. Hacer tarjetas hermosas y nunca contestarlas.
+4. Mirar la respuesta a los tres segundos.
+5. Cambiar de técnica cada lunes.
 
 ## Preguntas frecuentes
 
-### ¿Realmente funciona estudiar antes de dormir?
+### ¿Sirve estudiar justo antes de dormir?
 
-Sí. El sueño consolida la memoria. Estudiar en las 2 horas previas a dormir y luego dormir 7-8 horas mejora la retención significativamente comparado con estudiar en la mañana y no dormir después.
+Puede servir, sobre todo si después duermes completo. Lo que tiene mejor respaldo es no recortar el sueño.
 
-### ¿Escuchar música mientras estudio ayuda o perjudica?
+### ¿Cuántas horas se pueden estudiar al día?
 
-Depende. La música sin letra (instrumental, ambiental) a volumen bajo puede mejorar el estado de ánimo y la concentración en tareas repetitivas. La música con letra interfiere con la memoria de trabajo verbal. Para material nuevo y complejo, el silencio es mejor.
+No hay un número que valga para todos. Mira tus aciertos: si caen, para y vuelve mañana.
 
-### ¿Cuántas horas al día puede estudiar el cerebro de forma efectiva?
+### ¿Tengo que dejar de subrayar?
 
-Entre 4 y 6 horas de estudio intenso es el límite para la mayoría de las personas. Más allá, la fatiga cognitiva reduce drásticamente la retención. Distribuir el estudio en varios días es más efectivo que maratones de 12 horas.
+No. Subraya poco y convierte cada marca en una pregunta. El beneficio está en responderla.
 
-### ¿Los suplementos nootrópicos funcionan?
+### ¿Es mejor papel o pantalla?
 
-La mayoría no tiene respaldo científico sólido. La cafeína es el nootrópico más estudiado y efectivo. La creatina y los omega-3 tienen cierta evidencia. Los "smart drugs" sin receta suelen ser placebos caros. Consulta a un médico antes de tomar cualquier suplemento.
+Lo que decide es si te pones a prueba. Elige el formato en el que de verdad lo haces.
 
----
+### ¿Estas técnicas garantizan aprobar?
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional.
+No. Mejoran las probabilidades; también cuentan el tiempo, el descanso y lo que ya sabías.
 
-**Referencias:**
+## Cursos de farmacología para practicar
 
-[1] Dunlosky, J. et al. (2013). Improving Students' Learning. *Psychological Science in the Public Interest*.
-[2] Walker, M. (2017). *Why We Sleep*. Scribner.
-[3] Ratey, J. (2008). *Spark: The Revolutionary New Science of Exercise and the Brain*.
-[4] Oakley, B. (2014). *A Mind for Numbers*. TarcherPerigee.
+- [Farmacología cardiovascular](/curso-de-farmacologia-cardiovascular) y [farmacología del sistema nervioso central](/curso-de-farmacologia-del-sistema-nervioso-central), de Edvanta: 20 horas cada uno, COP 100.000 al comienzo (lista, COP 143.000), con certificado de educación informal. Abre la primera unidad sin pagar y prueba allí tus preguntas.
+- Ebook [Flashcards de farmacología para profesionales](/ebooks/flashcards-de-farmacologia-para-profesionales): 30 tarjetas de diez medicamentos de uso diario, COP 50.000.
+- [Repetición espaciada: cómo armar tu calendario](/articulos/repeticion-espaciada-memoria-largo-plazo).
 
-## Recursos relacionados
-- [curso de neurociencia](https://edutin.com/sh-15973)
-- [curso de nutrición](https://edutin.com/sh-9356)
-- [curso de memoria y concentración](https://edutin.com/sh-15971)
-- [curso de técnicas de estudio](https://edutin.com/sh-15968)
+## Tu siguiente paso
 
-Enlaces a programas, casos y recursos mencionados en el artículo.
+Toma lo último que estudiaste. Sin abrirlo, escribe cinco ideas en una hoja. Lo que falte es justo lo que debes repasar mañana.
+
+## Referencias
+
+1. Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology. Psychol Sci Public Interest. 2013;14(1):4-58. doi: [10.1177/1529100612453266](https://doi.org/10.1177/1529100612453266). PMID: [26173288](https://pubmed.ncbi.nlm.nih.gov/26173288/).
+2. Howard-Jones PA. Neuroscience and education: myths and messages. Nat Rev Neurosci. 2014;15(12):817-24. doi: [10.1038/nrn3817](https://doi.org/10.1038/nrn3817). PMID: [25315391](https://pubmed.ncbi.nlm.nih.gov/25315391/).
+3. Pashler H, McDaniel M, Rohrer D, Bjork R. Learning Styles: Concepts and Evidence. Psychol Sci Public Interest. 2008;9(3):105-19. doi: [10.1111/j.1539-6053.2009.01038.x](https://doi.org/10.1111/j.1539-6053.2009.01038.x). PMID: [26162104](https://pubmed.ncbi.nlm.nih.gov/26162104/).
+4. Clinton-Lisell V, Litzinger C. Is it really a neuromyth? A meta-analysis of the learning styles matching hypothesis. Front Psychol. 2024;15:1428732. doi: [10.3389/fpsyg.2024.1428732](https://doi.org/10.3389/fpsyg.2024.1428732). PMID: [39055994](https://pubmed.ncbi.nlm.nih.gov/39055994/).
+5. Boldrini M, Fulmore CA, Tartt AN, Simeon LR, Pavlova I, Poposka V, et al. Human Hippocampal Neurogenesis Persists throughout Aging. Cell Stem Cell. 2018;22(4):589-599.e5. doi: [10.1016/j.stem.2018.03.015](https://doi.org/10.1016/j.stem.2018.03.015). PMID: [29625071](https://pubmed.ncbi.nlm.nih.gov/29625071/).
+6. Sorrells SF, Paredes MF, Cebrian-Silla A, Sandoval K, Qi D, Kelley KW, et al. Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults. Nature. 2018;555(7696):377-381. doi: [10.1038/nature25975](https://doi.org/10.1038/nature25975). PMID: [29513649](https://pubmed.ncbi.nlm.nih.gov/29513649/).
+7. Roediger HL, Karpicke JD. Test-enhanced learning: taking memory tests improves long-term retention. Psychol Sci. 2006;17(3):249-55. doi: [10.1111/j.1467-9280.2006.01693.x](https://doi.org/10.1111/j.1467-9280.2006.01693.x). PMID: [16507066](https://pubmed.ncbi.nlm.nih.gov/16507066/).
+8. Yang C, Luo L, Vadillo MA, Yu R, Shanks DR. Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review. Psychol Bull. 2021;147(4):399-435. doi: [10.1037/bul0000309](https://doi.org/10.1037/bul0000309). PMID: [33683913](https://pubmed.ncbi.nlm.nih.gov/33683913/).
+9. Karpicke JD, Blunt JR. Retrieval practice produces more learning than elaborative studying with concept mapping. Science. 2011;331(6018):772-5. doi: [10.1126/science.1199327](https://doi.org/10.1126/science.1199327). PMID: [21252317](https://pubmed.ncbi.nlm.nih.gov/21252317/).
+10. Cepeda NJ, Pashler H, Vul E, Wixted JT, Rohrer D. Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychol Bull. 2006;132(3):354-80. doi: [10.1037/0033-2909.132.3.354](https://doi.org/10.1037/0033-2909.132.3.354). PMID: [16719566](https://pubmed.ncbi.nlm.nih.gov/16719566/).
+11. Cepeda NJ, Vul E, Rohrer D, Wixted JT, Pashler H. Spacing effects in learning: a temporal ridgeline of optimal retention. Psychol Sci. 2008;19(11):1095-102. doi: [10.1111/j.1467-9280.2008.02209.x](https://doi.org/10.1111/j.1467-9280.2008.02209.x). PMID: [19076480](https://pubmed.ncbi.nlm.nih.gov/19076480/).
+12. Brunmair M, Richter T. Similarity matters: A meta-analysis of interleaved learning and its moderators. Psychol Bull. 2019;145(11):1029-1052. doi: [10.1037/bul0000209](https://doi.org/10.1037/bul0000209). PMID: [31556629](https://pubmed.ncbi.nlm.nih.gov/31556629/).
+13. Rasch B, Born J. About sleep's role in memory. Physiol Rev. 2013;93(2):681-766. doi: [10.1152/physrev.00032.2012](https://doi.org/10.1152/physrev.00032.2012). PMID: [23589831](https://pubmed.ncbi.nlm.nih.gov/23589831/).
+14. Newbury CR, Crowley R, Rastle K, Tamminen J. Sleep deprivation and memory: Meta-analytic reviews of studies on sleep deprivation before and after learning. Psychol Bull. 2021;147(11):1215-1240. doi: [10.1037/bul0000348](https://doi.org/10.1037/bul0000348). PMID: [35238586](https://pubmed.ncbi.nlm.nih.gov/35238586/).
+15. Roig M, Nordbrandt S, Geertsen SS, Nielsen JB. The effects of cardiovascular exercise on human memory: a review with meta-analysis. Neurosci Biobehav Rev. 2013;37(8):1645-66. doi: [10.1016/j.neubiorev.2013.06.012](https://doi.org/10.1016/j.neubiorev.2013.06.012). PMID: [23806438](https://pubmed.ncbi.nlm.nih.gov/23806438/).
+16. Monsell S. Task switching. Trends Cogn Sci. 2003;7(3):134-140. doi: [10.1016/s1364-6613(03)00028-7](https://doi.org/10.1016/s1364-6613%2803%2900028-7). PMID: [12639695](https://pubmed.ncbi.nlm.nih.gov/12639695/).
+17. Cowan N. The magical number 4 in short-term memory: a reconsideration of mental storage capacity. Behav Brain Sci. 2001;24(1):87-114; discussion 114-85. doi: [10.1017/s0140525x01003922](https://doi.org/10.1017/s0140525x01003922). PMID: [11515286](https://pubmed.ncbi.nlm.nih.gov/11515286/).
+18. Albulescu P, Macsinga I, Rusu A, Sulea C, Bodnaru A, Tulbure BT. "Give me a break!" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance. PLoS One. 2022;17(8):e0272460. doi: [10.1371/journal.pone.0272460](https://doi.org/10.1371/journal.pone.0272460). PMID: [36044424](https://pubmed.ncbi.nlm.nih.gov/36044424/).
+19. Biwer F, Wiradhany W, Oude Egbrink MGA, de Bruin ABH. Understanding effort regulation: Comparing 'Pomodoro' breaks and self-regulated breaks. Br J Educ Psychol. 2023;93 Suppl 2:353-367. doi: [10.1111/bjep.12593](https://doi.org/10.1111/bjep.12593). PMID: [36859717](https://pubmed.ncbi.nlm.nih.gov/36859717/).
+20. Smits EJC, Wenzel N, de Bruin A. Investigating the Effectiveness of Self-Regulated, Pomodoro, and Flowtime Break-Taking Techniques Among Students. Behav Sci (Basel). 2025;15(7). doi: [10.3390/bs15070861](https://doi.org/10.3390/bs15070861). PMID: [40723645](https://pubmed.ncbi.nlm.nih.gov/40723645/).

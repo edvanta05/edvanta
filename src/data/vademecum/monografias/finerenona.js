@@ -18,8 +18,8 @@ export default {
   datosClave: [
     ['Clase', 'Antagonista selectivo no esteroideo del receptor de mineralocorticoides [1]'],
     ['Código ATC', 'C03DA05 [1]'],
-    ['Dosis objetivo', '20 mg una vez al día [1]'],
-    ['Inicio en ERC con DM2', '20 mg si TFGe ≥60; 10 mg si TFGe 25-59; no iniciar si TFGe <25 [1]'],
+    ['Dosis objetivo', '20 mg una vez al día en enfermedad renal; en insuficiencia cardíaca, 40 mg si la TFGe es ≥60 y 20 mg si es de 25 a 59 [1]'],
+    ['Inicio en las dos indicaciones', '20 mg si TFGe ≥60; 10 mg si TFGe 25-59; no iniciar si TFGe <25 [1]'],
     ['Potasio para iniciar', 'No iniciar si es >5,0 mmol/l [1]'],
     ['Semivida', '2 a 3 horas [1]'],
     ['Colombia', 'Registros vigentes de finerenona [6]'],
@@ -79,16 +79,18 @@ export default {
         { tabla: {
           columnas: ['TFGe (ml/min/1,73 m²)', 'Dosis inicial', 'Dosis objetivo'],
           filas: [
-            ['≥60', '20 mg una vez al día', '20 mg [1]'],
+            ['≥60', '20 mg una vez al día', '20 mg en enfermedad renal; 40 mg en insuficiencia cardíaca [1]'],
             ['25 a 59', '10 mg una vez al día', '20 mg si el potasio lo permite [1]'],
             ['<25', 'No recomendada', '— [1]'],
           ],
         } },
         { lista: [
           'Antes de iniciar: medir potasio sérico y TFGe [1].',
-          'Potasio ≤4,8 mmol/l: se puede iniciar. Entre 4,8 y 5,0: valorar inicio con control adicional en 4 semanas. >5,0: no iniciar [1].',
+          'Enfermedad renal: con potasio ≤4,8 mmol/l se puede iniciar; entre 4,8 y 5,0, valorar inicio con control adicional en 4 semanas; >5,0, no iniciar. Insuficiencia cardíaca: se puede iniciar con potasio ≤5,0 [1].',
           'Repetir potasio y TFGe a las 4 semanas de iniciar, reiniciar o subir la dosis; después, de forma periódica [1].',
-          'Si el potasio supera 5,5 mmol/l, interrumpir. Se puede reiniciar con 10 mg cuando esté ≤5,0 mmol/l [1].',
+          'Enfermedad renal: si el potasio supera 5,5 mmol/l, interrumpir; se puede reiniciar con 10 mg cuando esté ≤5,0 mmol/l [1].',
+          'Insuficiencia cardíaca: con potasio de 5,5 a menos de 6,0 mmol/l se baja la dosis (de 40 a 20 mg o de 20 a 10 mg) y se interrumpe si se tomaban 10 mg; con 6,0 mmol/l o más se interrumpe siempre. Se reinicia con 10 mg cuando esté por debajo de 5,5, o de 5,0 si se ha elevado varias veces [1].',
+          'Con TFGe menor de 15 ml/min/1,73 m² se interrumpe [1].',
           'Se puede tomar con o sin alimentos [1].',
         ] },
       ],
@@ -105,7 +107,7 @@ export default {
         ] },
         'Advertencias principales [1]:',
         { lista: [
-          'Hiperpotasemia: fue la reacción adversa más frecuente (12,6 %). Vigilar potasio y TFGe; educar sobre síntomas y alimentos ricos en potasio.',
+          'Hiperpotasemia: fue la reacción adversa más frecuente (14,0 % frente a 6,9 % con placebo en los estudios de enfermedad renal). Vigilar potasio y TFGe; educar sobre síntomas y alimentos ricos en potasio.',
           'No combinar con diuréticos ahorradores de potasio ni con otros antagonistas mineralocorticoides.',
           'Evitar pomelo y su zumo: pueden aumentar la exposición.',
           'No usar con inductores fuertes o moderados del CYP3A4 (rifampicina, carbamazepina, fenitoína, fenobarbital, hierba de San Juan, efavirenz): reducen la eficacia.',
@@ -123,7 +125,8 @@ export default {
             ['Itraconazol, ketoconazol, claritromicina, ritonavir, cobicistat', 'Aumentan mucho la exposición a finerenona', 'Contraindicados [1]'],
             ['Rifampicina, carbamazepina, fenitoína, fenobarbital, hierba de San Juan', 'Reducen la exposición y la eficacia', 'No usar [1]'],
             ['Espironolactona, eplerenona, amilorida, triamtereno', 'Aumentan el riesgo de hiperpotasemia', 'No combinar [1]'],
-            ['IECA, ARA-II, AINE, heparina, trimetoprim', 'Pueden subir el potasio', 'Vigilar potasio y función renal [1]'],
+            ['Eritromicina, verapamilo, fluvoxamina y otros inhibidores moderados o débiles del CYP3A4', 'Aumentan la exposición y el potasio', 'Vigilar el potasio al iniciar o cambiar la dosis [1]'],
+            ['IECA, ARA-II, AINE, heparina, trimetoprim', 'Pueden subir el potasio', 'Vigilar potasio y función renal; con trimetoprim puede hacer falta interrumpirla por un tiempo [1]'],
             ['Pomelo y su zumo', 'Aumentan la exposición', 'Evitar [1]'],
           ],
         } },
@@ -135,12 +138,11 @@ export default {
       bloques: [
         'La hiperpotasemia es la reacción más frecuente y la que guía el seguimiento [1].',
         { lista: [
-          'Muy frecuente: hiperpotasemia en ERC con DM2 (12,6 %).',
-          'Frecuentes: hiponatremia, hiperuricemia, hipotensión; en IC con FEVI ≥40 %, diarrea y estreñimiento.',
-          'Poco frecuentes: prurito, empeoramiento de la función renal, hipotensión sintomática.',
-          'Frecuencia no conocida: reacciones de hipersensibilidad.',
+          'Muy frecuente: hiperpotasemia en ERC con DM2 (14,0 %, frente a 6,9 % con placebo).',
+          'Frecuentes: hiponatremia, hiperuricemia, hipotensión, aumento de la creatinina; en ERC, prurito; en IC con FEVI ≥40 %, hiperpotasemia, diarrea, estreñimiento, deterioro renal y lesión renal aguda.',
+          'Poco frecuentes: disminución de la hemoglobina en ERC.',
         ] },
-        'No todos los aumentos de potasio son clínicamente graves, pero un potasio >5,5 mmol/l obliga a interrumpir y valorar [1].',
+        'No todos los aumentos de potasio son clínicamente graves, pero en enfermedad renal un potasio >5,5 mmol/l obliga a interrumpir y valorar; en insuficiencia cardíaca, a bajar la dosis o interrumpir [1].',
       ],
     },
     {

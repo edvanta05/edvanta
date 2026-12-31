@@ -15,6 +15,7 @@ Según su ficha técnica, la ciclofosfamida está indicado para [1]:
 - Enfermedad de Hodgkin, linfoma no Hodgkin y mieloma múltiple
 - Carcinoma de mama, incluido el tratamiento después de la cirugía, y carcinoma metastásico de ovario
 - Sarcoma de Ewing, cáncer pulmonar microcítico y neuroblastoma
+- Preparación para un trasplante de médula ósea y enfermedades autoinmunes graves, como la nefritis lúpica
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -58,6 +59,7 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Tos o falta de aire nuevas
 - Piel u ojos amarillos o hinchazón del abdomen
+- Dolor en el pecho, palpitaciones o hinchazón de las piernas
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -67,10 +69,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Antes de cada ciclo te harán un hemograma para confirmar que tus defensas y plaquetas se han recuperado [1].
 - Lávate las manos con frecuencia, evita el contacto con personas con infecciones y pregunta antes de aplicarte cualquier vacuna.
 - Puede afectar la fertilidad de forma permanente: pregunta por opciones para preservarla antes de empezar [1].
+- Evita la toronja (pomelo) y la hierba de San Juan, y avisa si tomas alopurinol: pueden cambiar su efecto o su toxicidad [1].
 
 ## Embarazo y lactancia
 
-Está contraindicada en el embarazo y la lactancia: puede causar malformaciones y pasa a la leche, donde puede afectar al bebé. Las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el médico [1].
+Está contraindicada en el embarazo y la lactancia: puede causar malformaciones y pasa a la leche, donde puede afectar al bebé. Se debe usar anticoncepción eficaz durante el tratamiento y después: 12 meses las mujeres y 6 meses los hombres [1].
 
 ## Ciclofosfamida en Colombia
 
@@ -115,7 +118,7 @@ Sí, puede afectarla de forma permanente. Si planeas tener hijos, habla antes de
 
 Se usa en enfermedades autoinmunes graves que ponen en riesgo la vida, con esquemas definidos por el especialista.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ciclofosfamida Dr. Reddys 500 mg/ml concentrado para solución inyectable y para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/86548/FT_86548.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ciclofosfamida Dr. Reddys 500 mg/ml concentrado para solución inyectable y para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/86548/FT_86548.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

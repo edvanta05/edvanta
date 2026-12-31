@@ -17,6 +17,7 @@ Según su ficha técnica, el upadacitinib está indicado para [1]:
 - Arteritis de células gigantes
 - Dermatitis atópica
 - Colitis ulcerosa y enfermedad de Crohn
+- Artritis idiopática juvenil poliarticular, alopecia areata grave y vitíligo no segmentario
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -67,8 +68,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Antes de empezar te harán pruebas para descartar tuberculosis y hepatitis B, porque el tratamiento puede reactivarlas [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
-- Revisa tu piel y consulta si aparece una lesión nueva o que cambia [1].
+- Con este grupo de medicamentos se han visto linfomas, cáncer de pulmón y cáncer de piel: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
 - Te harán controles de sangre, lípidos y enzimas del hígado [1].
+- Si tienes 65 años o más, fumas o fumaste durante mucho tiempo, o tienes enfermedad del corazón, riesgo cardiovascular o riesgo de cáncer, la ficha técnica pide usarlo solo cuando no hay otra alternativa adecuada: háblalo con tu especialista [1].
+- No tomes toronja (pomelo) ni su jugo [1].
+- Si usas medicamentos para la diabetes, vigila la glucosa: se han notificado bajas de azúcar al empezar [1].
 
 ## Embarazo y lactancia
 
@@ -103,7 +107,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -119,7 +123,7 @@ No. Es de liberación prolongada: se traga entero, sin partir, triturar ni masti
 
 El acné es uno de sus efectos frecuentes. Coméntalo con tu médico si te molesta.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Rinvoq 15 mg comprimidos de liberación prolongada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1191404001/FT_1191404001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Rinvoq 15 mg comprimidos de liberación prolongada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1191404001/FT_1191404001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

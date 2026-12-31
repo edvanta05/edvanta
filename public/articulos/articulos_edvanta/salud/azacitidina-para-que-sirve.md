@@ -54,6 +54,7 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Sangrados o moretones sin causa
 - Enrojecimiento, dolor intenso o piel oscura en una zona que empeora rápido
+- Falta de aire, fiebre, erupción, hinchazón o aumento rápido de peso: pueden ser signos del síndrome de diferenciación, que requiere atención urgente
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -65,7 +66,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-No hay datos suficientes en el embarazo y en animales fue tóxica para la reproducción. Las mujeres deben usar anticoncepción eficaz, y los hombres no deben buscar un embarazo durante el tratamiento y unos meses después. Está contraindicada en la lactancia [1].
+No hay datos suficientes en el embarazo y en animales fue tóxica para la reproducción. Las mujeres deben usar anticoncepción eficaz durante el tratamiento y al menos 6 meses después; los hombres no deben buscar un embarazo durante el tratamiento ni al menos 3 meses después. Está contraindicada en la lactancia [1].
 
 ## Azacitidina en Colombia
 
@@ -96,13 +97,13 @@ La respuesta suele evaluarse después de varios ciclos: la ficha técnica recomi
 
 ### ¿La azacitidina es quimioterapia?
 
-Sí, es un agente hipometilante. Sus efectos son en general más suaves que los de la quimioterapia intensiva.
+Sí, es un agente hipometilante. Tiene efectos propios que se vigilan: pregunta cuáles son en tu caso.
 
 ### ¿Dónde se aplica?
 
 Bajo la piel o por la vena, en un centro de salud, durante 7 días de cada ciclo.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Vidaza 25 mg/ml polvo para suspensión inyectable, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/08488001/FT_08488001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Vidaza 25 mg/ml polvo para suspensión inyectable [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/08488001/FT_08488001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

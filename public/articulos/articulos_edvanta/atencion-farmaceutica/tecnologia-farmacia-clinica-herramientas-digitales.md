@@ -1,234 +1,247 @@
 ---
 title: "Tecnología aplicada a la farmacia clínica: herramientas digitales"
-meta_title: "Tecnología en farmacia clínica: herramientas digitales"
-meta_description: "Guía de tecnología aplicada a la farmacia clínica: prescripción electrónica, bombas inteligentes, telesalud, inteligencia artificial y herramientas digitales para el farmacéutico."
+meta_title: "Tecnología en farmacia clínica: herramientas e IA"
+meta_description: "Tecnología en farmacia clínica para químicos farmacéuticos: código de barras, alertas, telefarmacia e inteligencia artificial, con cifras y normas."
 slug: "/articulos/tecnologia-farmacia-clinica-herramientas-digitales"
 canonical: "https://edvanta.co/articulos/tecnologia-farmacia-clinica-herramientas-digitales"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico utilizando herramientas digitales y tecnología en la práctica clínica"
-og_title: "Tecnología aplicada a la farmacia clínica"
-og_description: "Herramientas digitales y tecnología para optimizar la práctica farmacéutica clínica."
+og_title: "Tecnología en farmacia clínica: herramientas e IA"
+og_description: "Tecnología en farmacia clínica para químicos farmacéuticos: código de barras, alertas, telefarmacia e inteligencia artificial, con cifras y normas."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Tecnología en farmacia clínica
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico utilizando herramientas digitales y tecnología en la práctica clínica](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Tecnología aplicada a la farmacia clínica: herramientas digitales
 
-La tecnología está transformando la práctica farmacéutica. Desde la prescripción electrónica hasta la inteligencia artificial, las herramientas digitales permiten al farmacéutico clínico ser más eficiente, reducir errores y centrarse en las actividades de mayor valor clínico. Sin embargo, la tecnología no sustituye al juicio profesional: lo potencia [1].
+La tecnología ayuda al farmacéutico cuando quita un paso riesgoso: leer mala letra, transcribir o escoger entre dos cajas parecidas. La prescripción electrónica y el código de barras son las mejor estudiadas. La inteligencia artificial sirve para ordenar y redactar, pero todavía no para responder sola una consulta sobre medicamentos.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Escoger una herramienta por el error que evita, no por moda.
+- Conocer cifras reales de código de barras, alertas y aplicaciones.
+- Usar inteligencia artificial con una regla de verificación.
+- Montar atención a distancia según las normas colombianas vigentes en 2026.
+- Hacer un piloto y saber si funcionó.
 
-1. [Prescripción electrónica asistida](#prescripción-electrónica)
-2. [Bombas de infusión inteligentes](#bombas-inteligentes)
-3. [Código de barras y trazabilidad](#código-de-barras)
-4. [Telefarmacia y telesalud](#telefarmacia)
-5. [Inteligencia artificial en farmacia](#inteligencia-artificial)
-6. [Aplicaciones móviles para el paciente](#aplicaciones-móviles)
-7. [Análisis de datos en farmacia](#análisis-de-datos)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - El código de barras bajó los errores de administración de 11,5 % a 6,8 % en un hospital de Estados Unidos. No los eliminó [1].
+> - Los médicos descartan cerca del 90 % de las alertas de interacción [2].
+> - De 300 consultas reales, dos asistentes de inteligencia artificial respondieron bien y con buenas referencias solo el 19 % [3].
+> - En Colombia, la telesalud y la telemedicina se rigen desde julio de 2026 por la Resolución 1644 [4].
 
-## Prescripción electrónica asistida
+## ¿Qué herramienta evita qué error?
 
-La prescripción electrónica asistida (CPOE: Computerized Provider Order Entry) es una de las tecnologías de mayor impacto en seguridad del paciente.
+**Tabla 1.** Lo que se sabe de cada una
 
-### Beneficios
+| Herramienta | Error que ataca | Qué muestran los estudios |
+|---|---|---|
+| Prescripción electrónica | Letra ilegible, dosis incompleta | 9 de 10 estudios vieron menos errores al formular; no se demostró menos daño real [5] |
+| Código de barras al administrar | Paciente o producto equivocado | 41 % menos errores distintos a la hora [1] |
+| Bomba inteligente | Velocidad mal programada | Menos errores; muchos avisos se ignoran [6] |
+| Gabinete automatizado | Omisión y producto equivocado | Asociado a menos errores, con estudios débiles [7] |
+| Aplicación con recordatorios | Olvidos en casa | Mejor adherencia en 14 ensayos pequeños [8] |
 
-| Beneficio | Impacto |
-|---|---|
-| Eliminación de errores de legibilidad | Reducción de errores de transcripción |
-| Alertas de seguridad (alergias, dosis, interacciones) | Prevención de eventos adversos |
-| Integración con historia clínica | Visión global del paciente |
-| Protocolos y conjuntos de órdenes | Estandarización de la práctica |
-| Soporte a la decisión clínica | Recomendaciones basadas en evidencia |
+**Fíjese en la prescripción electrónica.** Menos errores al formular no es lo mismo que menos pacientes lesionados. Además, el sistema crea errores nuevos: escoger la línea de abajo en una lista, o copiar una fórmula vieja.
 
-### Limitaciones
+El detalle de las barreras está en [medicamentos de alto riesgo](/articulos/medicamentos-alto-riesgo-estrategias-seguridad).
 
-- Fatiga de alertas (alert fatigue): exceso de alertas irrelevantes que el profesional ignora
-- Rigidez: puede dificultar prescripciones individualizadas
-- Costo de implementación y mantenimiento
-- Curva de aprendizaje
+> **La herramienta no arregla un proceso que falla.** El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento) pone la tecnología junto a la conciliación, los errores de medicación, el alto riesgo y los indicadores. Está escrito para químicos farmacéuticos de hospital y de droguería. Cuesta COP 100.000; mire el índice antes de comprar.
 
-## Bombas de infusión inteligentes
+## ¿Por qué nadie lee las alertas?
 
-Las bombas inteligentes incorporan bibliotecas de fármacos con límites de seguridad (dosis máxima, velocidad de infusión) que alertan al profesional si la programación excede los parámetros seguros.
+Porque son demasiadas. Una revisión de 16 estudios calculó que los médicos descartan el 90 % de los avisos de interacción [2]. Cuando todo suena, nada alarma.
 
-### Elementos de la biblioteca de fármacos
+**El farmacéutico puede arreglarlo:**
 
-| Parámetro | Ejemplo (vancomicina) |
-|---|---|
-| Concentración estándar | 5 mg/mL |
-| Dosis de carga | 25-30 mg/kg |
-| Dosis de mantenimiento | 15-20 mg/kg |
-| Intervalo | 8-12-24 h (según TFG) |
-| Velocidad máxima | 10 mg/min (1 g en ≥100 min) |
-| Límite blando (aviso) | Dosis >2 g |
-| Límite duro (bloqueo) | Dosis >3 g |
+1. Saque el listado de las 20 alertas más frecuentes del último mes.
+2. Marque las que cambiaron una conducta.
+3. Proponga al comité apagar o bajar de nivel las que nunca sirvieron.
+4. Deje bloqueantes solo las que pueden matar.
+5. Repita cada seis meses.
 
-## Código de barras y trazabilidad
+## ¿Se puede usar inteligencia artificial para consultas de medicamentos?
 
-La tecnología de código de barras aplicada a la medicación (BCMA: Bar Code Medication Administration) verifica los "5 correctos" en el punto de administración:
+Con cuidado. En 2026 se publicó una prueba con 300 preguntas reales de un centro de información hospitalario. ChatGPT y Gemini acertaron por completo, con referencias confiables, el 19 % de las veces. ChatGPT dio respuestas totalmente erradas, con referencias falsas o poco confiables, en el 15 % [3].
 
-1. Paciente correcto
-2. Medicamento correcto
-3. Dosis correcta
-4. Vía correcta
-5. Hora correcta
+Otra evaluación encontró buen puntaje en cálculos, y apenas 20 % en casos de pacientes [9]. **Son versiones de su momento y cambian rápido.** La regla no cambia: verificar siempre.
 
-### Impacto en seguridad
+**Tabla 2.** Semáforo de uso
 
-Estudios muestran que BCMA reduce los errores de administración en un 41-86%. La combinación de prescripción electrónica + código de barras + bombas inteligentes crea un sistema de seguridad multicapa.
+| Sí | Con revisión línea por línea | No |
+|---|---|---|
+| Pasar una nota a lenguaje sencillo | Resumir un artículo que usted ya abrió | Pedir una dosis y aplicarla |
+| Hacer un borrador de correo | Proponer una lista de interacciones para luego comprobar | Citar referencias sin buscarlas |
+| Ordenar un acta | Redactar material para pacientes | Escribir nombre, cédula o historia de un paciente |
 
-## Telefarmacia y telesalud
+### La regla de los tres pasos
 
-La telefarmacia permite la prestación de servicios farmacéuticos a distancia mediante tecnologías de comunicación. Su adopción se aceleró durante la pandemia de COVID-19 y ha llegado para quedarse.
+1. **Pregunte sin datos personales.** «Mujer de 70 años con aclaramiento de 35», sin nombre ni documento. La información de salud es sensible para la ley [10].
+2. **Abra la fuente original.** Si la cita no aparece en PubMed o en la ficha técnica, no existe para usted.
+3. **Firme usted.** La responsabilidad no es del programa.
 
-### Servicios que pueden prestarse por telefarmacia
+### ¿Qué dice la norma colombiana?
 
-| Servicio | Requisitos |
-|---|---|
-| Seguimiento farmacoterapéutico | Videollamada; acceso a historia clínica |
-| Conciliación medicamentosa | Acceso a receta electrónica y fuentes de información |
-| Educación sanitaria | Material de apoyo digital |
-| Adherencia y revisión de medicación | Comunicación telefónica o videollamada |
-| Monitorización de parámetros clínicos | Dispositivos conectados (PA, glucemia) |
+La Resolución 1644 de 2026 permite la inteligencia artificial como apoyo en telemedicina, con condiciones [4]:
 
-### Limitaciones de la telefarmacia
+- Avisar antes al usuario, con sus alcances y límites.
+- Que una persona del talento humano en salud conserve la decisión.
+- Dejar registro que se pueda auditar.
+- Tener autorización del INVIMA cuando la herramienta se clasifique como dispositivo médico y se requiera.
 
-- No sustituye la exploración física
-- Requiere alfabetización digital del paciente
-- Brecha digital en poblaciones vulnerables
-- Privacidad y protección de datos
-- Marco regulatorio en desarrollo
+El Ministerio debe expedir lineamientos técnicos dentro de los doce meses siguientes [4]. Revise si ya salieron.
 
-El curso de [Telesalud y telemedicina de Edutin](https://edutin.com/sh-22313) proporciona una formación integral sobre la prestación de servicios sanitarios a distancia.
+## ¿Cómo funciona la atención farmacéutica a distancia?
 
-## Inteligencia artificial en farmacia
+La telefarmacia tiene buenos datos en diabetes. Frente a la atención presencial, no hubo diferencia clara en la hemoglobina glicosilada; y frente a no tenerla, hubo menos hipoglucemias [11]. En otras áreas, la mayoría de la experiencia es por teléfono y falta evidencia sobre video [12].
 
-La inteligencia artificial (IA) está emergiendo como una herramienta de apoyo en diversas áreas de la farmacia clínica.
+**Tabla 3.** Lo que cambia según lo que haga
 
-### Aplicaciones actuales
+| Actividad | Qué permite la norma [4] | Qué no |
+|---|---|---|
+| Teleorientación | Informar, identificar alertas y remitir. Exige entrenamiento previo y un sitio privado | Formular, ordenar exámenes o certificar |
+| Teleapoyo | Aconsejar a otro profesional que lo solicita | Formular; la conducta es de quien consulta |
+| Telemedicina | Servicio de salud habilitado | Hacerla sin habilitación |
 
-| Aplicación | Descripción |
-|---|---|
-| Detección de interacciones | Algoritmos que priorizan alertas por relevancia clínica |
-| Predicción de riesgo | Modelos que identifican pacientes con alto riesgo de RAM o no adherencia |
-| Optimización de dosis | Algoritmos de dosificación basados en farmacocinética poblacional |
-| Análisis de grandes volúmenes de datos | Identificación de patrones en notificaciones de farmacovigilancia |
-| Chatbots para educación | Asistentes virtuales para consultas frecuentes de pacientes |
+**Dos autorizaciones distintas.** El consentimiento para la atención y la autorización para tratar datos personales no son el mismo papel [4].
 
-### Limitaciones
+**Cuándo pasar a presencial:** técnica de inhalador que no se ve bien, persona confundida, síntoma de alarma o cuando no puede comprobar con quién habla.
 
-- Calidad de los datos de entrenamiento
-- Sesgo algorítmico
-- "Caja negra": dificultad para explicar decisiones
-- Responsabilidad legal no definida
-- La IA apoya, no sustituye, el juicio clínico
+### ¿Se pueden vender medicamentos por internet?
 
-## Aplicaciones móviles para el paciente
+Sí, desde un establecimiento autorizado y con condiciones. La Resolución 1896 de 2023 pide [13]:
 
-| Función | Ejemplos de aplicaciones |
-|---|---|
-| Recordatorio de tomas | Medisafe, MyTherapy |
-| Registro de constantes (PA, glucemia) | Aplicaciones conectadas a dispositivos |
-| Información de medicamentos | Vademecum, BOT PLUS |
-| Seguimiento de adherencia | Aplicaciones con gamificación |
-| Consulta con el farmacéutico | Plataformas de telefarmacia |
+- Venta directa del establecimiento, con personal facultado para dispensar.
+- Transporte a cargo de la droguería, aunque lo contrate con un tercero.
+- Conservar las condiciones de almacenamiento del fabricante hasta la puerta.
+- Mostrar registro sanitario y precio en pesos.
+- En los de fórmula: solo foto de la cara principal, visible cuando el cliente busca, **sin indicaciones ni publicidad**.
 
-### Criterios para recomendar una app al paciente
+La obligación de exigir la fórmula sigue igual que en el mostrador [14].
 
-- Validación por profesionales sanitarios
-- Fuente de información fiable y actualizada
-- Protección de datos (cumplimiento normativo)
-- Accesibilidad (idioma, nivel de alfabetización)
-- Sostenibilidad (no abandono a las pocas semanas)
+## ¿Qué aplicación le recomiendo a un paciente?
 
-## Análisis de datos en farmacia
+La más sencilla que use. En un ensayo con enfermedad coronaria, una aplicación básica funcionó igual que una avanzada. Mejoró la adherencia reportada, no los resultados clínicos [15].
 
-El análisis de datos permite transformar la información generada en la práctica diaria en conocimiento para la mejora continua.
+Una evaluación de aplicaciones en Francia encontró calidad muy desigual y solo dos con ensayos clínicos a favor [16]. Antes de recomendar, pruebe usted cinco cosas:
 
-### Aplicaciones
+- ¿Está en español y la letra se puede agrandar?
+- ¿Funciona sin internet?
+- ¿Pide datos que no necesita?
+- ¿Muestra publicidad de medicamentos?
+- ¿Permite pautas como «cada lunes»?
 
-| Área | Uso de datos |
-|---|---|
-| Indicadores de calidad | Medición de PRM, intervenciones, resultados |
-| Farmacovigilancia | Detección de señales en bases de datos |
-| Gestión de inventarios | Predicción de demanda, reducción de caducidades |
-| Investigación | Estudios de utilización de medicamentos |
-| PROA | Monitorización de consumo de antimicrobianos |
+Para muchas personas mayores, una alarma del celular y una tabla en la nevera funcionan mejor.
 
-El curso de [Análisis de datos de Edutin](https://edutin.com/sh-20360) y el de [Excel de Edutin](https://edutin.com/sh-10219) proporcionan las habilidades técnicas necesarias para el análisis de datos en el ámbito farmacéutico.
+## Caso docente: la respuesta perfecta que era falsa
+
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
+
+**Situación.** Un médico pregunta si puede triturar una tableta para una paciente con sonda. El químico farmacéutico está solo y le pregunta a un asistente de inteligencia artificial. Responde: «Sí, puede triturarse», y cita un artículo de 2021 con autores y revista.
+
+**Paso 1. Buscar la cita.** Copia el título en PubMed. No aparece. Busca por autor: tampoco.
+
+**Paso 2. Ir a la fuente.** Abre la ficha técnica. La tableta es de **liberación prolongada** y dice que se debe tragar entera. Triturarla libera la dosis de golpe.
+
+**Paso 3. Responder.** «No se puede triturar. Existe en solución oral. ¿Le confirmo la equivalencia y la disponibilidad?».
+
+**Paso 4. Registrar.** Anota la consulta, la fuente correcta y el error del asistente. Lo cuenta en la reunión del equipo.
+
+**Qué enseña el caso.** La respuesta falsa sonaba más segura que la verdadera. Buscar la cita tomó menos de dos minutos.
+
+## ¿Cómo hacer un piloto sin gastar de más?
+
+1. **Escriba el problema en una línea.** «Se nos vence el 4 % del inventario» o «tardamos 20 minutos por conciliación».
+2. **Mida antes,** dos semanas.
+3. **Pruebe con lo que ya tiene.** Una hoja de cálculo bien hecha resuelve más de lo que parece.
+4. **Capacite a dos personas,** no a todo el equipo.
+5. **Mida igual, otras cuatro semanas.** Anote también los errores nuevos.
+6. **Decida:** seguir, ajustar o parar.
+
+**Preguntas para el proveedor:** ¿quién es dueño de los datos?, ¿dónde se guardan?, ¿cómo los saco si me voy?, ¿qué pasa si se cae el sistema un sábado?
+
+La Ley 2015 de 2020 creó la historia clínica electrónica interoperable [17]. Pregunte si el programa puede intercambiar información con otros.
+
+## ¿Cuándo consultar con el médico?
+
+La tecnología no reemplaza el criterio. Llame o remita si:
+
+- El paciente por video o teléfono describe dolor en el pecho, dificultad para respirar, confusión o sangrado: es urgencia.
+- Un dispositivo muestra un valor muy distinto al habitual, aunque la persona se sienta bien.
+- La alerta del sistema y su criterio no coinciden.
 
 ## Preguntas frecuentes
 
-### ¿La tecnología va a sustituir al farmacéutico?
+### ¿La inteligencia artificial va a reemplazar al farmacéutico?
 
-No. La tecnología automatiza tareas repetitivas (cálculo de dosis, detección de interacciones, dispensación) y libera tiempo para actividades de mayor valor clínico: entrevista con el paciente, razonamiento clínico, educación, coordinación con el equipo. El farmacéutico que utiliza la tecnología es más eficiente; el que la ignora se vuelve obsoleto.
+Con los datos de hoy, no puede hacerlo con seguridad: falla justo en los casos de pacientes [9]. Y la norma colombiana de telemedicina exige que la decisión la conserve una persona [4]. Lo que sí cambia es cuánto tiempo se gasta en tareas repetidas.
 
-### ¿Qué tecnología debo priorizar en mi servicio?
+### ¿Qué tecnología compro primero?
 
-Depende del contexto. En hospitales, la prescripción electrónica y las bombas inteligentes son prioritarias. En farmacia comunitaria, los sistemas de registro de SFT y las aplicaciones de adherencia. En todos los ámbitos, la formación en competencias digitales es el primer paso.
+La que ataque su error más frecuente. Revise sus reportes de los últimos seis meses. Si no tiene reportes, empiece por ahí: vea [errores de medicación](/articulos/errores-medicacion-prevencion-sistemas).
 
-### ¿Es segura la telefarmacia?
+### ¿Puedo mandar fórmulas por WhatsApp?
 
-Sí, si se implementa con los estándares adecuados: plataforma segura, verificación de identidad, consentimiento informado, documentación equivalente a la presencial y criterios claros de derivación presencial.
+Una fórmula contiene datos sensibles de salud y su tratamiento requiere autorización [10]. Si su institución usa mensajería, que sea una cuenta institucional, con autorización escrita y sin guardar imágenes en teléfonos personales.
 
-## Video recomendado
+### ¿Sirve la fórmula médica con firma electrónica?
 
-**"Tecnología en farmacia clínica: del código de barras a la inteligencia artificial"** — Video que muestra la evolución de la tecnología en farmacia y su impacto en la seguridad y eficiencia.
+Sí, en telemedicina la firma electrónica, digital o digitalizada tiene validez si cumple los requisitos y queda en la historia clínica. Los medicamentos de control especial siguen sus propias reglas, incluido el recetario oficial [4].
 
-**"Telefarmacia: cómo implementar servicios farmacéuticos a distancia"** — Guía práctica para diseñar e implementar un servicio de telefarmacia, con ejemplos de plataformas y protocolos.
+### ¿Qué curso ayuda a dar el salto digital?
 
-## Conclusión
+El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) enseña a decidir con datos. El [curso de telesalud y telemedicina](/curso-de-telesalud-y-telemedicina) es de un tercero y trata la atención a distancia; revise que esté al día con la norma de 2026. Hay más formación para químicos farmacéuticos y regentes en [todos los cursos](/cursos).
 
-La tecnología es una aliada imprescindible del farmacéutico clínico moderno. La prescripción electrónica, las bombas inteligentes, el código de barras, la telefarmacia y la inteligencia artificial no sustituyen al profesional, sino que potencian su capacidad de mejorar la seguridad y efectividad de la farmacoterapia.
+## Lista de verificación
 
-El curso de [Telesalud y telemedicina de Edutin](https://edutin.com/sh-22313) es esencial para los farmacéuticos que deseen implementar servicios a distancia. El curso de [Análisis de datos de Edutin](https://edutin.com/sh-20360) proporciona las habilidades para extraer valor de los datos generados en la práctica diaria.
+- [ ] Problema escrito en una línea.
+- [ ] Medición de antes.
+- [ ] Autorización de datos y consentimiento, por separado.
+- [ ] Contrato con salida de datos.
+- [ ] Regla de los tres pasos pegada junto al computador.
+- [ ] Plan para cuando se caiga el sistema.
+- [ ] Alertas revisadas cada seis meses.
 
-## Checklist de adopción tecnológica
+## Límites de esta guía
 
-- [ ] Evaluar necesidades del servicio
-- [ ] Seleccionar tecnología basada en evidencia de impacto
-- [ ] Formar al equipo en competencias digitales
-- [ ] Implementar con proyecto piloto
-- [ ] Medir indicadores antes y después
-- [ ] Recoger feedback de usuarios
-- [ ] Ajustar según resultados
-- [ ] Mantener actualización continua
+La inteligencia artificial cambia cada pocos meses y los estudios evalúan versiones ya reemplazadas. Las normas se leyeron en diciembre de 2026. Esta guía no recomienda marcas ni proveedores.
 
-## Artículos relacionados
+## Para seguir aprendiendo
 
-- [Indicadores de calidad para servicios farmacéuticos](/articulos/indicadores-servicio-farmaceutico)
-- [Errores de medicación: sistemas de prevención y notificación](/articulos/errores-medicacion-prevencion-sistemas)
 - [Práctica farmacéutica basada en evidencia](/articulos/evidencia-cientifica-farmacia-practica-basada)
+- [Indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico)
+- [Servicios de farmacia comunitaria](/articulos/farmacia-comunitaria-servicios-profesionales)
 
-## Referencias
-
-1. ASHP Statement on the Pharmacist's Role in Clinical Informatics. Am J Health Syst Pharm. 2016;73(6):410-3. doi: [10.2146/ajhp150540](https://doi.org/10.2146/ajhp150540). PMID: [26953286](https://pubmed.ncbi.nlm.nih.gov/26953286/).
-2. Kaushal R, Shojania KG, Bates DW. Effects of computerized physician order entry and clinical decision support systems on medication safety: a systematic review. Arch Intern Med. 2003;163(12):1409-16. doi: [10.1001/archinte.163.12.1409](https://doi.org/10.1001/archinte.163.12.1409). PMID: [12824090](https://pubmed.ncbi.nlm.nih.gov/12824090/).
-3. Poon EG, Keohane CA, Yoon CS, Ditmore M, Bane A, Levtzion-Korach O, et al. Effect of bar-code technology on the safety of medication administration. N Engl J Med. 2010;362(18):1698-707. doi: [10.1056/NEJMsa0907115](https://doi.org/10.1056/NEJMsa0907115). PMID: [20445181](https://pubmed.ncbi.nlm.nih.gov/20445181/).
-4. Ohashi K, Dalleur O, Dykes PC, Bates DW. Benefits and risks of using smart pumps to reduce medication error rates: a systematic review. Drug Saf. 2014;37(12):1011-20. doi: [10.1007/s40264-014-0232-1](https://doi.org/10.1007/s40264-014-0232-1). PMID: [25294653](https://pubmed.ncbi.nlm.nih.gov/25294653/).
-5. American Telemedicine Association. Practice Guidelines for Live, On-Demand Primary and Urgent Care. 2020.
-6. Topol EJ. High-performance medicine: the convergence of human and artificial intelligence. Nat Med. 2019;25(1):44-56. doi: [10.1038/s41591-018-0300-7](https://doi.org/10.1038/s41591-018-0300-7). PMID: [30617339](https://pubmed.ncbi.nlm.nih.gov/30617339/).
+> **Antes de aprobar un sistema nuevo.** El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) le da método para preguntar qué puede fallar, con qué frecuencia y cómo se controla. Son 20 horas, COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal. Hay una primera unidad gratis para conocerlo antes de comprar.
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. La implementación de tecnología debe realizarse conforme a la normativa de cada país y con las garantías de seguridad y privacidad adecuadas.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura. Tampoco reemplaza la asesoría jurídica.
+
+## Referencias
+
+1. Poon EG, Keohane CA, Yoon CS, Ditmore M, Bane A, Levtzion-Korach O, et al. Effect of bar-code technology on the safety of medication administration. N Engl J Med. 2010;362(18):1698-707. doi: [10.1056/NEJMsa0907115](https://doi.org/10.1056/NEJMsa0907115). PMID: [20445181](https://pubmed.ncbi.nlm.nih.gov/20445181/).
+2. Felisberto M, Lima GDS, Celuppi IC, Fantonelli MDS, Zanotto WL, Dias de Oliveira JM, et al. Override rate of drug-drug interaction alerts in clinical decision support systems: A brief systematic review and meta-analysis. Health Informatics J. 2024;30(2):14604582241263242. doi: [10.1177/14604582241263242](https://doi.org/10.1177/14604582241263242). PMID: [38899788](https://pubmed.ncbi.nlm.nih.gov/38899788/).
+3. Frazer A, Yoon E, Durant KM. Artificial intelligence for drug information: Evaluating its use in real-world pharmacy practice. Am J Health Syst Pharm. 2026;83(12):669-676. doi: [10.1093/ajhp/zxaf350](https://doi.org/10.1093/ajhp/zxaf350). PMID: [41417655](https://pubmed.ncbi.nlm.nih.gov/41417655/).
+4. Colombia. Ministerio de Salud y Protección Social. Resolución 1644 de 2026, por la cual se establecen los requisitos y condiciones para el desarrollo de actividades de telesalud y la prestación de servicios de salud en la modalidad de telemedicina [Internet]. Bogotá: Ministerio de Salud y Protección Social; 31 jul 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201644%20de%202026.pdf)
+5. Gates PJ, Hardie RA, Raban MZ, Li L, Westbrook JI. How effective are electronic medication systems in reducing medication error rates and associated harm among hospital inpatients? A systematic review and meta-analysis. J Am Med Inform Assoc. 2021;28(1):167-176. doi: [10.1093/jamia/ocaa230](https://doi.org/10.1093/jamia/ocaa230). PMID: [33164058](https://pubmed.ncbi.nlm.nih.gov/33164058/).
+6. Ohashi K, Dalleur O, Dykes PC, Bates DW. Benefits and risks of using smart pumps to reduce medication error rates: a systematic review. Drug Saf. 2014;37(12):1011-20. doi: [10.1007/s40264-014-0232-1](https://doi.org/10.1007/s40264-014-0232-1). PMID: [25294653](https://pubmed.ncbi.nlm.nih.gov/25294653/).
+7. Osman AES, Isleem N, Al-Thani D, Elsakka A. Automated dispensing cabinets and nurse-related medication errors in inpatient settings: A systematic review. Explor Res Clin Soc Pharm. 2026;22:100714. doi: [10.1016/j.rcsop.2026.100714](https://doi.org/10.1016/j.rcsop.2026.100714). PMID: [41716357](https://pubmed.ncbi.nlm.nih.gov/41716357/).
+8. Lanke V, Trimm K, Habib B, Tamblyn R. Evaluating the Effectiveness of Mobile Apps on Medication Adherence for Chronic Conditions: Systematic Review and Meta-Analysis. J Med Internet Res. 2025;27:e60822. doi: [10.2196/60822](https://doi.org/10.2196/60822). PMID: [40743450](https://pubmed.ncbi.nlm.nih.gov/40743450/).
+9. Munir F, Gehres A, Wai D, Song L. Evaluation of ChatGPT as a Tool for Answering Clinical Questions in Pharmacy Practice. J Pharm Pract. 2024;37(6):1303-1310. doi: [10.1177/08971900241256731](https://doi.org/10.1177/08971900241256731). PMID: [38775367](https://pubmed.ncbi.nlm.nih.gov/38775367/).
+10. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
+11. Cao DX, Tran RJC, Yamzon J, Stewart TL, Hernandez EA. Effectiveness of telepharmacy diabetes services: A systematic review and meta-analysis. Am J Health Syst Pharm. 2022;79(11):860-872. doi: [10.1093/ajhp/zxac070](https://doi.org/10.1093/ajhp/zxac070). PMID: [35235950](https://pubmed.ncbi.nlm.nih.gov/35235950/).
+12. Snoswell CL, De Guzman K, Neil LJ, Isaacs T, Mendis R, Taylor ML, et al. Synchronous telepharmacy models of care for adult outpatients: A systematic review. Res Social Adm Pharm. 2025;21(1):1-21. doi: [10.1016/j.sapharm.2024.10.005](https://doi.org/10.1016/j.sapharm.2024.10.005). PMID: [39472180](https://pubmed.ncbi.nlm.nih.gov/39472180/).
+13. Colombia. Ministerio de Salud y Protección Social. Resolución 1896 de 2023, por la cual se regula la publicidad, información no publicitaria, promoción y comercialización de medicamentos y productos fitoterapéuticos [Internet]. Diario Oficial 52.588; 23 nov 2023 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1896_2023.htm)
+14. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+15. Santo K, Singleton A, Rogers K, Thiagalingam A, Chalmers J, Chow CK, et al. Medication reminder applications to improve adherence in coronary heart disease: a randomised clinical trial. Heart. 2019;105(4):323-329. doi: [10.1136/heartjnl-2018-313479](https://doi.org/10.1136/heartjnl-2018-313479). PMID: [30150326](https://pubmed.ncbi.nlm.nih.gov/30150326/).
+16. Toïgo M, Marc J, Hayot M, Moulis L, Carbonnel F. Quality Assessment of Smartphone Medication Management Apps in France: Systematic Search. JMIR Mhealth Uhealth. 2024;12:e54866. doi: [10.2196/54866](https://doi.org/10.2196/54866). PMID: [38498042](https://pubmed.ncbi.nlm.nih.gov/38498042/).
+17. Colombia. Congreso de la República. Ley 2015 de 2020, por medio del cual se crea la historia clínica electrónica interoperable y se dictan otras disposiciones [Internet]. Bogotá: Congreso de la República; 2020 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_2015_2020.html)

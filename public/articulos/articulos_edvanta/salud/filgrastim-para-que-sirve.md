@@ -5,7 +5,7 @@ El filgrastim es un factor estimulante de colonias de granulocitos (G-CSF): un m
 > - Se aplica con una inyección bajo la piel; con entrenamiento, muchas personas se la ponen en casa.
 > - Lo formula y lo vigila un especialista en oncología o hematología.
 > - El más frecuente es el dolor en los huesos y los músculos, por lo general leve a moderado, que se controla con analgésicos comunes.
-> - Hay pocos datos en el embarazo; su uso se decide con el médico.
+> - No se recomienda en el embarazo: hay pocos datos y atraviesa la placenta.
 
 ## Para qué sirve el filgrastim
 
@@ -29,6 +29,7 @@ Según la ficha técnica [1]:
 - Se inyecta bajo la piel una vez al día durante varios días después de la quimioterapia
 - Con entrenamiento, el paciente o su cuidador pueden aplicarlo en casa
 - La duración depende de la recuperación de los neutrófilos en los controles
+- La primera dosis se aplica al menos 24 horas después de la quimioterapia, nunca el mismo día [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -54,6 +55,7 @@ Busca atención de inmediato si tienes [1]:
 - Tos, fiebre y falta de aire
 - Hinchazón generalizada, orina escasa o mareo
 - Ronchas o dificultad para respirar
+- Fiebre con dolor en el abdomen o en la espalda y malestar general: puede ser inflamación de la aorta
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -62,10 +64,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Pregunta qué analgésico puedes usar para el dolor de huesos.
 - Si tienes anemia de células falciformes, avísalo [1].
 - Si te cambian de producto (original o biosimilar), anota el nombre y el lote [1].
+- Si eres alérgico al látex, avisa antes de usarlo: la cubierta de la aguja de la jeringa precargada puede contenerlo [1].
 
 ## Embarazo y lactancia
 
-Hay pocos datos en el embarazo; su uso se decide con el médico. Se desconoce si pasa a la leche; la decisión entre lactar o recibir el tratamiento se toma con el médico [1].
+No se recomienda en el embarazo: hay pocos datos y atraviesa la placenta. Se desconoce si pasa a la leche; la decisión entre lactar o recibir el tratamiento se toma con el médico [1].
 
 ## Cómo se guarda
 
@@ -116,7 +119,7 @@ El pegfilgrastim dura más en el cuerpo: se aplica una vez por ciclo. El filgras
 
 No. Acorta el tiempo con defensas bajas, pero la fiebre sigue siendo una emergencia durante la quimioterapia.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Neupogen 30 MU (0,6 mg/ml) solución inyectable en jeringa precargada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/64314/FT_64314.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Neupogen 30 MU (0,6 mg/ml) solución inyectable en jeringa precargada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64314/FT_64314.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

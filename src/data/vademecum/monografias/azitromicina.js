@@ -44,7 +44,8 @@ export default crearMonografia({
     T(['Indicación', 'Pauta en adultos de 45 kg o más'], [
       ['Respiratorias y de piel', '500 mg al día 3 días, o 500 mg el día 1 y 250 mg los días 2 a 5 [FT]'],
       ['Uretritis y cervicitis por clamidia', '1.000 mg en dosis única [FT]'],
-      ['Uretritis y cervicitis por gonococo', '1.000 mg en dosis única junto con otro antibiótico, como la ceftriaxona [FT]'],
+      ['Chancroide', '1.000 mg en dosis única [FT]'],
+      ['Uretritis y cervicitis por gonococo', '1.000 mg, o 2.000 mg en adultos, en dosis única y junto con otro antibiótico, como la ceftriaxona; nunca sola, por la resistencia del gonococo [FT]'],
     ]),
     { barras: {
       titulo: 'Dosis total del tratamiento (mg)',
@@ -59,16 +60,22 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicada en hipersensibilidad a la azitromicina, la eritromicina u otros macrólidos o cetólidos [FT].',
-    { alerta: { tono: 'alto', titulo: 'QT y arritmias', texto: 'Se ha observado prolongación del QT con riesgo de torsade de pointes; precaución con otros fármacos que alargan el QT [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'QT y arritmias', texto: 'Se ha observado prolongación del QT con riesgo de torsade de pointes; precaución con QT largo, potasio o magnesio bajos, bradicardia, arritmia, insuficiencia cardiaca grave, personas mayores y otros fármacos que alargan el QT [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Hígado, piel, colitis y miastenia', texto: 'Se han descrito hepatitis fulminante, reacciones cutáneas graves, colitis por Clostridioides difficile, incluso mortal, y empeoramiento de la miastenia grave. Suspender y consultar ante piel amarilla, orina oscura, erupción extensa o diarrea intensa [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Resistencias', texto: 'Por sus concentraciones prolongadas puede favorecer resistencias: iniciarla tras evaluar beneficio y riesgo y cuando las pautas preferidas no estén indicadas [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Digoxina, colchicina (sustratos de glicoproteína P)', 'Aumenta su exposición', 'Vigilar toxicidad [FT]'],
+    ['Warfarina', 'Casos de aumento del efecto anticoagulante', 'Controlar el tiempo de protrombina [FT]'],
+    ['Dabigatrán', 'Más riesgo de hemorragia', 'Precaución [FT]'],
+    ['Atorvastatina', 'Casos de rabdomiólisis', 'Precaución; consultar ante dolor muscular [FT]'],
+    ['Ciclosporina', 'Puede subir su concentración', 'Vigilar niveles y ajustar [FT]'],
+    ['Derivados del cornezuelo (ergotamina)', 'Riesgo teórico de ergotismo', 'No usar juntos [FT]'],
     ['Sustratos del CYP3A4 de margen estrecho', 'Posible inhibición débil', 'Precaución [FT]'],
     ['Fármacos que prolongan el QT', 'Más riesgo de arritmia', 'Precaución [FT]'],
   ])],
   adversas: ['Las más frecuentes son diarrea, cefalea, vómitos, dolor abdominal y náuseas. Entre las graves figuran anafilaxia, torsade de pointes, colitis pseudomembranosa e insuficiencia hepática [FT].'],
-  embarazo: [L(['Embarazo: no hay estudios bien controlados, pero en estudios observacionales con más de 7.000 embarazos expuestos la mayoría no sugiere más malformaciones importantes [FT].'])],
+  embarazo: [L(['Embarazo: no hay estudios bien controlados, pero en estudios observacionales con más de 7.000 embarazos expuestos la mayoría no sugiere más malformaciones importantes. Usarla solo si es clínicamente necesaria [FT].', 'Lactancia: pasa en buena cantidad a la leche; puede causar diarrea, hongos en la boca o alergia en el bebé. Se decide con el médico [FT].'])],
   evidencia: [
     'Su ficha técnica es explícita en el uso racional: se reserva para cuando las pautas preferidas no estén indicadas, por su capacidad de favorecer resistencias [FT].',
     { triangulo: {

@@ -46,6 +46,11 @@ Está contraindicado en [1]:
 
 Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento; aumento del riesgo trombótico arterial; retención de líquidos y edema; elevación de enzimas hepáticas; reacciones cutáneas graves muy raras; y exacerbación del asma [1].
 
+- No se recomienda en menores de 14 años [1].
+- Suspender de inmediato si hay hemorragia digestiva o úlcera [1].
+- Dolor de pecho, falta de aire, debilidad o dificultad para hablar: acudir de inmediato a urgencias [1].
+- En tratamientos prolongados, controlar la función hepática [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -56,9 +61,13 @@ Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento;
 | Otros AINE, corticoides | Más efectos digestivos | No combinar AINE [1] |
 | Diuréticos, betabloqueadores, IECA | Menos efecto antihipertensivo y más nefrotoxicidad | Controlar presión y función renal [1] |
 | Litio, digoxina, metotrexato, fenitoína | Aumentan sus concentraciones o su toxicidad | Vigilar niveles [1] |
+| Metotrexato en las 24 horas previas o posteriores | Sube el metotrexato y su toxicidad | Precaución: consultar al equipo tratante [1] |
 | Ahorradores de potasio, ciclosporina, tacrolimus, trimetoprim | Hiperpotasemia | Controlar el potasio [1] |
-| Voriconazol (inhibidor del CYP2C9) | Aumenta mucho el diclofenaco | Reducir la dosis [1] |
+| Ciclosporina | Más daño renal | Usar dosis menores de diclofenaco [1] |
+| Voriconazol (inhibidor del CYP2C9) | Aumenta mucho el diclofenaco | Precaución [1] |
 | Quinolonas | Casos aislados de convulsiones | Precaución [1] |
+| Antidiabéticos | Casos aislados de hipoglucemia e hiperglucemia | Controlar la glucemia [1] |
+| Colestiramina y colestipol | Menos absorción y menos efecto | Vigilar eficacia [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -67,7 +76,7 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Frecuentes: cefalea, mareo, vértigo, náuseas, vómito, diarrea, dispepsia, dolor abdominal, flatulencia, menos apetito, aumento de transaminasas y erupción [1].
 
 - Graves: infarto de miocardio, insuficiencia cardiaca, accidente cerebrovascular, hemorragia y perforación digestiva, hepatitis fulminante, agranulocitosis, anafilaxia, síndrome de Stevens-Johnson y fallo renal agudo [1].
-- En el metaanálisis CNT, las complicaciones digestivas altas aumentaron con el diclofenaco (razón de tasas 1,89) [3].
+- En el metaanálisis CNT, las complicaciones digestivas altas aumentaron con el diclofenaco (razón de tasas 1,89) [2].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -75,7 +84,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 - Primer y segundo trimestre: solo si es estrictamente necesario, con la menor dosis y duración; desde la semana 20 puede causar oligohidramnios [1].
 - Tercer trimestre: contraindicado [1].
-- Lactancia: no se recomienda; pasa a la leche en pequeñas cantidades [1].
+- Lactancia: no debe administrarse; pasa a la leche en pequeñas cantidades [1].
+- Fertilidad: puede alterar la fertilidad femenina; no se recomienda en mujeres que intentan concebir [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -104,3 +114,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Diclofenaco](/vademecum/diclofenaco), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Diclofenaco Normon 50 mg comprimidos gastrorresistentes EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html](https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).

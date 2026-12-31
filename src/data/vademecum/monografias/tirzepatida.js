@@ -90,6 +90,7 @@ export default {
             ['Después de 4 semanas', '5 mg'],
             ['Si hace falta, cada 4 semanas o más', 'Aumentos de 2,5 mg'],
             ['Mantenimiento en adultos', '5, 10 o 15 mg; máximo 15 mg'],
+            ['Mantenimiento desde los 10 años (diabetes tipo 2)', '5 o 10 mg; máximo 10 mg'],
           ],
         } },
         { lista: [
@@ -106,7 +107,7 @@ export default {
       id: 'contraindicaciones-y-advertencias',
       titulo: 'Contraindicaciones y advertencias',
       bloques: [
-        'La única contraindicación es la hipersensibilidad al principio activo o a los excipientes [1]. Advertencias de la ficha técnica [1]:',
+        'La única contraindicación de la ficha europea es la hipersensibilidad al principio activo o a los excipientes [1]. La etiqueta de Estados Unidos la contraindica además en personas con antecedente personal o familiar de carcinoma medular de tiroides o con neoplasia endocrina múltiple tipo 2 [2]. Advertencias de la ficha técnica [1]:',
         { lista: [
           'Pancreatitis aguda: no se ha estudiado en personas con antecedentes; suspender ante la sospecha y no reanudar si se confirma. Las enzimas pancreáticas elevadas, sin otros signos, no predicen pancreatitis.',
           'Hipoglucemia con secretagogos de insulina o insulina.',
@@ -125,7 +126,7 @@ export default {
         { lista: [
           'Medicamentos orales: la tirzepatida retrasa el vaciamiento gástrico, baja la Cmáx y retrasa el tmáx, sobre todo al inicio. Se recomienda vigilar los medicamentos de margen terapéutico estrecho (por ejemplo, warfarina y digoxina) al iniciar y después de cada aumento de dosis, y considerar el retraso del efecto de los que necesitan acción rápida [1].',
           'Paracetamol: tras una dosis de 5 mg su Cmáx bajó un 50 % y el tmáx se retrasó 1 hora; tras cuatro dosis semanales no hubo efecto y no requiere ajuste [1].',
-          'Anticonceptivos orales: tras una dosis única de 5 mg, la Cmáx del etinilestradiol bajó un 59 % y su AUC un 20 %; la ficha europea no considera clínicamente relevante esta reducción y no pide ajuste [1].',
+          'Anticonceptivos orales: tras una dosis única de 5 mg, la Cmáx del etinilestradiol bajó un 59 % y su AUC un 20 %; la ficha europea no considera clínicamente relevante esta reducción y no pide ajuste [1]. La etiqueta de Estados Unidos sí advierte que pueden perder eficacia: aconseja pasar a un anticonceptivo no oral o agregar un método de barrera durante 4 semanas al iniciar y 4 semanas después de cada aumento de dosis [2].',
           'Sulfonilureas e insulina: más riesgo de hipoglucemia [1].',
         ] },
       ],

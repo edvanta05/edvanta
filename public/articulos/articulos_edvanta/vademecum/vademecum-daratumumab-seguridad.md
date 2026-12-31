@@ -42,6 +42,13 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones relacionadas con la perfusión: control durante toda la perfusión y después, hasta que remitan los síntomas [1].
+- Interferencia con la prueba de Coombs indirecta, que puede persistir hasta 6 meses tras la última dosis: tipificar y cribar al paciente antes de iniciar [1].
+- Reactivación del virus de la hepatitis B, algunos casos mortales: hacer la prueba a todos los pacientes antes de iniciar y vigilar durante el tratamiento y al menos 6 meses después si es positiva; suspender si se reactiva [1].
+- Neutropenia y trombocitopenia: hemogramas periódicos; considerar profilaxis contra el herpes zóster [1].
+- Anticoncepción eficaz durante el tratamiento y 3 meses después [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -50,6 +57,7 @@ Advertencias principales:
 | --- | --- | --- |
 | Interacciones farmacocinéticas | No se esperan: es un anticuerpo monoclonal y se elimina por catabolismo | Sin ajuste por esta vía [1] |
 | Pruebas de compatibilidad sanguínea | Coombs indirecta positiva por unión al CD38 de los eritrocitos | Avisar al banco de sangre antes de cualquier transfusión [1] |
+| Electroforesis e inmunofijación de proteínas | Puede dar un falso positivo de proteína monoclonal | Tenerlo en cuenta al valorar la respuesta completa [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -58,6 +66,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las reacciones a la infusión, el cansancio, las náuseas, la diarrea, el estreñimiento, la fiebre, la falta de aire, la tos, la disminución de glóbulos y plaquetas, la hinchazón y las infecciones respiratorias [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Durante o después de la infusión: congestión nasal, tos, garganta irritada, escalofríos, vómito o dificultad para respirar
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Sangrados o moretones sin causa
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -92,3 +104,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Daratumumab](/vademecum/daratumumab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Darzalex 20 mg/ml concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1161101001/FT_1161101001.html](https://cima.aemps.es/cima/dochtml/ft/1161101001/FT_1161101001.html)

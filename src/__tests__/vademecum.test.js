@@ -4,6 +4,8 @@
  * farmacoterapéutica; cada cita apunta a una referencia y cada referencia
  * se cita; los enlaces existen y nada se indexa sin revisión clínica.
  */
+import { partesDe } from '../lib/vademecum/orden.js';
+import { ordenDeCitas } from '../lib/vademecum/citasEnOrden.js';
 import { describe, expect, it } from 'vitest';
 import { GRUPOS_VADEMECUM, MONOGRAFIAS, PAGINAS_VADEMECUM, grupoDe } from '../data/vademecum';
 import { REVISION_VADEMECUM } from '../data/revisionClinica';
@@ -86,6 +88,15 @@ describe('vademécum', () => {
       expect(Math.min(...citas), p.slug).toBeGreaterThanOrEqual(1);
       const sinCitar = Array.from({ length: total }, (_, i) => i + 1).filter((n) => !citas.includes(n));
       expect(sinCitar, `${p.slug}: referencias sin citar`).toEqual([]);
+    }
+  });
+
+  it('las referencias se numeran por orden de aparición en la lectura', () => {
+    for (const p of PAGINAS_VADEMECUM) {
+      const leido = [p.resumen, p.datosClave, partesDe(p).flatMap((x) => x.secciones)];
+      const orden = [...ordenDeCitas(leido, p.referencias.length)];
+      expect(orden.every(([antes, nuevo]) => antes === nuevo), p.slug).toBe(true);
+      expect(orden.length, p.slug).toBe(p.referencias.length);
     }
   });
 

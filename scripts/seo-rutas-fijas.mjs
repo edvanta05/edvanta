@@ -1,4 +1,4 @@
-import { ESCUELAS } from '../src/data/edvanta/escuelas.js';
+import { ESCUELAS, META_ESCUELAS } from '../src/data/edvanta/escuelas.js';
 import { sinMarcas } from '../src/lib/enfermedades/texto.js';
 import { URGENCIA_CORTA } from '../src/lib/salud/normasPacientes.js';
 import { HERRAMIENTAS } from '../src/data/edvanta/herramientas.js';
@@ -194,11 +194,11 @@ const contenidoBibliotecaArticulo = (a) => `<section><h2>Para qué sirve</h2><p>
 
 const contenidoBiblioteca = () => `<section><h2>Artículos disponibles</h2><ul>${BIBLIOTECA_SALUD.map((a) => `<li><a href="/salud/${a.slug}">${a.nombre}: para qué sirve</a> — ${a.para}</li>`).join('')}</ul></section>`;
 
-add('/escuelas', 'Escuelas de Edvanta | Formación farmacéutica y habilidades', 'Cinco escuelas: Calidad y Producción, Salud y Farmacia Clínica, Asuntos Regulatorios, Habilidades Blandas, y Marketing y Comunicación.', { tipo: 'CollectionPage', seccion: 'Escuelas', enlaces: ESCUELAS.map((e) => [e.nombre, `/escuelas/${e.slug}`]), contenido: contenidoEscuelas(ESCUELAS) });
+add('/escuelas', META_ESCUELAS.titulo, META_ESCUELAS.descripcion, { tipo: 'CollectionPage', seccion: 'Escuelas', enlaces: ESCUELAS.map((e) => [e.nombre, `/escuelas/${e.slug}`]), contenido: contenidoEscuelas(ESCUELAS) });
 
 for (const escuela of ESCUELAS) {
   if (escuela.slug === 'marketing-y-comunicacion-farmaceutica') continue;
-  add(`/escuelas/${escuela.slug}`, `${escuela.nombre} | Edvanta`, escuela.resumen, {
+  add(`/escuelas/${escuela.slug}`, escuela.seo?.titulo || `${escuela.nombre} | Edvanta`, escuela.seo?.descripcion || escuela.resumen, {
     tipo: 'CollectionPage',
     seccion: 'Escuelas',
     enlaces: [['Todas las escuelas', '/escuelas'], ['Cursos profesionales', '/cursos'], ['Instituciones', '/instituciones']],
@@ -650,7 +650,7 @@ for (const p of [...GRUPOS_VADEMECUM, ...MONOGRAFIAS]) {
     robots: robotsDePaginaDelVademecum(p),
     fecha: p.actualizado,
     mainEntity: entidad,
-    ...(p.revisor ? { reviewedBy: { '@type': 'Person', name: p.revisor, ...(p.revisorUrl ? { url: p.revisorUrl } : {}) } } : {}),
+    ...(p.revisor ? { reviewedBy: [{ '@type': 'Person', name: p.revisor, ...(p.revisorUrl ? { url: p.revisorUrl } : {}) }, ...(p.segundoRevisor ? [{ '@type': 'Person', name: p.segundoRevisor }] : [])] } : {}),
     enlaces: [['Vademécum', '/vademecum'], ...(grupo ? [[grupo.nombre, `/vademecum/${grupo.slug}`]] : [])],
     relatedLink: urlsAbsolutas([...clases.clases, ...clases.cursos]),
     // + los artículos de estudio de la monografía (src/lib/articulosRelacionados.js).

@@ -1,22 +1,20 @@
 ---
 title: "Formación gratuita en calidad farmacéutica: 10 recursos oficiales de FDA, OMS, ICH y EMA"
-meta_title: "10 cursos gratuitos de calidad farmacéutica: FDA, OMS, ICH y EMA"
-meta_description: "Selección de 10 recursos oficiales y gratuitos de FDA, OMS, ICH y EMA para químicos farmacéuticos: GMP, Regulatory Affairs, farmacovigilancia, validaciones y más."
+meta_title: "Formación gratuita en calidad farmacéutica: 10 recursos"
+meta_description: "Formación gratuita en calidad farmacéutica de FDA, OMS, ICH y EMA: horas, idioma, constancia y qué cursos le sirven a un químico farmacéutico."
 slug: "/articulos/formacion-gratuita-calidad-farmaceutica-fda-oms-ich-ema"
 canonical: "https://edvanta.co/articulos/formacion-gratuita-calidad-farmaceutica-fda-oms-ich-ema"
 category: "Calidad farmacéutica"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-08-14"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "12 minutos"
-og_title: "10 recursos gratuitos de formación en calidad farmacéutica"
-og_description: "FDA, OMS, ICH y EMA publican formación oficial gratuita para la industria farmacéutica. Esta es la selección que todo QF debería conocer."
+og_title: "Formación gratuita en calidad farmacéutica: 10 recursos"
+og_description: "Formación gratuita en calidad farmacéutica de FDA, OMS, ICH y EMA: horas, idioma, constancia y qué cursos le sirven a un químico farmacéutico."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
-
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Calidad farmacéutica](/articulos?categoria=calidad-farmaceutica) > Formación gratuita en calidad farmacéutica
 
 **Categoría:** Calidad farmacéutica
 **Autor:** Edvanta · Equipo editorial
@@ -25,198 +23,162 @@ robots: "index, follow"
 
 # Formación gratuita en calidad farmacéutica: 10 recursos oficiales de FDA, OMS, ICH y EMA
 
-La industria farmacéutica exige formación continua, pero no toda la formación de calidad tiene que costar dinero. Las agencias regulatorias más importantes del mundo —FDA, OMS, ICH y EMA— publican materiales oficiales de capacitación de acceso abierto, diseñados por los mismos equipos que escriben las guías y conducen las inspecciones.
+**Sí hay formación gratuita en calidad farmacéutica hecha por la FDA, la OMS, la OPS, el ICH y la EMA.** Sirve para aprender de la fuente. No toda es un curso, no toda da constancia y buena parte está en inglés. Aquí ves qué es cada recurso, para quién se hizo y qué le falta.
 
-Para un químico farmacéutico que trabaja o quiere trabajar en industria, estos recursos tienen un valor que ningún curso genérico puede replicar: son la fuente primaria. Aprender directamente de quien regula es la forma más eficiente de entender qué se espera de un sistema de calidad, un expediente de registro o un sistema de farmacovigilancia.
+## En resumen
 
-> **Aviso editorial:** Este artículo ofrece orientación educativa. La disponibilidad, el costo y las condiciones de cada recurso pueden cambiar; verifica siempre la información en el sitio oficial antes de inscribirte.
+| Si buscas… | Empieza por… | Constancia |
+|---|---|---|
+| Sistema de calidad y riesgos | ICH Q8 a Q12 | No es un curso con evaluación |
+| Bases de BPM en español | Curso introductorio de la OPS | Confírmala al inscribirte |
+| Validación analítica | ICH Q2(R2)/Q14 | No es un curso con evaluación |
+| Asuntos regulatorios | OMS, confianza regulatoria | Sí, con 80 % |
+| Farmacovigilancia | OMS, inspecciones | Sí, al completar |
 
-## Tabla de contenido
+## Cursos para químicos farmacéuticos: lo gratuito y lo pago
 
-1. [Por qué formarse con las agencias regulatorias](#por-que-formarse-con-las-agencias)
-2. [Los 10 recursos recomendados](#los-10-recursos)
-3. [Cómo elegir según tu perfil](#como-elegir-segun-tu-perfil)
-4. [Cómo aprovechar al máximo esta formación](#como-aprovechar)
-5. [Preguntas frecuentes](#preguntas-frecuentes)
+Lo oficial es excelente para conocer el criterio internacional. Tiene dos límites: casi no aterriza en la norma colombiana y nadie te corrige un caso.
 
-## Por qué formarse con las agencias regulatorias
+Para eso están los cursos de Edvanta, que **son pagos**. El [curso de gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) dura 20 horas y dedica una unidad al marco normativo del país. Su precio es COP 120.000 en los primeros siete días y COP 171.000 después, con certificado incluido. La primera unidad no se cobra, así que puedes comparar antes de decidir.
 
-La formación regulatoria oficial tiene tres ventajas que difícilmente encuentras en otro lugar:
+## Los 10 recursos
 
-- **Es la fuente primaria.** El contenido lo desarrollan los equipos técnicos de la agencia: el Office of Pharmaceutical Quality de la FDA, los grupos de precalificación de la OMS, los grupos de trabajo de ICH. No hay intermediarios que simplifiquen o distorsionen.
-- **Refleja la práctica real de inspección.** Cuando la FDA publica un módulo sobre deficiencias comunes de manufactura, está describiendo lo que sus inspectores encuentran en el terreno. Ese conocimiento es directamente aplicable a tu trabajo diario.
-- **Es gratuito y de acceso abierto.** La mayoría de estos recursos no requieren pago ni inscripción compleja. El costo real es tu tiempo.
+### 1. FDA: módulos de calidad farmacéutica
 
-## Los 10 recursos recomendados
+El nombre engaña. Es una página con tres colecciones de charlas grabadas: un simposio de calidad de 2023 y los foros de genéricos de 2024 y 2025 [1]. No hay niveles ni se menciona un certificado.
 
-### 1. FDA – Pharmaceutical Quality Training Modules
+**Te sirve si** trabajas en calidad o producción y entiendes inglés técnico. Mira la [guía para estudiarlos](/articulos/fda-pharmaceutical-quality-training-modules).
 
-**Área:** Calidad farmacéutica, manufactura, regulación, cadena de suministro y advanced manufacturing.
+### 2. FDA: Generic Drugs Forum 2026
 
-Es uno de los primeros recursos que recomendaría a un QF de industria. La FDA lo diseñó específicamente para conectar la ciencia regulatoria con la aplicación práctica en calidad farmacéutica, e incluye formación desarrollada por el Office of Pharmaceutical Quality.
+Dos días de charlas de quienes evalúan genéricos en Estados Unidos, con grabaciones y presentaciones abiertas [2]. Trata integridad de datos, nitrosaminas y expedientes de principio activo, entre otros temas.
 
-- **Ideal para:** QA, producción, validaciones, Regulatory Affairs, tecnología farmacéutica.
-- **Certificado:** no se anuncia certificado general.
-- **Acceso:** [fda.gov](https://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/fda-pharmaceutical-quality-training-modules)
+**Ten en cuenta:** habla de trámites de Estados Unidos, no del INVIMA.
 
-### 2. FDA – Generic Drugs Forum 2026
+### 3. OMS: buenas prácticas de confianza regulatoria
 
-**Área:** Desarrollo y registro de medicamentos genéricos, ANDA, Drug Master Files, integridad de datos, calidad y manufactura.
+Un curso corto, de unos 30 minutos y cinco módulos, disponible en español. Se aprueba con 80 % y entrega constancia [3].
 
-La edición 2026 incluye grabaciones y diapositivas sobre Type II DMF, Data Integrity en aplicaciones ANDA, deficiencias comunes de manufactura, deficiencias microbiológicas y nitrosaminas, entre otros temas. Para quien quiera Regulatory Affairs o Quality, es formación muy valiosa.
+**Te sirve si** haces registros sanitarios y quieres entender cómo una autoridad se apoya en otra.
 
-- **Ideal para:** Regulatory Affairs, CMC, QA, QC, desarrollo farmacéutico.
-- **Formato:** grabaciones + presentaciones oficiales FDA de acceso abierto.
-- **Acceso:** [fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/generic-drugs-forum-gdf-2026-04222026)
+### 4. OMS: inspección de farmacovigilancia
 
-### 3. OMS/WHO – Good Reliance Practices
+Son 21 módulos y cerca de 22 horas, en inglés, con certificado de finalización [4]. La OMS lo hizo para inspectores de autoridades sanitarias.
 
-**Área:** Asuntos regulatorios internacionales y reliance regulatorio.
+**Te sirve si** quieres revisar tu programa como lo haría un inspector. No te habilita como uno.
 
-Enseña cómo una autoridad puede apoyarse en las evaluaciones de otras agencias regulatorias, un concepto cada vez más importante en los registros sanitarios internacionales. Está dirigido también a profesionales de industria. El curso figura a US$0, es online, tiene inscripción abierta y está disponible también en español.
+### 5. WHO Academy: buenas prácticas en ensayos clínicos
 
-- **Ideal para:** Regulatory Affairs, registros sanitarios, Regulatory Intelligence.
-- **Duración:** alrededor de 35 minutos.
-- **Constancia:** Confirmation of Participation.
-- **Acceso:** [unitar.org](https://event.unitar.org/full-catalog/who-good-reliance-practices)
+Nueve módulos, unas 4,5 horas, en inglés. Con 80 % en la evaluación recibes constancia de participación; la propia OMS aclara que no es una calificación profesional [5].
 
-### 4. OMS/WHO – Pharmacovigilance Inspection Training Course
+### 6. OPS: curso avanzado de BPM en servicios de sangre
 
-**Área:** Inspecciones de farmacovigilancia y sistemas de calidad de PV.
+Catorce módulos y 66 horas en español. Para entrar hay que aprobar el curso introductorio o una evaluación [6].
 
-Es particularmente bueno porque no se queda en conceptos básicos: aborda la planificación de inspecciones, el QMS de farmacovigilancia, el QPPV, los ICSR, la búsqueda de literatura, los informes agregados, los sistemas de gestión de riesgos, CAPA y las acciones posteriores a la inspección. La OMS lo estructura en 21 módulos autogestionados de aproximadamente 22 horas.
+**Ten en cuenta:** está hecho para bancos y servicios de sangre. Lo que aprendas de desviaciones, proveedores o validación se traslada en parte a una planta.
 
-- **Ideal para:** Pharmacovigilance, Drug Safety, QA, auditorías y Regulatory Affairs.
-- **Certificado:** sí, la OMS indica certificado de finalización al completar los módulos.
-- **Acceso:** [catálogo OMS](https://www.who.int/tools/health-products-regulation-and-prequalification-learning-catalogue/vigilance)
+### 7. OPS: curso introductorio de calidad y BPM
 
-### 5. OMS/WHO Academy – Good Practices for Clinical Trial Design and Implementation
+Seis módulos, 23 horas, a tu ritmo y en español [7]. También nació para bancos de sangre, así que no lo tomes como preparación completa para la industria. Aun así, es la entrada más amable de la lista.
 
-**Área:** Buenas prácticas en ensayos clínicos.
+### 8. ICH: Q8, Q9 y Q10, y la formación integrada Q8 a Q12
 
-Es una formación nueva de 2026. La OMS señala expresamente que está disponible gratuitamente online, es autogestionada y contiene nueve módulos interactivos sobre diseño, conducción y supervisión de ensayos clínicos.
+El ICH ofrece materiales para aplicar juntas las guías de desarrollo, riesgos y sistema de calidad [8]. En octubre de 2026 publicó una versión integrada que llega hasta Q12 [9]. Empieza por esta última.
 
-- **Ideal para:** Clinical Research, Clinical Trial Assistant, CRA, Regulatory Affairs, I+D.
-- **Duración:** aproximadamente 4,5 horas.
-- **Acceso:** [whoacademy.org](https://whoacademy.org/coursewares/course-v1%3AWHOAcademy-Hosted%2BH0118EN%2BH0118EN_Q1_2025)
+**Formato:** presentaciones y documentos en inglés, sin tutor.
 
-### 6. OPS/OMS – Buenas Prácticas de Manufactura en Servicios de Sangre
+### 9. ICH: Q2(R2) y Q14
 
-**Área:** BPM/GMP, sistemas de calidad, auditorías, validaciones y gestión de riesgos.
+Siete módulos sobre validación y desarrollo de métodos analíticos, publicados en 2025 [10].
 
-Aunque está especializado en sangre y productos sanguíneos, el contenido es muy aprovechable para profesionales industriales: incluye gestión de desviaciones, auditoría interna, validación de procesos, validación de sistemas informáticos, gestión de equipos, proveedores, documentación, BPM, BPL, almacenamiento, distribución, inspecciones y gestión del riesgo. Son 14 módulos y aproximadamente 66 horas. La OPS lo identifica como curso de autoaprendizaje gratuito.
+**Te sirve si** estás en control de calidad o desarrollo analítico. Antes, ten clara la [validación de métodos analíticos](/articulos/ich-q2r2-q14-training-validacion-analitica).
 
-- **Ideal para:** QA, validaciones, producción, auditorías, sistemas de calidad y biológicos.
-- **Acceso:** [campus.paho.org](https://campus.paho.org/es/curso/manufactura-bancos-sangre)
+### 10. EMA: módulos sobre terapias avanzadas
 
-### 7. OPS/OMS – Calidad y Buenas Prácticas de Manufactura, Control, Almacenamiento y Distribución
+Explican la regulación europea de medicamentos hechos con genes, células o tejidos. Son gratuitos, piden registro y se dirigen a quienes desarrollan estos productos [11]. Déjalos para el final si estás empezando.
 
-**Área:** Fundamentos de calidad y GMP.
+## Cuál escoger según tu trabajo
 
-Es una buena opción para quien está comenzando en industria. Trabaja sistema de calidad, documentación, instalaciones, equipos, insumos, BPM, almacenamiento y distribución. Es autogestionado, gratuito y sin plazo para completarlo, con una carga aproximada de 23 horas.
+| Tu área | Primero | Después |
+|---|---|---|
+| Aseguramiento de la calidad | ICH Q8 a Q12 | Charlas de la FDA |
+| Control de calidad | ICH Q2(R2)/Q14 | FDA, nitrosaminas |
+| Producción | OPS introductorio | ICH Q8 a Q12 |
+| Asuntos regulatorios | OMS, confianza regulatoria | FDA, foro 2026 |
+| Farmacovigilancia | OMS, inspecciones | Tu propia norma local |
+| Recién graduado | OPS introductorio | OMS, confianza regulatoria |
 
-- **Ideal para:** recién graduados, QA junior, producción y almacenamiento.
-- **Acceso:** [campus.paho.org](https://campus.paho.org/mooc/course/info.php?id=239)
+## Lo que ninguno reemplaza: la norma colombiana
 
-### 8. ICH – Training Programme for ICH Q8 / Q9 / Q10
+En Colombia, los manuales de buenas prácticas de manufactura de medicamentos se rigen por la Resolución 1160 de 2016 [12]. Una charla de la FDA puede explicarte mejor un concepto. En la visita, lo que se verifica es la norma del país.
 
-**Área:** Pharmaceutical Development + Quality Risk Management + Pharmaceutical Quality System.
+Haz este ejercicio: por cada tema que estudies, busca el numeral equivalente. Si no lo encuentras, pregúntalo antes de cambiar un procedimiento.
 
-Este lo pondría casi como obligatorio para quien quiera crecer en Quality Assurance, validaciones, desarrollo farmacéutico o producción. El material oficial integra ICH Q8, Q9 y Q10 y explica cómo implementar conjuntamente el desarrollo farmacéutico, la gestión del riesgo y los sistemas de calidad.
+## Cómo sacarles provecho en cuatro semanas
 
-- **Ideal para:** QbD, QA, Risk Management, validaciones, desarrollo y producción.
-- **Formato:** training programme oficial ICH de acceso abierto; no debe confundirse con una certificación profesional.
-- **Acceso:** [ich.org](https://ich.org/page/training-programme-q8q9q10-0)
+1. **Semana 1.** Escoge un solo recurso y escribe qué problema de tu trabajo quieres entender.
+2. **Semana 2.** Estudia dos sesiones cortas. Al final de cada una, anota tres ideas sin mirar.
+3. **Semana 3.** Compara una de esas ideas con un procedimiento de tu empresa.
+4. **Semana 4.** Escribe una página con la diferencia que hallaste y una propuesta.
 
-### 9. ICH – Q2(R2) / Q14 Training: Analytical Procedure Validation & Development
+Esa página vale más en una entrevista que una lista de diez cursos abiertos y ninguno terminado.
 
-**Área:** Validación y desarrollo de métodos analíticos.
+## Errores frecuentes
 
-Para un QF que quiera Control de Calidad, Validaciones Analíticas, Desarrollo Analítico o I+D, probablemente sea uno de los recursos más importantes de toda la lista. ICH publicó los materiales oficiales de capacitación de Q2(R2) y Q14, que representan el marco armonizado actual para la validación y el desarrollo de procedimientos analíticos.
-
-- **Ideal para:** QC, Analytical Development, validaciones, estabilidad e I+D.
-- **Formato:** capacitación/materiales oficiales gratuitos ICH; no certificado.
-- **Acceso:** [ich.org](https://www.ich.org/news/ich-q2r2q14-iwg-training-materials-now-available-ich-website)
-
-### 10. EMA + EATRIS – Regulatory Training for Advanced Therapy Medicinal Products (ATMPs)
-
-**Área:** Biotecnología, terapias avanzadas y Regulatory Affairs europeo.
-
-La EMA ofrece módulos para comprender el entorno regulatorio de terapias génicas, celulares y productos de ingeniería tisular. Incluyen clasificación de ATMP, evaluación de riesgo ambiental para GMO, scientific advice, certificación y calidad durante el desarrollo clínico. La EMA confirma que los módulos son gratuitos a través de TransMed Academy.
-
-- **Ideal para:** biotecnología, productos biológicos, Regulatory Affairs, I+D y profesionales interesados en trabajar en Europa.
-- **Acceso oficial EMA:** [ema.europa.eu](https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview)
-
-## Cómo elegir según tu perfil
-
-| Perfil | Recursos prioritarios |
-|---|---|
-| QA / Aseguramiento de calidad | FDA Quality Training Modules, ICH Q8/Q9/Q10, OPS BPM en servicios de sangre |
-| Regulatory Affairs | FDA Generic Drugs Forum, WHO Good Reliance Practices, EMA ATMP |
-| Pharmacovigilance / Drug Safety | WHO Pharmacovigilance Inspection Training |
-| Control de calidad / Analítica | ICH Q2(R2)/Q14, FDA Quality Training Modules |
-| Recién graduado / QA junior | OPS Calidad y BPM (fundamentos), OPS BPM en servicios de sangre |
-| Clinical Research | WHO Academy – Buenas prácticas en ensayos clínicos |
-| Biotecnología / biológicos | EMA ATMP, OPS BPM en servicios de sangre |
-
-## Cómo aprovechar al máximo esta formación
-
-1. **No acumules: conecta.** Elige un área (por ejemplo, validaciones) y completa los recursos que la cubren antes de saltar a otra.
-2. **Toma notas con estructura.** Anota los conceptos que la agencia repite: son los que los inspectores verifican.
-3. **Aplícalo a tu trabajo.** Si trabajas en industria, revisa tus procedimientos a la luz de lo aprendido. Si aún no trabajas, úsalo en entrevistas: hablar de "deficiencias comunes de manufactura según la FDA" demuestra conocimiento real.
-4. **Verifica la vigencia.** Las agencias actualizan sus materiales. Revisa la fecha de publicación y busca versiones recientes.
-5. **Complementa con tu formación profesional.** Estos recursos son excelentes, pero no reemplazan una ruta estructurada de aprendizaje ni la experiencia práctica.
+- **Llamar certificación a una constancia.** Son cosas distintas.
+- **Citar la FDA para justificar un cambio en Colombia** sin revisar la norma local.
+- **Estudiar versiones viejas.** Mira la fecha antes de empezar.
+- **Inscribirse en todo.** Uno terminado enseña más que cinco empezados.
 
 ## Preguntas frecuentes
 
-### ¿Estos cursos son realmente gratuitos?
+### ¿De verdad son gratis?
 
-Sí. La FDA, la OMS, la OPS, ICH y la EMA publican estos materiales de acceso abierto como parte de su misión educativa. Algunos requieren inscripción previa (como el curso de Good Reliance Practices en UNITAR), pero sin costo.
+Sí en los recursos cuya ficha lo indica. La de inspección de farmacovigilancia no menciona el costo; confírmalo al inscribirte. Las condiciones pueden cambiar.
 
-### ¿Otorgan certificado?
+### ¿Sirven para la hoja de vida?
 
-Depende del recurso. La OMS indica certificado de finalización para el curso de inspecciones de farmacovigilancia y una Confirmation of Participation para Good Reliance Practices. Los materiales de ICH y los módulos de la FDA no se anuncian como certificaciones profesionales.
+Sí, como formación complementaria. Escribe el nombre exacto, la entidad, las horas y el año. No los presentes como título ni como certificación.
 
-### ¿Sirven para el CV?
+### ¿Cuáles están en español?
 
-Sí, especialmente si los presentas como formación complementaria organizada por área. Un reclutador de Regulatory Affairs valora más un curso de la OMS sobre reliance que un curso genérico de pago sin respaldo institucional.
+Los dos cursos de la OPS y el de confianza regulatoria de la OMS. El resto está en inglés.
 
-### ¿En qué idioma están?
+### ¿Reemplazan la capacitación de mi empresa?
 
-La mayoría está en inglés. El curso de Good Reliance Practices de la OMS está disponible también en español, y los cursos de la OPS (BPM en servicios de sangre y Calidad y BPM) están en español.
+No por sí solos. Pregunta en calidad si pueden entrar al programa, con registro y evaluación de lo aprendido.
 
-### ¿Puedo hacerlos sin experiencia en industria?
+### ¿Existe un diplomado gratuito en gestión de calidad?
 
-Sí. Los cursos de la OPS son ideales para empezar desde cero. Los de ICH y FDA son más útiles cuando ya tienes contexto de industria, pero también pueden hacerse como introducción seria al área.
+Ninguno de estos diez lo es. Un diplomado lo ofrece una universidad u otra institución; compara horas, docentes y costo. Edvanta tampoco ofrece diplomados, sino cursos cortos.
 
----
+## Si prefieres un curso guiado y en español
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. Los recursos mencionados en este artículo son oficiales de las agencias citadas y de acceso abierto.
+Estos cursos de Edvanta son pagos, duran 20 horas cada uno y tienen casos y certificado de educación informal. Cuestan COP 120.000 durante la primera semana y COP 171.000 después.
 
-**Referencias:**
+| Tu necesidad | Curso |
+|---|---|
+| Entender el sistema completo | [Gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) |
+| Trabajar en planta | [Buenas prácticas de manufactura](/curso-de-buenas-practicas-de-manufactura-bpm) |
+| Validar métodos | [Validación de métodos analíticos](/curso-de-validacion-de-metodos-analiticos) |
 
-[1] FDA. *Pharmaceutical Quality Training Modules*. CDER Small Business and Industry Assistance.
-[2] FDA. *Generic Drugs Forum 2026*.
-[3] OMS/UNITAR. *WHO Good Reliance Practices*.
-[4] OMS. *Pharmacovigilance Inspection Training Course*. Catálogo de aprendizaje de productos de salud.
-[5] OMS Academy. *WHO Good Practices for Clinical Trial Design and Implementation*.
-[6] OPS. *Buenas Prácticas de Manufactura en Servicios de Sangre*. Campus Virtual de Salud Pública.
-[7] OPS. *Calidad y Buenas Prácticas de Manufactura, Control, Almacenamiento y Distribución*. Campus Virtual de Salud Pública.
-[8] ICH. *Training Programme for ICH Q8/Q9/Q10*.
-[9] ICH. *Q2(R2)/Q14 IWG Training Materials*.
-[10] EMA. *Regulatory Training for Advanced Therapy Medicinal Products*.
+¿Te gusta más leer? El ebook [Modelos de sistema de gestión de calidad: ICH Q10 e ISO 9001:2026](/ebooks/gestion-de-calidad-farmaceutica-guia-profesional-vol-3) cuesta COP 100.000.
 
-## Fuentes y recursos
+## Tu siguiente paso
 
-- [fda.gov](https://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/fda-pharmaceutical-quality-training-modules)
-- [fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/generic-drugs-forum-gdf-2026-04222026)
-- [unitar.org](https://event.unitar.org/full-catalog/who-good-reliance-practices)
-- [catálogo OMS](https://www.who.int/tools/health-products-regulation-and-prequalification-learning-catalogue/vigilance)
-- [whoacademy.org](https://whoacademy.org/coursewares/course-v1%3AWHOAcademy-Hosted%2BH0118EN%2BH0118EN_Q1_2025)
-- [campus.paho.org](https://campus.paho.org/es/curso/manufactura-bancos-sangre)
-- [campus.paho.org](https://campus.paho.org/mooc/course/info.php?id=239)
-- [ich.org](https://ich.org/page/training-programme-q8q9q10-0)
-- [ich.org](https://www.ich.org/news/ich-q2r2q14-iwg-training-materials-now-available-ich-website)
-- [ema.europa.eu](https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview)
+Escoge un recurso de la tabla y reserva una hora esta semana. Antes de abrirlo, escribe la pregunta que quieres resolver. Si al terminar no la contestaste, prueba con el siguiente.
 
-Enlaces consultados para esta guía. Verifica siempre la versión vigente del documento o de la ficha técnica.
+## Referencias
+
+1. U.S. Food and Drug Administration. FDA pharmaceutical quality training modules [Internet]. Silver Spring (MD): FDA; 24 jul 2025 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/fda-pharmaceutical-quality-training-modules)
+2. U.S. Food and Drug Administration. Generic Drugs Forum (GDF) 2026: topics and presentations [Internet]. Silver Spring (MD): FDA; abr 2026 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/generic-drugs-forum-gdf-2026-04222026)
+3. World Health Organization. WHO good reliance practices: ficha del curso virtual [Internet]. Ginebra: WHO, Regulation and Prequalification Department; abr 2025 [citado 31 dic 2026]. Disponible en: [cdn.who.int](https://cdn.who.int/media/docs/default-source/medicines/regulatory-updates/rpq-learning-catalogue/reg-rcn-el-good-reliance-practices-2.pdf?sfvrsn=ae87d84f_3)
+4. World Health Organization. Pharmacovigilance inspection training course: ficha del curso virtual [Internet]. Ginebra: WHO, Regulation and Prequalification Department; feb 2025 [citado 31 dic 2026]. Disponible en: [cdn.who.int](https://cdn.who.int/media/docs/default-source/medicines/regulatory-updates/rpq-learning-catalogue/reg-pvg-el-pharmacovigilance-inspection-2.pdf?sfvrsn=a77b6d5f_3)
+5. World Health Organization. WHO good practices for clinical trial design and implementation: online course [Internet]. Ginebra: WHO Academy; 2026 [citado 31 dic 2026]. Disponible en: [whoacademy.org](https://whoacademy.org/coursewares/course-v1%3AWHOAcademy-Hosted%2BH0118EN%2BH0118EN_Q1_2025)
+6. Organización Panamericana de la Salud. Curso avanzado de buenas prácticas de manufactura en servicios de sangre [Internet]. 1.ª ed. Washington (DC): Campus Virtual de Salud Pública; 2023 [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/es/curso/manufactura-bancos-sangre)
+7. Organización Panamericana de la Salud. Curso introductorio de capacitación en calidad y buenas prácticas de manufactura, control, almacenamiento y distribución de sangre y componentes [Internet]. Washington (DC): Campus Virtual de Salud Pública [citado 31 dic 2026]. Disponible en: [campus.paho.org](https://campus.paho.org/mooc/course/info.php?id=239)
+8. International Council for Harmonisation. Q8/Q9/Q10: implementation of Q8, Q9 and Q10: training material [Internet]. Ginebra: ICH; 2024 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/training-materials/q8-9-10-training/)
+9. International Council for Harmonisation. Q8–Q12: integrated training on pharmaceutical development, quality risk management, quality systems and lifecycle management: training material [Internet]. Ginebra: ICH; oct 2026 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/training-materials/q8-12-training/)
+10. International Council for Harmonisation. Q2(R2)/Q14: validation of analytical procedures and analytical procedure development: training material [Internet]. Ginebra: ICH; 2025 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/training-materials/q2-r2-q14-training/)
+11. European Medicines Agency. Advanced therapy medicinal products: overview [Internet]. Ámsterdam: EMA [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview)
+12. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)

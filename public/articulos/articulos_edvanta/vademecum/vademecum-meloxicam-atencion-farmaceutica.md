@@ -46,13 +46,13 @@ Según la ficha técnica, el meloxicam está indicado en adultos y en mayores de
 
 ## Evidencia clínica
 
-El metaanálisis de datos individuales de ensayos aleatorizados del grupo CNT mostró que los coxibs y el diclofenaco aumentan los eventos vasculares mayores en cerca de un tercio (razón de tasas 1,37 y 1,41) y que todos los AINE estudiados aumentan las complicaciones digestivas altas [3].
+El metaanálisis de datos individuales de ensayos aleatorizados del grupo CNT mostró que los coxibs y el diclofenaco aumentan los eventos vasculares mayores en cerca de un tercio (razón de tasas 1,37 y 1,41) y que todos los AINE estudiados aumentan las complicaciones digestivas altas [2].
 
-El meloxicam no se evaluó por separado en ese metaanálisis; la ficha técnica reconoce un ligero aumento del riesgo trombótico arterial con dosis altas y tratamientos prolongados, igual que con otros AINE [1,3].
+El meloxicam no se evaluó por separado en ese metaanálisis; la ficha técnica reconoce un ligero aumento del riesgo trombótico arterial con dosis altas y tratamientos prolongados, igual que con otros AINE [1,2].
 
 ## Situación regulatoria
 
-- Colombia: el CUM del INVIMA registra 60 registros sanitarios vigentes con meloxicam (código ATC M01AC06), sobre todo tabletas, y también solución inyectable y gel tópico. Consulta del 16-nov-2026 [2].
+- Colombia: el CUM del INVIMA registra 60 registros sanitarios vigentes con meloxicam (código ATC M01AC06), sobre todo tabletas, y también solución inyectable y gel tópico. Consulta del 16-nov-2026 [3].
 - Unión Europea: autorizado en adultos y mayores de 16 años para artrosis, artritis reumatoide y espondilitis anquilosante [1].
 
 ## Atención farmacéutica
@@ -108,3 +108,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Meloxicam](/vademecum/meloxicam), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Meloxicam Cinfa 15 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html](https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

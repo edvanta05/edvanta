@@ -167,10 +167,10 @@ La Academia Americana de Dermatología considera normal perder entre 50 y 100 ca
 - [Vivir sin tiroides: cómo organizar las dudas del día a día](/articulos/vivir-sin-tiroides)
 - [Cómo organizar tus resultados y controles después de una tiroidectomía](/articulos/organizar-controles-despues-de-tiroidectomia)
 
-## Fuentes
+## Referencias
 
-1. American Academy of Dermatology (AAD). Do you have hair loss or hair shedding? Consultada el 12 de diciembre de 2026. [aad.org](https://www.aad.org/public/diseases/hair-loss/insider/shedding)
-2. American Thyroid Association. Hyperthyroidism. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/hyperthyroidism/)
-3. American Thyroid Association. Adult Hypothyroidism. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/hypothyroidism/)
-4. American Thyroid Association. Biotin supplement use is common and can lead to the false measurement of thyroid hormone in commonly used assays. Clinical Thyroidology for the Public, diciembre de 2018. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/december-2018/vol-11-issue-12-p-3-4/)
-5. AEMPS, CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+1. American Academy of Dermatology (AAD). Do you have hair loss or hair shedding? [Internet]. [citado 12 dic 2026]. Disponible en: [aad.org](https://www.aad.org/public/diseases/hair-loss/insider/shedding)
+2. American Thyroid Association. Hyperthyroidism [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/hyperthyroidism/)
+3. American Thyroid Association. Adult Hypothyroidism [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/hypothyroidism/)
+4. American Thyroid Association. Biotin supplement use is common and can lead to the false measurement of thyroid hormone in commonly used assays. Clinical Thyroidology for the Public, diciembre de 2018 [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/december-2018/vol-11-issue-12-p-3-4/)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). AEMPS, CIMA. Ficha técnica: Eutirox 100 microgramos comprimidos [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)

@@ -1,61 +1,77 @@
-**El CHMP recomendó el 15 de octubre de 2026 una nueva indicación para Talvey (talquetamab), de Janssen-Cilag, en mieloma múltiple. El medicamento podrá usarse en combinación con daratumumab y pomalidomida, o con daratumumab solo, en adultos con mieloma múltiple en recaída o refractario que hayan recibido al menos una terapia previa.**
+**El comité de medicamentos de la EMA recomendó el 15 de octubre de 2026 usar Talvey (talquetamab) en mieloma múltiple desde la primera recaída, combinado con daratumumab, con o sin pomalidomida [1].** Hasta ahora se autorizaba solo, después de tres o más tratamientos. En Colombia no tiene registro [2].
 
-## La indicación que recomendó el CHMP
+Es un anticuerpo biespecífico: une el linfocito T con la célula del mieloma. Su eficacia y sus riesgos salen del mismo mecanismo, como se explica en el [curso de Inmunoterapia Oncológica](/curso-de-inmunoterapia-oncologica).
 
-La opinión positiva añade dos escenarios de uso:
+> **Actualización (31 de diciembre de 2026).** La ficha publicada por la EMA todavía muestra solo la indicación en monoterapia [3]. No encontramos la decisión de la Comisión Europea sobre las combinaciones.
 
-1. **En combinación** con daratumumab y pomalidomida, o con daratumumab, para adultos con mieloma múltiple en recaída o refractario después de al menos un tratamiento previo.
-2. **En monoterapia** para adultos con mieloma múltiple en recaída y refractario que hayan recibido al menos tres terapias previas, incluidos un inmunomodulador, un inhibidor del proteasoma y un anticuerpo anti-CD38, y que hayan progresado con el último tratamiento.
+## Qué demostró el estudio MonumenTAL-3
 
-La indicación anterior en Europa era la de monoterapia después de tres líneas. La novedad es la combinación con daratumumab, que mueve el medicamento a líneas más tempranas del tratamiento.
+Participaron personas con mieloma en recaída o refractario y al menos una terapia previa. Se compararon tres esquemas [4]:
 
-## Qué es Talvey
+| Resultado a 24 meses | Talquetamab + daratumumab + pomalidomida | Talquetamab + daratumumab | Daratumumab + pomalidomida + dexametasona |
+|---|---|---|---|
+| Pacientes | 287 | 287 | 290 |
+| Vivos y sin progresión | 81,3 % | 77,6 % | 51,2 % |
+| Vivos | 89,2 % | 87,9 % | 79,1 % |
+| Efectos adversos graves | 63,0 % | 52,6 % | 53,7 % |
+| Efectos adversos mortales | 1,8 % | 4,0 % | 4,6 % |
 
-Talvey contiene talquetamab, un anticuerpo biespecífico que se une a GPRC5D, una proteína presente en las células del mieloma, y a CD3, un marcador de las células T. Al acercar ambos tipos de células, dirige la respuesta inmunitaria contra el tumor. Su código ATC es L01FX29.
+Fuente de la tabla: MonumenTAL-3 [4]. Es un análisis intermedio, con un seguimiento mediano de 24,6 meses.
 
-El medicamento tiene autorización condicional en la Unión Europea y designación de medicamento huérfano, y está bajo monitorización adicional. La autorización condicional se usa en enfermedades con necesidades no cubiertas, cuando el beneficio de tener acceso antes supera la incertidumbre de los datos.
+La triple combinación logró el mejor control, pero con más efectos graves. Elegir entre las dos es una decisión clínica, no una carrera de porcentajes.
 
-## Por qué importa en mieloma múltiple
+## Lo que el farmacéutico debe anticipar
 
-El mieloma múltiple es un cáncer de las células plasmáticas que suele reaparecer después de cada línea de tratamiento. Con cada recaída, las opciones se reducen y el paciente puede volverse refractario a las clases que ya recibió. Por eso los esquemas que combinan mecanismos distintos, como un biespecífico con daratumumab, buscan aprovechar sinergias y ofrecer alternativas antes de agotar las líneas disponibles.
+Datos de la ficha europea, con talquetamab solo [3]:
 
-La decisión también muestra una tendencia regulatoria: los medicamentos que antes se autorizaban solo en etapas avanzadas amplían su indicación a líneas más tempranas cuando los ensayos muestran un beneficio que compensa el riesgo.
+- **Síndrome de liberación de citocinas:** 77 % de los pacientes; casi siempre leve o moderado, y sobre todo en las primeras dosis.
+- **Neurotoxicidad.** Puede ser grave e incluso mortal. Confusión, desorientación o somnolencia: urgencias.
+- **Alteración del gusto:** 72 %. Parece menor, pero el 40 % perdió peso.
+- **Problemas en las uñas:** 56 %.
+- **Defensas bajas:** la hipogammaglobulinemia apareció en el 67 %.
 
-## Qué falta para que sea una realidad en Europa
+El inicio es escalonado. El paciente debe quedarse cerca de un centro de salud y con vigilancia durante 48 horas después de cada dosis de esa fase [3].
 
-El CHMP recomienda; la Comisión Europea autoriza. La nueva indicación no está vigente hasta que se publique la decisión de la Comisión y se actualice la ficha técnica. Los equipos de farmacia hospitalaria deben esperar esa actualización antes de modificar protocolos.
+**La interacción que se olvida:** las citocinas pueden frenar enzimas CYP. Entre el inicio y los nueve días posteriores a la primera dosis completa, y durante y después de una liberación de citocinas, vigile los medicamentos de margen estrecho [3]. En estos pacientes piense en warfarina, ciclosporina o fenitoína.
 
 ## Qué significa para Colombia
 
-En Colombia, Talvey no se puede usar con base en una opinión europea. Cada producto requiere su registro sanitario ante el INVIMA y sus indicaciones son las que aparezcan en ese registro. Para el químico farmacéutico de oncología, la noticia sirve para anticipar la llegada de esquemas con biespecíficos y revisar la preparación, la trazabilidad y la vigilancia de reacciones infusionales.
+Talquetamab no figura en el listado de registros vigentes, y tampoco teclistamab ni elranatamab [2]. No aparece entre los vitales no disponibles autorizados [5].
 
-## Para profesionales de la salud
+Daratumumab sí está registrado, en forma intravenosa (2017MBT-0017749) y subcutánea (2022MBT-0000065), igual que la pomalidomida [2]. Tenga presente que en octubre el INVIMA alertó por unidades falsificadas de Darzalex SC, lote PJS0C02 [6]. Lo explicamos en [la alerta de Darzalex SC](/articulos/invima-alerta-por-falsificacion-de-darzalex-sc-del-lote-pjs0c02).
 
-El grupo de [medicamentos oncológicos de alto costo](/vademecum/medicamentos-oncologicos-de-alto-costo) explica cómo se seleccionan, dispensan y monitorizan los medicamentos dirigidos e inmunoterapias, con trazabilidad de lote y atención farmacéutica.
+**Para un hospital que quiera prepararse:**
+
+1. Defina dónde se vigilan las 48 horas y quién contesta de noche.
+2. Asegure tocilizumab disponible antes de la primera dosis de cualquier biespecífico.
+3. Escriba un protocolo de dosis escalonada con doble verificación.
+4. Incluya peso, boca y uñas en cada seguimiento.
 
 ## Preguntas frecuentes
 
-### ¿Qué nueva indicación recomendó el CHMP para Talvey?
+### ¿Talvey cura el mieloma?
 
-La combinación con daratumumab y pomalidomida, o con daratumumab, en adultos con mieloma múltiple en recaída o refractario tras al menos una terapia previa.
+No hay datos que lo demuestren. El estudio midió cuánto tiempo pasa sin que la enfermedad avance y cuántas personas siguen vivas.
 
-### ¿También cambia el uso en monoterapia?
+### ¿Es lo mismo que CAR-T?
 
-Se mantiene la monoterapia para pacientes con al menos tres terapias previas, incluidos inmunomodulador, inhibidor del proteasoma y anti-CD38, que hayan progresado.
+No. Las CAR-T son células del propio paciente modificadas en laboratorio. Talquetamab es un anticuerpo que se inyecta bajo la piel.
 
-### ¿Ya está aprobada la nueva indicación en Europa?
+### ¿Una opinión positiva es una aprobación?
 
-Todavía no. Falta la decisión de la Comisión Europea y la actualización de la ficha técnica.
+Todavía no. Es la recomendación técnica. La autorización la da la Comisión Europea.
 
-## Fuentes primarias
+### ¿Dónde se aprende a manejar estas toxicidades?
 
-- **Talvey - opinion on variation to marketing authorisation.** European Medicines Agency (EMA). https://www.ema.europa.eu/en/medicines/human/variation/talvey (consultado el 12 de noviembre de 2026).
-- **Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 October 2026.** EMA. https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2026 (consultado el 12 de noviembre de 2026).
+El [curso de Inmunoterapia Oncológica](/curso-de-inmunoterapia-oncologica) incluye biespecíficos, liberación de citocinas y neurotoxicidad. Son 20 horas en línea: COP 100.000 si se inscribe en los primeros 7 días, o COP 143.000. Certifica educación informal. Hay además un [vademécum de inmunoterapia y terapia dirigida parenteral](/ebooks/vademecum-oncologia-inmunoterapia-y-terapia-dirigida-parenteral).
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Curso gratuito de Farmacología Oncológica](/curso-de-farmacologia-oncologica)
-- [Curso gratuito de Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica)
-- [Artículo: cursos de ensayos clínicos y buenas prácticas clínicas](/articulos/cursos-de-ensayos-clinicos-y-buenas-practicas-clinicas)
+1. European Medicines Agency (EMA). Talvey: opinion on variation to marketing authorisation [Internet]. Ámsterdam: EMA; oct 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/variation/talvey)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+3. European Medicines Agency (EMA). Talvey (talquetamab): EPAR [Internet]. Ámsterdam: EMA; 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/talvey)
+4. Mina R, Beksac M, Rodríguez-Otero P, Chen W, Mateos MV, Li J, et al. Talquetamab-Daratumumab in Relapsed or Refractory Myeloma. N Engl J Med. 2026;395(7):671-683. doi: [10.1056/NEJMoa2604657](https://doi.org/10.1056/NEJMoa2604657). PMID: [42294841](https://pubmed.ncbi.nlm.nih.gov/42294841/).
+5. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Autorizaciones de importación de medicamentos vitales no disponibles [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/sdmr-tfmf)
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 368-2026: falsificación del producto Darzalex SC 120 mg/mL solución inyectable, con lote PJS0C02 [Internet]. Bogotá: INVIMA; 30 oct 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/falsificacion-del-producto-darzalex-sc-120-mgml-solucion-inyectable-con-lote-pjs0c02)

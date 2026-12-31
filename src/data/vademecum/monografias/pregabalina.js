@@ -43,12 +43,13 @@ export default crearMonografia({
   ])],
   indicaciones: [L(['Dolor neuropático periférico y central en adultos [FT].', 'Crisis parciales, con o sin generalización, como tratamiento combinado en adultos [FT].', 'Trastorno de ansiedad generalizada en adultos [FT].'])],
   posologia: [
-    'Dolor neuropático: inicio con 150 mg al día; a los 3 a 7 días puede subirse a 300 mg y, tras otros 7 días, hasta 600 mg. En epilepsia y ansiedad generalizada el rango también es de 150 a 600 mg al día [FT].',
+    'Dolor neuropático: inicio con 150 mg al día; a los 3 a 7 días puede subirse a 300 mg y, tras otros 7 días, hasta 600 mg. En epilepsia y ansiedad generalizada el rango también es de 150 a 600 mg al día, con aumentos semanales. Se retira poco a poco, en al menos 1 semana. No hay dosis establecida en menores de 18 años [FT].',
     T(['Aclaramiento de creatinina (ml/min)', 'Dosis inicial (mg/día)', 'Dosis máxima (mg/día)', 'Tomas'], [
       ['60 o más', '150', '600', '2 o 3 al día [FT]'],
       ['30 a menos de 60', '75', '300', '2 o 3 al día [FT]'],
       ['15 a menos de 30', '25 a 50', '150', '1 o 2 al día [FT]'],
       ['Menos de 15', '25', '75', '1 al día [FT]'],
+      ['Después de hemodiálisis de 4 horas', '25 (dosis única adicional)', '100 (dosis única adicional)', 'Tras cada sesión [FT]'],
     ]),
     { barras: {
       titulo: 'Dosis máxima diaria según la función renal',
@@ -66,14 +67,16 @@ export default crearMonografia({
     'Contraindicada solo en hipersensibilidad [FT].',
     { alerta: { tono: 'alto', titulo: 'Abuso y dependencia', texto: 'La ficha técnica advierte sobre uso incorrecto, potencial de abuso y dependencia [FT].' } },
     { alerta: { tono: 'alto', titulo: 'Piel y angioedema', texto: 'Se han notificado angioedema y reacciones cutáneas graves como Stevens-Johnson y necrólisis epidérmica tóxica: suspender de inmediato si aparecen [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Respiración, suicidio y retiro', texto: 'Se han notificado depresión respiratoria grave, pensamientos suicidas, insuficiencia cardiaca en mayores, mareo con caídas y convulsiones al suspenderla. Más riesgo en mayores, enfermedad respiratoria o neurológica e insuficiencia renal [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Diabetes', texto: 'Algunos pacientes diabéticos que ganan peso pueden necesitar ajustar sus hipoglucemiantes [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['Opioides y otros depresores del sistema nervioso', 'Sedación, depresión respiratoria grave y menos tránsito intestinal', 'Vigilar de cerca [FT]'],
+    ['Opioides y otros depresores del sistema nervioso', 'Sedación, depresión respiratoria grave, coma y muerte; menos tránsito intestinal', 'Precaución: vigilar de cerca y prevenir el estreñimiento [FT]'],
+    ['Alcohol, lorazepam', 'Pregabalina aumenta sus efectos', 'Evitar el alcohol [FT]'],
     ['Fármacos con interacciones metabólicas', 'No es probable: no se metaboliza ni se une a proteínas', 'Sin ajuste farmacocinético [FT]'],
   ])],
   adversas: ['Las más frecuentes son mareo y somnolencia, en general leves a moderadas. En los ensayos controlados abandonó por reacciones adversas el 12 % de los pacientes con pregabalina [FT].'],
-  embarazo: [L(['Mujeres en edad fértil: usar anticoncepción eficaz [FT].', 'Embarazo: toxicidad reproductiva en animales; atraviesa la placenta en ratas [FT].'])],
+  embarazo: [L(['Mujeres en edad fértil: usar anticoncepción eficaz [FT].', 'Embarazo: usarla en el primer trimestre puede causar malformaciones graves en el bebé. No se usa, salvo que el beneficio para la madre supere claramente el riesgo [FT].', 'Lactancia: pasa a la leche; decidir entre suspender la lactancia o el tratamiento [FT].'])],
   evidencia: [
     'Su cinética lineal y su eliminación renal la hacen predecible: la clave de la dosis es la función renal, no las interacciones [FT].',
     { triangulo: {

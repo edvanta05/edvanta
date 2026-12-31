@@ -1,50 +1,64 @@
-**El 28 de octubre de 2026, la Anvisa de Brasil ordenó la interdicción cautelar, por 90 días, de todas las preparaciones magistrales y oficinales de la farmacia de manipulación Formédica, después de que una inspección sanitaria detectara la posibilidad de contaminación cruzada, microbiológica, ocupacional y ambiental.** La medida se publicó en la Resolución 4.232 de 2026.
+**La Anvisa de Brasil ordenó el 28 de octubre de 2026 suspender por 90 días el uso y la venta de todas las preparaciones magistrales y oficinales de la farmacia Formédica [1].** Una inspección halló posible contaminación cruzada, microbiológica, ocupacional y ambiental. No encontramos una nota posterior que la levante.
 
-## Lo que decidió la Anvisa
+Para quien dirige una farmacia magistral, los cuatro hallazgos funcionan como lista de chequeo. En Colombia se evalúan con las Buenas Prácticas de Elaboración (BPE), que son el tema del [curso de BPE y Preparaciones Magistrales](/curso-de-bpe-y-preparaciones-magistrales) para químicos farmacéuticos.
 
-- **Establecimiento:** Formédica Farmácia de Manipulação Ltda.
-- **Medida:** interdicción cautelar de todas las preparaciones magistrales y oficinales que produce, por 90 días.
-- **Motivo:** la inspección detectó la posibilidad de contaminación cruzada, microbiológica, ocupacional y ambiental.
-- **Para los consumidores:** los productos no deben usarse ni venderse hasta que se compruebe su seguridad.
+## Qué significa una interdicción cautelar
 
-## Qué es una interdicción cautelar
+Es una medida preventiva y temporal. Protege a las personas mientras se hacen pruebas y se cierra la investigación [1]. No equivale a una sanción definitiva ni confirma que un paciente haya sufrido daño: la nota no informa casos.
 
-Es una medida preventiva: suspende temporalmente la producción o la venta mientras se investiga y se corrigen los problemas, para proteger a los pacientes antes de tener todas las pruebas. No es una sanción definitiva, pero indica que la autoridad encontró riesgos suficientes para actuar de inmediato.
+## Los cuatro riesgos y cómo se controlan
 
-## Los riesgos de una preparación magistral
+| Hallazgo | Ejemplo | Qué pregunta la norma colombiana |
+| --- | --- | --- |
+| Contaminación cruzada | Restos de una hormona en la cápsula de otro paciente | Si el flujo de personal y materiales la previene [2] |
+| Contaminación microbiológica | Una crema elaborada por alguien con una lesión abierta | Si esa persona se separa del proceso hasta recuperarse [2] |
+| Exposición ocupacional | Pesar un activo potente sin protección | Si hay capacitación especial para áreas de riesgo [2] |
+| Contaminación ambiental | Residuos de citotóxicos en el desagüe común | Si no quedan residuos que afecten producto, personal o ambiente [2] |
 
-Una preparación magistral se elabora para un paciente concreto, a partir de una fórmula médica. Cuando las condiciones de elaboración fallan, aparecen cuatro riesgos:
+Los ejemplos son ilustrativos: la Anvisa no publicó el detalle de lo que encontró.
 
-- **Contaminación cruzada:** restos de un principio activo que pasan a otra preparación, algo grave con hormonas, antibióticos o citotóxicos.
-- **Contaminación microbiológica:** microorganismos que llegan al producto por fallas de higiene, de ambiente o de agua.
-- **Contaminación ocupacional:** exposición del personal a sustancias peligrosas.
-- **Contaminación ambiental:** residuos que salen del establecimiento sin control.
+## Qué exige Colombia
 
-## La lección para Colombia
+- **Una preparación magistral es para un paciente individual** y responde a una prescripción médica [3]. Producir lotes para vender al público no es magistral.
+- **La verificación se hace con la Resolución 444 de 2008,** el instrumento con el que se comprueba el cumplimiento de las BPE [2].
+- **La Resolución 1403 de 2007** fija las condiciones del servicio farmacéutico y sus procedimientos [4].
+- **La dirección técnica es del químico farmacéutico.** Algunas preparaciones tópicas no estériles tienen una regla más flexible [3].
 
-En Colombia, la elaboración de preparaciones magistrales se rige por las buenas prácticas de elaboración (BPE), con requisitos de áreas, equipos, personal, documentación y control de calidad. Este caso muestra por qué esos requisitos existen: cada uno corresponde a uno de los riesgos que detectó la Anvisa. Las alertas y las medidas sanitarias en el país se consultan en el sitio del INVIMA.
+## Autoinspección en siete preguntas
+
+1. ¿Las áreas y los utensilios de hormonas, antibióticos y citotóxicos están separados?
+2. ¿Hay registro de limpieza entre una preparación y la siguiente?
+3. ¿Se controla la calidad del agua y se guardan los resultados?
+4. ¿El personal usa protección según el activo que pesa?
+5. ¿Cada fórmula tiene orden de elaboración, lote y firma de quien la liberó?
+6. ¿Puede localizar en una hora a todos los pacientes que recibieron un activo?
+7. ¿Las quejas quedan registradas con la decisión que se tomó?
+
+Un «no» es una acción correctiva con responsable y fecha.
 
 ## Preguntas frecuentes
 
-### ¿Qué ordenó la Anvisa?
+### ¿Las fórmulas de Formédica se venden en Colombia?
 
-La interdicción cautelar, por 90 días, de todas las preparaciones magistrales y oficinales de la farmacia Formédica.
+La nota de la Anvisa no menciona exportaciones [1]. No tenemos evidencia de que hayan llegado.
 
-### ¿Por qué?
+### ¿Cómo sabe un paciente si una farmacia magistral cumple?
 
-Porque una inspección detectó la posibilidad de contaminación cruzada, microbiológica, ocupacional y ambiental.
+Puede preguntar si tiene certificado de BPE vigente y quién es el químico farmacéutico responsable. El envase debe identificar al paciente, la composición y la fecha límite de uso.
 
-### ¿Qué norma rige las preparaciones magistrales en Colombia?
+### ¿Una fórmula magistral necesita registro sanitario?
 
-Las buenas prácticas de elaboración (BPE), que se estudian en el curso gratuito de BPE y Preparaciones Magistrales de Edvanta.
+Se elabora para una persona a partir de una prescripción [3]; no es un producto comercial en serie. Lo que se controla es el establecimiento.
 
-## Fuentes primarias
+### ¿Dónde hay un curso de preparaciones magistrales con certificado?
 
-- **Anvisa determina interdição cautelar de farmácia magistral.** Anvisa (Brasil). 28 de octubre de 2026. https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-interdicao-cautelar-de-farmacia-magistral (consultado el 12 de noviembre de 2026).
+El [curso de BPE y Preparaciones Magistrales](/curso-de-bpe-y-preparaciones-magistrales) dura 22 horas virtuales. Vale COP 120.000 en los primeros 7 días y COP 171.000 después. Entrega un certificado de educación informal. Para preparaciones estériles está el [curso de Central de Mezclas](/curso-de-central-de-mezclas).
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la asesoría profesional.*
 
-## Contenido relacionado
+## Referencias
 
-- [Curso gratuito de BPE y Preparaciones Magistrales](/curso-de-bpe-y-preparaciones-magistrales)
-- [Curso gratuito de Central de Mezclas](/curso-de-central-de-mezclas)
+1. Agência Nacional de Vigilância Sanitária (Anvisa). Anvisa determina interdição cautelar de farmácia magistral [Internet]. Brasília: Anvisa; 28 oct 2026 [citado 31 dic 2026]. Disponible en: [gov.br](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-interdicao-cautelar-de-farmacia-magistral)
+2. Colombia. Ministerio de la Protección Social. Resolución 444 de 2008, por la cual se adopta el instrumento de verificación de cumplimiento de Buenas Prácticas de Elaboración de preparaciones magistrales [Internet]. Diario Oficial 46.902; 14 feb 2008 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_0444_2008.htm)
+3. Colombia. Presidencia de la República. Decreto 2200 de 2005, por el cual se reglamenta el servicio farmacéutico y se dictan otras disposiciones [Internet]. Diario Oficial 45.954; 29 jun 2005 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_2200_2005.htm)
+4. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)

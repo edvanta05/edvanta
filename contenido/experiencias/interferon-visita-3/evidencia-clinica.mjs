@@ -71,7 +71,7 @@ export default {
       parrafos: [
         'No todos los estudios valen lo mismo. Una serie de casos describe a pacientes tratados, sin grupo de comparación. Un estudio retrospectivo revisa historias clínicas de pacientes que ya recibieron el tratamiento. Un ensayo aleatorizado asigna el tratamiento al azar y por eso compara mejor. Un metaanálisis combina los resultados de varios estudios [1,2].',
         'Con el interferón en gotas, la mayoría de la evidencia son series retrospectivas [1]. La más grande, de Miami, reunió 143 pacientes tratados a lo largo de más de veinte años [4]. Hay series más pequeñas en Filadelfia, España e Irán, y esta última fue prospectiva, es decir, planeada antes de tratar a los pacientes [5,6,7].',
-        'Los ensayos aleatorizados son escasos. El que encontramos con interferón en gotas se hizo en México: comparó interferón con mitomicina en 17 pacientes [3]. Y el metaanálisis más citado, de 2022, reunió siete estudios con 318 pacientes, ninguno aleatorizado [2]. Sus autores calificaron la calidad de la evidencia como baja [2].',
+        'Los ensayos aleatorizados son escasos. El que encontramos con interferón en gotas se hizo en México: comparó interferón con mitomicina en 17 pacientes, solo con lesiones intraepiteliales localizadas [3]. Y el metaanálisis más citado, de 2022, comparó gotas y cirugía en cuatro estudios con 159 pacientes, ninguno aleatorizado [2]. Sus autores calificaron la calidad de la evidencia como baja [2].',
         'Eso no significa que el interferón no funcione. Significa que la evidencia viene sobre todo de la experiencia de centros especializados. Una revisión de 2025 lo resume así: estudios pequeños, retrospectivos y con definiciones de éxito distintas [1].',
       ],
     },
@@ -83,7 +83,7 @@ export default {
         '¿Por qué tanta diferencia? Porque los estudios incluyen lesiones y pacientes distintos. Unos tienen lesiones pequeñas y otros, grandes o abultadas. Unos excluyen a las personas con defensas bajas y otros no [1,4]. Por eso no conviene elegir la cifra más alta y presentarla como «la» eficacia del interferón.',
         'Las características del paciente también pesan. En la serie de Miami, las alteraciones de las defensas y el antecedente de cáncer de piel redujeron la probabilidad de resolución [4]. Haber tenido antes la enfermedad, en cambio, la aumentó [4]. Y la infección por el virus de la inmunodeficiencia humana se asoció con más recurrencias [4].',
         'El tamaño cuenta, aunque no siempre igual. En Irán se resolvieron todos los tumores pequeños y cerca de nueve de cada diez de los más grandes [5]. Allí, los tumores más anchos tardaron más en desaparecer [5]. En España, en cambio, el tamaño inicial no predijo el tiempo hasta la resolución [7].',
-        'Hay un detalle que conviene conocer. En la serie española, dos lesiones crecieron a los quince días de tratamiento y luego desaparecieron por completo [7]. Un crecimiento temprano no siempre es un fracaso, y valorarlo le corresponde al oftalmólogo. Por eso la evidencia da probabilidades, no garantías para un paciente concreto.',
+        'Hay un detalle que conviene conocer. En la serie española, dos lesiones crecieron a los quince días de tratamiento y luego desaparecieron por completo [7]. Eso no vuelve normal todo crecimiento. En el ensayo mexicano, un paciente que no respondía al interferón tenía un carcinoma invasor y quedó por fuera del análisis [3]. Una lesión que no responde obliga a reevaluar, y eso le corresponde al oftalmólogo. Por eso la evidencia da probabilidades, no garantías para un paciente concreto.',
       ],
     },
     {
@@ -97,10 +97,10 @@ export default {
     {
       titulo: 'Cómo leer un metaanálisis',
       parrafos: [
-        'El metaanálisis de 2022 respondió una pregunta clave: ¿las gotas funcionan igual que la cirugía? [2]. Para la resolución, combinó cuatro estudios y no encontró una diferencia significativa [2]. Para la recurrencia tampoco: hubo 4 recurrencias en 79 pacientes con gotas y 6 en 78 con cirugía, cerca de una de cada diez en total [2].',
+        'El metaanálisis de 2022 respondió una pregunta clave: ¿las gotas funcionan igual que la cirugía? [2]. Para la resolución, combinó cuatro estudios y no encontró una diferencia significativa [2]. Para la recurrencia tampoco: hubo 4 recurrencias en 79 pacientes con gotas y 6 en 78 con cirugía, unas 6 de cada 100 en total [2].',
         'Ahora viene la parte fina. «No encontrar diferencia» no es lo mismo que «demostrar que son iguales». Con tan pocos pacientes, el margen de incertidumbre es amplio: el resultado es compatible con que las gotas sean bastante mejores o bastante peores [2]. Además, uno de los estudios incluyó solo a pacientes que habían respondido bien, lo que favorece al tratamiento [2].',
         'Los propios autores lo dicen: pocos pacientes, estudios retrospectivos, seguimientos distintos y ningún ensayo aleatorizado [2]. Su conclusión es prudente. Las gotas pueden ser tan eficaces como la cirugía, y hacen falta ensayos para confirmarlo [2].',
-        'El metaanálisis también describió complicaciones. El ojo seco fue más frecuente después de la cirugía, en 59 de cada 100 pacientes, y el dolor también fue mayor con ella [2]. Es otro dato que el oftalmólogo pone en la balanza.',
+        'El metaanálisis también describió complicaciones. Hubo ojo seco en 59 de cada 100 pacientes después de la cirugía, dato de un solo estudio, y en 34 de cada 100 con interferón [2]. El dolor también fue mayor con la cirugía [2]. Es otro dato que el oftalmólogo pone en la balanza.',
       ],
     },
     {
@@ -114,7 +114,7 @@ export default {
     {
       titulo: 'La respuesta de Andrés',
       parrafos: [
-        'Con todo esto, Andrés responde a la oftalmóloga del congreso. No hay un ensayo grande que compare las gotas con la cirugía [2]. Hay un metaanálisis de 2022 que no encontró diferencias, con pocos estudios y evidencia de baja calidad [2]. Hay series largas, como la de Miami, con ocho de cada diez lesiones resueltas y pocas recurrencias a cinco años [4]. Y hay un ensayo pequeño en México en el que el interferón tardó más que la mitomicina, pero resolvió todas las lesiones [3].',
+        'Con todo esto, Andrés responde a la oftalmóloga del congreso. No hay un ensayo grande que compare las gotas con la cirugía [2]. Hay un metaanálisis de 2022 que no encontró diferencias, con pocos estudios y evidencia de baja calidad [2]. Hay series largas, como la de Miami, con ocho de cada diez lesiones resueltas y pocas recurrencias a cinco años, aunque menos de la mitad de los casos tuvo biopsia [4]. Y hay un ensayo pequeño en México en el que el interferón tardó más que la mitomicina, pero resolvió todas las lesiones analizadas, que eran intraepiteliales y localizadas [3].',
         'Fíjate en lo que logra esa respuesta. No exagera ni esconde los límites. La oftalmóloga queda con datos que puede verificar y con la sensación de que el visitador conoce la literatura mejor que el folleto.',
         'Si la oftalmóloga quiere profundizar, Andrés le ofrece los artículos completos y no un resumen hecho por la empresa. Así ella misma puede juzgar el diseño, el tamaño y el seguimiento de cada estudio [1,2].',
       ],
@@ -126,11 +126,11 @@ export default {
       alt: 'Tabla con cinco estudios del interferón en gotas: su diseño, su tamaño, su resultado principal y su límite más importante.',
       columnas: ['Estudio', 'Diseño y tamaño', 'Resultado', 'Límite'],
       filas: [
-        ['Miami, 2023 [4]', 'Retrospectivo, 143 pacientes', '80 de cada 100 resueltas; recurrencia de 3 de cada 100 a cinco años', 'Un solo centro especializado'],
+        ['Miami, 2023 [4]', 'Retrospectivo, 143 pacientes', '80 de cada 100 resueltas; recurrencia de 3 de cada 100 a cinco años', 'Un solo centro; menos de la mitad con biopsia [4]'],
         ['Irán, 2021 [5]', 'Prospectivo, 92 tumores', 'Casi 97 de cada 100 resueltos', 'Usó 3 millones por mililitro y a veces inyección'],
         ['España, 2022 [7]', 'Retrospectivo, 15 pacientes', 'Todas resueltas', 'Muy pocos pacientes'],
-        ['México, 2023 [3]', 'Aleatorizado, 17 pacientes', 'Todas resueltas, más lento que la mitomicina', 'Muestra pequeña'],
-        ['Metaanálisis, 2022 [2]', '7 estudios, 318 pacientes', 'Sin diferencia frente a cirugía', 'Calidad de evidencia baja'],
+        ['México, 2023 [3]', 'Aleatorizado, 17 pacientes', 'Todas resueltas, más lento que la mitomicina', 'Muestra pequeña; solo lesiones intraepiteliales localizadas [3]'],
+        ['Metaanálisis, 2022 [2]', '4 estudios de gotas frente a cirugía, 159 pacientes', 'Sin diferencia frente a cirugía', 'Calidad de evidencia baja'],
       ],
       nota: 'Ningún estudio por sí solo responde todo. Se leen juntos y con sus límites.',
       fuente: 'Sripawadkul 2023; Ghaffari 2021; Vilaltella 2022; Alvarado-Castillo 2023; Kozma 2022.',
@@ -249,7 +249,7 @@ export default {
     { error: 'Confundir «sin diferencia» con «son iguales».', correccion: 'Con pocos pacientes, no ver una diferencia no demuestra igualdad [2].' },
   ],
   comprueba: [
-    { objetivo: 1, pregunta: '¿Cuántos estudios y pacientes reunió el metaanálisis de 2022?', respuesta: 'Siete estudios con 318 pacientes, ninguno aleatorizado.' },
+    { objetivo: 1, pregunta: '¿Con cuántos estudios y pacientes comparó el metaanálisis de 2022 las gotas y la cirugía?', respuesta: 'Con cuatro estudios y 159 pacientes, ninguno aleatorizado.' },
     { objetivo: 1, pregunta: '¿Dónde se hizo el ensayo aleatorizado con interferón en gotas y cuántos pacientes tuvo?', respuesta: 'En México, con 17 pacientes; comparó interferón con mitomicina.' },
     { objetivo: 2, pregunta: '¿Con qué pruebas se confirma a veces la resolución?', respuesta: 'Con tomografía de coherencia óptica o con citología de impresión.' },
     { objetivo: 2, pregunta: '¿Por qué varían tanto las cifras de resolución?', respuesta: 'Porque los estudios incluyen lesiones y pacientes distintos.' },

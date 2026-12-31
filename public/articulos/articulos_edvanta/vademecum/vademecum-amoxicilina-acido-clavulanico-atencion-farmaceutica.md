@@ -50,7 +50,7 @@ El valor del clavulánico es inhibir betalactamasas: frente a bacterias cuya res
 
 ## Situación regulatoria
 
-Colombia: 30 registros sanitarios vigentes con ácido clavulánico, en tabletas recubiertas y polvo para suspensión, con varias proporciones de amoxicilina y clavulánico [5]. En Estados Unidos se comercializa como Augmentin [2].
+Colombia: 30 registros sanitarios vigentes con ácido clavulánico, en tabletas recubiertas y polvo para suspensión, con varias proporciones de amoxicilina y clavulánico [2]. En Estados Unidos se comercializa como Augmentin [3].
 
 ## Atención farmacéutica
 
@@ -61,11 +61,11 @@ Colombia: 30 registros sanitarios vigentes con ácido clavulánico, en tabletas 
 | Seguridad | Alergia a betalactámicos, antecedente hepático, anticoagulantes, metotrexato, micofenolato [1] |
 | Adherencia | Completar el tratamiento; las molestias digestivas son los efectos más notificados [1] |
 
-Problemas típicos: confundir presentaciones con distinta proporción de clavulánico (seguridad), diarrea que lleva a suspender (adherencia) e INR inestable (seguridad). Cada problema se sigue según el modelo [6].
+Problemas típicos: confundir presentaciones con distinta proporción de clavulánico (seguridad), diarrea que lleva a suspender (adherencia) e INR inestable (seguridad). Cada problema se sigue según el modelo [4].
 
 ## Experiencia farmacoterapéutica
 
-Conocer cómo vive el paciente su tratamiento ayuda a prevenir problemas [6,7]. Conviene explorar:
+Conocer cómo vive el paciente su tratamiento ayuda a prevenir problemas [4,5]. Conviene explorar:
 
 - Si cree que «un antibiótico más fuerte» cura más rápido una gripa.
 - Experiencias previas de diarrea con antibióticos y el temor a repetirlas.
@@ -98,3 +98,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Amoxicilina con ácido clavulánico](/vademecum/amoxicilina-acido-clavulanico), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Amoxicilina/Ácido clavulánico Normon 500 mg/125 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/70189/FT_70189.html](https://cima.aemps.es/cima/dochtml/ft/70189/FT_70189.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+3. National Library of Medicine (US). DailyMed: Augmentin (amoxicillin and clavulanate potassium) for suspension [Internet]. Bethesda (MD): NLM; [actualizado 29 oct 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04a31a42-d79e-bbb4-e063-6394a90a63ee](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04a31a42-d79e-bbb4-e063-6394a90a63ee)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

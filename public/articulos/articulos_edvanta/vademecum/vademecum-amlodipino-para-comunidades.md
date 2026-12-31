@@ -42,6 +42,10 @@ El amlodipino bloquea la entrada de calcio a través de los canales tipo L del m
 
 Según la ficha técnica europea, el amlodipino está indicado en [1]:
 
+- Hipertensión arterial.
+- Angina de pecho crónica estable.
+- Angina vasoespástica o de Prinzmetal.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -88,3 +92,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Amlodipino](/vademecum/amlodipino), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Amlodipino Cinfa 5 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)

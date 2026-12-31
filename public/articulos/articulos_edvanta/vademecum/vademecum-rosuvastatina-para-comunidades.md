@@ -40,6 +40,10 @@ La rosuvastatina inhibe de forma competitiva y selectiva la HMG-CoA reductasa, l
 
 Según la ficha técnica europea, la rosuvastatina está indicada en [1]:
 
+- Hipercolesterolemia primaria, incluida la hipercolesterolemia familiar heterocigótica, y dislipidemia mixta en adultos, adolescentes y niños desde los 6 años, como complemento de la dieta.
+- Hipercolesterolemia familiar homocigótica en adultos, adolescentes y niños desde los 6 años, en combinación con dieta y otros tratamientos hipolipemiantes o cuando estos no son apropiados.
+- Prevención de eventos cardiovasculares mayores en adultos con alto riesgo de un primer evento.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -86,3 +90,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Rosuvastatina](/vademecum/rosuvastatina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Rosuvastatina Cinfa 10 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/80213/FT_80213.html](https://cima.aemps.es/cima/dochtml/ft/80213/FT_80213.html)

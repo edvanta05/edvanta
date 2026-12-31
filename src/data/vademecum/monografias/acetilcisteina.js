@@ -43,22 +43,28 @@ export default crearMonografia({
   ],
   posologia: [
     T(['Situación', 'Dosis'], [
-      ['Adultos', '600 mg una vez al día [FT]'],
+      ['Adultos', '600 mg una vez al día; no superar esa dosis [FT]'],
+      ['Niños y adolescentes', 'No pueden tomar la presentación de 600 mg [FT]'],
       ['Sin mejoría o con empeoramiento', 'Evaluar a los 5 días [FT]'],
     ]),
     { alerta: { tono: 'medio', titulo: 'Separar 2 horas', texto: 'De las sales de oro, calcio o hierro y de antibióticos como amfotericina B, ampicilina, cefalosporinas, eritromicina y algunas tetraciclinas [FT].' } },
   ],
   contraindicaciones: [
     'Contraindicada en hipersensibilidad y en menores de 2 años [FT].',
+    { lista: [
+      'Si aparece broncoespasmo, suspender y buscar atención de inmediato [FT].',
+      'Contiene sulfitos (reacciones alérgicas y broncoespasmo) y aspartamo (perjudicial en fenilcetonuria) [FT].',
+    ] },
     { alerta: { tono: 'medio', titulo: 'Asma y úlcera', texto: 'Precaución en asma, broncoespasmo o insuficiencia respiratoria grave, y en úlcera péptica [FT].' } },
     { alerta: { tono: 'bajo', titulo: 'Sodio', texto: 'Cada comprimido efervescente aporta unos 157 mg de sodio: tenerlo en cuenta en dietas con poca sal [FT].' } },
   ],
   interacciones: [
     T(['Medicamento', 'Efecto', 'Qué hacer'], [
-      ['Antitusígenos e inhibidores de la secreción bronquial', 'Acumulan moco que no se puede expulsar', 'No combinar [FT]'],
+      ['Antitusígenos, anticolinérgicos y antihistamínicos', 'Acumulan moco que no se puede expulsar', 'No combinar [FT]'],
       ['Algunos antibióticos', 'Pierden actividad', 'Separar 2 horas [FT]'],
-      ['Sales de oro, calcio o hierro', 'Interacción descrita', 'Separar 2 horas [FT]'],
-      ['Nitroglicerina', 'Interacción descrita', 'Vigilar [FT]'],
+      ['Sales de oro, calcio o hierro', 'Reduce su absorción', 'Separar 2 horas [FT]'],
+      ['Nitroglicerina', 'Hipotensión, que puede ser grave, y dolor de cabeza', 'Controlar la presión y advertir al paciente [FT]'],
+      ['Carbamazepina', 'Puede bajar sus niveles por debajo de lo útil', 'Vigilar niveles y convulsiones [FT]'],
     ]),
     { triangulo: {
       titulo: 'Moco que sale, no moco que se queda',
@@ -71,7 +77,7 @@ export default crearMonografia({
     } },
   ],
   adversas: ['Poco frecuentes o raras: náuseas, vómitos, diarrea, estomatitis, dolor abdominal, cefalea, reacciones de hipersensibilidad, broncoespasmo, urticaria, tinnitus y taquicardia [FT].'],
-  embarazo: [L(['Embarazo: como precaución es preferible evitarla y usarla bajo supervisión médica [FT].', 'Lactancia: se desconoce si pasa a la leche; usar bajo supervisión médica [FT].'])],
+  embarazo: [L(['Embarazo: como precaución es preferible evitarla y usarla bajo supervisión médica [FT].', 'Lactancia: se desconoce si pasa a la leche y no se excluye un riesgo; el médico decide entre lactancia y tratamiento [FT].'])],
   evidencia: ['Su ficha técnica respalda el uso en el moco espeso de procesos catarrales y gripales durante pocos días, y documenta su papel como antídoto del paracetamol a través del glutatión [FT].'],
   regulacion: [L(['Colombia: 41 registros sanitarios vigentes con el código ATC R05CB01; consulta del 16-nov-2026 [CUM].', 'España: autorizada como Fluimucil Forte 600 mg comprimidos efervescentes [FT].'])],
   atencion: {

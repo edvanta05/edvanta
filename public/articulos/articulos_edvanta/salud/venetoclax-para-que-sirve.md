@@ -60,12 +60,13 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Bebe la cantidad de agua que te indiquen, sobre todo dos días antes y durante los días de aumento de dosis [1].
 - Evita la toronja (pomelo), la naranja amarga y la carambola [1].
-- No te apliques vacunas vivas sin consultar [1].
+- No te apliques vacunas vivas durante el tratamiento ni después, hasta que tu hematólogo confirme que se recuperaron tus defensas [1].
 - Antes de tomar cualquier otro medicamento, suplemento o producto natural, pregunta a tu equipo de oncología o al químico farmacéutico.
+- Si tomas warfarina o digoxina, avisa: puede aumentar su nivel en la sangre [1].
 
 ## Embarazo y lactancia
 
-Puede dañar al feto. Las mujeres deben evitar el embarazo y usar anticoncepción muy eficaz durante el tratamiento y un tiempo después. Debe suspenderse la lactancia durante el tratamiento [1].
+Puede dañar al feto. Las mujeres deben evitar el embarazo y usar anticoncepción muy eficaz durante el tratamiento y hasta 30 días después; si usan anticonceptivos hormonales, deben sumar un método de barrera. Debe suspenderse la lactancia durante el tratamiento [1].
 
 ## Cómo se guarda
 
@@ -112,7 +113,7 @@ La hidratación ayuda a los riñones a eliminar lo que liberan las células mali
 
 Sí, con una comida y un vaso de agua, a la misma hora cada día.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Venclyxto 100 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/161138005/FT_161138005.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Venclyxto 100 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/161138005/FT_161138005.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

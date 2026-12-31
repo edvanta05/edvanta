@@ -1,79 +1,150 @@
-> **Importante:** Los medicamentos mencionados se usan solo con fórmula médica; no se automedique ni cambie su tratamiento sin hablar con su médico o su químico farmacéutico. La información se basa en el informe GOLD 2026 sobre la EPOC, en la nota descriptiva de la OMS (junio de 2026) y en documentos del Ministerio de Salud de Colombia.
+La EPOC es una enfermedad de los pulmones que dificulta la salida del aire y causa falta de aire, tos y cansancio. Se debe sobre todo al cigarrillo y al humo, también el de leña. No se cura, pero mejora al dejar de fumar, usar bien los inhaladores, vacunarse y hacer rehabilitación [1].
+
+> **En resumen**
+>
+> - Una persona que nunca fumó también puede tener EPOC.
+> - Se confirma con una prueba de soplido llamada espirometría [2].
+> - Dejar de fumar ayuda aunque lleve muchos años fumando [1].
+> - Use los inhaladores como se los formularon y pida que revisen su técnica.
+> - **Urgencia:** falta de aire que no le deja hablar, labios azules o grises, o confusión repentina. Llame al 123.
 
 ## ¿Qué es la EPOC?
-EPOC significa enfermedad pulmonar obstructiva crónica. Es una enfermedad de los pulmones en la que los bronquios se estrechan y los alvéolos (las pequeñas bolsas donde se intercambia el oxígeno) se dañan. El resultado es que el aire sale con dificultad y la persona se ahoga con esfuerzos cada vez menores. Incluye lo que antes se llamaba bronquitis crónica y enfisema.
+
+EPOC significa enfermedad pulmonar obstructiva crónica. Los bronquios se inflaman y se estrechan, y se dañan los alvéolos, las bolsitas donde entra el oxígeno a la sangre [2]. A veces la llaman bronquitis crónica o enfisema [1]. La mayoría de las personas tiene una mezcla de las dos [3].
 
 ![Cuatro cortes de tomografía de los dos pulmones con zonas negras extensas y sin trama, más amplias en la parte alta.](/img/clases/enfisema-en-cuatro-cortes-de-tomografia.webp)
 
 *Tomografía de los pulmones de una persona con enfisema grave. Las zonas más negras son aire donde antes había tejido. Es un caso extremo: no describe a toda persona con EPOC. Imagen: [Marchese R, Lo Nigro C, Scaduto F. J Cardiothorac Surg. 2022;17:16, figura 1](https://doi.org/10.1186/s13019-022-01756-3). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
 
-Es una enfermedad frecuente y seria: según la OMS, causó cerca de 3,4 millones de muertes en 2023 y es la tercera causa de muerte en el mundo. La EPOC no se cura, pero se puede controlar y es posible vivir mejor con ella.
+En Colombia, un estudio en cinco ciudades encontró EPOC en cerca de 9 de cada 100 adultos de 40 años o más. Muchos no lo sabían: solo unos 3 de cada 100 tenían el diagnóstico médico [4].
 
-## ¿Qué causa la EPOC pulmonar?
-La causa más conocida es fumar cigarrillo, pero no es la única. En Colombia y en otros países de ingresos medios, respirar durante años el humo de la leña o del carbón al cocinar también la produce. Otras causas son el polvo, los humos y los químicos en el trabajo, haber tenido asma o infecciones respiratorias graves en la infancia, y una condición genética llamada déficit de alfa-1 antitripsina. Por eso, una persona que nunca fumó también puede tener EPOC.
+## ¿Qué causa la EPOC?
+
+- **Fumar,** o respirar el humo de otros.
+- **Cocinar con leña o carbón** en espacios cerrados. En países como el nuestro es una causa importante [1]. En Colombia, haber respirado humo de leña 10 años o más se relacionó con la enfermedad [4].
+- **Polvo, humos y químicos** en el trabajo [1].
+- **Asma o infecciones respiratorias graves** en la infancia [1].
+- **Falta de alfa-1 antitripsina,** una condición genética poco común [1].
 
 ![Dos cocinas de leña en blanco y negro: a la izquierda un fogón abierto y a la derecha una estufa cerrada con chimenea.](/img/clases/fogon-tradicional-y-estufa-con-chimenea.webp)
 
 *Dos cocinas de leña en casas de Honduras. A la izquierda, el fogón abierto deja el humo en el cuarto. A la derecha, una estufa cerrada con chimenea lo saca. Imagen: [Benka-Coker ML, Clark ML, Rajkumar S, et al. Int J Environ Res Public Health. 2018;15(11):2544, figura 1](https://doi.org/10.3390/ijerph15112544). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
-## ¿Cuáles son los síntomas?
-- Falta de aire, primero al hacer esfuerzos y luego en actividades diarias.
-- Tos crónica, a veces con flema.
+## ¿Cuáles son los síntomas de la EPOC?
+
+Los más comunes son [3]:
+
+- Falta de aire, que al avanzar aparece con actividades leves.
+- Tos con flema o sin ella.
+- Silbidos en el pecho.
 - Cansancio.
 - Infecciones respiratorias frecuentes.
-Los síntomas suelen empezar después de los 40 años y avanzan lentamente, por eso muchas personas creen que es "normal por la edad" y consultan tarde.
+
+Suelen empezar a partir de la mediana edad y avanzan poco a poco [1]. No los deje pasar como «cosas de la edad».
 
 ## ¿Cómo se diagnostica?
-El diagnóstico se confirma con una espirometría, una prueba sencilla en la que se sopla con fuerza en un equipo que mide el aire que sale de los pulmones. Se repite después de inhalar un broncodilatador. Si persiste la obstrucción, se confirma la EPOC. Con los síntomas y el número de crisis del último año, el médico decide el tratamiento.
 
-## ¿Qué es una EPOC exacerbada?
-Una exacerbación (o "EPOC exacerbada") es un empeoramiento de los síntomas: más falta de aire, más tos o cambio en la flema (más cantidad o color verde o amarillo). Muchas veces la desencadena un virus o una bacteria. Las exacerbaciones dañan el pulmón y pueden requerir hospitalización. Consulte pronto si nota estos cambios. Busque urgencias si tiene dificultad intensa para respirar, labios morados, confusión o somnolencia.
+Con una **espirometría**. Usted sopla con fuerza en un equipo que mide el aire que sale. La prueba se hace después de inhalar un medicamento que abre los bronquios. Si el aire sigue saliendo con dificultad, se confirma la EPOC [2].
+
+Pida que lo evalúen si tiene falta de aire, tos o flema que no se van, infecciones repetidas, o si ha estado expuesto a cigarrillo o humo [2].
 
 ## ¿Cómo se trata la EPOC?
-El tratamiento combina medidas sin medicamentos y medicamentos inhalados:
-- Dejar de fumar: es lo más importante, a cualquier edad. Pida ayuda; existen programas y tratamientos que aumentan la probabilidad de lograrlo.
-- Evitar el humo de leña y de cigarrillo en casa.
-- Rehabilitación pulmonar: ejercicios supervisados que mejoran la capacidad de caminar y la calidad de vida.
-- Medicamentos inhalados: los broncodilatadores de acción prolongada son la base. Abren los bronquios durante 12 o 24 horas. Hay dos familias que a menudo se combinan en un solo inhalador. En algunas personas con crisis frecuentes, el médico añade un corticoide inhalado. También se usa un inhalador de rescate, como el salbutamol o el bromuro de ipratropio, para aliviar la falta de aire.
-- Oxígeno en casa: solo para personas con niveles muy bajos de oxígeno, según indicación médica.
-Todos estos medicamentos se usan solo con fórmula médica y la elección depende de cada paciente.
+
+### Lo que más ayuda sin medicamentos
+
+- **Dejar de fumar o vapear.** Es lo principal [1]. La terapia con nicotina, otros medicamentos y la consejería aumentan la posibilidad de lograrlo. No hay prueba de que los cigarrillos electrónicos sirvan para dejar de fumar en la EPOC [2].
+- **Evitar el humo en casa.** Si cocina con leña, busque ventilación, una estufa con chimenea u otra fuente de energía.
+- **Rehabilitación pulmonar.** Combina ejercicio y educación. Mejora los síntomas, la capacidad de moverse y la calidad de vida en todos los grados de EPOC [2].
+- **Vacunas,** que explicamos más abajo.
+
+### Inhaladores
+
+Los inhaladores son el tratamiento principal [1]. Los formula el médico según sus síntomas y sus crisis.
+
+| Tipo | Para qué sirve |
+| --- | --- |
+| Broncodilatador de acción larga | Se usa todos los días para mantener abiertos los bronquios [1]. |
+| Broncodilatador de acción corta («de rescate»), como el [salbutamol](/articulos/salbutamol-para-que-sirve) | Actúa rápido y dura de 4 a 6 horas. Se usa cuando falta el aire o en una crisis [1]. |
+| Corticoide inhalado | Se añade a los de acción larga en algunas personas, sobre todo si tienen crisis [2]. |
+
+Si usa un corticoide inhalado, enjuáguese la boca después.
+
+### Oxígeno en casa
+
+Solo es para personas con el oxígeno muy bajo en reposo [2]. Lo indica el médico después de medirlo. Si lo usa, nadie debe fumar cerca: el oxígeno hace que el fuego avance más rápido [5].
 
 ## La técnica del inhalador importa
-Muchas personas con EPOC usan mal su inhalador sin saberlo. Algunos dispositivos necesitan una inhalación fuerte y otros una inhalación lenta. Si tiene poca fuerza en las manos o al respirar, coméntelo: existen otras opciones. Pida a su químico farmacéutico que revise su técnica en cada entrega.
 
-## Vacunas: una protección clave
-Las infecciones respiratorias son la causa más común de exacerbaciones. La guía GOLD 2026 recomienda las vacunas de influenza, neumococo, virus sincitial respiratorio (VSR) y COVID-19 según las recomendaciones de cada país. En Colombia, el lineamiento de vacunación contra la influenza 2026 incluye a los adultos de 60 años o más y a las personas con EPOC. Pregunte en su EPS por las vacunas que le corresponden.
+Los errores al usar el inhalador son frecuentes y se relacionan con más crisis [6]. Lleve su inhalador a cada cita y muestre cómo lo usa. También puede pedirle a su químico farmacéutico que revise su técnica.
 
-## Consejos para el día a día
-- Tome sus inhaladores todos los días, aunque se sienta bien.
-- Lleve siempre su inhalador de rescate.
-- Manténgase activo dentro de sus posibilidades.
-- Aliméntese bien y duerma lo suficiente.
-- Asista a sus controles y lleve todos sus inhaladores para revisarlos.
-- Si tiene una exacerbación, pida una cita de control después, aunque ya se sienta mejor.
+Si tiene poca fuerza en las manos o al tomar aire, dígalo. Hay distintos tipos de inhalador. Encuentre más ayuda en [inhaladores: preguntas frecuentes](/articulos/inhaladores-para-el-asma-preguntas-frecuentes).
+
+## Vacunas para personas con EPOC
+
+Las infecciones son la causa más frecuente de las crisis. La guía GOLD 2027 recomienda las vacunas contra influenza, neumococo, virus sincitial respiratorio y COVID-19, según las normas de cada país [2].
+
+En Colombia, la vacunación contra la influenza de 2026 incluyó a las personas mayores de 60 años y a quienes tienen EPOC [7]. Pregunte en su EPS cuáles le corresponden.
+
+## ¿Qué es una EPOC exacerbada?
+
+Es una crisis: los síntomas empeoran en pocos días, con más falta de aire, más tos o más flema [2]. También puede cambiar el color de la flema [8].
+
+**Qué hacer ante la primera señal** [8]:
+
+1. Siga el plan que le dejó su médico para las crisis.
+2. Use su inhalador de alivio rápido como se lo indicaron.
+3. Respire con los labios fruncidos, como si soplara una vela despacio.
+4. Si no mejora en 48 horas o sigue empeorando, consulte de inmediato.
+
+No tome antibióticos ni corticoides en pastillas por su cuenta. La recuperación puede tardar de 4 a 6 semanas [2]. Pida un control después de cada crisis, aunque ya se sienta mejor.
+
+## Cuándo consultar y qué es una urgencia
+
+**Consulte el mismo día si** [8]:
+
+- Respira más rápido o con más esfuerzo que de costumbre.
+- La flema cambia de color, aumenta o tiene sangre.
+- Tiene fiebre.
+- Se le hinchan los tobillos o las piernas.
+
+**Llame al 123 o vaya a urgencias si:**
+
+- La falta de aire empeora rápido [3] o no le deja hablar.
+- Tiene los labios, las uñas o la piel azules, grises o muy pálidos.
+- Está confundido o con mucho sueño.
+- Siente dolor u opresión en el pecho.
+
+Este contenido es educativo y no reemplaza la consulta médica.
 
 ## Preguntas frecuentes
 
 ### ¿La EPOC se cura?
 
-No. Es una enfermedad crónica que no se revierte, pero dejar de fumar, usar los inhaladores indicados, vacunarse y hacer rehabilitación puede frenar su progresión y mejorar la calidad de vida.
+No, pero se puede mejorar [1]. Dejar el humo, usar bien los inhaladores, vacunarse y hacer rehabilitación ayudan a respirar mejor y a tener menos crisis.
 
-### ¿Puedo dejar de fumar después de muchos años?
+### ¿Sirve dejar de fumar después de muchos años?
 
-Sí. Dejar de fumar beneficia a cualquier edad y es la medida más importante para proteger los pulmones. Existen programas y tratamientos que aumentan la probabilidad de lograrlo; pide ayuda en tu EPS o con tu médico.
+Sí. Ayuda incluso si lleva años fumando [1]. Pida apoyo en su EPS: con ayuda es más fácil lograrlo.
 
 ### ¿Necesito oxígeno en casa?
 
-Solo si tu médico lo indica después de medir el oxígeno en sangre. No todas las personas con EPOC lo necesitan, y usarlo sin indicación puede ser peligroso.
+Solo si su médico lo indica después de medir el oxígeno en su sangre. No todas las personas con EPOC lo necesitan.
 
-### ¿Qué es una exacerbación de la EPOC?
+### ¿Puedo hacer ejercicio si me falta el aire?
 
-Es un empeoramiento de la falta de aire, la tos o los mocos que requiere un cambio de tratamiento. Puede ser leve o grave. Si empeora rápido, aparece fiebre, confusión o coloración azulada, busca atención urgente.
+Sí, adaptado a usted. Las caminatas cortas y las pausas son un buen comienzo [8]. Lo ideal es empezar en un programa de rehabilitación pulmonar.
 
-## Fuentes
+### ¿La EPOC es lo mismo que el asma?
 
-- [GOLD. 2026 GOLD Report and Pocket Guide](https://goldcopd.org/2026-gold-report-and-pocket-guide/)
-- [GOLD. Pocket Guide 2026 (PDF)](https://goldcopd.org/wp-content/uploads/2026/01/GOLD-Pocket-Guide-2026-v1.1-20Nov2025_WMV2.pdf)
-- [OMS. Enfermedad pulmonar obstructiva crónica (EPOC)](https://www.who.int/es/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29)
-- [MinSalud. Lineamiento nacional de vacunación contra la influenza estacional, cepa sur 2026 (PDF)](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/lineamiento-nal-vacunacion-influenza-estacional-cepa-sur-2026.pdf)
-- [University of Minnesota College of Pharmacy. Optimizing COPD Care: Updates from the 2026 GOLD Report](https://www.pharmacy.umn.edu/optimizing-copd-care-updates-2026-gold-report)
+No. Comparten la tos, los silbidos y la falta de aire, y algunas personas tienen las dos [1]. La espirometría y su historia ayudan a distinguirlas.
+
+## Referencias
+
+1. Organización Mundial de la Salud. Enfermedad pulmonar obstructiva crónica (EPOC) [Internet]. Ginebra: OMS; 10 jun 2026 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29)
+2. Global Initiative for Chronic Obstructive Lung Disease. Pocket guide to COPD diagnosis, management, and prevention: 2027 report [Internet]. GOLD; 2026 [citado 31 dic 2026]. Disponible en: [goldcopd.org](https://goldcopd.org/2027-gold-report-and-pocket-guide/)
+3. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Enfermedad pulmonar obstructiva crónica (EPOC); [revisado el 10 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000091.htm)
+4. Caballero A, Torres-Duque CA, Jaramillo C, Bolívar F, Sanabria F, Osorio P, et al. Prevalence of COPD in five Colombian cities situated at low, medium, and high altitude (PREPOCOL study). Chest. 2008;133(2):343-9. doi: [10.1378/chest.07-1361](https://doi.org/10.1378/chest.07-1361). PMID: [17951621](https://pubmed.ncbi.nlm.nih.gov/17951621/).
+5. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Seguridad con el oxígeno; [revisado el 14 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000049.htm)
+6. Usmani OS, Lavorini F, Marshall J, Dunlop WCN, Heron L, Farrington E, et al. Critical inhaler errors in asthma and COPD: a systematic review of impact on health outcomes. Respir Res. 2018;19(1):10. doi: [10.1186/s12931-017-0710-y](https://doi.org/10.1186/s12931-017-0710-y). PMID: [29338792](https://pubmed.ncbi.nlm.nih.gov/29338792/).
+7. Ministerio de Salud y Protección Social (Colombia). Lineamiento nacional de vacunación contra la influenza estacional, cepa sur 2026 [Internet]. Bogotá: MinSalud; 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/lineamiento-nal-vacunacion-influenza-estacional-cepa-sur-2026.pdf)
+8. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Reagudizaciones de la EPOC; [revisado el 19 oct 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000698.htm)

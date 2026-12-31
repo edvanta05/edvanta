@@ -1,139 +1,119 @@
-El tramadol es un analgésico opioide que sirve para tratar el dolor moderado a intenso en adultos y mayores de 12 años. Actúa en el cerebro y la médula espinal. Es eficaz, pero puede producir dependencia, mucho sueño y, combinado con algunos antidepresivos, pastillas para dormir, pregabalina o alcohol, efectos graves. En Colombia se conoce como Tramal, entre otras marcas, y existe en gotas, cápsulas, tabletas e inyección.
+El tramadol es un analgésico opioide que sirve para tratar el dolor moderado a intenso [1]. Alivia el dolor, pero puede producir dependencia y mucho sueño. Combinado con alcohol, pastillas para dormir, pregabalina o algunos antidepresivos, puede causar efectos graves. En Colombia existe en gotas, cápsulas, tabletas e inyección, también con la marca Tramal.
 
 > **En resumen**
-> - Sirve para dolor moderado a intenso, con fórmula médica.
-> - La dosis máxima es de 400 mg al día.
-> - No lo mezcles con alcohol ni con pastillas para dormir sin que el médico lo sepa.
-> - Puede causar dependencia: no aumentes la dosis por tu cuenta.
-> - No se usa en el embarazo ni en menores de 12 años.
+> - Sirve para el dolor moderado a intenso y necesita fórmula médica.
+> - La dosis máxima habitual es de 400 mg al día [1].
+> - No lo mezcles con alcohol ni con pastillas para dormir.
+> - Puede causar dependencia, incluso en las dosis formuladas [1]: no aumentes la dosis por tu cuenta.
+> - No debe usarse en el embarazo ni en la lactancia [1].
 
 ## ¿Qué es el tramadol?
 
-El tramadol es un analgésico opioide de acción central indicado en el dolor moderado a intenso en adultos y mayores de 12 años. Su efecto depende en parte del metabolito O-desmetiltramadol, formado por el CYP2D6, por lo que la respuesta y la toxicidad varían entre personas. Sus riesgos principales son la tolerancia y la dependencia, la depresión respiratoria con otros depresores, las convulsiones y el síndrome serotoninérgico. La atención farmacéutica se centra en la combinación con otros fármacos del sistema nervioso central, la duración y el plan de suspensión.
+Es un analgésico opioide: actúa en el cerebro y la médula espinal, sobre los receptores que controlan el dolor [1].
+
+Una parte de su efecto depende de que el hígado lo transforme en otra sustancia. Por eso a algunas personas les hace poco efecto y otras pueden tener toxicidad con la misma dosis [1]. No depende de tu voluntad ni de «aguantar» más o menos.
 
 ## ¿Para qué sirve el tramadol?
 
-Según su ficha técnica, se usa para el tratamiento del dolor moderado a intenso en adultos y adolescentes a partir de 12 años. Se formula, por ejemplo, después de una cirugía o en dolores que no ceden con analgésicos comunes como el [acetaminofén](/articulos/acetaminofen-para-que-sirve).
+Según su ficha técnica, se usa para el dolor moderado a intenso en adultos y en adolescentes desde los 12 años [1]. Suele considerarse cuando no basta con analgésicos comunes como el [acetaminofén](/articulos/acetaminofen-para-que-sirve).
 
-## Cómo funciona
-
-Es un opioide: se une a los receptores del cerebro que controlan el dolor. Una parte de su efecto depende de que el hígado lo transforme en otra sustancia; por eso hay personas a las que les hace poco efecto y otras que son muy sensibles a la misma dosis.
-
-Es un analgésico de acción central y un agonista opioide puro, no selectivo, sobre los receptores μ, δ y κ, con mayor afinidad por los μ.
-
-El metabolito O-desmetiltramadol, formado por el CYP2D6, participa en el efecto. En los metabolizadores ultrarrápidos del CYP2D6 hay riesgo de toxicidad opioide incluso a dosis habituales.
+No es un antiinflamatorio y no trata la causa del dolor.
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Biodisponibilidad oral | 70 % a 90 % con 50 a 100 mg; más del 90 % con dosis repetidas  |
-| Concentración máxima | Unas 2 horas tras 100 mg orales  |
-| Unión a proteínas | Alrededor del 20 %  |
-| Metabolismo | O-desmetilación (CYP3A4 y CYP2D6), N-desmetilación y glucuronidación  |
-| Semivida | Unas 6 horas  |
-| Eliminación | Casi completa por vía renal (90 %)  |
+Después de tomarlo por la boca, alcanza su nivel más alto en la sangre en unas 2 horas, y tarda cerca de 6 horas en bajar a la mitad. En personas mayores de 75 años puede durar más [1].
+
+Si no te alivia, no repitas la toma antes de tiempo. Avísale al médico.
 
 ## Cómo se toma
 
-La dosis la define tu médico. Como referencia, la ficha técnica indica para adultos 50 a 100 mg al inicio, y luego 50 o 100 mg cada 4 a 6 horas, sin pasar de 400 mg al día.
+La dosis la define tu médico según el dolor y tu respuesta. Como referencia, la ficha técnica de las cápsulas de 50 mg indica para adultos una dosis inicial de 50 a 100 mg. Después, 50 o 100 mg cada 4 a 6 horas, sin pasar de 400 mg al día [1].
 
-- En mayores de 75 años y en personas con enfermedad del riñón o del hígado, las tomas se espacian más.
-- Si lo tomas por varios días o semanas, no lo suspendas de golpe: el médico te indicará cómo bajarlo.
-- No manejes ni operes máquinas si te produce sueño o mareo.
+- Traga la cápsula entera con agua, con o sin comida [1].
+- En mayores de 75 años y en personas con enfermedad del riñón o del hígado, el médico puede espaciar las tomas [1].
+- Se usa la dosis más baja que funcione y solo el tiempo necesario [1].
+- Si lo llevas tomando varios días o semanas, no lo suspendas de golpe. El médico te dirá cómo bajarlo poco a poco para evitar la abstinencia [1].
 
 ## Efectos secundarios
 
-Los más frecuentes son náuseas, mareo, dolor de cabeza, sueño, estreñimiento, boca seca, vómito, sudoración y cansancio.
+Según la ficha técnica [1]:
 
-Busca atención de inmediato si tienes dificultad para respirar, mucho sueño difícil de despertar, convulsiones, confusión, agitación con temblor y fiebre, o una reacción alérgica.
+- **Muy frecuentes (más de 1 de cada 10 personas):** náuseas y mareo.
+- **Frecuentes:** dolor de cabeza, sueño, estreñimiento, boca seca, vómito, sudoración y cansancio.
+- **Raros y graves:** respiración muy lenta, reacciones alérgicas graves, alucinaciones y confusión.
+- **También se han notificado:** convulsiones y síndrome serotoninérgico, que puede ser mortal.
 
-Frecuentes: náuseas, mareo, cefalea, somnolencia, estreñimiento, sequedad de boca, vómito, sudoración y fatiga.
+No conduzcas ni uses máquinas si sientes sueño, mareo o visión borrosa, sobre todo al empezar o al subir la dosis [1].
 
-- Graves: depresión respiratoria, convulsiones, síndrome serotoninérgico, anafilaxia, colapso cardiovascular, alucinaciones, confusión y delirio.
-- Con el uso prolongado: tolerancia, dependencia y abstinencia al suspender.
+**Busca atención de inmediato** si hay dificultad para respirar, un sueño del que es difícil despertar, convulsiones, confusión, agitación con temblor y fiebre, o hinchazón de la cara.
 
 ## Interacciones
 
-| Medicamento | Qué puede pasar |
-|---|---|
-| Pastillas para dormir o para la ansiedad (benzodiacepinas como el clonazepam), gabapentina, pregabalina, alcohol | Sueño profundo, dificultad para respirar, coma  |
-| Antidepresivos como la [sertralina](/articulos/sertralina-para-que-sirve) o la fluoxetina | Síndrome serotoninérgico (agitación, temblor, fiebre, sudoración) y convulsiones  |
-| Warfarina | Sube el INR con riesgo de sangrado  |
-| Carbamazepina | El tramadol pierde efecto  |
-
-| Medicamento | Efecto | Qué hacer |
+| Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Inhibidores de la MAO | Interacciones con riesgo vital | Contraindicado  |
-| Benzodiacepinas, gabapentina, pregabalina, alcohol | Sedación, depresión respiratoria, coma o muerte | Evitar; si es inevitable, dosis mínimas y vigilancia  |
-| ISRS, IRSN, tricíclicos, mirtazapina | Síndrome serotoninérgico y convulsiones | Vigilar agitación, temblor, fiebre  |
-| Antipsicóticos y fármacos que bajan el umbral convulsivo | Más convulsiones | Evitar en epilepsia  |
-| Warfarina | INR más alto con hemorragias | Controlar el INR  |
-| Carbamazepina | Menos efecto y duración | Considerar otra opción  |
-| Inhibidores del CYP2D6 y CYP3A4 (fluoxetina, paroxetina, ketoconazol) | Alteran el metabolismo del tramadol | Vigilar eficacia y toxicidad  |
+| Antidepresivos inhibidores de la MAO, ahora o en los últimos 14 días | Reacciones que ponen en peligro la vida [1] | Contraindicado |
+| Alcohol, clonazepam y otras pastillas para dormir o para la ansiedad, otros opioides | Sueño profundo, dificultad para respirar, coma o muerte [1] | Evitar; si es inevitable, dosis mínima y vigilancia |
+| Gabapentina y pregabalina | Dificultad para respirar, sueño profundo, coma o muerte [1] | Solo si el médico conoce los dos medicamentos |
+| Antidepresivos como la [sertralina](/articulos/sertralina-para-que-sirve), la fluoxetina o la amitriptilina | Síndrome serotoninérgico y convulsiones [1] | Consultar antes; vigilar agitación, temblor y fiebre |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) | Sube el INR, con sangrados graves [1] | Controlar el INR |
+| Carbamazepina | El tramadol pierde efecto [1] | Hablar con el médico sobre otra opción |
 
 ## Quién no debe tomarlo
 
-No lo tomes si:
+Está contraindicado si [1]:
 
-- Tomaste alcohol en exceso, pastillas para dormir u otros opioides.
-- Tomas o tomaste en los últimos 14 días un antidepresivo inhibidor de la MAO.
+- Tienes una intoxicación por alcohol, pastillas para dormir, analgésicos u otros opioides.
+- Tomas un inhibidor de la MAO o lo tomaste en los últimos 14 días.
 - Tienes epilepsia que no está controlada.
+- Eres alérgico al tramadol.
+- Se busca tratar la abstinencia a otros opioides.
 
-Avísale al médico si tienes problemas para respirar, enfermedad del hígado o del riñón, antecedente de convulsiones o de consumo problemático de alcohol o medicamentos.
-
-Está contraindicado en:
-
-- Intoxicación aguda por alcohol, hipnóticos, analgésicos, opioides u otros psicótropos.
-- Tratamiento con inhibidores de la MAO o en los 14 días siguientes.
-- Epilepsia no controlada.
-- Tratamiento del síndrome de abstinencia a opiáceos.
-
-Advertencias: tolerancia, dependencia física y psicológica y trastorno por consumo de opioides; depresión respiratoria con dosis altas o con depresores centrales; convulsiones con dosis altas o fármacos que bajan el umbral convulsivo; síndrome serotoninérgico, incluso en monoterapia; toxicidad en metabolizadores ultrarrápidos del CYP2D6; y sedación, coma o muerte con benzodiacepinas.
+Avísale al médico si tienes asma u otro problema para respirar, apnea del sueño, enfermedad del hígado o del riñón, un golpe reciente en la cabeza o convulsiones previas. También si tú o un familiar cercano han tenido problemas con el alcohol, los medicamentos u otras sustancias: el riesgo de dependencia es mayor [1].
 
 ## Embarazo, lactancia y niños
 
-No debe usarse en el embarazo: no hay datos suficientes y el uso prolongado puede causar abstinencia en el recién nacido. En la lactancia no se recomienda; después de una dosis única no suele ser necesario suspenderla.
-
-- Embarazo: atraviesa la placenta; no hay datos suficientes y no debe usarse. El uso crónico puede causar abstinencia neonatal.
-- Lactancia: pasa cerca del 0,1 % de la dosis materna; no usar o suspender la lactancia durante el tratamiento (no suele ser necesario tras una dosis única).
+- **Embarazo:** no debe usarse. No hay datos suficientes, y el uso prolongado puede causar abstinencia en el recién nacido [1].
+- **Lactancia:** no debe usarse. Si te dieron una sola dosis, por lo general no hace falta interrumpir la lactancia [1]. Confírmalo con el médico.
+- **Niños:** las cápsulas no se usan en menores de 12 años. Existen otras presentaciones para niños, que solo indica y calcula el médico. No se recomienda en niños con problemas para respirar, ni si los van a operar de amígdalas o adenoides por apnea del sueño, porque puede ser mortal [1].
 
 ## Dependencia
 
-Con el uso repetido, el cuerpo se acostumbra al tramadol: puede necesitarse más dosis para el mismo efecto y aparecer síntomas al suspenderlo. Úsalo solo el tiempo indicado y comenta con tu médico si sientes que lo necesitas cada vez más.
+Con el uso repetido, el cuerpo se acostumbra. Puedes necesitar más dosis para el mismo efecto y sentir síntomas al suspenderlo. El riesgo crece con la dosis y con el tiempo de uso [1].
+
+Antes de empezar, acuerda con el médico para qué lo tomas, por cuánto tiempo y cómo lo vas a dejar. Si sientes que lo necesitas cada vez más o que te cuesta parar, dilo sin pena: es un efecto conocido del medicamento y tiene tratamiento.
 
 ## Tramadol con acetaminofén o con diclofenaco
 
-En Colombia hay productos que combinan el tramadol con acetaminofén y otros que lo combinan con diclofenaco, además de otras combinaciones. Cada combinación suma los riesgos de sus componentes:
+En Colombia hay tabletas que combinan tramadol con acetaminofén, por lo común 37,5 mg y 325 mg, y otras que lo combinan con diclofenaco [2]. Cada una suma los riesgos de sus dos componentes:
 
-- Con [acetaminofén](/articulos/acetaminofen-para-que-sirve): no tomes otro producto con acetaminofén al mismo tiempo, para no superar su dosis máxima.
-- Con [diclofenaco](/articulos/diclofenaco-para-que-sirve): no tomes otro antiinflamatorio aparte y ten en cuenta sus riesgos para el estómago, el riñón y el corazón.
-
-La combinación no elimina las precauciones del tramadol: el sueño, la dependencia y las interacciones siguen presentes.
+- **Con [acetaminofén](/articulos/acetaminofen-para-que-sirve):** no tomes otro producto con acetaminofén al mismo tiempo.
+- **Con [diclofenaco](/articulos/diclofenaco-para-que-sirve):** no tomes otro antiinflamatorio, y ten presentes sus riesgos para el estómago, el riñón y el corazón.
 
 ## Tramadol en gotas
 
-El tramadol también existe en solución oral, conocida como gotas. La cantidad de gotas depende de la concentración del producto y la indica el médico; no la calcules por tu cuenta ni la cambies por cucharadas.
+Las gotas que se venden en Colombia suelen traer 100 mg de tramadol por cada mililitro [2]. Es una solución muy concentrada: un error pequeño al medir puede ser una sobredosis.
+
+Usa solo el gotero del frasco y la cantidad de gotas que escribió el médico. No la calcules por tu cuenta ni la midas con cucharas. Guárdalas fuera del alcance de los niños.
 
 ## Tramadol en Colombia
 
-El Código Único de Medicamentos del INVIMA registra 61 registros sanitarios vigentes que contienen tramadol, en solución oral, solución inyectable, cápsulas y tabletas, incluidas las de liberación prolongada.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 60 registros sanitarios vigentes y activos con tramadol, solo o combinado [2]. Hay solución oral, tabletas, cápsulas, jarabe e inyección.
 
 ## Qué dice la evidencia
 
-El tramadol ocupa un lugar intermedio entre los analgésicos no opioides y los opioides potentes. Su eficacia depende en parte del CYP2D6, lo que explica por qué unos pacientes no responden y otros presentan toxicidad con la misma dosis.
+Una revisión de 19 ensayos con 6.506 personas comparó el tramadol con placebo en dolor crónico. El dolor bajó en promedio menos de 1 punto en una escala de 0 a 10, un alivio menor que el que los autores consideraron importante. También aumentó los efectos adversos graves [3].
 
-Las advertencias actuales de la ficha técnica sobre dependencia, uso con benzodiacepinas y gabapentinoides, y síndrome serotoninérgico obligan a revisar toda la medicación del sistema nervioso central antes de iniciarlo.
+Los autores concluyen que, en el dolor crónico, los daños probablemente superan el beneficio [3]. Esto no quiere decir que debas dejarlo de un momento a otro: si lo tomas hace tiempo, pide una cita para revisar el tratamiento.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si el dolor no mejora, si necesitas más dosis que antes, si el estreñimiento no cede o si quieres dejar el medicamento.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Llama a la línea 123 si alguien que tomó tramadol respira muy lento, no despierta, convulsiona o tiene los labios morados. No lo dejes solo mientras llega la ayuda.
 
 ## Para profesionales
 
-Consulta la [monografía de tramadol](/vademecum/tramadol), con el papel del CYP2D6, las interacciones y la atención farmacéutica, y el grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion). El [curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta incluye la clase «Receptores opioides, agonistas y agonistas parciales».
+La [monografía de tramadol](/vademecum/tramadol) del vademécum trata el papel del CYP2D6, las interacciones y la atención farmacéutica.
 
 ## Preguntas frecuentes
 
@@ -143,28 +123,31 @@ No. Es un analgésico opioide. No desinflama como el [ibuprofeno](/articulos/ibu
 
 ### ¿El tramadol da sueño?
 
-Sí, es uno de sus efectos frecuentes. Evita manejar y no lo combines con alcohol.
+Sí, es un efecto frecuente [1]. No conduzcas si te pasa, y evita el alcohol: juntos pueden frenar la respiración.
 
 ### ¿Puedo tomar tramadol si tomo antidepresivos?
 
-Solo si tu médico lo sabe y lo indica, porque la combinación puede causar síndrome serotoninérgico.
+Solo si el médico que lo formula sabe qué antidepresivo tomas. Con algunos está contraindicado y con otros puede causar síndrome serotoninérgico o convulsiones [1]. No suspendas el antidepresivo por tu cuenta.
+
+### ¿El tramadol crea adicción?
+
+Puede crear dependencia, incluso en las dosis formuladas [1]. El riesgo baja si se usa la dosis más pequeña que funcione, por poco tiempo y con un plan para dejarlo.
+
+### ¿Cuántas gotas de tramadol se toman?
+
+Depende de la concentración del frasco, de tu edad y del dolor, y la escribe el médico en la fórmula. Las gotas son muy concentradas, así que no uses la cantidad que le mandaron a otra persona.
 
 ## Artículos relacionados
 
-- [Monografía de Tramadol en el vademécum](/vademecum/tramadol)
+- [Acetaminofén: para qué sirve](/articulos/acetaminofen-para-que-sirve)
 - [Sertralina: para qué sirve](/articulos/sertralina-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
-- [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tramadol Normon 50 mg cápsulas duras EFG, consultada el 16-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/63910/FT_63910.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 16-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tramadol Normon 50 mg cápsulas duras EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/63910/FT_63910.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
-- Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tramadol Normon 50 mg cápsulas duras [Internet]. Madrid: AEMPS; actualizada en julio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63910/FT_63910.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+3. Barakji JA, Maagaard M, Petersen JJ, Barakji YA, Ipsen EØ, Gluud C, et al. Tramadol versus placebo for chronic pain: a systematic review with meta-analysis and trial sequential analysis. BMJ Evid Based Med. 2026;31(3):160-169. doi: [10.1136/bmjebm-2025-114101](https://doi.org/10.1136/bmjebm-2025-114101). PMID: [41057269](https://pubmed.ncbi.nlm.nih.gov/41057269/).
 
 ## Sobre este artículo
 

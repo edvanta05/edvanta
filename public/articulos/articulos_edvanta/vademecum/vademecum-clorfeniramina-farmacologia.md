@@ -40,7 +40,7 @@ Dentro de Alergia y vías respiratorias, Clorfeniramina (dexclorfeniramina) se d
 
 La actividad predominante de la clorfeniramina está en su dextro-isómero, la dexclorfeniramina.
 
-Antagonista de los receptores H1 de la histamina. Su ficha técnica describe somnolencia y contraindicaciones de tipo anticolinérgico, como el glaucoma de ángulo estrecho y la obstrucción urinaria [1].
+Antagonista de los receptores H1 de la histamina. Su ficha técnica describe somnolencia y precauciones de tipo anticolinérgico, como el glaucoma de ángulo estrecho y la obstrucción urinaria [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -93,3 +93,7 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Clorfeniramina (dexclorfeniramina)](/vademecum/clorfeniramina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Polaramine 2 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/31195/FT_31195.html](https://cima.aemps.es/cima/dochtml/ft/31195/FT_31195.html)

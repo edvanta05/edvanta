@@ -1,10 +1,10 @@
-El pertuzumab es un medicamento biológico: un anticuerpo monoclonal que bloquea al HER2 en un sitio distinto al del trastuzumab. Sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia. Se usa siempre en combinación: el doble bloqueo de HER2 es más completo que el de un solo anticuerpo.
+El pertuzumab es un medicamento biológico: un anticuerpo monoclonal que bloquea al HER2 en un sitio distinto al del trastuzumab. Sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia. Se usa siempre en combinación.
 
 > **En resumen**
 > - Sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia.
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
-> - Los más frecuentes, en combinación con trastuzumab y quimioterapia y son la diarrea, entre otros.
+> - Entre los más frecuentes, en combinación con trastuzumab y quimioterapia, está la diarrea.
 > - No se recomienda en el embarazo.
 
 ## Para qué sirve el pertuzumab
@@ -106,7 +106,7 @@ La caída del cabello es frecuente en los esquemas donde se combina con quimiote
 
 En general cada tres semanas, después de una primera dosis de carga. El esquema exacto lo define tu oncólogo.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Perjeta 420 mg concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/113813001/FT_113813001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Perjeta 420 mg concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/113813001/FT_113813001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

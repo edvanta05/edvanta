@@ -23,7 +23,7 @@ export default {
     ['Código ATC', 'J01XX01 [1]'],
     ['Dosis habitual', '3 g en dosis única en cistitis no complicada [1,2]'],
     ['Metabolismo', 'No se metaboliza de forma relevante; eliminación renal [1]'],
-    ['Semivida', 'Aproximadamente 5 a 6 horas [1]'],
+    ['Semivida', 'Unas 4 horas; se prolonga en la insuficiencia renal [1]'],
     ['Colombia', 'Registros vigentes en el CUM; consultar presentación [3]'],
   ],
   secciones: [
@@ -50,11 +50,11 @@ export default {
         { tabla: {
           columnas: ['Parámetro', 'Valor'],
           filas: [
-            ['Absorción', 'Oral; biodisponibilidad de aproximadamente 30 a 40 % [1]'],
+            ['Absorción', 'Oral; biodisponibilidad de aproximadamente 33 a 53 % [1]'],
             ['Concentración máxima', '2 a 3 horas [1]'],
             ['Unión a proteínas', 'Baja [1]'],
             ['Metabolismo', 'No se metaboliza de forma relevante [1]'],
-            ['Semivida', '5 a 6 horas [1]'],
+            ['Semivida', 'Unas 4 horas; se prolonga en la insuficiencia renal [1]'],
             ['Eliminación', 'Renal, principalmente sin cambios [1]'],
             ['Alimentos', 'Pueden reducir la absorción; se recomienda separar [1]'],
           ],
@@ -67,10 +67,10 @@ export default {
       bloques: [
         'La fosfomicina trometamol está indicada en [1,2]:',
         { lista: [
-          'Cistitis aguda no complicada en la mujer.',
-          'Bacteriuria asintomática en el embarazo, según el antibiograma y el criterio médico.',
-          'Profilaxis de infecciones urinarias en algunos pacientes, con esquemas específicos.',
-          'Infecciones urinarias bajas causadas por bacterias sensibles.',
+          'Cistitis aguda no complicada en mujeres adultas y adolescentes desde los 12 años.',
+          'Bacteriuria asintomática en el embarazo: no figura en la ficha técnica; solo con antibiograma y criterio médico.',
+          'Profilaxis de infecciones urinarias: no figura en la ficha técnica; la decide el especialista.',
+          'No está autorizada en niñas menores de 12 años ni está estudiada en hombres con esta indicación.',
         ] },
         'No se usa para pielonefritis, prostatitis, infecciones complicadas ni infecciones sistémicas.',
       ],
@@ -83,15 +83,15 @@ export default {
           columnas: ['Indicación', 'Esquema orientativo'],
           filas: [
             ['Cistitis no complicada', '3 g en dosis única [1,2]'],
-            ['Bacteriuria en el embarazo', '3 g en dosis única, según protocolo [1]'],
-            ['Profilaxis', 'Dosis y frecuencia según el esquema indicado [1]'],
+            ['Bacteriuria en el embarazo', 'Fuera de ficha técnica; según protocolo y antibiograma'],
+            ['Profilaxis', 'Fuera de ficha técnica; la define el especialista'],
           ],
         } },
         { lista: [
           'Disolver el sobre en un vaso de agua y tomar inmediatamente [1].',
-          'Preferiblemente por la noche, después de vaciar la vejiga [1].',
+          'Con el estómago vacío, 2 a 3 horas antes o después de comer; de preferencia al acostarse y después de orinar [1].',
           'No requiere repetir la dosis sin indicación médica [1].',
-          'No tomar con metoclopramida, porque reduce la absorción [1].',
+          'No tomar con metoclopramida, porque reduce su concentración en suero y orina [1].',
         ] },
       ],
     },
@@ -102,11 +102,11 @@ export default {
         'Contraindicaciones y precauciones [1,2]:',
         { lista: [
           'Hipersensibilidad a fosfomicina.',
-          'Insuficiencia renal grave: valorar antes de usar.',
-          'Diarrea grave o colitis: evitar hasta evaluar.',
+          'Insuficiencia renal con aclaramiento de creatinina menor de 10 ml/min: no se recomienda.',
+          'Diarrea durante el tratamiento o después: descartar C. difficile; están contraindicados los medicamentos que frenan el intestino.',
           'Embarazo y lactancia: consultar; se usa en el embarazo cuando está indicada.',
         ] },
-        'Advertencias: colitis por C. difficile, reacciones alérgicas graves, alteraciones hematológicas y falta de eficacia en infecciones del tracto urinario alto [1,2].',
+        'Advertencias: colitis por C. difficile, reacciones alérgicas graves, que pueden ser mortales, y falta de eficacia en infecciones del tracto urinario alto [1,2].',
       ],
     },
     {
@@ -116,9 +116,9 @@ export default {
         { tabla: {
           columnas: ['Medicamento', 'Efecto', 'Qué hacer'],
           filas: [
-            ['Metoclopramida', 'Reduce la absorción de fosfomicina', 'Evitar o separar [1]'],
-            ['Antiácidos con aluminio o magnesio', 'Pueden reducir la absorción', 'Separar [1]'],
-            ['Warfarina', 'No se ha descrito una interacción relevante', 'Vigilar si hay cambios [2]'],
+            ['Metoclopramida', 'Reduce las concentraciones de fosfomicina en suero y orina', 'Evitar [1]'],
+            ['Otros medicamentos que aceleran el tránsito digestivo', 'Pueden tener el mismo efecto', 'Evitar [1]'],
+            ['Warfarina y otros anticoagulantes orales', 'Se ha notificado aumento de su efecto (INR) durante el tratamiento antibiótico', 'Controlar el INR [1]'],
             ['Otros antibióticos', 'Pueden alterar la flora', 'No combinar sin indicación [1]'],
           ],
         } },
@@ -128,11 +128,11 @@ export default {
       id: 'reacciones-adversas',
       titulo: 'Reacciones adversas',
       bloques: [
-        'Las más frecuentes son diarrea, náuseas, dolor abdominal, cefalea y vaginitis [1,2].',
+        'Las más frecuentes son diarrea, náuseas, dispepsia, dolor abdominal, cefalea, mareo y vulvovaginitis [1,2].',
         { lista: [
-          'Frecuentes: diarrea, náuseas, cefalea y candidiasis vaginal.',
-          'Poco frecuentes: vómito, dolor abdominal, rash y mareo.',
-          'Raras: colitis pseudomembranosa, anafilaxia y alteraciones hematológicas.',
+          'Frecuentes: diarrea, náuseas, dispepsia, dolor abdominal, cefalea, mareo y vulvovaginitis.',
+          'Poco frecuentes: vómito, exantema, urticaria y prurito.',
+          'De frecuencia no conocida: colitis asociada a antibióticos, anafilaxia, choque anafiláctico y angioedema.',
         ] },
       ],
     },
@@ -141,9 +141,9 @@ export default {
       titulo: 'Embarazo y lactancia',
       bloques: [
         { lista: [
-          'Embarazo: se ha usado para infecciones urinarias con indicación médica; no usar por cuenta propia [1,2].',
-          'Lactancia: pasa en pequeñas cantidades; se considera compatible en tratamientos cortos, pero consultar [1].',
-          'Fertilidad: no se han descrito efectos adversos [2].',
+          'Embarazo: solo si es estrictamente necesario y con indicación médica; los datos del primer trimestre son limitados [1,2].',
+          'Lactancia: pasa en pequeñas cantidades; si es estrictamente necesario, se puede usar una única dosis [1].',
+          'Fertilidad: no hay datos en humanos; en ratas no se afectó [1].',
         ] },
       ],
     },
@@ -161,7 +161,7 @@ export default {
       titulo: 'Situación regulatoria',
       bloques: [
         { lista: [
-          'Colombia: el CUM registra fosfomicina trometamol en granulado para solución oral [3].',
+          'Colombia: el CUM registra fosfomicina trometamol en granulado para solución oral y fosfomicina disódica en polvo para uso intravenoso [3].',
           'Unión Europea: la fosfomicina está autorizada para cistitis no complicada [1].',
           'Estados Unidos: la FDA mantiene etiquetas de fosfomicina trometamol [1].',
         ] },
@@ -189,7 +189,7 @@ export default {
           filas: [
             ['Farmacoterapia innecesaria', 'Uso en pielonefritis o infección complicada', 'Cambiar el esquema [1,2]'],
             ['Dosis demasiado baja', 'Repetición o fraccionamiento sin indicación', 'Explicar la dosis única [1]'],
-            ['Interacción', 'Metoclopramida o antiácidos', 'Separar o evitar [1]'],
+            ['Interacción', 'Metoclopramida u otros procinéticos', 'Evitar [1]'],
             ['Incumplimiento', 'No completar la hidratación y el seguimiento', 'Educar [4]'],
           ],
         } },
@@ -213,7 +213,7 @@ export default {
           'Si tiene fiebre, dolor lumbar o vómito, que sugieran pielonefritis [1].',
           'Si entiende que es una sola dosis y no debe repetirla [1].',
           'Si está embarazada o lactando [1].',
-          'Si toma metoclopramida o antiácidos [1].',
+          'Si toma metoclopramida u otro procinético [1].',
           'Si los síntomas no mejoran en 48 a 72 horas [1].',
         ] },
         { subtitulo: 'Preguntas para la entrevista' },

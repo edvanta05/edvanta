@@ -38,7 +38,8 @@ No se usa en caso de [1]:
 - Enfermedad del hígado
 - Inmunodeficiencia grave o infecciones graves
 - Disminución importante de glóbulos o plaquetas no causada por la artritis
-- Enfermedad grave del riñón
+- Enfermedad moderada o grave del riñón
+- Proteínas muy bajas en la sangre, como en el síndrome nefrótico
 - Embarazo, posibilidad de embarazo sin anticoncepción eficaz y lactancia
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
@@ -64,12 +65,13 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 ## Cuidados durante el tratamiento
 
 - Te harán controles de enzimas del hígado, hemograma y presión arterial [1].
-- Evita el alcohol o redúcelo al mínimo, por el riesgo para el hígado.
+- Evita el alcohol durante el tratamiento, por el riesgo para el hígado [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
+- Si tomas warfarina u otro anticoagulante parecido, avisa: puede aumentar su efecto y hay que vigilar la coagulación [1].
 
 ## Embarazo y lactancia
 
-Está contraindicada en el embarazo porque puede causar malformaciones graves. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta que los niveles en sangre bajen lo suficiente, lo que puede tomar mucho tiempo o requerir el procedimiento de lavado. Los hombres también deben consultar si planean tener hijos. No se usa en la lactancia [1].
+Está contraindicada en el embarazo porque puede causar malformaciones graves. Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 2 años después, o hasta 11 días después si se hace el procedimiento de lavado que indica el médico. Los hombres también deben consultar si planean tener hijos. No se usa en la lactancia [1].
 
 ## Leflunomida en Colombia
 
@@ -96,7 +98,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -106,13 +108,13 @@ Es un tratamiento corto con colestiramina o carbón activado que acelera la elim
 
 ### ¿Puedo tomar alcohol con leflunomida?
 
-Conviene evitarlo o reducirlo al mínimo, porque los dos pueden afectar el hígado.
+La ficha técnica recomienda evitarlo, porque los dos pueden afectar el hígado [1].
 
 ### ¿La leflunomida se toma con metotrexato?
 
-A veces se combinan, pero la combinación exige controles más estrictos del hígado y la sangre. Lo decide el reumatólogo.
+La ficha técnica no recomienda combinarlos, porque pueden sumarse los daños al hígado y a la sangre [1]. Si tu reumatólogo decide usarlos juntos, exige controles más estrictos.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Arava 10 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/99118003/FT_99118003.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Arava 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99118003/FT_99118003.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

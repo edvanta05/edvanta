@@ -165,10 +165,10 @@ Sí. Con la dosis de levotiroxina bien ajustada, el peso responde a los mismos f
 - [Cómo evaluar consejos de alimentación para Hashimoto](/articulos/como-evaluar-consejos-de-alimentacion-para-hashimoto)
 - [Fibra y estreñimiento con hipotiroidismo](/articulos/fibra-y-estrenimiento-hipotiroidismo)
 
-## Fuentes
+## Referencias
 
-1. American Thyroid Association. Complementary and Alternative Medicine in Thyroid Disease. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/thyroid-disease-cam/)
-2. American Thyroid Association. Adult Hypothyroidism. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/hypothyroidism/)
-3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos, secciones 4.2 y 4.5. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
-4. American Thyroid Association. Thyroid Hormone Treatment. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/thyroid-hormone-treatment/)
-5. MedlinePlus en español. Levotiroxina. Consultada el 12 de diciembre de 2026. [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
+1. American Thyroid Association. Complementary and Alternative Medicine in Thyroid Disease [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/thyroid-disease-cam/)
+2. American Thyroid Association. Adult Hypothyroidism [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/hypothyroidism/)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos, secciones 4.2 y 4.5 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+4. American Thyroid Association. Thyroid Hormone Treatment [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/thyroid-hormone-treatment/)
+5. MedlinePlus en español. Levotiroxina [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); [citado 12 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)

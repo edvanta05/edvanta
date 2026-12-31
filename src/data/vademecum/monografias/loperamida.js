@@ -60,14 +60,15 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicada en [FT]:',
-    L(['Menores de 12 años.', 'Disentería aguda con sangre en las heces y fiebre alta.', 'Colitis ulcerosa aguda y colitis pseudomembranosa por antibióticos.', 'Enterocolitis por Salmonella, Shigella o Campylobacter.', 'Cuando deba evitarse frenar el peristaltismo (riesgo de íleo o megacolon tóxico).']),
-    { alerta: { tono: 'alto', titulo: 'Sobredosis y corazón', texto: 'Se han notificado prolongación del QT y del QRS, torsades de pointes, otras arritmias graves, paro cardiaco y síncope, algunos mortales, con sobredosis. La sobredosis puede desenmascarar un síndrome de Brugada [FT].' } },
+    L(['Menores de 12 años.', 'Hipersensibilidad a la loperamida o a los excipientes.', 'Disentería aguda con sangre en las heces y fiebre alta.', 'Colitis ulcerosa aguda y colitis pseudomembranosa por antibióticos.', 'Enterocolitis por Salmonella, Shigella o Campylobacter.', 'Cuando deba evitarse frenar el peristaltismo (riesgo de íleo o megacolon tóxico).']),
+    { alerta: { tono: 'alto', titulo: 'Sobredosis y corazón', texto: 'Se han notificado prolongación del QT y del QRS, torsades de pointes, otras arritmias graves, paro cardiaco y síncope, algunos mortales, con sobredosis. La sobredosis puede desenmascarar un síndrome de Brugada. Suspenderla de inmediato si hay estreñimiento, distensión abdominal o íleo, y usarla con precaución en insuficiencia hepática [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Quinidina, ritonavir, itraconazol, ketoconazol, gemfibrozilo', 'Aumentan la exposición a loperamida', 'Evitar dosis altas [FT]'],
-    ['Desmopresina', 'Interacción descrita en la ficha técnica', 'Vigilar [FT]'],
-    ['Analgésicos opioides', 'Suman efecto', 'Precaución [FT]'],
-    ['Antibióticos de amplio espectro', 'Riesgo de colitis pseudomembranosa', 'No usar si hay diarrea por antibióticos [FT]'],
+    ['Desmopresina oral', 'Triplica su concentración', 'Vigilar [FT]'],
+    ['Saquinavir', 'Puede bajar de forma importante el saquinavir', 'Evitar juntos [FT]'],
+    ['Analgésicos opioides', 'Más riesgo de estreñimiento grave y de depresión del sistema nervioso', 'Precaución [FT]'],
+    ['Antibióticos de amplio espectro', 'La loperamida puede empeorar o prolongar la diarrea que causan', 'No usar si hay diarrea por antibióticos [FT]'],
   ])],
   adversas: [
     'Frecuentes: estreñimiento (2,7 %), flatulencia (1,7 %), cefalea (1,2 %), náuseas (1,1 %) y mareo [FT].',

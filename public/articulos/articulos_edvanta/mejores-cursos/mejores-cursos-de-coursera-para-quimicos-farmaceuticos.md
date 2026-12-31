@@ -1,116 +1,141 @@
 # Los mejores cursos de Coursera para químicos farmacéuticos (2026)
 
-Coursera reúne cursos de universidades y empresas de todo el mundo, y muchos de ellos tocan temas centrales del ejercicio farmacéutico: farmacocinética, desarrollo de medicamentos, farmacovigilancia, ensayos clínicos y uso prudente de antibióticos. El problema es elegir. En esta guía seleccionamos los cursos de Coursera que más le sirven a un químico farmacéutico, a un estudiante de farmacia o a un profesional de la salud, ordenados por lo que quieres lograr.
+Para farmacia hospitalaria empieza por Clinical Pharmacokinetics y Uso prudente de antimicrobianos. Para industria, por Introduction to the Pharmaceutical Industry y Drug Development. Para datos, por un certificado de Google o Microsoft. Casi todos los cursos de farmacia están en inglés, y ninguno enseña la norma colombiana.
 
 > **En resumen**
 >
-> - Para farmacia clínica: Pharmacokinetics, Clinical Pharmacokinetics y Medication Prescribing.
-> - Para la industria: Drug Development, Drug Discovery, Drug Safety and Pharmacovigilance y las especializaciones de ensayos clínicos.
-> - Para datos: los certificados profesionales de Google Data Analytics y Microsoft Power BI Data Analyst.
-> - La mayoría de los cursos de farmacia están en inglés; varios certificados de Google tienen versión en español.
+> - Un curso en español y hecho en Colombia: Uso prudente de antimicrobianos, de la Universidad Nacional.
+> - El curso Pharmacokinetics es de descubrimiento de fármacos, no de ajuste de dosis en pacientes.
+> - Medication Prescribing trata de adultos mayores y su página no anuncia certificado.
+> - Coursera deja ver gratis el primer módulo de casi todos sus cursos.
 
-## Cómo funciona Coursera, en dos minutos
+Abrimos las páginas el 31 de diciembre de 2026. Los niveles y las duraciones son los que anuncia cada curso.
 
-Coursera ofrece cuatro tipos de programas:
+## ¿Cuánto cuesta un curso de Coursera?
 
-- **Cursos individuales:** unidades de pocas semanas sobre un tema concreto.
-- **Especializaciones:** una serie de cursos sobre el mismo tema con un proyecto final.
-- **Certificados profesionales:** programas orientados a un empleo, creados por empresas como Google, Microsoft o IBM.
-- **Títulos universitarios:** programas de pregrado y posgrado en línea.
+Desde agosto de 2025, Coursera cambió la opción de «auditar» por una vista previa: puedes hacer gratis el primer módulo de casi todos los cursos. También ofrece ayuda financiera a quien cumpla los requisitos, y mantiene algunos cursos de interés social sin costo [1].
 
-En algunos cursos individuales puedes ver parte o todo el material sin pagar; las especializaciones y los certificados profesionales funcionan por suscripción. Las condiciones cambian con frecuencia, así que revisa el precio y el acceso en Coursera antes de inscribirte.
+El resto se paga, muchas veces por suscripción mensual. Por eso conviene empezar cuando tengas tiempo de avanzar: un programa de cuatro cursos a dos horas por semana cuesta más que el mismo programa a diez.
 
-## Farmacia clínica y atención farmacéutica
+## Cursos de farmacia clínica y servicio farmacéutico
 
-| Curso | Nivel | Idioma | Para qué te sirve |
+| Curso | Nivel y tamaño | Para quién | Enlace |
 |---|---|---|---|
-| [Pharmacokinetics](/curso-de-pharmacokinetics) | Intermedio | Inglés | Entender absorción, distribución, metabolismo y eliminación con base matemática |
-| [Clinical Pharmacokinetics: Dosing and Monitoring](/curso-de-clinical-pharmacokinetics-dosing-and-monitoring) | Intermedio | Inglés | Llevar la farmacocinética al ajuste de dosis y la monitorización |
-| [Medication Prescribing](/curso-de-medication-prescribing) | Intermedio | Inglés | Revisar la prescripción con criterio, útil en conciliación y validación de órdenes |
-| [Pharmacy, Medication and Safety](/curso-de-pharmacy-medication-and-safety) | Básico | Inglés | Fundamentos de seguridad en el uso de medicamentos |
-| [Pharmacy: Dosages and Prescriptions Essentials](/curso-de-pharmacy-dosages-and-prescriptions-essentials) | Básico | Inglés | Cálculos de dosis y lectura de prescripciones |
-| [Pharmacy: Syringes, Compounding Medications and Communication](/curso-de-pharmacy-syringes-compounding-medications-and-communication) | Básico | Inglés | Preparaciones, manejo de jeringas y comunicación con el paciente |
-| [Pharmacotherapy: Understanding Biotechnology Products](/curso-de-pharmacotherapy-understanding-biotechnology-products) | Intermedio | Inglés | Biológicos y biotecnológicos, cada vez más presentes en el hospital |
+| [Clinical Pharmacokinetics: Dosing and Monitoring](/curso-de-clinical-pharmacokinetics-dosing-and-monitoring) | Intermedio, 7 módulos | Hospital: función renal y hepática, vancomicina y aminoglucósidos | [Ver](https://imp.i384100.net/vDb6Ye) |
+| [Pharmacotherapy: Understanding Biotechnology Products](/curso-de-pharmacotherapy-understanding-biotechnology-products) | 6 módulos | Quien maneja biológicos | [Ver](https://imp.i384100.net/L0rd9Z) |
+| [Medication Prescribing](/curso-de-medication-prescribing) | Avanzado, 4 horas | Revisión de medicamentos en adultos mayores | [Ver](https://imp.i384100.net/Pzkd5Y) |
+| [Pharmacy: Dosages and Prescriptions Essentials](/curso-de-pharmacy-dosages-and-prescriptions-essentials) | Principiante, 4 módulos | Auxiliares y estudiantes | [Ver](https://imp.i384100.net/rEbN5R) |
+| [Pharmacy, Medication and Safety](/curso-de-pharmacy-medication-and-safety) | Intermedio, 3 módulos | Auxiliares y regentes | [Ver](https://imp.i384100.net/QYedkA) |
+| [Pharmacy: Syringes, Compounding Medications and Communication](/curso-de-pharmacy-syringes-compounding-medications-and-communication) | Intermedio, 3 módulos | Auxiliares y regentes | [Ver](https://imp.i384100.net/jR26q5) |
 
-Si trabajas o quieres trabajar en farmacia hospitalaria, combina estos cursos con los de Edvanta (primera unidad gratis) de [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) y [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial), que trabajan con casos de pacientes colombianos. Para el día a día está la guía [Farmacocinética clínica aplicada](/guia/farmacocinetica-clinica-aplicada) de AtenFarmaClinic.
+Todos se dictan en inglés. Los tres últimos los ofrece MedCerts y están pensados para técnicos de farmacia de Estados Unidos. Sirven para practicar vocabulario y cálculos, pero las reglas de dispensación que explican no son las de Colombia.
 
-## Uso prudente de antibióticos
+¿Prefieres estudiar en español? Edvanta tiene [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) y [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial). Son pagos, con la primera unidad gratis y el certificado incluido.
 
-| Curso | Nivel | Idioma |
+## Cursos sobre antibióticos y resistencia
+
+| Curso | Idioma y nivel | Quién lo ofrece | Enlace |
+|---|---|---|---|
+| [Antibióticos: uso prudente](/curso-de-antibioticos-uso-prudente) | Español, intermedio | Universidad Nacional de Colombia | [Ver](https://imp.i384100.net/k4b2xN) |
+| [Antibiotic Stewardship](/curso-de-antibiotic-stewardship) | Inglés, avanzado, 6 horas | Stanford | [Ver](https://imp.i384100.net/gRNX0r) |
+| [Antimicrobial Resistance](/curso-de-antimicrobial-resistance) | Inglés, intermedio, 8 módulos | Universidad Técnica de Dinamarca | [Ver](https://imp.i384100.net/aN6GEZ) |
+| [The Social Dimensions of Antimicrobial Resistance](/curso-de-the-social-dimensions-of-antimicrobial-resistance) | Inglés, 4 módulos | Universidad de Ámsterdam | [Ver](https://imp.i384100.net/enBZmj) |
+
+### ¿Por qué formarse en este tema?
+
+Porque hay trabajo concreto para el farmacéutico. En Colombia, el comité de infecciones de cada IPS debe incluir un químico farmacéutico, o un regente en instituciones de baja complejidad. El químico farmacéutico también hace parte del equipo operativo [2].
+
+Además, el trabajo sirve. Una revisión Cochrane encontró evidencia de alta certeza de que estas intervenciones hospitalarias mejoran el cumplimiento de las políticas de antibióticos y acortan los tratamientos, probablemente sin aumentar las muertes [3]. Para bajarlo a tu servicio, lee sobre el [curso de stewardship farmacéutico y PROA](/articulos/curso-stewardship-farmaceutico-proa).
+
+## Cursos para la industria farmacéutica
+
+| Curso | Tamaño | Qué aprendes | Enlace |
+|---|---|---|---|
+| [Introduction to the Pharmaceutical Industry](/curso-de-introduction-to-the-pharmaceutical-industry) | 3 horas | Panorama, roles y regulación general | [Ver](https://imp.i384100.net/7Xx0Ag) |
+| [Drug Discovery](/curso-de-drug-discovery) | 9 horas | Cómo se elige una molécula candidata | [Ver](https://imp.i384100.net/OY5d7N) |
+| [Drug Development](/curso-de-drug-development) | Una semana a 10 horas | Del candidato a la aprobación | [Ver](https://imp.i384100.net/R0ad7g) |
+| [Pharmacokinetics](/curso-de-pharmacokinetics) | 3 módulos | Cómo se predice la dosis de una molécula nueva | [Ver](https://imp.i384100.net/PzkdQN) |
+| [Drug Development and Regulation](/curso-de-drug-development-and-regulation) | 5 horas | Desarrollo, primer curso de la serie de Johns Hopkins | [Ver](https://imp.i384100.net/MKjdrK) |
+| [Drug Utilization](/curso-de-drug-utilization-trends-determinants-and-consequences) | 7 horas | Por qué y cómo se usan los medicamentos | [Ver](https://imp.i384100.net/7Xx0Yy) |
+| [Comparative Effectiveness and Real-World Evidence](/curso-de-comparative-effectiveness-and-real-world-evidence) | 6 horas | Efectividad fuera del ensayo clínico | [Ver](https://imp.i384100.net/m4byQX) |
+| [Drug Safety and Pharmacovigilance](/curso-de-drug-safety-and-pharmacovigilance) | 5 horas | Seguridad y farmacovigilancia | [Ver](https://imp.i384100.net/KB9dQx) |
+
+Un dato que te ahorra dinero: los cuatro últimos son los cuatro cursos de la especialización [Drug Development and Pharmacoepidemiology](/curso-de-especializacion-drug-development-and-pharmacoepidemiology) ([ver](https://imp.i384100.net/L0rdvM)). Si te interesan dos o más, entra por la especialización. En la ficha del catálogo sus nombres son distintos: Coursera los llama «Pillar» 1 a 4.
+
+El curso [Drug Discovery and Development](/curso-de-drug-discovery-and-development) también está en nuestro catálogo, pero no pudimos comprobar su página en Coursera. Confirma que siga disponible antes de contar con él.
+
+### Ensayos clínicos y gestión de producto
+
+- [Clinical Trials: Good Clinical Practice](/curso-de-especializacion-clinical-trials-good-clinical-practice), tres cursos de Novartis.
+- [Clinical Trials Operations](/curso-de-especializacion-clinical-trials-operations), cuatro cursos de Johns Hopkins.
+- [Clinical Project Management](/curso-de-especializacion-clinical-project-management), sobre liderazgo de proyectos en entornos clínicos.
+- [Drug Development Product Management](/curso-de-especializacion-drug-development-product-management), tres cursos de la Universidad de California en San Diego.
+
+Los comparamos en la guía de [cursos de ensayos clínicos y buenas prácticas clínicas](/articulos/cursos-de-ensayos-clinicos-y-buenas-practicas-clinicas).
+
+## Cursos de calidad y seguridad del paciente
+
+- [Patient Safety](/curso-de-especializacion-patient-safety): siete cursos de Johns Hopkins, nivel principiante ([ver](https://imp.i384100.net/yZL6D3)).
+- [Quality Improvement in Healthcare](/curso-de-especializacion-quality-improvement-in-healthcare): tres cursos del Imperial College de Londres ([ver](https://imp.i384100.net/YVom5P)).
+- [Regulatory Compliance](/curso-de-especializacion-regulatory-compliance): cumplimiento en empresas, de la Universidad de Pensilvania. No trata registros sanitarios de INVIMA ([ver](https://imp.i384100.net/KB9dRN)).
+- [Six Sigma Green Belt](/curso-de-especializacion-six-sigma-green-belt): cuatro cursos de Kennesaw State, nivel intermedio ([ver](https://imp.i384100.net/6kqMaq)).
+
+## Cursos de datos para farmacéuticos
+
+| Programa | Nivel anunciado | Duración a 10 horas semanales |
 |---|---|---|
-| [Antibióticos: uso prudente](/curso-de-antibioticos-uso-prudente) | Básico | Español |
-| [Antibiotic Stewardship](/curso-de-antibiotic-stewardship) | Intermedio | Inglés |
-| [Antimicrobial Resistance](/curso-de-antimicrobial-resistance) | Intermedio | Inglés |
-| [The Social Dimensions of Antimicrobial Resistance](/curso-de-the-social-dimensions-of-antimicrobial-resistance) | Básico | Inglés |
+| [Google Data Analytics](/curso-de-certificado-profesional-de-google-data-analytics) | Principiante | 6 meses |
+| [Microsoft Power BI Data Analyst](/curso-de-certificado-profesional-de-microsoft-power-bi-data-analyst) | Principiante | 5 meses |
+| [IBM Data Analyst](/curso-de-certificado-profesional-de-ibm-data-analyst) | Principiante | 4 meses |
+| [Microsoft Business Analyst](/curso-de-certificado-profesional-de-microsoft-business-analyst) | Principiante | 3 meses |
+| [Especialización en Excel](/curso-de-especializacion-en-excel) | Principiante | 3 meses |
+| [Google Business Intelligence](/curso-de-certificado-profesional-de-google-business-intelligence) | Avanzado | 2 meses |
+| [Análisis avanzado de datos de Google](/curso-de-certificado-profesional-de-analisis-avanzado-de-datos) | Avanzado | 6 meses |
 
-Los programas de optimización de antimicrobianos (PROA) necesitan químicos farmacéuticos formados. Estos cuatro cursos cubren desde la resistencia bacteriana hasta su dimensión social; el de uso prudente está en español y es un buen punto de partida.
+El de Excel tiene doblaje al español hecho con inteligencia artificial. Los demás se dictan en inglés; varios ofrecen traducción automática. Si dudas entre herramientas, lee [para qué sirve Power BI en salud y farmacia](/articulos/power-bi-para-que-sirve-en-salud-y-farmacia).
 
-## Industria farmacéutica y desarrollo de medicamentos
+## Una ruta de cuatro meses según tu meta
 
-| Curso | Tipo | Para qué te sirve |
+| Mes | Hospital | Industria |
 |---|---|---|
-| [Introduction to the Pharmaceutical Industry](/curso-de-introduction-to-the-pharmaceutical-industry) | Curso | Panorama de cómo funciona la industria |
-| [Drug Discovery](/curso-de-drug-discovery) | Curso | Cómo se descubre una molécula candidata |
-| [Drug Development](/curso-de-drug-development) | Curso | De la molécula al medicamento aprobado |
-| [Drug Development and Regulation](/curso-de-drug-development-and-regulation) | Curso | El lado regulatorio del desarrollo |
-| [Drug Discovery and Development](/curso-de-drug-discovery-and-development) | Programa | Una mirada completa al proceso |
-| [Drug Safety and Pharmacovigilance](/curso-de-drug-safety-and-pharmacovigilance) | Curso | Seguridad de medicamentos y señales |
-| [Drug Utilization: Trends, Determinants and Consequences](/curso-de-drug-utilization-trends-determinants-and-consequences) | Curso | Estudios de utilización de medicamentos |
-| [Comparative Effectiveness and Real-World Evidence](/curso-de-comparative-effectiveness-and-real-world-evidence) | Curso | Evidencia del mundo real |
+| 1 | Uso prudente de antimicrobianos | Introduction to the Pharmaceutical Industry y Drug Discovery |
+| 2 | Clinical Pharmacokinetics | Drug Development |
+| 3 | Una farmacoterapia frecuente en tu servicio | Drug Safety and Pharmacovigilance |
+| 4 | Un proyecto con datos sin nombres de pacientes | Norma colombiana de tu área |
 
-Para trabajar en ensayos clínicos están las especializaciones [Clinical Trials: Good Clinical Practice](/curso-de-especializacion-clinical-trials-good-clinical-practice), [Clinical Trials Operations](/curso-de-especializacion-clinical-trials-operations) y [Clinical Project Management](/curso-de-especializacion-clinical-project-management). Si te atrae el lado del producto, revisa [Drug Development Product Management](/curso-de-especializacion-drug-development-product-management) y [Drug Development and Pharmacoepidemiology](/curso-de-especializacion-drug-development-and-pharmacoepidemiology).
+**Ejemplo ficticio.** Julián trabaja en un hospital de segundo nivel. Pagó un mes de Coursera, hizo Clinical Pharmacokinetics y aplicó lo aprendido a revisar cómo se registraban las horas de las muestras de vancomicina. En su entrevista siguiente no habló del certificado: mostró la tabla con el antes y el después.
 
-## Calidad, seguridad del paciente y regulación
-
-- [Patient Safety](/curso-de-especializacion-patient-safety): errores de medicación, cultura de seguridad y análisis de eventos.
-- [Quality Improvement in Healthcare](/curso-de-especializacion-quality-improvement-in-healthcare): mejora continua aplicada a servicios de salud.
-- [Regulatory Compliance](/curso-de-especializacion-regulatory-compliance): cumplimiento normativo en organizaciones.
-- [Six Sigma Green Belt](/curso-de-especializacion-six-sigma-green-belt): reducción de variación en procesos.
-
-## Datos e inteligencia de negocio
-
-Cada vez más vacantes farmacéuticas piden Excel avanzado, Power BI o SQL. Coursera tiene certificados profesionales creados por las mismas empresas que hacen las herramientas:
-
-- [Google Data Analytics](/curso-de-certificado-profesional-de-google-data-analytics) (en español, nivel básico).
-- [Google Business Intelligence](/curso-de-certificado-profesional-de-google-business-intelligence) y [Análisis Avanzado de Datos de Google](/curso-de-certificado-profesional-de-analisis-avanzado-de-datos).
-- [Microsoft Power BI Data Analyst](/curso-de-certificado-profesional-de-microsoft-power-bi-data-analyst) y [Microsoft Business Analyst](/curso-de-certificado-profesional-de-microsoft-business-analyst).
-- [IBM Data Analyst](/curso-de-certificado-profesional-de-ibm-data-analyst).
-- [Especialización en Excel](/curso-de-especializacion-en-excel).
-
-La guía [para qué sirve Power BI en salud y farmacia](/articulos/power-bi-para-que-sirve-en-salud-y-farmacia) te ayuda a decidir por dónde empezar.
-
-## Una ruta de 6 meses con Coursera y Edvanta
-
-1. **Meses 1 y 2:** Pharmacokinetics y, en paralelo, un curso de Edvanta (primera unidad gratis) de tu área, por ejemplo [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular).
-2. **Mes 3:** Antibióticos: uso prudente, en español.
-3. **Meses 4 y 5:** Drug Safety and Pharmacovigilance o Clinical Pharmacokinetics, según apuntes a industria u hospital.
-4. **Mes 6:** un certificado de datos para mostrar en tu hoja de vida.
-
-> **Contenido editorial:** Edvanta no imparte los cursos de Coursera. Algunos enlaces de las fichas pueden ser de afiliado; eso no cambia la selección. Confirma precio, idioma y certificado en Coursera.
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Coursera. Confirma precio, idioma y certificado en la plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Los cursos de Coursera son gratis?
 
-Algunos cursos individuales permiten ver parte o todo el material sin pagar. Las especializaciones, los certificados profesionales y los certificados de curso son de pago o por suscripción. Revisa las condiciones de cada curso en Coursera.
+Puedes hacer gratis el primer módulo de casi todos. Para completar el curso y recibir el certificado normalmente se paga o se pide ayuda financiera.
 
 ### ¿Hay cursos de farmacia en Coursera en español?
 
-La mayoría de los cursos de farmacia y desarrollo de medicamentos están en inglés. En español encuentras, por ejemplo, Antibióticos: uso prudente y varios certificados profesionales de Google. Los cursos propios de Edvanta están en español y con casos de Colombia.
+Pocos. El más útil es Uso prudente de antimicrobianos, dictado en español por la Universidad Nacional de Colombia. En otros cursos hay traducción automática, que puede fallar en términos técnicos. Si el idioma te frena, revisa los [cursos de inglés para profesionales de la salud](/articulos/cursos-de-ingles-para-profesionales-de-la-salud).
 
 ### ¿Un certificado de Coursera sirve para la hoja de vida?
 
-Sí, como evidencia de formación complementaria, sobre todo si viene de una universidad o de una empresa reconocida. No reemplaza el título profesional ni las certificaciones que exige la normativa para algunos cargos.
+Sí, como formación complementaria. No reemplaza el título ni la autorización para ejercer. En la profesión de químico farmacéutico, la ley colombiana exige título e inscripción [4].
 
-### ¿Qué curso de Coursera elegir si quiero trabajar en farmacovigilancia?
+### ¿Qué curso de Coursera elegir para farmacovigilancia?
 
-Empieza por Drug Safety and Pharmacovigilance y complementa con Drug Utilization. Luego busca formación sobre la normativa colombiana, porque los cursos internacionales no cubren los requisitos del INVIMA.
+Drug Safety and Pharmacovigilance para los conceptos. Después estudia cómo se reporta en Colombia con la guía de [cursos de farmacovigilancia](/articulos/cursos-de-farmacovigilancia).
 
-### ¿Coursera o Edvanta?
+### ¿Coursera o un curso colombiano?
 
-Se complementan. Coursera aporta cursos internacionales en inglés; Edvanta ofrece 61 cursos gratuitos en español con normativa y casos de Colombia, con certificado verificable opcional.
+Depende de la necesidad. Coursera es fuerte en ciencia básica, método y datos. Para trámites ante INVIMA, Buenas Prácticas de Manufactura o dispensación necesitas un curso que trabaje la norma local.
 
-## Fuentes
+## Siguiente paso
 
-- [Coursera — Cómo funcionan los cursos y los certificados](https://www.coursera.org/about)
-- [Edvanta — Recursos gratuitos para estudiantes de Química Farmacéutica](/recursos-para-estudiantes-de-quimica-farmaceutica)
+Elige un solo curso de esta página y haz hoy el primer módulo gratis. Si al terminarlo todavía te interesa, paga. Si no, cambia sin culpa. Mientras tanto puedes usar los [recursos para estudiantes de Química Farmacéutica](/recursos-para-estudiantes-de-quimica-farmaceutica) o repasar con la guía de [farmacocinética clínica aplicada](/guia/farmacocinetica-clinica-aplicada).
+
+## Referencias
+
+1. Hannan T. Introducing Coursera's new course preview experience: a more meaningful way to start learning [Internet]. Mountain View: Coursera; 2025 [citado 31 dic 2026]. Disponible en: [blog.coursera.org](https://blog.coursera.org/introducing-courseras-new-course-preview-experience/)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 2471 de 2022, por medio de la cual se adoptan los lineamientos técnicos para los Programas de Prevención, Vigilancia y Control de las Infecciones Asociadas a la Atención en Salud y de Optimización del Uso de Antimicrobianos (PROA) [Internet]. Bogotá: Minsalud; 9 dic 2022 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No.%202471%20de%202022.pdf)
+3. Davey P, Marwick CA, Scott CL, Charani E, McNeil K, Brown E, et al. Interventions to improve antibiotic prescribing practices for hospital inpatients. Cochrane Database Syst Rev. 2017;2(2):CD003543. doi: [10.1002/14651858.CD003543.pub4](https://doi.org/10.1002/14651858.CD003543.pub4). PMID: [28178770](https://pubmed.ncbi.nlm.nih.gov/28178770/).
+4. Colombia. Congreso de la República. Ley 212 de 1995, por la cual se reglamenta la profesión de Químico Farmacéutico y se dictan otras disposiciones [Internet]. Diario Oficial 42.064; 26 oct 1995 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_0212_1995.html)

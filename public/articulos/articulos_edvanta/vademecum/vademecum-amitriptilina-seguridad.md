@@ -36,7 +36,9 @@ La seguridad de Amitriptilina se lee junto a su clase (Antidepresivo tricíclico
 
 ## Advertencias y contraindicaciones
 
-Contraindicada en hipersensibilidad, infarto de miocardio reciente, cualquier bloqueo cardiaco o trastorno del ritmo, insuficiencia coronaria y uso de IMAO [1].
+Contraindicada en hipersensibilidad, infarto de miocardio reciente, cualquier bloqueo cardiaco o trastorno del ritmo, insuficiencia coronaria, uso de IMAO, enfermedad hepática grave y menores de 6 años. No se usa para depresión ni dolor en menores de 18 años [1].
+
+Prolonga el QT y puede causar arritmias e hipotensión grave; la sobredosis es una intoxicación grave. En la enuresis se hace un electrocardiograma antes de iniciar. Vigilar pensamientos o conductas suicidas, sobre todo al inicio y al cambiar la dosis. No se suspende de golpe: se retira en varias semanas. Precaución en glaucoma de ángulo estrecho, próstata, retención urinaria, convulsiones e hipertiroidismo [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -44,7 +46,14 @@ Contraindicada en hipersensibilidad, infarto de miocardio reciente, cualquier bl
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| IMAO (selegilina, moclobemida) | Síndrome serotoninérgico | Contraindicado [1] |
+| IMAO (selegilina, moclobemida) | Síndrome serotoninérgico | Contraindicado; esperar 14 días entre uno y otro, o 1 día después de la moclobemida [1] |
+| Tramadol | Convulsiones, síndrome serotoninérgico y toxicidad por opioides | No recomendado [1] |
+| Anticolinérgicos | Íleo paralítico y fiebre alta | Evitar [1] |
+| Fluconazol, terbinafina, tioridazina | Más toxicidad: síncope y torsades de pointes | No recomendado [1] |
+| Fluvoxamina | Más concentraciones de amitriptilina | Evitar [1] |
+| Fluoxetina, paroxetina, bupropión, quinidina | Mucha más concentración de amitriptilina | Valorar una dosis menor [1] |
+| Clonidina, metildopa | Menos efecto antihipertensivo | Revisar el tratamiento de la presión [1] |
+| Alcohol y otros depresores | Más sedación | Evitar o vigilar [1] |
 | Adrenalina, efedrina, fenilefrina (descongestionantes, anestésicos) | Más efecto cardiovascular | No recomendado [1] |
 | Fármacos que prolongan el QT | Arritmias | Precaución [1] |
 | Buprenorfina y otros serotoninérgicos | Síndrome serotoninérgico | Vigilar [1] |
@@ -60,6 +69,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: no se recomienda salvo que sea claramente necesario [1].
+- Final del embarazo: posible síndrome de abstinencia y síntomas anticolinérgicos en el recién nacido [1].
+- Lactancia: pasa a la leche y no se excluye el riesgo; decidir entre suspender la lactancia o el tratamiento [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -88,3 +99,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Amitriptilina](/vademecum/amitriptilina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tryptizol 25 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/37130/FT_37130.html](https://cima.aemps.es/cima/dochtml/ft/37130/FT_37130.html)

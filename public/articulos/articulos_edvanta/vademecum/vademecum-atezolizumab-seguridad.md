@@ -42,6 +42,15 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones adversas inmunomediadas: se evalúan para confirmar la causa; según la gravedad, se interrumpe el tratamiento y se administran corticoides [1].
+- Suspender de forma permanente ante cualquier reacción inmunomediada de grado 4 o de grado 3 que recurre (salvo endocrinopatías controladas con hormonas), miocarditis de grado 2 o más, y miastenia, síndrome de Guillain-Barré o meningoencefalitis de cualquier grado [1].
+- Sospecha de síndrome de Stevens-Johnson o necrólisis epidérmica tóxica: interrumpir y remitir a un especialista; si se confirma, no reiniciar [1].
+- Una enfermedad autoinmune previa puede aumentar el riesgo de reacciones inmunomediadas [1].
+- La presentación intravenosa y la subcutánea no son intercambiables: verificar la etiqueta [1].
+- Tras mejorar a grado 1 o menos, los corticoides se reducen de forma gradual durante al menos 1 mes [1].
+- Reacciones relacionadas con la perfusión [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +67,13 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 En monoterapia, los más frecuentes son el cansancio, la disminución del apetito, la erupción, las náuseas, la tos, la diarrea, la fiebre, la falta de aire, el dolor en las articulaciones y el picor [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos nueva, dolor en el pecho o falta de aire
+- Diarrea, sangre en las heces o dolor abdominal fuerte
+- Piel u ojos amarillos, orina oscura o sangrado fácil
+- Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
+- Erupción extensa, ampollas o llagas en la boca
+- Debilidad muscular, dolor en el pecho, palpitaciones o confusión
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -92,3 +108,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Atezolizumab](/vademecum/atezolizumab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tecentriq 1200 mg concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1171220001/FT_1171220001.html](https://cima.aemps.es/cima/dochtml/ft/1171220001/FT_1171220001.html)

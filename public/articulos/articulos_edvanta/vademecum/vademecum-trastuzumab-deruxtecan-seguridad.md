@@ -42,6 +42,14 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Enfermedad pulmonar intersticial o neumonitis: el paciente debe notificar de inmediato tos, disnea, fiebre o cualquier síntoma respiratorio nuevo [1].
+- Neumonitis asintomática (grado 1): interrumpir hasta que remita; sintomática (grado 2 o mayor): suspender de forma permanente [1].
+- Disfunción del ventrículo izquierdo: controlar la fracción de eyección y ajustar según la tabla de la ficha técnica [1].
+- Neutropenia, con casos mortales de neutropenia febril: hemograma antes de iniciar y antes de cada dosis; la fiebre es una urgencia [1].
+- Insuficiencia hepática moderada o grave: datos limitados o ausentes; usar con precaución [1].
+- Embarazo: puede causar daño fetal, con oligohidramnios. Descartar embarazo antes de iniciar; anticoncepción eficaz durante el tratamiento y hasta 7 meses después en mujeres y 4 meses en hombres. No amamantar hasta 7 meses después [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +66,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las náuseas, el cansancio, la caída del cabello, el vómito, el estreñimiento, la disminución de neutrófilos y glóbulos rojos, la pérdida del apetito y la diarrea [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos, falta de aire, fiebre u otros síntomas respiratorios nuevos: puede haber enfermedad pulmonar intersticial, que requiere atención urgente
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Falta de aire, hinchazón de tobillos o palpitaciones
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -92,3 +104,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Trastuzumab deruxtecán](/vademecum/trastuzumab-deruxtecan), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Enhertu 100 mg polvo para concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1201508001/FT_1201508001.html](https://cima.aemps.es/cima/dochtml/ft/1201508001/FT_1201508001.html)

@@ -1,190 +1,162 @@
-La migraña no es «un dolor de cabeza fuerte»: es un tipo de dolor de cabeza con síntomas propios, que puede venir con náuseas, vómito y sensibilidad a la luz y al sonido, y que en la mayoría de las personas se siente pulsátil en un solo lado de la cabeza. Tiene dos tratamientos distintos que conviene no confundir: el de la crisis, que se toma apenas empieza, y el preventivo, que se toma todos los días. Esta guía explica esa diferencia, cómo encontrar tus desencadenantes y por qué tomar analgésicos demasiados días a la semana termina causando más dolor de cabeza.
+El tratamiento de la migraña tiene dos partes: una para cortar la crisis y otra para tener menos crisis. No se usan igual ni con los mismos medicamentos. Aquí comparamos las opciones, quién no puede tomar cada una y cómo saber en pocas semanas si un preventivo te está sirviendo.
 
 > **En resumen**
-> - Es un tipo de dolor de cabeza que puede venir con náuseas, vómito o sensibilidad a la luz y al sonido, y que suele ser pulsátil y de un solo lado [1].
-> - Los dolores empiezan como un dolor sordo, empeoran en minutos u horas y duran de 4 a 72 horas [1].
-> - Hay migraña con aura y sin aura: el aura es un grupo de síntomas, casi siempre visuales, que avisa que el dolor viene [1].
-> - El tratamiento de la crisis se toma al primer signo; el preventivo se toma todos los días y solo funciona así [1].
-> - Tomar analgésicos más de 3 días a la semana puede causar cefaleas de rebote: dolores de cabeza que siguen reapareciendo por el consumo excesivo del analgésico [1][2].
+> - El medicamento de la crisis se toma al primer signo, no cuando el dolor ya es fuerte [1].
+> - Si un antiinflamatorio solo no basta, se le suma un triptán [2].
+> - Los triptanes están prohibidos si tuviste un infarto, una angina o un ataque cerebrovascular [3].
+> - Hay preventivos de tableta diaria y otros que se inyectan cada mes o cada tres meses [4,5].
+> - Si puedes quedar embarazada, el topiramato no debe ser tu primera opción [6].
 
-## Qué es la migraña
+## Qué es la migraña y cómo reconocerla
 
-La migraña es causada por una actividad cerebral anormal que se puede desencadenar por muchos factores. La mayoría de los expertos cree que el ataque comienza en el cerebro e involucra vías nerviosas y sustancias químicas, y que esos cambios afectan el flujo de sangre en el cerebro y en los tejidos que lo rodean [1].
+Es un dolor de cabeza que late, casi siempre de un lado, y dura de 4 a 72 horas. Suele venir con náuseas o con molestia por la luz y el ruido [1].
 
-Lo que la diferencia de un dolor de cabeza común está en el conjunto: el dolor comienza sordo y empeora en minutos u horas, se siente pulsátil o palpitante, es peor de un lado de la cabeza —con dolor detrás del ojo o en la parte de atrás de la cabeza o el cuello— y dura de 4 a 72 horas. Suele acompañarse de náuseas y vómito, sensibilidad a la luz o al sonido, cansancio, escalofríos, sudoración y pérdida del apetito [1].
+Puede ir precedida de un aura: luces en zigzag, manchas u hormigueo. Las diferencias con el dolor de tensión, los desencadenantes y qué hacer durante la crisis están en [migraña: síntomas y qué hacer](/articulos/migrana-sintomas-y-tratamiento).
 
-Las migrañas suelen aparecer por primera vez entre los 10 y los 45 años, pueden ser hereditarias y se presentan con más frecuencia en mujeres que en hombres. Algunas mujeres, pero no todas, tienen menos migrañas durante el embarazo [1]. Una migraña verdadera no es consecuencia de un tumor cerebral ni de otro problema grave, pero solo tu proveedor puede determinar si los síntomas se deben a migraña o a otra afección [1].
-
-## Síntomas de la migraña
-
-El aura aparece a menudo 10 a 15 minutos antes del dolor, aunque puede presentarse desde unos minutos hasta 24 horas antes, y no siempre antecede al dolor de cabeza [1]. Cuando hay aura, casi siempre afecta la visión:
-
-- Un punto de ceguera temporal o manchas de color [1]
-- Visión borrosa, dolor en el ojo o visión de túnel [1]
-- Ver estrellas, líneas en zigzag o luces destellantes [1]
-- Bostezos, dificultad para concentrarse, problemas para encontrar las palabras adecuadas o mareo [1]
-- Después del dolor puede quedar la «resaca migrañosa»: sensación de embotamiento mental, necesidad de dormir más y dolor de cuello [1]
-
-La debilidad, el entumecimiento y el hormigueo son mucho menos comunes en la migraña: si los tienes, tu proveedor probablemente pedirá exámenes para encontrar la causa [1].
+Es muy común. En un estudio de 19 países de América la tuvo cerca de 1 de cada 10 personas, con unos 4 días de dolor al mes [7].
 
 ## Señales de alarma: cuándo consultar
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Llama a la línea 123 o ve a urgencias** si:
 
-- El peor dolor de cabeza de tu vida: llama a la línea de emergencias [1][2]
-- Problemas del habla, de la visión o del movimiento, o pérdida del equilibrio, sobre todo si no los habías tenido antes con una migraña: es una emergencia [1][2]
-- Un dolor de cabeza que comienza de manera muy repentina o explosiva: es una emergencia [1][2]
-- Fiebre junto con el dolor de cabeza [2]
-- Dolores de cabeza más intensos al acostarte, un cambio en el patrón o en el dolor, o tratamientos que antes funcionaban y ya no sirven: pide cita con tu proveedor [1][2]
+- Es el peor dolor de cabeza de tu vida o empezó de golpe [1].
+- Te cuesta hablar, ver, moverte o mantener el equilibrio, sobre todo si nunca te había pasado [1].
+- Después de tomar un triptán sientes presión o dolor fuerte en el pecho o la garganta [3]. No tomes otra dosis.
 
-Si es una emergencia, llama a la línea 123.
+**Pide cita** si el patrón del dolor cambió, si lo que te servía dejó de servir o si duele más al acostarte [1].
 
-## Causas y factores de riesgo
+## Medicamentos para cortar la crisis
 
-- Las migrañas pueden ser hereditarias y son más frecuentes en las mujeres que en los hombres [1]
-- Desencadenantes del día a día: dormir poco o cambiar los horarios de sueño, saltarse comidas, el estrés y la ansiedad, el alcohol, la abstinencia de cafeína, el ejercicio o el estrés físico, los ruidos fuertes, las luces brillantes, los olores y perfumes, y fumar o la exposición al humo [1]
-- Los cambios en los niveles hormonales durante el ciclo menstrual o con el uso de píldoras anticonceptivas [1]
-- Algunos alimentos: chocolate, quesos curados, productos lácteos, alimentos con glutamato monosódico, alimentos con tiramina como el vino tinto, el pescado ahumado, los higos y algunas legumbres, frutas como el aguacate, el banano y los cítricos, carnes con nitratos como el tocino y los embutidos, cebolla, maní y otras nueces, y alimentos procesados, fermentados o encurtidos [1][2]
-- La migraña es un factor de riesgo de accidente cerebrovascular, y el riesgo es mayor en personas que fuman, aún más en mujeres con migraña con aura [1]
+| Grupo | Ejemplos | Quién debe evitarlo o consultar antes |
+|---|---|---|
+| Analgésico simple | [Acetaminofén](/articulos/acetaminofen-para-que-sirve) | Quien tiene enfermedad del hígado o bebe mucho alcohol |
+| Antiinflamatorios | [Ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve) | Quien tiene úlcera, enfermedad renal o embarazo |
+| Triptanes | Sumatriptán, naratriptán, eletriptán | Infarto, angina, ataque cerebrovascular, mala circulación en las piernas, presión alta moderada, grave o sin controlar, o enfermedad grave del hígado [3] |
+| Gepantes | Rimegepant | Reservado para quien no puede o no mejora con lo anterior [8] |
+| Contra las náuseas | Metoclopramida | Útil aunque no haya vómito [8]; pregunta por sus efectos en los movimientos |
 
-## Cómo se diagnostica
+El sumatriptán, el naratriptán, el eletriptán y el rimegepant tienen registro vigente en Colombia. El rizatriptán y el zolmitriptán no aparecieron en la consulta que hicimos al INVIMA el 31 de diciembre de 2026 [9].
 
-- El diagnóstico se hace con preguntas sobre los síntomas y los antecedentes de migraña en la familia, más un examen físico y neurológico completo que descarta otras causas del dolor [1]
-- No hay ningún examen específico que compruebe que un dolor de cabeza es una migraña, y en la mayoría de los casos no se necesitan exámenes especiales [1]
-- Se puede pedir una tomografía o una resonancia del cerebro si hay ciertos síntomas neurológicos con la migraña, como debilidad, problemas de memoria o pérdida del estado de alerta, sobre todo si nunca los habías tenido [1]
-- En algunos casos se hace un electroencefalograma para verificar convulsiones, o una punción lumbar [1]
-- El diario de dolor de cabeza es parte del diagnóstico y del tratamiento: anota el día y la hora en que empezó, qué comiste y bebiste en las últimas 24 horas, cuánto dormiste, qué hacías y dónde estabas justo antes, cuánto duró y qué lo alivió [2]
+### ¿Cuál funciona mejor?
 
-## Tratamiento de la migraña
+Una revisión comparó 17 medicamentos en 137 ensayos con 89.445 personas. El eletriptán fue el que más quitó el dolor a las dos horas; le siguieron el rizatriptán, el sumatriptán y el zolmitriptán. Los cuatro superaron a medicamentos más nuevos, como el rimegepant [10].
 
-No existe una cura específica para la migraña. El objetivo es tratar los síntomas de inmediato y prevenir los ataques evitando o cambiando los factores desencadenantes [1]. Son dos tratamientos distintos y conviene no confundirlos:
+Eso no significa que el más nuevo sobre. El rimegepant es una salida para quien no puede usar triptanes o no mejoró con ellos [8].
 
-**Tratamiento de la crisis.** Se toma al primer signo del ataque, porque eso puede hacer que el dolor sea menos grave. Incluye hidratarse, descansar en una habitación tranquila y oscura, ponerse un paño frío en la cabeza, evitar el cigarrillo, el café y el alcohol, y tratar de dormir [1][2].
+### Cómo se combinan
 
-**Medicamentos para la crisis.** Los analgésicos de venta libre ayudan sobre todo cuando la migraña es leve. Si no sirven, hay medicamentos con fórmula médica que incluyen aerosoles nasales, supositorios o inyecciones; el grupo que más se usa son los triptanes. Otros medicamentos tratan las náuseas y el vómito, solos o junto con los anteriores [1].
+La guía del Colegio Americano de Médicos, de 2025, recomienda sumar un triptán al antiinflamatorio cuando este no alcanza. Con el acetaminofén también se puede, aunque con pruebas más débiles [2]. Si un triptán no te sirve, vale la pena ensayar otro [8].
 
-**Tratamiento preventivo.** Si las migrañas son frecuentes, el proveedor puede recetar medicamentos para reducir la cantidad de ataques. Hay que tomarlos todos los días para que sean efectivos, y puede ser necesario probar más de uno antes de dar con el que mejor funciona en tu caso [1][2].
+**Lo que no se recomienda:** opioides, como el tramadol, ni ergotamina para la crisis [8]. Si ya usas ergotamina, no la mezcles con un triptán; está contraindicado. Tampoco se usa un triptán con antidepresivos del grupo IMAO ni en las dos semanas después de dejarlos [3]. Cuenta siempre qué antidepresivo tomas.
 
-**Cambios en el estilo de vida.** Dormir lo suficiente y a la misma hora, no saltarse comidas y evitar los alimentos que son tus desencadenantes, manejar el estrés, bajar poco a poco la cafeína, dejar de fumar y, si hay sobrepeso, bajar de peso [1][2].
+### Cuenta los días, no las pastillas
 
-**La trampa del abuso de analgésicos.** Tomar analgésicos más de 3 días a la semana de forma regular puede producir cefaleas de rebote: dolores de cabeza que siguen reapareciendo por el consumo excesivo del propio analgésico. Si necesitas analgésicos más de 3 días a la semana, es motivo para hablar con tu proveedor, no para subir la dosis [1][2].
+El mismo analgésico puede mantener el dolor. Se sospecha cuando, por tres meses o más, usas acetaminofén o antiinflamatorios 15 días al mes, o triptanes, ergotamina, opioides o combinaciones 10 días al mes [8]. Márcalos en el calendario del celular. Si te acercas, pide cita para hablar de un preventivo.
 
-## Medicamentos para la migraña
+## Medicamentos para prevenir las crisis
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+No quitan el dolor del momento. Buscan que tengas menos días malos.
 
-### Analgésicos de venta libre para la crisis
+| Grupo | Ejemplos | Lo que debes saber |
+|---|---|---|
+| Para la presión | Propranolol | No se usa si tienes asma, EPOC o el pulso muy lento [11] |
+| Anticonvulsivo | Topiramato | Riesgo para el bebé en el embarazo; exige anticoncepción muy eficaz [8] |
+| Antidepresivo | Amitriptilina | Puede dar sueño y boca seca [12] |
+| Bloqueador del calcio | Flunarizina | No se usa si tienes o tuviste depresión repetida, o Parkinson [13] |
+| Bloqueadores del CGRP | Galcanezumab (inyección), atogepant (tableta) | Desde 4 días de migraña al mes. Raras veces causan alergias graves, incluso días después [4,14] |
+| Bloqueador del CGRP | Rimegepant | Prevención de la migraña episódica con 4 o más crisis al mes [15] |
+| Toxina botulínica tipo A | Aplicada por neurología | Solo en migraña crónica: 15 días o más de dolor al mes, 8 de ellos con migraña [5] |
 
-Ayudan sobre todo cuando la migraña es leve. Demasiado naproxeno, ibuprofeno o ácido acetilsalicílico puede irritar el estómago o dañar los riñones, y demasiado acetaminofén puede dañar el hígado; tomarlo junto con alcohol aumenta ese riesgo [1][2].
+Los usos de la ficha europea pueden ser distintos a los aprobados en Colombia; tu médico se guía por el registro del INVIMA.
 
-- [Acetaminofén: para qué sirve, dosis máxima y riesgos para el hígado](/articulos/acetaminofen-para-que-sirve)
-- [Ibuprofeno: para qué sirve, dosis y precauciones](/articulos/ibuprofeno-para-que-sirve)
-- [Naproxeno: para qué sirve y en qué se diferencia del ibuprofeno](/articulos/naproxeno-para-que-sirve)
-- Ácido acetilsalicílico
+### ¿Por qué se discute cuál va primero?
 
-### Medicamentos con fórmula médica para cortar la crisis
+El CGRP es una sustancia que participa en la crisis. Los bloqueadores del CGRP nacieron para la migraña; los demás preventivos se crearon para otras enfermedades. La Sociedad Americana de Cefalea dice desde 2024 que pueden usarse de entrada [16], y la francesa coincide [6].
 
-Es el grupo que más se usa. Vienen en aerosol nasal, supositorio o inyección, además de pastillas. Algunos medicamentos para la migraña contraen los vasos sanguíneos: si tienes enfermedad del corazón o riesgo de ataque cardíaco, consúltalo antes con tu proveedor [1].
+La guía británica pide que antes hayan fallado tres preventivos [8]. El precio pesa en esa decisión. En tu EPS puede pasar algo parecido, así que deja constancia de lo que ya probaste, por cuánto tiempo y por qué lo dejaste.
 
-- Triptanes
+### Topiramato y embarazo
 
-### Preventivos que se toman todos los días
+En hijos de mujeres que usaron topiramato en el embarazo se han visto posibles problemas del desarrollo. Por eso está contraindicado en el embarazo y ya no se propone como primera opción en mujeres que pueden quedar embarazadas [6]. También puede quitarles efecto a algunos anticonceptivos hormonales [17].
 
-Son grupos de medicamentos que también se usan para la presión arterial, las convulsiones o la depresión, además de los que bloquean el péptido relacionado con el gen de la calcitonina (CGRP). Solo funcionan si se toman a diario [1].
+Si lo tomas y crees que estás embarazada, llama hoy a tu médico. No lo suspendas de golpe sin hablar con él.
 
-- Betabloqueadores
-- Bloqueadores de los receptores de angiotensina
-- Bloqueadores de los canales de calcio
-- Anticonvulsivos
-- Antidepresivos
-- Bloqueadores del CGRP
+El valproato, otro anticonvulsivo, exige las mismas precauciones [6]. Para la crisis durante el embarazo, la guía británica ofrece primero acetaminofén [8].
 
-### Otros tratamientos preventivos
+### Migraña con aura y anticonceptivos
 
-Las inyecciones de toxina botulínica tipo A pueden ayudar a reducir los ataques en personas seleccionadas, cuando ocurren más de 15 días al mes [1].
+Si tienes aura, díselo a quien te formula el anticonceptivo. La guía británica no recomienda ofrecer de rutina los que combinan estrógeno y progestágeno [8].
 
-- Toxina botulínica tipo A
+## Cómo saber si el preventivo está funcionando
 
-## Migraña: el tratamiento en Colombia
+- Anota los días de dolor y los días de analgésico desde un mes antes de empezar.
+- Con los bloqueadores del CGRP, la revisión suele hacerse a los 3 meses [4]. La meta británica es la mitad de crisis en la migraña episódica y un 30 % menos en la crónica [8].
+- Con cualquier preventivo, la guía pide revisar a los 3 a 6 meses si todavía hace falta [8].
 
-En Colombia, la migraña se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+«No se me quitó del todo» no es un fracaso. Pasar de diez días malos a cinco cambia un mes entero.
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+## Conseguir el tratamiento en Colombia
 
-## Vivir con la migraña
-
-- Lleva un diario del dolor de cabeza y revísalo con tu proveedor: es la mejor forma de encontrar tus desencadenantes y tu patrón, y de construir el plan de tratamiento [1][2].
-- Trata la crisis apenas empiece: hidrátate, busca una habitación tranquila y oscura, pon un paño frío en la cabeza, evita el café, el cigarrillo y el alcohol, y trata de dormir [2].
-- Cuenta tus días de analgésico: más de 3 días a la semana de forma regular es la puerta de la cefalea de rebote [1][2].
-- Si fumas, dejarlo importa el doble: la migraña es un factor de riesgo de accidente cerebrovascular y fumar lo aumenta, aún más en mujeres con aura [1].
-- Si tomas píldoras anticonceptivas y tienes migrañas, coméntalo con tu proveedor: las que contienen estrógeno suman riesgo de accidente cerebrovascular [1][2].
-
-## Si cuidas a alguien con migraña
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Durante la crisis, lo útil es lo simple: silencio, oscuridad, agua y dejar dormir. Y ayudar a llevar el diario, que es lo que después cambia el tratamiento [1][2].
-
-## Prevención y detección temprana
-
-- Conocer tus desencadenantes y evitarlos es la base de la prevención, y para eso sirve el diario del dolor de cabeza [1][2].
-- Dormir y hacer ejercicio con regularidad, no saltarse comidas y practicar manejo del estrés ayudan a tener menos ataques [1][2].
-- Algunas personas encuentran alivio con la riboflavina o el magnesio: pregunta a tu proveedor si son adecuados para ti. Los remedios de hierbas no están regulados, así que consúltalos antes [1].
-- Si estás embarazada o podrías estarlo, habla con tu proveedor: algunos medicamentos para la migraña no deben usarse en el embarazo ni en la lactancia [1][2].
+- Un diario de tres meses con días de dolor, analgésicos y ausencias al trabajo es tu mejor respaldo ante la EPS.
+- Pide que la historia clínica diga «migraña episódica» o «migraña crónica». De eso depende a qué medicamento puedes acceder.
+- Si te formulan por MIPRES, un tratamiento sucesivo se entrega con una sola prescripción, sin autorización nueva cada mes [18].
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevé mi diario: cuántas crisis tuve, cuánto duraron y qué las alivió.
-- [ ] Conté cuántos días a la semana tomé analgésicos.
-- [ ] Anoté si el patrón o el tipo de dolor cambió, o si el tratamiento que me servía dejó de servir.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿Cuántos días de dolor y de analgésico tuve el último mes?
+- [ ] ¿Puedo usar triptanes con mi corazón y mi presión?
+- [ ] ¿Qué tomo primero y qué hago si a las dos horas sigo igual?
+- [ ] ¿Me conviene un preventivo? ¿Cuándo sabremos si sirve?
+- [ ] ¿Mis anticonceptivos son seguros con mi migraña y con este medicamento?
+- [ ] ¿Qué cambio si quiero un embarazo?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Comunidad de migraña](/comunidades/migrana): personas que comparten cómo organizan su diario y sus crisis.
+- [Contigo Alto Costo](/contigo/alto-costo): orientación de químicos farmacéuticos si usas un medicamento de alto costo.
+- [Comunidad de salud mental](/comunidades/salud-mental): el dolor que vuelve cansa, y hablarlo ayuda.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de migraña](/comunidades/migrana).** Para llevar un diario de crisis útil, separar los desencadenantes reales de los mitos y preparar la consulta cuando el dolor es frecuente.
-- **[Comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio).** Para la ansiedad y el insomnio que pueden acompañar una enfermedad crónica: herramientas y acompañamiento con reglas claras.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con migraña? En el curso de [Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta aprendes la farmacología de las enfermedades neurológicas y sus tratamientos, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Problemas farmacoterapéuticos](/guia/problemas-farmacoterapeuticos) y el [vademécum de Edvanta](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta médica. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿En qué se diferencia una migraña de un dolor de cabeza común?
+### ¿Puedo tomar un triptán todos los días?
 
-En el conjunto: el dolor comienza sordo y empeora en minutos u horas, se siente pulsátil, es peor de un lado de la cabeza y dura de 4 a 72 horas, y suele venir con náuseas, vómito o sensibilidad a la luz y al sonido. Algunas personas además tienen aura, un grupo de síntomas casi siempre visuales que avisa que el dolor viene [1].
+No. Usarlo 10 días o más al mes puede volver el dolor casi diario [8]. Si lo necesitas tan seguido, hace falta un preventivo.
 
-### ¿Qué son las cefaleas de rebote?
+### ¿El preventivo es para siempre?
 
-Son dolores de cabeza que siguen reapareciendo por el consumo excesivo de analgésicos. Pueden presentarse si tomas analgésicos más de 3 días a la semana de manera regular. Si necesitas tomarlos tan seguido, comunícate con tu proveedor [1][2].
+No necesariamente. La guía británica pide revisar entre los 3 y los 6 meses si sigue siendo necesario [8]. No lo dejes sin hablar con tu médico, porque algunos se retiran poco a poco.
 
-### ¿Cuándo se toma un preventivo?
+### ¿Los medicamentos nuevos son mejores?
 
-Cuando las migrañas son frecuentes; MedlinePlus menciona que si ocurren más de dos veces por semana el proveedor puede recomendar un medicamento diario. El objetivo es reducir la frecuencia y la gravedad de las crisis, y hay que tomarlo todos los días para que sea efectivo [1].
+Para cortar la crisis, varios triptanes quitaron el dolor en más personas que el rimegepant [10]. Para prevenir, los bloqueadores del CGRP igualan o superan a los de siempre y se toleran bien, según la Sociedad Americana de Cefalea [16].
 
-### ¿La migraña se cura?
+### ¿Hay algo sin fórmula que ayude a prevenir?
 
-No existe una cura específica. El objetivo es tratar los síntomas de inmediato y prevenir los ataques evitando o cambiando los desencadenantes. Cada persona responde distinto: algunas necesitan poco o ningún tratamiento y otras requieren varios medicamentos [1].
+A algunas personas les sirven la riboflavina o el magnesio. Consúltalo antes, sobre todo si estás en embarazo o tomas otros medicamentos [1].
 
-## Fuentes
+### ¿Sirve la toxina botulínica para cualquier migraña?
 
-1. MedlinePlus en español. Migraña (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000709.htm)
-2. MedlinePlus en español. Manejo de las migrañas en el hogar (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000420.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+No. En la migraña episódica no se ha demostrado que funcione; se reserva para la crónica cuando otros preventivos fallaron [5].
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Migraña; [revisado el 11 feb 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000709.htm)
+2. Qaseem A, Tice JA, Etxeandia-Ikobaltzeta I, Wilt TJ, Harrod CS, Cooney TG, et al. Pharmacologic Treatments of Acute Episodic Migraine Headache in Outpatient Settings: A Clinical Guideline From the American College of Physicians. Ann Intern Med. 2025;178(4):571-578. doi: [10.7326/ANNALS-24-03095](https://doi.org/10.7326/ANNALS-24-03095). PMID: [40096690](https://pubmed.ncbi.nlm.nih.gov/40096690/).
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imigran Neo 50 mg comprimidos (sumatriptán) [Internet]. Madrid: AEMPS; actualizada en agosto de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/66406/FT_66406.html)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Emgality 120 mg solución inyectable en pluma precargada (galcanezumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1181330001/FT_1181330001.html)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Botox 100 unidades allergan, polvo para solución inyectable (toxina botulínica tipo A) [Internet]. Madrid: AEMPS; actualizada en octubre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63194/FT_63194.html)
+6. Moisset X, Demarquay G, de Gaalon S, Roos C, Donnet A, Giraud P, et al. Migraine treatment: Position paper of the French Headache Society. Rev Neurol (Paris). 2024;180(10):1087-1099. doi: [10.1016/j.neurol.2024.09.008](https://doi.org/10.1016/j.neurol.2024.09.008). PMID: [39406556](https://pubmed.ncbi.nlm.nih.gov/39406556/).
+7. Lisicki M, Muñoz-Cerón J, Sarmento EM, Ribeiro AP, Dantas ACA, do Prado LL, et al. Pan-American migraine prevalence: Findings from the Americas' migraine observatory study (AMIGOS). Cephalalgia. 2026;46(3):3331024261420837. doi: [10.1177/03331024261420837](https://doi.org/10.1177/03331024261420837). PMID: [41789851](https://pubmed.ncbi.nlm.nih.gov/41789851/).
+8. National Institute for Health and Care Excellence (NICE). Headaches in over 12s: diagnosis and management. Clinical guideline CG150 [Internet]. London: NICE; 2012, actualizada en 2025 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/cg150/chapter/Recommendations)
+9. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+10. Karlsson WK, Ostinelli EG, Zhuang ZA, Kokoti L, Christensen RH, Al-Khazali HM, et al. Comparative effects of drug interventions for the acute management of migraine episodes in adults: systematic review and network meta-analysis. BMJ. 2024;386:e080107. doi: [10.1136/bmj-2024-080107](https://doi.org/10.1136/bmj-2024-080107). PMID: [39293828](https://pubmed.ncbi.nlm.nih.gov/39293828/).
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Propranolol accord 40 mg comprimidos recubiertos con película EFG (propranolol) [Internet]. Madrid: AEMPS; actualizada en mayo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/77175/FT_77175.html)
+12. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Amitriptilina; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682388-es.html)
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Sibelium 5 mg comprimidos (flunarizina) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2021 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/55352/FT_55352.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aquipta 60 mg comprimidos (atogepant) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1231750003/FT_1231750003.html)
+15. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Vydura 75 mg liofilizado oral (rimegepant) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1221645002/FT_1221645002.html)
+16. Charles AC, Digre KB, Goadsby PJ, Robbins MS, Hershey A. Calcitonin gene-related peptide-targeting therapies are a first-line option for the prevention of migraine: An American Headache Society position statement update. Headache. 2024;64(4):333-341. doi: [10.1111/head.14692](https://doi.org/10.1111/head.14692). PMID: [38466028](https://pubmed.ncbi.nlm.nih.gov/38466028/).
+17. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Topiramato; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a697012-es.html)
+18. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)

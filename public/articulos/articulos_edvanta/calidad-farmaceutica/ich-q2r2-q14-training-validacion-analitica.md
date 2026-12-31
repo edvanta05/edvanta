@@ -1,113 +1,174 @@
 ---
 title: "ICH Q2(R2)/Q14 Training: validación y desarrollo de métodos analíticos"
-meta_title: "ICH Q2(R2)/Q14 Training: materiales oficiales de validación analítica"
-meta_description: "Materiales oficiales de ICH sobre Q2(R2) y Q14: el marco armonizado actual para validación y desarrollo de procedimientos analíticos. Gratis."
+meta_title: "Validación de métodos analíticos con ICH Q2(R2) y Q14"
+meta_description: "Validación de métodos con ICH Q2(R2) y Q14 para químicos farmacéuticos: qué cambia, siete módulos oficiales, un caso y curso para hacer el protocolo."
 slug: "/articulos/ich-q2r2-q14-training-validacion-analitica"
 canonical: "https://edvanta.co/articulos/ich-q2r2-q14-training-validacion-analitica"
 category: "Calidad farmacéutica"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-08-14"
-date_modified: "2026-10-28"
-reading_time: "7 minutos"
-og_title: "ICH Q2(R2)/Q14 Training: guía del recurso"
-og_description: "El marco armonizado actual para validación y desarrollo de métodos analíticos, explicado con los materiales oficiales de ICH."
+date_modified: "2026-12-31"
+reading_time: "6 minutos"
+og_title: "Validación de métodos analíticos con ICH Q2(R2) y Q14"
+og_description: "Validación de métodos con ICH Q2(R2) y Q14 para químicos farmacéuticos: qué cambia, siete módulos oficiales, un caso y curso para hacer el protocolo."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Calidad farmacéutica](/articulos?categoria=calidad-farmaceutica) > ICH Q2(R2)/Q14 Training
-
-**Categoría:** Calidad farmacéutica
-**Autor:** Edvanta · Equipo editorial
-**Publicación:** 14 de agosto de 2026
-**Tiempo de lectura:** 7 minutos
-
 # ICH Q2(R2)/Q14 Training: validación y desarrollo de métodos analíticos
 
-Para un químico farmacéutico que quiera Control de Calidad, Validaciones Analíticas, Desarrollo Analítico o I+D, este probablemente sea uno de los recursos más importantes de toda la formación regulatoria gratuita. ICH publicó los materiales oficiales de capacitación de Q2(R2) y Q14, que representan el marco armonizado actual para la validación y el desarrollo de procedimientos analíticos.
+ICH Q2(R2) dice cómo validar un método analítico y Q14 dice cómo desarrollarlo [1,2]. El ICH publicó siete módulos de formación para aplicarlas juntas [3]. Aquí ves qué cambia, qué se valida en cada caso y cómo estudiarlas con provecho.
 
-> **Aviso editorial:** Este artículo ofrece orientación educativa. El material es de acceso abierto; verifica siempre la información en el sitio oficial de ICH.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- decir qué se demuestra en una identidad, una impureza y una valoración;
+- explicar por qué la robustez va antes de la validación;
+- escoger entre enfoque mínimo y ampliado;
+- ubicar lo que exige la norma colombiana.
 
-1. [Qué son Q2(R2) y Q14](#que-son)
-2. [Qué incluyen los materiales de capacitación](#que-incluyen)
-3. [Por qué son importantes](#por-que-importantes)
-4. [Para quién es](#para-quien)
-5. [Formato y certificación](#formato)
-6. [Cómo aprovecharlo](#como-aprovechar)
-7. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Las dos guías se adoptaron el 1 de noviembre de 2023 [1,2].
+> - Se aplican a métodos de liberación y estabilidad de productos comerciales [1].
+> - El enfoque mínimo o tradicional sigue siendo válido: Q14 no obliga a usar el ampliado [2].
+> - Para escribir y ejecutar un protocolo te sirve el [curso de validación de métodos analíticos](/curso-de-validacion-de-metodos-analiticos) de Edvanta: 20 horas, COP 120.000 en Colombia si compras al inscribirte o en los primeros 7 días. Certificado de educación informal incluido y primera unidad sin costo.
 
-## Qué son Q2(R2) y Q14
+## ¿Qué se valida en cada tipo de método?
 
-Son dos guías de ICH que definen el marco analítico armonizado:
+**Tabla 1.** Características que normalmente se demuestran, según Q2(R2) [1].
 
-- **ICH Q2(R2) – Validation of Analytical Procedures.** La guía de validación de procedimientos analíticos, revisada para alinearse con el enfoque de Q14. Define los parámetros de validación: especificidad, exactitud, precisión, linealidad, rango, límites de detección y cuantificación, robustez, entre otros.
-- **ICH Q14 – Analytical Procedure Development.** La guía de desarrollo de procedimientos analíticos, que introduce el enfoque de Quality by Design aplicado a la analítica: definición del perfil de desempeño del método, evaluación de riesgos y estrategia de control analítico.
+| Característica | Identidad | Impureza cuantitativa | Impureza, ensayo límite | Valoración o potencia |
+|---|---|---|---|---|
+| Especificidad | Sí | Sí | Sí | Sí |
+| Respuesta (modelo de calibración) | No | Sí | No | Sí |
+| Límite inferior del rango | No | Cuantificación | Detección | No |
+| Exactitud | No | Sí | No | Sí |
+| Precisión | No | Sí | No | Sí |
 
-Juntas representan el estándar actual que las agencias esperan ver en los expedientes de registro y en los laboratorios de control de calidad.
+Léela por columnas. Si alguien pide límite de detección en una valoración, pregunta para qué lo va a usar.
 
-## Qué incluyen los materiales de capacitación
+## ¿Qué números recomienda la guía?
 
-ICH publicó los materiales oficiales del grupo de trabajo IWG (Implementation Working Group) de Q2(R2)/Q14, que incluyen presentaciones y material de apoyo diseñados para explicar cómo implementar ambas guías. Es formación de fuente primaria: el contenido lo preparan los expertos que redactaron las guías.
+**Tabla 2.** Datos recomendados por Q2(R2) [1].
 
-## Por qué son importantes
+| Prueba | Recomendación |
+|---|---|
+| Linealidad | Mínimo cinco concentraciones repartidas en el rango |
+| Exactitud | Por ejemplo, tres concentraciones con tres réplicas |
+| Repetibilidad | Mínimo nueve determinaciones en el rango, o seis al 100 % |
+| Precisión intermedia | Días, analistas y equipos, según el uso |
+| Límite de detección | Señal/ruido de 3:1 |
+| Límite de cuantificación | Señal/ruido de al menos 10:1 |
 
-- **Son el marco actual.** Cualquier validación analítica que se presente hoy ante una agencia se evalúa contra este marco.
-- **Conectan validación con desarrollo.** Q14 introduce el desarrollo basado en riesgo; Q2(R2) define cómo validar lo desarrollado. Entender la conexión es la diferencia entre copiar un protocolo y diseñar una estrategia analítica.
-- **Aplican a toda la industria.** No importa si trabajas en QC, I+D, estabilidad o desarrollo: los métodos analíticos son el lenguaje común del control de calidad.
+Antes de empezar debe existir un **protocolo** con el propósito del método, las características y los criterios de aceptación. Al final, un informe [1]. Un criterio escrito después de ver los datos no es un criterio.
 
-## Para quién es
+## ¿Dónde quedó la robustez?
 
-- **QC (Control de Calidad):** el marco de validación que aplicas todos los días.
-- **Analytical Development:** el enfoque de Q14 para desarrollar métodos robustos.
-- **Validaciones:** cómo se integra la validación analítica en el sistema de calidad.
-- **Estabilidad:** los métodos que respaldan los estudios de estabilidad.
-- **I+D:** el puente entre desarrollo de producto y control analítico.
+En el desarrollo. La guía dice que se evalúa normalmente antes del estudio de validación [1]. La razón es práctica: si un cambio pequeño de pH mueve el resultado, conviene saberlo cuando todavía puedes ajustar el método.
 
-## Formato y certificación
+Los datos de robustez obtenidos en el desarrollo pueden usarse como parte de la validación, sin repetirlos [2].
 
-Son materiales oficiales de capacitación de ICH, gratuitos y de acceso abierto. No se anuncian como certificación profesional: su valor está en el contenido técnico de fuente primaria.
+## ¿Enfoque mínimo o ampliado?
 
-## Cómo aprovecharlo
+**Tabla 3.** Los dos caminos de Q14 [2].
 
-1. **Estúdialo con las guías a la mano.** Los materiales explican las guías; tener el texto oficial de Q2(R2) y Q14 como referencia facilita el estudio.
-2. **Aplícalo a un método real.** Si trabajas en laboratorio, usa el material para revisar la estrategia de validación de un método existente.
-3. **Úsalo para preparar entrevistas.** Poder hablar de perfil de desempeño del método, evaluación de riesgos analíticos y parámetros de Q2(R2) demuestra nivel técnico real.
+| | Mínimo | Ampliado |
+|---|---|---|
+| Qué incluye | Atributo, tecnología, estudios de desempeño y procedimiento escrito | Lo anterior, más evaluación de riesgos, experimentos y una estrategia de control |
+| Documento clave | El procedimiento | El perfil analítico objetivo (ATP) |
+| Para qué sirve | Un método adecuado a su uso | Lo mismo, con más flexibilidad para cambios |
+
+El **ATP** responde una pregunta sencilla: ¿qué tan bien tiene que medir este método para que yo pueda decidir? Escribirlo cuesta media página y evita discusiones de meses.
+
+## ¿Qué enseñan los siete módulos?
+
+Se publicaron en julio de 2025 [3]:
+
+1. Presentación general de las dos guías.
+2. Fundamentos de Q2(R2).
+3. Aplicaciones prácticas de Q2(R2).
+4. Consideraciones generales de Q14: enfoques, ATP, riesgo, robustez y estrategia de control.
+5. Condiciones establecidas y manejo de cambios.
+6. Métodos multivariados.
+7. Casos de ejemplo.
+
+Si trabajas en control de calidad de rutina, haz 2, 3 y 7. Si desarrollas o transfieres métodos, no te saltes el 4 ni el 5.
+
+## ¿Rige en Colombia?
+
+Cada autoridad decide desde cuándo aplica una guía del ICH. La Comisión Europea la aplica desde el 14 de junio de 2024 y la FDA desde el 7 de marzo de 2024 [4]. El INVIMA participa en el ICH como observador [5].
+
+En el país, los laboratorios de control de calidad de medicamentos siguen la **Resolución 3619 de 2013** [6]. Tres puntos suyos que se preguntan en auditoría:
+
+- los métodos de farmacopea se consideran validados, pero el laboratorio confirma que sirven para su producto (16.3);
+- la aptitud del sistema se comprueba antes de analizar (16.4);
+- un cambio importante en el método, la fórmula o la síntesis exige revalidar (16.6) [6].
+
+## Caso docente: el método que solo le salía a Marta
+
+*Caso ficticio, creado para enseñar.*
+
+**Situación.** Un método de valoración por HPLC pasó la validación con Marta. En rutina, con otros dos analistas, la aptitud del sistema falla una de cada cuatro veces.
+
+**La revisión.** La precisión intermedia se hizo con dos días y una sola analista. El tiempo de sonicación no estaba escrito: Marta lo sabía de memoria.
+
+**La solución.** Se estudia el efecto del tiempo de sonicación, se fija un rango en el procedimiento y se repite la precisión intermedia con dos analistas y dos equipos.
+
+**Qué enseña el caso.** Validar con una sola persona demuestra que esa persona es buena, no que el método lo sea.
+
+## Autoevaluación
+
+**1.** ¿Cuántas concentraciones, como mínimo, para evaluar linealidad?
+
+**2.** ¿Es obligatorio presentar un ATP?
+
+**3.** Transfieres un método a otro laboratorio. ¿Qué opciones da la guía?
+
+**Respuestas.** 1: Cinco. 2: No. Es propio del enfoque ampliado, que es opcional. 3: Revalidar en parte o por completo, comparar muestras representativas, o ambas cosas; si no se hace, hay que justificarlo.
 
 ## Preguntas frecuentes
 
-### ¿Los materiales son gratuitos?
+### ¿La formación del ICH tiene costo?
 
-Sí. ICH publicó los materiales de capacitación de Q2(R2)/Q14 de acceso abierto en su sitio.
+No. Los materiales se descargan de su página [3]. Están en inglés.
 
-### ¿Otorgan certificado?
+### ¿Un método de farmacopea se valida?
 
-No se anuncia certificación. Son materiales oficiales de capacitación.
+No desde cero. Se verifica que funcione con tu producto y tus condiciones. Si lo adaptas para otro uso, sí se valida para ese uso [6].
 
-### ¿Necesito experiencia en analítica?
+### ¿El coeficiente de correlación basta para demostrar linealidad?
 
-Es recomendable tener fundamentos de química analítica y de validación antes de estudiarlos.
+No. La guía pide además la gráfica, el intercepto y la pendiente, y aconseja mirar los residuos [1]. Un r alto puede esconder una curva.
 
-### ¿Están en español?
+### ¿Dónde practico con casos?
 
-El material oficial de ICH está en inglés.
+En la capacitación de Edvanta en [validación de métodos analíticos](/curso-de-validacion-de-metodos-analiticos). Cuesta COP 120.000 en los primeros 7 días y dura 20 horas. El certificado es de educación informal y la primera unidad se ve sin costo. Si estás empezando, primero sirve el curso de [control de calidad de medicamentos](/curso-de-control-de-calidad-de-medicamentos).
 
-### ¿Dónde accedo?
+## Lista de verificación de un protocolo
 
-En el sitio oficial de ICH: [ich.org](https://www.ich.org/news/ich-q2r2q14-iwg-training-materials-now-available-ich-website).
+- [ ] Propósito del método y atributo que mide
+- [ ] Características que aplican, según la tabla 1
+- [ ] Criterios de aceptación escritos antes de los ensayos
+- [ ] Número de réplicas igual al de la rutina, o justificado
+- [ ] Más de un analista y más de un día
+- [ ] Robustez estudiada y documentada
+- [ ] Qué se hará si un criterio no se cumple
 
----
+## Para seguir aprendiendo
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. Este recurso es oficial de ICH y de acceso abierto.
+- Capacitación: [buenas prácticas de laboratorio](/curso-de-buenas-practicas-de-laboratorio-bpl).
+- Lecturas: [ICH Q8, Q9 y Q10](/articulos/ich-q8-q9-q10-training-programme) y [módulos de calidad de la FDA](/articulos/fda-pharmaceutical-quality-training-modules).
 
-**Referencias:**
+## Aviso editorial
 
-[1] ICH. *Q2(R2)/Q14 IWG Training Materials*.
+Contenido educativo para profesionales y estudiantes. No reemplaza el protocolo de tu laboratorio ni la norma vigente. Edvanta no representa al ICH.
 
-## Fuentes y recursos
+## Referencias
 
-- [ich.org](https://www.ich.org/news/ich-q2r2q14-iwg-training-materials-now-available-ich-website)
-
-Enlaces consultados para esta guía. Verifica siempre la versión vigente del documento o de la ficha técnica.
+1. International Council for Harmonisation. ICH harmonised guideline: validation of analytical procedures Q2(R2) [Internet]. Ginebra: ICH; 2023 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf)
+2. International Council for Harmonisation. ICH harmonised guideline: analytical procedure development Q14 [Internet]. Ginebra: ICH; 2023 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/ICH_Q14_Guideline_2023_1116.pdf)
+3. International Council for Harmonisation. Q2(R2)/Q14: validation of analytical procedures and analytical procedure development: training material [Internet]. Ginebra: ICH; 2025 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/training-materials/q2-r2-q14-training/)
+4. International Council for Harmonisation. Q2(R2): validation of analytical procedures: estado de la guía y aplicación por autoridad [Internet]. Ginebra: ICH; 2026 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/guidelines/q2/)
+5. International Council for Harmonisation. Members and observers: INVIMA, Colombia [Internet]. Ginebra: ICH; 2026 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/members-observers/)
+6. Colombia. Ministerio de Salud y Protección Social. Resolución 3619 de 2013, por la cual se expide el Manual de Buenas Prácticas de Laboratorio de Control de Calidad de Productos Farmacéuticos y su guía de evaluación [Internet]. Bogotá: Minsalud; 2013 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_3619_2013.htm)

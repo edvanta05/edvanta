@@ -61,13 +61,14 @@ export default crearMonografia({
     'En la sarna común, una segunda dosis en las 2 semanas siguientes solo se considera si aparecen lesiones nuevas o la exploración parasitológica es positiva. La sarna profusa y costrosa puede necesitar una segunda dosis [FT].',
   ],
   contraindicaciones: [
-    'Contraindicada solo en hipersensibilidad [FT].',
+    'Contraindicada solo en hipersensibilidad. No se ha establecido su seguridad en niños de menos de 15 kg [FT].',
     { alerta: { tono: 'alto', titulo: 'Loa loa', texto: 'En personas con muchas microfilarias de Loa loa se han descrito encefalopatías tras el tratamiento [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Piel y sistema nervioso', texto: 'Se han notificado síndrome de Stevens-Johnson y necrólisis epidérmica tóxica: suspender y no volver a usarla. También baja del nivel de conciencia y coma sin infección por Loa loa [FT].' } },
     { alerta: { tono: 'medio', titulo: 'No previene', texto: 'No es un tratamiento profiláctico de la filariasis ni de la estrongiloidosis. En inmunodeprimidos puede persistir la infección tras una dosis única [FT].' } },
   ],
   interacciones: ['No se han realizado estudios de interacción [FT].'],
   adversas: ['Frecuentes: dolor abdominal, diarrea, náuseas, vómitos, elevación de transaminasas, leucopenia y linfadenopatía, según la indicación [FT].'],
-  embarazo: [L(['Embarazo: en unas 300 embarazadas tratadas en campañas contra la oncocercosis no se observaron anomalías congénitas ni abortos asociados, pero los datos son limitados [FT].'])],
+  embarazo: [L(['Embarazo: en unas 300 embarazadas tratadas en campañas contra la oncocercosis no se observaron anomalías congénitas ni abortos asociados, pero los datos son limitados [FT].', 'Embarazo: es tóxica para la reproducción en animales; usarla solo si está estrictamente indicada [FT].', 'Lactancia: pasa a la leche en pequeña cantidad; solo si el beneficio supera el riesgo, y esperar 1 semana después del parto [FT].'])],
   evidencia: [
     'Su ficha técnica restringe el uso a infecciones diagnosticadas y marca un plazo de 4 semanas para valorar la curación de la sarna [FT].',
     { triangulo: {

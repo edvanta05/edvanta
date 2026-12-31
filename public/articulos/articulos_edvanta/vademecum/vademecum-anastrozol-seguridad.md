@@ -43,6 +43,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- No debe emplearse en mujeres premenopáusicas [1].
+- Puede reducir la densidad mineral ósea y aumentar el riesgo de fractura: evaluar la densidad ósea al inicio y después de forma protocolizada en mujeres con osteoporosis o riesgo de padecerla [1].
+- Evitar la administración junto con tamoxifeno o con terapias que incluyan estrógenos [1].
+- Precaución en insuficiencia hepática moderada o grave y en insuficiencia renal grave [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +63,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son los sofocos, el cansancio, el dolor y la rigidez de las articulaciones, el dolor de cabeza, las náuseas y la erupción [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fractura con un golpe leve
+- Erupción extensa, ampollas o hinchazón de la cara
+- Piel u ojos amarillos
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -92,3 +101,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Anastrozol](/vademecum/anastrozol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Arimidex 1 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/61286/FT_61286.html](https://cima.aemps.es/cima/dochtml/ft/61286/FT_61286.html)

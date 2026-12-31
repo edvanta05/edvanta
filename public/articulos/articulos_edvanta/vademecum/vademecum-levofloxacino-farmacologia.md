@@ -38,13 +38,13 @@ Dentro de Antibióticos de uso ambulatorio y hospitalario, Levofloxacino se dist
 
 ## Farmacoquímica y farmacodinamia
 
-El levofloxacino es el enantiómero levógiro del ofloxacino. Se usa como hemihidrato: C18H20FN3O4·½H2O, con peso molecular de 370,38 [2].
+El levofloxacino es el enantiómero levógiro del ofloxacino. Se usa como hemihidrato: C18H20FN3O4·½H2O, con peso molecular de 370,38 [1].
 
-El átomo de flúor y el grupo piperazínico aumentan la penetración en gramnegativos y la afinidad por la ADN girasa [1].
+El átomo de flúor y el grupo piperazínico aumentan la penetración en gramnegativos y la afinidad por la ADN girasa [2].
 
 Inhibe la ADN girasa (topoisomerasa II) y la topoisomerasa IV, enzimas que controlan el superenrollamiento y la separación del ADN. El complejo fármaco-enzima-ADN bloquea la replicación y activa la muerte celular [1,2].
 
-Es bactericida y su efecto depende de la concentración. Cubre gramnegativos, Streptococcus pneumoniae, atípicos y algunas enterobacterias; no cubre Pseudomonas de forma confiable [1].
+Es bactericida y su efecto depende de la concentración. Cubre gramnegativos, Streptococcus pneumoniae, atípicos y algunas enterobacterias; no cubre Pseudomonas de forma confiable [2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,13 +52,13 @@ Es bactericida y su efecto depende de la concentración. Cubre gramnegativos, St
 
 | Parámetro | Valor |
 | --- | --- |
-| Absorción | Oral, rápida y casi completa [1] |
-| Concentración máxima | 1 a 2 horas [1] |
-| Unión a proteínas | 24 a 38 % [1] |
-| Metabolismo | Mínimo; se elimina principalmente sin cambios [1] |
-| Semivida | 6 a 8 horas [1] |
-| Eliminación | Renal, por filtración y secreción tubular [1] |
-| Insuficiencia renal | Requiere ajuste según el aclaramiento [1] |
+| Absorción | Oral, rápida y casi completa [2] |
+| Concentración máxima | 1 a 2 horas [2] |
+| Unión a proteínas | 24 a 38 % [2] |
+| Metabolismo | Mínimo; se elimina principalmente sin cambios [2] |
+| Semivida | 6 a 8 horas [2] |
+| Eliminación | Renal, por filtración y secreción tubular [2] |
+| Insuficiencia renal | Requiere ajuste según el aclaramiento [2] |
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 
@@ -98,3 +98,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Levofloxacino](/vademecum/levofloxacino), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Levofloxacin tablet, film coated (etiqueta de la FDA con recuadro de advertencia sobre reacciones adversas graves) [Internet]. Bethesda (MD): NLM; [actualizado 9 nov 2026; citado 17 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Levofloxacino Cinfa 500 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/75614/FT_75614.html](https://cima.aemps.es/cima/dochtml/ft/75614/FT_75614.html)

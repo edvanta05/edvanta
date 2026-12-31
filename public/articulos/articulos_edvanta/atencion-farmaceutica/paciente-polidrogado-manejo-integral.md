@@ -1,279 +1,243 @@
 ---
 title: "Paciente polimedicado: estrategias de manejo farmacoterapéutico integral"
-meta_title: "Paciente polimedicado: manejo farmacoterapéutico integral"
-meta_description: "Estrategias para el manejo del paciente polimedicado: criterios de prescripción inapropiada, desprescripción, simplificación y seguimiento farmacoterapéutico."
+meta_title: "Paciente polimedicado: manejo integral paso a paso"
+meta_description: "Paciente polimedicado para químicos farmacéuticos: cinco pasos para ordenar la lista, detectar cascadas, priorizar qué retirar y simplificar horarios."
 slug: "/articulos/paciente-polidrogado-manejo-integral"
 canonical: "https://edvanta.co/articulos/paciente-polidrogado-manejo-integral"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico revisando la medicación de un paciente polimedicado para simplificar su tratamiento"
-og_title: "Paciente polimedicado: manejo farmacoterapéutico integral"
-og_description: "Guía completa para el manejo del paciente polimedicado: desprescripción, simplificación y seguimiento."
+og_title: "Paciente polimedicado: manejo integral paso a paso"
+og_description: "Paciente polimedicado para químicos farmacéuticos: cinco pasos para ordenar la lista, detectar cascadas, priorizar qué retirar y simplificar horarios."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Paciente polimedicado
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico revisando la medicación de un paciente polimedicado para simplificar su tratamiento](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Paciente polimedicado: estrategias de manejo farmacoterapéutico integral
 
-La polimedicación —generalmente definida como el uso de 5 o más medicamentos de forma crónica— afecta a más del 40% de los adultos mayores de 65 años. Lejos de ser un problema exclusivamente numérico, la polimedicación se asocia con un mayor riesgo de interacciones, reacciones adversas, prescripción en cascada, deterioro funcional y hospitalizaciones evitables [1].
+Al paciente polimedicado se le maneja con una revisión ordenada: saber qué toma de verdad, unir cada medicamento con su motivo, buscar efectos adversos tratados con otra pastilla, decidir qué se queda y qué se retira con el médico, y simplificar los horarios. La meta no es llegar a un número. Es que cada medicamento tenga una razón vigente.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Ordenar una lista larga por problema de salud y no por nombre.
+- Reconocer cuatro cascadas de prescripción con respaldo en estudios.
+- Priorizar un solo cambio por vez y proponerlo por escrito.
+- Reducir el número de momentos de toma sin cambiar el tratamiento de fondo.
 
-1. [Definición y magnitud](#definición-y-magnitud)
-2. [Polimedicación apropiada vs. inapropiada](#polimedicación-apropiada-vs-inapropiada)
-3. [Cascada de prescripción](#cascada-de-prescripción)
-4. [Criterios de prescripción inapropiada](#criterios-de-prescripción-inapropiada)
-5. [Desprescripción: principios y proceso](#desprescripción)
-6. [Simplificación de la pauta](#simplificación-de-la-pauta)
-7. [Caso clínico](#caso-clínico)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - La definición más usada es tomar cinco o más medicamentos al día, pero no hay consenso: una revisión encontró 138 definiciones [1].
+> - Cerca de la mitad de los adultos mayores estudiados en el mundo cumple esa condición, con enormes diferencias entre países [2].
+> - En una muestra de 400 mayores que viven en la comunidad en Manizales, el 31 % tomaba de cinco a nueve [3].
+> - Revisar mejora la calidad de la prescripción. El efecto sobre hospitalizaciones es incierto y parece depender de hacer *seguimiento* [4,5].
 
-## Definición y magnitud
+## ¿Cuándo es un problema tomar muchos medicamentos?
 
-| Término | Definición |
+Una persona con falla cardiaca, diabetes y fibrilación auricular puede necesitar siete u ocho. Eso es polifarmacia *apropiada*. El problema aparece cuando uno de ellos no tiene motivo, repite a otro, hace daño o la persona no logra tomarlo.
+
+El número sirve para decidir a quién revisar primero. En un análisis de estudios de 56 países, cada medicamento adicional se asoció con un 4 % más de riesgo de hospitalización y un 5 % más de muerte [2]. Es una *asociación*: quien toma más medicamentos suele estar más enfermo. No prueba que quitar uno baje el riesgo en esa misma proporción.
+
+**Tabla 1.** ¿A quién revisar primero?
+
+| Señal | Por qué |
 |---|---|
-| Polimedicación | Uso de ≥5 medicamentos de forma crónica |
-| Polimedicación mayor | Uso de ≥10 medicamentos |
-| Polimedicación apropiada | Múltiples medicamentos con indicación, efectividad y seguridad demostradas |
-| Polimedicación inapropiada | Medicamentos innecesarios, inefectivos, inseguros o que el paciente no usa |
+| Diez o más medicamentos | Más interacciones y más pasos que pueden fallar |
+| Caída, confusión o desmayo reciente | Puede ser un efecto adverso |
+| Salida del hospital hace menos de un mes | Hay cambios que nadie ha unido |
+| Tres o más médicos que formulan | Cada uno ve una parte |
+| Riñón enfermo o peso muy bajo | Dosis habituales pueden ser altas |
+| Dice «ya no sé para qué es esta» | Falta un motivo o una explicación |
 
-**Datos epidemiológicos:**
-- Prevalencia en >65 años: 40-50%
-- Prevalencia en >80 años: >60%
-- Cada medicamento adicional aumenta el riesgo de RAM en 10%
-- El 20% de los ingresos hospitalarios en ancianos se relacionan con RAM
-- El 50% de estos ingresos son prevenibles
+*Elaboración propia para organizar el trabajo. No es una escala validada.*
 
-## Polimedicación apropiada vs. inapropiada
+> **El riñón decide media lista.** En el adulto mayor con muchos medicamentos conviene dominar la función renal. El [curso de farmacología renal](/curso-de-farmacologia-renal) de Edvanta estudia diuréticos, hiperpotasemia, la combinación de AINE con IECA o ARA-II y el ajuste de dosis. Son 20 horas para químicos farmacéuticos, COP 100.000 en los primeros 7 días y COP 143.000 después, con certificado de educación informal. Abre gratis la primera unidad antes de comprar.
 
-No toda polimedicación es inadecuada. Un paciente con insuficiencia cardíaca, diabetes, hipertensión y fibrilación auricular puede necesitar legítimamente 8-10 medicamentos. El problema surge cuando se añaden fármacos sin indicación clara, sin evaluar la relación beneficio-riesgo o sin revisar periódicamente la necesidad de cada uno.
+## Paso 1. ¿Qué toma de verdad?
 
-### Señales de polimedicación inapropiada
+Se empieza con la bolsa completa: fórmulas, venta libre, gotas, cremas, suplementos y plantas. La técnica está en [conciliación medicamentosa](/articulos/conciliacion-medicamentosa).
 
-- Medicamentos sin indicación documentada
-- Medicamentos sin fecha de revisión o fin
-- Duplicidades terapéuticas
-- Dosis inapropiadas para la edad o función renal
-- Medicamentos que tratan efectos adversos de otros medicamentos (cascada)
-- Medicamentos que el paciente no toma o no puede tomar
-- Medicamentos de beneficio dudoso en la expectativa de vida del paciente
+Dos preguntas revelan más que la lista: «¿Cuáles se salta?» y «¿Cuál siente que le cae mal?».
 
-## Cascada de prescripción
+## Paso 2. ¿Cómo se ordena la lista?
 
-La cascada de prescripción ocurre cuando un efecto adverso de un medicamento se interpreta como una nueva condición médica y se prescribe otro fármaco para tratarlo, en lugar de reconocer y manejar el efecto adverso original.
+Por *problema de salud*, no por orden alfabético. Así saltan a la vista tres cosas:
 
-### Ejemplo clásico
+- **Medicamento sin problema.** Nadie sabe por qué está.
+- **Problema sin medicamento.** Quizá falta un tratamiento.
+- **Problema con tres medicamentos.** Puede ser correcto, o una duplicidad.
 
-| Paso | Evento | Problema |
-|---|---|---|
-| 1 | Se prescribe AINE para artrosis | Indicación apropiada |
-| 2 | AINE eleva la presión arterial | Efecto adverso conocido |
-| 3 | Se diagnostica "hipertensión de novo" | Error: es efecto del AINE |
-| 4 | Se prescribe antihipertensivo | Cascada: tratar efecto adverso con otro fármaco |
-| 5 | Antihipertensivo produce edema | Nuevo efecto adverso |
-| 6 | Se prescribe diurético | Segunda cascada |
+Para cada uno se responden las preguntas de necesidad, efectividad y seguridad. Si necesitas registrar los hallazgos, usa la [clasificación de PRM y RNM](/articulos/clasificacion-prm-rnm-ejemplos-clinicos).
 
-**Solución:** Reconocer que la HTA es efecto del AINE. Retirar AINE o sustituir por alternativa. La PA probablemente se normalizará sin necesidad de antihipertensivo.
+## Paso 3. ¿Hay una cascada de prescripción?
 
-### Otras cascadas frecuentes
+Una cascada empieza cuando un efecto adverso se toma por una enfermedad nueva y se trata con otro medicamento. Una revisión de 2026 reunió 84 reacciones adversas distintas que pueden iniciarla [6].
 
-| Medicamento inicial | Efecto adverso | Diagnóstico erróneo | Medicamento en cascada |
+**Tabla 2.** Cuatro cascadas estudiadas
+
+| Empieza con | Aparece | Termina en | Qué mostró el estudio |
 |---|---|---|---|
-| IECA | Tos | Bronquitis | Antitusivos, antibióticos |
-| Metoclopramida | Parkinsonismo | Enfermedad de Parkinson | Levodopa |
-| Antipsicóticos | Acatisia | Ansiedad | Benzodiacepinas |
-| Diuréticos | Hiperuricemia | Gota | Alopurinol |
-| IBP crónico | Hipomagnesemia | Calambres | Suplementos de magnesio |
+| Calcioantagonista (amlodipino) | Hinchazón de tobillos | Diurético de asa | En 90 días lo recibió el 1,4 %, frente al 0,7 % con otro antihipertensivo [7] |
+| Antiinflamatorio | Presión alta | Antihipertensivo nuevo | Mayor probabilidad de iniciarlo (OR 1,66) [8] |
+| Metoclopramida | Temblor, rigidez | Levodopa | Tres veces más probabilidad (OR 3,04) [9] |
+| Inhibidor de colinesterasa para demencia | Escape de orina | Antimuscarínico para la vejiga | Descrita en personas con demencia; se oponen entre sí [10] |
 
-## Criterios de prescripción inapropiada
+*OR: razón de probabilidades. Son estudios observacionales: muestran asociación, no el caso de tu paciente.*
 
-### Criterios de Beers
+La pregunta que las descubre es de calendario: **«¿Qué medicamento empezó, o subió de dosis, antes de este síntoma?»**. Ponle fecha a cada inicio. Si el orden encaja, se propone al médico revisar el primero antes de sostener el segundo.
 
-Los criterios de Beers, actualizados periódicamente por la American Geriatrics Society, identifican medicamentos potencialmente inapropiados en adultos mayores [2].
+## Paso 4. ¿Qué se retira y en qué orden?
 
-| Categoría | Ejemplos |
+El protocolo más citado tiene cinco pasos: reunir los medicamentos y sus motivos, valorar el riesgo global de la persona, comparar beneficio y daño de cada uno, priorizar y retirar con vigilancia [11].
+
+Se prioriza lo que tiene **peor relación entre beneficio y daño** y **menor riesgo de síntomas al dejarlo** [11]. Un suplemento sin motivo sale rápido. Una benzodiacepina de años es más importante, pero necesita un plan lento.
+
+Tres reglas de seguridad:
+
+1. **Uno por vez.** Si algo cambia, sabrás a qué se debe.
+2. **Nada de golpe sin confirmarlo.** Las benzodiacepinas no se suspenden bruscamente en quien probablemente tiene dependencia física [12]. Hay más grupos en esa situación; están en [criterios de Beers y desprescripción](/articulos/farmacos-geriatricos-criterios-beers).
+3. **La velocidad la fija quien formula**, según la respuesta de la persona. Desconfía de las tablas de porcentajes que sirven para todos.
+
+### ¿Y si el paciente no quiere?
+
+La mayoría sí quiere. En 40 estudios con 10.816 participantes, el 84 % de los pacientes dejaría alguno de sus medicamentos si el médico le dice que es posible [13]. Lo que asusta es sentirse abandonado. Ayuda decir: «Vamos a probar sin este. Si lo necesita, lo volvemos a poner».
+
+## Paso 5. ¿Cómo se simplifican los horarios?
+
+Simplificar viene *después* de retirar lo que sobra. Las estrategias son unir horarios, usar formas de acción prolongada, preferir combinaciones en una tableta y unificar vías [14].
+
+En hogares geriátricos de Australia, un farmacéutico encontró algo por simplificar en el 65 % de los residentes. Bajó un poco el número de momentos de toma, sin cambios en caídas, hospitalizaciones ni calidad de vida [15]. Es una mejora de comodidad, y para quien cuida vale mucho.
+
+**Tabla 3.** Antes de unir dos tomas, revisa
+
+| Pregunta | Ejemplo |
 |---|---|
-| Medicamentos a evitar en todos los ancianos | Benzodiacepinas de vida media larga, AINE en IRC, antihistamínicos de primera generación |
-| Medicamentos a evitar en ciertas condiciones | IECA en hiperpotasemia, antipsicóticos en demencia |
-| Medicamentos a usar con precaución | Aspirina en prevención primaria >70 años, IBP >8 semanas sin indicación |
+| ¿Se estorban? | Levotiroxina separada al menos dos horas del calcio [16] |
+| ¿Se puede partir o triturar? | Las formas de liberación prolongada suelen no poderse |
+| ¿La combinación permite ajustar? | Si la dosis aún cambia, conviene esperar |
+| ¿Está cubierta y disponible? | Un cambio que no se entrega es una omisión |
 
-### Criterios STOPP/START
+Las barreras para tomarlos bien se trabajan en [adherencia terapéutica](/articulos/adherencia-terapeutica-intervenciones-efectivas).
 
-Los criterios STOPP (Screening Tool of Older Persons' Prescriptions) identifican prescripciones potencialmente inapropiadas. Los criterios START (Screening Tool to Alert to Right Treatment) identifican omisiones de medicamentos indicados [3].
+## Caso docente: doce medicamentos y una caída
 
-**Ejemplos STOPP:**
-- AINE con antiagregante sin gastroprotección
-- Benzodiacepinas >4 semanas
-- IBP a dosis plena >8 semanas
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-**Ejemplos START:**
-- Estatina en diabetes con riesgo cardiovascular
-- IECA en insuficiencia cardíaca sistólica
-- Calcio + vitamina D en osteoporosis
+Mujer de 82 años, vive sola. Se cayó hace dos semanas al ir al baño de noche. Toma enalapril, hidroclorotiazida, metformina, atorvastatina, ácido acetilsalicílico, omeprazol, lorazepam hace cinco años, sertralina hace tres, calcio con vitamina D, acetaminofén, lágrimas artificiales y un multivitamínico. No ha tenido infarto ni ACV.
 
-## Desprescripción
+**Lo que encuentra la farmacéutica**
 
-La desprescripción es el proceso de retirada planificada y supervisada de medicamentos inapropiados, con el objetivo de reducir la carga farmacoterapéutica y mejorar los resultados en salud [4].
-
-### Proceso de desprescripción en 5 pasos
-
-| Paso | Acción | Pregunta clave |
+| Hallazgo | Razonamiento | Propuesta al médico |
 |---|---|---|
-| 1 | Identificar todos los medicamentos | ¿Qué toma realmente el paciente? |
-| 2 | Evaluar cada medicamento | ¿Sigue siendo necesario, efectivo y seguro? |
-| 3 | Priorizar medicamentos a desprescribir | ¿Cuál tiene peor relación beneficio-riesgo? |
-| 4 | Planificar la retirada | ¿Cómo reducir gradualmente? ¿Qué monitorizar? |
-| 5 | Monitorizar y documentar | ¿Aparecen síntomas de retirada o rebote? |
+| Lorazepam y caída | Las benzodiacepinas se asocian con caídas y deterioro cognitivo [12] | Prioridad 1. Plan gradual y apoyo para el sueño |
+| Presión de pie sin medir | Dos antihipertensivos y una caída nocturna | Medirla acostada y de pie esta semana |
+| Ácido acetilsalicílico sin infarto previo | *Iniciarlo* desde los 60 años para prevenir el primero no da beneficio neto [17]. Con sertralina puede aumentar el sangrado [18] | Prioridad 2. Valorar si continúa |
+| Omeprazol | Protege mientras use el anterior | Decidir *después* del punto 2 |
+| Sertralina sin control hace años | No se sabe si aún la necesita | Valorar el ánimo. No tocarla al tiempo con el lorazepam |
+| Multivitamínico | Sin motivo | Acordar con ella si lo deja |
 
-### Medicamentos candidatos a desprescripción
+**El plan.** Un solo cambio de fondo este mes: el lorazepam, con el ritmo que ordene el médico. Llamada a la semana y control al mes. El omeprazol no se retira primero: sería quitar la protección y dejar el riesgo.
 
-| Grupo | Razón |
-|---|---|
-| IBP sin indicación | Uso crónico sin justificación; riesgo de infecciones, déficit B12 |
-| Benzodiacepinas >4 semanas | Dependencia, caídas, deterioro cognitivo |
-| Antidepresivos sin seguimiento | Uso prolongado sin reevaluación |
-| AINE en ancianos | Riesgo renal, cardiovascular, digestivo |
-| Estatinas en prevención primaria >75 años | Beneficio incierto |
-| Antipsicóticos en demencia | Aumento de mortalidad, ACV |
-| Suplementos sin déficit documentado | Costo, riesgo de efectos adversos |
+**Un mes después.** La primera reducción fue pequeña y la toleró: duerme parecido y no se ha caído. El retiro completo tomará meses. El médico suspendió el ácido acetilsalicílico y agendó la revisión del omeprazol.
 
-### Protocolo de retirada gradual
+**Qué enseña.** En un mes solo salió un medicamento, y está bien. El logro fue empezar por lo que podía volver a tumbarla.
 
-La retirada brusca de muchos fármacos produce síndrome de retirada o efecto rebote. Se recomienda:
+## ¿Qué se puede esperar de la revisión?
 
-- **Benzodiacepinas:** reducir 10-25% de la dosis cada 1-2 semanas
-- **Antidepresivos:** reducir 25% cada 4 semanas (más lento con paroxetina, venlafaxina)
-- **Corticosteroides:** reducción gradual según duración del tratamiento
-- **Betabloqueantes:** reducir 50% cada 3-4 días
-- **IBP:** reducir dosis 50% una semana; luego días alternos; luego suspender
+Sé honesto con el equipo y con el paciente:
 
-## Simplificación de la pauta
+- La revisión Cochrane de 2023 concluye que no está claro si estas intervenciones logran una mejoría clínica importante [4].
+- En personas que viven en su casa, el trabajo conjunto de farmacéutico y médico mejoró la calidad de la prescripción, la adherencia y el costo. No redujo caídas, muertes ni hospitalizaciones [19].
+- En hospitalizados, 24 ensayos mostraron 8 % menos reingresos. Con dos o más contactos con el paciente, 15 % [5].
 
-La simplificación busca reducir la complejidad del régimen terapéutico sin modificar la estrategia farmacológica.
+La conclusión práctica es una: la revisión sin seguimiento rinde poco. Agenda el segundo contacto antes de terminar el primero.
 
-| Estrategia | Ejemplo |
-|---|---|
-| Reducir número de tomas diarias | Pasar de 3 tomas a 1-2 tomas |
-| Usar combinaciones a dosis fijas | Amlodipino/valsartán en lugar de dos comprimidos |
-| Ajustar horarios a la rutina del paciente | Todas las tomas en desayuno y cena |
-| Sistemas personalizados de dosificación (SPD) | Pastillero semanal preparado por farmacia |
-| Formas de liberación prolongada | Metformina XR en lugar de metformina convencional |
+## ¿Cómo se escribe la propuesta al médico?
 
-## Caso clínico
+> «Señora de 82 años, caída hace dos semanas. Toma lorazepam hace cinco años. Propongo valorar un retiro gradual con el esquema que usted defina. Yo la llamo cada semana y le informo sueño, ansiedad y mareo. ¿Está de acuerdo?»
 
-**Paciente:** Mujer de 82 años, vive sola, hija ayuda los fines de semana.
+Una propuesta, un motivo, un compromiso tuyo y una pregunta. Seis hallazgos en la misma carta suelen terminar sin respuesta.
 
-**Medicación actual (12 fármacos):**
-- Enalapril 20 mg/día (HTA)
-- Hidroclorotiazida 25 mg/día (HTA)
-- Metformina 850 mg/12 h (DM2)
-- Atorvastatina 40 mg/día (dislipidemia)
-- AAS 100 mg/día (prevención CV)
-- Omeprazol 20 mg/día (gastroprotección)
-- Lorazepam 2 mg/noche (insomnio, desde hace 5 años)
-- Sertralina 50 mg/día (ánimo bajo, desde hace 3 años)
-- Calcio + vitamina D (osteoporosis)
-- Paracetamol 1 g a demanda (dolor lumbar)
-- Lágrimas artificiales (sequedad ocular)
-- Suplemento multivitamínico (automedicación)
+## Autoevaluación
 
-**Evaluación:**
+1. Un hombre con metoclopramida hace tres meses empieza con temblor y le formulan levodopa. ¿Qué preguntas?
+2. ¿Por qué no se retira primero el omeprazol en el caso?
+3. Una paciente toma nueve medicamentos, todos con motivo, bien tolerados y al día. ¿Qué haces?
 
-| Medicamento | Necesidad | Efectividad | Seguridad | Recomendación |
-|---|---|---|---|---|
-| Enalapril + HCTZ | Sí | PA 148/82 (no controlada) | K+ normal | Mantener; valorar ajuste |
-| Metformina | Sí | HbA1c 7.4% | FG 52 mL/min | Mantener; dosis adecuada |
-| Atorvastatina 40 mg | Dudosa (prevención primaria, 82 años) | LDL 85 | Segura | Valorar reducir a 20 mg o suspender |
-| AAS 100 mg | Dudosa (prevención primaria, 82 años) | - | Riesgo hemorrágico | Valorar suspender |
-| Omeprazol | Sí (con AAS) | Efectivo | Riesgo con uso crónico | Mantener mientras tome AAS |
-| Lorazepam 2 mg | No (insomnio crónico, 5 años) | Dependencia | Caídas, deterioro cognitivo | Desprescribir (reducción gradual) |
-| Sertralina 50 mg | Reevaluar | Sin seguimiento | Segura | Reevaluar indicación; si no es necesaria, desprescribir |
-| Calcio + vitamina D | Sí | Densitometría: osteoporosis | Seguro | Mantener |
-| Paracetamol | Sí | Efectivo | Seguro | Mantener |
-| Lágrimas artificiales | Sí | Efectivas | Seguras | Mantener |
-| Multivitamínico | No | Sin déficit documentado | Costo innecesario | Suspender |
-
-**Plan de desprescripción priorizado:**
-1. Suspender multivitamínico (innecesario)
-2. Reducir lorazepam: 2 mg → 1.5 mg (2 semanas) → 1 mg (2 semanas) → 0.5 mg (2 semanas) → suspender
-3. Reevaluar sertralina con su médico
-4. Valorar con su médico: reducir atorvastatina a 20 mg y suspender AAS (prevención primaria en >80 años)
-5. Resultado: de 12 a 8-9 medicamentos
+**Respuestas.** 1: Qué empezó antes. Es una posible cascada y se avisa al médico. 2: Porque protege del sangrado mientras siga el ácido acetilsalicílico. 3: Nada que quitar. Simplificas horarios si se puede y programas la próxima revisión.
 
 ## Preguntas frecuentes
 
-### ¿Desprescribir no es dejar de tratar?
+### ¿Polifarmacia y polimedicado son lo mismo?
 
-No. Desprescribir es retirar medicamentos que ya no son necesarios, son inseguros o no son efectivos. Es una intervención terapéutica positiva que reduce la carga de medicación y previene daños. No es abandono terapéutico, es optimización.
+En la práctica, sí. «Polifarmacia» nombra la situación y «polimedicado» a la persona. En Colombia también se oye «polidrogado», pero conviene evitarlo: se presta a confusión y puede ofender.
 
-### ¿Cómo convenzo al paciente de que deje un medicamento?
+### ¿Cada cuánto se revisa?
 
-Con comunicación empática y basada en evidencia. Explicar el balance beneficio-riesgo actual (no el del momento de la prescripción). Muchos pacientes aceptan reducir medicación cuando comprenden que puede mejorar su calidad de vida.
+No encontramos un plazo único con buena evidencia. Una vez al año es un mínimo razonable. Se adelanta tras una hospitalización, una caída, un diagnóstico nuevo o un medicamento nuevo.
 
-### ¿Qué hago si el médico no acepta la desprescripción?
+### ¿Qué listas de apoyo existen?
 
-Documentar la recomendación con la evidencia que la sustenta. Respetar la decisión del prescriptor. Programar una reevaluación. La relación colaborativa se construye con el tiempo y con intervenciones de calidad.
+Las más conocidas son Beers y STOPP/START. También hay criterios acordados por expertos de Colombia, Argentina y España: 33, con alternativas de tratamiento. Todavía falta medir su efecto en la salud [20].
 
-## Video recomendado
+### ¿El farmacéutico puede suspender un medicamento?
 
-**"Desprescripción en la práctica: cómo retirar medicamentos de forma segura"** — Video que explica el proceso de desprescripción paso a paso, con ejemplos de benzodiacepinas, IBP y estatinas.
+En la farmacia, no. Detecta, propone y hace seguimiento. El cambio lo ordena quien formula, y la persona decide con la información completa.
 
-**"Cascada de prescripción: cómo reconocerla y detenerla"** — Casos clínicos reales de cascada de prescripción, con análisis de cómo se produjeron y cómo se resolvieron.
+### ¿Qué curso sirve para atender polimedicados?
 
-## Conclusión
+Conviene una capacitación en farmacología por sistemas y otra en función renal. Empieza por el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin, sigue con [farmacología renal](/curso-de-farmacologia-renal) y suma [comunicación asertiva](/curso-de-comunicacion-asertiva), los dos de Edvanta, para hablar con el médico y la familia.
 
-El manejo del paciente polimedicado es una de las áreas donde el farmacéutico clínico aporta mayor valor. La combinación de revisión sistemática, criterios explícitos (Beers, STOPP/START), desprescripción planificada y simplificación de pautas puede reducir significativamente la carga farmacoterapéutica y mejorar los resultados en salud.
+## Lista de verificación de la revisión
 
-El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) proporciona la base para evaluar la necesidad, efectividad y seguridad de cada medicamento. El curso de [Prácticas clínicas de Edutin](https://edutin.com/sh-20798) ofrece escenarios de manejo de pacientes polimedicados. Para profundizar en la evaluación geriátrica, el curso de [Farmacología cardiovascular de Edutin](https://edutin.com/sh-20799) aborda el manejo de fármacos en el anciano.
+- [ ] Lista real, ordenada por problema de salud.
+- [ ] Motivo de cada medicamento, con fecha de inicio.
+- [ ] Función renal y peso recientes.
+- [ ] Presión acostada y de pie si hay mareo o caídas.
+- [ ] Búsqueda de cascadas por calendario.
+- [ ] Un cambio priorizado, con responsable y ritmo.
+- [ ] Horarios unidos donde se puede.
+- [ ] Segundo contacto agendado.
 
-## Checklist de revisión del paciente polimedicado
+## Límites de esta guía
 
-- [ ] Obtener lista completa y verificada de medicamentos
-- [ ] Evaluar necesidad de cada medicamento
-- [ ] Evaluar efectividad (parámetros clínicos)
-- [ ] Evaluar seguridad (función renal, interacciones, RAM)
-- [ ] Evaluar adherencia y uso real
-- [ ] Identificar cascadas de prescripción
-- [ ] Aplicar criterios Beers y STOPP/START
-- [ ] Identificar candidatos a desprescripción
-- [ ] Priorizar intervenciones
-- [ ] Planificar retirada gradual
-- [ ] Simplificar pauta
-- [ ] Programar seguimiento
+Los estudios de polifarmacia usan definiciones distintas y la mayoría de los ensayos tiene riesgo de sesgo. La cifra colombiana viene de una sola ciudad, con 400 personas seleccionadas en 2012, y puede haber cambiado. La tabla 1 es una ayuda interna. Esta página no da esquemas de retiro con porcentajes porque dependen de cada persona.
 
-## Artículos relacionados
+## Para seguir aprendiendo
 
-- [Criterios de Beers: medicamentos inapropiados en adultos mayores](/articulos/farmacos-geriatricos-criterios-beers)
-- [Adherencia terapéutica: intervenciones que funcionan](/articulos/adherencia-terapeutica-intervenciones-efectivas)
-- [Conciliación medicamentosa: guía práctica](/articulos/conciliacion-medicamentosa-guia-practica)
+- Lecturas: [conciliación en cada transición](/articulos/conciliacion-medicamentosa-guia-practica) y [ajuste de fármacos en insuficiencia renal](/articulos/insuficiencia-renal-ajuste-farmacos).
+- Cursos externos, en Edutin: [farmacología clínica](https://edutin.com/sh-7429), [prácticas clínicas](https://edutin.com/sh-20798) y [farmacología cardiovascular](https://edutin.com/sh-20799).
+
+> **Para la próxima revisión de medicación.** Estudia con el [curso de farmacología renal](/curso-de-farmacologia-renal): 20 horas, COP 100.000 en los primeros 7 días y certificado de educación informal. Consulta con el ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento), COP 100.000, que trae polifarmacia, interacciones y adherencia. Elige según cómo aprendes mejor antes de comprar.
+
+## Aviso médico
+
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
 
 ## Referencias
 
 1. Masnoon N, Shakib S, Kalisch-Ellett L, Caughey GE. What is polypharmacy? A systematic review of definitions. BMC Geriatr. 2017;17(1):230. doi: [10.1186/s12877-017-0621-2](https://doi.org/10.1186/s12877-017-0621-2). PMID: [29017448](https://pubmed.ncbi.nlm.nih.gov/29017448/).
-2. By the 2019 American Geriatrics Society Beers Criteria® Update Expert Panel. American Geriatrics Society 2019 Updated AGS Beers Criteria® for Potentially Inappropriate Medication Use in Older Adults. J Am Geriatr Soc. 2019;67(4):674-694. doi: [10.1111/jgs.15767](https://doi.org/10.1111/jgs.15767). PMID: [30693946](https://pubmed.ncbi.nlm.nih.gov/30693946/).
-3. O'Mahony D, O'Sullivan D, Byrne S, O'Connor MN, Ryan C, Gallagher P. STOPP/START criteria for potentially inappropriate prescribing in older people: version 2. Age Ageing. 2015;44(2):213-8. doi: [10.1093/ageing/afu145](https://doi.org/10.1093/ageing/afu145). PMID: [25324330](https://pubmed.ncbi.nlm.nih.gov/25324330/).
-4. Scott IA, Hilmer SN, Reeve E, Potter K, Le Couteur D, Rigby D, et al. Reducing inappropriate polypharmacy: the process of deprescribing. JAMA Intern Med. 2015;175(5):827-34. doi: [10.1001/jamainternmed.2015.0324](https://doi.org/10.1001/jamainternmed.2015.0324). PMID: [25798731](https://pubmed.ncbi.nlm.nih.gov/25798731/).
-5. Reeve E, Gnjidic D, Long J, Hilmer S. A systematic review of the emerging deﬁnition of 'deprescribing' with network analysis: implications for future research and clinical practice. Br J Clin Pharmacol. 2015;80(6):1254-68. doi: [10.1111/bcp.12732](https://doi.org/10.1111/bcp.12732). PMID: [27006985](https://pubmed.ncbi.nlm.nih.gov/27006985/).
-6. Garfinkel D, Mangin D. Feasibility study of a systematic approach for discontinuation of multiple medications in older adults: addressing polypharmacy. Arch Intern Med. 2010;170(18):1648-54. doi: [10.1001/archinternmed.2010.355](https://doi.org/10.1001/archinternmed.2010.355). PMID: [20937924](https://pubmed.ncbi.nlm.nih.gov/20937924/).
-
-## Aviso médico
-
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. La desprescripción debe realizarse en el contexto de la práctica profesional, en colaboración con el prescriptor y con el consentimiento del paciente.
+2. Tian F, Chen Z, Zhang Y, Cai H, Wan X, Zhou F, et al. Global prevalence, trends, and dose-response associations of polypharmacy in older adults. J Gerontol A Biol Sci Med Sci. 2026;81(8). doi: [10.1093/gerona/glag176](https://doi.org/10.1093/gerona/glag176). PMID: [42412515](https://pubmed.ncbi.nlm.nih.gov/42412515/).
+3. Fernández A, Gómez F, Curcio CL, Pineda E, Fernandes de Souza J. Prevalence and impact of potentially inappropriate medication on community-dwelling older adults. Biomedica. 2021;41(1):111-122. doi: [10.7705/biomedica.5787](https://doi.org/10.7705/biomedica.5787). PMID: [33761194](https://pubmed.ncbi.nlm.nih.gov/33761194/).
+4. Cole JA, Gonçalves-Bradley DC, Alqahtani M, Barry HE, Cadogan C, Rankin A, et al. Interventions to improve the appropriate use of polypharmacy for older people. Cochrane Database Syst Rev. 2023;10(10):CD008165. doi: [10.1002/14651858.CD008165.pub5](https://doi.org/10.1002/14651858.CD008165.pub5). PMID: [37818791](https://pubmed.ncbi.nlm.nih.gov/37818791/).
+5. Degen M, Chen LJ, Schöttker B. Medication reviews in hospitalised patients for reduced hospital readmission and mortality. Systematic review, meta-analysis and meta-regression of RCTs. Ageing Res Rev. 2025;104:102661. doi: [10.1016/j.arr.2025.102661](https://doi.org/10.1016/j.arr.2025.102661). PMID: [39805472](https://pubmed.ncbi.nlm.nih.gov/39805472/).
+6. Carollo M, Crisafulli S, Zerio M, Maccarrone F, Paladin A, Selleri M, et al. Prescribing Cascades: An Umbrella Review and Updated Systematic Review. Drugs Aging. 2026;43(5):397-424. doi: [10.1007/s40266-026-01295-9](https://doi.org/10.1007/s40266-026-01295-9). PMID: [41949780](https://pubmed.ncbi.nlm.nih.gov/41949780/).
+7. Savage RD, Visentin JD, Bronskill SE, Wang X, Gruneir A, Giannakeas V, et al. Evaluation of a Common Prescribing Cascade of Calcium Channel Blockers and Diuretics in Older Adults With Hypertension. JAMA Intern Med. 2020;180(5):643-651. doi: [10.1001/jamainternmed.2019.7087](https://doi.org/10.1001/jamainternmed.2019.7087). PMID: [32091538](https://pubmed.ncbi.nlm.nih.gov/32091538/).
+8. Gurwitz JH, Avorn J, Bohn RL, Glynn RJ, Monane M, Mogun H. Initiation of antihypertensive treatment during nonsteroidal anti-inflammatory drug therapy. JAMA. 1994;272(10):781-6. PMID: [8078142](https://pubmed.ncbi.nlm.nih.gov/8078142/).
+9. Huh Y, Kim DH, Choi M, Park JH, Kwon DY, Jung JH, et al. Metoclopramide and Levosulpiride Use and Subsequent Levodopa Prescription in the Korean Elderly: The Prescribing Cascade. J Clin Med. 2019;8(9). doi: [10.3390/jcm8091496](https://doi.org/10.3390/jcm8091496). PMID: [31546900](https://pubmed.ncbi.nlm.nih.gov/31546900/).
+10. Tucker SB, Love BL, Okeke CM, Zwick ED, Teng C, Wei J, et al. Association Between Cholinesterase Inhibitor-Overactive Bladder Antimuscarinic Prescribing Cascade and Risk of Delirium and Falls Among Individuals Living With Dementia. J Am Geriatr Soc. 2026;74(5):1314-1325. doi: [10.1111/jgs.70386](https://doi.org/10.1111/jgs.70386). PMID: [41833520](https://pubmed.ncbi.nlm.nih.gov/41833520/).
+11. Scott IA, Hilmer SN, Reeve E, Potter K, Le Couteur D, Rigby D, et al. Reducing inappropriate polypharmacy: the process of deprescribing. JAMA Intern Med. 2015;175(5):827-34. doi: [10.1001/jamainternmed.2015.0324](https://doi.org/10.1001/jamainternmed.2015.0324). PMID: [25798731](https://pubmed.ncbi.nlm.nih.gov/25798731/).
+12. Brunner E, Chen CA, Klein T, Maust D, Mazer-Amirshahi M, Mecca M, et al. Joint Clinical Practice Guideline on Benzodiazepine Tapering: Considerations When Risks Outweigh Benefits. J Gen Intern Med. 2025;40(12):2814-2859. doi: [10.1007/s11606-025-09499-2](https://doi.org/10.1007/s11606-025-09499-2). PMID: [40526204](https://pubmed.ncbi.nlm.nih.gov/40526204/).
+13. Weir KR, Ailabouni NJ, Schneider CR, Hilmer SN, Reeve E. Consumer Attitudes Towards Deprescribing: A Systematic Review and Meta-Analysis. J Gerontol A Biol Sci Med Sci. 2022;77(5):1020-1034. doi: [10.1093/gerona/glab222](https://doi.org/10.1093/gerona/glab222). PMID: [34390339](https://pubmed.ncbi.nlm.nih.gov/34390339/).
+14. Bell JS, McInerney B, Chen EY, Bergen PJ, Reynolds L, Sluggett JK. Strategies to simplify complex medication regimens. Aust J Gen Pract. 2021;50(1-2):43-48. doi: [10.31128/AJGP-04-20-5322](https://doi.org/10.31128/AJGP-04-20-5322). PMID: [33543163](https://pubmed.ncbi.nlm.nih.gov/33543163/).
+15. Sluggett JK, Chen EYH, Ilomäki J, Corlis M, Van Emden J, Hogan M, et al. Reducing the Burden of Complex Medication Regimens: SImplification of Medications Prescribed to Long-tErm care Residents (SIMPLER) Cluster Randomized Controlled Trial. J Am Med Dir Assoc. 2020;21(8):1114-1120.e4. doi: [10.1016/j.jamda.2020.02.003](https://doi.org/10.1016/j.jamda.2020.02.003). PMID: [32179001](https://pubmed.ncbi.nlm.nih.gov/32179001/).
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos (levotiroxina sódica) [Internet]. Madrid: AEMPS; actualizada en enero de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+17. Davidson KW, Barry MJ, Mangione CM, Cabana M, Chelmow D, Coker TR, et al. Aspirin Use to Prevent Cardiovascular Disease: US Preventive Services Task Force Recommendation Statement. JAMA. 2022;327(16):1577-1584. doi: [10.1001/jama.2022.4983](https://doi.org/10.1001/jama.2022.4983). PMID: [35471505](https://pubmed.ncbi.nlm.nih.gov/35471505/).
+18. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Besitran 100 mg comprimidos recubiertos con película (sertralina) [Internet]. Madrid: AEMPS; actualizada en agosto de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/59718/FT_59718.html)
+19. Roncal-Belzunce V, Gutiérrez-Valencia M, Leache L, Saiz LC, Bell JS, Erviti J, et al. Systematic review and meta-analysis on the effectiveness of multidisciplinary interventions to address polypharmacy in community-dwelling older adults. Ageing Res Rev. 2024;98:102317. doi: [10.1016/j.arr.2024.102317](https://doi.org/10.1016/j.arr.2024.102317). PMID: [38692414](https://pubmed.ncbi.nlm.nih.gov/38692414/).
+20. De Las Salas R, Vaca-González C, Eslava-Schmalbach J, Torres-Espinosa C, Figueras A. Tackling potentially inappropriate prescriptions in older adults: development of deprescribing criteria by consensus from experts in Colombia, Argentina, and Spain. BMC Geriatr. 2023;23(1):682. doi: [10.1186/s12877-023-04271-9](https://doi.org/10.1186/s12877-023-04271-9). PMID: [37864147](https://pubmed.ncbi.nlm.nih.gov/37864147/).

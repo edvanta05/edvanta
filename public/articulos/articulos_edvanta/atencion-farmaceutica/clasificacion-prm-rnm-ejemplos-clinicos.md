@@ -1,332 +1,249 @@
 ---
-title: "Clasificación de PRM y RNM con ejemplos clínicos reales"
-meta_title: "PRM y RNM: clasificación, diferencias y ejemplos clínicos"
-meta_description: "Aprende a clasificar problemas relacionados con medicamentos (PRM) y resultados negativos asociados a la medicación (RNM) con ejemplos clínicos reales y casos prácticos."
+title: "Clasificación de PRM y RNM con ejemplos resueltos"
+meta_title: "Clasificación de PRM y RNM con ejemplos resueltos"
+meta_description: "Clasificación de PRM y RNM para químicos farmacéuticos: un ejemplo resuelto de cada tipo, casos difíciles y cómo actualizar un formato con PRM 1 a 6."
 slug: "/articulos/clasificacion-prm-rnm-ejemplos-clinicos"
 canonical: "https://edvanta.co/articulos/clasificacion-prm-rnm-ejemplos-clinicos"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico analizando la clasificación de PRM y RNM con fichas clínicas"
-og_title: "Clasificación de PRM y RNM con ejemplos clínicos reales"
-og_description: "Guía completa para clasificar PRM y RNM con ejemplos prácticos de la práctica clínica diaria."
+og_title: "Clasificación de PRM y RNM con ejemplos resueltos"
+og_description: "Clasificación de PRM y RNM para químicos farmacéuticos: un ejemplo resuelto de cada tipo, casos difíciles y cómo actualizar un formato con PRM 1 a 6."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Clasificación de PRM y RNM
+# Clasificación de PRM y RNM con ejemplos resueltos
 
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
+Para clasificar un caso, primero se nombra el resultado negativo (RNM) y luego su causa (PRM). El RNM cabe en uno de seis tipos, según falle la necesidad, la efectividad o la seguridad del medicamento. El PRM se toma de una lista abierta, sin números. Aquí hay un ejemplo resuelto de cada tipo y cuatro casos difíciles.
 
-![Farmacéutico analizando la clasificación de PRM y RNM con fichas clínicas](/images/articulos/que-es-atencion-farmaceutica.webp)
+**Al terminar esta lectura podrás:**
 
-# Clasificación de PRM y RNM con ejemplos clínicos reales
+- Recorrer el algoritmo de la guía Dáder en el orden correcto.
+- Distinguir lo «cuantitativo» de lo «no cuantitativo».
+- Resolver casos que parecen caber en dos categorías.
+- Convertir un registro antiguo con «PRM 1 a 6».
 
-La clasificación de problemas relacionados con medicamentos (PRM) y resultados negativos asociados a la medicación (RNM) es una competencia esencial para el farmacéutico clínico. Una clasificación precisa permite estandarizar la documentación, priorizar intervenciones, comunicar hallazgos al equipo de salud y medir el impacto del servicio farmacéutico.
+> **En resumen**
+>
+> - Orden fijo: ¿es necesario?, ¿es efectivo?, ¿es seguro? Al final, ¿hay algún problema de salud sin tratar? [1].
+> - Si el medicamento no es necesario, ahí se detiene el análisis: no se evalúa su efectividad ni su seguridad [1].
+> - La efectividad se juzga por *grupo* de medicamentos para un mismo problema. La seguridad, uno por uno [1].
+> - Los números del 1 al 6 pertenecen al Segundo Consenso, no al Tercero [1].
 
-**Cómo se relaciona:** aquí encontrarás la clasificación y ejemplos. Si buscas primero la diferencia conceptual, consulta [PRM y RNM: diferencias y relación clínica](/articulos/diferencia-prm-rnm).
+Si todavía confundes las dos siglas, empieza por la [diferencia entre PRM y RNM](/articulos/diferencia-prm-rnm). Los casos de esta página son ficticios, aunque describen situaciones que ocurren a diario. No corresponden a personas reales.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+## ¿Cómo se recorre el algoritmo?
 
-## Tabla de contenido
+**Tabla 1.** Preguntas en orden y tipo de RNM que sale de cada una
 
-1. [Definiciones fundamentales](#definiciones-fundamentales)
-2. [Diferencia entre PRM y RNM](#diferencia-entre-prm-y-rnm)
-3. [Clasificación de PRM (causas)](#clasificación-de-prm)
-4. [Clasificación de RNM (resultados)](#clasificación-de-rnm)
-5. [Sistema PCNE](#sistema-pcne)
-6. [Ejemplos clínicos por categoría](#ejemplos-clínicos)
-7. [Caso clínico integrador](#caso-clínico-integrador)
-8. [Errores de clasificación frecuentes](#errores-frecuentes)
-9. [Preguntas frecuentes](#preguntas-frecuentes)
+| Pregunta | Si la respuesta es no | Segunda pregunta |
+|---|---|---|
+| 1. ¿Es necesario? | Efecto de medicamento innecesario, si hay daño o riesgo | No hay. Se termina con ese medicamento |
+| 2. ¿Es efectivo? | Inefectividad | ¿Depende de la cantidad? |
+| 3. ¿Es seguro? | Inseguridad | ¿Depende de la cantidad? |
+| 4. ¿Queda un problema sin tratar que necesite medicamento ahora? | Aquí el RNM aparece cuando la respuesta es *sí*: problema de salud no tratado | No hay |
 
-## Definiciones fundamentales
+*Elaborada con la guía del Método Dáder [1].*
 
-### Problema relacionado con medicamento (PRM)
+Dos aclaraciones evitan la mitad de los errores:
 
-Un PRM es una circunstancia o evento relacionado con la farmacoterapia que interfiere o puede interferir con los resultados de salud deseados. El PRM es la **causa** del problema. Según el Tercer Consenso de Granada, un PRM es "aquella situación que en el proceso de uso de medicamentos causa o puede causar la aparición de un resultado negativo asociado a la medicación" [1].
+- **Necesario** quiere decir que existe un problema de salud, o un riesgo, que justifica el uso. No significa que sea el mejor medicamento posible [1].
+- **Cuantitativo** quiere decir que el problema cambia con la cantidad: tomó menos, se absorbió menos, se acumuló o recibió de más.
 
-### Resultado negativo asociado a la medicación (RNM)
+> **Más casos para entrenar el ojo.** El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica) lleva la clasificación a la entrevista, al seguimiento y al plan de cuidados. Es para químicos farmacéuticos que documentan intervenciones y cuesta COP 100.000. Revisa qué trae cada capítulo antes de comprar.
 
-Un RNM es el **efecto** no deseado que experimenta el paciente como consecuencia de un PRM. El Tercer Consenso de Granada define el RNM como "resultado en la salud del paciente no adecuado al objetivo de la farmacoterapia y asociado al uso o fallo en el uso de medicamentos" [1].
+## ¿Cómo se ve cada tipo de RNM?
 
-## Diferencia entre PRM y RNM
+### 1. Problema de salud no tratado
 
-La distinción es fundamental para el razonamiento clínico:
+Hombre de 52 años. En tres controles su presión fue de 164/100, 168/98 y 166/102. El médico anotó «hipertensión» y pidió exámenes, pero no quedó formulado ningún tratamiento.
 
-| Concepto | Naturaleza | Pregunta clave | Ejemplo |
-|---|---|---|---|
-| PRM | Causa | ¿Por qué ocurre? | Dosis excesiva de insulina |
-| RNM | Efecto | ¿Qué le pasa al paciente? | Hipoglucemia severa |
+- **RNM:** presión elevada, por no recibir una medicación que necesita.
+- **PRM:** error u omisión en la prescripción.
+- **Qué hacer:** llevar las tres cifras al médico y pedir que defina el tratamiento.
 
-Un mismo RNM puede tener múltiples PRM como causa. Una misma causa (PRM) puede producir distintos RNM. Esta relación no es unívoca y requiere análisis clínico.
+### 2. Efecto de medicamento innecesario
 
-## Clasificación de PRM
+Mujer de 30 años con resfriado. Tomó amoxicilina que le sobró a su hermana y desde ayer tiene diarrea. Usar antibióticos para infecciones virales es un ejemplo clásico de tratamiento sin indicación [2].
 
-El Tercer Consenso de Granada clasifica los PRM en seis categorías [1]:
+- **RNM:** diarrea por un medicamento que no necesitaba.
+- **PRM:** uso sin indicación, por automedicación.
+- **Por qué no es «inseguridad»:** la primera pregunta ya falló. El algoritmo se detiene allí.
 
-### PRM 1: Medicamento innecesario
+### 3. Inefectividad no cuantitativa
 
-El paciente utiliza un medicamento sin indicación que lo justifique.
+Mujer de 41 años con infección urinaria. Lleva cuatro días con el antibiótico formulado, sin olvidos, y sigue con ardor. El urocultivo muestra una bacteria resistente a ese antibiótico.
 
-**Ejemplo:** Paciente que toma omeprazol desde hace 3 años sin diagnóstico de enfermedad ácido-péptica ni indicación de gastroprotección.
+- **RNM:** infección que persiste. Más dosis del mismo producto no la arreglaría.
+- **PRM:** «otros»: el antibiótico elegido no cubre la bacteria encontrada.
+- **Qué hacer:** comunicar el cultivo al médico el mismo día.
 
-### PRM 2: Medicamento necesario no prescrito
+### 4. Inefectividad cuantitativa
 
-El paciente tiene un problema de salud que requiere farmacoterapia y no la recibe.
+Este es el ejemplo de la propia guía. Paciente con enalapril, que lo toma un día sí y otro no. Su presión media es de 160/100 [1].
 
-**Ejemplo:** Paciente con diabetes tipo 2 y HbA1c de 9.2% que no recibe tratamiento farmacológico.
+- **RNM:** presión elevada, porque recibe menos cantidad de la ordenada.
+- **PRM:** incumplimiento.
+- **Qué hacer:** buscar la barrera antes de pedir otra dosis.
 
-### PRM 3: Medicamento inapropiado
+### 5. Inseguridad no cuantitativa
 
-El medicamento no es la mejor opción para el problema de salud del paciente.
+Hombre de 60 años que empezó enalapril hace tres semanas. Tiene tos seca que no lo deja dormir, sin fiebre ni otros síntomas. La tos figura entre las reacciones adversas de la ficha técnica [3].
 
-**Ejemplo:** AINE prescrito a paciente con insuficiencia renal crónica estadio 3.
+- **RNM:** tos atribuible al medicamento, con la dosis correcta.
+- **PRM:** probabilidad de efectos adversos.
+- **Qué hacer:** informar al médico, que decidirá si hay otra causa y si conviene cambiarlo. Y [reportar la sospecha](/articulos/farmacovigilancia-reporte-ram-paso-a-paso).
 
-### PRM 4: Dosis, pauta o duración inadecuada (infraterapéutica)
+### 6. Inseguridad cuantitativa
 
-La dosis es insuficiente para alcanzar el objetivo terapéutico.
+Mujer de 74 años con trombosis venosa profunda. Recibe enoxaparina 1 mg/kg cada 12 horas. Su depuración de creatinina es de 24 mL/min y tiene sangrado por la nariz que se repite.
 
-**Ejemplo:** Enalapril 5 mg/día en paciente hipertenso con PA 160/95 mmHg.
+- **RNM:** sangrado, por exceso de medicamento para su función renal.
+- **PRM:** dosis o pauta no adecuada. Para el *tratamiento* de la trombosis con depuración de 15 a 30 mL/min, la ficha indica 1 mg/kg una sola vez al día [4].
+- **Qué hacer:** llamar al médico de inmediato y no administrar la siguiente dosis sin aclararla.
 
-### PRM 5: Dosis, pauta o duración inadecuada (supraterapéutica)
+Ojo con un error muy repetido: 1 mg/kg cada 12 horas es una dosis de *tratamiento*. La profilaxis en pacientes médicos es de 40 mg una vez al día, y de 20 mg con la función renal de esta paciente [4]. Confundir la indicación lleva a clasificar mal y a proponer mal.
 
-La dosis excede lo necesario o seguro para el paciente.
+## ¿Y si no hay daño todavía?
 
-**Ejemplo:** Digoxina 0.25 mg/día en anciano de 80 años con FG 35 mL/min.
+Se registra *sospecha de RNM*, con el mismo tipo. Por ejemplo: si la paciente anterior no sangrara, el PRM sería idéntico y el registro diría «sospecha de inseguridad cuantitativa».
 
-### PRM 6: Incumplimiento
+Hay una excepción. Si un medicamento sobra pero el daño es difícil de demostrar, la guía propone registrar *solo el PRM* [1]. Es el caso frecuente del suplemento que nadie sabe por qué se toma.
 
-El paciente no utiliza el medicamento según lo acordado, por acción u omisión.
+## Cuatro casos difíciles
 
-**Ejemplo:** Paciente que suspende antihipertensivo porque "se siente bien".
+### A. El efecto adverso que ya se está tratando
 
-## Clasificación de RNM
+Mujer con amlodipino a quien se le hinchan los tobillos. Le formularon furosemida por esa hinchazón, pero sigue igual.
 
-Los RNM se clasifican en tres categorías según su relación con los objetivos terapéuticos [1]:
+El edema es una reacción conocida del amlodipino [5]. La intuición dice «inseguridad del amlodipino». Sin embargo, la guía tiene una regla: si el efecto indeseado ya se trata con otro medicamento y no está controlado, se registra como *inefectividad del que lo trata* [1]. Es un acuerdo para que todos clasifiquen igual.
 
-### RNM 1: Problema de salud no tratado
+En el plan, en cambio, se escribe la historia completa. Es una posible cascada de prescripción, y la solución suele estar en el primer medicamento. En un estudio canadiense, el 1,4 % de los adultos mayores que iniciaron un calcioantagonista recibió un diurético de asa en 90 días. Entre quienes iniciaron otro antihipertensivo fue el 0,7 % [6].
 
-El paciente tiene un problema de salud que no está siendo abordado farmacológicamente.
+### B. El antiinflamatorio que sube la presión
 
-**Causas posibles:** PRM 2 (medicamento necesario no prescrito), PRM 6 (incumplimiento total).
+Hombre con enalapril bien tomado. Desde que usa ibuprofeno a diario, su presión pasó de 128/78 a 150/92.
 
-### RNM 2: Inefectividad del tratamiento
+Hay dos lecturas defendibles: inefectividad del enalapril o inseguridad del ibuprofeno. El algoritmo pregunta primero por la efectividad del grupo que trata la hipertensión, y ese grupo falló. Por eso se registra *inefectividad*, con *interacción* como PRM. Los antiinflamatorios pueden disminuir el efecto de los inhibidores de la ECA [3].
 
-El medicamento no alcanza el objetivo terapéutico esperado.
+Lo importante no es ganar la discusión. Es que la causa quede escrita y que nadie suba el enalapril sin revisar el ibuprofeno.
 
-**Causas posibles:** PRM 3 (inapropiado), PRM 4 (dosis baja), PRM 6 (incumplimiento), interacciones que reducen efecto.
+### C. La hipoglucemia con la dosis de siempre
 
-### RNM 3: Inseguridad del tratamiento
+Mujer de 79 años con glibenclamida, la misma dosis desde hace años. Tuvo dos episodios de glucosa baja este mes, los dos después de saltarse el almuerzo.
 
-El paciente experimenta un efecto adverso o está en riesgo de sufrirlo.
+¿Es cuantitativa si la dosis no cambió? Sí. El efecto fue excesivo para la comida que recibió. La ficha advierte que el riesgo aumenta si se retrasa una comida o se come poco [7]. El PRM es una característica personal o una pauta no adecuada para ella. El riesgo en mayores se amplía en [criterios de Beers y STOPP/START](/articulos/farmacos-geriatricos-criterios-beers).
 
-**Causas posibles:** PRM 1 (innecesario), PRM 3 (inapropiado), PRM 5 (dosis alta), interacciones, alergias.
+### D. El paciente que no reclama
 
-## Sistema PCNE
+Hombre que dejó el anticoagulante porque la farmacia lo tuvo pendiente dos meses. Aún no hay consecuencias.
 
-La Pharmaceutical Care Network Europe (PCNE) ofrece una clasificación más detallada con tres dominios principales [2]:
+- **RNM:** sospecha de inefectividad cuantitativa. Hay un medicamento ordenado y la cantidad que recibe es cero.
+- **PRM:** con la lista de Dáder, «otros»: falta de suministro. Con la [norma colombiana](/articulos/diferencia-prm-rnm) es un PRUM [8].
+- **Prioridad:** alta, aunque no haya síntomas. La ausencia de daño no baja la urgencia.
 
-### Dominio 1: Problemas (P)
+## ¿Cómo se registra el mismo caso con PCNE?
 
-| Código | Problema |
-|---|---|
-| P1 | Efectividad del tratamiento |
-| P2 | Seguridad del tratamiento |
-| P3 | Otros |
+La clasificación europea no pide un tipo de RNM. Separa el registro en partes independientes: el problema, la causa, la intervención, si fue aceptada y en qué estado quedó [9].
 
-### Dominio 2: Causas (C)
+**Tabla 2.** El caso de la enoxaparina en dos sistemas
 
-| Código | Causa |
-|---|---|
-| C1 | Selección del medicamento |
-| C2 | Forma farmacéutica |
-| C3 | Selección de dosis |
-| C4 | Duración del tratamiento |
-| C5 | Proceso de dispensación |
-| C6 | Proceso de uso |
-| C7 | Relacionado con el paciente |
-| C8 | Relacionado con el sistema de salud |
-| C9 | Otros |
+| Parte del registro | Con Dáder | Con PCNE, en palabras |
+|---|---|---|
+| Qué pasa | RNM: inseguridad cuantitativa | Problema de seguridad del tratamiento |
+| Por qué | PRM: dosis o pauta no adecuada | Causa relacionada con la selección de la dosis |
+| Qué se hizo | Va en el plan de actuación | Intervención con el prescriptor |
+| Qué respondió | Va en la nota | Aceptada o no |
+| Cómo terminó | Se evalúa en la visita siguiente | Resuelto, parcialmente resuelto, no resuelto o desconocido |
 
-### Dominio 3: Intervenciones (I)
+PCNE permite anotar varias causas para un mismo problema. Los códigos exactos se consultan en su documento oficial. Sus autores piden que se les informe del uso y prohíben el uso comercial sin permiso [9].
 
-| Código | Intervención |
-|---|---|
-| I1 | A nivel de prescriptor |
-| I2 | A nivel de paciente |
-| I3 | A nivel de medicamento |
-| I4 | Otras |
+La comparación entre sistemas está en [problemas farmacoterapéuticos](/articulos/problemas-farmacoterapeuticos-identificacion-clasificacion).
 
-La clasificación PCNE permite codificar cada caso con un nivel de detalle que facilita la investigación y la comparación entre servicios.
+## ¿Cómo se convierte un registro con «PRM 1 a 6»?
 
-## Ejemplos clínicos
+Muchos formatos conservan los números. No los borres: traduce el nombre completo y anota la fecha del cambio.
 
-### Ejemplo 1: PRM 1 — Medicamento innecesario
+1. Busca en el formato antiguo qué significaba cada número. No todos usan la misma lista.
+2. Pregunta si lo que describe es un resultado o una causa.
+3. Si es un resultado, pásalo a uno de los seis RNM.
+4. Si es una causa, pásala a la lista de PRM con palabras.
+5. No sumes en una misma gráfica los datos de antes y los de después.
 
-**Paciente:** Mujer de 45 años, sin comorbilidades. Toma calcio + vitamina D "por prevención" sin indicación médica ni déficit documentado.
+## Autoevaluación
 
-**Clasificación:**
-- PRM 1: Medicamento innecesario (no hay indicación)
-- RNM potencial: Inseguridad (riesgo de hipercalcemia, litiasis renal)
+Clasifica el RNM o la sospecha en cada caso.
 
-**Intervención:** Suspender suplemento. Recomendar fuentes dietéticas de calcio.
+1. Teofilina en rango tóxico, con náuseas, después de iniciar ciprofloxacina.
+2. Asma sin control porque el inhalador se usa con mala técnica.
+3. Brote extenso en la piel al quinto día de trimetoprim-sulfametoxazol, con dosis correcta.
+4. Suplemento de vitamina E sin motivo y sin molestias.
 
-### Ejemplo 2: PRM 2 — Medicamento necesario no prescrito
-
-**Paciente:** Hombre de 58 años, IAM hace 6 meses. Recibe solo AAS 100 mg. No recibe estatina ni IECA pese a indicación en prevención secundaria.
-
-**Clasificación:**
-- PRM 2: Medicamento necesario no prescrito (estatina, IECA)
-- RNM: Problema de salud no tratado (riesgo cardiovascular no optimizado)
-
-**Intervención:** Comunicar al cardiólogo la omisión de tratamientos con indicación clase I.
-
-### Ejemplo 3: PRM 3 — Medicamento inapropiado
-
-**Paciente:** Anciano de 78 años con hipertensión y diabetes. Recibe glibenclamida.
-
-**Clasificación:**
-- PRM 3: Medicamento inapropiado (sulfonilurea de larga duración en anciano; riesgo de hipoglucemia prolongada)
-- RNM: Inseguridad (riesgo de hipoglucemia severa)
-
-**Intervención:** Sugerir cambio a sulfonilurea de acción corta o alternativa más segura.
-
-### Ejemplo 4: PRM 4 — Dosis infraterapéutica
-
-**Paciente:** Mujer de 62 años con hipotiroidismo. Recibe levotiroxina 25 mcg/día. TSH: 12.5 mUI/L.
-
-**Clasificación:**
-- PRM 4: Dosis insuficiente
-- RNM: Inefectividad (hipotiroidismo no controlado)
-
-**Intervención:** Comunicar al médico necesidad de ajuste de dosis según TSH y peso.
-
-### Ejemplo 5: PRM 5 — Dosis supraterapéutica
-
-**Paciente:** Hombre de 70 años, FG 28 mL/min. Recibe enoxaparina 1 mg/kg/12 h para tromboprofilaxis.
-
-**Clasificación:**
-- PRM 5: Dosis excesiva para función renal
-- RNM: Inseguridad (riesgo hemorrágico)
-
-**Intervención:** Ajustar dosis a 1 mg/kg/24 h según FG.
-
-### Ejemplo 6: PRM 6 — Incumplimiento
-
-**Paciente:** Mujer de 55 años con asma. Usa salbutamol a diario pero no utiliza corticosteroide inhalado prescrito por temor a efectos secundarios.
-
-**Clasificación:**
-- PRM 6: Incumplimiento (no usa corticosteroide inhalado)
-- RNM: Inefectividad (asma no controlada)
-
-**Intervención:** Educación sobre seguridad de corticoides inhalados, técnica de inhalación y plan de acción.
-
-## Caso clínico integrador
-
-**Paciente:** Hombre de 68 años, polimedicado, con múltiples comorbilidades.
-
-**Problemas de salud:**
-- Hipertensión arterial
-- Diabetes mellitus tipo 2
-- Fibrilación auricular
-- EPOC
-- Dolor crónico de rodilla
-
-**Medicación:**
-- Enalapril 10 mg/día
-- Metformina 850 mg/12 h
-- Warfarina (dosis variable según INR)
-- Salmeterol/fluticasona inhalado
-- Ibuprofeno 600 mg/8 h (automedicado)
-- Omeprazol 20 mg/día (automedicado)
-
-**Análisis de PRM y RNM:**
-
-| Medicamento | PRM | Categoría | RNM | Categoría |
-|---|---|---|---|---|
-| Ibuprofeno + warfarina | Interacción + automedicación | PRM 3 (inapropiado) | Riesgo hemorrágico | RNM 3 (inseguridad) |
-| Omeprazol | Sin indicación | PRM 1 (innecesario) | Riesgo de efectos adversos | RNM 3 (inseguridad) |
-| Enalapril 10 mg | Dosis puede ser insuficiente | PRM 4 (dosis baja) | PA no controlada | RNM 2 (inefectividad) |
-| Ibuprofeno + enalapril | Interacción (reduce efecto antihipertensivo) | PRM 3 (inapropiado) | PA no controlada | RNM 2 (inefectividad) |
-| Dolor crónico | Sin analgesia segura | PRM 2 (necesario no prescrito) | Dolor no tratado | RNM 1 (no tratado) |
-
-**Plan de intervención priorizado:**
-1. Suspender ibuprofeno (riesgo hemorrágico + interacción)
-2. Iniciar analgesia segura (paracetamol, medidas no farmacológicas)
-3. Suspender omeprazol
-4. Evaluar control de PA y ajustar enalapril si es necesario
-5. Seguimiento de INR tras retirada de AINE
-
-## Errores frecuentes
-
-1. **Confundir PRM con RNM:** "El paciente tiene hipoglucemia" es un RNM. "La dosis de insulina es excesiva" es el PRM.
-2. **Clasificar sin contexto clínico:** una dosis puede ser adecuada para un paciente e inapropiada para otro.
-3. **Ignorar la automedicación:** muchos PRM provienen de medicamentos no prescritos.
-4. **No documentar la relación causal:** un RNM puede tener múltiples PRM; hay que identificar todos.
-5. **Clasificar sin intervenir:** la clasificación es un medio, no un fin.
+**Respuestas.** 1: Inseguridad cuantitativa; PRM, interacción. 2: Inefectividad cuantitativa, porque llega menos medicamento; PRM, administración errónea. 3: Inseguridad no cuantitativa. Es urgente: con fiebre, ampollas o lesiones en la boca se remite a urgencias. 4: Solo PRM, medicamento no necesario.
 
 ## Preguntas frecuentes
 
-### ¿Qué clasificación debo usar: Granada o PCNE?
+### ¿Qué clasificación debo usar, Granada o PCNE?
 
-Depende del objetivo. La clasificación de Granada es más sencilla y adecuada para la práctica clínica diaria. La clasificación PCNE ofrece mayor granularidad y es preferible para investigación y publicaciones. Lo importante es adoptar una y mantener la consistencia.
+Para seguimiento individual en español, la de Granada es directa y viene con formatos. Para medir intervenciones o investigar, PCNE da más detalle. Escoge una, escríbela en el procedimiento y mantenla.
 
-### ¿Un PRM siempre produce un RNM?
+### ¿Un mismo problema puede tener dos RNM?
 
-No. Un PRM puede ser potencial (no ha producido daño todavía) o real (ya ha producido un RNM). La intervención temprana sobre PRM potenciales previene RNM.
+Cada RNM se clasifica una sola vez. Lo que sí puede pasar es que un medicamento cause dos resultados distintos, por ejemplo dolor sin aliviar y acidez. Son dos registros.
 
-### ¿Puedo usar ambas clasificaciones?
+### ¿Una interacción es un RNM?
 
-Sí. Muchos servicios utilizan la clasificación de Granada para la práctica diaria y la PCNE para auditorías e investigación. El curso de [Gestión de calidad de Edutin](https://edutin.com/sh-9060) y el de [Auditoría de Edutin](https://edutin.com/sh-9215) proporcionan herramientas para estandarizar estos procesos.
+No. Es una causa. El RNM es lo que produce: sangrado, presión alta, una arritmia. Si no ha producido nada, es sospecha.
 
-## Video recomendado
+### ¿Qué hago si dos colegas clasifican distinto?
 
-**"PRM y RNM: cómo clasificarlos correctamente"** — Video didáctico que explica la diferencia entre PRM y RNM con ejemplos animados y casos clínicos. Ideal para estudiantes y profesionales que inician en seguimiento farmacoterapéutico.
+Es normal en los casos difíciles. Reúnan cinco casos al mes, clasifíquenlos por separado y comparen. Lo que discutan se escribe como regla interna.
 
-**"Clasificación PCNE paso a paso"** — Tutorial práctico que muestra cómo codificar un caso clínico completo utilizando la clasificación PCNE V9.1, desde la identificación del problema hasta la evaluación de la intervención.
+### ¿Hay cursos para practicar con casos?
 
-## Conclusión
+Busca una capacitación que corrija tus registros. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin da la base para decidir si un efecto depende de la dosis, y el de [farmacología renal](/curso-de-farmacologia-renal) de Edvanta ayuda con las dosis en riñón enfermo.
 
-La clasificación precisa de PRM y RNM es una competencia nuclear del farmacéutico clínico. Permite estandarizar la práctica, comunicar hallazgos con rigor y medir el impacto del servicio. La clave está en distinguir la causa (PRM) del efecto (RNM) y en documentar la relación entre ambos.
+## Lista de verificación
 
-Para profundizar en el razonamiento clínico necesario para clasificar correctamente, se recomienda el curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) y el de [Prácticas clínicas de Edutin](https://edutin.com/sh-20798). La formación continua en [Gestión del riesgo de Edutin](https://edutin.com/sh-15970) complementa la capacidad de priorizar intervenciones según la gravedad del PRM.
+- [ ] El resultado está escrito con un dato y una fecha.
+- [ ] Se siguió el orden: necesidad, efectividad, seguridad.
+- [ ] Se decidió si depende de la cantidad.
+- [ ] La causa está en palabras.
+- [ ] Si no hay daño, dice «sospecha».
+- [ ] La urgencia se decidió por el riesgo, no por el tipo.
+- [ ] No hay números de PRM sin explicar.
 
-## Checklist de clasificación
+## Límites de esta guía
 
-- [ ] Identificar el problema de salud del paciente
-- [ ] Determinar si es un PRM (causa) o RNM (efecto)
-- [ ] Clasificar el PRM según categoría (1-6 en Granada)
-- [ ] Clasificar el RNM según categoría (1-3 en Granada)
-- [ ] Establecer la relación causal entre PRM y RNM
-- [ ] Documentar la evidencia que sustenta la clasificación
-- [ ] Priorizar la intervención según gravedad
-- [ ] Registrar la intervención y el resultado
+La clasificación de los casos aplica la guía Dáder de 2007; en los casos B y C otro lector puede llegar a una respuesta distinta y sustentarla. Las dosis citadas vienen de fichas técnicas españolas y sirven para razonar. Antes de actuar, confirma la ficha aprobada en Colombia y habla con quien formula.
 
-## Artículos relacionados
+## Para seguir aprendiendo
 
-- [Método Dáder: seguimiento farmacoterapéutico paso a paso](/articulos/metodo-dader-seguimiento-farmacoterapeutico)
-- [Modelo de Minnesota: atención farmacéutica centrada en el paciente](/articulos/atencion-farmaceutica-modelo-minnesota)
-- [Indicadores de calidad para servicios farmacéuticos](/articulos/indicadores-servicio-farmaceutico)
+- Lecturas: [Método Dáder](/articulos/metodo-dader-seguimiento-farmacoterapeutico), [modelo de Minnesota](/articulos/atencion-farmaceutica-modelo-minnesota) e [indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico).
+- Cursos de Edvanta: [capacitaciones para farmacéuticos y regentes](/cursos).
+- Cursos externos, todos de Edutin: [farmacología clínica](https://edutin.com/sh-7429), [prácticas clínicas](https://edutin.com/sh-20798), [gestión de calidad](https://edutin.com/sh-9060), [auditoría](https://edutin.com/sh-9215) y [gestión del riesgo](https://edutin.com/sh-15970).
 
-## Referencias
-
-1. Comité de Consenso. Tercer Consenso de Granada sobre Problemas Relacionados con Medicamentos (PRM) y Resultados Negativos asociados a la Medicación (RNM). Ars Pharm. 2007;48(1):5-17.
-2. Pharmaceutical Care Network Europe. PCNE Classification for Drug-Related Problems V9.1. 2020.
-3. Hepler CD, Strand LM. Opportunities and responsibilities in pharmaceutical care. Am J Hosp Pharm. 1990;47(3):533-43. PMID: [2316538](https://pubmed.ncbi.nlm.nih.gov/2316538/).
-4. Grupo de Investigación en Atención Farmacéutica, Universidad de Granada. Método Dáder. Guía de Seguimiento Farmacoterapéutico. 3.ª ed. 2007.
-5. van Mil JW, Westerlund LO, Hersberger KE, Schaefer MA. Drug-related problem classification systems. Ann Pharmacother. 2004;38(5):859-67. doi: [10.1345/aph.1D182](https://doi.org/10.1345/aph.1D182). PMID: [15054145](https://pubmed.ncbi.nlm.nih.gov/15054145/).
-6. Basger BJ, Moles RJ, Chen TF. Application of drug-related problem (DRP) classification systems: a review of the literature. Eur J Clin Pharmacol. 2014;70(7):799-815. doi: [10.1007/s00228-014-1686-x](https://doi.org/10.1007/s00228-014-1686-x). PMID: [24789053](https://pubmed.ncbi.nlm.nih.gov/24789053/).
+> **Muchos RNM de seguridad empiezan en el riñón.** El [curso de farmacología renal](/curso-de-farmacologia-renal) de Edvanta trata nefrotoxicidad, función renal y ajuste de dosis con casos clínicos. Tiene 20 horas y cuesta COP 100.000 en los primeros 7 días (COP 143.000 después). Da certificado de educación informal. Aprovecha la primera unidad gratis antes de comprar.
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. La clasificación de PRM y RNM debe realizarse en el contexto de la práctica profesional farmacéutica, dentro del marco legal de cada país y en colaboración con el equipo de salud.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
+
+## Referencias
+
+1. Sabater Hernández D, Silva Castro MM, Faus Dáder MJ. Método Dáder: guía de seguimiento farmacoterapéutico [Internet]. 3.ª ed. Granada: Grupo de Investigación en Atención Farmacéutica, Universidad de Granada; 2007 [citado 31 dic 2026]. Disponible en: [ugr.es](https://www.ugr.es/~cts131/esp/guias/GUIA%20FINAL%20DADER.pdf)
+2. Wiedenmayer K, Summers RS, Mackie CA, Gous AGS, Everard M. Developing pharmacy practice: a focus on patient care. Handbook 2006 edition [Internet]. Ginebra: World Health Organization, International Pharmaceutical Federation; 2006 [citado 31 dic 2026]. Disponible en: [iris.who.int](https://iris.who.int/bitstreams/358d4a66-3f8d-4a49-aaca-1d52b2691cd2/download)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enoxaparina Rovi (enoxaparina sódica) [Internet]. Madrid: AEMPS; actualizada en febrero de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/82490/FT_82490.html)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: amlodipino cinfa 5 mg comprimidos [Internet]. Madrid: AEMPS; jul 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)
+6. Savage RD, Visentin JD, Bronskill SE, Wang X, Gruneir A, Giannakeas V, et al. Evaluation of a Common Prescribing Cascade of Calcium Channel Blockers and Diuretics in Older Adults With Hypertension. JAMA Intern Med. 2020;180(5):643-651. doi: [10.1001/jamainternmed.2019.7087](https://doi.org/10.1001/jamainternmed.2019.7087). PMID: [32091538](https://pubmed.ncbi.nlm.nih.gov/32091538/).
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Daonil 5 mg (glibenclamida) [Internet]. Madrid: AEMPS; actualizada en septiembre de 2017 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/48545/FT_48545.html)
+8. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+9. van Mil JWF, Horvat N, Westerlund T, Richling I. The PCNE Classification V 9.1: classification for drug related problems [Internet]. Zuidlaren: Pharmaceutical Care Network Europe; may 2020 [citado 31 dic 2026]. Disponible en: [pcne.org](https://pcne.org/wp-content/uploads/2026/01/PCNE_classification_V9-1-en-2026.pdf)

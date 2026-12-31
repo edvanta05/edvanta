@@ -166,10 +166,10 @@ La ISO 9001:2026, publicada en septiembre de 2026, que reemplazó a la versión 
 
 **Nota de transparencia:** Edvanta organiza rutas de aprendizaje y ofrece cursos propios. Los cursos enlazados aquí son de Edvanta.
 
-## Fuentes
+## Referencias
 
-1. Ministerio del Trabajo. Resolución 0312 de 2019, por la cual se definen los Estándares Mínimos del Sistema de Gestión de la Seguridad y Salud en el Trabajo (artículos 3, 10, 11, 16 y 30). Texto compilado consultado el 12 de diciembre de 2026. [normograma.mintic.gov.co](https://normograma.mintic.gov.co/mintic/compilacion/docs/resolucion_mtra_0312_2019.htm)
-2. International Organization for Standardization (ISO). ISO 9001:2026, Quality management systems — Requirements. Consultada el 12 de diciembre de 2026. [iso.org](https://www.iso.org/standard/9001)
-3. ISO. ISO 14001:2026, Environmental management systems. Consultada el 12 de diciembre de 2026. [iso.org](https://www.iso.org/standard/14001)
-4. ISO. ISO 19011:2018, Guidelines for auditing management systems (retirada y reemplazada por la ISO 19011:2026). Consultada el 12 de diciembre de 2026. [iso.org](https://www.iso.org/standard/70017.html)
-5. ISO. ISO 45001:2018, Occupational health and safety management systems. Consultada el 12 de diciembre de 2026. [iso.org](https://www.iso.org/standard/63787.html)
+1. Ministerio del Trabajo. Resolución 0312 de 2019, por la cual se definen los Estándares Mínimos del Sistema de Gestión de la Seguridad y Salud en el Trabajo (artículos 3, 10, 11, 16 y 30). Texto compilado [Internet]. [citado 12 dic 2026]. Disponible en: [normograma.mintic.gov.co](https://normograma.mintic.gov.co/mintic/compilacion/docs/resolucion_mtra_0312_2019.htm)
+2. International Organization for Standardization (ISO). ISO 9001:2026, Quality management systems — Requirements [Internet]. [citado 12 dic 2026]. Disponible en: [iso.org](https://www.iso.org/standard/9001)
+3. ISO. ISO 14001:2026, Environmental management systems [Internet]. [citado 12 dic 2026]. Disponible en: [iso.org](https://www.iso.org/standard/14001)
+4. ISO. ISO 19011:2018, Guidelines for auditing management systems (retirada y reemplazada por la ISO 19011:2026) [Internet]. [citado 12 dic 2026]. Disponible en: [iso.org](https://www.iso.org/standard/70017.html)
+5. ISO. ISO 45001:2018, Occupational health and safety management systems [Internet]. [citado 12 dic 2026]. Disponible en: [iso.org](https://www.iso.org/standard/63787.html)

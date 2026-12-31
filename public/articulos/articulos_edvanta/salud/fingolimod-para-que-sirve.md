@@ -26,7 +26,7 @@ Según la ficha técnica [1]:
 
 - Se toma por boca una cápsula al día, con o sin comida
 - Con la primera dosis te vigilan al menos 6 horas el pulso y la presión, porque el ritmo del corazón baja en esas horas [1]
-- Si suspendes varios días, puede ser necesario repetir la vigilancia
+- Si dejas de tomarlo, aunque sea un día en las dos primeras semanas, avisa a tu equipo antes de volver a tomarlo: puede ser necesario repetir la vigilancia [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -56,6 +56,8 @@ Busca atención de inmediato si tienes [1]:
 - Visión borrosa o sombras en el centro de la visión: puede haber edema macular
 - Fiebre, escalofríos, tos persistente, ardor al orinar o cualquier signo de infección
 - Confusión, cambios en la forma de pensar, pérdida de memoria, debilidad nueva de un lado, torpeza o cambios en la visión que empeoran durante días o semanas: pueden ser signos de leucoencefalopatía multifocal progresiva (LMP), una infección rara del cerebro. Avisa aunque creas que es un brote
+- Piel u ojos amarillos, orina oscura, vómito o cansancio sin causa: puede haber daño del hígado
+- Dolor de cabeza con fiebre, rigidez de cuello, confusión o sensibilidad a la luz
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -65,6 +67,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te harán un examen de los ojos en los primeros meses de tratamiento [1].
 - Revisa tu piel y consulta si aparece una lesión nueva o que cambia [1].
 - No lo suspendas sin hablar con el neurólogo: la enfermedad puede reactivarse con fuerza [1].
+- No te apliques vacunas vivas durante el tratamiento ni en los 2 meses siguientes [1].
 
 ## Embarazo y lactancia
 
@@ -115,7 +118,7 @@ La enfermedad puede reactivarse, a veces con fuerza. La suspensión se planea co
 
 Puede causar edema macular, sobre todo en los primeros meses. Por eso se revisan los ojos.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Gilenya 0,5 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/11677005/FT_11677005.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Gilenya 0,5 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/11677005/FT_11677005.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -42,6 +42,14 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Derrame pleural: si se diagnostica, interrumpir hasta la evaluación y la mejoría [1].
+- Hipertensión arterial pulmonar, poco frecuente pero grave: evaluar corazón y pulmón antes de iniciar y ante falta de aire o cansancio [1].
+- Mielosupresión: controlar el hemograma [1].
+- Sangrado, a veces grave: precaución con anticoagulantes y antiagregantes [1].
+- Prolongación del QT e insuficiencia cardíaca: corregir potasio y magnesio antes de iniciar [1].
+- Reactivación de la hepatitis B: hacer la prueba antes de iniciar [1].
+- No se recomienda con inhibidores potentes del CYP3A4; con inductores, elegir alternativas [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -51,6 +59,8 @@ Advertencias principales:
 | Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir) y zumo de pomelo | Aumentan la exposición | No se recomienda; elegir alternativas [1] |
 | Inductores potentes del CYP3A4 (rifampicina, carbamazepina, fenitoína, hierba de San Juan) | Reducen la exposición | Elegir medicamentos alternativos con menor capacidad de inducción [1] |
 | Antagonistas H2 (famotidina) e inhibidores de la bomba de protones (omeprazol) | Reducen la exposición | No se recomiendan; los antiácidos de aluminio o magnesio pueden darse hasta 2 horas antes o 2 horas después [1] |
+| Sustratos del CYP3A4 de margen estrecho (pimozida, quinidina, ergotamina) | El dasatinib puede aumentar su exposición | Precaución [1] |
+| Anticoagulantes, antiagregantes y medicamentos que prolongan el QT | Más riesgo de sangrado o de arritmia | Precaución y vigilancia [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,6 +69,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la acumulación de líquido (incluido el derrame alrededor de los pulmones), la diarrea, el dolor de cabeza, la erupción, el dolor muscular, el cansancio, las náuseas y la disminución de glóbulos y plaquetas [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Falta de aire, tos seca o dolor en el pecho: puede haber líquido alrededor de los pulmones
+- Sangrados, moretones o heces negras
+- Cansancio extremo y falta de aire al hacer esfuerzo
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -93,3 +108,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Dasatinib](/vademecum/dasatinib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Sprycel 50 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/06363005/FT_06363005.html](https://cima.aemps.es/cima/dochtml/ft/06363005/FT_06363005.html)

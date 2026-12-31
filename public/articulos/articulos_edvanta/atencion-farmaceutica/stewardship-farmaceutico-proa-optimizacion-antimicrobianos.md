@@ -1,229 +1,253 @@
 ---
 title: "Stewardship farmacéutico: el rol del farmacéutico en los programas PROA"
-meta_title: "Stewardship farmacéutico y PROA: guía para farmacéuticos clínicos"
-meta_description: "Aprende sobre el stewardship farmacéutico y los programas de optimización de antimicrobianos (PROA): estrategias, intervenciones y monitorización."
+meta_title: "PROA: rol del químico farmacéutico y cómo medirlo"
+meta_description: "PROA para químicos farmacéuticos: equipo según la Resolución 2471 de 2022, preautorización, auditoría con retroalimentación, DDD, DOT e indicadores."
 slug: "/articulos/stewardship-farmaceutico-proa-optimizacion-antimicrobianos"
 canonical: "https://edvanta.co/articulos/stewardship-farmaceutico-proa-optimizacion-antimicrobianos"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-08-05"
-date_modified: "2026-08-05"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico participando en un programa PROA"
-og_title: "Stewardship farmacéutico y PROA: guía completa"
-og_description: "Guía sobre el rol del farmacéutico en los programas de optimización de antimicrobianos (PROA)."
+og_title: "PROA: rol del químico farmacéutico y cómo medirlo"
+og_description: "PROA para químicos farmacéuticos: equipo según la Resolución 2471 de 2022, preautorización, auditoría con retroalimentación, DDD, DOT e indicadores."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Stewardship farmacéutico y PROA
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 5 de agosto de 2026  
-**Última actualización:** 5 de agosto de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico participando en un programa PROA](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Stewardship farmacéutico: el rol del farmacéutico en los programas PROA
 
-La resistencia a los antimicrobianos (RAM) es una de las principales amenazas para la salud pública mundial. La OMS la ha declarado una de las 10 principales amenazas de salud global. Los programas de optimización de antimicrobianos (PROA), también conocidos como Antimicrobial Stewardship Programs (ASP), son la estrategia más efectiva para combatir la RAM, y el farmacéutico clínico es un miembro esencial del equipo PROA.
+Un PROA es el programa con el que una institución cuida cómo se formulan, dispensan y vigilan sus antimicrobianos. El químico farmacéutico controla el consumo, revisa dosis e intervalos, vigila los medicamentos restringidos y devuelve resultados al equipo. En Colombia lo exige la Resolución 2471 de 2022.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Armar el equipo que pide la norma según el nivel de la institución.
+- Distinguir preautorización de auditoría con retroalimentación.
+- Calcular DDD y DOT, y saber qué no dicen.
+- Planear los primeros 90 días de un programa.
+- Presentar un resultado sin exagerarlo.
 
-1. [La amenaza de la resistencia](#la-amenaza-de-la-resistencia-antimicrobiana)
-2. [Qué es un PROA](#qué-es-un-programa-proa)
-3. [Rol del farmacéutico en PROA](#rol-del-farmacéutico-en-el-proa)
-4. [Estrategias de intervención](#estrategias-de-intervención)
-5. [Monitorización y métricas](#monitorización-y-métricas)
-6. [Ajuste de dosis en poblaciones especiales](#ajuste-de-dosis-en-poblaciones-especiales)
-7. [Caso clínico](#ejemplo-clínico-aplicado)
-8. [Formación recomendada](#formación-especializada)
+> **En resumen**
+>
+> - Los programas hospitalarios aumentan el cumplimiento de las guías y acortan los tratamientos, sin aumento probable de la mortalidad [1].
+> - Se asocian con menos infección y colonización por bacterias resistentes. Funcionan mejor junto con la higiene de manos [2].
+> - La norma colombiana pide equipo, actas, lista de restringidos, registro mensual de consumo e indicadores [3].
+> - Medir no basta: el resultado tiene que volver a quien formula.
 
-## La amenaza de la resistencia antimicrobiana
+Esta guía trata cómo montar y medir el programa. Para revisar una fórmula concreta, vea [uso racional de antibióticos](/articulos/antibioticos-uso-racional-resistencia).
 
-Se estima que las infecciones por bacterias resistentes causan al menos 700,000 muertes anuales en el mundo, y las proyecciones indican que podrían alcanzar 10 millones para 2050 si no se toman medidas efectivas. El uso inadecuado de antibióticos —dosis incorrectas, duraciones excesivas, indicaciones inapropiadas— es el principal motor de la resistencia.
+## ¿Por qué hace falta un PROA?
 
-En el entorno hospitalario, hasta el 50% del uso de antibióticos puede ser inapropiado. Las consecuencias incluyen:
+En 2021, las bacterias resistentes se asociaron con 4,71 millones de muertes en el mundo, y 1,14 millones se atribuyen directamente a ellas [4]. La resistencia no se frena solo con medicamentos nuevos: también hay que usar bien los que quedan.
 
-- Mayor mortalidad por infecciones resistentes.
-- Prolongación de estancias hospitalarias.
-- Aumento de costos sanitarios.
-- Pérdida de efectividad de antibióticos de último recurso.
-- Mayor riesgo de infecciones por Clostridioides difficile.
+Una revisión de estudios hospitalarios encontró que los programas se asociaron con 51 % menos bacterias gramnegativas multirresistentes, 37 % menos *Staphylococcus aureus* resistente a meticilina y 32 % menos infección por *Clostridioides difficile*. No cambiaron todos los tipos de resistencia, y los estudios eran muy distintos entre sí [2].
 
-## Qué es un programa PROA
+> **Material para preparar su lugar en el comité.** El ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos) agrupa PROA, uso racional, PK/PD de antibióticos y ajuste de dosis para químicos farmacéuticos. Cuesta COP 100.000. En la ficha está la lista de capítulos: léala antes de comprar.
 
-Un PROA es un conjunto de estrategias coordinadas para optimizar el uso de antimicrobianos, con los objetivos de:
+## ¿Quiénes forman el equipo según la norma colombiana?
 
-1. **Mejorar los resultados clínicos** de los pacientes con infecciones.
-2. **Minimizar los efectos adversos** asociados a los antimicrobianos.
-3. **Reducir la resistencia** a los antimicrobianos.
-4. **Disminuir los costos** sin comprometer la calidad.
+**Tabla 1.** Composición por nivel, según la Resolución 2471 de 2022 [3]
 
-La Infectious Diseases Society of America (IDSA) y la Society for Healthcare Epidemiology of America (SHEA) recomiendan que todo hospital cuente con un PROA liderado por un equipo multidisciplinario que incluya:
+| Integrante | Primer nivel | Segundo nivel | Tercer nivel |
+|---|---|---|---|
+| Medicina | Representante del personal médico | Infectología; si no hay, otro médico entrenado con asesoría de infectólogo | Infectología y representantes de las especialidades |
+| Farmacia | Regente de farmacia | Químico farmacéutico | Químico farmacéutico |
+| Enfermería | Sí | Sí | Sí |
+| Microbiología | Bacteriología o microbiología | Sí | Sí |
+| Administración | Sí | Sí | Sí |
+| Epidemiología con entrenamiento en PROA | No se lista | Sí | Sí |
+| Líder de capacitación | No se lista | Sí | Sí |
 
-- Médico infectólogo (líder clínico).
-- Farmacéutico clínico especializado en enfermedades infecciosas (co-líder).
-- Microbiólogo clínico.
-- Epidemiólogo hospitalario.
-- Personal de control de infecciones.
+El equipo se reúne cada semana, cada quince días o cada mes, según la fase, y deja acta para las directivas. La atención ambulatoria también debe tener su equipo [3].
 
-## Rol del farmacéutico en el PROA
+## ¿Qué hace el químico farmacéutico?
 
-El farmacéutico clínico es considerado el co-líder del PROA por su conocimiento especializado en farmacoterapia antiinfecciosa. Sus responsabilidades incluyen:
+La resolución le asigna estas tareas [3]:
 
-### 1. Revisión prospectiva de prescripciones
+- Gestionar los antimicrobianos y recomendar su uso.
+- Controlar el consumo de todos y vigilar los de fórmula restringida.
+- Intervenir en dosis, intervalos, administración, efectos adversos, interacciones y estabilidad de las mezclas.
+- Educar a los pacientes, incluso sobre cuándo no usarlos.
 
-El farmacéutico revisa diariamente las prescripciones de antimicrobianos y evalúa:
+En baja complejidad, el regente de farmacia cumple esas funciones según su formación.
 
-- ¿Es adecuado el antibiótico para el foco y los cultivos?
-- ¿Es correcta la dosis, frecuencia y vía?
-- ¿Es apropiada la duración?
-- ¿Hay oportunidad de desescalar (cambiar a espectro más reducido)?
-- ¿Hay oportunidad de cambiar de IV a oral?
+¿Sirve que lo haga un farmacéutico? Una revisión de 2026 reunió programas de auditoría dirigidos por farmacéuticos. La prescripción apropiada fue más frecuente (razón de posibilidades 2,72). En mortalidad hubo una tendencia favorable, pero **el intervalo incluye la ausencia de efecto** (0,55 a 1,03) [5]. No prometa a la gerencia que el programa salvará vidas con esos datos.
 
-### 2. Intervenciones de optimización
+## ¿Preautorización o auditoría con retroalimentación?
 
-Basándose en la revisión, el farmacéutico realiza intervenciones como:
+**Tabla 2.** Dos estrategias centrales
 
-- Recomendar cambio de antibiótico según antibiograma.
-- Ajustar dosis según función renal, peso o niveles séricos.
-- Sugerir suspensión cuando no hay indicación de continuar.
-- Proponer cambio de vía IV a oral cuando el paciente cumple criterios.
-- Recomendar acortar la duración del tratamiento.
+| | Preautorización | Auditoría prospectiva |
+|---|---|---|
+| Cuándo actúa | Antes de usar el restringido | Después de formulado |
+| Plazo de la norma | Respuesta en menos de 24 horas | Revisión en máximo 2 días hábiles [3] |
+| Ventaja | Evita el uso innecesario desde la primera dosis | Enseña, y conserva la decisión del médico |
+| Riesgo | Puede demorar el tratamiento | Llega cuando ya hubo dosis |
+| Papel de farmacia | Verifica requisitos y avisa de inmediato si faltan | Prepara la lista del día y documenta la respuesta |
 
-### 3. Monitorización farmacocinética
+**Lo que nunca se negocia.** La misma norma que pide no dispensar un restringido sin requisitos pide intervenir a tiempo para no diferir el inicio [3]. En una infección grave, la primera dosis sale y la discusión sigue en paralelo. Defina ese camino por escrito antes de empezar.
 
-Para antibióticos con margen terapéutico estrecho:
+La revisión Cochrane dejó una pista práctica: las medidas que **ayudan** al médico a formular mejor aumentaron el efecto, incluso cuando también había restricción [1].
 
-- **Vancomicina:** monitorizar niveles valle (meta: 10-20 mcg/mL según indicación) y AUC/MIC.
-- **Aminoglucósidos:** monitorizar pico y valle, ajustar según nomogramas.
-- **Voriconazol:** monitorizar niveles para eficacia y seguridad.
+### ¿Qué antimicrobianos restringir?
 
-### 4. Educación y formación
+La institución decide según su nivel, su resistencia local, los efectos adversos y el costo. La resolución sugiere un grupo restringido con ceftriaxona, piperacilina/tazobactam, carbapenémicos, vancomicina, colistina y quinolonas como ciprofloxacina, entre otros. En el de uso libre están amoxicilina, cefazolina, nitrofurantoína y trimetoprim/sulfa [3].
 
-El farmacéutico PROA educa a:
+Compare su lista con la clasificación AWaRe de la OMS, que separa los antibióticos en acceso, vigilancia y reserva [6].
 
-- Médicos y residentes sobre uso apropiado de antibióticos.
-- Enfermería sobre administración correcta y monitorización.
-- Pacientes sobre la importancia de completar tratamientos y no automedicarse.
+## ¿Dónde rinde más la intervención farmacéutica?
 
-### 5. Desarrollo de guías y protocolos
+- **Paso a vía oral.** La norma recomienda evaluarlo después de 72 horas de tratamiento por vena, si el paciente está en condiciones [3]. Un protocolo dirigido por farmacéuticos subió el paso a oral del 29 % al 54 % de los casos elegibles, sin diferencias en curación, reingreso o muerte [7].
+- **Duración.** En neumonía adquirida en la comunidad fuera de cuidado intensivo, la evidencia apoya 5 días si el paciente ya mejoró [8].
+- **Vancomicina.** Guiarla por el área bajo la curva se asoció con menos daño renal que guiarla solo por el nivel valle: 6,2 % frente a 17 % [9]. Si su protocolo todavía persigue un valle fijo para todos, llévelo a comité.
+- **Betalactámicos en infusión prolongada.** La resolución da tiempos de cambio de la mezcla: cada 24 horas para piperacilina/tazobactam y cada 12 para cefepime [3]. Confírmelos con la ficha del producto que compra.
+- **Profilaxis quirúrgica.** Que dure menos de 24 horas es uno de los indicadores propuestos [3].
 
-El farmacéutico participa en la elaboración de:
+El fundamento de las infusiones y la concentración mínima está en [farmacocinética y farmacodinamia de los antibióticos](/articulos/farmacocinetica-pkpd-antibioticos).
 
-- Guías de tratamiento empírico local basadas en epidemiología.
-- Protocolos de cambio IV a oral.
-- Políticas de restricción de antibióticos de amplio espectro.
-- Guías de profilaxis quirúrgica.
+## ¿Cómo se calculan DDD y DOT?
 
-## Estrategias de intervención
+La norma pide registrar cada mes el consumo en las dos medidas [3].
 
-### Estrategias restrictivas (barreras)
+**Tabla 3.** Qué mide cada una
 
-- **Formularios de autorización previa:** ciertos antibióticos requieren aprobación del equipo PROA.
-- **Suspensión automática:** órdenes de antibióticos con duración limitada que requieren renovación.
+| Medida | Qué es | Útil para | No sirve para |
+|---|---|---|---|
+| DDD | Dosis de mantenimiento promedio supuesta por día para la indicación principal en adultos [10] | Comparar meses y servicios | Juzgar a un paciente, niños o ajuste renal |
+| DOT | Un día por cada antibiótico que el paciente recibió, sin importar la dosis [11] | Duración real, pediatría | Calcularla sin registros por paciente |
 
-### Estrategias facilitadoras (educación y retroalimentación)
+### Ejemplo resuelto de DDD
 
-- **Auditoría prospectiva con feedback:** el farmacéutico revisa las prescripciones y comunica recomendaciones al prescriptor.
-- **Guías clínicas y protocolos:** basados en microbiología local.
-- **Educación continua:** sesiones clínicas, boletines, rounds.
+*Datos ficticios, creados para enseñar.*
 
-### Estrategias de soporte
+Un servicio usó 300 viales de ceftriaxona de 1 g en junio y tuvo 900 camas-día ocupadas. La DDD de la ceftriaxona parenteral es 2 g [12].
 
-- **Antibiograma acumulado:** informe periódico de sensibilidad local.
-- **Sistemas informáticos:** alertas de ajuste renal, duración, interacciones.
-- **Pruebas diagnósticas rápidas:** procalcitonina, PCR multiplex.
+1. Gramos usados: 300 × 1 = 300 g.
+2. Número de DDD: 300 ÷ 2 = 150.
+3. DDD por 100 camas-día: (150 ÷ 900) × 100 = **16,7**.
 
-La evidencia muestra que las estrategias más efectivas combinan intervenciones restrictivas y facilitadoras, con auditoría prospectiva y feedback como pilar central.
+En hospital se informa por 100 camas-día. En consulta externa, por 1.000 habitantes-día [3].
 
-## Monitorización y métricas
+### Ejemplo de DOT
 
-Para evaluar el impacto del PROA, se utilizan indicadores de:
+Un paciente recibe ceftriaxona y azitromicina durante 3 días, y luego solo amoxicilina 2 días. Son 3 + 3 + 2 = **8 días de terapia**, en 5 días de tratamiento. La combinación suma doble.
 
-### Indicadores de proceso
+### Un consumo que baja no siempre es buena noticia
 
-- Dosis diaria definida (DDD) por 100 estancias.
-- Días de terapia (DOT) por 1000 días-paciente.
-- Porcentaje de prescripciones revisadas.
-- Tasa de aceptación de intervenciones farmacéuticas.
+Puede haber desabastecimiento, menos pacientes o un cambio a otro antibiótico. Mire siempre el grupo completo, no una sola molécula.
 
-### Indicadores de resultado
+## ¿Qué indicadores poner en el tablero?
 
-- Tasas de resistencia bacteriana local.
-- Incidencia de infección por C. difficile.
-- Mortalidad por infección.
-- Estancia hospitalaria.
-- Costos de antimicrobianos.
+**Tabla 4.** Un tablero corto que sí se revisa
 
-### Indicadores de consumo
+| Tipo | Indicador | Meta de la norma |
+|---|---|---|
+| Proceso | Muestras tomadas antes del antibiótico | 100 % [3] |
+| Proceso | Tratamientos ajustados según el cultivo | Sin meta fija [3] |
+| Proceso | Recomendaciones aceptadas por el médico | La define el equipo |
+| Consumo | DDD y DOT del grupo restringido | Tendencia propia |
+| Resultado | Infección por *C. difficile* y resistencia local | Tendencia propia |
+| Seguridad | Reingresos y reinicio de antibiótico | Que no suban |
 
-- Consumo total de antibióticos (DDD/100 estancias).
-- Consumo de antibióticos de amplio espectro (carbapenémicos, cefalosporinas de 3ª-4ª generación).
-- Proporción de tratamientos IV vs. orales.
+La última fila protege al programa. Si baja el consumo y suben los reingresos, hay un problema.
 
-## Ajuste de dosis en poblaciones especiales
+## ¿Cómo empezar en 90 días?
 
-### Insuficiencia renal
+**Días 1 a 30. Ver.** Acta de conformación, lista de restringidos y consumo de los últimos seis meses.
 
-Muchos antibióticos requieren ajuste en insuficiencia renal:
+**Días 31 a 60. Probar.** Un solo servicio y una sola intervención. El paso a vía oral es buena opción: es seguro y visible.
 
-| Antibiótico | Ajuste renal | Recomendación |
-|-------------|-------------|---------------|
-| Vancomicina | Sí | Monitorizar niveles, ajustar intervalo |
-| Meropenem | Sí | Reducir dosis o aumentar intervalo |
-| Piperacilina/tazobactam | Sí | Reducir dosis según TFG |
-| Ciprofloxacino | Sí | Reducir dosis si TFG < 30 |
-| Ceftriaxona | No | Eliminación biliar, no requiere ajuste |
-| Linezolid | No | No requiere ajuste renal |
+**Días 61 a 90. Devolver.** Una página para cada jefe de servicio: qué se encontró, qué se aceptó y qué sigue.
 
-### Obesidad
+En unidades de cuidado intensivo de nueve países latinoamericanos, las que tenían programas más completos consumieron menos antimicrobianos y siguieron más las guías que las menos desarrolladas [13]. Es una comparación entre hospitales, así que no prueba que todo se deba al programa.
 
-La obesidad afecta el volumen de distribución y el aclaramiento de muchos antibióticos. Fármacos como vancomicina y aminoglucósidos requieren dosificación basada en peso ajustado o peso real según el caso.
+## Caso docente: la recomendación que nadie aceptaba
 
-### Pacientes críticos
+*Caso ficticio, creado para enseñar. No corresponde a una persona ni a una institución real.*
 
-En UCI, la farmacocinética puede estar alterada por:
+**Situación.** Un hospital de segundo nivel tiene PROA hace cuatro meses. La farmacéutica deja notas en la historia: «se sugiere paso a vía oral». Solo aceptan dos de cada diez.
 
-- Aumento del volumen de distribución (fluidoterapia, SIRS).
-- Aumento del aclaramiento renal (hiperfiltración).
-- Disfunción orgánica (renal, hepática).
-- Terapias de reemplazo renal.
+**Paso 1. Leer los rechazos.** La mitad de las notas llega después de la ronda. Otras no dicen a qué medicamento cambiar.
 
-Se recomiendan dosis de carga seguidas de monitorización estrecha.
+**Paso 2. Cambiar el momento.** Lleva la lista a las 7:00, antes de la ronda.
 
-## Ejemplo clínico aplicado
+**Paso 3. Cambiar la frase.** «Cama 12: sin fiebre desde hace 48 horas, come bien, lleva 72 horas de antibiótico por vena. ¿Cumple para vía oral? El cultivo permite amoxicilina.»
 
-**Caso:** Paciente masculino de 68 años, hospitalizado por neumonía adquirida en la comunidad. Tratamiento empírico iniciado con ceftriaxona 1 g/24h IV + azitromicina 500 mg/24h IV. Al tercer día, el paciente presenta mejoría clínica: afebril, FC 78 lpm, PA 126/78, tolerando vía oral. Cultivo de esputo: Streptococcus pneumoniae sensible a penicilina.
+**Paso 4. Medir otra vez.** Registra aceptadas, rechazadas y el motivo.
 
-**Intervención del farmacéutico PROA:**
+**Qué enseña el caso.** El contenido era correcto desde el principio. Fallaban la hora y la forma. La decisión siguió siendo del médico.
 
-1. **Desescalar:** suspender ceftriaxona y azitromicina. Cambiar a amoxicilina 1 g/8h VO (espectro reducido, dirigido por antibiograma).
-2. **Cambio IV a oral:** el paciente cumple criterios (estable, tolera VO, sin disfunción GI).
-3. **Duración:** proponer completar 5 días totales de tratamiento (guías recomiendan 5-7 días para NAC no complicada con buena evolución).
+## ¿Cuándo consultar con el médico?
 
-**Resultado:** el paciente completa tratamiento oral, es dado de alta al día 5 sin complicaciones. La intervención redujo el uso de antibióticos de amplio espectro, acortó la estancia y disminuyó costos.
+Llame al médico tratante o al infectólogo, sin esperar a la reunión, si encuentra:
 
-## Formación especializada
+- **De inmediato:** alergia registrada al antibiótico formulado, infección grave sin primera dosis, bacteria en sangre sin cobertura.
+- **El mismo día:** deterioro del riñón con vancomicina, aminoglucósido o colistina; diarrea intensa nueva; interacción seria.
+- **En la ronda siguiente:** duración cumplida, cultivo que permite un espectro más corto, paso a vía oral.
 
-El stewardship farmacéutico es una competencia avanzada que requiere formación específica en enfermedades infecciosas, microbiología y farmacocinética de antimicrobianos. Si deseas especializarte en este campo, te recomendamos:
+## Preguntas frecuentes
 
-**[Stewardship Farmacéutico: PROA](https://go.hotmart.com/K107032633H?dp=1)** — Un programa completo que aborda el diseño, implementación y evaluación de PROA, con estrategias de intervención, monitorización y casos prácticos.
+### ¿El PROA es obligatorio en Colombia?
 
----
+Sí. La Resolución 2471 de 2022 se aplica a prestadores, entidades responsables del pago y secretarías de salud, cada uno con su parte [3].
+
+### ¿Una institución pequeña también debe tenerlo?
+
+Sí, con un equipo más pequeño. En primer nivel participa el regente de farmacia [3].
+
+### ¿Cuál es la diferencia entre PROA y stewardship?
+
+Ninguna de fondo. *Antimicrobial stewardship* es el término en inglés y PROA, la sigla que usa la norma colombiana.
+
+### ¿Qué hago si no hay infectólogo?
+
+En segundo nivel, la resolución permite que lidere un internista, pediatra, médico familiar o general con entrenamiento en PROA, con asesoría de un infectólogo [3]. Puede ser a distancia. Déjelo por escrito.
+
+### ¿Qué curso o capacitación necesita el farmacéutico de un PROA?
+
+Tres temas: farmacocinética, microbiología clínica y manejo de datos. Puede empezar por el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin. Reunimos además opciones de otras instituciones en la página del [curso de antibiotic stewardship](/curso-de-antibiotic-stewardship) y en la [guía de cursos de antibióticos y resistencia](/articulos/cursos-de-antibioticos-y-resistencia-antimicrobiana). Son capacitaciones útiles para químicos farmacéuticos y educación continua para regentes.
+
+## Lista de verificación del programa
+
+- [ ] Acta de conformación con los integrantes de su nivel.
+- [ ] Lista de restringidos firmada y difundida.
+- [ ] Camino escrito para la primera dosis urgente.
+- [ ] Base de datos de prescripciones de antimicrobianos.
+- [ ] DDD y DOT del mes calculados.
+- [ ] Retroalimentación entregada al servicio, con fecha.
+- [ ] Un indicador de seguridad en el tablero.
+- [ ] Plan anual de capacitación.
+
+## Límites de esta guía
+
+Resume partes de la Resolución 2471 de 2022; no reemplaza su lectura ni la revisión de cambios posteriores. La evidencia viene sobre todo de hospitales. No se incluyen dosis: consulte la guía de su institución y la ficha del producto.
+
+## Para seguir aprendiendo
+
+- [Uso racional de antibióticos y resistencia](/articulos/antibioticos-uso-racional-resistencia)
+- [Dispensación de antibióticos en droguería](/articulos/dispensacion-de-antibioticos-en-drogueria)
+- [Insuficiencia renal y ajuste de medicamentos](/articulos/insuficiencia-renal-ajuste-farmacos)
+
+## Aviso médico
+
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
 
 ## Referencias
 
-1. Barlam TF, Cosgrove SE, Abbo LM, MacDougall C, Schuetz AN, Septimus EJ, et al. Implementing an Antibiotic Stewardship Program: Guidelines by the Infectious Diseases Society of America and the Society for Healthcare Epidemiology of America. Clin Infect Dis. 2016;62(10):e51-77. doi: [10.1093/cid/ciw118](https://doi.org/10.1093/cid/ciw118). PMID: [27080992](https://pubmed.ncbi.nlm.nih.gov/27080992/).
-2. World Health Organization. Global Action Plan on Antimicrobial Resistance. Geneva: WHO; 2015.
-3. O'Neill J. Tackling Drug-Resistant Infections Globally: Final Report and Recommendations. The Review on Antimicrobial Resistance. 2016.
-4. Rybak MJ, Le J, Lodise TP, Levine DP, Bradley JS, Liu C, et al. Therapeutic monitoring of vancomycin for serious methicillin-resistant Staphylococcus aureus infections: A revised consensus guideline and review by the American Society of Health-System Pharmacists, the Infectious Diseases Society of America, the Pediatric Infectious Diseases Society, and the Society of Infectious Diseases Pharmacists. Am J Health Syst Pharm. 2020;77(11):835-864. doi: [10.1093/ajhp/zxaa036](https://doi.org/10.1093/ajhp/zxaa036). PMID: [32191793](https://pubmed.ncbi.nlm.nih.gov/32191793/).
-5. Dellit TH, Owens RC, McGowan JE Jr, Gerding DN, Weinstein RA, Burke JP, et al. Infectious Diseases Society of America and the Society for Healthcare Epidemiology of America guidelines for developing an institutional program to enhance antimicrobial stewardship. Clin Infect Dis. 2007;44(2):159-77. doi: [10.1086/510393](https://doi.org/10.1086/510393). PMID: [17173212](https://pubmed.ncbi.nlm.nih.gov/17173212/).
+1. Davey P, Marwick CA, Scott CL, Charani E, McNeil K, Brown E, et al. Interventions to improve antibiotic prescribing practices for hospital inpatients. Cochrane Database Syst Rev. 2017;2(2):CD003543. doi: [10.1002/14651858.CD003543.pub4](https://doi.org/10.1002/14651858.CD003543.pub4). PMID: [28178770](https://pubmed.ncbi.nlm.nih.gov/28178770/).
+2. Baur D, Gladstone BP, Burkert F, Carrara E, Foschi F, Döbele S, et al. Effect of antibiotic stewardship on the incidence of infection and colonisation with antibiotic-resistant bacteria and Clostridium difficile infection: a systematic review and meta-analysis. Lancet Infect Dis. 2017;17(9):990-1001. doi: [10.1016/S1473-3099(17)30325-0](https://doi.org/10.1016/S1473-3099%2817%2930325-0). PMID: [28629876](https://pubmed.ncbi.nlm.nih.gov/28629876/).
+3. Colombia. Ministerio de Salud y Protección Social. Resolución 2471 de 2022, por medio de la cual se adoptan los lineamientos técnicos para los Programas de Prevención, Vigilancia y Control de las Infecciones Asociadas a la Atención en Salud y de Optimización del Uso de Antimicrobianos (PROA) [Internet]. Bogotá: Minsalud; 9 dic 2022 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No.%202471%20de%202022.pdf)
+4. GBD 2021 Antimicrobial Resistance Collaborators. Global burden of bacterial antimicrobial resistance 1990-2021: a systematic analysis with forecasts to 2050. Lancet. 2024;404(10459):1199-1226. doi: [10.1016/S0140-6736(24)01867-1](https://doi.org/10.1016/S0140-6736%2824%2901867-1). PMID: [39299261](https://pubmed.ncbi.nlm.nih.gov/39299261/).
+5. Jawhar DS, Khan AH, Alam K, Ahmad R. Impact of pharmacist-led antibiotic stewardship audit-feedback intervention; systematic review and meta-analysis. Res Social Adm Pharm. 2026;22(3):415-424. doi: [10.1016/j.sapharm.2025.11.002](https://doi.org/10.1016/j.sapharm.2025.11.002). PMID: [41381296](https://pubmed.ncbi.nlm.nih.gov/41381296/).
+6. Moja L, Zanichelli V, Mertz D, Gandra S, Cappello B, Cooke GS, et al. WHO's essential medicines and AWaRe: recommendations on first- and second-choice antibiotics for empiric treatment of clinical infections. Clin Microbiol Infect. 2024;30 Suppl 2:S1-S51. doi: [10.1016/j.cmi.2024.02.003](https://doi.org/10.1016/j.cmi.2024.02.003). PMID: [38342438](https://pubmed.ncbi.nlm.nih.gov/38342438/).
+7. Yumrucu FG, Kara E, Yumrukaya L, Zengin HY, Yegenoglu S, Inkaya AC, et al. Clinical pharmacist-led implementation of an intravenous-to-oral antimicrobial switch protocol: A prospective Quasi-experimental study. J Infect Chemother. 2026;32(3):102925. doi: [10.1016/j.jiac.2026.102925](https://doi.org/10.1016/j.jiac.2026.102925). PMID: [41655793](https://pubmed.ncbi.nlm.nih.gov/41655793/).
+8. Kuijpers SME, Buis DTP, Ziesemer KA, van Hest RM, Schade RP, Sigaloff KCE, et al. The evidence base for the optimal antibiotic treatment duration of upper and lower respiratory tract infections: an umbrella review. Lancet Infect Dis. 2025;25(1):94-113. doi: [10.1016/S1473-3099(24)00456-0](https://doi.org/10.1016/S1473-3099%2824%2900456-0). PMID: [39243792](https://pubmed.ncbi.nlm.nih.gov/39243792/).
+9. Lim AS, Foo SHW, Benjamin Seng JJ, Magdeline Ng TT, Chng HT, Han Z. Area-Under-Curve-Guided Versus Trough-Guided Monitoring of Vancomycin and Its Impact on Nephrotoxicity: A Systematic Review and Meta-Analysis. Ther Drug Monit. 2023;45(4):519-532. doi: [10.1097/FTD.0000000000001075](https://doi.org/10.1097/FTD.0000000000001075). PMID: [36728329](https://pubmed.ncbi.nlm.nih.gov/36728329/).
+10. WHO Collaborating Centre for Drug Statistics Methodology. Definition and general considerations [Internet]. Oslo: Norwegian Institute of Public Health; [citado 31 dic 2026]. Disponible en: [atcddd.fhi.no](https://atcddd.fhi.no/ddd/definition_and_general_considera/)
+11. Polk RE, Fox C, Mahoney A, Letcavage J, MacDougall C. Measurement of adult antibacterial drug use in 130 US hospitals: comparison of defined daily dose and days of therapy. Clin Infect Dis. 2007;44(5):664-70. doi: [10.1086/511640](https://doi.org/10.1086/511640). PMID: [17278056](https://pubmed.ncbi.nlm.nih.gov/17278056/).
+12. WHO Collaborating Centre for Drug Statistics Methodology. ATC/DDD Index: J01DD04 ceftriaxone [Internet]. Oslo: Norwegian Institute of Public Health; [citado 31 dic 2026]. Disponible en: [atcddd.fhi.no](https://atcddd.fhi.no/atc_ddd_index/?code=J01DD04)
+13. Quirós RE, Bardossy AC, Angeleri P, Zurita J, Aleman Espinoza WR, Carneiro M, et al. Antimicrobial stewardship programs in adult intensive care units in Latin America: Implementation, assessments, and impact on outcomes. Infect Control Hosp Epidemiol. 2022;43(2):181-190. doi: [10.1017/ice.2021.80](https://doi.org/10.1017/ice.2021.80). PMID: [33829982](https://pubmed.ncbi.nlm.nih.gov/33829982/).

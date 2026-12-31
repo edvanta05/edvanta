@@ -1,58 +1,69 @@
-**El 15 de octubre de 2026, el CHMP emitió una opinión positiva para una nueva indicación de Tukysa (tucatinib) en cáncer de mama HER2 positivo. La ampliación permite usarlo con trastuzumab y pertuzumab como mantenimiento en adultos con enfermedad irresecable o metastásica después de la quimioterapia de primera línea.**
+**Desde el 13 de noviembre de 2026, la Unión Europea autoriza Tukysa (tucatinib) como mantenimiento del cáncer de mama HER2 positivo metastásico, junto con trastuzumab y pertuzumab y después de la primera quimioterapia [1].** Retrasó el avance de la enfermedad; todavía no se sabe si alarga la vida [2]. En Colombia no tiene registro sanitario [3].
 
-## La nueva indicación
+Tucatinib es una pastilla con muchas interacciones, y eso le da trabajo al químico farmacéutico. El [curso de Terapias Dirigidas en Oncología](/curso-de-terapias-dirigidas-en-oncologia) estudia los inhibidores de tirosina cinasa y las terapias contra HER2.
 
-Tukysa queda indicado, en combinación con trastuzumab y pertuzumab, para el tratamiento de mantenimiento de adultos con cáncer de mama HER2 positivo irresecable o metastásico después de la quimioterapia de primera línea.
+## Qué cambia con la nueva indicación
 
-La indicación anterior se mantenía para otro escenario: en combinación con trastuzumab y capecitabina, en adultos con cáncer de mama HER2 positivo localmente avanzado o metastásico que ya habían recibido al menos dos esquemas anti-HER2.
+Antes, en Europa, solo se usaba con trastuzumab y capecitabina tras al menos dos tratamientos contra HER2. Esa indicación se mantiene. La nueva lo lleva a la **primera línea**, en la fase de mantenimiento [1].
 
-El cambio no elimina la indicación previa; añade una línea de uso más temprana, en mantenimiento después del primer tratamiento.
+## Qué demostró HER2CLIMB-05
 
-## Qué es Tukysa
+| Resultado | Con tucatinib | Con placebo |
+|---|---|---|
+| Pacientes | 326 | 328 |
+| Mediana sin progresión | 24,9 meses | 16,3 meses |
 
-Tucatinib es un inhibidor de tirosina cinasa dirigido selectivamente contra HER2, una proteína que impulsa el crecimiento de un subgrupo de cánceres de mama. Su código ATC es L01EH03 y su titular es Pfizer Europe MA EEIG. En la Unión Europea está autorizado para el cáncer de mama HER2 positivo en combinación con otros medicamentos.
+Ambos grupos recibieron trastuzumab y pertuzumab. Fuente: HER2CLIMB-05 [2].
 
-## Por qué importa el mantenimiento
+Son 8,6 meses más sin que el cáncer avance. El beneficio se vio con y sin metástasis en el cerebro. Los datos de supervivencia global aún son inmaduros [2].
 
-En el cáncer de mama metastásico, el objetivo del tratamiento es controlar la enfermedad el mayor tiempo posible con una buena calidad de vida. Después de la primera línea de quimioterapia, el equipo tratante decide cómo mantener ese control. La combinación de Tukysa con trastuzumab y pertuzumab ofrece una opción oral que se suma a los anticuerpos, sin necesidad de continuar la quimioterapia.
+El costo en efectos adversos: diarrea en el 72,7 % y elevación grave de la enzima ALT en el 13,5 %. Otro 13,5 % tuvo que suspender tucatinib [2].
 
-La decisión también refleja un patrón: los inhibidores de tirosina cinasa de HER2 se están probando en líneas más tempranas, no solo después de que el paciente agota las opciones.
+## Qué vigilar, según la ficha actualizada
 
-## Una opinión no es una autorización definitiva
-
-El CHMP recomienda, pero la Comisión Europea es la que autoriza. La nueva indicación no estará vigente hasta que se publique la decisión de la Comisión y se actualice la ficha técnica. Los servicios de farmacia hospitalaria deben esperar esa actualización antes de modificar protocolos o guías internas.
+- **Hígado.** Transaminasas y bilirrubina total antes de empezar y cada tres semanas, con más frecuencia los dos primeros meses. La mayoría de los casos aparece en ese periodo [1].
+- **Diarrea.** Puede causar deshidratación, daño renal y muerte. Se trata desde el comienzo [1].
+- **Creatinina.** Sube en promedio un 30 % sin que el riñón esté dañado. Antes de ajustar otros medicamentos, use otro marcador [1].
+- **Interacciones.** Evite inhibidores potentes de CYP2C8, como gemfibrozilo, e inductores potentes de CYP3A, como rifampicina. Tucatinib aumenta los medicamentos que dependen de CYP3A y puede elevar dabigatrán y metformina [1].
 
 ## Qué significa para Colombia
 
-La decisión europea no cambia el registro sanitario colombiano. En Colombia, las indicaciones de Tukysa son las que consten en su registro ante el INVIMA, que se consulta en la [base de registros sanitarios](https://www.invima.gov.co/consulta-registros-sanitarios). El uso en una indicación no registrada es una decisión clínica del equipo tratante y no una autorización automática.
+Tucatinib **no** aparece en el listado de registros vigentes [3]. Sí figura en las autorizaciones de importación como medicamento vital no disponible, para pacientes específicos, el 29 de julio y el 3 de noviembre de 2026 [4].
 
-## Para profesionales de la salud
+Trastuzumab, pertuzumab y capecitabina sí tienen registro. Si el equipo tratante solicita tucatinib:
 
-La monografía de [trastuzumab](/vademecum/trastuzumab) y el grupo de [medicamentos oncológicos de alto costo](/vademecum/medicamentos-oncologicos-de-alto-costo) reúnen la farmacología, la cardiotoxicidad, la evidencia y la atención farmacéutica de las terapias anti-HER2.
+1. Verifique el informe de HER2 y para cuál indicación se pide.
+2. Compruebe que la solicitud cumple el Decreto 481 de 2004 para un paciente específico [5].
+3. Haga la lista completa de medicamentos, incluidos los de venta libre, antes de la primera dosis.
+4. Programe las pruebas hepáticas antes de entregar la primera caja.
+5. Entregue por escrito qué hacer con la diarrea y a quién llamar.
+
+El trámite de importación está explicado en el [curso de Medicamentos Vitales No Disponibles](/curso-de-medicamentos-vitales-no-disponibles).
 
 ## Preguntas frecuentes
 
-### ¿Qué nueva indicación recomendó el CHMP para Tukysa?
+### ¿Se puede partir o triturar la pastilla?
 
-La combinación con trastuzumab y pertuzumab como mantenimiento en adultos con cáncer de mama HER2 positivo irresecable o metastásico después de la quimioterapia de primera línea.
+No. Las tabletas se tragan enteras: no se mastican, trituran ni parten [1].
 
-### ¿Se mantiene la indicación anterior?
+### ¿Sirve para cualquier cáncer de mama?
 
-Sí. Sigue vigente la combinación con trastuzumab y capecitabina después de al menos dos esquemas anti-HER2.
+No. Es para tumores HER2 positivos, irresecables o metastásicos [1].
 
-### ¿Ya se puede usar en Europa con la nueva indicación?
+### ¿La creatinina alta obliga a suspenderlo?
 
-Todavía no. Falta la decisión de la Comisión Europea y la actualización de la ficha técnica.
+No por sí sola, por lo explicado arriba. Pero debe valorarla el equipo tratante, porque también puede haber deshidratación.
 
-## Fuentes primarias
+### ¿Qué curso de oncología trata estos medicamentos?
 
-- **Tukysa - opinion on variation to marketing authorisation.** European Medicines Agency (EMA). https://www.ema.europa.eu/en/medicines/human/variation/tukysa (consultado el 12 de noviembre de 2026).
-- **Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 October 2026.** EMA. https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2026 (consultado el 12 de noviembre de 2026).
+El [curso de Terapias Dirigidas en Oncología](/curso-de-terapias-dirigidas-en-oncologia): biomarcadores, HER2, inhibidores orales e interacciones por CYP3A4. Dura 20 horas y su precio es COP 100.000 los primeros 7 días, COP 143.000 después. El certificado es de educación informal. Lo complementa el [vademécum de terapia dirigida oral y hormonoterapia](/ebooks/vademecum-oncologia-terapia-dirigida-oral-y-hormonoterapia).
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Curso gratuito de Farmacología Oncológica](/curso-de-farmacologia-oncologica)
-- [Curso gratuito de Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica)
-- [Artículo: cursos de ensayos clínicos y buenas prácticas clínicas](/articulos/cursos-de-ensayos-clinicos-y-buenas-practicas-clinicas)
+1. European Medicines Agency (EMA). Tukysa: EPAR [Internet]. Ámsterdam: EMA; actualizado el 18 dic 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/tukysa)
+2. Dieras V, Curigliano G, Martin M, Lerebours F, Tsurutani J, Savard MF, et al. HER2CLIMB-05: A Phase III Study of Tucatinib Versus Placebo in Combination With Trastuzumab and Pertuzumab as First-Line Maintenance Therapy for HER2+ Metastatic Breast Cancer. J Clin Oncol. 2026;44(17):1597-1607. doi: [10.1200/JCO-25-02600](https://doi.org/10.1200/JCO-25-02600). PMID: [41369677](https://pubmed.ncbi.nlm.nih.gov/41369677/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Autorizaciones de importación de medicamentos vitales no disponibles [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/sdmr-tfmf)
+5. Colombia. Ministerio de la Protección Social. Decreto 481 de 2004, por el cual se dictan normas tendientes a incentivar la oferta de medicamentos vitales no disponibles en el país [Internet]. Diario Oficial 45.466; 19 feb 2004 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0481_2004.htm)

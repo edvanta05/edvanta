@@ -5,7 +5,7 @@ El fluorouracilo es una quimioterapia del grupo de las fluoropirimidinas, conoci
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
 > - Los más frecuentes son la disminución de las defensas, las llagas en la boca y la diarrea, entre otros.
-> - Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después.
+> - Puede dañar al feto; mujeres y hombres deben evitar un embarazo y usar anticoncepción eficaz durante el tratamiento y hasta al menos 6 meses después.
 
 ## Para qué sirve el fluorouracilo
 
@@ -37,8 +37,11 @@ No se usa en caso de [1]:
 
 - Alergia al fluorouracilo
 - Deficiencia completa de la enzima DPD
-- Tratamiento con brivudina o sustancias similares
-- Mielosupresión grave o infecciones graves
+- Tratamiento con brivudina o sustancias similares, ahora o en las últimas 4 semanas
+- Médula ósea muy deprimida por tratamientos previos, o debilidad extrema
+- Infecciones graves, como herpes zóster o varicela
+- Enfermedad grave del hígado
+- Lactancia
 
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
@@ -56,18 +59,20 @@ Busca atención de inmediato si tienes [1]:
 - Dolor en el pecho durante o después de la infusión
 - Palmas o plantas dolorosas, hinchadas o con ampollas
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Confusión, desorientación, somnolencia extrema, convulsiones o problemas para caminar o hablar
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Cuidados durante el tratamiento
 
-- Antes de empezar se puede estudiar la enzima DPD: si falta, la toxicidad es muy grave [1].
+- Antes de empezar se recomienda un examen de la enzima DPD: si falta, la toxicidad puede ser mortal. Pregunta si ya te lo hicieron [1].
 - Si tomas warfarina, avisa: el fluorouracilo aumenta su efecto [1].
 - Si llevas una bomba en casa, aprende qué hacer si se desconecta o se derrama, y cómo desechar los residuos.
+- No te apliques vacunas vivas durante el tratamiento [1].
 
 ## Embarazo y lactancia
 
-Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y unos meses después. No se debe amamantar durante el tratamiento [1].
+Puede dañar al feto; mujeres y hombres deben evitar un embarazo y usar anticoncepción eficaz durante el tratamiento y hasta al menos 6 meses después. Está contraindicado durante la lactancia [1].
 
 ## Fluorouracilo en Colombia
 
@@ -110,7 +115,7 @@ Porque es la que elimina el fluorouracilo. Si falta, el medicamento se acumula y
 
 La capecitabina es un profármaco oral que el cuerpo convierte en fluorouracilo.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Fluorouracilo Accord 50 mg/ml solución inyectable o para perfusión EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/71868/FT_71868.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Fluorouracilo Accord 50 mg/ml solución inyectable o para perfusión EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/71868/FT_71868.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

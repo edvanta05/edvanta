@@ -17,7 +17,8 @@
 
 import { many, one } from './db.js';
 import { badRequest, forbidden, notFound } from './http.js';
-import { rutasDeReferencias } from '../slugs-publicos.js';
+import { notify } from './notify.js';
+import { rutaEnAula, rutasDeReferencias } from '../slugs-publicos.js';
 
 const MAX_RESENA = 4000;
 const MAX_COMENTARIO = 4000;
@@ -384,7 +385,38 @@ export async function comentarClase(db, courseId, lessonId, userId, { cuerpo, pa
      VALUES ($1, $2, $3, $4, $5) RETURNING id`,
     [courseId, lessonId, userId, texto, padre],
   );
+  if (padre) await avisarRespuesta(db, { courseId, lessonId, userId, padre, respuesta: fila.id, texto });
   return fila.id;
+}
+
+/** A quien escribió el comentario le avisa que un compañero le respondió. Solo dentro del aula, sin correo. */
+async function avisarRespuesta(db, { courseId, lessonId, userId, padre, respuesta, texto }) {
+  const autor = await one(
+    db,
+    `SELECT c.user_id, l.title FROM comentarios_clase c JOIN aula_lessons l ON l.id = c.lesson_id
+      WHERE c.id = $1 AND c.estado = 'publicado'`,
+    [padre],
+  );
+  if (!autor || autor.user_id === userId) return;
+  await notify(db, {
+    userId: autor.user_id,
+    type: 'clase_respuesta',
+    title: `Te respondieron en «${autor.title}»`,
+    body: texto.slice(0, 140),
+    link: `${await rutaEnAula(db, courseId, lessonId)}#preguntas`,
+    dedupeKey: `clase-respuesta-${respuesta}`,
+  });
+}
+
+/** ¿Esta persona ya dejó su propio comentario en la clase? Responder a otro no cuenta. */
+export async function yaComentoLaClase(db, courseId, lessonId, userId) {
+  const r = await one(
+    db,
+    `SELECT EXISTS (SELECT 1 FROM comentarios_clase
+       WHERE course_id = $1 AND lesson_id = $2 AND user_id = $3 AND padre_id IS NULL AND estado = 'publicado') AS si`,
+    [courseId, lessonId, userId],
+  );
+  return r.si;
 }
 
 /**

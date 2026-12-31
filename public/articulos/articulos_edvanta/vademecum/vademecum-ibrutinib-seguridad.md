@@ -43,6 +43,15 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Hemorragias: no administrar warfarina ni otros antagonistas de la vitamina K; sopesar anticoagulantes y antiagregantes [1].
+- Suspender al menos 3 a 7 días antes y después de una cirugía, según el tipo de cirugía y el riesgo de hemorragia [1].
+- Fibrilación auricular, aleteo auricular, taquiarritmia ventricular e insuficiencia cardíaca, sobre todo con factores de riesgo cardíaco: evaluación clínica antes de iniciar [1].
+- Interrumpir si aparece insuficiencia cardíaca de grado 2 o arritmias de grado 3 [1].
+- Reactivación de la hepatitis B: conocer el estado del virus antes de iniciar; si es positivo, consultar al especialista. Hay casos mortales de insuficiencia hepática [1].
+- Infecciones graves, incluidas las oportunistas y la leucoencefalopatía multifocal progresiva; citopenias: hemograma mensual [1].
+- Ictus, hipertensión, lisis tumoral, enfermedad pulmonar intersticial y cáncer de piel no melanoma: vigilar. Al suspenderlo se ha descrito rotura del bazo [1].
+- Embarazo: no se usa. Anticoncepción muy eficaz durante el tratamiento y hasta 3 meses después. No amamantar durante el tratamiento [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -50,9 +59,14 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Warfarina y otros antagonistas de la vitamina K | Riesgo de hemorragia | No administrar juntos [1] |
-| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir) | Aumentan la exposición al ibrutinib | Ajustar o interrumpir según la ficha técnica [1] |
+| Hierba de San Juan | Reduce la exposición al ibrutinib | Contraindicada [1] |
+| Rifampicina, carbamazepina, fenitoína | Reducen la exposición al ibrutinib | Evitar [1] |
+| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir) | Aumentan mucho la exposición al ibrutinib | Evitar; si no se puede, reducir la dosis o interrumpir hasta 7 días [1] |
 | Pomelo y naranjas amargas | Inhiben el CYP3A4 | Evitarlos [1] |
+| Inhibidores moderados del CYP3A4 (fluconazol, eritromicina, ciprofloxacino, diltiazem, verapamilo, amiodarona) | Aumentan la exposición | Reducir la dosis según la ficha técnica [1] |
 | Anticoagulantes y antiagregantes | Suman riesgo de sangrado | Sopesar riesgo y beneficio [1] |
+| Aceite de pescado y vitamina E | Suman riesgo de sangrado | Evitar [1] |
+| Digoxina, metotrexato | Posible aumento de su absorción | Tomarlos al menos 6 horas antes o después [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -61,6 +75,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, la neutropenia, el dolor muscular y óseo, los moretones y otros sangrados, la erupción, las náuseas, la disminución de plaquetas, el dolor articular y las infecciones respiratorias [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Sangrado que no para, heces negras, orina con sangre o dolor de cabeza intenso
+- Palpitaciones, mareo o falta de aire: puede causar fibrilación auricular
+- Debilidad de un lado del cuerpo o dificultad para hablar
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -95,3 +114,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Ibrutinib](/vademecum/ibrutinib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Imbruvica 140 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/114945001/FT_114945001.html](https://cima.aemps.es/cima/dochtml/ft/114945001/FT_114945001.html)

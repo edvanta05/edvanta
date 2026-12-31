@@ -80,7 +80,7 @@ export default {
         { tabla: {
           columnas: ['Contexto', 'Dosis', 'Frecuencia'],
           filas: [
-            ['Inicio habitual', '10 a 20 mg', 'Una vez al día [1]'],
+            ['Inicio habitual', '10 mg', 'Una vez al día [1]'],
             ['Alta intensidad', '40 a 80 mg', 'Una vez al día [1]'],
             ['Hipercolesterolemia familiar heterocigótica', '10 mg, ajustar cada 4 semanas hasta 80 mg', 'Una vez al día [1]'],
             ['Niños desde 10 años con hipercolesterolemia familiar', '10 mg, ajustar hasta 80 mg', 'Una vez al día [1]'],
@@ -91,6 +91,7 @@ export default {
           'La dosis se ajusta a intervalos de 4 semanas o más según el LDL y la tolerancia [1].',
           'No requiere ajuste en insuficiencia renal [1].',
           'En pacientes que reciben elbasvir/grazoprevir o letermovir, la dosis no debe superar 20 mg al día [1].',
+          'Con ciclosporina, telaprevir o tipranavir/ritonavir, si no se pueden evitar, no superar 10 mg al día. No se recomienda la atorvastatina con letermovir y ciclosporina juntos [1].',
         ] },
       ],
     },
@@ -124,10 +125,13 @@ export default {
           columnas: ['Medicamento', 'Efecto', 'Qué hacer'],
           filas: [
             ['Inhibidores potentes de CYP3A4 (claritromicina, itraconazol, ritonavir, ciclosporina)', 'Aumentan la exposición a atorvastatina y el riesgo de miopatía', 'Evitar o reducir la dosis y vigilar [1]'],
+            ['Inhibidores moderados de CYP3A4 (eritromicina, diltiazem, verapamilo, fluconazol, amiodarona)', 'Aumentan la exposición a atorvastatina', 'Considerar una dosis máxima más baja y vigilar [1]'],
+            ['Glecaprevir/pibrentasvir', 'Aumenta mucho la exposición a atorvastatina', 'Contraindicado [1]'],
+            ['Rifampicina, efavirenz, hierba de San Juan', 'Pueden bajar la concentración de atorvastatina', 'Con rifampicina, tomar las dos a la vez, no la atorvastatina después; vigilar el LDL [1]'],
             ['Gemfibrozilo y otros fibratos', 'Aumentan el riesgo de miopatía', 'Usar la dosis más baja posible y vigilar [1]'],
             ['Ezetimiba', 'Puede aumentar el riesgo de eventos musculares', 'Vigilancia clínica [1]'],
             ['Ácido fusídico sistémico', 'Riesgo de rabdomiólisis, incluso mortal', 'Suspender la estatina durante el tratamiento y 7 días después [1]'],
-            ['Colchicina y daptomicina', 'Mayor riesgo de miopatía', 'Precaución y vigilancia [1]'],
+            ['Colchicina y daptomicina', 'Mayor riesgo de miopatía', 'Precaución y vigilancia; con daptomicina, considerar suspender la estatina por un tiempo [1]'],
             ['Warfarina', 'Puede alterar el tiempo de protrombina', 'Controlar el INR al iniciar o cambiar la dosis [1]'],
             ['Digoxina', 'Aumento leve de su concentración', 'Vigilar [1]'],
             ['Anticonceptivos orales', 'Aumento de noretindrona y etinilestradiol', 'Considerar la relevancia clínica [1]'],

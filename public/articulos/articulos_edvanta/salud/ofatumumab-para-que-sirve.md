@@ -5,7 +5,7 @@ El ofatumumab es un medicamento biológico: un anticuerpo monoclonal anti-CD20 q
 > - Se aplica con una inyección bajo la piel; con entrenamiento, muchas personas se la ponen en casa.
 > - Lo formula y lo vigila un especialista en neurología.
 > - Los más frecuentes son las infecciones respiratorias altas, las reacciones generales a la inyección (fiebre, dolor de cabeza, dolor muscular, escalofríos, cansancio), las reacciones en el sitio de la inyección y las infecciones urinarias.
-> - Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y un tiempo después, según indique el neurólogo.
+> - Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 2 meses después de la última dosis.
 
 ## Para qué sirve el ofatumumab
 
@@ -64,7 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Embarazo y lactancia
 
-Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y un tiempo después, según indique el neurólogo. Los datos de unos 400 embarazos expuestos no muestran más malformaciones. La lactancia se decide con el médico [1].
+Las mujeres en edad fértil deben usar anticoncepción eficaz durante el tratamiento y hasta 2 meses después de la última dosis. Los datos de unos 400 embarazos expuestos no muestran más malformaciones, pero se evita en el embarazo salvo que el beneficio supere el riesgo. La lactancia se decide con el médico [1].
 
 ## Cómo se guarda
 
@@ -111,7 +111,7 @@ Las reacciones generales a la inyección son frecuentes al inicio. Si son intens
 
 Los dos actúan sobre el CD20, pero el ofatumumab se aplica bajo la piel cada mes y el ocrelizumab por la vena cada seis meses.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Kesimpta 20 mg solución inyectable en pluma precargada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/121532003/FT_121532003.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Kesimpta 20 mg solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/121532003/FT_121532003.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

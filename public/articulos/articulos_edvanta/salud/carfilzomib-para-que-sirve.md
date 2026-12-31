@@ -5,7 +5,7 @@ El carfilzomib es un inhibidor del proteasoma de segunda generación que se apli
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en hematología.
 > - Los más frecuentes son la anemia, el cansancio y la disminución de plaquetas, entre otros.
-> - Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y un tiempo después.
+> - Puede dañar al feto; las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 1 mes después, y los hombres hasta 3 meses después.
 
 ## Para qué sirve el carfilzomib
 
@@ -51,6 +51,11 @@ Busca atención de inmediato si tienes [1]:
 - Dolor de cabeza intenso o presión muy alta
 - Orina escasa
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Hinchazón o dolor en un brazo o una pierna, o tos con sangre
+- Convulsiones, confusión, pérdida de la visión o debilidad que empeora
+- Piel u ojos amarillos, u orina oscura
+- Sangrados o moretones sin causa
+- Fiebre, escalofríos, enrojecimiento, hinchazón de la cara o desmayo en las 24 horas siguientes a la infusión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -59,10 +64,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Mide tu presión arterial con la frecuencia indicada: estos medicamentos la suben con frecuencia [1].
 - Bebe los líquidos que te indiquen, salvo que tengas una restricción por el corazón [1].
 - Te harán hemogramas antes de cada ciclo o con la frecuencia que indique el especialista [1].
+- Antes de empezar te harán pruebas de hepatitis B, porque puede reactivarse [1].
 
 ## Embarazo y lactancia
 
-Puede dañar al feto; mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento y un tiempo después. Está contraindicado en la lactancia [1].
+Puede dañar al feto; las mujeres deben usar anticoncepción eficaz durante el tratamiento y hasta 1 mes después, y los hombres hasta 3 meses después. Como este medicamento aumenta el riesgo de coágulos, pregunta al médico qué anticonceptivo te conviene: algunos hormonales deben evitarse. La lactancia está contraindicada durante el tratamiento y al menos 2 días después [1].
 
 ## Carfilzomib en Colombia
 
@@ -99,13 +105,13 @@ Puede causar insuficiencia cardíaca u otros problemas del corazón. Por eso se 
 
 ### ¿En qué se diferencia del bortezomib?
 
-Los dos bloquean el proteasoma, pero el carfilzomib lo hace de forma irreversible y produce menos neuropatía.
+Los dos bloquean el proteasoma, pero el carfilzomib lo hace de forma irreversible. Cada uno tiene sus propios riesgos, y tu equipo elige según tu caso.
 
 ### ¿Por qué me hidratan con carfilzomib?
 
 Para proteger los riñones y prevenir el síndrome de lisis tumoral.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Kyprolis 10 mg polvo para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1151060002/FT_1151060002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Kyprolis 10 mg polvo para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1151060002/FT_1151060002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -138,7 +138,7 @@ Puede ayudar, pero no reemplaza el tratamiento. Mayo Clinic menciona que algunos
 
 Algunas investigaciones relacionan el café con un menor riesgo de gota, según Mayo Clinic. Sin embargo, puede no ser adecuado si tienes otras condiciones médicas. Pregúntale a tu médico qué cantidad es adecuada para ti antes de aumentarlo.
 
-## Fuentes
+## Referencias
 
-1. Mayo Clinic. Alimentación para la gota: qué está permitido y qué no. 15 de mayo de 2026; consultada el 12 de diciembre de 2026. [mayoclinic.org](https://www.mayoclinic.org/es/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/gout-diet/art-20048524)
-2. Instituto Nacional de Artritis y Enfermedades Musculoesqueléticas y de la Piel (NIAMS), NIH. Gota. Revisión de marzo de 2024; consultada el 12 de diciembre de 2026. [niams.nih.gov](https://www.niams.nih.gov/es/informacion-de-salud/gota)
+1. Mayo Clinic. Alimentación para la gota: qué está permitido y qué no. 15 de mayo de 2026 [Internet]. [citado 12 dic 2026]. Disponible en: [mayoclinic.org](https://www.mayoclinic.org/es/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/gout-diet/art-20048524)
+2. Instituto Nacional de Artritis y Enfermedades Musculoesqueléticas y de la Piel (NIAMS), NIH. Gota. Revisión de marzo de 2024 [Internet]. [citado 12 dic 2026]. Disponible en: [niams.nih.gov](https://www.niams.nih.gov/es/informacion-de-salud/gota)

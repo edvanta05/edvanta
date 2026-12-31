@@ -34,8 +34,11 @@ export const HORMONOTERAPIA = [
     ],
     adv: [
       'Mayor incidencia de cáncer de endometrio y sarcoma uterino: toda paciente con síntomas ginecológicos anormales, en especial hemorragia vaginal, debe examinarse de inmediato [FT].',
-      'Riesgo de efectos tromboembólicos [FT].',
+      'Trombosis venosa, embolia pulmonar y accidente cerebrovascular isquémico: valorar los factores de riesgo antes de iniciar y retirarlo de inmediato si hay trombosis. El riesgo sube con quimioterapia, cirugía o inmovilidad prolongada [FT].',
       'Hipercalcemia al iniciar en algunas pacientes con metástasis óseas [FT].',
+      'Puede desencadenar o agravar el angioedema hereditario [FT].',
+      'Reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica tóxica): suspender y no reiniciar nunca [FT].',
+      'Puede prolongar el QT: control de electrocardiograma y electrolitos si hay riesgo cardiaco u otros medicamentos con ese efecto [FT].',
       'Evitar el embarazo durante el tratamiento con métodos anticonceptivos de barrera u otros no hormonales [FT].',
       'En mujeres premenopáusicas, medidas para mantener la salud ósea según las guías locales [FT].',
     ],
@@ -43,6 +46,10 @@ export const HORMONOTERAPIA = [
     int: [
       ['Inhibidores potentes del CYP2D6 (paroxetina, fluoxetina, quinidina, cinacalcet, bupropión)', 'Reducen las concentraciones de endoxifeno, metabolito activo', 'Evitar siempre que sea posible; proponer alternativas [FT]'],
       ['Anticoagulantes cumarínicos (warfarina)', 'Aumento significativo del efecto anticoagulante', 'Vigilar con cuidado al iniciar la combinación [FT]'],
+      ['Quimioterapia citotóxica', 'Más riesgo de trombosis', 'Vigilar signos de trombosis [FT]'],
+      ['Medicamentos que prolongan el QT', 'Prolongación adicional del QT', 'Precaución; electrocardiograma y electrolitos [FT]'],
+      ['Rifampicina', 'Baja el tamoxifeno', 'Relevancia desconocida; consultar a oncología [FT]'],
+      ['Inhibidores de la aromatasa', 'Sin más eficacia que el tamoxifeno solo en adyuvancia', 'No aportan juntos; confirmar el esquema [FT]'],
     ],
     evidencia: [
       'La ficha técnica sustenta su uso en el tratamiento del cáncer de mama y recomienda mantenerlo durante al menos 5 años [FT].',
@@ -81,6 +88,8 @@ export const HORMONOTERAPIA = [
     pos: [
       ['Adultas, incluidas mayores', '2,5 mg una vez al día [FT]'],
       ['Ajuste en edad avanzada', 'No se precisa [FT]'],
+      ['Duración', '5 años en adyuvancia o hasta recaída; en enfermedad avanzada, hasta que la progresión sea evidente [FT]'],
+      ['Aclaramiento de creatinina menor de 10 ml/min', 'Datos insuficientes: valorar beneficio y riesgo [FT]'],
     ],
     adm: [
       'Vía oral, una vez al día [FT].',
@@ -90,9 +99,12 @@ export const HORMONOTERAPIA = [
       'Solo en mujeres en estado posmenopáusico; si no está claro, se evalúan las hormonas antes de iniciar [FT].',
       'Densidad mineral ósea: evaluación formal antes del tratamiento adyuvante y controles durante y después [FT].',
       'Insuficiencia hepática grave: valorar el beneficio y el riesgo y supervisar de cerca [FT].',
+      'Tendinitis y rotura de tendón: vigilar e inmovilizar si hay síntomas [FT].',
+      'Embarazo: contraindicado; puede causar malformaciones. Algunas mujeres recuperan la función ovárica durante el tratamiento: hablar de anticoncepción cuando sea necesario [FT].',
     ],
     int: [
       ['Tamoxifeno, otros antiestrógenos o tratamientos con estrógenos', 'Pueden disminuir su acción farmacológica', 'Evitar la combinación [FT]'],
+      ['Fenitoína, clopidogrel y otros sustratos del CYP2A6 o del CYP2C19', 'El letrozol inhibe estas enzimas; relevancia clínica desconocida', 'Precaución [FT]'],
       ['Inhibidores e inductores del CYP3A4 y del CYP2A6', 'Su metabolismo está mediado en parte por estas enzimas', 'Precaución [FT]'],
     ],
     est: [
@@ -124,6 +136,7 @@ export const HORMONOTERAPIA = [
     ],
     pos: [
       ['Adultas, incluidas mayores', '1 mg una vez al día [FT]'],
+      ['Cáncer de mama precoz', 'Duración recomendada del tratamiento adyuvante: 5 años [FT]'],
     ],
     adm: [
       'Vía oral, un comprimido al día [FT].',
@@ -133,6 +146,7 @@ export const HORMONOTERAPIA = [
       'No debe emplearse en mujeres premenopáusicas [FT].',
       'Puede reducir la densidad mineral ósea y aumentar el riesgo de fractura: evaluar la densidad ósea al inicio y después de forma protocolizada en mujeres con osteoporosis o riesgo de padecerla [FT].',
       'Evitar la administración junto con tamoxifeno o con terapias que incluyan estrógenos [FT].',
+      'Precaución en insuficiencia hepática moderada o grave y en insuficiencia renal grave [FT].',
     ],
     int: [
       ['Tamoxifeno o terapias con estrógenos', 'Pueden disminuir su acción farmacológica', 'Evitar la combinación [FT]'],
@@ -169,22 +183,31 @@ export const HORMONOTERAPIA = [
     pos: [
       ['Dosis recomendada', '160 mg una vez al día (cuatro comprimidos de 40 mg o dos de 80 mg) [FT]'],
       ['Con un inhibidor potente del CYP2C8', 'Reducir a 80 mg una vez al día [FT]'],
+      ['Toxicidad de grado 3 o mayor', 'Suspender 1 semana o hasta que mejore a grado 2 o menos; luego, la misma dosis o 120 u 80 mg al día [FT]'],
     ],
     adm: [
       'Lo inicia y supervisa un especialista con experiencia en cáncer de próstata [FT].',
-      'Se mantiene la castración médica durante el tratamiento en los pacientes no castrados quirúrgicamente [FT].',
+      'En la enfermedad resistente a la castración o metastásica hormonosensible se mantiene la castración médica si no hubo castración quirúrgica; en la recidiva bioquímica no metastásica de alto riesgo puede usarse con o sin análogo de la LHRH [FT].',
       'Al iniciar, revisar todos los medicamentos concomitantes [FT].',
+      'Tragar los comprimidos enteros con agua, con o sin alimentos: no partir, triturar ni masticar [FT].',
     ],
     adv: [
       'Crisis epilépticas: la decisión de continuar se valora caso por caso [FT].',
       'Síndrome de encefalopatía posterior reversible: interrumpir el tratamiento [FT].',
       'Advertir que acudan de inmediato si notan sangrado gastrointestinal, hematuria macroscópica u otros síntomas de sangrado [FT].',
+      'Segundas neoplasias malignas primarias: vigilar, sobre todo, vejiga y colon [FT].',
+      'Reacciones cutáneas graves, incluido el síndrome de Stevens-Johnson, y reacciones de hipersensibilidad con edema de cara, lengua o faringe [FT].',
+      'La privación androgénica puede prolongar el QT: valorar el riesgo si hay antecedentes o medicamentos que también lo prolongan [FT].',
+      'Precaución en insuficiencia renal grave y en enfermedad cardiovascular reciente: no se estudiaron [FT].',
       'Es un inductor enzimático potente: puede reducir de forma sustancial el efecto de muchos medicamentos comunes [FT].',
     ],
     alerta: { tono: 'alto', titulo: 'Inductor potente', texto: 'Induce el CYP3A, CYP2B6, CYP2C9, CYP2C19 y transportadores: la reducción de las concentraciones de otros medicamentos puede ser sustancial [FT].' },
     int: [
       ['Gemfibrozilo y otros inhibidores potentes del CYP2C8', 'El AUC de la enzalutamida aumentó un 326 % con gemfibrozilo', 'Evitar o reducir a 80 mg al día [FT]'],
-      ['Sustratos del CYP3A, CYP2B6, CYP2C9 o CYP2C19', 'Reducción sustancial de sus concentraciones y posible pérdida de efecto', 'Revisar la lista completa al iniciar [FT]'],
+      ['Sustratos del CYP3A, CYP2B6, CYP2C9 o CYP2C19 (antiepilépticos, atorvastatina, simvastatina, omeprazol, tacrolimus, antagonistas del calcio, levotiroxina)', 'Reducción sustancial de sus concentraciones y posible pérdida de efecto', 'Evitar o usar con precaución; vigilar el efecto o los niveles y ajustar la dosis [FT]'],
+      ['Warfarina y acenocumarol', 'Reducción marcada de su concentración', 'Evitar; si no se puede, controles adicionales del INR [FT]'],
+      ['Medicamentos que prolongan el QT (amiodarona, sotalol, metadona, moxifloxacino, antipsicóticos)', 'Suman riesgo de arritmia ventricular', 'Valorar con cuidado antes de combinar [FT]'],
+      ['Digoxina', 'Algunas pruebas (CMIA) dan resultados falsamente altos', 'Confirmar con otro método antes de cambiar la dosis [FT]'],
       ['Inductores del CYP2C8 o CYP3A4', 'El AUC de enzalutamida más el metabolito activo disminuyó un 37 % con rifampicina', 'No es necesario ajustar la dosis [FT]'],
     ],
     est: [
@@ -230,12 +253,20 @@ export const HORMONOTERAPIA = [
       'Hipertensión, hipopotasemia y retención de líquidos por exceso de mineralocorticoides: monitorizar la presión arterial, el potasio y los líquidos [FT].',
       'Precaución en enfermedad cardiovascular; en riesgo de insuficiencia cardíaca, control cada 2 semanas los primeros tres meses y luego mensual [FT].',
       'Hepatotoxicidad: transaminasas al menos cada dos semanas durante tres meses y luego una vez al mes [FT].',
-      'La combinación con radio-223 está contraindicada [FT].',
+      'Hígado: hepatitis fulminante rara, a veces mortal. En insuficiencia hepática moderada solo si el beneficio supera claramente el riesgo [FT].',
+      'Insuficiencia suprarrenal si se suspende la prednisona; en situaciones de estrés puede hacer falta más corticoide [FT].',
+      'Miopatía y rabdomiólisis, sobre todo en los primeros 6 meses: precaución con medicamentos que las causan [FT].',
+      'Hipoglucemia en diabéticos tratados con pioglitazona o repaglinida, e hiperglucemia por el corticoide: medir la glucosa con frecuencia [FT].',
+      'Contraindicada junto con radio-223, por más fracturas y tendencia a más mortalidad. El radio-223 no se inicia hasta al menos 5 días después de la última dosis de abiraterona con prednisona [FT].',
     ],
     int: [
       ['Alimentos', 'Aumentan significativamente la absorción', 'Tomar en ayunas según la pauta de la ficha [FT]'],
       ['Inductores potentes del CYP3A4', 'Reducen la exposición a abiraterona', 'Evitar salvo que no exista alternativa [FT]'],
       ['Sustratos del CYP2D6 (dextrometorfano)', 'El AUC del dextrometorfano aumentó unas 2,9 veces', 'Precaución con sustratos de margen estrecho [FT]'],
+      ['Radio-223', 'Más fracturas y tendencia a más mortalidad', 'Contraindicado [FT]'],
+      ['Espironolactona', 'Se une al receptor de andrógenos y puede subir el PSA', 'No recomendada [FT]'],
+      ['Pioglitazona, repaglinida', 'Sube su exposición (CYP2C8), con riesgo de hipoglucemia', 'Vigilar la glucosa [FT]'],
+      ['Medicamentos que prolongan el QT', 'La deprivación de andrógenos prolonga el QT', 'Precaución [FT]'],
     ],
     est: [
       ['LATITUDE (PCR3011)', 'Cáncer de próstata hormonosensible metastásico de alto riesgo', 'Abiraterona con prednisona más TDA frente a placebo más TDA: reducción del 34 % del riesgo de muerte (HR 0,66) [FT]'],

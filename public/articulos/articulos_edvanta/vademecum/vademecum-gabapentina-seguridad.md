@@ -38,25 +38,37 @@ La seguridad de Gabapentina se lee junto a su clase (Gabapentinoide) y su códig
 
 Contraindicada solo en hipersensibilidad [1].
 
+- Depresión respiratoria, sedación y muerte al combinarla con opioides y otros depresores, sobre todo en pacientes frágiles, mayores, con enfermedad respiratoria o polimedicados [1].
+- Reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica tóxica, DRESS): suspender de inmediato y no reiniciar [1].
+- Depresión respiratoria grave, también sin opioides: más riesgo en mayores, enfermedad respiratoria o neurológica e insuficiencia renal [1].
+- Anafilaxia (dificultad para respirar, hinchazón de labios o garganta): suspender y acudir a urgencias [1].
+- Pensamientos o conductas suicidas: vigilar y consultar de inmediato [1].
+- Dependencia, abuso y síntomas de abstinencia, incluso con dosis terapéuticas; no suspender de golpe [1].
+- Precaución en miastenia grave y en crisis de ausencia, que pueden empeorar; considerar suspenderla si hay pancreatitis aguda [1].
+- Mareo y somnolencia: más caídas, sobre todo en mayores [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Opioides (morfina) y otros depresores | Depresión respiratoria y sedación | Vigilar de cerca; ajustar dosis [1] |
+| Opioides (morfina) y otros depresores | Depresión respiratoria y sedación; la morfina sube la gabapentina un 44 % | Vigilar de cerca; reducir la dosis de uno de los dos [1] |
+| Antiácidos con aluminio o magnesio | Reducen su absorción hasta un 24 % | Tomar la gabapentina 2 horas después [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-La ficha técnica las lista por frecuencia a partir de los estudios en epilepsia y dolor neuropático; su influencia sobre la conducción puede ser reducida o moderada [1].
+Muy frecuentes: somnolencia, mareo, descoordinación (ataxia), fatiga, fiebre e infección viral. Su influencia sobre la conducción puede ser reducida o moderada [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: las mujeres en edad fértil y las que planean embarazo deben recibir asesoramiento especializado sobre el riesgo de las convulsiones y de los antiepilépticos [1].
+- Primer trimestre: puede usarse si es necesario. Vigilar al recién nacido por síndrome de abstinencia, sobre todo si también hubo opioides [1].
+- Lactancia: pasa a la leche; usar solo si el beneficio supera claramente el riesgo [1].
 
 ## Cómo documentar una señal de seguridad
 
@@ -85,3 +97,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Gabapentina](/vademecum/gabapentina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Neurontin 300 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/60621/FT_60621.html](https://cima.aemps.es/cima/dochtml/ft/60621/FT_60621.html)

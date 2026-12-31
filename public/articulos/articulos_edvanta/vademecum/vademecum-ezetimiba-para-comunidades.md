@@ -40,6 +40,12 @@ El NPC1L1 es un transportador de la membrana de los enterocitos que capta colest
 
 Según la ficha técnica europea, la ezetimiba está indicada en [1]:
 
+- Hipercolesterolemia primaria, en combinación con una estatina, cuando la estatina sola no controla el LDL.
+- Hipercolesterolemia primaria en monoterapia, cuando una estatina se considera inadecuada o no se tolera.
+- Reducción del riesgo de eventos cardiovasculares en pacientes con cardiopatía coronaria y antecedentes de síndrome coronario agudo, añadida a una estatina.
+- Hipercolesterolemia familiar homocigótica, en combinación con una estatina, como complemento de la dieta y otros tratamientos.
+- Sitosterolemia familiar homocigótica, como complemento de la dieta.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer
@@ -86,3 +92,7 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Ezetimiba](/vademecum/ezetimiba), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ezetimiba Cinfa 10 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/80305/FT_80305.html](https://cima.aemps.es/cima/dochtml/ft/80305/FT_80305.html)

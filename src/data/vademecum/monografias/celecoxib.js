@@ -91,7 +91,8 @@ export default {
         { lista: [
           'Dosis máxima: 400 mg al día en todas las indicaciones [1].',
           'Si a las 2 semanas no hay más beneficio, considerar otras alternativas [1].',
-          'Metabolizadores lentos del CYP2C9: tratar con precaución [1].',
+          'Metabolizadores lentos del CYP2C9: precaución y considerar la mitad de la dosis mínima recomendada [1].',
+          'No está indicado en niños [1].',
         ] },
       ],
     },
@@ -108,7 +109,7 @@ export default {
           'Insuficiencia hepática grave y aclaramiento de creatinina <30 ml/min.',
           'Insuficiencia cardiaca NYHA II-IV, cardiopatía isquémica, enfermedad arterial periférica o cerebrovascular establecidas.',
         ] },
-        'Advertencias: complicaciones digestivas altas y bajas; eventos cardiovasculares graves; retención de líquidos, edema e hipertensión; toxicidad renal y reacciones hepáticas graves; reacciones cutáneas graves muy raras, incluido DRESS; puede enmascarar la fiebre; y hemorragias graves con warfarina [1].',
+        'Advertencias: complicaciones digestivas altas y bajas; eventos cardiovasculares graves; retención de líquidos, edema e hipertensión (controlar la presión al inicio y durante el tratamiento); toxicidad renal y reacciones hepáticas graves; reacciones cutáneas graves muy raras, incluido DRESS; puede enmascarar la fiebre; y hemorragias graves con warfarina [1].',
       ],
     },
     {
@@ -118,12 +119,16 @@ export default {
         { tabla: {
           columnas: ['Medicamento', 'Efecto', 'Qué hacer'],
           filas: [
-            ['Warfarina', 'INR más alto y hemorragias graves', 'Controlar el INR [1]'],
-            ['Fluconazol (inhibidor del CYP2C9)', 'Celecoxib: Cmáx +60 % y AUC +130 %', 'Iniciar con la dosis más baja [1]'],
+            ['Warfarina y otros anticoagulantes', 'INR más alto y hemorragias graves', 'Controlar el INR [1]'],
+            ['Fluconazol (inhibidor del CYP2C9)', 'Celecoxib: Cmáx +60 % y AUC +130 %', 'Usar la mitad de la dosis recomendada; evitar en metabolizadores lentos del CYP2C9 [1]'],
+            ['Ácido acetilsalicílico en dosis bajas', 'Más úlceras y complicaciones digestivas', 'El celecoxib no lo sustituye en la prevención cardiovascular [1]'],
+            ['Otros AINE', 'Más efectos adversos', 'Evitar la combinación [1]'],
             ['Rifampicina, carbamazepina, barbitúricos', 'Bajan el celecoxib', 'Vigilar eficacia [1]'],
             ['Sustratos del CYP2D6 (metoprolol, dextrometorfano, antidepresivos)', 'Suben sus concentraciones', 'Puede requerir reducir su dosis [1]'],
             ['IECA, ARA-II, diuréticos, betabloqueadores', 'Menos efecto antihipertensivo y riesgo renal', 'Vigilar presión y función renal [1]'],
             ['Litio', 'Litio: Cmáx +16 % y AUC +18 %', 'Vigilar litemia [1]'],
+            ['Ciclosporina y tacrolimus', 'Más daño renal', 'Vigilar la función renal [1]'],
+            ['Metotrexato', 'Posible toxicidad', 'Vigilar la toxicidad del metotrexato [1]'],
           ],
         } },
       ],
@@ -189,7 +194,7 @@ export default {
           columnas: ['Categoría', 'Situación típica', 'Intervención'],
           filas: [
             ['Seguridad', 'Alergia a las «sulfas» no preguntada', 'Confirmar antes de dispensar [1]'],
-            ['Interacción', 'Celecoxib con fluconazol', 'Iniciar con la dosis más baja [1]'],
+            ['Interacción', 'Celecoxib con fluconazol', 'Usar la mitad de la dosis recomendada [1]'],
             ['Interacción', 'Celecoxib con metoprolol o antidepresivos', 'Vigilar efecto del sustrato del CYP2D6 [1]'],
             ['Reacción adversa', 'Edema y aumento de la presión', 'Medir y comunicar [1]'],
           ],

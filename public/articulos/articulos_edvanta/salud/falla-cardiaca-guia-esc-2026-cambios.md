@@ -1,58 +1,154 @@
-## Por qué importa este año
-2026 trajo dos documentos que cambian el lenguaje y la práctica de la falla cardíaca: la Segunda Definición Universal de la Insuficiencia Cardíaca (AHA/ACC/ESC/WHF, publicada en línea el 29 de junio de 2026 en Circulation) y la Guía ESC 2026 para el manejo de la insuficiencia cardíaca (European Heart Journal, 28 de agosto de 2026). Este resumen se basa en la nota de prensa oficial de la ESC, en la página resumen de la AHA y en reseñas especializadas; los matices de cada recomendación deben verificarse en el texto completo.
+La guía de falla cardiaca de la Sociedad Europea de Cardiología de 2026 deja dos fenotipos: fracción de eyección reducida, menor de 50 %, y preservada, de 50 % o más [1]. También cambia los nombres del tratamiento, da clase I a los antagonistas de mineralocorticoides en todo el espectro e incorpora la obesidad.
 
-## 1. Adiós a la FEVI levemente reducida
-La Guía ESC 2026 elimina la categoría FEVIlr (41-49 %). Quedan dos fenotipos: FEVI reducida, definida como FEVI menor de 50 %, y FEVI preservada, igual o mayor de 50 %. La Definición Universal 2026, por su parte, habla de IC con FEVI reducida, preservada y mejorada, y se aleja de cortes numéricos rígidos. Implicación para el QF: muchos informes y protocolos colombianos seguirán usando FEVIlr; conviene registrar ambas clasificaciones en la historia mientras se actualizan los protocolos.
+Al terminar esta lectura podrás:
 
-## 2. Etapas A a D, con énfasis en prevenir
-La guía adopta formalmente la estadificación de A (en riesgo) a D (avanzada) y pone el foco en la prevención y en iniciar el tratamiento lo antes posible. Según las reseñas, propone una presión sistólica menor de 130 mmHg en hipertensión o etapa B y un uso más amplio de iSGLT2 y agonistas GLP-1 para prevenir la IC en diabetes tipo 2 con riesgo cardiovascular.
+- traducir los términos nuevos a los protocolos que ya usas;
+- identificar pacientes que hoy podrían estar sin una terapia recomendada;
+- separar lo que dice la guía de lo que sugieren los ensayos.
 
-## 3. De "aguda" a "descompensada"
-El término IC aguda se reemplaza por IC descompensada. La Definición Universal la define por la necesidad de escalar o rescatar el tratamiento, no solo por la hospitalización. Las reseñas describen un abordaje hospitalario en tres fases (inicial, estabilización y prealta/postalta temprana), el inicio del iSGLT2 durante la hospitalización tras la estabilización y el uso del sodio urinario para guiar el diurético en los primeros días.
+> **En resumen**
+>
+> - Desaparece la categoría «levemente reducida» (41-49 %).
+> - «IC aguda» pasa a llamarse **descompensada** y «GDMT» se divide en tres grupos.
+> - Los ARM tienen clase I en falla cardiaca crónica sin importar la fracción de eyección [1].
+> - En Colombia, una guía internacional no cambia la indicación aprobada por el INVIMA.
+> - Para llevarlo a casos está el [curso de farmacoterapia de la insuficiencia cardiaca](/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca) para químicos farmacéuticos: 20 horas, COP 100.000 en Colombia si compras al inscribirte o en los primeros 7 días. Certificado de educación informal incluido y primera unidad sin costo.
 
-## 4. Adiós al término GDMT
-La guía sustituye "GDMT" por tres categorías: terapia médica fundamental (clase I para la población general con IC), terapia médica adicional (indicaciones más específicas o beneficio en síntomas) y terapia intervencionista dirigida por guías (dispositivos e intervenciones). Habla además de "terapia fundamental óptima": las dosis más altas toleradas.
+**Qué leímos.** El comunicado oficial de la ESC, dos reseñas especializadas y los ensayos citados. No tuvimos acceso al texto completo de la guía [2]. Antes de modificar un protocolo, confirma allí la clase y el nivel de cada recomendación.
 
-## 5. Terapia fundamental por fenotipo
-En FEVI reducida: betabloqueador, IECA/ARNI/ARA-II, ARM e iSGLT2. En FEVI preservada: iSGLT2 y ARM. Los ARM pasan a clase I en IC crónica sintomática independientemente de la FEVI, y los iSGLT2 mantienen clase I en todo el espectro. Qué ARM respalda cada escenario (espironolactona, eplerenona o finerenona) debe confirmarse en el texto completo y en los insertos INVIMA.
+## ¿Qué pasó con la fracción de eyección levemente reducida?
 
-## 6. Titular rápido y no retirar
-Las reseñas destacan aumentos de dosis cada 1-2 semanas cuando sea posible, optimización antes y después de la hospitalización y la indicación de continuar el tratamiento aunque el paciente quede asintomático o su FEVI mejore mucho. Para el QF esto se traduce en protocolos de titulación con lista de chequeo, laboratorios programados y comunicación ágil con el médico.
+Se eliminó. La ESC explica que estas personas comparten la fisiopatología de quienes tienen la fracción reducida [1].
+
+**Tabla 1.** Clasificación anterior y nueva [1].
+
+| Fracción de eyección | Antes | Guía de 2026 |
+|---|---|---|
+| 40 % o menos | Reducida | Reducida |
+| 41 a 49 % | Levemente reducida | Reducida |
+| 50 % o más | Preservada | Preservada |
+
+El mismo año salió la Segunda Definición Universal, firmada por sociedades de Estados Unidos, Europa y el mundo. Se aleja de los cortes rígidos y habla de fracción reducida, preservada y **mejorada** [3]. Los dos documentos conviven. Por eso conviene escribir siempre el porcentaje en la historia, no solo la etiqueta.
+
+## ¿Qué son las etapas A, B, C y D?
+
+La guía adopta una escala que va del riesgo a la enfermedad avanzada [4]:
+
+- **A:** en riesgo, sin signos, síntomas ni daño cardiaco.
+- **B:** hay daño en el corazón, sin síntomas.
+- **C:** hay daño y hay síntomas, ahora o antes.
+- **D:** falla cardiaca avanzada.
+
+El mensaje es prevenir. Según una reseña, la meta de presión sistólica baja a menos de 130 mmHg en hipertensión o etapa B. También se amplía el uso de iSGLT2 y agonistas de GLP-1 para prevenir en diabetes tipo 2 con riesgo cardiovascular [5].
+
+## ¿Por qué ya no se dice «IC aguda» ni «GDMT»?
+
+**Descompensada.** Muchos pacientes no empeoran de golpe, sino poco a poco. El término nuevo recoge eso [1]. El manejo hospitalario se organiza en tres fases: inicial, estabilización y antes y después del alta. Se recomienda iniciar el iSGLT2 en el hospital tras estabilizar, y guiar el diurético con sodio urinario los primeros días [5].
+
+**Tres grupos de terapia.** Reemplazan a la «terapia médica dirigida por guías».
+
+**Tabla 2.** Nuevos nombres del tratamiento [1,5].
+
+| Grupo | Qué reúne | Ejemplos |
+|---|---|---|
+| Fundamental | La evidencia más sólida para la población general con falla cardiaca | Reducida: betabloqueador, IECA/ARNI/ARA-II, ARM e iSGLT2. Preservada: ARM e iSGLT2 |
+| Adicional | Mejora síntomas o sirve en grupos específicos | Ivabradina, vericiguat, glucósidos cardiacos |
+| Intervencionista | Dispositivos y procedimientos | Resincronización, reparación mitral borde a borde |
+
+«Terapia fundamental óptima» significa llegar a la dosis más alta que el paciente **tolera** [4].
+
+## ¿Qué cambia en los medicamentos?
+
+- **ARM.** Clase I en falla cardiaca crónica sin importar la fracción de eyección [1]. En FINEARTS-HF, la finerenona redujo los empeoramientos y la muerte cardiovascular en conjunto (razón de tasas 0,84), con más hiperpotasemia [6]. No todos los ARM tienen los mismos estudios ni la misma indicación.
+- **Semaglutida o tirzepatida.** Clase IIa con fracción preservada y obesidad [1]. Una reseña precisa el grupo: síntomas, fracción de 45 % o más e IMC de 30 o más, con o sin diabetes [5]. En SUMMIT, la tirzepatida redujo el desenlace combinado (HR 0,62), sobre todo por menos empeoramientos; las muertes cardiovasculares fueron pocas y no disminuyeron [7]. La semaglutida mejoró síntomas y distancia caminada [8].
+- **Digoxina o digitoxina.** Su recomendación subió [1]. En DIGIT-HF, la digitoxina redujo muerte u hospitalización (39,5 % frente a 44,1 %) en fracción reducida [9]. Ese ensayo no probó digoxina.
+
+## ¿Qué tan rápido se titula y cuándo se suspende?
+
+La evidencia favorece no esperar. En STRONG-HF, subir pronto las dosis tras una hospitalización, con controles frecuentes, redujo los reingresos o muertes a 180 días: 15,2 % frente a 23,3 %. Hubo más eventos adversos en total, aunque no más graves [10]. En EMPULSE, iniciar empagliflozina en el hospital dio más beneficio clínico a 90 días que el placebo [11].
+
+Mejorar no es estar curado. En TRED-HF, 44 % de quienes suspendieron el tratamiento tras recuperar la fracción recayó en seis meses. Entre quienes lo continuaron, nadie recayó [12].
 
 ![Tres ecocardiogramas de la misma persona, de izquierda a derecha: el ventrículo izquierdo se ve cada vez más pequeño.](/img/clases/corazon-antes-y-despues-de-recuperar-fevi.webp)
 
 *El mismo corazón en tres momentos: fracción de eyección de 14 % al inicio, 26 % dos días después de corregir una arritmia y 50 % a los seis meses, con tratamiento completo. Es un solo caso, con una causa corregible. Imagen: [Chen S, Saguner AM, Duru F, et al. Eur Heart J Case Rep. 2026;10(3):ytag089, figura 4](https://doi.org/10.1093/ehjcr/ytag089). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: se quitó el encabezado de la figura.*
 
-## 7. Novedades farmacológicas
-- Semaglutida o tirzepatida: recomendación IIa en IC sintomática con FEVI preservada y obesidad, con o sin diabetes, para mejorar peso, capacidad de ejercicio y calidad de vida (las reseñas citan FEVI ≥45 % e IMC ≥30 kg/m²).
-- Digoxina o digitoxina: suben a IIa en pacientes seleccionados con FEVI reducida sintomática pese a terapia fundamental óptima, tras el ensayo DIGIT-HF.
-- Ivabradina, vericiguat y glucósidos cardíacos se agrupan como terapia médica adicional.
+## ¿Qué cambia y qué no en Colombia?
 
-## 8. Educación y autocuidado
-La guía incluye una sección nueva sobre educación y autocuidado y una versión para pacientes. Es una oportunidad directa para el servicio farmacéutico: materiales sencillos, método de "enseñar y repetir" y seguimiento de adherencia.
+- **La indicación** es la que aparece en el inserto aprobado por el INVIMA. Una recomendación europea no la amplía.
+- **La cobertura** se verifica en el listado vigente de tecnologías financiadas con la UPC.
+- **El servicio farmacéutico** sigue bajo el Decreto 780 de 2016 y la Resolución 1403 de 2007 [13,14].
+- **Los eventos adversos** se notifican al INVIMA. Mira cómo en [reportar una sospecha de reacción adversa](/articulos/farmacovigilancia-reporte-ram-paso-a-paso).
 
-## 9. Qué cambia (y qué no) en Colombia
-Las guías internacionales no modifican por sí mismas las indicaciones aprobadas: en Colombia prevalece el inserto aprobado por el INVIMA, y la cobertura depende del listado de tecnologías financiadas con la UPC (vigencia 2026, Resolución 2765 de 2025) y de los mecanismos de cada EPS. Desde el 1 de marzo de 2025 rige la Resolución INVIMA 2024015321 de 2024 sobre reportes de eventos adversos; profesionales y pacientes notifican en eReporting. El marco del servicio farmacéutico sigue siendo el Decreto 780 de 2016 y la Resolución 1403 de 2007.
+## Caso para practicar: fracción de 45 %
 
-## 10. Lista de tareas para el QF
-- Actualizar el protocolo institucional de IC con la nueva terminología.
-- Revisar pacientes con FEVI 41-49 % y FEVIp que no reciben iSGLT2 o ARM.
-- Incluir sodio urinario y el iSGLT2 intrahospitalario en el protocolo de IC descompensada, en acuerdo con el equipo médico.
-- Programar controles de potasio y creatinina en cada titulación.
-- Verificar indicación INVIMA y cobertura de aGLP-1 y tirzepatida antes de proponerlos en FEVIp con obesidad.
-- Fortalecer la educación y la farmacovigilancia.
+*Caso ficticio con fines docentes.*
 
-## Fuentes y limitaciones
-Este artículo se construyó con fuentes oficiales y reseñas; el texto completo de la Guía ESC 2026 no se revisó de forma íntegra, por lo que las clases de recomendación no citadas aquí deben confirmarse en el documento original.
+Hombre de 68 años, con falla cardiaca sintomática y fracción de 45 %. Recibe enalapril, bisoprolol y furosemida. Potasio 4,9 mEq/L y TFG estimada de 48. En la historia dice «levemente reducida, control anual».
 
-## Fuentes
+**Preguntas.** ¿En qué fenotipo queda ahora? ¿Qué dos grupos faltan? ¿Qué dato frena una decisión apresurada?
 
-- [ESC. Major changes made to the ESC Guidelines on heart failure](https://www.escardio.org/news/press/press-releases/major-changes-made-to-the-esc-guidelines-on-heart-failure/)
-- [AJMC. 5 Things to Know About the 2026 ESC Heart Failure Guidelines](https://www.ajmc.com/view/5-things-to-know-about-the-2026-esc-heart-failure-guidelines)
-- [HCPLive. 2026 ESC Guidelines for Heart Failure Redefine Disease and Treatment Subtypes](https://www.hcplive.com/view/2026-esc-guidelines-for-heart-failure-redefine-disease-and-treatment-subtypes)
-- [AHA. Second Universal Definition of Heart Failure (2026): top things to know](https://professional.heart.org/en/science-news/expert-consensus-document-second-universal-definition-of-heart-failure-2026/top-things-to-know)
-- [Køber L, Adamo M, et al. 2026 ESC Guidelines for the management of heart failure. Eur Heart J. 2026;47(38):5346](https://doi.org/10.1093/eurheartj/ehag100)
-- [INVIMA. Resolución 2024015321 de 2024 (normograma del INVIMA)](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_invima_15321_2024.htm)
-- [MinSalud. Servicios y tecnologías en salud financiados con la UPC, vigencia 2026 (PDF)](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VP/DOA/ASL/servicios-tecnologias-salud-financiados-upc-vigencia-2026.pdf)
-- Køber L, Adamo M, Ruwald AC, et al. 2026 ESC Guidelines for the management of heart failure. Eur Heart J. 2026;47(38):5346. [doi:10.1093/eurheartj/ehag100](https://doi.org/10.1093/eurheartj/ehag100)
-- Walsh MN, et al. AHA/ACC/ESC/WHF Expert Consensus Document in Collaboration with HFSA, HFA and JHFS: Second Universal Definition of Heart Failure (2026). Circulation. 2026. [doi:10.1161/CIR.0000000000001455](https://doi.org/10.1161/CIR.0000000000001455)
+**Análisis.** Con la guía nueva queda en fracción reducida. No recibe ARM ni iSGLT2, que hacen parte de la terapia fundamental. El potasio de 4,9 obliga a pensar bien el ARM: la decisión es médica y necesita un plan de control de potasio y creatinina con fechas. El farmacéutico presenta el hallazgo, propone el calendario y revisa suplementos de potasio, sal dietética y AINE. No inicia nada por su cuenta.
+
+## Autoevaluación
+
+1. ¿Cuál es el nuevo límite entre fracción reducida y preservada?
+2. ¿Qué dos grupos forman la terapia fundamental en fracción preservada?
+3. ¿Qué pasó en TRED-HF al suspender el tratamiento?
+4. ¿La guía europea autoriza en Colombia un uso que no está en el inserto?
+
+**Respuestas.** 1) 50 %. 2) ARM e iSGLT2. 3) Recayó el 44 % en seis meses. 4) No.
+
+## Preguntas frecuentes
+
+### ¿Debo cambiar hoy el protocolo de mi institución?
+
+Empieza por la terminología y por identificar pacientes con fracción de 41 a 49 %. Los cambios de tratamiento los aprueba el comité con el texto completo de la guía.
+
+### ¿«Descompensada» es lo mismo que hospitalizada?
+
+No siempre. Un paciente puede descompensarse y manejarse sin hospitalización.
+
+### ¿Finerenona, espironolactona y eplerenona son intercambiables?
+
+No se deben tratar como iguales. Cambian los estudios, las indicaciones, las dosis y el riesgo de efectos hormonales.
+
+### ¿La digoxina vuelve a ser de primera línea?
+
+No. Está en la terapia adicional, para situaciones específicas.
+
+### ¿Los pacientes tienen una versión de la guía?
+
+Sí, la ESC publicó una versión para pacientes [1].
+
+## Lista de tareas para el servicio farmacéutico
+
+- [ ] Registrar el porcentaje de la fracción de eyección, no solo la categoría
+- [ ] Buscar pacientes con 41 a 49 % sin ARM o iSGLT2
+- [ ] Definir fechas de potasio y creatinina en cada cambio de dosis
+- [ ] Revisar AINE, suplementos de potasio y sal dietética
+- [ ] Verificar indicación del INVIMA y cobertura antes de proponer un medicamento
+- [ ] Usar «explique con sus palabras» al educar
+
+## Para seguir aprendiendo
+
+El [curso de farmacoterapia de la insuficiencia cardiaca](/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca) desarrolla la titulación, los controles y los casos por fenotipo. Cuesta COP 100.000 en los primeros 7 días y dura 20 horas. El certificado es de educación informal y la primera unidad se ve sin costo. Si acompañas a un paciente, compártele [insuficiencia cardiaca: síntomas y tratamiento](/articulos/insuficiencia-cardiaca-sintomas-y-tratamiento). Lee también la comparación entre [liraglutida, semaglutida y tirzepatida](/articulos/liraglutida-vs-semaglutida-vs-tirzepatida).
+
+*Contenido educativo para profesionales. No reemplaza la guía original, el inserto aprobado ni la decisión del médico tratante.*
+
+## Referencias
+
+1. European Society of Cardiology. Major changes made to the ESC Guidelines on heart failure [Internet]. Sophia Antipolis: ESC; 28 ago 2026 [citado 31 dic 2026]. Disponible en: [escardio.org](https://www.escardio.org/news/press/press-releases/major-changes-made-to-the-esc-guidelines-on-heart-failure/)
+2. Køber L, Adamo M, Ruwald AC, Tomasoni D, Anderson LJ, Andersson C, et al. 2026 ESC Guidelines for the management of heart failure. Eur Heart J. 2026;47(38):5346-5457. doi: [10.1093/eurheartj/ehag100](https://doi.org/10.1093/eurheartj/ehag100). PMID: [42661420](https://pubmed.ncbi.nlm.nih.gov/42661420/).
+3. Walsh MN, Kober L, Sliwa K, Adamo M, Agarwal A, Banerjee A, et al. AHA/ACC/ESC/WHF Expert Consensus Document: Second Universal Definition of Heart Failure (2026). Circulation. 2026;154(7):e279-e293. doi: [10.1161/CIR.0000000000001455](https://doi.org/10.1161/CIR.0000000000001455). PMID: [42366997](https://pubmed.ncbi.nlm.nih.gov/42366997/).
+4. HCPLive. 2026 ESC guidelines for heart failure redefine disease and treatment subtypes [Internet]. Cranbury (NJ): MJH Life Sciences; 28 ago 2026 [citado 31 dic 2026]. Disponible en: [hcplive.com](https://www.hcplive.com/view/2026-esc-guidelines-for-heart-failure-redefine-disease-and-treatment-subtypes)
+5. AJMC. 5 things to know about the 2026 ESC heart failure guidelines [Internet]. Cranbury (NJ): The American Journal of Managed Care; sept 2026 [citado 31 dic 2026]. Disponible en: [ajmc.com](https://www.ajmc.com/view/5-things-to-know-about-the-2026-esc-heart-failure-guidelines)
+6. Solomon SD, McMurray JJV, Vaduganathan M, Claggett B, Jhund PS, Desai AS, et al. Finerenone in Heart Failure with Mildly Reduced or Preserved Ejection Fraction. N Engl J Med. 2024;391(16):1475-1485. doi: [10.1056/NEJMoa2407107](https://doi.org/10.1056/NEJMoa2407107). PMID: [39225278](https://pubmed.ncbi.nlm.nih.gov/39225278/).
+7. Packer M, Zile MR, Kramer CM, Baum SJ, Litwin SE, Menon V, et al. Tirzepatide for Heart Failure with Preserved Ejection Fraction and Obesity. N Engl J Med. 2025;392(5):427-437. doi: [10.1056/NEJMoa2410027](https://doi.org/10.1056/NEJMoa2410027). PMID: [39555826](https://pubmed.ncbi.nlm.nih.gov/39555826/).
+8. Kosiborod MN, Abildstrøm SZ, Borlaug BA, Butler J, Rasmussen S, Davies M, et al. Semaglutide in Patients with Heart Failure with Preserved Ejection Fraction and Obesity. N Engl J Med. 2023;389(12):1069-1084. doi: [10.1056/NEJMoa2306963](https://doi.org/10.1056/NEJMoa2306963). PMID: [37622681](https://pubmed.ncbi.nlm.nih.gov/37622681/).
+9. Bavendiek U, Großhennig A, Schwab J, Berliner D, Rieth A, Maier LS, et al. Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction. N Engl J Med. 2025;393(12):1155-1165. doi: [10.1056/NEJMoa2415471](https://doi.org/10.1056/NEJMoa2415471). PMID: [40879434](https://pubmed.ncbi.nlm.nih.gov/40879434/).
+10. Mebazaa A, Davison B, Chioncel O, Cohen-Solal A, Diaz R, Filippatos G, et al. Safety, tolerability and efficacy of up-titration of guideline-directed medical therapies for acute heart failure (STRONG-HF): a multinational, open-label, randomised, trial. Lancet. 2022;400(10367):1938-1952. doi: [10.1016/S0140-6736(22)02076-1](https://doi.org/10.1016/S0140-6736%2822%2902076-1). PMID: [36356631](https://pubmed.ncbi.nlm.nih.gov/36356631/).
+11. Voors AA, Angermann CE, Teerlink JR, Collins SP, Kosiborod M, Biegus J, et al. The SGLT2 inhibitor empagliflozin in patients hospitalized for acute heart failure: a multinational randomized trial. Nat Med. 2022;28(3):568-574. doi: [10.1038/s41591-021-01659-1](https://doi.org/10.1038/s41591-021-01659-1). PMID: [35228754](https://pubmed.ncbi.nlm.nih.gov/35228754/).
+12. Halliday BP, Wassall R, Lota AS, Khalique Z, Gregson J, Newsome S, et al. Withdrawal of pharmacological treatment for heart failure in patients with recovered dilated cardiomyopathy (TRED-HF): an open-label, pilot, randomised trial. Lancet. 2019;393(10166):61-73. doi: [10.1016/S0140-6736(18)32484-X](https://doi.org/10.1016/S0140-6736%2818%2932484-X). PMID: [30429050](https://pubmed.ncbi.nlm.nih.gov/30429050/).
+13. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+14. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)

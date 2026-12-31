@@ -15,6 +15,7 @@ Según su ficha técnica, el golimumab está indicado para [1]:
 - Artritis psoriásica
 - Espondilitis anquilosante y espondiloartritis axial no radiológica
 - Colitis ulcerosa
+- Artritis idiopática juvenil poliarticular, con la presentación de 50 mg y junto con metotrexato
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -66,10 +67,13 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Lleva contigo la tarjeta de información para el paciente y muéstrala en urgencias o en cualquier consulta [1].
 - Avisa que recibes este tratamiento antes de una cirugía o de un procedimiento odontológico.
+- Se han notificado linfomas y otros cánceres, incluidos los de piel, en personas que usan este grupo de medicamentos: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
+- Si lo recibes durante el embarazo, avisa al pediatra: no se recomiendan las vacunas vivas, como la BCG, en el bebé durante los 6 meses siguientes a tu última inyección [1].
+- Si eres alérgico al látex, avisa antes de usarlo: la tapa de la aguja puede contenerlo [1].
 
 ## Embarazo y lactancia
 
-Hay datos de unos 400 embarazos expuestos; la decisión de usarlo se toma con el especialista. Las mujeres no deben amamantar durante el tratamiento ni hasta al menos 6 meses después de la última dosis [1].
+Hay datos de unos 400 embarazos expuestos; la decisión de usarlo se toma con el especialista. Las mujeres en edad fértil deben usar anticoncepción durante el tratamiento y al menos 6 meses después, y no deben amamantar en ese mismo plazo [1].
 
 ## Cómo se guarda
 
@@ -100,7 +104,7 @@ Entiende la enfermedad completa: síntomas, opciones de tratamiento, cómo acced
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -116,7 +120,7 @@ No. La ficha técnica pide no lactar durante el tratamiento ni hasta 6 meses des
 
 Sí, está aprobado para la colitis ulcerosa activa cuando otros tratamientos no han funcionado o no se toleran.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Simponi 100 mg solución inyectable en pluma precargada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/109546005/FT_109546005.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Simponi 100 mg solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/109546005/FT_109546005.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

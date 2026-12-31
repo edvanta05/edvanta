@@ -20,6 +20,7 @@
  */
 import { REVISION_VADEMECUM } from '../revisionClinica.js';
 import { conComunidad } from './lib/comunidades.js';
+import { conCitasEnOrden } from '../../lib/vademecum/citasEnOrden.js';
 import { MONOGRAFIAS_ALTO_COSTO } from './altoCosto/index.js';
 import obesidad from './grupos/obesidad.js';
 import hipertension from './grupos/hipertension.js';
@@ -140,9 +141,10 @@ import levotiroxina from './monografias/levotiroxina.js';
 
 const conRevision = (p) => ({ ...p, ...(REVISION_VADEMECUM[p.slug] || {}) });
 
-export const GRUPOS_VADEMECUM = [obesidad, hipertension, diabetes, oncologiaAltoCosto, dislipidemia, anticoagulacion, antibioticos, dolorEInflamacion, aparatoDigestivo, corticoidesSistemicos, alergiaYViasRespiratorias, saludMentalYSistemaNervioso, antimicoticosAntiviralesYAntiparasitarios, tiroides, enfermedadRenalCronica].map(conRevision);
+export const GRUPOS_VADEMECUM = [obesidad, hipertension, diabetes, oncologiaAltoCosto, dislipidemia, anticoagulacion, antibioticos, dolorEInflamacion, aparatoDigestivo, corticoidesSistemicos, alergiaYViasRespiratorias, saludMentalYSistemaNervioso, antimicoticosAntiviralesYAntiparasitarios, tiroides, enfermedadRenalCronica].map(conRevision).map(conCitasEnOrden);
 
-export const MONOGRAFIAS = [
+/** Con los números de cita con que se redactaron: la usa scripts/referencias-del-vademecum.mjs. */
+export const MONOGRAFIAS_COMO_SE_ESCRIBIERON = [
   semaglutida, tirzepatida, liraglutida, orlistat, naltrexonaBupropion, setmelanotida,
   losartan, enalapril, amlodipino, hidroclorotiazida,
   metformina, empagliflozina, dapagliflozina, gliclazida, sitagliptina,
@@ -163,6 +165,9 @@ export const MONOGRAFIAS = [
   amoxicilina, azitromicina, alopurinol, colchicina, levotiroxina,
   ...MONOGRAFIAS_ALTO_COSTO,
 ].map(conRevision).map(conComunidad);
+
+// Vancouver: las fuentes se numeran por orden de aparición en la página.
+export const MONOGRAFIAS = MONOGRAFIAS_COMO_SE_ESCRIBIERON.map(conCitasEnOrden);
 
 export const PAGINAS_VADEMECUM = [...GRUPOS_VADEMECUM, ...MONOGRAFIAS];
 
