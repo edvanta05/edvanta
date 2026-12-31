@@ -156,6 +156,19 @@ describe('láminas ilustradas', () => {
     expect(within(deck).getByText(exp.mapa.centro)).toBeTruthy();
   });
 
+  it('la conversación con la IA dice quién habla, y ✗ marca lo que no se hace', () => {
+    const chat = { titulo: 'Proyecto de prueba', mensajes: [{ de: 'tu', texto: 'Usa **solo** la ficha.' }, { de: 'ia', texto: 'No está en los archivos.' }], pie: 'Respuesta real.' };
+    const datos = con(1, { compara: undefined, chat, puntos: ['Inventar un médico'], marca: 'no' })();
+    const { container } = render(<ExperienciaDeClase data={datos} idBase="m" />, { wrapper: MemoryRouter });
+    const [tu, ia] = container.querySelectorAll('.lm-chat li');
+    expect(tu.textContent).toBe('TúUsa solo la ficha.');
+    expect(ia.textContent).toBe('La IANo está en los archivos.');
+    expect(container.querySelector('.lm-puntos .lucide-x')).toBeTruthy();
+    expect(htmlDeExperiencia(datos)).toContain('No está en los archivos.');
+    expect(con(1, { compara: undefined, chat: { ...chat, mensajes: [{ de: 'otro', texto: 'Hola' }] } })).toThrow();
+    expect(con(1, { compara: undefined, chat: { ...chat, mensajes: [] } })).toThrow();
+  });
+
   it('sin JavaScript también se leen las etiquetas y el mapa', () => {
     const html = htmlDeExperiencia(con(0, {})());
     expect(html).toContain('Marca la línea');

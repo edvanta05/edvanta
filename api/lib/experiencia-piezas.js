@@ -340,7 +340,25 @@ export function leerPiezas(d, h) {
         }
         // Dos ideas distintas, no una mala y una buena: sin ✗ ni ✓.
         if (y.neutra === true && salidaDi.compara) salidaDi.neutra = true;
-        if (!salidaDi.puntos.length && !['dato', 'imagen', 'figura', 'compara', 'ilustracion', 'mapa'].some((k) => salidaDi[k] !== undefined)) throw new Fallo('La diapositiva necesita puntos, un dato o una imagen.', cd);
+        if (y.chat !== undefined) {
+          // Conversación con un asistente de IA: qué se le pide y qué contesta.
+          // `real: true` solo si la respuesta es un recorte literal de una real.
+          const z = obj(y.chat);
+          salidaDi.chat = {
+            titulo: texto(z.titulo, `${cd}.chat.titulo`, 'el título de la conversación', 60),
+            mensajes: entre(lista(z.mensajes), 1, 4, `${cd}.chat.mensajes`, 'Mensajes de la conversación').map((me, k) => {
+              const cm = `${cd}.chat.mensajes.${k}`;
+              if (!['tu', 'ia'].includes(obj(me).de)) throw new Fallo('Cada mensaje es de «tu» o de «ia».', `${cm}.de`);
+              return { de: me.de, texto: texto(me.texto, `${cm}.texto`, 'el mensaje', MAX.medio) };
+            }),
+            ...(z.pie ? { pie: texto(z.pie, `${cd}.chat.pie`, 'el pie de la conversación', MAX.corto) } : {}),
+          };
+        }
+        // La imagen ocupa todo el ancho y lo que se dice va debajo.
+        if (y.ancha === true && salidaDi.imagen) salidaDi.ancha = true;
+        // Lo que no se hace lleva ✗, no ✓.
+        if (y.marca === 'no') salidaDi.marca = 'no';
+        if (!salidaDi.puntos.length && !['dato', 'imagen', 'figura', 'compara', 'ilustracion', 'mapa', 'chat'].some((k) => salidaDi[k] !== undefined)) throw new Fallo('La diapositiva necesita puntos, un dato o una imagen.', cd);
         if (y.pasos === true) salidaDi.pasos = true;
         if (y.icono !== undefined) salidaDi.icono = icono(y.icono);
         const frase = texto(y.frase, `${cd}.frase`, 'la frase que se dice', MAX.corto + 60, true);
@@ -543,7 +561,7 @@ export function htmlDePresentaciones(d, seccion, enLinea) {
   return (d.presentaciones || []).filter((p) => p.despuesDe === seccion).map((p) => {
     const diapositivas = p.diapositivas.map((s) => {
       const m = s.ilustracion || (s.imagen && imagenes.get(s.imagen));
-      return `<li><h3>${enLinea(s.titulo)}</h3>${s.dato ? `<p><strong>${enLinea(s.dato.valor)}</strong> ${enLinea(s.dato.texto)}</p>` : ''}${s.puntos.length ? `<${s.pasos ? 'ol' : 'ul'}>${s.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</${s.pasos ? 'ol' : 'ul'}>` : ''}${(s.compara || []).map((c) => `<p><strong>${enLinea(c.titulo)}</strong></p><ul>${c.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</ul>`).join('')}${s.frase ? `<blockquote>${enLinea(s.frase)}</blockquote>` : ''}${(s.etiquetas || []).length ? `<ul>${s.etiquetas.map((e) => `<li><strong>${enLinea(e.titulo)}</strong>${e.texto ? `: ${enLinea(e.texto)}` : ''}</li>`).join('')}</ul>` : ''}${s.mapa ? `<ul>${d.mapa.ramas.map((r) => `<li><strong>${enLinea(r.titulo)}</strong>: ${r.nodos.map(enLinea).join('; ')}</li>`).join('')}</ul>` : ''}${s.figura !== undefined ? `<p>${enLinea(sinCitas(d.figuras[s.figura].alt || d.figuras[s.figura].titulo))}</p>` : ''}${m ? `<img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}" loading="lazy">` : ''}${s.nota ? `<p><em>${enLinea(s.nota)}</em></p>` : ''}${fuentesEnHtml(s.fuentes)}</li>`;
+      return `<li><h3>${enLinea(s.titulo)}</h3>${s.dato ? `<p><strong>${enLinea(s.dato.valor)}</strong> ${enLinea(s.dato.texto)}</p>` : ''}${s.puntos.length ? `<${s.pasos ? 'ol' : 'ul'}>${s.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</${s.pasos ? 'ol' : 'ul'}>` : ''}${(s.compara || []).map((c) => `<p><strong>${enLinea(c.titulo)}</strong></p><ul>${c.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</ul>`).join('')}${s.chat ? `<p><strong>${enLinea(s.chat.titulo)}</strong></p>${s.chat.mensajes.map((me) => `<blockquote><strong>${me.de === 'tu' ? 'Tú' : 'La IA'}:</strong> ${enLinea(me.texto)}</blockquote>`).join('')}${s.chat.pie ? `<p><small>${enLinea(s.chat.pie)}</small></p>` : ''}` : ''}${s.frase ? `<blockquote>${enLinea(s.frase)}</blockquote>` : ''}${(s.etiquetas || []).length ? `<ul>${s.etiquetas.map((e) => `<li><strong>${enLinea(e.titulo)}</strong>${e.texto ? `: ${enLinea(e.texto)}` : ''}</li>`).join('')}</ul>` : ''}${s.mapa ? `<ul>${d.mapa.ramas.map((r) => `<li><strong>${enLinea(r.titulo)}</strong>: ${r.nodos.map(enLinea).join('; ')}</li>`).join('')}</ul>` : ''}${s.figura !== undefined ? `<p>${enLinea(sinCitas(d.figuras[s.figura].alt || d.figuras[s.figura].titulo))}</p>` : ''}${m ? `<img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}" loading="lazy">` : ''}${s.nota ? `<p><em>${enLinea(s.nota)}</em></p>` : ''}${fuentesEnHtml(s.fuentes)}</li>`;
     }).join('');
     return `<section class="presentacion"><h2>${TIPOS_DE_PRESENTACION[p.tipo]}: ${enLinea(p.titulo)}</h2>${p.descripcion ? `<p>${enLinea(p.descripcion)}</p>` : ''}<ol>${diapositivas}</ol></section>`;
   }).join('');

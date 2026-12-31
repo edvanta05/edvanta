@@ -57,7 +57,7 @@ function Flujo({ f }) {
 
 function LineaDeTiempo({ f }) {
   return (
-    <ol className="fig-tiempo" style={{ '--n': f.hitos.length }}>
+    <ol className="fig-tiempo" style={{ '--n': f.hitos.length > 6 ? Math.ceil(f.hitos.length / 2) : f.hitos.length }}>
       {f.hitos.map((h) => (
         <li key={h.cuando + h.titulo} data-tono={h.tono}>
           <span className="fig-tiempo__cuando"><Rico>{h.cuando}</Rico></span>
