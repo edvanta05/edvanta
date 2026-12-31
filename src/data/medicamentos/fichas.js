@@ -11,7 +11,7 @@ import { estaPodada } from '../seo/podaPorRendimiento.js';
 
 const raw = `
 ketoprofeno|Ketoprofeno|Antiinflamatorio no esteroideo (AINE)|Dolor e inflamación musculoesquelética.|Úlcera o sangrado digestivo; enfermedad renal; embarazo.|Dispepsia; mareo; somnolencia.
-dexketoprofeno|Dexketoprofeno|Antiinflamatorio no esteroideo (AINE)|Dolor agudo moderado, como el musculoesquelético o dental.|Úlcera o sangrado digestivo; enfermedad renal; embarazo.|Náuseas; dolor abdominal; mareo.
+dexketoprofeno|Dexketoprofeno|Antiinflamatorio no esteroideo (AINE)|Dolor agudo leve o moderado, como el musculoesquelético o dental.|Úlcera o sangrado digestivo; enfermedad renal; embarazo.|Náuseas; dolor abdominal; mareo.
 piroxicam|Piroxicam|Antiinflamatorio no esteroideo (AINE)|Artrosis, artritis y dolor inflamatorio.|Úlcera o sangrado digestivo; enfermedad renal; embarazo.|Dispepsia; edema; fotosensibilidad.
 indometacina|Indometacina|Antiinflamatorio no esteroideo (AINE)|Gota, artritis y dolor inflamatorio.|Úlcera o sangrado digestivo; enfermedad renal; embarazo.|Náuseas; cefalea; mareo.
 aspirina|Aspirina (ácido acetilsalicílico)|Antiagregante y AINE|Prevención cardiovascular y alivio de dolor o fiebre.|Sangrado digestivo; alergia a salicilatos; menores con virus.|Dispepsia; sangrado; tinnitus.
@@ -78,7 +78,7 @@ insulina-nph|Insulina NPH|Insulina intermedia|Diabetes que requiere insulina bas
 insulina-degludec|Insulina degludec|Insulina basal de acción ultralarga|Diabetes que requiere insulina basal.|Hipoglucemia; rotación; conservación.|Hipoglucemia; reacciones locales; aumento de peso.
 budesonida|Budesonida|Corticoide inhalado y oral|Asma, EPOC y enfermedades inflamatorias intestinales.|Enjuagar la boca; candidiasis; no sustituye el rescate.|Candidiasis oral; disfonía; irritación.
 fluticasona|Fluticasona|Corticoide inhalado|Asma y rinitis alérgica.|Enjuagar la boca; técnica inhalatoria; candidiasis.|Candidiasis oral; disfonía; irritación.
-beclometasona|Beclometasona|Corticoide inhalado|Asma y enfermedad pulmonar obstructiva crónica.|Enjuagar la boca; técnica inhalatoria; candidiasis.|Candidiasis oral; disfonía; irritación.
+beclometasona|Beclometasona|Corticoide inhalado|Asma, para prevenir los síntomas.|Enjuagar la boca; técnica inhalatoria; candidiasis.|Candidiasis oral; disfonía; irritación.
 formoterol|Formoterol|Agonista beta-2 de larga acción|Asma y EPOC, siempre con corticoide en asma.|No usar solo en asma; temblor; palpitaciones.|Temblor; palpitaciones; cefalea.
 salmeterol|Salmeterol|Agonista beta-2 de larga acción|Asma y EPOC, siempre con corticoide en asma.|No usar solo en asma; temblor; palpitaciones.|Temblor; palpitaciones; cefalea.
 tiotropio|Tiotropio|Anticolinérgico de larga acción|EPOC y asma en casos seleccionados.|Sequedad de boca; glaucoma; retención urinaria.|Sequedad de boca; tos; retención urinaria.
@@ -89,20 +89,20 @@ omalizumab|Omalizumab|Anticuerpo anti-IgE|Asma alérgica grave y urticaria crón
 dupilumab|Dupilumab|Anticuerpo anti-IL-4/IL-13|Asma grave, dermatitis atópica y poliposis nasal.|Uso especializado; conjuntivitis; reacciones locales.|Conjuntivitis; reacciones locales; cefalea.
 mepolizumab|Mepolizumab|Anticuerpo anti-IL-5|Asma eosinofílica grave.|Uso especializado; reacciones alérgicas.|Cefalea; reacciones locales; faringitis.
 pantoprazol|Pantoprazol|Inhibidor de la bomba de protones|Reflujo, gastritis y úlcera.|Tomar antes de comer; uso prolongado; interacciones.|Cefalea; diarrea; hipomagnesemia.
-rabeprazol|Rabeprazol|Inhibidor de la bomba de protones|Reflujo, gastritis y úlcera.|Tomar antes de comer; uso prolongado; interacciones.|Cefalea; diarrea; hipomagnesemia.
+rabeprazol|Rabeprazol|Inhibidor de la bomba de protones|Reflujo, úlcera y síndrome de Zollinger-Ellison.|Tomar antes de comer; uso prolongado; interacciones.|Cefalea; diarrea; hipomagnesemia.
 famotidina|Famotidina|Antagonista H2|Reflujo y úlcera.|Ajuste renal; interacciones; uso prolongado.|Cefalea; mareo; estreñimiento.
 sucralfato|Sucralfato|Protector gástrico|Úlcera y gastritis.|Separar de otros medicamentos; estreñimiento.|Estreñimiento; sequedad de boca; náuseas.
 misoprostol|Misoprostol|Análogo de prostaglandina|Prevención de úlcera por AINE y usos ginecológicos.|Embarazo; contracciones; diarrea.|Diarrea; dolor abdominal; sangrado.
 granisetron|Granisetrón|Antiemético 5-HT3|Náuseas y vómito por quimioterapia.|QT; estreñimiento; uso especializado.|Estreñimiento; cefalea; elevación de enzimas.
 trimebutina|Trimebutina|Modulador de la motilidad|Síndrome de intestino irritable y molestias digestivas.|Embarazo; obstrucción intestinal; somnolencia.|Sequedad de boca; somnolencia; náuseas.
-mebeverina|Mebeverina|Antiespasmódico|Síndrome de intestino irritable.|Embarazo; obstrucción; no usar en niños pequeños.|Sequedad de boca; mareo; náuseas.
+mebeverina|Mebeverina|Antiespasmódico|Síndrome de intestino irritable.|Embarazo; obstrucción; no recomendada en menores de 18 años.|Reacciones alérgicas en la piel; mareo; náuseas.
 rifaximina|Rifaximina|Antibiótico intestinal|Algunas infecciones del intestino y amonio alto en la sangre por enfermedad del hígado.|Embarazo; diarrea; resistencia.|Flatulencia; dolor abdominal; náuseas.
 mesalazina|Mesalazina|Aminosalicilato|Colitis ulcerosa y enfermedad inflamatoria intestinal.|Función renal; alergia a salicilatos; embarazo.|Dolor abdominal; diarrea; cefalea.
 sulfasalazina|Sulfasalazina|Aminosalicilato|Colitis ulcerosa y artritis inflamatoria.|Alergia a sulfas; función renal; embarazo.|Náuseas; erupción; alteraciones sanguíneas.
 acido-ursodesoxicolico|Ácido ursodesoxicólico|Ácido biliar|Colestasis y enfermedades hepáticas seleccionadas.|Diarrea; control hepático; embarazo.|Diarrea; náuseas; prurito.
 escitalopram|Escitalopram|ISRS|Depresión y ansiedad.|No suspender de golpe; QT; interacciones serotoninérgicas.|Náuseas; insomnio; disfunción sexual.
-citalopram|Citalopram|ISRS|Depresión y trastornos del ánimo.|QT; no suspender de golpe; interacciones.|Náuseas; somnolencia; disfunción sexual.
-paroxetina|Paroxetina|ISRS|Depresión, ansiedad y sofocos.|No suspender de golpe; interacciones; embarazo.|Náuseas; somnolencia; disfunción sexual.
+citalopram|Citalopram|ISRS|Depresión, trastorno de pánico y trastorno obsesivo-compulsivo.|QT; no suspender de golpe; interacciones.|Náuseas; somnolencia; disfunción sexual.
+paroxetina|Paroxetina|ISRS|Depresión y trastornos de ansiedad, como el pánico y el obsesivo-compulsivo.|No suspender de golpe; interacciones; embarazo.|Náuseas; somnolencia; disfunción sexual.
 venlafaxina|Venlafaxina|IRSN|Depresión y ansiedad.|No suspender de golpe; presión; interacciones.|Náuseas; sudoración; hipertensión.
 duloxetina|Duloxetina|IRSN|Depresión, ansiedad y dolor neuropático.|No suspender de golpe; hígado; interacciones.|Náuseas; somnolencia; sudoración.
 bupropion|Bupropión|Antidepresivo noradrenérgico y dopaminérgico|Depresión y apoyo para dejar de fumar.|Convulsiones; evitar en trastornos alimentarios; interacciones.|Insomnio; sequedad de boca; ansiedad.
