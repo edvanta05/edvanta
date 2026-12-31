@@ -8,7 +8,7 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "10 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Ensalada completa con quinoa, vegetales, aguacate y semillas"
@@ -24,282 +24,182 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 10 minutos
 
 ![Ensalada completa con quinoa, vegetales, aguacate y semillas](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # Ensaladas completas que apoyan tu salud tiroidea
 
-Una ensalada no tiene por qué ser un plato triste de lechuga y tomate. Bien construida, puede ser un plato único, saciante y repleto de los nutrientes que tu tiroides necesita: selenio, zinc, magnesio, omega-3 y antioxidantes. Aquí te presentamos cinco ensaladas completas, cada una con una fuente de proteína, grasas saludables y vegetales coloridos.
+**Una ensalada llena de verdad cuando lleva cuatro cosas: hojas, una proteína, un grano o tubérculo y un poco de grasa buena.** Estas cinco dan entre 300 y 360 calorías y de 15 a 35 gramos de proteína por porción [1]. Ninguna trata la tiroides ni reemplaza la levotiroxina: son comida rica y completa para tu almuerzo.
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. Ninguna receta sustituye la levotiroxina ni ningún otro medicamento prescrito. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta médica ni de nutrición. Si tienes diabetes, enfermedad de los riñones o alergias, pide que adapten las recetas a tu caso.
 
-## Tabla de contenido
+## En resumen
 
-1. [Anatomía de una ensalada completa](#anatomía-de-una-ensalada-completa)
-2. [Ensalada 1: Quinoa, salmón ahumado y aguacate](#ensalada-1-quinoa-salmón-ahumado-y-aguacate)
-3. [Ensalada 2: Garbanzos, espinaca y huevo duro](#ensalada-2-garbanzos-espinaca-y-huevo-duro)
-4. [Ensalada 3: Pollo, mango y almendras](#ensalada-3-pollo-mango-y-almendras)
-5. [Ensalada 4: Lentejas, betarraga y queso de cabra](#ensalada-4-lentejas-betarraga-y-queso-de-cabra)
-6. [Ensalada 5: Atún, papa y judías verdes](#ensalada-5-atún-papa-y-judías-verdes)
-7. [Aderezos compatibles](#aderezos-compatibles)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+- **Una lechuga sola no es un almuerzo:** 100 gramos tienen 17 calorías y 1 gramo de proteína [1]. Por eso da hambre a la hora.
+- **Hortalizas crudas, sí.** Tener hipotiroidismo no obliga a cocinarlo todo.
+- **Ponle aceite.** Ayuda a aprovechar varias vitaminas de las verduras [2].
+- **No hay ingredientes «activadores» de la tiroides.** Desconfía de quien los venda.
+- Si tomas la levotiroxina al despertar, al almuerzo ya no hay problema con el queso ni las legumbres.
 
-## Anatomía de una ensalada completa
+## Cómo armar la tuya sin receta
 
-| Componente | Función | Ejemplos |
+Piensa en el plato como en una cuenta de cuatro partes:
+
+| Parte | Cuánto, para una persona | Opciones de plaza |
 |---|---|---|
-| Base verde | Aporta fibra, magnesio, clorofila | Espinaca, rúcula, lechuga romana, kale |
-| Proteína | Saciedad, aminoácidos, selenio, zinc | Salmón, pollo, huevo, atún, garbanzos, lentejas, tofu |
-| Grasa saludable | Antiinflamatorio, absorción de vitaminas | Aguacate, aceite de oliva, almendras, nueces, semillas |
-| Carbohidrato complejo | Energía sostenida, fibra | Quinoa, batata, garbanzos, lentejas, arroz integral |
-| Vegetales coloridos | Antioxidantes, vitaminas, fitoquímicos | Tomate, pimiento, zanahoria, betarraga, brócoli |
-| Toque crujiente | Textura, nutrientes extra | Semillas de calabaza, girasol, almendras fileteadas |
-| Aderezo | Sabor, grasas saludables | Aceite de oliva + limón, vinagreta de mostaza, tahini |
+| Hojas y verduras | La mitad del plato | Lechuga, espinaca, rúgula, tomate, pepino, zanahoria, remolacha |
+| Proteína | Una palma de la mano | Pollo, atún, huevo, fríjoles, garbanzos, lentejas, queso fresco |
+| Grano o tubérculo | Un puño | Papa, yuca, arroz integral, quinua, maíz, plátano cocido |
+| Grasa | Una cucharada en total | Aceite de oliva, aguacate, maní, nueces, ajonjolí |
 
-## Ensalada 1: Quinoa, salmón ahumado y aguacate
+Las cantidades con la mano son una guía casera, no una fórmula. Sirve más si tienes hambre.
 
-**Tiempo de preparación:** 15 minutos (con quinoa ya cocida)  
-**Rinde:** 2 porciones
+## Las cinco de un vistazo
 
-### Ingredientes
+Cifras **estimadas por porción** con la tabla del Departamento de Agricultura de Estados Unidos, sin contar la sal que agregues [1].
 
-| Ingrediente | Cantidad |
-|---|---|
-| Quinoa cocida y fría | 1 taza (150 g) |
-| Salmón ahumado en lonchas | 100 g |
-| Aguacate en cubos | 1 unidad |
-| Pepino en cubos | 1/2 unidad |
-| Tomate cherry en mitades | 1/2 taza |
-| Rúcula fresca | 1 taza (30 g) |
-| Alcaparras | 1 cucharada |
-| Aceite de oliva | 2 cucharadas |
-| Jugo de limón | 1 cucharada |
-| Eneldo fresco | 1 cucharada |
-| Sal y pimienta | Al gusto |
+| Ensalada | Calorías | Proteína | Fibra | Sodio |
+|---|---|---|---|---|
+| Quinua, salmón ahumado y aguacate | 315 | 15 g | 7 g | 455 mg |
+| Garbanzos, espinaca y huevo | 345 | 17 g | 10 g | 455 mg |
+| Pollo, mango y almendras | 355 | 35 g | 4 g | 80 mg |
+| Lentejas, remolacha y queso de cabra | 310 | 15 g | 10 g | 145 mg |
+| Atún, papa y habichuelas | 330 | 20 g | 6 g | 310 mg |
 
-### Preparación
+## 1. Quinua, salmón ahumado y aguacate
 
-1. Coloca la rúcula como base en dos platos.
-2. Distribuye la quinoa, el salmón, el aguacate, el pepino y los tomates.
-3. Esparce las alcaparras y el eneldo.
-4. Aliña con aceite de oliva, jugo de limón, sal y pimienta.
+**15 minutos · 2 porciones**
 
-### Valor nutricional (1 porción)
+- 1 taza de quinua cocida y fría (150 g)
+- 100 g de salmón o trucha ahumada
+- 1/2 aguacate, 1/2 pepino grande y 1/2 taza de tomates pequeños
+- 1 taza de rúgula o lechuga y 1 cucharada de alcaparras
+- 1 cucharada de aceite de oliva y otra de limón
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 420 kcal |
-| Omega-3 | 1.5 g |
-| Proteína | 22 g |
-| Magnesio | 100 mg |
-| Selenio | 35 mcg |
+Pon las hojas de base, reparte encima lo demás y aliña al final. No le agregues sal: el pescado y las alcaparras ya la traen.
 
-## Ensalada 2: Garbanzos, espinaca y huevo duro
+**¡Ojo si estás embarazada, tienes más de 65 años o las defensas bajas!** El pescado ahumado de nevera puede llevar *Listeria*, una bacteria peligrosa para el bebé [3]. Cámbialo por salmón o trucha recién cocinados, o por atún en lata.
 
-**Tiempo de preparación:** 10 minutos  
-**Rinde:** 2 porciones
+## 2. Garbanzos, espinaca y huevo
 
-### Ingredientes
+**10 minutos · 2 porciones**
 
-| Ingrediente | Cantidad |
-|---|---|
-| Garbanzos cocidos escurridos | 1 lata (240 g) |
-| Espinaca fresca | 2 tazas (60 g) |
-| Huevo duro en cuartos | 2 unidades |
-| Tomate en cubos | 1 unidad |
-| Cebolla morada en plumas | 1/4 unidad |
-| Aceitunas negras | 8-10 unidades |
-| Aceite de oliva | 2 cucharadas |
-| Vinagre de manzana | 1 cucharada |
-| Comino | 1/2 cucharadita |
-| Sal y pimienta | Al gusto |
+- 1 lata de garbanzos (240 g escurridos), bien enjuagados
+- 2 tazas de espinaca (60 g) y 1 tomate
+- 2 huevos duros, 1/4 de cebolla morada y 8 aceitunas
+- 1 cucharada de aceite de oliva, vinagre y una pizca de comino
 
-### Preparación
+Mezcla todo menos el huevo, que va encima en cuartos. Es la más barata si cocinas los garbanzos en casa.
 
-1. Mezcla los garbanzos, espinaca, tomate, cebolla y aceitunas.
-2. Coloca los huevos duros encima.
-3. Aliña con aceite de oliva, vinagre, comino, sal y pimienta.
+**Si tomas warfarina,** no pases de comer espinaca nunca a comerla todos los días. Su vitamina K cambia el efecto del medicamento, y lo importante es que la cantidad sea parecida todos los días [4].
 
-### Valor nutricional (1 porción)
+## 3. Pollo, mango y almendras
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 380 kcal |
-| Proteína | 18 g |
-| Fibra | 10 g |
-| Hierro | 5 mg |
-| Selenio | 20 mcg |
+**15 minutos · 2 porciones**
 
-## Ensalada 3: Pollo, mango y almendras
+- 200 g de pechuga ya cocida, en tiras
+- 1 taza de mango en cubos (165 g)
+- 2 tazas de lechuga, 1/2 pepino grande y cilantro
+- 2 cucharadas de almendras tostadas (20 g)
+- 1 cucharada de aceite de oliva y otra de limón
 
-**Tiempo de preparación:** 15 minutos  
-**Rinde:** 2 porciones
+Sirve la fruta y las almendras justo antes de comer para que la hoja no se ablande. Puedes cambiar las almendras por maní sin sal, que cuesta mucho menos.
 
-### Ingredientes
+## 4. Lentejas, remolacha y queso de cabra
 
-| Ingrediente | Cantidad |
-|---|---|
-| Pechuga de pollo cocida en tiras | 200 g |
-| Mango maduro en cubos | 1 unidad |
-| Almendras fileteadas tostadas | 3 cucharadas |
-| Lechuga romana picada | 2 tazas (100 g) |
-| Pepino en cubos | 1/2 unidad |
-| Cilantro fresco picado | 2 cucharadas |
-| Aceite de oliva | 2 cucharadas |
-| Jugo de limón | 1 cucharada |
-| Sal y pimienta | Al gusto |
+**10 minutos · 2 porciones**
 
-### Preparación
+- 1 taza de lentejas cocidas (200 g)
+- 1 remolacha mediana cocida (120 g)
+- 40 g de queso de cabra suave o de queso campesino
+- 1 taza de rúgula y 1 cucharada grande de nueces (15 g)
+- 1 cucharada de aceite de oliva y 1 cucharadita de vinagre
 
-1. Coloca la lechuga como base.
-2. Distribuye el pollo, mango, pepino y almendras.
-3. Decora con cilantro.
-4. Aliña con aceite de oliva, limón, sal y pimienta.
+Mezcla la remolacha al final si no quieres que todo quede morado. Después de comerla, la orina puede salir rosada: suele ser el color de la remolacha, no sangre. Si sigue así cuando ya no has comido remolacha, consulta.
 
-### Valor nutricional (1 porción)
+## 5. Atún, papa y habichuelas
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 400 kcal |
-| Proteína | 30 g |
-| Magnesio | 80 mg |
-| Vitamina C | 45 mg |
-| Vitamina A | Alto (mango) |
+**20 minutos · 2 porciones**
 
-## Ensalada 4: Lentejas, betarraga y queso de cabra
+- 1 lata de atún claro en agua, escurrido (120 g)
+- 2 papas medianas cocidas (300 g) y 1 taza de habichuelas cocidas
+- 1 huevo duro, 1/2 taza de tomate, cebolla morada y 6 aceitunas
+- 1 cucharada de aceite de oliva, limón y 1 cucharadita de mostaza
 
-**Tiempo de preparación:** 10 minutos (con lentejas ya cocidas)  
-**Rinde:** 2 porciones
+Mezcla el aceite, el limón y la mostaza en un frasco, agítalo y aliña mientras la papa está tibia: absorbe mejor el sabor. Escoge atún claro, que tiene menos mercurio que el blanco o albacora [5].
 
-### Ingredientes
+## Tres aderezos caseros
 
-| Ingrediente | Cantidad |
-|---|---|
-| Lentejas cocidas | 1 taza (200 g) |
-| Betarraga (remolacha) cocida en cubos | 1 unidad mediana |
-| Queso de cabra desmenuzado | 40 g |
-| Rúcula | 1 taza (30 g) |
-| Nueces picadas | 2 cucharadas |
-| Aceite de oliva | 2 cucharadas |
-| Vinagre balsámico | 1 cucharadita |
-| Sal y pimienta | Al gusto |
+| Aderezo | Mezcla | Por cucharada |
+|---|---|---|
+| Limón | 3 cucharadas de aceite de oliva y 1 de limón | 90 calorías |
+| Ajonjolí | 2 cucharadas de tahini, 1 de limón y 2 de agua | 35 calorías |
+| Aguacate | 1/2 aguacate, 1 cucharada de limón y 2 de agua | 20 calorías |
 
-### Preparación
+El aceite no es un enemigo. En un estudio con 12 mujeres, el cuerpo aprovechó mejor los carotenos y las vitaminas de la ensalada cuando el aderezo llevaba aceite [2]. Con media cucharada por persona, como en estas recetas, ya cuenta.
 
-1. Mezcla las lentejas, betarraga y rúcula.
-2. Añade el queso de cabra y las nueces.
-3. Aliña con aceite de oliva, vinagre balsámico, sal y pimienta.
+## Verduras crudas y tiroides: aclaremos el rumor
 
-### Valor nutricional (1 porción)
+Seguro has leído que el brócoli, el repollo o el kale crudos «dañan la tiroides». El temor viene de sustancias que, en grandes cantidades, pueden estorbar la entrada de yodo a la glándula.
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 350 kcal |
-| Proteína | 18 g |
-| Hierro | 5 mg |
-| Folato | 200 mcg |
-| Magnesio | 70 mg |
+Una revisión calculó cuánto hay en una porción. El brócoli comercial y el kale más común tienen muy poco y se consideran de riesgo mínimo. Las coles de Bruselas y algunas variedades de kale tienen más [6]. Otra revisión, con 123 trabajos, no encontró motivo para dejar de comerlas a diario si consumes suficiente yodo [7].
 
-### Nota sobre el queso
+Traducido a tu cocina: una porción de repollo en la ensalada está bien. Lo que no tiene sentido es el batido diario de kale crudo por litros.
 
-El queso de cabra contiene calcio. Si consumes esta ensalada en el almuerzo (al menos 5 horas después de la levotiroxina matutina), la cantidad de calcio no interfiere. Si tu dosis es nocturna, esta ensalada en el almuerzo es perfectamente compatible.
+## Lava, guarda y lleva
 
-## Ensalada 5: Atún, papa y judías verdes
+- **Lava** las hojas y frutas bajo el chorro, también las que vas a pelar [8].
+- **Guarda en la nevera antes de 2 horas** [8].
+- **Duración:** las ensaladas con huevo, pollo o atún aguantan de 3 a 5 días a 4 °C [9]. Las hojas aliñadas se marchitan antes: lleva el aderezo en un frasco aparte.
+- **Al trabajo:** lonchera con una bolsa de hielo, sobre todo en clima caliente.
 
-**Tiempo de preparación:** 20 minutos  
-**Rinde:** 2 porciones
+## Cuándo consultar
 
-### Ingredientes
+**Urgencias o línea 123:** si después de comer se te hinchan los labios o la lengua, te cuesta respirar o te desmayas. El huevo, el pescado, las nueces y el ajonjolí pueden causar alergia.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Atún en agua escurrido | 1 lata (120 g) |
-| Papas cocidas en cubos | 2 unidades medianas |
-| Judías verdes (ejotes) cocidos | 1 taza (150 g) |
-| Tomate cherry en mitades | 1/2 taza |
-| Cebolla morada en plumas | 1/4 unidad |
-| Aceitunas negras | 8 unidades |
-| Huevo duro en cuartos | 1 unidad |
-| Aceite de oliva | 2 cucharadas |
-| Jugo de limón | 1 cucharada |
-| Mostaza Dijon | 1 cucharadita |
-| Sal y pimienta | Al gusto |
+**Pide cita** si las verduras crudas te dan siempre dolor o diarrea, si estás bajando de peso sin buscarlo, o si quieres dejar un grupo entero de alimentos.
 
-### Preparación
-
-1. Mezcla las papas, judías verdes, tomate, cebolla y aceitunas.
-2. Añade el atún desmenuzado y el huevo duro.
-3. Prepara el aderezo mezclando aceite de oliva, limón, mostaza, sal y pimienta.
-4. Aliña y sirve.
-
-### Valor nutricional (1 porción)
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 380 kcal |
-| Proteína | 25 g |
-| Selenio | 60 mcg |
-| Fibra | 6 g |
-| Potasio | 800 mg |
-
-## Aderezos compatibles
-
-### Vinagreta básica de limón
-
-- 3 cucharadas de aceite de oliva extra virgen
-- 1 cucharada de jugo de limón
-- 1 pizca de sal y pimienta
-- Opcional: 1/2 cucharadita de mostaza Dijon
-
-### Aderezo de tahini
-
-- 2 cucharadas de tahini (pasta de ajonjolí)
-- 1 cucharada de jugo de limón
-- 2 cucharadas de agua
-- 1 diente de ajo picado
-- Sal al gusto
-
-### Aderezo de aguacate
-
-- 1/2 aguacate
-- 2 cucharadas de agua
-- 1 cucharada de jugo de limón
-- 1 cucharada de cilantro
-- Sal y pimienta al gusto
-
-Licúa todo hasta obtener una crema.
+> **Guía relacionada — Guía digital de pago**  
+> **Cómo Comer con Hipotiroidismo** reúne recetas y horarios para organizar tu semana.  
+> [Conocer la guía](/guia/aprende-a-comer-con-hipotiroidismo)
 
 ## Preguntas frecuentes
 
-### ¿Puedo comer ensaladas crudas si tengo hipotiroidismo?
+### ¿Puedo cenar solo ensalada?
 
-Sí. El mito de que las verduras crudas "dañan la tiroides" proviene de estudios con consumo excesivo de vegetales crucíferos crudos en animales. En humanos, con una alimentación variada y cantidades normales, las ensaladas son saludables y no interfieren con la función tiroidea.
+Sí, si es completa. Si tomas la levotiroxina al acostarte, termina de cenar 3 horas antes [10].
 
-### ¿Debo evitar el brócoli y la coliflor en las ensaladas?
+### ¿La ensalada me va a ayudar a bajar de peso?
 
-No. El brócoli, la coliflor y el repollo contienen bociógenos que en teoría podrían interferir con la captación de yodo, pero solo en cantidades extremadamente altas y en contextos de deficiencia de yodo. En una ensalada normal, no representan un riesgo. Cocidos, su efecto bociogénico es aún menor.
+Puede ayudarte a comer más verduras y quedar satisfecha. Pero el peso depende de todo el día, no de un plato, y tampoco es una obligación.
 
-### ¿Puedo preparar las ensaladas con anticipación?
+### ¿El queso o las almendras le quitan efecto a la levotiroxina?
 
-Sí, con algunas precauciones: guarda el aderezo por separado, añade los ingredientes crujientes (nueces, semillas) justo antes de servir, y mantén los vegetales de hoja secos para que no se marchiten.
+En el almuerzo, no debería. El calcio importa cuando coincide con la tableta. Si tomas suplementos de calcio, esos sí van a 4 horas [11].
 
-## Conclusión
+### ¿Sirven las ensaladas de bolsa?
 
-Una ensalada completa es una de las formas más eficientes de nutrir tu tiroides: combina proteína, grasas saludables, fibra y una amplia variedad de vitaminas y minerales en un solo plato. La clave está en construirla con intención, asegurando que cada componente aporte valor nutricional.
-
-Para más ideas de alimentación compatible con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
+Sí. Revisa la fecha y que la bolsa esté fría y sin líquido. Ábrela y consúmela pronto.
 
 ## Artículos relacionados
 
-- [5 almuerzos antiinflamatorios para hipotiroidismo](/articulos/almuerzos-antiinflamatorios-hipotiroidismo)
-- [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
-- [Proteínas saludables para la tiroides](/articulos/proteinas-saludables-tiroides)
-- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Cinco almuerzos para la semana](/articulos/almuerzos-antiinflamatorios-hipotiroidismo)
+- [Menú semanal para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
+- [Proteínas saludables y tiroides](/articulos/proteinas-saludables-tiroides)
 - [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 
-1. Felker P, Bunch R, Leung AM. Concentrations of thiocyanate and goitrin in human plasma, their precursor concentrations in brassica vegetables, and associated potential risk for hypothyroidism. Nutr Rev. 2016;74(4):248-58. doi: [10.1093/nutrit/nuv110](https://doi.org/10.1093/nutrit/nuv110). PMID: [26946249](https://pubmed.ncbi.nlm.nih.gov/26946249/).
-2. Ihnatowicz P, Drywień M, Wątor P, Wojsiat J. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. Ann Agric Environ Med. 2020;27(2):184-193. doi: [10.26444/aaem/112331](https://doi.org/10.26444/aaem/112331). PMID: [32588591](https://pubmed.ncbi.nlm.nih.gov/32588591/).
+1. U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy [base de datos en Internet]. Washington (DC): USDA; abril de 2018 [citado 31 dic 2026]. Disponible en: [fdc.nal.usda.gov](https://fdc.nal.usda.gov/download-datasets/)
+2. White WS, Zhou Y, Crane A, Dixon P, Quadt F, Flendrig LM. Modeling the dose effects of soybean oil in salad dressing on carotenoid and fat-soluble vitamin bioavailability in salad vegetables. Am J Clin Nutr. 2017;106(4):1041-1051. doi: [10.3945/ajcn.117.153635](https://doi.org/10.3945/ajcn.117.153635). PMID: [28814399](https://pubmed.ncbi.nlm.nih.gov/28814399/).
+3. U.S. Food and Drug Administration. Listeria: food safety for moms-to-be [Internet]. Silver Spring (MD): FDA [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be)
+4. Institutos Nacionales de la Salud de EE. UU., Oficina de Suplementos Dietéticos. Vitamina K: hoja informativa para consumidores [Internet]. Bethesda (MD): NIH; revisada el 24 de febrero de 2020 [citado 31 dic 2026]. Disponible en: [ods.od.nih.gov](https://ods.od.nih.gov/factsheets/VitaminK-DatosEnEspanol/)
+5. U.S. Food and Drug Administration. Advice about eating fish [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/food/consumers/advice-about-eating-fish)
+6. Felker P, Bunch R, Leung AM. Concentrations of thiocyanate and goitrin in human plasma, their precursor concentrations in brassica vegetables, and associated potential risk for hypothyroidism. Nutr Rev. 2016;74(4):248-58. doi: [10.1093/nutrit/nuv110](https://doi.org/10.1093/nutrit/nuv110). PMID: [26946249](https://pubmed.ncbi.nlm.nih.gov/26946249/).
+7. Galanty A, Grudzińska M, Paździora W, Służały P, Paśko P. Do Brassica Vegetables Affect Thyroid Function?-A Comprehensive Systematic Review. Int J Mol Sci. 2024;25(7). doi: [10.3390/ijms25073988](https://doi.org/10.3390/ijms25073988). PMID: [38612798](https://pubmed.ncbi.nlm.nih.gov/38612798/).
+8. U.S. Food and Drug Administration. Safe food handling [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling)
+9. U.S. Food and Drug Administration. Refrigerator & freezer storage chart [Internet]. Silver Spring (MD): FDA; marzo de 2018 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/media/74435/download)
+10. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+11. MedlinePlus Drug Information [Internet]. Bethesda (MD): National Library of Medicine (US). Levothyroxine; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/druginfo/meds/a682461.html)

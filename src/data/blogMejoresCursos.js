@@ -280,7 +280,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-facebook-ads-y-canva-para-droguerias',
     title: 'Cursos de Facebook Ads, Canva y publicidad en redes para droguerías y negocios de salud',
-    seoTitle: 'Cursos de Facebook Ads y Canva para droguerías',
+    seoTitle: 'Cursos de Facebook Ads y Canva para droguerías en español',
     description: 'Cursos de Facebook Ads, Canva y publicidad en redes en Edutin, ideas de contenido para droguerías y lo que la norma permite anunciar.',
     readingTime: '8 min',
     image: '/img/escuelas/marketing.webp',
@@ -362,7 +362,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-radiologia-e-imagenes-diagnosticas',
     title: 'Cursos de radiología e imágenes diagnósticas para profesionales de la salud',
-    seoTitle: 'Cursos de radiología e imágenes diagnósticas',
+    seoTitle: 'Curso de radiología e imágenes diagnósticas: cuál elegir',
     description: 'Radiología, prácticas clínicas y contraste: qué cursos sirven para entender las imágenes y qué límites tiene la formación online.',
     readingTime: '8 min',
     image: '/img/escuelas/salud.webp',

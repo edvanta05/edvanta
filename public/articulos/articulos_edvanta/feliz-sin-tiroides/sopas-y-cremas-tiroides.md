@@ -8,7 +8,7 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "10 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Tazón de sopa humeante con vegetales y hierbas frescas"
@@ -24,277 +24,180 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 10 minutos
 
 ![Tazón de sopa humeante con vegetales y hierbas frescas](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # Sopas y cremas reconfortantes para tu salud tiroidea
 
-Las sopas y cremas son el abrazo cálido de la alimentación. Fáciles de digerir, hidratantes y versátiles, son particularmente valiosas para personas con hipotiroidismo, donde la digestión puede ser más lenta y la sensación de frío más frecuente. Aquí te presentamos recetas diseñadas para nutrir tu tiroides con ingredientes antiinflamatorios, ricos en minerales y compatibles con tu tratamiento.
+**Puedes comer sopas y cremas con tranquilidad si tienes hipotiroidismo: son calientes, llenan y suman verduras.** No tratan la tiroides ni cambian tus hormonas, pero son una cena fácil para un día sin energía. Aquí hay cinco recetas con las calorías calculadas [1], qué hacer con la sal y cuánto duran en la nevera.
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. Ninguna receta sustituye la levotiroxina ni ningún otro medicamento prescrito. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta médica ni de nutrición. Si tienes enfermedad de los riñones, diabetes o presión alta, pide que adapten las recetas a tu caso.
 
-## Tabla de contenido
+## En resumen
 
-1. [Por qué las sopas son ideales para la tiroides](#por-qué-las-sopas-son-ideales-para-la-tiroides)
-2. [Tabla de ingredientes beneficiosos](#tabla-de-ingredientes-beneficiosos)
-3. [Crema de espinaca y calabacín](#crema-de-espinaca-y-calabacín)
-4. [Sopa de lentejas rojas y cúrcuma](#sopa-de-lentejas-rojas-y-cúrcuma)
-5. [Crema de zanahoria y jengibre](#crema-de-zanahoria-y-jengibre)
-6. [Sopa de pollo con vegetales y caldo de huesos](#sopa-de-pollo-con-vegetales-y-caldo-de-huesos)
-7. [Crema fría de aguacate y pepino (verano)](#crema-fría-de-aguacate-y-pepino-verano)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+- **El problema de muchas sopas no es la tiroides, es la sal.** Una taza de caldo de cubo trae casi la mitad del sodio recomendado para todo el día [1,2].
+- **Una crema sola se queda corta de proteína.** Agrégale huevo, pollo, fríjol, lenteja o queso.
+- **El caldo de huesos es sabroso,** pero no es una fuente confiable de colágeno [3].
+- **Nevera:** de 3 a 4 días. **Congelador:** de 2 a 3 meses para que conserve su sabor [4].
+- **Sopa y levotiroxina,** cada una a su hora.
 
-## Por qué las sopas son ideales para la tiroides
+## Las cinco de un vistazo
 
-| Beneficio | Explicación |
+Cifras **estimadas por porción** con la tabla del Departamento de Agricultura de Estados Unidos [1]. Se calcularon con agua y sin sal.
+
+| Sopa | Calorías | Proteína | Fibra | Para que sea cena completa |
+|---|---|---|---|---|
+| Crema de espinaca y calabacín | 145 | 5 g | 4 g | Un huevo cocido o queso campesino |
+| Lentejas rojas con cúrcuma | 230 | 13 g | 7 g | Media taza de arroz, si quieres |
+| Crema de zanahoria y jengibre | 90 | 1 g | 3 g | Pollo desmenuzado o garbanzos |
+| Pollo con verduras y fideos | 190 | 16 g | 2 g | Ya viene completa |
+| Crema fría de aguacate y pepino | 175 | 5 g | 6 g | Atún, pollo o tostada con huevo |
+
+## 1. Crema de espinaca y calabacín
+
+**25 minutos · 3 porciones**
+
+- 3 tazas de espinaca (90 g) y 2 calabacines medianos (400 g)
+- 1 papa mediana (150 g), 1/2 cebolla y 2 dientes de ajo
+- 2 tazas de agua o caldo casero
+- 1 cucharada de aceite de oliva y 1 de semillas de girasol
+- Nuez moscada y pimienta
+
+1. Sofríe la cebolla y el ajo 3 minutos. Agrega la papa y el calabacín en trozos.
+2. Pon el agua y cocina 12 a 15 minutos, hasta que la papa esté blanda.
+3. Apaga, agrega la espinaca, espera 2 minutos y licúa.
+4. Sirve con las semillas encima.
+
+La papa le da cuerpo: no necesitas crema de leche. **¿Tomas warfarina?** La espinaca tiene vitamina K, así que come una cantidad parecida todos los días y avisa si vas a cambiarla [5].
+
+## 2. Sopa de lentejas rojas
+
+**35 minutos · 4 porciones**
+
+- 1 taza de lentejas rojas secas (200 g)
+- 1 cebolla, 3 dientes de ajo, 1 zanahoria y 1 tallo de apio
+- 1 cucharadita de cúrcuma y 1/2 de comino
+- 4 tazas de agua, 1 cucharada de aceite y el jugo de medio limón
+
+1. Sofríe las verduras 5 minutos. Agrega las especias y revuelve 1 minuto.
+2. Pon las lentejas lavadas y el agua. Cocina a fuego bajo de 20 a 25 minutos.
+3. Licúa la mitad y mézclala con el resto. Termina con limón.
+
+Las rojas no se remojan y se deshacen solas. Si solo consigues las cafés, dales 10 minutos más. La cúrcuma aquí es sabor: no hay pruebas suficientes para recomendarla como tratamiento [6].
+
+## 3. Crema de zanahoria y jengibre
+
+**30 minutos · 3 porciones**
+
+- 5 zanahorias medianas (300 g) y 1/2 cebolla
+- 1 cucharada de jengibre fresco rallado
+- 2 tazas de agua o caldo casero y 1 cucharada de aceite
+
+1. Sofríe la cebolla y el jengibre 3 minutos.
+2. Agrega la zanahoria y el agua. Cocina 20 minutos y licúa.
+
+**¿Con leche de coco?** Media taza la vuelve más cremosa, pero sube a 170 calorías y suma unos 8 gramos de grasa saturada por porción [1]. Déjala para una ocasión especial, sobre todo si tienes el colesterol alto. Para el diario, prueba con dos cucharadas de yogur natural.
+
+## 4. Sopa de pollo con verduras
+
+**40 minutos · 4 porciones**
+
+- 250 g de pechuga en cubos
+- 2 zanahorias, 2 tallos de apio, 1 calabacín, 1/2 cebolla y 2 dientes de ajo
+- 60 g de fideos de arroz, 1 litro de agua y 1 cucharada de aceite
+- Orégano, laurel y cilantro
+
+1. Dora el pollo 5 minutos y resérvalo. En la misma olla, sofríe la cebolla, el ajo, la zanahoria y el apio.
+2. Agrega el agua, el orégano, el laurel y el pollo. Cocina 15 minutos.
+3. Suma el calabacín y los fideos y deja 5 a 8 minutos más. El pollo debe llegar a 74 °C por dentro [7].
+
+Si prefieres sancocho o ajiaco, también sirven: cuida la sal y la porción de papa, yuca y plátano.
+
+## 5. Crema fría de aguacate y pepino
+
+**10 minutos · 2 porciones**
+
+- 1 aguacate (150 g de pulpa) y 1 pepino grande pelado
+- 1/2 taza de yogur natural sin azúcar y 1/2 taza de agua fría
+- Limón, cilantro y pimienta
+
+Licúa todo y sirve frío. Tómala el mismo día, porque se oscurece. Si no toleras la leche, usa yogur sin lactosa.
+
+## La sal: lo que de verdad hay que mirar
+
+La Organización Mundial de la Salud recomienda menos de 2.000 miligramos de sodio al día, algo menos de una cucharadita de sal [2]. Mira cuánto trae **una sola taza** de caldo, sin nada más [1]:
+
+| Caldo | Sodio por taza |
 |---|---|
-| Fácil digestión | Los vegetales cocidos y licuados requieren menos trabajo digestivo |
-| Alta hidratación | Aportan agua, electrolitos y minerales |
-| Concentración de nutrientes | En una taza de sopa puedes incluir varios vegetales |
-| Versatilidad | Se adaptan a cualquier estación y preferencia |
-| Base de caldo de huesos | Aporta colágeno, gelatina y minerales |
-| Temperatura reconfortante | Alivia la sensación de frío frecuente en hipotiroidismo |
+| De cubo o en polvo | 965 mg |
+| Líquido, listo para servir | 925 mg |
+| Líquido bajo en sodio | 70 mg |
 
-## Tabla de ingredientes beneficiosos
+**Para dar sabor sin tanta sal:** sofríe bien la cebolla y el ajo, usa laurel, tomillo, orégano o cominos, y termina con limón y cilantro. Prueba antes de salar. Si compras caldo o sopa de sobre, compara etiquetas y escoge la de menos sodio.
 
-| Ingrediente | Nutriente clave | Beneficio para la tiroides |
-|---|---|---|
-| Espinaca | Magnesio, hierro | Cofactor para conversión T4 a T3 |
-| Calabaza | Betacarotenos, fibra | Antioxidante, salud digestiva |
-| Zanahoria | Betacarotenos, fibra | Antioxidante, salud ocular |
-| Jengibre | Gingeroles | Antiinflamatorio, digestivo |
-| Cúrcuma | Curcumina | Antiinflamatorio |
-| Ajo | Compuestos azufrados | Antiinflamatorio, antimicrobiano |
-| Apio | Potasio, fibra | Electrolitos, digestión |
-| Lentejas | Hierro, proteína, folato | Energía, formación de glóbulos rojos |
-| Caldo de huesos | Colágeno, glicina, minerales | Salud intestinal, articulaciones |
-| Aguacate | Magnesio, grasas saludables | Antiinflamatorio, saciedad |
+## ¿Y el caldo de huesos?
 
-## Crema de espinaca y calabacín
+Puedes usarlo como base, porque da buen sabor. Lo que no conviene es esperar milagros. Un estudio midió varios caldos, caseros y comprados: los componentes del colágeno variaban mucho de uno a otro y, con una receta fija, eran menos que los de un suplemento. Los autores concluyeron que es poco probable que sea una fuente confiable [3]. Más detalles en [caldo de huesos y tiroides](/articulos/caldo-de-huesos-tiroides).
 
-**Tiempo de preparación:** 25 minutos  
-**Rinde:** 3-4 porciones
+## Guardar, congelar y recalentar
 
-### Ingredientes
+- **A la nevera antes de 2 horas** [7]. Reparte la olla en recipientes bajos: así se enfría más rápido.
+- **Sopas y cremas:** de 3 a 4 días. **Caldo solo:** 1 o 2 días [4].
+- **Congelador:** de 2 a 3 meses. Después sigue siendo segura, pero pierde calidad [4].
+- **Al recalentar, que hierva** [7].
+- **No congeles** la crema de aguacate, y agrega el yogur al servir.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Espinaca fresca | 3 tazas (90 g) |
-| Calabacín en rodajas | 2 unidades medianas |
-| Cebolla picada | 1/2 unidad |
-| Ajo | 2 dientes |
-| Caldo de huesos o agua | 2 tazas (500 ml) |
-| Aceite de oliva | 1 cucharada |
-| Nuez moscada | 1 pizca |
-| Sal y pimienta | Al gusto |
-| Semillas de girasol | Para decorar |
+Anota la fecha en cada recipiente. Tu «yo» cansado de un martes te lo va a agradecer.
 
-### Preparación
+## Cuándo consultar
 
-1. Sofríe la cebolla y el ajo en aceite de oliva hasta que estén transparentes.
-2. Añade el calabacín y cocina 5 minutos.
-3. Vierte el caldo y cocina 10 minutos hasta que el calabacín esté tierno.
-4. Añade la espinaca y cocina 2 minutos más.
-5. Licúa todo con nuez moscada, sal y pimienta hasta obtener una crema homogénea.
-6. Sirve caliente con semillas de girasol.
+**Urgencias o línea 123:** si te atoras y no puedes respirar, o si después de comer se te hinchan los labios o la lengua.
 
-### Valor nutricional (1 porción)
+**Pide cita pronto** si solo puedes pasar líquidos, si la comida se te queda en la garganta, si tienes un bulto en el cuello o si pierdes peso sin buscarlo. Una crema ayuda ese día, pero la dificultad para tragar necesita revisión.
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 120 kcal |
-| Magnesio | 70 mg |
-| Hierro | 3 mg |
-| Fibra | 5 g |
-| Vitamina K | Alto |
-
-## Sopa de lentejas rojas y cúrcuma
-
-**Tiempo de preparación:** 35 minutos  
-**Rinde:** 4 porciones
-
-### Ingredientes
-
-| Ingrediente | Cantidad |
-|---|---|
-| Lentejas rojas secas | 1 taza (200 g) |
-| Cebolla picada | 1 unidad |
-| Ajo picado | 3 dientes |
-| Zanahoria en cubos | 1 unidad |
-| Apio picado | 1 tallo |
-| Cúrcuma en polvo | 1 cucharadita |
-| Comino | 1/2 cucharadita |
-| Caldo de huesos o agua | 4 tazas (1 litro) |
-| Aceite de oliva | 1 cucharada |
-| Jugo de limón | 1 cucharada |
-| Sal y pimienta | Al gusto |
-| Perejil fresco | Para decorar |
-
-### Preparación
-
-1. Calienta el aceite y sofríe cebolla, ajo, zanahoria y apio por 5 minutos.
-2. Añade cúrcuma y comino. Cocina 1 minuto.
-3. Incorpora las lentejas rojas y el caldo.
-4. Lleva a ebullición, reduce el fuego y cocina 20-25 minutos hasta que las lentejas se deshagan.
-5. Licúa parcialmente (deja algunos trozos para textura) o completamente para una crema suave.
-6. Añade jugo de limón, ajusta sal y pimienta. Sirve con perejil.
-
-### Valor nutricional (1 porción)
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 250 kcal |
-| Proteína | 15 g |
-| Hierro | 5 mg |
-| Fibra | 12 g |
-| Folato | 200 mcg |
-
-## Crema de zanahoria y jengibre
-
-**Tiempo de preparación:** 30 minutos  
-**Rinde:** 3-4 porciones
-
-### Ingredientes
-
-| Ingrediente | Cantidad |
-|---|---|
-| Zanahoria en rodajas | 5 unidades medianas |
-| Jengibre fresco rallado | 1 cucharada |
-| Cebolla picada | 1/2 unidad |
-| Caldo de huesos o agua | 2 tazas (500 ml) |
-| Leche de coco sin azúcar | 1/2 taza (125 ml) |
-| Aceite de oliva | 1 cucharada |
-| Sal y pimienta | Al gusto |
-| Cilantro fresco | Para decorar |
-
-### Preparación
-
-1. Sofríe la cebolla y el jengibre en aceite de oliva por 3 minutos.
-2. Añade las zanahorias y el caldo. Cocina 20 minutos hasta que estén muy tiernas.
-3. Licúa con la leche de coco hasta obtener una crema sedosa.
-4. Ajusta sal y pimienta. Sirve con cilantro fresco.
-
-### Valor nutricional (1 porción)
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 160 kcal |
-| Betacarotenos | Muy alto |
-| Magnesio | 40 mg |
-| Fibra | 5 g |
-| Vitamina A | >200% VD |
-
-## Sopa de pollo con vegetales y caldo de huesos
-
-**Tiempo de preparación:** 40 minutos  
-**Rinde:** 4 porciones
-
-### Ingredientes
-
-| Ingrediente | Cantidad |
-|---|---|
-| Pechuga de pollo en cubos | 250 g |
-| Caldo de huesos | 4 tazas (1 litro) |
-| Zanahoria en rodajas | 2 unidades |
-| Apio en rodajas | 2 tallos |
-| Calabacín en cubos | 1 unidad |
-| Cebolla picada | 1/2 unidad |
-| Ajo picado | 2 dientes |
-| Fideos de arroz (opcional) | 1/2 taza |
-| Aceite de oliva | 1 cucharada |
-| Orégano seco | 1 cucharadita |
-| Sal y pimienta | Al gusto |
-| Perejil fresco | Para decorar |
-
-### Preparación
-
-1. Calienta el aceite y dora el pollo por 5 minutos. Retira y reserva.
-2. En la misma olla, sofríe cebolla, ajo, zanahoria y apio por 5 minutos.
-3. Vierte el caldo de huesos, añade orégano y lleva a ebullición.
-4. Reduce el fuego, incorpora el pollo y cocina 15 minutos.
-5. Añade el calabacín y los fideos de arroz. Cocina 5-8 minutos más.
-6. Ajusta sal y pimienta. Sirve con perejil fresco.
-
-### Valor nutricional (1 porción)
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 280 kcal |
-| Proteína | 25 g |
-| Colágeno | Presente (del caldo) |
-| Magnesio | 50 mg |
-| Zinc | 3 mg |
-
-## Crema fría de aguacate y pepino (verano)
-
-**Tiempo de preparación:** 10 minutos (sin cocción)  
-**Rinde:** 2 porciones
-
-### Ingredientes
-
-| Ingrediente | Cantidad |
-|---|---|
-| Aguacate maduro | 1 unidad |
-| Pepino pelado | 1 unidad |
-| Yogur de coco sin azúcar | 1/2 taza (120 ml) |
-| Jugo de limón | 1 cucharada |
-| Agua fría | 1/2 taza (125 ml) |
-| Cilantro fresco | 2 cucharadas |
-| Sal y pimienta | Al gusto |
-| Chile en hojuelas (opcional) | Al gusto |
-
-### Preparación
-
-1. Licúa todos los ingredientes hasta obtener una crema suave.
-2. Ajusta la textura con más agua si es necesario.
-3. Refrigera 30 minutos antes de servir.
-4. Decora con cilantro y chile en hojuelas.
-
-### Valor nutricional (1 porción)
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 200 kcal |
-| Magnesio | 50 mg |
-| Grasas saludables | 15 g |
-| Fibra | 7 g |
-| Potasio | 600 mg |
+> **Guía relacionada — Guía digital de pago**  
+> **Cómo Comer con Hipotiroidismo** reúne recetas y horarios para organizar tu semana.  
+> [Conocer la guía](/guia/aprende-a-comer-con-hipotiroidismo)
 
 ## Preguntas frecuentes
 
-### ¿Puedo usar caldo de huesos comprado?
+### ¿Puedo cenar sopa si tomo la levotiroxina en la noche?
 
-Sí, busca opciones orgánicas, sin aditivos, bajas en sodio y que gelatinicen al enfriarse. El caldo casero te da más control sobre los ingredientes. Consulta nuestra receta en [Caldo de huesos y tiroides](/articulos/caldo-de-huesos-tiroides).
+Sí. Termina la sopa 3 horas o más antes de la tableta [8]. La sopa cuenta como comida, aunque sea líquida.
 
-### ¿Las sopas enlatadas son una buena opción?
+### ¿Las sopas de lata o de sobre son malas para la tiroides?
 
-Generalmente no. Suelen tener exceso de sodio, aditivos, glutamato monosódico y pocos nutrientes en comparación con las sopas caseras. Si no tienes otra opción, busca marcas orgánicas, bajas en sodio y sin aditivos.
+No dañan la tiroides. Lo que suele sobrarles es sodio. De vez en cuando y con algo de proteína, sacan de apuros.
 
-### ¿Puedo congelar las sopas?
+### Me acaban de operar de la tiroides. ¿Me sirven?
 
-Sí. Las sopas y cremas (excepto las que llevan lácteos o aguacate) se congelan bien hasta por 3 meses. Separa en porciones individuales para descongelar solo lo necesario.
+Sí. Al comienzo puede costar tragar, y los líquidos y alimentos blandos suelen pasar mejor [9]. Sírvelas tibias, no hirviendo. Si cada día te cuesta más tragar o te falta el aire, no esperes: ve a urgencias.
 
-### ¿Las sopas interfieren con la levotiroxina?
+### ¿Licuar las verduras les quita la fibra?
 
-No, siempre que las consumas separadas de la dosis. Si tu levotiroxina es matutina, una sopa en el almuerzo o cena no interfiere. Si tu dosis es nocturna, la cena (incluyendo sopa) debe terminar al menos 3-4 horas antes.
+Si no las cuelas, la fibra sigue ahí. Cuela solo si tu médico te pidió una dieta baja en fibra.
 
-## Conclusión
+### ¿Me sirven para el estreñimiento?
 
-Las sopas y cremas son una herramienta culinaria valiosa para las personas con enfermedades tiroideas. Fáciles de digerir, hidratantes y versátiles, permiten concentrar nutrientes en un formato reconfortante. Con un buen caldo de huesos como base y vegetales ricos en minerales, cada tazón es una inversión en tu bienestar.
-
-Para más recetas compatibles con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
+Ayudan un poco, porque suman líquido y verduras. La de lentejas es la que más fibra tiene. Para un plan completo, lee [fibra y estreñimiento](/articulos/fibra-y-estrenimiento-hipotiroidismo).
 
 ## Artículos relacionados
 
-- [Caldo de huesos: preparación, nutrientes y tiroides](/articulos/caldo-de-huesos-tiroides)
 - [Cenas ligeras para hipotiroidismo](/articulos/cenas-ligeras-hipotiroidismo)
-- [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
-- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Cocinar una vez para toda la semana](/articulos/batch-cooking-tiroides)
+- [Menú semanal para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
 - [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 
-1. Ihnatowicz P, Drywień M, Wątor P, Wojsiat J. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. Ann Agric Environ Med. 2020;27(2):184-193. doi: [10.26444/aaem/112331](https://doi.org/10.26444/aaem/112331). PMID: [32588591](https://pubmed.ncbi.nlm.nih.gov/32588591/).
-2. Alcock RD, Shaw GC, Burke LM. Bone Broth Unlikely to Provide Reliable Concentrations of Collagen Precursors Compared With Supplemental Sources of Collagen Used in Collagen Research. Int J Sport Nutr Exerc Metab. 2019;29(3):265-272. doi: [10.1123/ijsnem.2018-0139](https://doi.org/10.1123/ijsnem.2018-0139). PMID: [29893587](https://pubmed.ncbi.nlm.nih.gov/29893587/).
+1. U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy [base de datos en Internet]. Washington (DC): USDA; abril de 2018 [citado 31 dic 2026]. Disponible en: [fdc.nal.usda.gov](https://fdc.nal.usda.gov/download-datasets/)
+2. Organización Mundial de la Salud. Reducción de la ingesta de sodio [Internet]. Ginebra: OMS [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/sodium-reduction)
+3. Alcock RD, Shaw GC, Burke LM. Bone Broth Unlikely to Provide Reliable Concentrations of Collagen Precursors Compared With Supplemental Sources of Collagen Used in Collagen Research. Int J Sport Nutr Exerc Metab. 2019;29(3):265-272. doi: [10.1123/ijsnem.2018-0139](https://doi.org/10.1123/ijsnem.2018-0139). PMID: [29893587](https://pubmed.ncbi.nlm.nih.gov/29893587/).
+4. U.S. Food and Drug Administration. Refrigerator & freezer storage chart [Internet]. Silver Spring (MD): FDA; marzo de 2018 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/media/74435/download)
+5. Institutos Nacionales de la Salud de EE. UU., Oficina de Suplementos Dietéticos. Vitamina K: hoja informativa para consumidores [Internet]. Bethesda (MD): NIH; revisada el 24 de febrero de 2020 [citado 31 dic 2026]. Disponible en: [ods.od.nih.gov](https://ods.od.nih.gov/factsheets/VitaminK-DatosEnEspanol/)
+6. National Center for Complementary and Integrative Health. Turmeric: usefulness and safety [Internet]. Bethesda (MD): NCCIH; [citado 31 dic 2026]. Disponible en: [nccih.nih.gov](https://www.nccih.nih.gov/health/turmeric)
+7. U.S. Food and Drug Administration. Safe food handling [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling)
+8. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+9. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Thyroid gland removal - discharge; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/patientinstructions/000293.htm)

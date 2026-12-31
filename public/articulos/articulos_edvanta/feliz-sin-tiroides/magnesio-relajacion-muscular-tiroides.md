@@ -8,7 +8,7 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "10 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Alimentos ricos en magnesio: espinacas, almendras, aguacate y semillas"
@@ -24,214 +24,171 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
+**Última actualización:** 31 de diciembre de 2026  
 **Tiempo de lectura:** 10 minutos
 
 ![Alimentos ricos en magnesio: espinacas, almendras, aguacate y semillas](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # Magnesio y relajación muscular: fuentes naturales y su importancia tiroidea
 
-El magnesio es un mineral esencial que participa como cofactor en más de 300 reacciones enzimáticas del organismo. Para las personas con enfermedades tiroideas, el magnesio merece especial atención por su papel en la conversión de T4 a T3, la relajación muscular, la calidad del sueño y el manejo del estrés. Afortunadamente, existe una amplia variedad de alimentos ricos en magnesio que pueden incorporarse en recetas compatibles con el tratamiento.
+**El magnesio ayuda a que músculos y nervios funcionen bien, pero no trata la tiroides ni reemplaza la levotiroxina.** La mayoría puede obtenerlo de la comida [1]. Como suplemento, es poco probable que alivie los calambres en personas mayores [2] y su utilidad para dormir sigue sin estar clara [3].
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. Ningún alimento o suplemento sustituye la levotiroxina ni ningún otro medicamento prescrito. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación o de iniciar suplementos.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. Si tienes enfermedad de los riñones, no tomes magnesio sin que tu médico lo autorice.
 
-## Tabla de contenido
+## En resumen
 
-1. [Funciones del magnesio en el organismo](#funciones-del-magnesio-en-el-organismo)
-2. [Magnesio y función tiroidea](#magnesio-y-función-tiroidea)
-3. [Síntomas de deficiencia de magnesio](#síntomas-de-deficiencia-de-magnesio)
-4. [Alimentos ricos en magnesio](#alimentos-ricos-en-magnesio)
-5. [Cómo separar el magnesio de la levotiroxina](#cómo-separar-el-magnesio-de-la-levotiroxina)
-6. [Recetas ricas en magnesio](#recetas-ricas-en-magnesio)
-7. [Suplementos de magnesio: ¿sí o no?](#suplementos-de-magnesio-sí-o-no)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+- **¿Mejora la tiroides?** No está demostrado.
+- **¿Cuánto necesito?** Una mujer adulta, 310 a 320 mg al día; un hombre, 400 a 420 mg [1].
+- **¿De dónde lo saco?** De semillas, fríjoles, hojas verdes, nueces y granos enteros.
+- **¿Y con la levotiroxina?** Si tomas hidróxido de magnesio, la levotiroxina va al menos 4 horas antes [4].
+- **Si te operaron la tiroides** y sientes hormigueo o calambres, no lo trates con magnesio: llama a tu equipo. Puede ser calcio bajo.
 
-## Funciones del magnesio en el organismo
+## Lo que se dice y lo que se sabe
 
-El magnesio es el cuarto mineral más abundante en el cuerpo humano y desempeña funciones críticas:
-
-| Función | Relevancia práctica |
+| Lo que quizás leíste | Lo que dice la evidencia |
 |---|---|
-| Relajación muscular | Contrarresta la contracción mediada por calcio; previene calambres |
-| Transmisión nerviosa | Regula la excitabilidad neuronal |
-| Producción de energía (ATP) | El ATP debe unirse a magnesio para ser biológicamente activo |
-| Síntesis de proteínas | Necesario para la traducción del ARN mensajero |
-| Salud ósea | Aproximadamente el 60% del magnesio corporal está en los huesos |
-| Regulación del ritmo cardíaco | Estabiliza la conducción eléctrica del corazón |
-| Metabolismo de la vitamina D | Necesario para la activación de la vitamina D |
+| «El magnesio convierte la T4 en T3» | Las proteínas que hacen ese cambio funcionan con **selenio** [5] |
+| «Si tienes hipotiroidismo, te falta magnesio» | Un estudio halló más hipotiroidismo en personas con magnesio **muy** bajo en sangre. Fue una foto de un momento: no prueba qué causó qué [6] |
+| «Tomarlo mejora los exámenes» | En un ensayo subió la T4 libre y no cambió la TSH. Pero se dio **junto con zinc y vitamina A**: no se sabe qué hizo cada uno [7] |
+| «Quita los calambres» | En personas mayores es poco probable que ayude; en el embarazo los estudios se contradicen [2] |
+| «El glicinato es el que hace dormir» | No hay respaldo para recomendar el magnesio como tratamiento habitual del insomnio [3] |
 
-## Magnesio y función tiroidea
+¿Significa que no sirve para nada? No. Tu cuerpo lo necesita para más de 300 reacciones, entre ellas las que mueven los músculos y regulan la presión [1]. Lo que no está probado es que tomar **de más** mejore lo que ya funciona.
 
-### Conversión de T4 a T3
+## Tengo calambres: ¿de dónde vienen?
 
-La levotiroxina (T4) es una prohormona que debe convertirse en triyodotironina (T3), la forma activa, en los tejidos periféricos. Esta conversión depende de enzimas desyodasas que requieren magnesio como cofactor [1]. Aunque la deficiencia clínica severa de magnesio es poco frecuente, una ingesta subóptima sostenida podría teóricamente afectar la eficiencia de esta conversión.
+El hipotiroidismo puede provocarlos. También la deshidratación, el ejercicio intenso, algunos medicamentos, el embarazo o los riñones [8]. Por eso conviene buscar la causa antes de comprar un frasco.
 
-### Relajación muscular y calambres
+**En el momento:** suspende lo que haces, estira y masajea el músculo. El calor ayuda mientras dura el calambre [8].
 
-Las personas con hipotiroidismo frecuentemente reportan calambres musculares, rigidez y dolores articulares. El magnesio, al competir con el calcio en los canales de contracción muscular, favorece la relajación. Una ingesta adecuada de magnesio puede ayudar a reducir estos síntomas como parte de un abordaje integral.
+**Antes de la consulta, anota esto:**
 
-### Estrés y sueño
+- ¿En qué parte y a qué hora?
+- ¿Cuánto dura?
+- ¿Empezaste un medicamento nuevo?
+- ¿Has tenido vómito, diarrea o mucho sudor?
+- ¿Cuándo fue tu última TSH?
 
-El hipertiroidismo y el hipotiroidismo mal controlado pueden alterar el sueño y aumentar la percepción de estrés. El magnesio modula el eje hipotálamo-hipófisis-adrenal y favorece la actividad del GABA, un neurotransmisor relajante. Esto explica por qué muchas personas reportan mejor calidad de sueño al optimizar su ingesta de magnesio [2].
+Tu médico puede pedir calcio, potasio, magnesio, función de los riñones y tiroides [8]. Con eso se deja de adivinar.
 
-### Relación con el selenio y el zinc
+### Si te quitaron la tiroides, lee esto
 
-El magnesio no actúa solo. El selenio y el zinc también son cofactores importantes para las desyodasas y la función tiroidea. Una alimentación variada que incluya fuentes de estos tres minerales es preferible a la suplementación aislada de uno solo.
+Las glándulas que controlan el calcio están pegadas a la tiroides y pueden afectarse en la cirugía. Cuando el calcio baja, lo más común es sentir **hormigueo en labios, dedos de las manos y de los pies, y calambres** [9]. Eso no se maneja en casa con magnesio. Se avisa el mismo día.
 
-## Síntomas de deficiencia de magnesio
+## ¿Cómo sé si me falta magnesio?
 
-La deficiencia de magnesio puede manifestarse con síntomas que se superponen a los del hipotiroidismo, lo cual puede generar confusión:
+En personas sanas, una falta que dé síntomas es poco común, porque los riñones lo ahorran. Cuando ocurre, empieza con poco apetito, náuseas, cansancio y debilidad [1]. Son molestias que comparten muchas enfermedades, incluido el hipotiroidismo; por la sensación sola no se puede saber.
 
-| Síntoma | ¿Puede ser por hipotiroidismo? | ¿Puede ser por déficit de magnesio? |
+Tienen más riesgo [1]:
+
+- quienes tienen enfermedad celíaca, enfermedad de Crohn o diarrea crónica;
+- quienes viven con diabetes tipo 2;
+- quienes consumen mucho alcohol;
+- las personas mayores;
+- quienes toman ciertos diuréticos, o usan por más de un año medicamentos como el lansoprazol.
+
+Si estás en la lista, pregunta en tu próximo control. No suspendas esos medicamentos por tu cuenta.
+
+## Alimentos con magnesio que consigues en la plaza
+
+| Alimento | Porción | Magnesio |
 |---|---|---|
-| Fatiga | Sí | Sí |
-| Calambres musculares | Sí | Sí |
-| Estreñimiento | Sí | Sí (el magnesio favorece el peristaltismo) |
-| Insomnio | Sí | Sí |
-| Ansiedad e irritabilidad | Sí | Sí |
-| Palpitaciones | Sí (en hipertiroidismo o sobredosis) | Sí (arritmias) |
-| Hormigueo o entumecimiento | Sí (en hipocalcemia posquirúrgica) | Sí |
+| Semillas de calabaza (ahuyama) tostadas | 28 g, un puñado | 156 mg |
+| Almendras tostadas | 28 g | 80 mg |
+| Espinaca cocida | ½ taza | 78 mg |
+| Acelga cocida | ½ taza (88 g) | 76 mg |
+| Fríjol negro cocido | ½ taza | 60 mg |
+| Quinua cocida | ½ taza (92 g) | 59 mg |
+| Maní tostado sin sal | 30 g | 53 mg |
+| Fríjol rojo cocido | ½ taza (89 g) | 40 mg |
+| Lentejas cocidas | ½ taza (99 g) | 36 mg |
+| Banano | 1 mediano | 32 mg |
+| Aguacate | 100 g | 29 mg |
 
-Esta superposición refuerza la importancia de no asumir que todos los síntomas provienen de la tiroides y de consultar con un profesional antes de autodiagnosticarse una deficiencia.
+Datos de los Institutos Nacionales de Salud de Estados Unidos [1] y del Departamento de Agricultura de ese país [10].
 
-## Alimentos ricos en magnesio
+### Tres ideas ya calculadas
 
-| Alimento | Magnesio por porción | Porción de referencia |
-|---|---|---|
-| Semillas de calabaza | 156 mg | 1/4 taza (30 g) |
-| Almendras | 80 mg | 1/4 taza (30 g) |
-| Espinaca cocida | 78 mg | 1/2 taza (90 g) |
-| Acelga cocida | 75 mg | 1/2 taza (90 g) |
-| Chocolate oscuro (70-85% cacao) | 64 mg | 30 g (2 cuadrados) |
-| Aguacate | 58 mg | 1 unidad mediana |
-| Frijoles negros cocidos | 60 mg | 1/2 taza (90 g) |
-| Quinoa cocida | 59 mg | 1/2 taza (90 g) |
-| Plátano | 32 mg | 1 unidad mediana |
-| Salmón salvaje | 26 mg | 100 g |
+Los totales son aproximados y se calcularon con la tabla del Departamento de Agricultura [10].
 
-### Ingesta diaria recomendada
+1. **Avena con semillas (unos 148 mg).** Una taza de avena cocida en agua, 1 cucharada de semillas de ahuyama (9 g), 1 cucharada de almendras (7 g) y medio banano.
+2. **Fríjoles con acelga (unos 174 mg).** ¾ de taza de fríjol rojo cocido, ½ taza de acelga cocida, ½ taza de arroz integral y 1 cucharadita de aceite.
+3. **Chocolate de la tarde (unos 49 mg).** Una taza de leche entera con 1 cucharada de cacao puro sin azúcar.
 
-| Grupo | Cantidad diaria recomendada |
+Los dos primeros juntos suman unos 322 mg: lo que necesita una mujer adulta en todo el día.
+
+Si te formularon una dieta baja en potasio o en fibra, pregunta antes de aumentar estos alimentos.
+
+## Si te mandan un suplemento
+
+**Mira cuánto magnesio trae, no solo el nombre.** El límite para adultos es de 350 mg al día **provenientes de suplementos y medicamentos**, aparte de la comida. Por encima de eso aparecen diarrea, náuseas y cólicos [1]. Tu médico puede indicar otra cantidad si la necesitas.
+
+**Las formas no son iguales.** El citrato y el cloruro se absorben mejor que el óxido. El óxido, el cloruro, el carbonato y el gluconato son los que más se relacionan con diarrea [1].
+
+**Tus riñones mandan.** Si no funcionan bien, el magnesio se acumula. En exceso puede bajar la presión, dificultar la respiración y alterar el corazón [1].
+
+**Verifica el registro sanitario.** En octubre de 2026 el INVIMA alertó sobre suplementos sin registro, y uno de ellos se vendía como L-treonato de magnesio [11].
+
+**Revisa también antiácidos y laxantes.** Muchos traen magnesio y se suman a la cuenta.
+
+### ¿A qué hora, si tomo levotiroxina?
+
+Un ejemplo para quien toma la tableta al levantarse:
+
+| Hora | Qué tomar |
 |---|---|
-| Mujeres adultas | 310-320 mg |
-| Hombres adultos | 400-420 mg |
-| Embarazo | 350-360 mg |
+| 6:00 a. m. | Levotiroxina con agua |
+| 7:00 a. m. | Desayuno |
+| Con la cena | Magnesio, si te lo indicaron |
 
-## Cómo separar el magnesio de la levotiroxina
+¿Tomas algún antibiótico, como ciprofloxacina o doxiciclina, o tabletas para la osteoporosis, como alendronato? También necesitan separarse del magnesio [1]. Muéstrale la lista completa a tu químico farmacéutico.
 
-El magnesio, al igual que el calcio y el hierro, puede reducir la absorción de levotiroxina cuando se consume de forma simultánea. Esto aplica tanto a los suplementos de magnesio como a los alimentos muy ricos en magnesio consumidos en grandes cantidades cerca de la dosis.
+## Cuándo consultar
 
-### Recomendaciones prácticas
+**Urgencias o línea 123:** dificultad para respirar, latido irregular, convulsión, desmayo o debilidad intensa. También si, tras una cirugía de tiroides, los músculos se contraen solos o sientes la garganta cerrada.
 
-- **Alimentos ricos en magnesio:** Consumidos como parte de comidas regulares y separados de la levotiroxina por al menos 1-2 horas, no representan un problema significativo para la mayoría de las personas.
-- **Suplementos de magnesio:** Deben separarse de la levotiroxina por al menos 4 horas, idealmente tomándolos en la noche si la levotiroxina es matutina.
-- **Antiácidos con magnesio:** Contienen dosis altas y deben separarse ampliamente de la levotiroxina.
+**El mismo día:** hormigueo en labios o dedos después de la operación.
 
-### Ejemplo de horario
+**Cita:** calambres muy fuertes, que no ceden al estirar, que duran mucho o que vuelven [8].
 
-| Hora | Actividad |
-|---|---|
-| 6:30 a. m. | Levotiroxina con agua |
-| 7:30 a. m. | Desayuno con almendras y plátano (magnesio alimentario) |
-| 1:00 p. m. | Almuerzo con espinaca y quinoa |
-| 8:00 p. m. | Suplemento de magnesio (si fue prescrito) |
-
-Para más detalles, consulta [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente) y [Alimentos y suplementos que interfieren con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina).
-
-## Recetas ricas en magnesio
-
-### Bowl de desayuno con magnesio
-
-**Ingredientes:**
-- 1/2 taza de avena cocida
-- 1 cucharada de semillas de calabaza
-- 1 cucharada de almendras fileteadas
-- 1/2 plátano en rodajas
-- 1 cucharadita de miel
-- Canela al gusto
-
-**Preparación:** Cocina la avena, sirve en un bowl y decora con el resto de los ingredientes. Este desayuno aporta aproximadamente 150 mg de magnesio.
-
-### Ensalada verde energética
-
-**Ingredientes:**
-- 2 tazas de espinaca fresca
-- 1/2 aguacate en cubos
-- 2 cucharadas de semillas de calabaza
-- 1/4 taza de quinoa cocida
-- Aderezo: aceite de oliva, limón y sal
-
-**Preparación:** Mezcla todos los ingredientes y aliña. Esta ensalada aporta aproximadamente 180 mg de magnesio.
-
-### Chocolate caliente funcional (sin lácteos)
-
-**Ingredientes:**
-- 1 taza de bebida de almendra sin azúcar
-- 1 cucharada de cacao en polvo sin azúcar
-- 1 cucharadita de miel o stevia
-- 1 pizca de canela
-
-**Preparación:** Calienta la bebida de almendra, añade el cacao y el endulzante, mezcla bien y disfruta. Aporta aproximadamente 50 mg de magnesio.
-
-## Suplementos de magnesio: ¿sí o no?
-
-La decisión de suplementar magnesio debe basarse en una evaluación individual, no en una recomendación universal. Antes de comprar un suplemento, considera:
-
-### Preguntas para tu médico o nutricionista
-
-- ¿Tengo síntomas que sugieran deficiencia de magnesio?
-- ¿Mi alimentación actual cubre mis requerimientos?
-- ¿Tengo alguna condición que aumente mis necesidades (diabetes, uso de diuréticos, ejercicio intenso)?
-- ¿Qué forma de magnesio es más adecuada para mí (citrato, glicinato, cloruro, óxido)?
-- ¿En qué horario debo tomarlo respecto a la levotiroxina?
-
-### Formas de magnesio y sus características
-
-| Forma | Características |
-|---|---|
-| Citrato de magnesio | Buena absorción; efecto laxante suave |
-| Glicinato de magnesio | Alta absorción; menor efecto laxante; puede favorecer el sueño |
-| Cloruro de magnesio | Buena absorción; sabor amargo |
-| Óxido de magnesio | Menor absorción; mayor efecto laxante; usado como antiácido |
-| Malato de magnesio | Puede ayudar con la fatiga muscular |
-
-Ninguna forma de magnesio es "mejor" en términos absolutos. La elección depende del objetivo, la tolerancia digestiva y la indicación profesional.
+> **Guía relacionada — Guía digital de pago**  
+> [Cómo comer con hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) trae menús e ideas para organizar tus comidas. No sustituye la atención de tu médico o nutricionista.
 
 ## Preguntas frecuentes
 
-### ¿El magnesio ayuda a bajar los anticuerpos tiroideos?
+### ¿El magnesio baja los anticuerpos de Hashimoto?
 
-No hay evidencia suficiente para afirmar que el magnesio reduzca los anticuerpos anti-TPO o anti-tiroglobulina. Su valor en el contexto tiroideo está relacionado con la conversión de T4 a T3, la relajación muscular y el manejo del estrés, no con la modulación directa de la autoinmunidad.
+No está demostrado. El nutriente que sí se ha estudiado para eso es otro: lee [qué se sabe del selenio en Hashimoto](/articulos/selenio-y-hashimoto).
 
-### ¿Puedo tomar magnesio y levotiroxina juntos?
+### ¿Puedo comer almendras al desayuno si tomo levotiroxina?
 
-No se recomienda. El magnesio puede reducir la absorción de levotiroxina. Sepáralos al menos 4 horas.
+Sí, después del tiempo de espera de tu tableta: lo ideal son 60 minutos y como mínimo 30 [4]. No necesitas evitar los alimentos con magnesio.
 
-### ¿El magnesio cura el hipotiroidismo?
+### ¿Sirve para dormir mejor?
 
-No. El magnesio es un mineral esencial, pero no reemplaza las hormonas tiroideas. Su papel es de apoyo a las funciones enzimáticas que dependen de él.
+A algunas personas quizás un poco, pero los resultados se contradicen y la certeza es baja o muy baja [3]. Si llevas semanas durmiendo mal, empieza por [estas causas y soluciones](/articulos/insomnio-y-tiroides).
 
-### ¿Qué alimentos con magnesio debo evitar?
+### ¿Me hago un examen de magnesio?
 
-No se trata de evitar, sino de separar. Las almendras, espinacas y semillas son alimentos saludables. Solo debes evitar consumirlos en grandes cantidades junto con la dosis de levotiroxina.
-
-## Conclusión
-
-El magnesio es un mineral fundamental para la salud general y tiene relevancia específica para las personas con enfermedades tiroideas, particularmente en lo que respecta a la conversión de T4 a T3, la relajación muscular y la calidad del sueño.
-
-La mejor estrategia es obtener magnesio a través de una alimentación variada rica en vegetales de hoja verde, semillas, frutos secos, legumbres y chocolate oscuro. Si se considera la suplementación, debe hacerse bajo supervisión profesional y con la separación horaria adecuada de la levotiroxina.
-
-Para seguir aprendiendo sobre nutrición y tiroides, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y la [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides).
+Tu médico decide según tus síntomas y medicamentos. El examen de sangre no lo cuenta todo: menos del 1 % del magnesio del cuerpo está ahí [1].
 
 ## Artículos relacionados
 
-- [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
-- [Semillas de lino y chía para la tiroides](/articulos/semillas-de-lino-tiroides)
-- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
+- [Levotiroxina con hierro y calcio](/articulos/levotiroxina-hierro-calcio)
+- [Levotiroxina y antiácidos](/articulos/levotiroxina-y-antiacidos)
+- [Cómo leer la etiqueta de un suplemento](/articulos/leer-etiqueta-suplemento-hashimoto)
+- [Nutrición y tiroides](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 
-1. Moncayo R, Moncayo H. The WOMED model of benign thyroid disease: Acquired magnesium deficiency due to physical and psychological stressors relates to dysfunction of oxidative phosphorylation. BBA Clin. 2015;3:44-64. doi: [10.1016/j.bbacli.2014.11.002](https://doi.org/10.1016/j.bbacli.2014.11.002). PMID: [26675817](https://pubmed.ncbi.nlm.nih.gov/26675817/).
-2. Abbasi B, Kimiagar M, Sadeghniiat K, Shirazi MM, Hedayati M, Rashidkhani B. The effect of magnesium supplementation on primary insomnia in elderly: A double-blind placebo-controlled clinical trial. J Res Med Sci. 2012;17(12):1161-9. PMID: [23853635](https://pubmed.ncbi.nlm.nih.gov/23853635/).
+1. National Institutes of Health, Office of Dietary Supplements. Magnesium: fact sheet for health professionals [Internet]. Bethesda (MD): NIH [citado 31 dic 2026]. Disponible en: [ods.od.nih.gov](https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/)
+2. Garrison SR, Korownyk CS, Kolber MR, Allan GM, Musini VM, Sekhon RK, et al. Magnesium for skeletal muscle cramps. Cochrane Database Syst Rev. 2020;9(9):CD009402. doi: [10.1002/14651858.CD009402.pub3](https://doi.org/10.1002/14651858.CD009402.pub3). PMID: [32956536](https://pubmed.ncbi.nlm.nih.gov/32956536/).
+3. Lopresti AL, Smith SJ, Drummond PD. Magnesium Supplementation for Sleep in Adults: A Systematic Review of Randomized Controlled Trials. J Diet Suppl. 2026;23(5):553-581. doi: [10.1080/19390211.2026.2719670](https://doi.org/10.1080/19390211.2026.2719670). PMID: [42661485](https://pubmed.ncbi.nlm.nih.gov/42661485/).
+4. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+5. Bianco AC, da Conceição RR. The Deiodinase Trio and Thyroid Hormone Signaling. Methods Mol Biol. 2018;1801:67-83. doi: [10.1007/978-1-4939-7902-8_8](https://doi.org/10.1007/978-1-4939-7902-8_8). PMID: [29892818](https://pubmed.ncbi.nlm.nih.gov/29892818/).
+6. Wang K, Wei H, Zhang W, Li Z, Ding L, Yu T, et al. Severely low serum magnesium is associated with increased risks of positive anti-thyroglobulin antibody and hypothyroidism: A cross-sectional study. Sci Rep. 2018;8(1):9904. doi: [10.1038/s41598-018-28362-5](https://doi.org/10.1038/s41598-018-28362-5). PMID: [29967483](https://pubmed.ncbi.nlm.nih.gov/29967483/).
+7. Rabbani E, Golgiri F, Janani L, Moradi N, Fallah S, Abiri B, et al. Randomized Study of the Effects of Zinc, Vitamin A, and Magnesium Co-supplementation on Thyroid Function, Oxidative Stress, and hs-CRP in Patients with Hypothyroidism. Biol Trace Elem Res. 2021;199(11):4074-4083. doi: [10.1007/s12011-020-02548-3](https://doi.org/10.1007/s12011-020-02548-3). PMID: [33409923](https://pubmed.ncbi.nlm.nih.gov/33409923/).
+8. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Muscle cramps; [actualizado 22 jul 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/article/003193.htm)
+9. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Hypoparathyroidism; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/article/000385.htm)
+10. U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy [base de datos en Internet]. Washington (DC): USDA; abril de 2018 [citado 31 dic 2026]. Disponible en: [fdc.nal.usda.gov](https://fdc.nal.usda.gov/download-datasets/)
+11. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 331-2026: suplementos dietarios sin registro sanitario [Internet]. Bogotá: INVIMA; 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/alerta-sanitaria-sobre-suplementos-dietarios-sin-registro-sanitario)
