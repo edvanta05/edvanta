@@ -1,179 +1,158 @@
-El metocarbamol es un relajante muscular que sirve, por pocos días, para aliviar los espasmos musculares dolorosos de lesiones agudas, como el dolor de espalda o de cuello con contractura. Es un relajante de acción central: actúa en el sistema nervioso, por eso produce mareo y sueño. Su beneficio sobre el dolor es pequeño y de corto plazo.
+El metocarbamol es un relajante muscular. Se usa por pocos días para calmar espasmos dolorosos después de un esfuerzo o una lesión, como una contractura de espalda o de cuello [1]. Actúa en el sistema nervioso, por eso puede dar sueño y mareo. No es un antiinflamatorio, y su beneficio sobre el dolor suele ser pequeño.
 
 > **En resumen**
-> - Sirve para espasmos musculares dolorosos agudos, por pocos días.
-> - Se toma 3 o 4 veces al día porque dura poco en el cuerpo.
-> - Produce mareo y sueño: no manejes si te afecta y evita el alcohol.
-> - No se usa en personas con epilepsia o miastenia gravis.
-> - La orina puede cambiar de color al guardarla; no es peligroso.
-
-## ¿Qué es el metocarbamol?
-
-El metocarbamol es un relajante muscular de acción central indicado a corto plazo en los espasmos musculares dolorosos de trastornos musculoesqueléticos agudos. Se toma varias veces al día por su semivida corta. Sus efectos más comunes son la cefalea, el mareo y el sabor metálico, y potencia el alcohol y otros depresores del sistema nervioso central. La evidencia en dolor lumbar agudo muestra una reducción pequeña del dolor a corto plazo con más eventos adversos. La atención farmacéutica se centra en la duración corta, la sedación y la combinación con otros depresores.
+> - Se toma el menor tiempo posible y se deja cuando pasa el dolor [1].
+> - No conduzcas hasta saber cómo te sienta, y no lo mezcles con alcohol.
+> - No es para personas con epilepsia, antecedente de convulsiones, enfermedad del cerebro o miastenia gravis [1].
+> - En Colombia muchas cajas lo traen con **ibuprofeno** o **acetaminofén**: revisa los componentes.
+> - **Urgencia:** dolor de espalda con pérdida de fuerza en las piernas o problemas para orinar, convulsión, o hinchazón de la cara.
 
 ## ¿Para qué sirve el metocarbamol?
 
-Según su ficha técnica, se usa para el tratamiento a corto plazo de los espasmos musculares dolorosos en trastornos musculoesqueléticos agudos: por ejemplo, una contractura de espalda o de cuello después de un esfuerzo.
+La ficha técnica lo indica como tratamiento de corto plazo de los espasmos musculares dolorosos en lesiones agudas de músculos y huesos [1]. Por ejemplo:
+
+- contractura de espalda baja después de cargar peso;
+- tortícolis o cuello trabado;
+- espasmo muscular después de un golpe o un mal movimiento.
+
+No está pensado para el dolor que dura meses ni para tomarlo todos los días por costumbre.
 
 ## Cómo funciona
 
-Disminuye los reflejos que mantienen el músculo contraído, actuando en la médula espinal y el cerebro. Por eso relaja, pero también da sueño y mareo.
-
-Produce relajación muscular al inhibir la conducción refleja polisináptica en la médula espinal y los centros subcorticales; su acción podría deberse a un efecto depresor general del sistema nervioso central.
-
-Como su efecto se apoya en una depresión general del sistema nervioso central, la somnolencia y el mareo son esperables.
+Frena en la médula espinal y el cerebro las señales que mantienen el músculo apretado. Parte de su efecto puede deberse a que calma el sistema nervioso en general [1]. No actúa directamente sobre el músculo.
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Rápida y completa por vía oral  |
-| Concentración máxima | 1 a 3 horas  |
-| Unión a proteínas | 46 % a 50 %  |
-| Metabolismo | Hepático extenso por desalquilación e hidroxilación  |
-| Semivida | 1 a 2 horas  |
-| Eliminación | Orina, como conjugados glucurónidos y sulfatos; una pequeña parte en heces  |
+El efecto empieza cerca de 30 minutos después de tomarlo. Alcanza su nivel más alto entre 1 y 3 horas, y el cuerpo elimina la mitad en 1 a 2 horas [1]. Por eso se reparte en varias tomas al día.
 
 ## Cómo se toma
 
-La dosis la define tu médico. Como referencia, la ficha técnica indica para adultos entre 4 y 6 g al día repartidos en 3 o 4 tomas (8 a 12 tabletas de 500 mg); en casos graves, hasta 7,5 g al día solo durante los primeros 2 o 3 días. En personas mayores, 2 a 3 g al día.
+La dosis la define tu médico. Estas ideas te ayudan a usarlo con seguridad:
 
-- El tratamiento debe ser lo más corto posible y suspenderse cuando el dolor cede.
-- No se recomienda en menores de 18 años.
-- En Colombia hay productos que combinan el metocarbamol con ibuprofeno o con acetaminofén. Revisa la caja y no sumes otro analgésico igual.
-
-## Efectos secundarios
-
-Los frecuentes son dolor de cabeza, mareo y sabor metálico. Rara vez produce reacciones alérgicas, convulsiones o coloración amarilla de la piel.
-
-La orina guardada puede volverse marrón, negra, azul o verde; no es una señal de daño.
-
-Frecuentes: cefalea, mareo y sabor metálico.
-
-- Raras o de frecuencia no conocida: reacción anafiláctica, angioedema, convulsiones e ictericia colestásica.
-
-## Interacciones
-
-| Medicamento | Qué puede pasar |
-|---|---|
-| Alcohol, pastillas para dormir, anestésicos y otros medicamentos que dan sueño | Más sueño y mareo  |
-| Medicamentos anticolinérgicos y algunos psiquiátricos | Se potencian sus efectos  |
-| Piridostigmina (miastenia gravis) | Pierde efecto  |
-
-Si además tomas un antiinflamatorio como el [diclofenaco](/articulos/diclofenaco-para-que-sirve), el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) o el [naproxeno](/articulos/naproxeno-para-que-sirve), revisa con el farmacéutico que no estés repitiendo medicamentos.
-
-| Medicamento | Efecto | Qué hacer |
-| --- | --- | --- |
-| Alcohol, barbitúricos, anestésicos, otros depresores del SNC | Más sedación | Evitar el alcohol y advertir sobre la conducción  |
-| Anticolinérgicos (atropina) y algunos psicótropos | Potencia sus efectos | Vigilar  |
-| Piridostigmina | Inhibe su efecto | Precaución en miastenia gravis  |
-
-## Quién no debe tomarlo
-
-No lo tomes si:
-
-- Tienes epilepsia o has tenido convulsiones.
-- Tienes miastenia gravis.
-- Tienes alguna enfermedad cerebral conocida.
-- Eres alérgico al metocarbamol.
-
-Si tienes enfermedad del hígado o del riñón, consulta antes: se usa con precaución y por poco tiempo.
-
-Está contraindicado en:
-
-- Hipersensibilidad al metocarbamol.
-- Coma o precoma.
-- Patología cerebral conocida.
-- Antecedente de convulsiones o epilepsia.
-- Miastenia gravis.
-
-Advertencias: precaución en insuficiencia hepática o renal; puede interferir en el color de algunas pruebas de laboratorio (ácido 5-hidroxiindolacético y ácido vanililmandélico) y la orina almacenada puede volverse marrón, negra, azul o verde.
-
-## Embarazo, lactancia y niños
-
-No se recomienda en el embarazo, sobre todo al inicio, salvo que el médico considere que el beneficio supera el riesgo. En la lactancia se usa con precaución.
-
-- Embarazo: no se recomienda, sobre todo al inicio, salvo que el médico considere que el beneficio supera el riesgo.
-- Lactancia: usar con precaución.
+- Tómalo con un vaso de agua, repartido en 3 o 4 tomas al día [1].
+- **No copies el número de tabletas de internet.** En España la tableta es de 500 mg. En Colombia, las que traen solo metocarbamol son de 750 mg [2]. La misma cantidad de tabletas sería una dosis mucho más alta.
+- Las personas mayores suelen necesitar menos dosis [1].
+- Si olvidas una toma, sigue con la siguiente a su hora. No tomes doble.
+- Suspéndelo cuando pase el dolor. No hace falta terminar la caja.
 
 ## Metocarbamol con ibuprofeno o con acetaminofén
 
-En Colombia hay productos que combinan el metocarbamol con ibuprofeno y otros que lo combinan con acetaminofén. Se usan para dolores musculares con contractura, porque suman un relajante y un analgésico. También suman sus riesgos:
+El 31 de diciembre de 2026, el INVIMA tenía 31 registros vigentes y activos con metocarbamol, todos en tabletas [2]:
 
-- Con [ibuprofeno](/articulos/ibuprofeno-para-que-sirve): los del antiinflamatorio para el estómago, el riñón y la presión, además del sueño del metocarbamol. No tomes otro antiinflamatorio aparte.
-- Con [acetaminofén](/articulos/acetaminofen-para-que-sirve): no tomes otro producto con acetaminofén al mismo tiempo.
+| Contenido | Registros | Cantidad de metocarbamol |
+| --- | --- | --- |
+| Solo metocarbamol | 15 | 750 mg |
+| Con ibuprofeno (200 o 400 mg) | 13 | 500 mg |
+| Con acetaminofén (325 o 350 mg) | 3 | 400 o 750 mg |
 
-## Metocarbamol de 750 mg
+El nombre comercial puede confundir: hay marcas parecidas con contenidos distintos. Lee siempre los componentes.
 
-La concentración más registrada en Colombia es la tableta de 750 mg; también hay de 500 mg. Por eso el número de tabletas al día cambia según la presentación: sigue la indicación del médico y no la de una caja distinta.
+- **Si trae ibuprofeno**, no tomes además otro antiinflamatorio, como [naproxeno](/articulos/naproxeno-para-que-sirve) o [diclofenaco](/articulos/diclofenaco-para-que-sirve). Aplican los cuidados del [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) con el estómago, el riñón y el corazón.
+- **Si trae acetaminofén**, no lo sumes a antigripales u otros productos con [acetaminofén](/articulos/acetaminofen-para-que-sirve). El exceso puede dañar el hígado [3].
 
-## ¿Cuánto ayuda?
+## Efectos secundarios
 
-Una revisión de 49 ensayos sobre relajantes musculares en el dolor lumbar encontró que, en el dolor agudo, los relajantes como el metocarbamol reducen poco el dolor en las primeras dos semanas, no mejoran la capacidad para moverse y pueden aumentar los efectos adversos. Moverse dentro de lo tolerable y un analgésico bien indicado siguen siendo la base.
+En la ficha técnica todos aparecen como raros, muy raros o de frecuencia desconocida [1]:
 
-## Metocarbamol en Colombia
+- **Raros:** dolor de cabeza, mareo, sabor metálico, presión baja, conjuntivitis, ronchas, picazón e hinchazón.
+- **Muy raros:** sueño, náuseas, vómito, confusión, visión borrosa, pulso lento, desmayo, convulsiones y alergia grave.
+- **De frecuencia desconocida:** cansancio, mala coordinación, problemas de memoria, piel amarilla y bajón de glóbulos blancos.
 
-El Código Único de Medicamentos del INVIMA registra 33 registros sanitarios vigentes que contienen metocarbamol, en tabletas, solo o combinado con ibuprofeno o acetaminofén.
+En los estudios de dolor de espalda, los relajantes de este tipo causaron más molestias que el placebo [4]. El sueño y el mareo preocupan más en personas mayores, porque pueden causar caídas.
+
+La orina guardada puede verse marrón, negra, azul o verde. No es una señal de daño [1].
+
+## Interacciones
+
+| Si tomas | Qué puede pasar | Qué hacer |
+| --- | --- | --- |
+| Alcohol, pastillas para dormir, fenobarbital u otros que dan sueño | Más sueño y mareo | No los combines sin indicación |
+| Medicamentos para quitar el apetito | Aumenta su efecto estimulante | Consulta antes |
+| Atropina y otros anticolinérgicos | Aumenta su efecto | Consulta antes |
+| Piridostigmina, para la miastenia | El metocarbamol puede quitarle efecto | No lo uses con miastenia |
+
+Fuente: ficha técnica [1]. Avisa también si usas [tramadol](/articulos/tramadol-para-que-sirve) u otro opioide, porque la suma puede darte mucho sueño y respiración lenta.
+
+## Quién no debe tomarlo
+
+Está contraindicado si tienes [1]:
+
+- alergia al metocarbamol;
+- epilepsia o convulsiones, ahora o en el pasado;
+- una enfermedad conocida del cerebro;
+- miastenia gravis;
+- un estado de coma o precoma.
+
+Si tienes enfermedad del hígado o del riñón, se usa con precaución y por poco tiempo. No se recomienda en menores de 18 años [1].
+
+## Embarazo y lactancia
+
+- **Embarazo:** no se recomienda, sobre todo al comienzo, salvo que el médico vea más beneficio que riesgo [1].
+- **Lactancia:** no se sabe si pasa a la leche humana. Consulta antes de tomarlo [1].
 
 ## Qué dice la evidencia
 
-Una revisión sistemática con metaanálisis publicada en el BMJ incluyó 49 ensayos (31 analizados cuantitativamente, 6.505 participantes) de relajantes musculares en dolor lumbar inespecífico.
+Los estudios no coinciden del todo:
 
-En el dolor lumbar agudo, los antiespasmódicos no benzodiacepínicos, grupo al que pertenece el metocarbamol, redujeron la intensidad del dolor a las dos semanas o antes (diferencia media de −7,7 puntos), una reducción que los autores consideraron pequeña y no clínicamente importante; no mejoraron la discapacidad y podrían aumentar el riesgo de eventos adversos (riesgo relativo 1,6). La certeza de la evidencia fue baja o muy baja.
+- **En contra:** una revisión de 49 ensayos encontró que los relajantes de este grupo bajan el dolor de espalda reciente unos 8 puntos en una escala de 0 a 100. Los autores lo consideran un alivio pequeño, y la certeza es muy baja [4].
+- **En contra:** en 240 personas con dolor de espalda que ya tomaban naproxeno, agregar metocarbamol no mejoró sus actividades a la semana [5].
+- **A favor:** en otro ensayo con 202 personas, el 44 % de quienes tomaron metocarbamol dejaron el tratamiento porque el dolor desapareció, frente al 18 % con placebo [6]. Es un estudio de 2002 publicado años después.
 
-La lectura práctica: si se usa, que sea por pocos días, con objetivos claros y vigilando la sedación.
-
-- España: autorizado como Robaxin 500 mg para espasmos musculares dolorosos agudos.
+En la práctica, puede ayudar a algunas personas por pocos días. No reemplaza volver a moverte poco a poco.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si el dolor no mejora en una o dos semanas, si vuelve con frecuencia o si necesitas el medicamento para funcionar cada día.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Ve a urgencias o llama al 123 si el dolor de espalda viene con:
+
+- debilidad en las piernas;
+- adormecimiento en la zona de los genitales o entre las piernas;
+- dificultad para orinar o para controlar la materia fecal;
+- fiebre, o si empezó con una caída o un golpe fuerte.
+
+También si después de tomar el medicamento tienes hinchazón de la cara o la garganta, dificultad para respirar, una convulsión, un desmayo, mucho sueño que no te deja despertar o la piel amarilla.
 
 ## Para profesionales
 
-Consulta la [monografía de metocarbamol](/vademecum/metocarbamol), con la evidencia en dolor lumbar y la atención farmacéutica, y el grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion). Para profundizar en los fármacos que actúan en el sistema nervioso, revisa el [curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta.
+La [monografía de metocarbamol](/vademecum/metocarbamol) del vademécum reúne farmacología, interacciones y atención farmacéutica.
 
 ## Preguntas frecuentes
 
-### ¿El metocarbamol es un antiinflamatorio?
-
-No. Es un relajante muscular. No desinflama; a veces se formula junto con un antiinflamatorio.
-
-### ¿El metocarbamol da sueño?
-
-Sí, puede dar sueño y mareo. Evita manejar y no lo combines con alcohol.
-
-### ¿Cuántos días puedo tomar metocarbamol?
-
-Pocos días, mientras dure el espasmo. Si el dolor sigue después de una o dos semanas, consulta.
-
 ### ¿El metocarbamol sirve para desinflamar?
 
-No. Relaja el músculo, pero no desinflama. Si la caja dice que tiene ibuprofeno, el efecto antiinflamatorio viene del ibuprofeno.
+No. Relaja el músculo. Si tu tableta también trae ibuprofeno, el efecto antiinflamatorio viene de ahí.
 
-### ¿Qué personas no pueden tomar metocarbamol?
+### ¿Da sueño?
 
-Las personas con epilepsia o convulsiones, miastenia gravis, enfermedad cerebral conocida, alergia al metocarbamol, y los menores de 18 años.
+Puede darlo, sobre todo si lo combinas con alcohol u otros medicamentos que dan sueño. No conduzcas ni manejes máquinas hasta saber cómo te afecta [1].
+
+### ¿Cuántos días se puede tomar?
+
+El menor tiempo posible. En los estudios se usó cerca de una semana [5,6]. Si sigues con dolor, no alargues el tratamiento: consulta.
+
+### ¿Es lo mismo la tableta de 500 mg que la de 750 mg?
+
+No. La de 750 mg trae la mitad más de medicamento. En Colombia, además, las de 500 mg vienen combinadas con ibuprofeno [2]. No las cambies una por otra sin preguntar.
+
+### ¿Sirve para la ciática?
+
+Puede aliviar el espasmo que la acompaña, pero no quita la presión sobre el nervio. Si el dolor baja por la pierna o sientes hormigueo, pide una valoración.
 
 ## Artículos relacionados
 
-- [Monografía de Metocarbamol en el vademécum](/vademecum/metocarbamol)
 - [Diclofenaco: para qué sirve](/articulos/diclofenaco-para-que-sirve)
-- [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
-- [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)
+- [Naproxeno: para qué sirve](/articulos/naproxeno-para-que-sirve)
+- [Tramadol: para qué sirve](/articulos/tramadol-para-que-sirve)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Robaxin 500 mg comprimidos, consultada el 16-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/32899/FT_32899.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 16-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-3. Cashin AG, Folly T, Bagg MK, Wewege MA, Jones MD, Ferraro MC, et al. Efficacy, acceptability, and safety of muscle relaxants for adults with non-specific low back pain: systematic review and meta-analysis. BMJ. 2021;374:n1446. doi: [10.1136/bmj.n1446](https://doi.org/10.1136/bmj.n1446). PMID: [34233900](https://pubmed.ncbi.nlm.nih.gov/34233900/).
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Robaxin 500 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/32899/FT_32899.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cashin AG, Folly T, Bagg MK, Wewege MA, Jones MD, Ferraro MC, et al. Efficacy, acceptability, and safety of muscle relaxants for adults with non-specific low back pain: systematic review and meta-analysis. BMJ. 2021;374:n1446. doi: [10.1136/bmj.n1446](https://doi.org/10.1136/bmj.n1446). PMID: [34233900](https://pubmed.ncbi.nlm.nih.gov/34233900/).
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Robaxin 500 mg comprimidos (metocarbamol) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/32899/FT_32899.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+3. MedlinePlus en español. Acetaminofén [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; revisado el 15 de noviembre de 2025 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a681004-es.html)
+4. Cashin AG, Folly T, Bagg MK, Wewege MA, Jones MD, Ferraro MC, et al. Efficacy, acceptability, and safety of muscle relaxants for adults with non-specific low back pain: systematic review and meta-analysis. BMJ. 2021;374:n1446. doi: [10.1136/bmj.n1446](https://doi.org/10.1136/bmj.n1446). PMID: [34233900](https://pubmed.ncbi.nlm.nih.gov/34233900/).
+5. Friedman BW, Cisewski D, Irizarry E, Davitt M, Solorzano C, Nassery A, et al. A Randomized, Double-Blind, Placebo-Controlled Trial of Naproxen With or Without Orphenadrine or Methocarbamol for Acute Low Back Pain. Ann Emerg Med. 2018;71(3):348-356.e5. doi: [10.1016/j.annemergmed.2017.09.031](https://doi.org/10.1016/j.annemergmed.2017.09.031). PMID: [29089169](https://pubmed.ncbi.nlm.nih.gov/29089169/).
+6. Emrich OM, Milachowski KA, Strohmeier M. \[Methocarbamol in acute low back pain. A randomized double-blind controlled study\]. MMW Fortschr Med. 2015;157 Suppl 5:9-16. doi: [10.1007/s15006-015-3307-x](https://doi.org/10.1007/s15006-015-3307-x). PMID: [26168743](https://pubmed.ncbi.nlm.nih.gov/26168743/).
 
 ## Sobre este artículo
 

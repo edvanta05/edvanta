@@ -76,7 +76,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis',
     title: 'Cursos de seguridad y salud en el trabajo (SST) gratis: curso de 50 horas y complementos',
-    seoTitle: 'Cursos de SST gratis: curso de 50 horas y complementos',
+    seoTitle: 'Curso de 50 horas SG-SST gratis y otros cursos de SST',
     description: 'Cómo funciona el curso virtual gratuito de 50 horas del SG-SST, su actualización de 20 horas y los cursos gratis que lo complementan.',
     readingTime: '7 min',
     image: '/img/escuelas/regulatorios.webp',

@@ -19,7 +19,7 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Ética farmacéutica
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/categoria/atencion-farmaceutica) > Ética farmacéutica
 
 **Categoría:** Atención Farmacéutica  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  

@@ -19,7 +19,7 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Clasificación de PRM y RNM
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/categoria/atencion-farmaceutica) > Clasificación de PRM y RNM
 
 **Categoría:** Atención Farmacéutica  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  

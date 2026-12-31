@@ -1,159 +1,154 @@
+La tirzepatida (Mounjaro) es una inyección semanal con fórmula médica para la diabetes tipo 2 y para el control del peso en adultos con obesidad, o con sobrepeso y un problema de salud asociado [1]. Imita dos hormonas del intestino que ayudan a manejar el azúcar y el apetito. Sus molestias más comunes son náuseas, diarrea, vómito y estreñimiento.
+
+> **En resumen**
+> - Se empieza con una dosis baja, que se sube poco a poco cada 4 semanas o más [1].
+> - **Si tomas pastillas anticonceptivas, pregunta por un respaldo:** la etiqueta de Estados Unidos recomienda agregar un método de barrera al empezar y con cada aumento de dosis [2].
+> - No se usa junto con semaglutida ni con otro medicamento del grupo GLP-1 [2].
+> - Al dejarla, suele volver buena parte del peso [3].
+> - **Urgencia:** dolor fuerte de abdomen que no cede, pérdida repentina de la visión, o hinchazón de la cara con dificultad para respirar.
+
 ## ¿Qué es la tirzepatida?
 
-La tirzepatida es un péptido de 39 aminoácidos que activa dos receptores de incretinas, el de GIP y el de GLP-1. Se aplica una vez a la semana y su dosis se escala cada 4 semanas, desde 2,5 mg hasta mantenimientos de 5, 10 o 15 mg. En SURMOUNT-1, con 15 mg, la pérdida media de peso fue del 20,9 % a las 72 semanas.
-
-## ¿Para qué sirve la tirzepatida?
-
-La tirzepatida es un agonista dual de los receptores GIP y GLP-1. Se usa en diabetes tipo 2 y en obesidad o sobrepeso con comorbilidades. Mejora la glucosa, reduce el apetito y produce pérdida de peso, pero no es un tratamiento de venta libre ni reemplaza la alimentación y la actividad física.
-
-Al activar dos vías hormonales intestinales, retrasa el vaciamiento gástrico, aumenta la saciedad y mejora la secreción de insulina dependiente de glucosa. Su efecto sobre el peso es mayor que el de algunos GLP-1 solos, aunque varía entre personas.
-
-## Cómo funciona
-
-La tirzepatida es un agonista de acción prolongada, muy selectivo por los receptores humanos de GIP y de GLP-1. Su actividad sobre el receptor de GIP es similar a la del GIP nativo; sobre el receptor de GLP-1 es menor que la del GLP-1 nativo.
+El intestino produce dos hormonas después de comer, GIP y GLP-1. La tirzepatida activa los receptores de las dos [1]. La semaglutida, que es la de Ozempic y Wegovy, solo activa los de GLP-1.
 
 ![Cadenas de aminoácidos dibujadas como collares de cuentas: GLP-1, GIP, exenatida y tirzepatida. En las dos hormonas naturales una flecha marca dónde corta la enzima. A la tirzepatida le cuelga una cadena de grasa.](/img/clases/cadenas-de-glp1-gip-y-tirzepatida.webp)
 
 *Las hormonas naturales GLP-1 y GIP junto a la tirzepatida, que imita a las dos. El cambio cerca del comienzo de la cadena evita que el cuerpo la destruya pronto. Los rótulos están en inglés. Imagen: [Nauck MA, D‘Alessio DA. Cardiovasc Diabetol. 2022;21:169, figura 1](https://doi.org/10.1186/s12933-022-01604-7). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
-Los dos receptores están en las células alfa y beta del páncreas, el corazón, los vasos, los leucocitos, el intestino y el riñón, y en áreas del cerebro que regulan el apetito. El receptor de GIP también está en los adipocitos: en adipocitos humanos in vitro, la tirzepatida regula la captación de glucosa y modula la captación de lípidos y la lipólisis.
+En la práctica ayuda al páncreas a liberar insulina cuando el azúcar está alto, reduce el hambre y hace que te llenes antes [1].
 
-Reduce el peso sobre todo a expensas de la masa grasa. Disminuye la ingesta y el apetito, aumenta la saciedad y la plenitud, reduce el hambre y la intensidad del ansia de comer. En diabetes tipo 2 baja la glucosa en ayunas y posprandial por varios mecanismos.
+## ¿Para qué sirve la tirzepatida?
+
+La ficha técnica europea la indica para [1]:
+
+- **Diabetes tipo 2** en adultos y en niños desde los 10 años, cuando la dieta y el ejercicio no bastan. Puede usarse sola si la metformina no es adecuada, o sumada a otros medicamentos.
+- **Control del peso** en adultos con índice de masa corporal de 30 o más. También desde 27 si hay hipertensión, colesterol alto, apnea del sueño, enfermedad del corazón, prediabetes o diabetes tipo 2.
+
+En ambos casos acompaña a la alimentación y la actividad física. El INVIMA recuerda que es un medicamento con fórmula, no un producto estético [4].
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Tiempo hasta la concentración máxima | 8 a 72 horas  |
-| Estado estacionario | Tras 4 semanas de aplicación semanal; exposición proporcional a la dosis  |
-| Biodisponibilidad absoluta (subcutánea) | 80 %; similar en abdomen, muslo o brazo  |
-| Volumen de distribución aparente | Unos 10,3 l en diabetes tipo 2 y 9,7 l en obesidad  |
-| Unión a proteínas | 99 % a la albúmina  |
-| Metabolismo | Escisión proteolítica del esqueleto peptídico, β-oxidación del diácido graso C20 e hidrólisis de amida  |
+El cambio es gradual. La primera dosis sirve para que el cuerpo se acostumbre, y se mantiene 4 semanas [1]. En los estudios de obesidad, los resultados se midieron a las 72 semanas, casi año y medio [5].
 
-La edad, el sexo, la raza, la etnia, el peso corporal y la insuficiencia renal o hepática (incluida la enfermedad renal terminal) no tuvieron un efecto clínicamente relevante sobre su farmacocinética.
+## Cómo se usa
 
-## Cómo se toma
+La dosis la define tu médico. No la subas antes de tiempo para ir más rápido.
 
-- Es una inyección subcutánea una vez por semana.
-- Se inicia con dosis baja y se aumenta cada 4 semanas para tolerar los efectos digestivos.
-- Se puede administrar con o sin alimentos.
-- La dosis y la titulación las define el médico.
-- No se suspende de golpe sin plan; el equipo decide el cambio.
+- Se inyecta debajo de la piel una vez a la semana, a cualquier hora, con comida o sin ella.
+- Puedes aplicarla en el abdomen o el muslo. En la parte de atrás del brazo debe hacerlo otra persona.
+- Cambia de sitio en cada aplicación. Si también usas insulina, inyéctala en otra zona.
+- **Si olvidas una dosis:** aplícala si han pasado 4 días o menos. Si pasaron más, sáltala y sigue el día habitual.
+
+Así lo indica la ficha técnica [1]. Las agujas y las plumas no se comparten con nadie.
 
 ## Efectos secundarios
 
-- Náuseas, vómito, diarrea, estreñimiento y dolor abdominal.
-- Reflujo y saciedad temprana.
-- Pancreatitis aguda, rara.
-- Colelitiasis.
-- Deshidratación por vómito o diarrea.
-- Hipoglucemia si se combina con insulina o sulfonilureas.
-- Reacciones en el sitio de inyección.
+Los digestivos son los más comunes y aparecen sobre todo al subir la dosis. En un estudio de control del peso en personas sin diabetes hubo [1]:
 
-Como con otros agonistas de GLP-1, se han observado tumores de células C en roedores; no se recomienda en personas con antecedente de carcinoma medular de tiroides o MEN2.
+- **náuseas** en 25 a 33 de cada 100 personas, frente a 10 de cada 100 con placebo;
+- **diarrea** en 19 a 23 de cada 100, frente a 7 de cada 100 con placebo.
 
-En 13 estudios de fase 3 con 8.522 adultos, las reacciones más frecuentes fueron gastrointestinales, en su mayoría leves o moderadas, más frecuentes durante el escalado y decrecientes con el tiempo.
+También puede haber vómito, estreñimiento, reflujo, cansancio, mareo, caída del pelo y molestias donde te inyectas [1].
 
-| Frecuencia | Reacciones adversas (ficha técnica de Mounjaro) |
-| --- | --- |
-| Muy frecuentes (≥1/10) | Náuseas, diarrea, vómitos, dolor abdominal y estreñimiento (en los ensayos de control del peso); hipoglucemia con sulfonilurea o insulina  |
-| Frecuentes (≥1/100 a <1/10) | Reacciones de hipersensibilidad, mareos, hipotensión, dispepsia, distensión abdominal, eructos, flatulencia, reflujo gastroesofágico, pérdida de cabello, fatiga, reacciones en la zona de inyección, aumento de la frecuencia cardiaca, de la lipasa, de la amilasa y de la calcitonina  |
-| Poco frecuentes (≥1/1.000 a <1/100) | Colelitiasis, colecistitis, pancreatitis aguda, retraso del vaciado gástrico  |
-| Raras (≥1/10.000 a <1/1.000) | Reacción anafiláctica y angioedema, notificados después de la comercialización  |
+Menos comunes, pero más serios:
+
+- **Pancreatitis:** dolor intenso en la parte alta del abdomen que puede pasar a la espalda [1].
+- **Cálculos o inflamación de la vesícula** [1].
+- **Deshidratación** por vómito o diarrea, que puede dañar el riñón [1].
+- **Azúcar baja**, sobre todo con insulina o una sulfonilurea [1].
+- **Pérdida repentina de la visión** por daño del nervio del ojo, una advertencia de la etiqueta de Estados Unidos [2].
+
+**Antes de una anestesia o una endoscopia**, avisa que la usas. El estómago se vacía más despacio y puede quedar comida que pase a los pulmones [1]. El equipo te dirá qué hacer con la dosis.
 
 ## Interacciones
 
-- Retrasa el vaciamiento gástrico y puede afectar la absorción de medicamentos orales.
-- Con insulina o sulfonilureas, ajustar para evitar hipoglucemia.
-- Revisar función renal si hay deshidratación.
-- No se recomienda en embarazo ni lactancia.
-- Evitar en pancreatitis previa sin evaluación.
-- No combinar con otro GLP-1 ni con inhibidores de DPP-4.
+| Si usas | Qué puede pasar | Qué se hace |
+| --- | --- | --- |
+| Pastillas anticonceptivas | Se absorben menos, sobre todo después de la primera dosis | Ver el recuadro de abajo |
+| Insulina o sulfonilureas, como la glibenclamida | El azúcar puede bajar demasiado | El médico puede reducir su dosis poco a poco |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) o digoxina | Puede cambiar su absorción | Más controles al empezar y al subir la dosis |
+| Medicinas por boca que deben actuar rápido | El efecto puede tardar más | Preguntar por la mejor opción |
+| Semaglutida, liraglutida u otra tirzepatida | Se suman los efectos | No se combinan [2] |
 
-- Medicamentos orales: la tirzepatida retrasa el vaciamiento gástrico, baja la Cmáx y retrasa el tmáx, sobre todo al inicio. Se recomienda vigilar los medicamentos de margen terapéutico estrecho (por ejemplo, warfarina y digoxina) al iniciar y después de cada aumento de dosis, y considerar el retraso del efecto de los que necesitan acción rápida.
-- Paracetamol: tras una dosis de 5 mg su Cmáx bajó un 50 % y el tmáx se retrasó 1 hora; tras cuatro dosis semanales no hubo efecto y no requiere ajuste.
-- Anticonceptivos orales: tras una dosis única de 5 mg, la Cmáx del etinilestradiol bajó un 59 % y su AUC un 20 %; la ficha europea no considera clínicamente relevante esta reducción y no pide ajuste.
-- Sulfonilureas e insulina: más riesgo de hipoglucemia.
+Salvo donde se indica, los datos son de la ficha técnica [1].
 
-## Quién no debe tomarlo
+> **Anticonceptivos orales: las agencias no dicen lo mismo.** Después de una dosis, el nivel más alto de las hormonas en la sangre bajó más de la mitad, y la cantidad total absorbida, cerca de 20 %. Europa no lo considera importante y no pide cambios [1]. Estados Unidos sí recomienda pasar a un método que no sea por boca, o agregar uno de barrera, durante 4 semanas al empezar y 4 semanas después de cada aumento [2]. Si no quieres un embarazo, lo más prudente es usar ese respaldo.
 
-La única contraindicación es la hipersensibilidad al principio activo o a los excipientes. Advertencias de la ficha técnica:
+## Quién no debe usarla
 
-- Pancreatitis aguda: no se ha estudiado en personas con antecedentes; suspender ante la sospecha y no reanudar si se confirma. Las enzimas pancreáticas elevadas, sin otros signos, no predicen pancreatitis.
-- Hipoglucemia con secretagogos de insulina o insulina.
-- Efectos gastrointestinales que pueden causar deshidratación e insuficiencia renal aguda, con especial cuidado en personas mayores.
-- Enfermedad gastrointestinal grave, incluida la gastroparesia grave: no estudiada, usar con precaución.
-- Retinopatía diabética que requiere tratamiento agudo, proliferativa o con edema macular: no estudiada, usar con precaución y vigilancia.
-- Aspiración pulmonar con anestesia general o sedación profunda.
-- La pluma KwikPen contiene 5,4 mg de alcohol bencílico por dosis de 0,6 ml.
+En la ficha europea la contraindicación es la alergia a la tirzepatida [1]. La de Estados Unidos agrega el antecedente personal o familiar de cáncer medular de tiroides y la neoplasia endocrina múltiple tipo 2 [2].
+
+Se necesita una valoración especial si ya tuviste pancreatitis, si tu estómago se vacía muy lento (gastroparesia) o si tienes una retinopatía diabética avanzada [1].
 
 ## Embarazo, lactancia y niños
 
-- Se recomienda anticoncepción en mujeres en edad fértil.
-- No se recomienda en el embarazo: los estudios en animales mostraron toxicidad reproductiva. Se suspende si la paciente desea un embarazo o queda en embarazo, y al menos 1 mes antes de un embarazo planificado por su larga semivida.
-- Lactancia: tras una dosis única de 5 mg, la concentración en la leche fue de indetectable a muy baja; se desconoce si la menor ingesta materna cambia la composición de la leche.
+- **Embarazo:** no se recomienda. Hay que suspenderla al menos 1 mes antes de buscarlo, y también si ocurre sin planearlo [1]. En ese caso, consulta de inmediato.
+- **Lactancia:** tras una dosis, la cantidad en la leche fue mínima o no se detectó. La ficha europea dice que podría considerarse su uso [1]. Es una decisión para tomar con tu médico, porque comer menos también puede afectar la leche.
+- **Niños:** no está autorizada para bajar de peso en menores de 18 años [1].
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
-| Ensayo | Diseño | Resultado principal |
-| --- | --- | --- |
-| SURMOUNT-1  | 2.539 adultos con IMC de 30 o más (27 o más con una complicación), sin diabetes; 5, 10 o 15 mg frente a placebo durante 72 semanas | Peso −15,0 %, −19,5 % y −20,9 % frente a −3,1 %. Al menos el 20 % de pérdida: 50 % y 57 % con 10 y 15 mg frente a 3 %. Suspensión por eventos adversos: 4,3 %, 7,1 % y 6,2 % frente a 2,6 %  |
-| SURMOUNT-4  | 670 adultos que bajaron un 20,9 % en 36 semanas de preinclusión y luego continuaron o pasaron a placebo | De la semana 36 a la 88: −5,5 % con tirzepatida frente a +14,0 % con placebo; el 89,5 % mantuvo al menos el 80 % de su pérdida frente al 16,6 %  |
+- **Peso:** en 2.539 adultos con obesidad, la pérdida promedio a las 72 semanas fue de 15,0 %, 19,5 % y 20,9 % según la dosis, y de 3,1 % con placebo [5].
+- **Al suspenderla:** personas que habían bajado 20,9 % pasaron a placebo, y su peso subió en promedio 14 % en un año. Quienes siguieron con el medicamento bajaron otro 5,5 % [3].
+- **Comparada con semaglutida:** en 751 adultos con obesidad y sin diabetes, bajaron 20,2 % con tirzepatida y 13,7 % con semaglutida [6].
 
-- Colombia: Mounjaro (Eli Lilly) tiene seis registros sanitarios vigentes, de 2,5 a 15 mg por 0,5 ml, expedidos en febrero y marzo de 2025. El CUM no informa la indicación aprobada: verifíquela en el registro sanitario antes de dispensar para el control del peso.
-- Unión Europea: Mounjaro está autorizado para la diabetes tipo 2 y el control del peso.
-- Estados Unidos: la indicación de control del peso se comercializa como Zepbound.
+El fabricante financió estos estudios. Son promedios, obtenidos con apoyo para cambiar hábitos: hay quien pierde más y quien pierde poco.
+
+## Tirzepatida en Colombia
+
+El 31 de diciembre de 2026, el INVIMA tenía 6 registros vigentes y activos de tirzepatida, todos de la marca Mounjaro [7].
+
+En abril de 2026 alertó sobre una «Tirzepatida inyectable 20 mg/mL» que se vendía por Facebook para uso estético, sin registro sanitario [4]. No compres frascos ni mezclas por redes sociales. [Así se consulta un registro sanitario](/articulos/como-consultar-registro-sanitario-invima).
 
 ## Cuándo consultar
 
-- Dolor abdominal intenso que irradia a la espalda.
-- Vómito persistente o incapacidad para comer.
-- Signos de deshidratación.
-- Ictericia o dolor en el costado derecho.
-- Hipoglucemia repetida.
-- Embarazo o deseo de embarazo.
-- Nódulo tiroideo nuevo o antecedente familiar de cáncer medular.
+Pide una cita pronto si no retienes líquidos, tienes el azúcar baja varias veces, notas un bulto en el cuello o ronquera que no pasa, o crees que puedes estar en embarazo.
 
-Este contenido es educativo y no reemplaza la consulta médica. No inicies, cambies ni suspendas la tirzepatida sin indicación.
+Ve a urgencias o llama al 123 si tienes dolor de abdomen fuerte y continuo, piel u ojos amarillos con fiebre, pérdida repentina de la visión o dificultad para respirar.
+
+No la suspendas ni cambies la dosis sin un plan acordado con tu médico.
 
 ## Para profesionales
 
-Si eres profesional de la salud, consulta la [monografía de Tirzepatida](/vademecum/tirzepatida) del vademécum de Edvanta, con farmacología, interacciones, evidencia y atención farmacéutica. También puedes revisar el [grupo terapéutico](/vademecum/medicamentos-para-la-obesidad) y los cursos de farmacología clínica.
+La [monografía de tirzepatida](/vademecum/tirzepatida) del vademécum reúne farmacología, interacciones y atención farmacéutica.
 
 ## Preguntas frecuentes
 
 ### ¿La tirzepatida es lo mismo que Ozempic?
 
-No. Ozempic es semaglutida, un agonista de GLP-1. La tirzepatida actúa también sobre GIP y tiene otra posología y evidencia.
+No. Ozempic es [semaglutida](/articulos/semaglutida-para-que-sirve). Son medicamentos distintos, con dosis distintas, y no se usan a la vez.
 
-### ¿Cuánto peso se pierde?
+### ¿Se puede usar sin tener diabetes?
 
-En los estudios de obesidad, la pérdida media puede superar el 15 % con dosis altas y acompañamiento, pero no es igual para todos.
+Sí, en adultos con obesidad, o con sobrepeso y un problema de salud asociado, con fórmula y seguimiento [1].
 
-### ¿Se puede usar sin diabetes?
+### ¿Hay que usarla para siempre?
 
-Sí, en obesidad o sobrepeso con comorbilidades y con indicación médica. No es un producto estético ni de venta libre.
+La obesidad y la diabetes son enfermedades crónicas, y al dejar el tratamiento el peso suele volver [3]. Pregunta desde el comienzo cuál es la meta y cómo será el seguimiento.
 
 ### ¿Produce cáncer de tiroides?
 
-En roedores se observaron tumores de células C; en humanos no se ha confirmado una relación causal. Se evita en personas con antecedente de carcinoma medular o MEN2.
+En ratas causó tumores de tiroides. No se sabe si pasa en personas. Por eso la etiqueta de Estados Unidos la contraindica si hay antecedentes de cáncer medular de tiroides [2].
+
+### ¿Puedo tomar alcohol?
+
+El alcohol puede empeorar las náuseas y la deshidratación, y bajar el azúcar si usas insulina o sulfonilureas. Lo más prudente es evitarlo mientras se ajusta la dosis.
 
 ## Artículos relacionados
 
-- [Monografía de Tirzepatida en el vademécum](/vademecum/tirzepatida)
-- [Liraglutida, semaglutida y tirzepatida: comparación para el QF](/articulos/liraglutida-vs-semaglutida-vs-tirzepatida)
+- [Semaglutida: para qué sirve](/articulos/semaglutida-para-que-sirve)
 - [Ozempic, Wegovy y Mounjaro en Colombia](/articulos/ozempic-wegovy-mounjaro-aprobados-colombia)
+- [Ozempic para bajar de peso: lo que debes saber](/articulos/ozempic-para-bajar-de-peso)
 
-## Fuentes
+## Referencias
 
-- Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica de Mounjaro 10 mg/dosis KwikPen. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1221685055/FT_1221685055.html)
-- U.S. Food and Drug Administration. Tirzepatide injection: prescribing information. [Ver fuente](https://www.fda.gov/drugs/)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Mounjaro 10 mg/dosis KwikPen solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/1221685055/FT_1221685055.html
-- National Library of Medicine (US). DailyMed: Zepbound (tirzepatide) injection, solution [Internet]. Bethesda (MD): NLM; [actualizado 2 sep 2026; citado 12 nov 2026]. Disponible en: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b
-- Coskun T, Sloop KW, Loghin C, Alsina-Fernandez J, Urva S, Bokvist KB, et al. LY3298176, a novel dual GIP and GLP-1 receptor agonist for the treatment of type 2 diabetes mellitus: From discovery to clinical proof of concept. Mol Metab. 2018;18:3-14. doi: [10.1016/j.molmet.2018.09.009](https://doi.org/10.1016/j.molmet.2018.09.009). PMID: [30473097](https://pubmed.ncbi.nlm.nih.gov/30473097/).
-- Jastreboff AM, Aronne LJ, Ahmad NN, Wharton S, Connery L, Alves B, et al. Tirzepatide Once Weekly for the Treatment of Obesity. N Engl J Med. 2022;387(3):205-216. doi: [10.1056/NEJMoa2206038](https://doi.org/10.1056/NEJMoa2206038). PMID: [35658024](https://pubmed.ncbi.nlm.nih.gov/35658024/).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Mounjaro 10 mg/dosis KwikPen solución inyectable en pluma precargada (tirzepatida) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1221685055/FT_1221685055.html)
+2. DailyMed [Internet]. Bethesda (MD): National Library of Medicine (US). Zepbound (tirzepatide) injection, solution: prescribing information; actualizado en diciembre de 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b)
+3. Aronne LJ, Sattar N, Horn DB, Bays HE, Wharton S, Lin WY, et al. Continued Treatment With Tirzepatide for Maintenance of Weight Reduction in Adults With Obesity: The SURMOUNT-4 Randomized Clinical Trial. JAMA. 2024;331(1):38-48. doi: [10.1001/jama.2023.24945](https://doi.org/10.1001/jama.2023.24945). PMID: [38078870](https://pubmed.ncbi.nlm.nih.gov/38078870/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 95-2026: tirzepatida inyectable 20 mg/mL, producto fraudulento [Internet]. Bogotá: INVIMA; 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/tirzepatida-inyectable-20mgml)
+5. Jastreboff AM, Aronne LJ, Ahmad NN, Wharton S, Connery L, Alves B, et al. Tirzepatide Once Weekly for the Treatment of Obesity. N Engl J Med. 2022;387(3):205-216. doi: [10.1056/NEJMoa2206038](https://doi.org/10.1056/NEJMoa2206038). PMID: [35658024](https://pubmed.ncbi.nlm.nih.gov/35658024/).
+6. Aronne LJ, Horn DB, le Roux CW, Ho W, Falcon BL, Gomez Valderas E, et al. Tirzepatide as Compared with Semaglutide for the Treatment of Obesity. N Engl J Med. 2025;393(1):26-36. doi: [10.1056/NEJMoa2416394](https://doi.org/10.1056/NEJMoa2416394). PMID: [40353578](https://pubmed.ncbi.nlm.nih.gov/40353578/).
+7. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
 
 ## Sobre este artículo
 

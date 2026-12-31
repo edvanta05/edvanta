@@ -1,184 +1,178 @@
+La semaglutida es un medicamento con fórmula para la diabetes tipo 2 y, en otra presentación, para la obesidad o el sobrepeso con problemas de salud asociados. Imita una hormona del intestino que ayuda a controlar el azúcar y el apetito [1,2]. Sus molestias más comunes son náuseas, vómito, diarrea y estreñimiento.
+
+> **En resumen**
+> - Tres marcas tienen semaglutida: Ozempic y Rybelsus para la diabetes tipo 2, y Wegovy para el control del peso [1-3].
+> - No se combina con otro medicamento de su mismo grupo, como la liraglutida [2].
+> - No reemplaza la insulina [1].
+> - Debe suspenderse al menos 2 meses antes de buscar un embarazo [2].
+> - **Urgencia:** dolor fuerte y continuo en el abdomen, pérdida repentina de la visión, o dificultad para respirar con hinchazón de la cara.
+
 ## ¿Qué es la semaglutida?
 
-La semaglutida es un análogo del GLP-1 de acción prolongada que se administra una vez a la semana. Para el control del peso se usa en la dosis de mantenimiento de 2,4 mg (Wegovy), que se alcanza con un escalado de 16 semanas. Su larga semivida se debe a la unión a la albúmina, que se logró modificando la molécula del GLP-1 humano.
+Es una versión modificada del GLP-1, una hormona que el intestino produce después de comer. Los cambios en la molécula hacen que dure mucho más y que baste una inyección a la semana [4].
+
+Hace dos cosas [1,2]:
+
+- **En el azúcar:** ayuda al páncreas a liberar insulina cuando la glucosa está alta. Si está baja, ese efecto se apaga.
+- **En el apetito:** actúa en zonas del cerebro que regulan el hambre. Te llenas antes y tienes menos ansias de comer.
 
 ## ¿Para qué sirve la semaglutida?
 
-La semaglutida es un agonista del receptor de GLP-1 que se usa en tres escenarios: diabetes tipo 2, obesidad o sobrepeso con comorbilidades, y reducción del riesgo cardiovascular en personas con diabetes y enfermedad cardiovascular. No es un medicamento para bajar de peso «por estética» ni para usar sin evaluación médica.
+| Marca | Forma | Para qué la indica la ficha técnica europea |
+| --- | --- | --- |
+| Ozempic | Inyección semanal | Adultos con diabetes tipo 2 mal controlada, junto con dieta y ejercicio [1] |
+| Rybelsus | Tableta diaria | Adultos con diabetes tipo 2 mal controlada, junto con dieta y ejercicio [3] |
+| Wegovy | Inyección semanal | Control del peso con índice de masa corporal de 30 o más, o desde 27 si hay un problema de salud asociado [2] |
 
-Actúa imitando una hormona intestinal que aumenta la insulina cuando hay glucosa alta, reduce el glucagón, retrasa el vaciamiento gástrico y disminuye el apetito. Por eso mejora la glucosa y el peso, pero también produce efectos digestivos.
+Wegovy también está indicado desde los 12 años en adolescentes con obesidad y más de 60 kg [2].
 
-## Cómo funciona
-
-La semaglutida se une de forma selectiva al receptor de GLP-1 y lo activa. El GLP-1 regula de forma fisiológica el apetito y la ingesta, y su receptor está en el hipotálamo y el tronco encefálico, que controlan la ingesta homeostática.
-
-En los ensayos clínicos la semaglutida redujo la ingesta calórica, aumentó la saciedad, la plenitud y el control de la ingesta, y redujo el hambre y la frecuencia e intensidad del ansia de comer, además de la preferencia por alimentos ricos en grasa. También actúa sobre áreas del sistema de recompensa como el septo, el tálamo y la amígdala.
-
-Reduce la glucemia de forma dependiente de la glucosa: estimula la secreción de insulina y disminuye la de glucagón cuando la glucemia está alta. Durante una hipoglucemia disminuye la secreción de insulina y no afecta la de glucagón; el riesgo de hipoglucemia aparece sobre todo cuando se combina con sulfonilureas o insulina.
-
-El receptor de GLP-1 se expresa también en el corazón, los vasos, el sistema inmunitario y los riñones. La semaglutida mejora los lípidos plasmáticos, baja la presión arterial sistólica y reduce la inflamación (proteína C reactiva de alta sensibilidad). Su efecto en la reducción del riesgo cardiovascular es probablemente multifactorial y su mecanismo exacto no se ha establecido.
+No es un producto para bajar unos kilos por estética. Si tu interés es el peso, lee [Ozempic para bajar de peso](/articulos/ozempic-para-bajar-de-peso).
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor en adultos con sobrepeso u obesidad |
-| --- | --- |
-| Biodisponibilidad absoluta (subcutánea) | 89 %  |
-| Concentración media en estado estacionario | Unos 75 nmol/l con 2,4 mg y 236 nmol/l con 7,2 mg  |
-| Linealidad | Exposición proporcional a la dosis entre 0,25 y 7,2 mg semanales  |
-| Volumen de distribución | Unos 12,4 l  |
-| Unión a proteínas | Más del 99 %, sobre todo a albúmina  |
-| Metabolismo | Proteólisis del esqueleto peptídico y β-oxidación secuencial del ácido graso; participa la endopeptidasa neutra  |
+El efecto es gradual, porque el tratamiento empieza con una dosis baja que se sube poco a poco. Con Wegovy, llegar a la dosis de mantenimiento toma 16 semanas [2]. Esas primeras semanas son para que el cuerpo tolere el medicamento: que el peso cambie poco al inicio no significa que no funcione.
 
-El lugar de inyección (abdomen, muslo o brazo) no cambia la exposición. El peso corporal sí: una diferencia del 20 % en el peso se traduce en una diferencia aproximada del 18 % en la exposición, aunque las dosis de 2,4 y 7,2 mg dieron exposiciones adecuadas entre 54,4 y 251,2 kg. La edad, el sexo, la raza, la etnia y la insuficiencia renal o hepática no tuvieron un efecto clínicamente relevante.
+## Cómo se usa
 
-## Cómo se toma
+**La inyección** se aplica debajo de la piel del abdomen, el muslo o el brazo, una vez por semana. Puede ser a cualquier hora, con comida o sin ella [1].
 
-- La dosis se inicia baja y se aumenta por semanas para tolerar los efectos digestivos.
-- Se aplica una vez por semana, siempre el mismo día, con o sin comida.
-- El comprimido oral se toma en ayunas con poca agua y se espera antes de comer.
-- No se debe usar en diabetes tipo 1 ni en cetoacidosis.
-- No se recomienda en embarazo; si se planea un embarazo, se suspende con anticipación y se consulta.
+**La tableta** es más exigente. Se toma con el estómago vacío, después de unas 8 horas de ayuno, entera y con no más de medio vaso de agua (120 ml). Luego hay que esperar al menos 30 minutos para comer, beber o tomar otras medicinas. Si esperas menos, se absorbe menos [3].
 
-La dosis concreta la define el médico. No la ajustes por tu cuenta.
+**Si olvidas la inyección:** aplícala si han pasado 5 días o menos. Si pasaron más, sáltala y sigue el día de siempre [1]. Si olvidaste varias seguidas, pregunta antes de retomar: puede que tengas que volver a la dosis de inicio [2].
+
+**Si olvidas la tableta:** sáltala y toma la del día siguiente [3].
+
+No pases de una presentación a otra por tu cuenta. Los miligramos de la tableta y los de la inyección no equivalen.
 
 ## Efectos secundarios
 
-- Náuseas, vómito, diarrea, estreñimiento y dolor abdominal, sobre todo al inicio.
-- Reflujo y saciedad rápida.
-- Pancreatitis aguda, rara pero grave.
-- Colelitiasis y colecistitis.
-- Deshidratación por vómito o diarrea.
-- Hipoglucemia si se combina con insulina o sulfonilureas.
-- Reacciones en el sitio de inyección.
+Los más comunes son digestivos y aparecen sobre todo mientras se sube la dosis. Así fue en los estudios de Wegovy, de 68 semanas [2]:
+
+| Molestia | Con semaglutida | Con placebo |
+| --- | --- | --- |
+| Náuseas | 44 de cada 100 | 16 de cada 100 |
+| Diarrea | 30 de cada 100 | 16 de cada 100 |
+| Vómito | 25 de cada 100 | 6 de cada 100 |
+| Estreñimiento | 24 de cada 100 | 11 de cada 100 |
+
+Las náuseas duraron unos 8 días; el estreñimiento, unos 47. También puede dar dolor de cabeza, cansancio, mareo, reflujo y caída del pelo [2].
+
+Los problemas serios son menos comunes [2]:
+
+- **Pancreatitis:** dolor intenso en la parte alta del abdomen que no cede.
+- **Cálculos en la vesícula:** dolor en el lado derecho, piel u ojos amarillos.
+- **Deshidratación** por vómito o diarrea, que puede dañar el riñón.
+- **Azúcar baja**, sobre todo si también usas insulina o una sulfonilurea, como la glibenclamida.
+- **Daño del nervio del ojo:** es muy raro, y se nota como pérdida repentina de la visión.
+- **Empeoramiento de la retinopatía diabética** en quienes ya la tienen.
+
+### Avisa antes de una anestesia o una endoscopia
+
+La semaglutida hace que el estómago se vacíe más despacio. Se han descrito casos de comida que pasa a los pulmones durante una anestesia general o una sedación profunda [2]. Cuéntale al anestesiólogo que la usas y cuándo fue la última dosis. No la suspendas por tu cuenta: pide instrucciones.
 
 ![Ecografía del estómago en tonos grises. La cavidad está abierta y ocupada por material claro e irregular.](/img/clases/estomago-lleno-en-ecografia.webp)
 
 *Ecografía del estómago de una adolescente de 14 años que usaba semaglutida. Llevaba 32 horas sin comer sólidos y todavía tenía líquido y comida. Por eso hay que avisar que se usa antes de una anestesia o una endoscopia. Imagen: [Lookabaugh M, Strupp KM, Webb L. Cureus. 2025;17(12):e99731, figura 1](https://doi.org/10.7759/cureus.99731). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
 
-Se han descrito tumores de células C del tiroides en roedores. No se ha demostrado la misma relación en humanos, pero no se recomienda en personas con antecedente personal o familiar de carcinoma medular de tiroides o neoplasia endocrina múltiple tipo 2.
-
-Las más frecuentes son gastrointestinales y aparecen sobre todo durante el escalado.
-
-| Frecuencia | Reacciones adversas (ficha técnica de Wegovy) |
-| --- | --- |
-| Muy frecuentes (≥1/10) | Cefalea, náuseas, vómitos, diarrea, estreñimiento, dolor abdominal, fatiga  |
-| Frecuentes (≥1/100 a <1/10) | Mareo, disgeusia, disestesia, gastritis, reflujo gastroesofágico, dispepsia, eructos, flatulencia, distensión abdominal, colelitiasis, pérdida de cabello, reacciones en el lugar de inyección; en diabetes tipo 2, hipoglucemia y retinopatía diabética  |
-| Poco frecuentes (≥1/1.000 a <1/100) | Aumento de la frecuencia cardiaca, hipotensión, hipotensión ortostática, pancreatitis aguda, vaciamiento gástrico retardado, aumento de amilasa y lipasa  |
-| Raras (≥1/10.000 a <1/1.000) | Reacción anafiláctica, angioedema  |
-| Muy raras (<1/10.000) | Neuropatía óptica isquémica anterior no arterítica  |
-| Frecuencia no conocida | Obstrucción intestinal  |
-
-En los ensayos STEP de 68 semanas se presentaron náuseas en el 43,9 % de los pacientes (16,1 % con placebo), diarrea en el 29,7 % (15,9 %), vómitos en el 24,5 % (6,3 %), estreñimiento en el 24,2 % (11,1 %) y dolor abdominal en el 19,7 % (10 %). La mediana de duración fue de 8 días para las náuseas, 2 para los vómitos, 3 para la diarrea y 47 para el estreñimiento. El 4,3 % suspendió por efectos gastrointestinales.
-
-Se notificó colelitiasis en el 1,6 % (colecistitis en el 0,6 %) y pérdida de cabello en el 2,5 % (5,3 % con 7,2 mg), más frecuente con mayor pérdida de peso y en general recuperable sin suspender. La sobredosis produce síntomas gastrointestinales y deshidratación y se trata con medidas de soporte.
-
 ## Interacciones
 
-- Retrasa el vaciamiento gástrico y puede alterar la absorción de otros medicamentos orales.
-- Con insulina o sulfonilureas aumenta el riesgo de hipoglucemia: puede ser necesario ajustar.
-- Revisar función renal si hay vómito o diarrea persistentes.
-- No se recomienda en embarazo y lactancia.
-- Evitar en pancreatitis previa sin evaluación.
-- No combinar con otro agonista de GLP-1 ni con inhibidores de DPP-4.
+- **Insulina y sulfonilureas:** pueden bajar demasiado el azúcar. El médico suele reducir la dosis de esas medicinas al empezar [2]. No dejes la insulina de golpe: se han visto casos de cetoacidosis [1].
+- **Otros del grupo GLP-1**, como la liraglutida: no se combinan [2].
+- **[Warfarina](/articulos/warfarina-dieta-e-inr):** se recomienda controlar el INR con más frecuencia al empezar [2].
+- **Medicinas por boca que deben absorberse rápido:** se usan con precaución [2].
+- **Pastillas anticonceptivas:** no se espera que pierdan eficacia [2]. Si vomitas poco después de tomarlas, pregunta qué hacer con esa pastilla.
 
-- Medicamentos orales: la semaglutida retrasa el vaciamiento gástrico y podría cambiar su absorción. Con 2,4 mg no se observó un efecto clínicamente relevante, probablemente por tolerancia; con 7,2 mg no se ha estudiado. Precaución con medicamentos orales que requieren absorción rápida.
-- Paracetamol: con semaglutida 1 mg, su AUC de la primera hora y su Cmáx bajaron un 27 % y un 23 %, sin cambio en la exposición total ni necesidad de ajuste.
-- Anticonceptivos orales: no se espera que la semaglutida reduzca su eficacia.
-- Sulfonilureas e insulina: más riesgo de hipoglucemia; reducir su dosis al iniciar.
-- Otros agonistas del receptor de GLP-1: no deben combinarse.
+## Quién no debe usarla
 
-## Quién no debe tomarlo
+En la ficha europea, la única contraindicación es la alergia a la semaglutida o a sus componentes [2]. La etiqueta de Estados Unidos agrega otra: tener o haber tenido un familiar con cáncer medular de tiroides, o tener neoplasia endocrina múltiple tipo 2 [5].
 
-La única contraindicación es la hipersensibilidad al principio activo o a los excipientes. Las advertencias de la ficha técnica son:
+Además, no se recomienda, o necesita una valoración muy cuidadosa, si [1,2]:
 
-- Aspiración pulmonar con anestesia general o sedación profunda, por el vaciamiento gástrico retardado: el equipo de anestesia debe saber que el paciente la usa.
-- Efectos gastrointestinales y deshidratación, que en casos raros deterioran la función renal.
-- Pancreatitis aguda: suspender ante la sospecha y no reanudar si se confirma; precaución con antecedentes de pancreatitis.
-- Neuropatía óptica isquémica anterior no arterítica (NOIANA): estudios epidemiológicos sugieren un riesgo mayor; ante pérdida súbita de visión, examen oftalmológico y suspensión si se confirma.
-- Diabetes tipo 2: no sustituye a la insulina, no se combina con otro agonista de GLP-1 y puede empeorar de forma transitoria la retinopatía diabética.
-- Gastroparesia: más efectos gastrointestinales; no se recomienda si es grave.
-- No estudiada en diabetes tipo 1, insuficiencia renal o hepática grave, insuficiencia cardiaca clase IV de la NYHA ni con otros productos para el control del peso; experiencia limitada en personas de 85 años o más y con enfermedad inflamatoria intestinal.
-- Trazabilidad: como medicamento biológico, se registran el nombre y el lote administrados.
+- tienes diabetes tipo 1 o estás en cetoacidosis;
+- ya tuviste pancreatitis;
+- tu estómago se vacía muy lento (gastroparesia);
+- tienes insuficiencia cardiaca muy avanzada;
+- tienes una retinopatía diabética sin controlar.
 
 ## Embarazo, lactancia y niños
 
-- Se recomienda anticoncepción en mujeres en edad fértil durante el tratamiento.
-- No debe usarse en el embarazo: los estudios en animales mostraron toxicidad reproductiva. Se suspende si la paciente desea un embarazo o queda en embarazo, y al menos 2 meses antes de un embarazo planeado por su larga semivida.
-- No debe usarse durante la lactancia: en ratas se excretó en la leche.
-- Se desconoce su efecto sobre la fertilidad humana.
+No se usa en el embarazo ni en la lactancia. Se recomienda usar un anticonceptivo durante el tratamiento. Si quieres un embarazo, habla antes con tu médico: el medicamento sale despacio del cuerpo y hay que suspenderlo por lo menos 2 meses antes [2]. Si ya estás en embarazo, consulta pronto.
 
-## Presentaciones y usos
+Ozempic y Rybelsus no están autorizados en menores de 18 años [1,3].
 
-- **Inyección subcutánea semanal** para diabetes tipo 2 y para obesidad, con nombres comerciales distintos según la indicación.
-- **Comprimidos orales** para diabetes tipo 2, con una forma de administración específica.
-- **Riesgo cardiovascular:** en personas con diabetes tipo 2 y enfermedad cardiovascular establecida, reduce eventos cardiovasculares mayores.
+## Qué dice la evidencia
 
-La indicación depende de la aprobación de cada país y del criterio del equipo tratante. En Colombia, varias presentaciones están registradas; no todas tienen la misma indicación.
+- **Peso:** en 1.961 adultos sin diabetes, la dosis de Wegovy bajó en promedio 14,9 % del peso en 68 semanas; el placebo, 2,4 %. Todos recibieron apoyo para cambiar hábitos [6].
+- **Al suspenderla:** un año después de dejar el tratamiento, las personas habían recuperado dos tercios de lo que habían bajado [7].
+- **Corazón, sin diabetes:** en 17.604 personas con enfermedad del corazón o de las arterias y sobrepeso, hubo infarto, ACV o muerte cardiovascular en 6,5 % con semaglutida y en 8,0 % con placebo. Más personas la suspendieron por efectos adversos: 16,6 % frente a 8,2 % [8].
+- **Corazón, con diabetes:** en 3.297 personas con diabetes tipo 2 y riesgo alto también hubo menos de estos eventos: 6,6 % frente a 8,9 % con placebo, en dos años [1].
 
-## Evidencia y situación en Colombia
+La semaglutida no cura la diabetes ni la obesidad. Las controla mientras se usa, junto con la alimentación y el movimiento.
 
-| Ensayo | Diseño | Resultado principal |
-| --- | --- | --- |
-| STEP 1  | 1.961 adultos sin diabetes con IMC de 30 o más (27 o más con comorbilidad), 68 semanas, 2:1 frente a placebo | Peso −14,9 % frente a −2,4 %; el 86,4 % perdió al menos el 5 % (31,5 % con placebo) y el 50,5 % al menos el 15 % (4,9 %)  |
-| STEP 4  | 803 adultos que bajaron un 10,6 % en 20 semanas de preinclusión y luego continuaron o pasaron a placebo | De la semana 20 a la 68: −7,9 % con semaglutida frente a +6,9 % con placebo  |
-| Extensión de STEP 1  | 327 participantes seguidos un año después de suspender | Recuperaron 11,6 puntos porcentuales del peso perdido (dos tercios) y los marcadores cardiometabólicos volvieron hacia el inicio  |
-| SELECT  | 17.604 adultos con enfermedad cardiovascular previa y sobrepeso u obesidad, sin diabetes; seguimiento medio de 39,8 meses | Muerte cardiovascular, infarto o ACV no mortales: 6,5 % frente a 8,0 % (HR 0,80; IC 95 % 0,72-0,90). Suspensión por eventos adversos: 16,6 % frente a 8,2 %  |
+## Semaglutida en Colombia
 
-- Colombia: Wegovy (Novo Nordisk Colombia) tiene cuatro registros sanitarios vigentes expedidos en diciembre de 2024, con plumas de 0,25-0,5, 0,5-1,0, 1,7 y 2,4 mg por dosis. La semaglutida también tiene registro como Ozempic y como Rybelsus (comprimidos de 3, 7 y 14 mg).
-- Unión Europea: Wegovy está autorizado para el control del peso en adultos y adolescentes, con dosis de mantenimiento de 2,4 y 7,2 mg.
-- Estados Unidos: la etiqueta de Wegovy incluye la solución inyectable y una presentación en comprimidos.
-- Productos ilegales: el INVIMA alertó en 2024 por la venta de una supuesta «semaglutida + vitamina B12» sin registro sanitario.
+El 31 de diciembre de 2026, el INVIMA tenía 8 registros vigentes y activos: uno de Ozempic, tres de Rybelsus (3, 7 y 14 mg) y cuatro de Wegovy [9].
+
+Cuidado con las imitaciones. El INVIMA ha alertado sobre frascos de «semaglutida + vitamina B12», que no tienen registro [10], y sobre lotes falsificados de Ozempic [11]. Compra solo en farmacias y [revisa el registro sanitario](/articulos/como-consultar-registro-sanitario-invima).
 
 ## Cuándo consultar
 
-- Dolor abdominal intenso que irradia a la espalda.
-- Vómito persistente o incapacidad para comer o beber.
-- Signos de deshidratación.
-- Ictericia o dolor en el costado derecho.
-- Hipoglucemia repetida.
-- Embarazo o deseo de embarazo.
-- Nódulo tiroideo nuevo o antecedente familiar de cáncer medular.
+Pide una cita pronto si:
 
-Este contenido es educativo y no reemplaza la consulta médica. No inicies, cambies ni suspendas la semaglutida sin indicación.
+- vomitas o tienes diarrea y no logras retener líquidos;
+- el azúcar te baja varias veces;
+- notas un bulto en el cuello, ronquera que no pasa o dificultad para tragar;
+- estás en embarazo o quieres estarlo.
+
+Ve a urgencias o llama al 123 si tienes un dolor de abdomen fuerte que no cede o pasa a la espalda, pérdida repentina de la visión, o hinchazón de la cara con dificultad para respirar.
+
+No cambies la dosis ni la suspendas sin hablarlo con quien te la formuló.
 
 ## Para profesionales
 
-Si eres profesional de la salud, consulta la [monografía de Semaglutida](/vademecum/semaglutida) del vademécum de Edvanta, con farmacología, interacciones, evidencia y atención farmacéutica. También puedes revisar el [grupo terapéutico](/vademecum/medicamentos-para-la-obesidad) y los cursos de farmacología clínica.
+La [monografía de semaglutida](/vademecum/semaglutida) del vademécum reúne farmacología, interacciones y atención farmacéutica.
 
 ## Preguntas frecuentes
 
-### ¿La semaglutida cura la diabetes?
+### ¿Ozempic y Wegovy son lo mismo?
 
-No. Mejora el control de la glucosa y el peso, pero no cura la diabetes. Si se suspende, el efecto metabólico se pierde con el tiempo.
+Tienen el mismo principio activo, pero no las mismas dosis ni el mismo uso. Ozempic es para la diabetes tipo 2 y Wegovy para el control del peso [1,2].
 
-### ¿Se puede usar para bajar de peso sin diabetes?
+### ¿Se puede usar sin tener diabetes?
 
-Sí, en personas con obesidad o sobrepeso con comorbilidades, con indicación y seguimiento. No es un producto de venta libre ni se recomienda por estética.
-
-### ¿Cuánto peso se pierde?
-
-Varía. En los estudios de obesidad, la pérdida media es de alrededor de 10 a 15 % del peso con dosis altas y acompañamiento. No es igual para todos.
+Sí, en la presentación para el peso y si cumples los criterios: obesidad, o sobrepeso con un problema de salud asociado [2]. Lo decide un médico.
 
 ### ¿Produce cáncer de tiroides?
 
-En roedores se observaron tumores de células C; en humanos no se ha confirmado una relación causal. Por precaución, se evita en personas con antecedente de carcinoma medular de tiroides o MEN2.
+En ratas y ratones causó tumores de tiroides. No se sabe si ocurre en personas. Por precaución, la etiqueta de Estados Unidos la contraindica si hay antecedentes personales o familiares de cáncer medular de tiroides [5].
+
+### ¿Qué pasa si la dejo?
+
+Lo más probable es que vuelva parte del peso [7] y que el azúcar suba si tienes diabetes. Antes de dejarla, acuerda un plan con tu médico.
+
+### ¿Hay semaglutida genérica en Colombia?
+
+En la base del INVIMA, los 8 registros activos a fines de 2026 son de las marcas Ozempic, Rybelsus y Wegovy [9]. Desconfía de un «genérico» que se ofrece por redes sociales.
 
 ## Artículos relacionados
 
-- [Monografía de Semaglutida en el vademécum](/vademecum/semaglutida)
 - [Ozempic para bajar de peso: lo que debes saber](/articulos/ozempic-para-bajar-de-peso)
-- [Liraglutida, semaglutida y tirzepatida: comparación para el QF](/articulos/liraglutida-vs-semaglutida-vs-tirzepatida)
 - [Ozempic, Wegovy y Mounjaro en Colombia](/articulos/ozempic-wegovy-mounjaro-aprobados-colombia)
+- [Tirzepatida: para qué sirve](/articulos/tirzepatida-para-que-sirve)
 
-## Fuentes
+## Referencias
 
-- Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica de Wegovy 0,25 mg FlexTouch. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1211608006/FT_1211608006.html)
-- U.S. Food and Drug Administration. Medications containing semaglutide: prescribing information. [Ver fuente](https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/medications-containing-semaglutide-marketed-type-2-diabetes-or-weight-loss)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Wegovy 0,25 mg FlexTouch solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/1211608006/FT_1211608006.html
-- National Library of Medicine (US). DailyMed: Wegovy (semaglutide) injection, solution; Wegovy (semaglutide) tablet [Internet]. Bethesda (MD): NLM; [actualizado 30 jun 2026; citado 12 nov 2026]. Disponible en: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b
-- Lau J, Bloch P, Schäffer L, Pettersson I, Spetzler J, Kofoed J, et al. Discovery of the Once-Weekly Glucagon-Like Peptide-1 (GLP-1) Analogue Semaglutide. J Med Chem. 2015;58(18):7370-80. doi: [10.1021/acs.jmedchem.5b00726](https://doi.org/10.1021/acs.jmedchem.5b00726). PMID: [26308095](https://pubmed.ncbi.nlm.nih.gov/26308095/).
-- Drucker DJ. Mechanisms of Action and Therapeutic Application of Glucagon-like Peptide-1. Cell Metab. 2018;27(4):740-756. doi: [10.1016/j.cmet.2018.03.001](https://doi.org/10.1016/j.cmet.2018.03.001). PMID: [29617641](https://pubmed.ncbi.nlm.nih.gov/29617641/).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ozempic 0,5 mg solución inyectable en pluma precargada (semaglutida) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171251003/FT_1171251003.html)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Wegovy 0,25 mg FlexTouch solución inyectable en pluma precargada (semaglutida) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1211608006/FT_1211608006.html)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Rybelsus 3 mg comprimidos (semaglutida) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1201430002/FT_1201430002.html)
+4. Lau J, Bloch P, Schäffer L, Pettersson I, Spetzler J, Kofoed J, et al. Discovery of the Once-Weekly Glucagon-Like Peptide-1 (GLP-1) Analogue Semaglutide. J Med Chem. 2015;58(18):7370-80. doi: [10.1021/acs.jmedchem.5b00726](https://doi.org/10.1021/acs.jmedchem.5b00726). PMID: [26308095](https://pubmed.ncbi.nlm.nih.gov/26308095/).
+5. DailyMed [Internet]. Bethesda (MD): National Library of Medicine (US). Wegovy (semaglutide) injection, solution; Wegovy (semaglutide) tablet: prescribing information; actualizado en diciembre de 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b)
+6. Wilding JPH, Batterham RL, Calanna S, Davies M, Van Gaal LF, Lingvay I, et al. Once-Weekly Semaglutide in Adults with Overweight or Obesity. N Engl J Med. 2021;384(11):989-1002. doi: [10.1056/NEJMoa2032183](https://doi.org/10.1056/NEJMoa2032183). PMID: [33567185](https://pubmed.ncbi.nlm.nih.gov/33567185/).
+7. Wilding JPH, Batterham RL, Davies M, Van Gaal LF, Kandler K, Konakli K, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension. Diabetes Obes Metab. 2022;24(8):1553-1564. doi: [10.1111/dom.14725](https://doi.org/10.1111/dom.14725). PMID: [35441470](https://pubmed.ncbi.nlm.nih.gov/35441470/).
+8. Lincoff AM, Brown-Frandsen K, Colhoun HM, Deanfield J, Emerson SS, Esbjerg S, et al. Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes. N Engl J Med. 2023;389(24):2221-2232. doi: [10.1056/NEJMoa2307563](https://doi.org/10.1056/NEJMoa2307563). PMID: [37952131](https://pubmed.ncbi.nlm.nih.gov/37952131/).
+9. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+10. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 090-2024: Semaglutida + B12, producto fraudulento [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/semaglutida-b12)
+11. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria: Ozempic (1,34 mg/mL), semaglutida, lotes LP6F832, MP5E511, NAR0074 y NP5G443 [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/ozempic-134-mgml-semaglutida-lotes-lp6f832-mp5e511-nar0074-np5g443)
 
 ## Sobre este artículo
 
