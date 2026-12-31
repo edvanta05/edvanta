@@ -107,7 +107,7 @@ Sobre salud mental, la EMA concluyó en 2024 que la evidencia no apoya una relac
 
 - **Inhibidores de la DPP-4:** no se combinan. No suman control de la glucosa (9.18) [3].
 - **Warfarina:** vigilar el INR al iniciar [4,12].
-- **Anticonceptivos orales:** una dosis de tirzepatida redujo la concentración máxima del etinilestradiol en 59 %. La ficha europea no lo considera clínicamente relevante ni pide ajustar el anticonceptivo, pero recomienda anticoncepción durante el tratamiento [4]. La etiqueta de Estados Unidos es más estricta: pide pasar a un método que no sea por boca, o agregar uno de barrera, durante 4 semanas al empezar y 4 semanas después de cada aumento de dosis [16]. Pregunta a tu médico qué método te conviene.
+- **Anticonceptivos orales:** una dosis de tirzepatida redujo la concentración máxima del etinilestradiol en 59 %. La ficha europea no lo considera clínicamente relevante ni pide ajustar el anticonceptivo, pero recomienda anticoncepción durante el tratamiento [4]. La etiqueta de Estados Unidos es más estricta: pide pasar a un método que no sea por boca, o agregar uno de barrera, durante 4 semanas al empezar y 4 semanas después de cada aumento de dosis [16]. Conviene que el médico revise el método antes de empezar.
 - **Embarazo:** no se usan. La semaglutida se suspende al menos 2 meses antes de un embarazo planeado [12]; la tirzepatida, al menos 1 mes [4].
 
 ## ¿Qué productos ilegales ha detectado el INVIMA?
