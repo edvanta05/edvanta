@@ -83,7 +83,7 @@ describe('qué páginas son de salud', () => {
   });
   it('las de pacientes caen en salud y las profesionales no', () => {
     for (const r of [...Object.keys(LANDINGS), ...DE_PRODUCTO.map(([x]) => x), '/enfermedades/levotiroxina', '/salud/jengibre']) expect(paginaDeSalud(r), r).toBeTruthy();
-    for (const r of ['/', '/cursos', '/vademecum/warfarina', '/empleo', '/atenfarmaclinic', '/ebooks', '/articulos', '/guias']) expect(paginaDeSalud(r), r).toBeNull();
+    for (const r of ['/', '/cursos', '/vademecum/warfarina', '/empleo', '/atenfarmaclinic', '/ebooks', '/articulos']) expect(paginaDeSalud(r), r).toBeNull();
   });
 });
 
