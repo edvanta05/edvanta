@@ -55,7 +55,7 @@ const unidad = (u) => {
   const clases = u.clases.map(clase).join('');
   const mision = hoja({ pildora: `Unidad ${u.n} · ${u.n === datos.unidades.length ? 'Proyecto final' : 'Misión'}`, titulo: u.n === datos.unidades.length ? '**Tu visita completa**' : '**La misión** de la unidad', color: C[2], pie, cuerpo: `<div class="caja"><h3>La situación</h3><p>${e(u.mision.situacion)}</p></div><h3>Cómo sabes que lo lograste</h3><ul class="crit">${u.mision.criterios.map((x, i) => `<li style="--c:${C[i]}">${ico.si}<span>${e(x)}</span></li>`).join('')}</ul><p class="nota">Grábala o hazla con un compañero. La tutora virtual te da comentarios, pero no califica.</p>` });
   const por = Math.ceil(fuentes.length / Math.ceil(fuentes.length / 8)); const bloques = []; for (let i = 0; i < fuentes.length; i += por) bloques.push(i);
-  return portada + metodo + clases + mision + bloques.map((a) => hoja({ pildora: `Unidad ${u.n}`, titulo: '**Fuentes**', pie, cuerpo: `<ol class="fu" start="${a + 1}">${fuentes.slice(a, a + por).map((f) => `<li>${e(f.cita)} <a href="${e(f.url)}">${e(f.url)}</a></li>`).join('')}</ol>` })).join('');
+  return portada + metodo + clases + mision + bloques.map((a) => hoja({ pildora: `Unidad ${u.n}`, titulo: '**Fuentes**', pie, cuerpo: `<ol class="fu" start="${a + 1}">${fuentes.slice(a, a + por).map((f) => `<li>${e(f.cita)}${f.urlConMarca ? '' : ` <a href="${e(f.url)}">${e(f.url)}</a>`}</li>`).join('')}</ol>` })).join('');
 };
 
 const cual = valor('--unidad');
