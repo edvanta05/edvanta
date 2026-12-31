@@ -16,6 +16,7 @@ import { Migas } from '../../components/edvanta/instituciones';
 import { BotonMas, Pagina, Pg } from '../../components/edvanta/biblioteca';
 import { COLECCIONES_EBOOKS, EBOOKS } from '../../data/ebooks/catalogo';
 import { GRUPOS, GRUPO_DEL_AREA, PUBLICO_CORTO, SITIO, pesos } from '../../lib/ebooks';
+import { TIENDA_DE_EBOOKS } from '../../lib/nombreDeEbook';
 import { updatePageSeo } from '../../utils/seo';
 import '../../styles/edvanta-ebooks.css';
 
@@ -24,12 +25,13 @@ const seVende = (e) => ['aprobado', 'revisado'].includes(e.estado) && e.precio;
 const A_LA_VENTA = EBOOKS.filter(seVende);
 const COLECCION = Object.fromEntries(COLECCIONES_EBOOKS.map((c) => [c.slug, c]));
 const ORDEN_GRUPO = Object.fromEntries(GRUPOS.map(([k], i) => [k, i]));
-// Por área, luego colección y volumen: los de una serie quedan juntos.
-const ORDENADOS = [...A_LA_VENTA].sort((a, b) => (ORDEN_GRUPO[GRUPO_DEL_AREA[a.area]] ?? 9) - (ORDEN_GRUPO[GRUPO_DEL_AREA[b.area]] ?? 9)
+const PUBLICOS = ['profesionales', 'universitarios', 'estudiantes', 'pacientes'];
+// Primero los de químicos farmacéuticos; luego por área, colección y volumen: los de una serie quedan juntos.
+const ORDENADOS = [...A_LA_VENTA].sort((a, b) => PUBLICOS.indexOf(a.publico) - PUBLICOS.indexOf(b.publico)
+  || (ORDEN_GRUPO[GRUPO_DEL_AREA[a.area]] ?? 9) - (ORDEN_GRUPO[GRUPO_DEL_AREA[b.area]] ?? 9)
   || COLECCION[a.coleccion].nombre.localeCompare(COLECCION[b.coleccion].nombre, 'es')
   || (a.volumen?.n || 0) - (b.volumen?.n || 0));
 const PRECIOS = [...new Set(A_LA_VENTA.map((e) => e.precio))];
-const PUBLICOS = ['profesionales', 'universitarios', 'estudiantes', 'pacientes'];
 const normal = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
 export default function EbooksTienda() {
@@ -42,10 +44,10 @@ export default function EbooksTienda() {
 
   useEffect(() => {
     updatePageSeo({
-      title: coleccion ? `${coleccion.nombre}: ebooks | Edvanta` : `Ebooks de farmacia y salud: ${A_LA_VENTA.length} títulos | Edvanta`,
+      title: coleccion ? `${coleccion.nombre}: ebooks | Edvanta` : TIENDA_DE_EBOOKS.titulo,
       description: coleccion
         ? `${coleccion.ebooks.length} ebooks de la colección ${coleccion.nombre}, en PDF para leer o imprimir. Pago con Mercado Pago y descarga inmediata.`
-        : `${A_LA_VENTA.length} ebooks para químicos farmacéuticos, estudiantes y pacientes: farmacología clínica, calidad, marketing farmacéutico y salud. PDF con descarga inmediata.`,
+        : TIENDA_DE_EBOOKS.descripcion(A_LA_VENTA.length),
       canonical: `${SITIO}/ebooks`,
       jsonLdId: 'ebooks',
       jsonLd: [{
@@ -73,11 +75,11 @@ export default function EbooksTienda() {
           <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Ebooks', ...(coleccion ? { to: '/ebooks' } : {}) }, ...(coleccion ? [{ label: coleccion.nombre }] : [])]} />
           <div className="wrap">
             <div className="tx">
-              <h1>{coleccion ? coleccion.nombre : <>{A_LA_VENTA.length} ebooks para aprender y <em>cuidar mejor</em></>}</h1>
+              <h1>{coleccion ? coleccion.nombre : <>{TIENDA_DE_EBOOKS.encabezado[0]} <em>{TIENDA_DE_EBOOKS.encabezado[1]}</em></>}</h1>
               <p className="ld">
                 {coleccion
                   ? `${coleccion.ebooks.length} ${coleccion.ebooks.length === 1 ? 'ebook' : 'volúmenes'} · ${coleccion.area} · ${PUBLICO_CORTO[coleccion.publico]}`
-                  : 'Farmacología clínica, calidad, marketing farmacéutico y guías para pacientes. Escritos desde los cursos y artículos de Edvanta, con imágenes de revistas científicas y referencias.'}
+                  : TIENDA_DE_EBOOKS.entrada}
               </p>
               {PRECIOS.length === 1 && <p className="bp-precio"><strong>{pesos(PRECIOS[0])}</strong> <span>COP por ebook · PDF para leer o imprimir</span></p>}
               <ul className="pf">

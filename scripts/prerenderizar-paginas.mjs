@@ -28,6 +28,7 @@ import { ebookEsDePacientes, guiaEsDePacientes, llevaAvisoEnElPie } from '../src
 import { faqDeTextoDePortada, htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
 import { GRUPOS, fechaDeFuentes } from './lib/fecha-de-fuentes.mjs';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
+import { TIENDA_DE_EBOOKS, descripcionSeoDeEbook, tituloSeoDeEbook } from '../src/lib/nombreDeEbook.js';
 import { mezclarArticulos, mezclarFichas, mezclarVademecum } from './lib/contenido-studio.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -189,8 +190,8 @@ for (const h of HERRAMIENTAS) {
     const hermanos = c.ebooks.filter((s) => s !== e.slug).map((s) => venta.find((x) => x.slug === s)).filter(Boolean);
     const indice = (e.indice || []).map((p) => `${p.unidad ? `<h3>${esc(p.unidad)}</h3>` : ''}<ol>${p.capitulos.map((t) => `<li>${esc(t)}</li>`).join('')}</ol>`).join('');
     escribir(`ebooks/${e.slug}.html`, pagina({
-      titulo: `${nombre(e)} | Ebook Edvanta`,
-      descripcion: e.descripcion,
+      titulo: tituloSeoDeEbook(e, c),
+      descripcion: descripcionSeoDeEbook(e),
       canonical,
       imagen: `${SITIO}${e.portada}`,
       jsonLd: [
@@ -225,14 +226,14 @@ for (const h of HERRAMIENTAS) {
   const porArea = new Map();
   for (const e of venta) porArea.set(e.area, [...(porArea.get(e.area) || []), e]);
   escribir('ebooks.html', pagina({
-    titulo: `Ebooks de farmacia y salud: ${venta.length} títulos | Edvanta`,
-    descripcion: `${venta.length} ebooks para químicos farmacéuticos, estudiantes y pacientes: farmacología clínica, calidad, marketing farmacéutico y salud. PDF con descarga inmediata.`,
+    titulo: TIENDA_DE_EBOOKS.titulo,
+    descripcion: TIENDA_DE_EBOOKS.descripcion(venta.length),
     canonical: `${SITIO}/ebooks`,
     jsonLd: [
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Ebooks de Edvanta', url: `${SITIO}/ebooks`, mainEntity: { '@type': 'ItemList', numberOfItems: venta.length, itemListElement: venta.slice(0, 30).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITIO}/ebooks/${e.slug}`, name: e.titulo })) } },
       migas([['Inicio', `${SITIO}/`], ['Ebooks', `${SITIO}/ebooks`]]),
     ],
-    cuerpo: `<main><h1>${venta.length} ebooks para aprender y cuidar mejor</h1><p>Farmacología clínica, calidad, marketing farmacéutico y guías para pacientes, en PDF para leer o imprimir. Pago con Mercado Pago y descarga en tu correo.</p>`
+    cuerpo: `<main><h1>${TIENDA_DE_EBOOKS.encabezado.join(' ')}</h1><p>${TIENDA_DE_EBOOKS.entrada} Pago con Mercado Pago y descarga en tu correo.</p>`
       + [...porArea.entries()].map(([area, lista]) => `<h2>${esc(area)}</h2><ul>${lista.map((e) => `<li><a href="/ebooks/${esc(e.slug)}">${esc(nombre(e))}</a> · ${pesos(e.precio)} COP</li>`).join('')}</ul>`).join('')
       + '</main>',
   }));
