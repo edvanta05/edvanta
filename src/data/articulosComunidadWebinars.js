@@ -25,7 +25,7 @@ export const ARTICULOS_COMUNIDAD_WEBINARS = [
     title: 'Comunidad de químicos farmacéuticos: cómo elegir una que aporte a tu carrera',
     seoTitle: 'Comunidad de químicos farmacéuticos: cómo elegir',
     description: 'Qué mirar antes de entrar a una comunidad farmacéutica, cómo participar para recibir ayuda real y cómo proteger los datos de tus pacientes.',
-    seoDescription: 'Criterios para elegir una comunidad de químicos farmacéuticos, participar con criterio y convertirla en una red útil para tu carrera.',
+    seoDescription: 'Cómo elegir una comunidad de químicos farmacéuticos: señales de que es sana, qué no publicar de un paciente y cuándo te conviene más tomar un curso.',
     readingTime: '8 min',
   }),
   articulo({
@@ -34,7 +34,7 @@ export const ARTICULOS_COMUNIDAD_WEBINARS = [
     title: 'Red profesional farmacéutica: cómo construir contactos con criterio',
     seoTitle: 'Red profesional farmacéutica: networking',
     description: 'Cómo construir una red profesional farmacéutica antes de necesitarla, qué escribir y cómo mantener el contacto sin invadir.',
-    seoDescription: 'Guía para construir una red profesional farmacéutica útil: mensajes, seguimiento y oportunidades sin pedir favores.',
+    seoDescription: 'Networking para químicos farmacéuticos: cómo escribir el primer mensaje, hacer seguimiento y crear una red profesional útil sin empezar pidiendo favores.',
     readingTime: '7 min',
   }),
   articulo({
@@ -52,7 +52,7 @@ export const ARTICULOS_COMUNIDAD_WEBINARS = [
     title: 'Mentoría farmacéutica: cómo pedirla, aprovecharla y devolverla',
     seoTitle: 'Mentoría farmacéutica: guía práctica',
     description: 'Cómo encontrar un mentor, qué pedir en la primera conversación y cómo medir si la mentoría te está sirviendo.',
-    seoDescription: 'Guía para pedir y aprovechar una mentoría farmacéutica con objetivos claros, respeto por el tiempo y seguimiento.',
+    seoDescription: 'Mentoría para químicos farmacéuticos y regentes: cómo pedirla con un objetivo claro, llevar las reuniones, respetar el tiempo del mentor y ver avances.',
     readingTime: '8 min',
   }),
   articulo({

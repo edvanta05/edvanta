@@ -1,103 +1,143 @@
 # Cursos de calificación y validación de equipos: DQ, IQ, OQ y PQ
 
-Antes de fabricar o analizar un medicamento con un equipo, hay que demostrar que ese equipo es el adecuado, que está bien instalado, que funciona dentro de sus rangos y que rinde de forma consistente en el proceso real. Ese ejercicio se llama calificación, y es el primer paso de cualquier validación: un proceso no se puede validar en equipos sin calificar. Es una tarea en la que trabajan juntos calidad, ingeniería, mantenimiento y el usuario del equipo.
+Un buen curso de calificación de equipos te enseña a escribir requisitos que se puedan medir, a ejecutar las pruebas y a decidir qué hacer cuando un punto no cumple. Es trabajo diario del químico farmacéutico en validación, producción y control de calidad. Aquí comparas los cursos y resuelves la calificación de una estufa con datos.
 
 > **En resumen**
 >
-> - La calificación tiene cuatro etapas: de diseño (DQ), de instalación (IQ), de operación (OQ) y de desempeño (PQ).
-> - Calibrar y calificar no son lo mismo: la calibración ajusta y compara un instrumento de medición; la calificación demuestra que el equipo completo es apto para su uso.
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Validaciones y Calificaciones y Buenas Prácticas de Laboratorio, que incluye una unidad de equipos y metrología.
+> - Son cuatro etapas: diseño (DQ), instalación (IQ), operación (OQ) y desempeño (PQ).
+> - Calibrar es comparar un instrumento con un patrón. Calificar es demostrar que el equipo completo sirve para su uso.
+> - En Colombia lo piden las normas de manufactura y de laboratorio. No es opcional.
+> - Si quieres un curso en español que siga el marco colombiano, empieza por Validaciones y Calificaciones, de Edvanta: COP 120.000 en los primeros siete días.
 
-## Las cuatro etapas de la calificación
+## Cursos de calificación de equipos comparados
 
-| Etapa | Pregunta que responde | Ejemplos de verificaciones |
+| Curso | Te conviene si… | Precio | Ver |
+|---|---|---|---|
+| **Validaciones y Calificaciones**, Edvanta | Redactas o ejecutas protocolos | COP 120.000 los primeros 7 días; COP 171.000 después | [Ver el curso](/curso-de-validaciones-y-calificaciones) |
+| **Buenas Prácticas de Laboratorio (BPL)**, Edvanta | Trabajas con HPLC, balanzas y espectrofotómetros. 20 horas | Igual | [Ver el curso](/curso-de-buenas-practicas-de-laboratorio-bpl) |
+| **Buenas Prácticas de Manufactura (BPM)**, Edvanta | Estás empezando en planta. 20 horas | Igual | [Ver el curso](/curso-de-buenas-practicas-de-manufactura-bpm) |
+| Validation Fundamentals in Pharma: IQ/OQ/PQ to Process | Buscas otra opción, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/qWo5RN) |
+| Validation Requirements for Pharmaceuticals | Buscas otra opción, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/rEWkvy) |
+
+En los tres cursos de Edvanta la primera unidad es gratis y el certificado, de educación informal, está incluido. No es un título ni te habilita por sí solo para firmar una validación: eso lo define tu empresa según tu formación y experiencia.
+
+**¿Cuál comprar primero?** Si tu próximo pendiente es un protocolo de equipo, Validaciones y Calificaciones: su segundo módulo trata justo eso. Si tus equipos son de laboratorio, BPL, por su unidad de equipos y metrología. Para capacitar a todo un grupo hay [formación para empresas](/empresas/validaciones-y-calificaciones).
+
+## Qué exige la norma en Colombia
+
+- **En planta.** El manual de BPM de la Resolución 1160 de 2016 pide evidencia de que instalaciones, sistemas de apoyo crítico y equipos se diseñaron, instalaron y operan según sus especificaciones. También incluye en la guía de inspección los protocolos e informes de cada etapa [1].
+- **En laboratorio.** La Resolución 3619 de 2013 exige calificar los equipos en las cuatro etapas. Admite omitir la de diseño en un instrumento estándar de catálogo, porque las otras tres muestran si el diseño era adecuado [2].
+- **Si mueves un equipo de laboratorio,** hay que recalificarlo al reinstalarlo [2]. Es un hallazgo fácil de evitar.
+
+Como referencia técnica se usa mucho el Anexo 15 europeo [3]. Está en revisión: la EMA propuso en 2026 volverlo obligatorio para fabricantes de principios activos y alinearlo con la guía de riesgos ICH Q9(R1) [4]. Hasta que se publique el nuevo, rige el de 2015. Para instrumentos analíticos, la referencia es el capítulo 1058 de la USP, que también tiene una revisión propuesta [5].
+
+## Las cuatro etapas, con la pregunta que responde cada una
+
+| Etapa | Pregunta | Evidencia típica |
 |---|---|---|
-| Calificación de diseño (DQ) | ¿El equipo elegido cumple los requisitos del usuario? | Comparación de la especificación del proveedor con los requisitos |
-| Calificación de instalación (IQ) | ¿Se instaló como se especificó? | Modelo y serie, servicios conectados, materiales en contacto con el producto, documentación y planos |
-| Calificación de operación (OQ) | ¿Funciona en todo su rango de operación? | Velocidades, temperaturas, alarmas, controles de seguridad |
-| Calificación de desempeño (PQ) | ¿Rinde de forma consistente en las condiciones reales de uso? | Pruebas con producto o placebo, en condiciones de rutina |
+| **URS** (requisitos de usuario) | ¿Qué necesito? | Lista numerada y medible |
+| **DQ** | ¿Este diseño lo cumple? | Comparación requisito por requisito |
+| **IQ** | ¿Llegó y se instaló lo que compré? | Serie, planos, servicios, calibración |
+| **OQ** | ¿Funciona en todo su rango? | Límites superior e inferior, alarmas |
+| **PQ** | ¿Rinde con mi producto y mi carga? | Pruebas en condiciones reales |
 
-Todo empieza en los **requisitos de usuario (URS)**: un documento que dice qué necesita el proceso del equipo, en términos verificables. Un URS débil hace débil toda la calificación.
+Los requisitos no son una etapa de calificación, pero todo depende de ellos: el Anexo 15 los trata como el punto de referencia durante todo el ciclo de vida [3].
 
-## FAT y SAT: pruebas antes y después de llegar
+Antes de la IQ puede haber dos pruebas de aceptación: en la fábrica del proveedor (FAT) y en tu sitio (SAT). Parte de lo probado en la FAT no se repite si demuestras que el transporte y la instalación no afectaron la función [3].
 
-- **FAT (prueba de aceptación en fábrica):** se hace en las instalaciones del proveedor antes del despacho. Permite corregir problemas cuando todavía es barato.
-- **SAT (prueba de aceptación en sitio):** se hace cuando el equipo ya está instalado en la planta.
+## Caso resuelto: una estufa de secado
 
-Si se planean bien, parte de las pruebas de FAT y SAT pueden aprovecharse en la IQ y la OQ, lo que ahorra tiempo sin perder rigor. El Anexo 15 de las GMP de la Unión Europea admite este aprovechamiento cuando está justificado.
+Datos ficticios. El proceso necesita secar a 60 °C.
 
-## Calificación de instrumentos analíticos
+**Primero, el requisito.** Compara estas dos versiones:
 
-En el laboratorio, la calificación sigue la misma lógica, con matices. La USP la describe en el capítulo <1058>, que agrupa los instrumentos según su complejidad:
+- Débil: «La estufa debe calentar de manera uniforme».
+- Útil: «Con carga máxima, los nueve puntos de medición deben estar entre 55 y 65 °C durante seis horas».
 
-- **Grupo A:** equipos simples sin medición propia, como agitadores o vórtex. Basta con verificar su funcionamiento.
-- **Grupo B:** instrumentos con medición que se calibran o verifican, como balanzas, pH-metros o termómetros.
-- **Grupo C:** sistemas complejos con software, como cromatógrafos o espectrofotómetros. Requieren calificación completa y, a menudo, validación del software.
+La primera no se puede reprobar. La segunda sí, y por eso sirve.
 
-La Resolución 3619 de 2013 de BPL exige la calibración, la verificación del desempeño y la calificación de equipos e instrumentos del laboratorio.
+**Luego, el mapeo.** Se ponen nueve sensores calibrados y se registra la temperatura más baja y la más alta de cada punto.
 
-## Cursos de calificación en Edvanta
-
-| Curso | Dónde | Costo |
+| Punto | Vacía (OQ) | Con carga máxima (PQ) |
 |---|---|---|
-| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Buenas Prácticas de Manufactura — BPM](/curso-de-buenas-practicas-de-manufactura-bpm) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| Arriba, frente | 60,4 a 61,0 | 59,8 a 61,1 |
+| Arriba, centro | 60,8 a 61,2 | 60,2 a 61,4 |
+| Arriba, fondo | 60,1 a 60,9 | 59,0 a 60,6 |
+| Medio, frente | 59,8 a 60,5 | 58,7 a 60,1 |
+| Medio, centro | 60,0 a 60,6 | 58,1 a 59,9 |
+| Medio, fondo | 59,6 a 60,2 | 57,3 a 59,2 |
+| Abajo, frente | 59,2 a 60,0 | 57,0 a 58,8 |
+| Abajo, centro | 59,0 a 59,8 | 56,2 a 58,1 |
+| **Abajo, fondo** | 58,9 a 59,6 | **54,2 a 56,9** |
 
-Para formar a un equipo de planta o de laboratorio, Edvanta ofrece [capacitación institucional en validaciones y calificaciones](/empresas/validaciones-y-calificaciones).
+Vacía, la estufa cumple en los nueve puntos. Con carga, el de abajo al fondo baja a 54,2 °C: 0,8 °C por debajo del límite.
 
-## Cursos de calificación en otras plataformas
+**¿Qué haces?** Un resultado fuera del criterio se registra como desviación y se investiga. Los cambios posteriores al criterio deben justificarse científicamente [3]. Ampliar el rango a 50 °C para que «dé» no es una justificación.
 
-| Curso | Plataforma | Enlace |
-|---|---|---|
-| Validation Fundamentals in Pharma: IQ/OQ/PQ to Process | Udemy | [Ver curso](https://trk.udemy.com/qWo5RN) |
-| Validation Requirements for Pharmaceuticals | Udemy | [Ver curso](https://trk.udemy.com/rEWkvy) |
+Opciones que sí se pueden defender:
 
-> **Contenido editorial:** algunos enlaces pueden ser de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
+1. **Corregir la causa.** ¿La bandeja tapa el retorno de aire? Se cambia la posición y se repite la prueba.
+2. **Restringir la carga.** Se prohíbe esa posición, se marca en el equipo, se escribe en el procedimiento y se repite la PQ con la nueva configuración.
+3. **Reparar o ajustar el equipo,** con control de cambios y repetición de lo que se afecte.
 
-## Un ejemplo: calificar una estufa de secado
+**Conclusión de ejemplo:** «La estufa queda calificada a 60 °C con carga máxima de ocho bandejas. La posición inferior del fondo queda excluida. La PQ se repitió en esa configuración y los ocho puntos cumplieron».
 
-- **URS:** rango de 30 a 80 °C, uniformidad de ± 5 °C en toda la cámara, registro de temperatura y alarma por desviación.
-- **IQ:** se verifican modelo, serie, conexión eléctrica, ubicación de sensores, manuales y certificados de calibración de los instrumentos.
-- **OQ:** se prueba que alcanza y mantiene las temperaturas del rango, se hace un mapeo de temperatura en vacío y se comprueban las alarmas.
-- **PQ:** se hace un mapeo con carga real o representativa, en la configuración de uso, durante el tiempo del proceso.
+Fíjate en la enseñanza: si solo hubieras hecho el mapeo en vacío, habrías aprobado un equipo que no seca bien una parte del lote.
 
-Si el mapeo muestra un punto frío, se define si se excluye de la zona de carga o si hay que ajustar el equipo, y se documenta la decisión.
+## Mantener el equipo calificado
 
-## Mantener el estado calificado
+La calificación no dura para siempre ni vence en una fecha universal. El Anexo 15 pide evaluar los equipos con una frecuencia apropiada y, si recalificas por tiempo, justificar el periodo y tener en cuenta los cambios pequeños que se acumulan [3]. En la práctica:
 
-Un equipo calificado no queda así para siempre. Para mantener ese estado se necesitan:
+- **Calibración** al día de los instrumentos que miden.
+- **Mantenimiento preventivo** con registro.
+- **Control de cambios** antes de trasladar, reparar o modificar.
+- **Revisión periódica** de alarmas, fallas y tendencias.
 
-1. **Mantenimiento preventivo** con su programa y registros.
-2. **Calibración** de los instrumentos críticos, con trazabilidad.
-3. **Control de cambios** antes de cualquier modificación, reparación mayor o traslado.
-4. **Revisión periódica** del estado calificado, con una frecuencia basada en el riesgo.
-5. **Recalificación** cuando un cambio o una revisión lo exigen.
+En el laboratorio, un taller de expertos resumió la idea así: calificar debe concentrarse en el valor científico, no en producir documentos [6]. Otro grupo propuso usar datos de rutina, como la prueba de aptitud del sistema, para vigilar un HPLC de forma continua en lugar de esperar a una gran prueba anual [7].
+
+## Plan de dos semanas para llegar con un protocolo
+
+- **Días 1 a 3.** Elige un equipo real y escribe diez requisitos medibles.
+- **Días 4 a 6.** Haz una tabla con requisito, prueba y etapa. Es la matriz de trazabilidad.
+- **Días 7 a 10.** Redacta la OQ con límites y criterio de aceptación.
+- **Días 11 a 14.** Pide a un colega que intente reprobar tu protocolo. Si no encuentra cómo, los criterios son vagos.
+
+Para ver el tema completo, con procesos y limpieza, ve a [cursos de validaciones y calificaciones](/articulos/cursos-de-validaciones-y-calificaciones). Si tu proyecto es de aire y áreas limpias, sigue con [calificación HVAC](/articulos/cursos-gratis-calificacion-hvac).
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Udemy. Confirma idioma, precio y certificado en su página.
 
 ## Preguntas frecuentes
 
 ### ¿Qué significan DQ, IQ, OQ y PQ?
 
-Son las etapas de la calificación de equipos: de diseño, de instalación, de operación y de desempeño. Juntas demuestran que un equipo es apto para su uso previsto.
+Calificación de diseño, de instalación, de operación y de desempeño. Son las siglas en inglés de las cuatro etapas.
 
-### ¿Cuál es la diferencia entre calibración y calificación?
+### ¿Cuál es la diferencia entre calificar y validar?
 
-La calibración compara un instrumento de medición con un patrón trazable y, si es necesario, lo ajusta. La calificación demuestra que el equipo completo está instalado, funciona y rinde para el proceso.
+Se califican equipos, instalaciones y servicios. Se validan procesos, métodos y limpieza. Primero va lo primero.
 
-### ¿Qué es un URS?
+### ¿Se pueden juntar IQ y OQ?
 
-Es la especificación de requisitos de usuario: el documento que describe lo que el proceso necesita del equipo, en términos verificables. Es la base de toda la calificación.
-
-### ¿Hay cursos gratis de calificación de equipos?
-
-Sí. En Edvanta, Validaciones y Calificaciones se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+Sí. El Anexo 15 lo admite según la complejidad del equipo. Explica en el protocolo por qué lo haces.
 
 ### ¿Cada cuánto se recalifica un equipo?
 
-Cuando hay cambios que pueden afectar su desempeño y según una revisión periódica definida por el riesgo. No hay una frecuencia única para todos los equipos.
+Cuando un cambio lo afecta y según una revisión periódica que tú justificas. No hay un plazo único para todos.
 
-## Fuentes
+### ¿Hay cursos gratis de calificación de equipos?
 
-- [Comisión Europea — EudraLex volumen 4, GMP (Anexo 15)](https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en)
-- [Normograma del INVIMA — Resolución 3619 de 2013 (BPL)](https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_3619_2013.htm)
-- [USP — Estándares farmacopeicos](https://www.usp.org)
+En Edvanta es gratis la primera unidad de cada curso. El curso completo, con certificado, es pago.
+
+## Siguiente paso
+
+Escribe hoy los diez requisitos de un equipo que conozcas. Después abre la primera unidad gratis de [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) y úsalos como caso mientras estudias. El curso completo cuesta COP 120.000 en los primeros siete días e incluye certificado.
+
+## Referencias
+
+1. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 3619 de 2013, por la cual se expide el Manual de Buenas Prácticas de Laboratorio de Control de Calidad de Productos Farmacéuticos y su guía de evaluación [Internet]. Bogotá: Minsalud; 2013 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_3619_2013.htm)
+3. Comisión Europea. EudraLex, volumen 4: good manufacturing practice, Annex 15: qualification and validation [Internet]. Bruselas: Comisión Europea; 2015 [citado 31 dic 2026]. Disponible en: [health.ec.europa.eu](https://health.ec.europa.eu/system/files/2016-11/2015-10_annex15_0.pdf)
+4. European Medicines Agency. Concept paper on the revision of the guidelines on good manufacturing practice for medicinal products: Annex 15, qualification and validation [Internet]. Ámsterdam: EMA; 19 ene 2026 [citado 31 dic 2026]. EMA/INS/GMP/163466/2026. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/system/files/documents/scientific-guideline/concept-paper-annex-15_revised-timetable-en.pdf)
+5. United States Pharmacopeia. General chapter 〈1058〉 Analytical instrument qualification: briefing [Internet]. Rockville: USP; [citado 31 dic 2026]. Disponible en: [doi.usp.org](https://doi.usp.org/USPNF/USPNF_M1124_10101_01.html)
+6. Bansal SK, Layloff T, Bush ED, Hamilton M, Hankinson EA, Landy JS, et al. Qualification of analytical instruments for use in the pharmaceutical industry: a scientific approach. AAPS PharmSciTech. 2004;5(1):E22. doi: [10.1208/pt050122](https://doi.org/10.1208/pt050122). PMID: [15198541](https://pubmed.ncbi.nlm.nih.gov/15198541/).
+7. Kaminski L, Degenhardt M, Ermer J, Feussner C, Höwer-Fritzen H, Link P, et al. Efficient and economic HPLC performance qualification. J Pharm Biomed Anal. 2010;51(3):557-64. doi: [10.1016/j.jpba.2009.09.011](https://doi.org/10.1016/j.jpba.2009.09.011). PMID: [19801176](https://pubmed.ncbi.nlm.nih.gov/19801176/).
