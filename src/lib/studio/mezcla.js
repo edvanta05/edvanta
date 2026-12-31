@@ -53,6 +53,8 @@ export function articuloPublicado(art, c, medio = (s) => s) {
     image: c.seo?.imagen || c.portada?.src ? medio(c.portada?.src || c.seo.imagen) : undefined, imageAlt: c.portada?.alt || c.titulo,
     imagenSocial: c.seo?.imagen ? medio(c.seo.imagen) : undefined,
     autor: c.autor || undefined, revisor, revisorUrl: revisor ? c.revisorUrl || undefined : undefined,
+    // La segunda firma es del texto del sitio: una versión de Studio no la hereda.
+    segundoRevisor: undefined,
     // La última revisión científica registrada en Studio; si no la hay, la que el artículo ya tenía.
     reviewedAt: revisor ? fecha(c.revisadoEn) || art?.reviewedAt : undefined,
     date: art?.date || fecha(c.publicadoEn) || c.actualizado, updated: c.actualizado, keywords: c.etiquetas?.length ? c.etiquetas : art?.keywords,
@@ -88,6 +90,8 @@ export function monografiaPublicada(p, c, medio = (s) => s) {
   return {
     ...p, ...m, slug: c.slug, actualizado: c.actualizado || m.actualizado, secciones: seccionesDe(m, medio), enlaces,
     // Quitar el revisor en Studio lo quita: no se hereda el del sitio.
+    // La segunda firma vale mientras no haya una revisión nueva en Studio.
+    segundoRevisor: m.revisor && !c.revisadoEn ? m.segundoRevisor : undefined,
     revisor: m.revisor, revisorUrl: m.revisorUrl, reviewedAt: m.revisor ? fecha(c.revisadoEn) || m.reviewedAt : undefined,
     seo: { titulo: c.seo?.titulo || m.seo?.titulo || m.titulo, descripcion: c.seo?.descripcion || m.seo?.descripcion || m.resumenCorto || m.resumen },
     indexar: c.seo?.indexar !== false, canonica: c.seo?.canonica || undefined,

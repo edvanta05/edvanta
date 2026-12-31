@@ -81,7 +81,7 @@ export function leerMonografia(m = {}) {
   if (Array.isArray(m.jurisdicciones) && m.jurisdicciones.length) {
     opcionales.jurisdicciones = lista(m.jurisdicciones, 12).map((j) => ({ pais: uno(j?.pais, 80), entidad: uno(j?.entidad, 80), estado: uno(j?.estado, 160), indicacion: cad(j?.indicacion, 2000) }));
   }
-  for (const k of ['autor', 'revisor', 'reviewedAt']) if (m[k]) opcionales[k] = uno(m[k], 200);
+  for (const k of ['autor', 'revisor', 'segundoRevisor', 'reviewedAt']) if (m[k]) opcionales[k] = uno(m[k], 200);
   if (enlaceSeguro(m.revisorUrl)) opcionales.revisorUrl = enlaceSeguro(m.revisorUrl);
   if (m.paraPacientes) opcionales.paraPacientes = cad(m.paraPacientes, 6000);
   return {
