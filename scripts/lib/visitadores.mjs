@@ -11,7 +11,7 @@ import { CARAS, MOMENTOS } from '../../contenido/visitadores/metodo.mjs';
 
 export { CARAS, MOMENTOS };
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-const MARCAS = /saxenda|victoza|liratida|ozempic|wegovy|rybelsus|trulicity|byetta/i;
+const MARCAS = /saxenda|victoza|liratida|ozempic|wegovy|rybelsus|trulicity|byetta|betaloc|lopres|\btoprol|betaprol/i;
 const PROMESAS = /garantiz|sin riesgo|100 ?% segur|milagr|la mejor opción/i;
 
 const CITA = /\[[a-z\d,]+\]/g;
