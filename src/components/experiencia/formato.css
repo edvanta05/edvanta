@@ -47,7 +47,7 @@
 .fig-flujo ul li[data-tono='alerta'] { --c: var(--exp-ambar); --f: #fff8ea; border-color: #efd49b; }
 .fig-flujo ul li[data-tono='alto'] { --c: var(--exp-mal); --f: #fff1f0; border-color: #f4b4ad; }
 
-.fig-tiempo { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; }
+.fig-tiempo { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 22px 0; margin: 0; padding: 0; list-style: none; }
 .fig-tiempo li { position: relative; display: flex; flex-direction: column; gap: 3px; padding: 26px 14px 0 0; font-size: 0.9375rem; line-height: 1.45; }
 .fig-tiempo li::before { content: ''; position: absolute; top: 6px; right: 0; left: 0; height: 3px; background: var(--exp-borde-fuerte); }
 .fig-tiempo li::after { content: ''; position: absolute; top: 0; left: 0; width: 15px; height: 15px; border: 3px solid #fff; border-radius: 50%; background: var(--exp-azul); box-shadow: 0 0 0 2px var(--exp-azul); }
@@ -132,7 +132,7 @@
   .fig-esquema ul { padding-top: 18px; gap: 12px; }
   .fig-esquema ul::before { height: 18px; }
   .fig-esquema ul::after, .fig-esquema li::before { display: none; }
-  .fig-tiempo { grid-template-columns: 1fr; }
+  .fig-tiempo { grid-template-columns: 1fr; gap: 0; }
   .fig-tiempo li { padding: 0 0 18px 28px; }
   .fig-tiempo li::before { top: 4px; bottom: -4px; left: 6px; right: auto; width: 3px; height: auto; }
   .fig-tiempo li::after { top: 4px; }

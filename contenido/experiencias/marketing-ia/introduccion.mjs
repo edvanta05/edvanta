@@ -25,7 +25,7 @@ export default {
     revista('referencias-inventadas-por-modelos-de-lenguaje', 2,
       'Mapa de colores con el porcentaje de referencias inventadas por tres modelos en diez temas. En unos temas no hay ninguna y en otros llega al 90 %.',
       'Cada fila es un tema médico y cada columna, un modelo. El azul oscuro marca más referencias que no existen. Mira la misma columna de arriba abajo: el modelo que acierta en un tema puede inventar casi todo en el siguiente [6]. Por eso no sirve decir «a mí nunca me ha fallado».',
-      'Recorte: solo el panel B.'),
+      'Recorte: solo el panel B'),
   ],
   activacion: [
     { pregunta: 'Piensa en lo que hiciste ayer en el trabajo. ¿Qué tarea te quitó más tiempo y menos cabeza?', respuesta: 'Guárdala. Casi siempre es una buena candidata para empezar: ordenar, resumir lo tuyo, preparar variantes o cambiar un formato.' },

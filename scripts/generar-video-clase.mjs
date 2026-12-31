@@ -71,8 +71,8 @@ const elementos = await pagina.evaluate(() => {
       if (orden) es.sort((x, y) => x.querySelector('i').textContent - y.querySelector('i').textContent);
       return es.map((e, i) => { [e, orden && lineas[i]].filter(Boolean).forEach((x) => x.setAttribute('data-paso', `${h}-${k}`)); k += 1; return { k: k - 1, texto: textoDe(e), dibujo: Boolean(orden) }; });
     };
-    return [grupo('.lm-et', true), grupo('.lm-dato'), grupo('.lm-mapa>ul>li'), grupo('.lm-puntos>li'), grupo('.lm-pasos>li'), grupo('.lm-comp>section'), grupo('.lm-frase'), grupo('.lm-nota'),
-      grupo('.lm-fig tbody tr')].filter((g) => g.length);
+    return [grupo('.lm-et', true), grupo('.lm-dato'), grupo('.lm-mapa>ul>li'), grupo('.lm-puntos>li'), grupo('.lm-pasos>li'), grupo('.lm-comp>section'), grupo('.lm-chat li'), grupo('.lm-frase'), grupo('.lm-nota'),
+      grupo('.lm-fig tbody tr'), grupo('.lm-fig .fig-flujo > li')].filter((g) => g.length);
   });
 });
 /** Las pausas de una grabación, para saber dónde termina de verdad cada frase. */

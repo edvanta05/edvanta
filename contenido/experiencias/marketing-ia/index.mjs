@@ -16,6 +16,7 @@ import delArticuloAlMensaje from './del-articulo-al-mensaje.mjs';
 import unaIdeaCuatroPiezas from './una-idea-cuatro-piezas.mjs';
 import revisarAntesDePublicar from './revisar-antes-de-publicar.mjs';
 import proyectoFinal from './proyecto-final.mjs';
+import { LAMINAS } from './laminas.mjs';
 import { conProcedimiento } from './procedimientos.mjs';
 
 export const CURSO = 'Curso de Marketing Farmacéutico con Inteligencia Artificial';
@@ -24,4 +25,4 @@ export const MIGRACION = '339_experiencias_marketing_ia.sql';
 export const CLASES = [
   introduccion, claudePasoAPaso, promptQueSirve, escucharAlCliente,
   delArticuloAlMensaje, unaIdeaCuatroPiezas, revisarAntesDePublicar, proyectoFinal,
-].map(conProcedimiento);
+].map(conProcedimiento).map((c, i) => ({ ...c, presentaciones: LAMINAS[i] }));

@@ -51,7 +51,7 @@ export default {
       { titulo: 'Preparar', icono: 'ClipboardList', nodos: ['Numerar', 'Quitar nombres', 'Guardar el original'] },
       { titulo: 'Clasificar', icono: 'Tag', nodos: ['Ocho categorías', 'Una prioridad', 'Marcar la duda'] },
       { titulo: 'Comprobar', icono: 'CheckCircle2', nodos: ['Muestra a mano', 'Contar acuerdos', 'Leer las dudas'] },
-      { titulo: 'Cuidar', icono: 'ShieldCheck', nodos: ['Efecto adverso', 'Farmacovigilancia', 'Hoy mismo'] },
+      { titulo: 'Cuidar', icono: 'ShieldCheck', nodos: ['Posible efecto adverso', 'Avisar hoy mismo'] },
       { titulo: 'Decidir', icono: 'Lightbulb', nodos: ['Una frase', 'Una cifra', 'Un límite'] },
     ],
   },

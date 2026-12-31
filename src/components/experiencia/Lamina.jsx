@@ -8,7 +8,7 @@
  * nada va escrito dentro de los dibujos.
  */
 import { useEffect, useRef, useState } from 'react';
-import { Check, X } from 'lucide-react';
+import { Check, Sparkles, X } from 'lucide-react';
 import { LICENCIAS } from '../../../api/lib/experiencia-piezas.js';
 import Figura from './Figura';
 import { iconoDe } from './iconos';
@@ -121,6 +121,24 @@ function Mapa({ mapa }) {
   );
 }
 
+/** Lo que se le pide a la IA y lo que contesta, en una ventana sin marca. */
+function Chat({ chat }) {
+  return (
+    <figure className="lm-chat">
+      <figcaption><i aria-hidden="true" /><i aria-hidden="true" /><i aria-hidden="true" /><b><T>{chat.titulo}</T></b></figcaption>
+      <ol>
+        {chat.mensajes.map((m) => (
+          <li key={m.texto} data-de={m.de}>
+            <span className="lm-chat__de">{m.de === 'tu' ? 'Tú' : <><Sparkles aria-hidden="true" strokeWidth={2.4} />La IA</>}</span>
+            <p><T>{m.texto}</T></p>
+          </li>
+        ))}
+      </ol>
+      {chat.pie && <p className="lm-chat__pie"><T>{chat.pie}</T></p>}
+    </figure>
+  );
+}
+
 /** Referencias escritas completas, para la hoja impresa y la pestaña aparte. */
 function Pie({ s, imagen, fuentes, impresa }) {
   if (!s.ilustracion && !imagen && !impresa) return null;
@@ -147,20 +165,22 @@ export default function Lamina({ s, rotulo, imagen = null, figura = null, mapa =
   // Más de cuatro pasos, o pasos largos, van en dos filas.
   const enDos = s.puntos.length > 4 || (s.puntos.length === 4 && s.puntos.some((t) => t.length > 45));
   const pasos = s.pasos && <ol className="lm-pasos" style={{ '--n': enDos ? Math.ceil(s.puntos.length / 2) : s.puntos.length }}>{s.puntos.map((t, i) => <li key={t} style={{ '--c': `var(--lm-p${i % 4})` }}><i aria-hidden="true">{i + 1}</i><span><T>{t}</T></span></li>)}</ol>;
+  // Si la figura se llama igual que la lámina, su título no se escribe dos veces.
+  const repite = figura && figura.titulo === s.titulo.replaceAll('**', '');
   const visual = (
     <>
       {s.ilustracion && !etiquetas.length && (
         <div className="lm-foto" style={{ '--r': s.ilustracion.ancho / s.ilustracion.alto }}><img src={s.ilustracion.src} alt={s.ilustracion.alt} width={s.ilustracion.ancho} height={s.ilustracion.alto} loading="lazy" decoding="async" draggable={false} /></div>
       )}
       {imagen && <figure className="lm-real"><img src={imagen.src} alt={imagen.alt} width={imagen.ancho} height={imagen.alto} loading="lazy" decoding="async" draggable={false} /></figure>}
-      {figura && <div className="lm-fig"><Figura figura={sinCita(figura)} numero={0} /></div>}
+      {figura && <div className={`lm-fig${repite ? ' lm-sin-titulo' : ''}`}><Figura figura={sinCita(figura)} numero={0} /></div>}
     </>
   );
   const frase = s.frase && <blockquote className="lm-frase"><T>{s.frase}</T></blockquote>;
   const dicho = (
     <>
       {s.dato && <p className="lm-dato"><b className={s.dato.valor.length > 7 ? 'lm-largo' : undefined}><T>{s.dato.valor}</T></b><span><T>{s.dato.texto}</T></span></p>}
-      {textos && <ul className="lm-puntos">{s.puntos.map((t, i) => <li key={t} style={{ '--c': `var(--lm-${i % 5})` }}><Check aria-hidden="true" strokeWidth={3.2} /><span><T>{t}</T></span></li>)}</ul>}
+      {textos && <ul className="lm-puntos">{s.puntos.map((t, i) => <li key={t} style={{ '--c': s.marca === 'no' ? 'var(--lm-2)' : `var(--lm-${i % 5})` }}>{s.marca === 'no' ? <X aria-hidden="true" strokeWidth={3.2} /> : <Check aria-hidden="true" strokeWidth={3.2} />}<span><T>{t}</T></span></li>)}</ul>}
       {s.pasos && alLado && pasos}
     </>
   );
@@ -177,7 +197,8 @@ export default function Lamina({ s, rotulo, imagen = null, figura = null, mapa =
         <div className="lm-cu">
           {etiquetas.length > 0 && <Escena ilustracion={s.ilustracion} etiquetas={etiquetas} />}
           {s.mapa && mapa && <Mapa mapa={mapa} />}
-          {junto ? <div className={`lm-dos${figura ? ' lm-dos-fig' : ''}`}><div className="lm-visual">{visual}</div><div className="lm-dicho">{dicho}{frase}</div></div> : <>{alLado && <div className="lm-visual">{visual}</div>}{pasos}{dicho}</>}
+          {junto ? <div className={`lm-dos${figura ? ' lm-dos-fig' : ''}${s.ancha ? ' lm-ancha' : ''}${s.pasos && s.puntos.length > 4 ? ' lm-dos-pasos' : ''}`}><div className="lm-visual">{visual}</div><div className="lm-dicho">{dicho}{frase}</div></div> : <>{alLado && <div className="lm-visual">{visual}</div>}{pasos}{dicho}</>}
+          {s.chat && <Chat chat={s.chat} />}
           {s.compara && (
             <div className="lm-comp" data-neutra={s.neutra || undefined}>
               {s.compara.map((c, i) => (

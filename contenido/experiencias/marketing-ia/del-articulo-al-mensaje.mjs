@@ -26,7 +26,7 @@ export default {
     revista('loratadina-montelukast-bosque', 3,
       'Gráfico de bosque con 16 comparaciones. El rombo del final está a la izquierda del cero, del lado de loratadina con montelukast.',
       'Cada raya es un estudio y el rombo es el promedio. Está a la izquierda, del lado de «loratadina con montelukast». A la derecha quedaría la loratadina sola [3]. El dibujo dice, sin palabras, por qué la frase de Edilson no sirve.',
-      'Recorte: solo el panel A.'),
+      'Recorte: solo el panel A'),
   ],
   activacion: [
     { pregunta: '¿Alguna vez citaste un estudio leyendo solo el título? ¿Qué te faltó mirar?', respuesta: 'Casi todos lo hemos hecho. Lo que suele faltar es con qué se comparó y en quiénes.' },

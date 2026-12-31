@@ -11,6 +11,13 @@ export const REGLAS = [
   // La sigla entre paréntesis repite lo que se acaba de decir.
   [/hemoglobina glicosilada \(HbA1c\)/gi, 'hemoglobina glicosilada'],
   [/tasa de filtración glomerular \(TFG\)/gi, 'tasa de filtración glomerular'],
+  // Nombres en inglés que la voz lee en español.
+  [/\bclaude\.ai\b/gi, 'clod punto ei ai'],
+  [/\bClaude\b/g, 'Clod'],
+  [/\bJhon\b/g, 'Yon'],
+  [/\bGemini Notebook\b/g, 'Yéminai Nóutbuk'],
+  [/\bNew Project\b/g, 'Niú Próyect'],
+  [/\bProjects\b/g, 'Próyects'],
   // Unidades, de la más larga a la más corta.
   [/ml\/min\/1,73\s?m²/gi, 'mililitros por minuto por uno coma setenta y tres metros cuadrados'],
   [/\bmg\/dl\b/gi, 'miligramos por decilitro'],

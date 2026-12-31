@@ -22,7 +22,7 @@ export default {
     revista('rinitis-o-resfriado-en-la-farmacia', 0,
       'Esquema para farmacias: a la derecha el resfriado, sin picazón y de 5 a 10 días; en el centro la rinitis alérgica; a la izquierda, señales para remitir.',
       'Un esquema para farmacias. En el centro, la rinitis alérgica: secreción, estornudos, picazón, y puede durar meses. A la derecha, el resfriado: de 5 a 10 días y sin picazón. A la izquierda, señales para mandar al médico, como dolor en la cara o sangrado repetido [1]. De aquí sale la frase de toda la campaña.',
-      'Recorte: solo la parte superior.'),
+      'Recorte: solo la parte superior'),
     revista('imagenes-de-ia-con-estigma', 4,
       'Cuatro imágenes hechas con IA sobre salud mental: un corredor oscuro con rejas, una sala fría, un dibujo alegre de flores y una escena de reanimación.',
       'Cuatro imágenes que hizo una IA al pedirle escenas sobre enfermedad mental y su tratamiento. Mira la primera: rejas, cadenas y una persona sola. Nadie pidió eso. La herramienta repitió el prejuicio que encontró en otras imágenes [5]. Con «persona alérgica» o «paciente pobre» pasa algo parecido.'),

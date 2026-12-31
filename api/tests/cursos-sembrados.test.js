@@ -209,15 +209,19 @@ describe('cursos de la Escuela de Habilidades Blandas', () => {
 
 // Escuela de Marketing y Comunicación Farmacéutica (250): cinco cursos de
 // cuatro unidades y tres clases. Las clases escritas con la plantilla
-// llegan en las migraciones 251 en adelante.
+// llegan en las migraciones 251 en adelante. El sexto, de marketing con
+// inteligencia artificial (338), tiene ocho clases y se queda en borrador
+// hasta que Karla lo apruebe.
+const CON_IA = 'Curso de Marketing Farmacéutico con Inteligencia Artificial';
 describe('cursos de la Escuela de Marketing y Comunicación Farmacéutica', () => {
   let cursos;
 
   beforeAll(async () => {
     cursos = (await pglite.query(
       `SELECT id, title, status, category, certificate_price FROM aula_courses
-        WHERE area = 'Marketing Farmacéutico' AND kind = 'edvanta' AND deleted_at IS NULL
+        WHERE area = 'Marketing Farmacéutico' AND kind = 'edvanta' AND deleted_at IS NULL AND title <> $1
         ORDER BY id`,
+      [CON_IA],
     )).rows;
   });
 
@@ -284,7 +288,7 @@ describe('las categorías con las que se agrupan', () => {
     expect(porArea['Asuntos Regulatorios']).toBe(21);  // 10 + 10 + el que ya existía
     expect(porArea['Farmacología']).toBe(16);          // 12 de farmacología + 4 de farmacoterapia
     expect(porArea['Habilidades Blandas']).toBe(10);   // la escuela de la migración 075
-    expect(porArea['Marketing Farmacéutico']).toBe(5); // los primeros cinco de la escuela (250)
+    expect(porArea['Marketing Farmacéutico']).toBe(6); // los primeros cinco de la escuela (250) y el de inteligencia artificial (338)
     expect(porArea['Visita Médica por Producto']).toBe(9); // un curso por producto para visitadores (277)
     expect(porArea['Mi Tratamiento']).toBe(9);             // su curso hermano para pacientes (277)
     // Autocuidado de la tiroides se queda fuera a propósito: es para
@@ -428,7 +432,8 @@ describe('publicación aprobada al arrancar', () => {
     const POR_PRODUCTO = `COALESCE(area, '') IN ('Visita Médica por Producto', 'Mi Tratamiento')`;
     const [{ total }] = (await pglite.query(
       `SELECT count(*)::int AS total FROM aula_courses
-        WHERE kind = 'edvanta' AND deleted_at IS NULL AND NOT ${POR_PRODUCTO}`,
+        WHERE kind = 'edvanta' AND deleted_at IS NULL AND NOT ${POR_PRODUCTO} AND title <> $1`,
+      [CON_IA],
     )).rows;
     expect(total).toBeGreaterThanOrEqual(20);
     const hechos = await publicarAprobados(db);
@@ -448,10 +453,13 @@ describe('publicación aprobada al arrancar', () => {
          FROM aula_courses c
          JOIN aula_course_versions v ON v.id = c.current_version_id
          LEFT JOIN public_slugs s ON s.entity = 'aula' AND s.entity_id = c.id AND s.is_current
-        WHERE c.kind = 'edvanta' AND c.area = 'Marketing Farmacéutico' AND c.deleted_at IS NULL`,
+        WHERE c.kind = 'edvanta' AND c.area = 'Marketing Farmacéutico' AND c.deleted_at IS NULL AND c.title <> $1`,
+      [CON_IA],
     );
     expect(marketing).toHaveLength(5);
     expect(marketing.every((r) => r.status === 'publicado' && r.version_number === 1 && r.clases === 12)).toBe(true);
+    const { rows: [conIa] } = await pglite.query("SELECT status FROM aula_courses WHERE title = $1 AND kind = 'edvanta' AND deleted_at IS NULL", [CON_IA]);
+    expect(conIa.status).toBe('borrador');
     // Su dirección es la que los marca sin revisar: si cambiara, sus clases
     // dirían «Verificada por Karla» sin que ella las haya leído.
     expect(marketing.filter((r) => !REESCRITOS_SIN_REVISAR.has(r.slug)).map((r) => r.slug)).toEqual([]);
