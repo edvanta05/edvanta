@@ -57,7 +57,7 @@ Si buscas algo más flexible, el [déficit calórico](/articulos/deficit-caloric
 **Consulta antes si:**
 
 - **Tienes diabetes.** El mayor riesgo es una baja de azúcar, sobre todo con insulina, sulfonilureas o glinidas. En la diabetes tipo 1 el riesgo es mayor, porque bajar demasiado la insulina puede causar una cetoacidosis [3]. En la tipo 2, los pocos estudios que hay sugieren que comer en menos horas puede ser seguro, **siempre que se vigilen y ajusten los medicamentos** [4].
-- **Tomas dapagliflozina, empagliflozina o diuréticos.** Hacen perder líquido, y con el ayuno te puedes deshidratar [3].
+- **Tomas dapagliflozina, empagliflozina o diuréticos.** Hacen perder líquido, y con el ayuno te puedes deshidratar [3]. Además, con las dos primeras, comer muy poco aumenta el riesgo de cetoacidosis, a veces sin que el azúcar esté muy alto [5].
 - **Tuviste un infarto o un derrame hace poco.** Una baja de presión por falta de líquido es peligrosa [3].
 - **Tienes enfermedad renal o cálculos,** o tomas pastillas que van con comida.
 - **Eres mayor de 70 años** o has perdido fuerza.
@@ -73,7 +73,7 @@ Los primeros días son comunes el hambre, la irritabilidad, el dolor de cabeza, 
 **Si tienes diabetes y sientes temblor, sudor frío, hambre intensa o confusión:**
 
 1. Deja el ayuno ya. Mídete el azúcar si puedes, sin perder tiempo.
-2. Toma media taza de jugo o media lata de gaseosa que **no** sea dietética [5].
+2. Toma media taza de jugo o media lata de gaseosa que **no** sea dietética [6].
 3. Vuelve a medirte a los 15 minutos y repite si sigue baja.
 4. Cuando mejores, come algo y avisa a tu médico.
 
@@ -83,7 +83,7 @@ Los primeros días son comunes el hambre, la irritabilidad, el dolor de cabeza, 
 
 ### Cuando el problema es la relación con la comida
 
-En un estudio con 491 adultos, quienes ayunaban tenían más señales de trastorno alimentario ocho meses después [6]. No prueba que el ayuno las cause, pero es un aviso.
+En un estudio con 491 adultos, quienes ayunaban tenían más señales de trastorno alimentario ocho meses después [7]. No prueba que el ayuno las cause, pero es un aviso.
 
 **Busca ayuda si** piensas en comida todo el día, comes hasta sentirte mal al romper el ayuno, vomitas o te castigas con más horas. Habla con tu médico o con psicología. Si tienes ideas de hacerte daño, llama a la línea 106 donde exista, o al 123.
 
@@ -103,7 +103,7 @@ Negro y sin azúcar, casi no aporta calorías. Con leche, azúcar o panela, sí 
 
 ### ¿Es mejor saltarse el desayuno o la cena?
 
-En una revisión de ensayos, comer más temprano se relacionó con una pérdida de peso algo mayor [7]. La diferencia fue pequeña: elige lo que se acomode a tu trabajo y a tu familia.
+En una revisión de ensayos, comer más temprano se relacionó con una pérdida de peso algo mayor [8]. La diferencia fue pequeña: elige lo que se acomode a tu trabajo y a tu familia.
 
 ### ¿Voy a perder músculo?
 
@@ -123,6 +123,7 @@ Sola rara vez baja demasiado el azúcar [3], pero no te saltes tomas para acomod
 2. Semnani-Azad Z, Khan TA, Chiavaroli L, Chen V, Bhatt HA, Chen A, et al. Intermittent fasting strategies and their effects on body weight and other cardiometabolic risk factors: systematic review and network meta-analysis of randomised clinical trials. BMJ. 2025;389:e082007. doi: [10.1136/bmj-2024-082007](https://doi.org/10.1136/bmj-2024-082007). PMID: [40533200](https://pubmed.ncbi.nlm.nih.gov/40533200/).
 3. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Fasting safely with diabetes [Internet]. Bethesda (MD): NIDDK [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/fasting-safely-with-diabetes)
 4. Uldal S, Clemmensen KKB, Persson F, Færch K, Quist JS. Is Time-Restricted Eating Safe in the Treatment of Type 2 Diabetes?-A Review of Intervention Studies. Nutrients. 2022;14(11). doi: [10.3390/nu14112299](https://doi.org/10.3390/nu14112299). PMID: [35684097](https://pubmed.ncbi.nlm.nih.gov/35684097/).
-5. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Concentración baja de glucosa en la sangre (hipoglucemia) [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia)
-6. He J, Chen X, Cui T, Xiao Y, Barnhart WR, Wang Y, et al. Engagement in Intermittent Fasting is Prospectively Associated With Higher Body Mass Index, Higher Eating Disorder Psychopathology, and Lower Intuitive Eating in Chinese Adults. Int J Eat Disord. 2025;58(1):225-237. doi: [10.1002/eat.24322](https://doi.org/10.1002/eat.24322). PMID: [39530408](https://pubmed.ncbi.nlm.nih.gov/39530408/).
-7. Liu HY, Eso AA, Cook N, O'Neill HM, Albarqouni L. Meal Timing and Anthropometric and Metabolic Outcomes: A Systematic Review and Meta-Analysis. JAMA Netw Open. 2024;7(11):e2442163. doi: [10.1001/jamanetworkopen.2024.42163](https://doi.org/10.1001/jamanetworkopen.2024.42163). PMID: [39485353](https://pubmed.ncbi.nlm.nih.gov/39485353/).
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Jardiance 10 mg comprimidos recubiertos con película (empagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html)
+6. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Concentración baja de glucosa en la sangre (hipoglucemia) [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia)
+7. He J, Chen X, Cui T, Xiao Y, Barnhart WR, Wang Y, et al. Engagement in Intermittent Fasting is Prospectively Associated With Higher Body Mass Index, Higher Eating Disorder Psychopathology, and Lower Intuitive Eating in Chinese Adults. Int J Eat Disord. 2025;58(1):225-237. doi: [10.1002/eat.24322](https://doi.org/10.1002/eat.24322). PMID: [39530408](https://pubmed.ncbi.nlm.nih.gov/39530408/).
+8. Liu HY, Eso AA, Cook N, O'Neill HM, Albarqouni L. Meal Timing and Anthropometric and Metabolic Outcomes: A Systematic Review and Meta-Analysis. JAMA Netw Open. 2024;7(11):e2442163. doi: [10.1001/jamanetworkopen.2024.42163](https://doi.org/10.1001/jamanetworkopen.2024.42163). PMID: [39485353](https://pubmed.ncbi.nlm.nih.gov/39485353/).

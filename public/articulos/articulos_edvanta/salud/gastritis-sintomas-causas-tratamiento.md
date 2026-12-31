@@ -60,7 +60,7 @@ Tres cosas hacen la diferencia:
 
 1. Toma **todas** las dosis, aunque te sientas mejor. Dejarlo antes puede volver resistente a la bacteria [8].
 2. Hazte la prueba de control al menos 4 semanas después de terminar [8]. Sentirse bien no prueba que se fue.
-3. Si te formularon bismuto, las heces pueden ponerse oscuras y es inofensivo [9]. Pero si son pegajosas y huelen muy mal, o te sientes mareado, ve a urgencias.
+3. Si te formularon bismuto, las heces pueden ponerse oscuras y es inofensivo [9]. Pero si son pegajosas y huelen muy mal, o te sientes mareado, ve a urgencias. Avisa antes de tomarlo si eres alérgico a la aspirina, usas anticoagulantes, estás en embarazo o tienes enfermedad de los riñones [9].
 
 Eliminarla también reduce el riesgo de cáncer de estómago: en ocho ensayos con personas sanas bajó alrededor de un tercio [10].
 

@@ -78,7 +78,7 @@ Se piensa en él cuando las crisis son frecuentes o te quitan días de trabajo, 
 - **Los de siempre:** propranolol, topiramato o amitriptilina [2]. Se escogen según tus otras enfermedades.
 - **Los dirigidos al CGRP**, una sustancia que participa en la migraña. La Sociedad Americana de Cefalea los considera desde 2024 una primera opción [7]; la guía británica los reserva para cuando han fallado tres preventivos [2]. En Colombia tienen registro vigente del INVIMA el galcanezumab, el atogepant y el rimegepant [8]. Tener registro no significa que tu EPS los entregue sin requisitos: pregúntalo en la consulta.
 
-**Si puedes quedar en embarazo, dilo antes de empezar.** El topiramato puede dañar al bebé [9]. Si ya lo tomas y quedaste en embarazo, llama a tu médico de inmediato y no lo suspendas antes de hablar con él [9].
+**Si puedes quedar en embarazo, dilo antes de empezar.** El topiramato puede dañar al bebé y restarles efecto a las pastillas, parches, anillos e inyecciones anticonceptivas [9]. Si ya lo tomas y quedaste en embarazo, llama a tu médico de inmediato y no lo suspendas antes de hablar con él [9].
 
 ## Migraña con aura y anticonceptivos
 

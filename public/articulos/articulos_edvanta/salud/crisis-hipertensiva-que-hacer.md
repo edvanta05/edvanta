@@ -1,4 +1,4 @@
-Si tu presión marca 180/120 o más, siéntate, espera 5 minutos y mide otra vez [1]. Si sigue alta y tienes dolor de pecho, falta de aire, debilidad, problemas para hablar o ver, o un dolor de cabeza intenso y repentino, **llama al 123 ya**. Si sigue alta pero te sientes bien, habla con tu médico hoy mismo [1].
+Si tu presión marca 180/120 o más y tienes dolor de pecho, falta de aire, debilidad, problemas para hablar o ver, o un dolor de cabeza intenso y repentino, **llama al 123 ya**, sin esperar a medirla otra vez. Si te sientes bien, siéntate, espera 5 minutos y repite la medida. Si sigue alta, habla con tu médico hoy mismo [1].
 
 > **En resumen**
 >
@@ -22,7 +22,7 @@ Con la presión muy alta, basta **una** de estas señales [1,3,4]:
 
 No manejes tú. Mientras llega la ayuda, quédate sentado, no comas ni tomes nada nuevo y ten a la mano la lista de tus medicamentos.
 
-**Si estás embarazada o tuviste a tu bebé hace pocas semanas**, no esperes a llegar a 180. Con 140/90 o más y dolor de cabeza fuerte, cambios en la visión, dolor en la parte alta del abdomen o falta de aire, ve a urgencias de inmediato: puede ser preeclampsia [5]. Lo explicamos en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+**Si estás embarazada o tuviste a tu bebé hace pocas semanas**, no esperes a llegar a 180. Con 140/90 o más y dolor de cabeza fuerte, cambios en la visión, dolor en la parte alta del abdomen o falta de aire, ve a urgencias de inmediato: puede ser preeclampsia [5]. Si pasa de 160/110, es una emergencia aunque te sientas bien [6]. Lo explicamos en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
 
 ## Qué hacer paso a paso
 
@@ -38,20 +38,20 @@ No te midas cada cinco minutos. La angustia también sube la presión.
 ## Lo que no debes hacer
 
 - **Nada debajo de la lengua.** Durante años se usó el nifedipino así. Se abandonó porque causó derrames, infartos, caídas graves de la presión y muertes [2].
-- **No tomes dosis dobles ni pastillas de otra persona.** El [amlodipino](/articulos/amlodipino-para-que-sirve), por ejemplo, no tiene seguridad ni eficacia demostradas en estas crisis [6].
+- **No tomes dosis dobles ni pastillas de otra persona.** El [amlodipino](/articulos/amlodipino-para-que-sirve), por ejemplo, no tiene seguridad ni eficacia demostradas en estas crisis [7].
 - **No confíes en ajo, limón ni infusiones** para bajarla en el momento. Solo retrasan la ayuda.
 
 ## ¿Qué es una crisis hipertensiva?
 
-Es una subida muy grande de la presión, por lo general a 180/120 mmHg o más. Lo que define la urgencia es si está dañando un órgano, como el corazón, el cerebro, los riñones o los ojos [7].
+Es una subida muy grande de la presión, por lo general a 180/120 mmHg o más. Lo que define la urgencia es si está dañando un órgano, como el corazón, el cerebro, los riñones o los ojos [8].
 
 | | Emergencia hipertensiva | Presión muy alta sin daño |
 | --- | --- | --- |
 | Síntomas | Sí: los de la lista de arriba | No, o solo malestar leve |
 | Dónde se atiende | Hospital | Consulta, el mismo día |
-| Cómo se baja | Medicamentos por vena, con vigilancia [7] | Pastillas y controles |
+| Cómo se baja | Medicamentos por vena, con vigilancia [8] | Pastillas y controles |
 
-¿Por qué no ir siempre al hospital? En un estudio con más de 58.000 personas con presión muy alta y sin síntomas, quienes fueron enviadas al hospital no tuvieron menos infartos ni derrames que quienes se trataron en consulta [8].
+¿Por qué no ir siempre al hospital? Un estudio comparó a 426 personas con presión muy alta y sin síntomas que fueron enviadas al hospital con 852 parecidas que volvieron a casa. A los seis meses, la proporción con problemas graves del corazón o el cerebro fue la misma: menos de 1 de cada 100 [9].
 
 ![Dos fotografías del fondo del ojo, anaranjadas. En ambas, el disco del nervio se ve borroso y hay depósitos claros en forma de estrella.](/img/clases/retina-inflamada-por-presion-muy-alta.webp)
 
@@ -59,16 +59,16 @@ Es una subida muy grande de la presión, por lo general a 180/120 mmHg o más. L
 
 ## ¿Por qué sube tanto la presión?
 
-- **Dejar los medicamentos** o tomarlos de forma irregular. Es de las causas más comunes [9].
-- **Tomar mucho alcohol** [9].
-- **Calmantes como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve)**, los corticoides y algunos antidepresivos [10]. También los descongestionantes para la gripa [11]. Si te los formularon, no los suspendas sin preguntar.
-- **Cocaína, metanfetamina** y otros estimulantes [11].
+- **Dejar los medicamentos** o tomarlos de forma irregular. Es de lo que más se asocia con estas crisis [10].
+- **Tomar mucho alcohol** [10].
+- **Calmantes como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve)**, los corticoides y algunos antidepresivos [11]. También los descongestionantes para la gripa [12]. Si te los formularon, no los suspendas sin preguntar.
+- **Cocaína, metanfetamina** y otros estimulantes [12].
 - **Enfermedades de los riñones** [4].
 - **Preeclampsia** en el embarazo [4].
 
 ## Qué pasa en el hospital
 
-El equipo busca si hay daño: examen físico, sangre, orina, electrocardiograma, fondo de ojo y, según el caso, una imagen del tórax o del cerebro [4]. Si hay una emergencia, bajan la presión con medicamentos por vena y vigilancia continua [7]. Bien tratada, muchas veces se controla sin dejar daño permanente [4].
+El equipo busca si hay daño: examen físico, sangre, orina, electrocardiograma, fondo de ojo y, según el caso, una imagen del tórax o del cerebro [4]. Si hay una emergencia, bajan la presión con medicamentos por vena y vigilancia continua [8]. Bien tratada, muchas veces se controla sin dejar daño permanente [4].
 
 ## Cómo evitar que se repita
 
@@ -115,9 +115,10 @@ El [caso clínico de crisis hipertensiva](/casos-clinicos/crisis-hipertensiva) e
 3. Organización Mundial de la Salud. Hipertensión [Internet]. Ginebra: OMS; 25 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/hypertension)
 4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Hipertensión maligna; [revisado el 1 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000491.htm)
 5. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Preeclampsia; [revisado el 29 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000898.htm)
-6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: amlodipino cinfa 5 mg comprimidos [Internet]. Madrid: AEMPS; jul 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)
-7. Bress AP, Anderson TS, Flack JM, Ghazi L, Hall ME, Laffer CL, et al. The Management of Elevated Blood Pressure in the Acute Care Setting: A Scientific Statement From the American Heart Association. Hypertension. 2024;81(8):e94-e106. doi: [10.1161/HYP.0000000000000238](https://doi.org/10.1161/HYP.0000000000000238). PMID: [38804130](https://pubmed.ncbi.nlm.nih.gov/38804130/).
-8. Patel KK, Young L, Howell EH, Hu B, Rutecki G, Thomas G, et al. Characteristics and Outcomes of Patients Presenting With Hypertensive Urgency in the Office Setting. JAMA Intern Med. 2016;176(7):981-8. doi: [10.1001/jamainternmed.2016.1509](https://doi.org/10.1001/jamainternmed.2016.1509). PMID: [27294333](https://pubmed.ncbi.nlm.nih.gov/27294333/).
-9. Adal O, Kebede N, Delie AM, Bogale EK, Anagaw TF, Tiruneh MG, et al. Hypertensive crisis and its predictors in Africa: Systematic review and meta-analysis, 2024. Int J Cardiol Cardiovasc Risk Prev. 2024;21:200285. doi: [10.1016/j.ijcrp.2024.200285](https://doi.org/10.1016/j.ijcrp.2024.200285). PMID: [38828464](https://pubmed.ncbi.nlm.nih.gov/38828464/).
-10. Wallbach M, Lach N, Stock J, Hiller H, Mavropoulou E, Chavanon ML, et al. Direct assessment of adherence and drug interactions in patients with hypertensive crisis-A cross-sectional study in the Emergency Department. J Clin Hypertens (Greenwich). 2019;21(1):55-63. doi: [10.1111/jch.13448](https://doi.org/10.1111/jch.13448). PMID: [30515967](https://pubmed.ncbi.nlm.nih.gov/30515967/).
-11. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: causas y factores de riesgo [Internet]. Bethesda (MD): NHLBI; actualizado el 22 may 2024 [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/causas)
+6. National Heart, Lung, and Blood Institute (NHLBI). Embarazo y presión arterial alta [Internet]. Bethesda (MD): NHLBI [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/embarazo)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: amlodipino cinfa 5 mg comprimidos [Internet]. Madrid: AEMPS; jul 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)
+8. Bress AP, Anderson TS, Flack JM, Ghazi L, Hall ME, Laffer CL, et al. The Management of Elevated Blood Pressure in the Acute Care Setting: A Scientific Statement From the American Heart Association. Hypertension. 2024;81(8):e94-e106. doi: [10.1161/HYP.0000000000000238](https://doi.org/10.1161/HYP.0000000000000238). PMID: [38804130](https://pubmed.ncbi.nlm.nih.gov/38804130/).
+9. Patel KK, Young L, Howell EH, Hu B, Rutecki G, Thomas G, et al. Characteristics and Outcomes of Patients Presenting With Hypertensive Urgency in the Office Setting. JAMA Intern Med. 2016;176(7):981-8. doi: [10.1001/jamainternmed.2016.1509](https://doi.org/10.1001/jamainternmed.2016.1509). PMID: [27294333](https://pubmed.ncbi.nlm.nih.gov/27294333/).
+10. Adal O, Kebede N, Delie AM, Bogale EK, Anagaw TF, Tiruneh MG, et al. Hypertensive crisis and its predictors in Africa: Systematic review and meta-analysis, 2024. Int J Cardiol Cardiovasc Risk Prev. 2024;21:200285. doi: [10.1016/j.ijcrp.2024.200285](https://doi.org/10.1016/j.ijcrp.2024.200285). PMID: [38828464](https://pubmed.ncbi.nlm.nih.gov/38828464/).
+11. Wallbach M, Lach N, Stock J, Hiller H, Mavropoulou E, Chavanon ML, et al. Direct assessment of adherence and drug interactions in patients with hypertensive crisis-A cross-sectional study in the Emergency Department. J Clin Hypertens (Greenwich). 2019;21(1):55-63. doi: [10.1111/jch.13448](https://doi.org/10.1111/jch.13448). PMID: [30515967](https://pubmed.ncbi.nlm.nih.gov/30515967/).
+12. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: causas y factores de riesgo [Internet]. Bethesda (MD): NHLBI; actualizado el 22 may 2024 [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/causas)

@@ -4,7 +4,7 @@ Ningún alimento baja la presión alta por sí solo. Lo que sí funciona es una 
 >
 > - El primer cambio es la sal: menos de una cucharadita al día, contando la que ya traen los alimentos.
 > - Mucha está escondida en cubos de caldo, embutidos, pan, queso y paquetes.
-> - Plátano, fríjol, papaya y verduras aportan potasio, que ayuda. **Si tiene enfermedad renal o toma losartán, enalapril o espironolactona, pregunte antes de aumentarlo.**
+> - Plátano, fríjol, papaya y verduras aportan potasio, que ayuda. **Si tiene enfermedad renal o toma losartán, enalapril, espironolactona u otro medicamento de esos grupos, pregunte antes de aumentarlo.**
 > - La sal «dietética» con potasio no es para todos.
 > - **Presión de 180/120 o más con dolor en el pecho, ahogo, debilidad de un lado o problemas para hablar o ver: llame al 123.**
 
@@ -72,7 +72,7 @@ Si tiene diabetes, reparta las harinas y las frutas con ayuda de una nutricionis
 
 El potasio ayuda a compensar el sodio. Está en frutas, verduras, papa, plátano, aguacate y leguminosas.
 
-**Pero los riñones son los que eliminan el que sobra.** Si no trabajan bien, o si toma [losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve) o espironolactona, el potasio puede subir demasiado y alterar el ritmo del corazón. No tiene que dejar las frutas por su cuenta. Pida un examen de potasio y creatinina, y pregunte cuánto puede comer.
+**Pero los riñones son los que eliminan el que sobra.** Si no trabajan bien, o si toma [losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve), espironolactona u otro de esos grupos, como el valsartán, el potasio puede subir demasiado y alterar el ritmo del corazón. No tiene que dejar las frutas por su cuenta. Pida un examen de potasio y creatinina, y pregunte cuánto puede comer.
 
 ### La sal con potasio o «sal dietética»
 

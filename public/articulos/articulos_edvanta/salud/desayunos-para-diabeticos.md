@@ -33,7 +33,7 @@ Son ideas generales. Si tienes enfermedad de los riñones, el potasio, el fósfo
 
 ### Por qué funcionan
 
-**Menos carbohidratos en la mañana.** En un ensayo de tres meses con 121 personas con diabetes tipo 2, un desayuno bajo en carbohidratos dejó el azúcar más estable durante el día que uno bajo en grasa. La diferencia en la hemoglobina glicosilada fue pequeña [1].
+**Menos carbohidratos en la mañana.** En un ensayo de tres meses con 121 personas con diabetes tipo 2, un desayuno bajo en carbohidratos dejó el azúcar más estable durante el día que uno bajo en grasa. La diferencia en la hemoglobina glicosilada fue pequeña y pudo deberse al azar [1].
 
 **Fríjoles con el arroz.** En personas con diabetes tipo 2, el azúcar subió menos con arroz y fríjoles que con arroz solo, para la misma cantidad de carbohidratos [4]. El calentado puede ser buena idea si mandan los fríjoles.
 
@@ -53,7 +53,7 @@ Los empaques que dicen «sin azúcar añadida» también pueden tener muchos car
 
 Mide tu azúcar antes de desayunar y otra vez 1 a 2 horas después de comer. Para la mayoría de los adultos, la referencia es menos de 180 mg/dL en esa segunda medida [7]. Tu meta puede ser distinta: pregúntala.
 
-Si sube mucho, no cambies la dosis de tus medicamentos por tu cuenta. Prueba con menos carbohidrato, repite la medida otro día y lleva los datos a tu control.
+Si sube mucho, no cambies la dosis de tus medicamentos por tu cuenta. Prueba con menos carbohidrato, repite la medida otro día y lleva los datos a tu control. Si usas insulina o pastillas como la glibenclamida, pregunta antes de reducirlo: el azúcar puede bajar demasiado.
 
 Si amaneces con el azúcar alto aunque no hayas comido, no es tu culpa. En la madrugada el cuerpo suele subirla, y se llama fenómeno del alba [8]. Cuéntalo en la consulta.
 

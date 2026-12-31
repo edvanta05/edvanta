@@ -83,7 +83,7 @@ En un estudio con 6.628 colombianos de 35 a 70 años, casi 9 de cada 10 tenían 
 2. **Pregunta por tu riesgo y tu meta de LDL.** Pide que te la escriban.
 3. **Pregunta si hay una causa por tratar:** tiroides, azúcar, riñón o un medicamento.
 4. **Empieza por la comida.** Aquí están los [alimentos que ayudan a bajarlo](/articulos/alimentos-para-bajar-el-colesterol).
-5. **Si te formulan una estatina, no la dejes cuando el examen salga bien.** Salió bien porque la tomas. En la guía de [tratamiento y medicamentos](/articulos/colesterol-alto-sintomas-tratamiento-y-medicamentos) se explica cuándo se usa cada una.
+5. **Si te formulan una estatina, no la dejes cuando el examen salga bien.** Salió bien porque la tomas. Si estás en embarazo o lo planeas, avísale cuanto antes a tu médico. En la guía de [tratamiento y medicamentos](/articulos/colesterol-alto-sintomas-tratamiento-y-medicamentos) se explica cuándo se usa cada una.
 
 Los suplementos para «limpiar las arterias» no reemplazan nada de lo anterior.
 

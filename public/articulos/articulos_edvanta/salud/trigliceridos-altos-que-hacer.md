@@ -64,7 +64,7 @@ Si los tuyos son muy altos, tus hijos y hermanos también deberían preguntar po
 
 Depende de tu cifra y de tu riesgo del corazón.
 
-- **Estatinas.** Son la base para proteger el corazón cuando los triglicéridos están entre 150 y 499 y tu riesgo es alto. Los bajan un poco, pero sobre todo previenen infartos [2].
+- **Estatinas.** Son la base para proteger el corazón cuando los triglicéridos están entre 150 y 499 y tu riesgo es alto. Los bajan un poco, pero sobre todo previenen infartos [2]. Si estás en embarazo o lo planeas, avisa de inmediato: por lo general se suspenden [2].
 - **Fibratos.** Se usan cuando siguen muy altos, para evitar la pancreatitis. Sumarlos a una estatina de rutina no ha demostrado proteger más el corazón [2].
 - **Omega-3 con fórmula.** También se usan con cifras muy altas [2]. En personas con alto riesgo del corazón, las dosis altas aumentaron la fibrilación auricular, una arritmia [5].
 

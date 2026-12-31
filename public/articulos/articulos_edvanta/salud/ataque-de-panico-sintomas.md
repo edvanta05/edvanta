@@ -67,7 +67,7 @@ El trastorno de pánico se trata con terapia, con medicamentos o con ambos [1]. 
 
 **Terapia cognitivo-conductual.** Enseña a entender lo que pasa en el cuerpo, a cambiar los pensamientos que disparan el miedo y a volver poco a poco a los lugares que evitas [2]. En una revisión de 136 estudios fue la única terapia que mantuvo su ventaja al quitar los de peor calidad [4]. Suele hacerse en sesiones semanales de una a dos horas, hasta por cuatro meses [11]. También puede ser virtual [1].
 
-**Antidepresivos.** Los llamados ISRS son la primera opción entre los medicamentos [12]. Tardan varias semanas en funcionar [1], y al comienzo la ansiedad puede aumentar un poco [11]. No los dejes de golpe: se retiran despacio y con el médico [11].
+**Antidepresivos.** Los llamados ISRS son la primera opción entre los medicamentos [12]. Tardan varias semanas en funcionar [1], y al comienzo la ansiedad puede aumentar un poco [11]. En una minoría de menores de 30 años aumentan los pensamientos de hacerse daño [11]: si te pasa, llama ese mismo día a quien te los formuló; si hay peligro, al 123. No los dejes de golpe: se retiran despacio y con el médico [11].
 
 **Benzodiacepinas**, como el alprazolam o el clonazepam. Alivian rápido, pero algunas personas necesitan dosis cada vez mayores o se vuelven dependientes [1]. La guía británica no las recomienda para el trastorno de pánico, porque a largo plazo los resultados son peores [11]. Si ya tomas una, **no la suspendas de un día para otro**: habla con quien te la formuló para bajarla poco a poco.
 
