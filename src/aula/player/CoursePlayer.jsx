@@ -92,7 +92,7 @@ export function CoursePlayer({
     minutos: next.durationMinutes,
     motivo: cerrada ? nextState.reason || 'Completa esta clase para continuar.' : null,
   };
-  const revision = course.revision;
+  const revision = lesson.revision || course.revision;
   // Sin acceso al curso, de la clase solo llega el inicio: no hay qué escuchar.
   const experiencia = lesson.requierePago ? null : lesson.blocks.find((b) => b.type === 'experiencia' && b.data?.secciones?.length);
 
@@ -136,7 +136,7 @@ export function CoursePlayer({
             datos={[
               lesson.durationMinutes ? `${lesson.durationMinutes} ${Number(lesson.durationMinutes) === 1 ? 'minuto' : 'minutos'} de estudio` : null,
               lesson.isRequired ? null : 'Opcional',
-              revision && `Verificada por ${revision.nombre}, ${revision.profesion.toLowerCase()}`,
+              revision && `Verificada por ${revision.nombre}, ${revision.profesion.toLowerCase()}${revision.segundo ? `, y ${revision.segundo.nombre}, ${revision.segundo.profesion.replace(/^Q/, 'q')}` : ''}`,
               revision?.fecha && `Revisada el ${fechaLarga(revision.fecha)}`,
             ]}
             marca={marca}
