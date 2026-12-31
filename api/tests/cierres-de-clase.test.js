@@ -93,3 +93,14 @@ describe('cierre de la clase', () => {
     expect((await ver(beto, 0)).yaRespondi).toBe(false);
   });
 });
+
+describe('los minicasos escritos (contenido/cierres)', () => {
+  it('cumplen las reglas de escritura y no repiten situación en todo el catálogo', async () => {
+    const { leerCierres, revisarCurso } = await import('../../scripts/lib/cierres.mjs');
+    const cursos = leerCierres();
+    expect(cursos.length).toBeGreaterThanOrEqual(86);
+    expect(cursos.flatMap((c) => revisarCurso(c).map((f) => `${c.curso}: ${f}`))).toEqual([]);
+    const todas = cursos.flatMap((c) => c.clases.map((x) => x.situacion));
+    expect(new Set(todas).size).toBe(todas.length);
+  });
+});
