@@ -186,18 +186,26 @@ export const DIRIGIDA_ORAL = [
     pos: [
       ['Dosis', '125 mg una vez al día durante 21 días, seguidos de 7 días sin tratamiento [FT]'],
       ['Reducciones', '100 mg/día y luego 75 mg/día [FT]'],
+      ['Con un inhibidor potente del CYP3A inevitable', '75 mg una vez al día [FT]'],
+      ['Insuficiencia hepática grave (Child-Pugh C)', '75 mg una vez al día, con el mismo esquema de 21 días [FT]'],
       ['Fulvestrant acompañante', '500 mg intramuscular los días 1, 15 y 29, y luego una vez al mes [FT]'],
     ],
     adm: [
       'Con alimentos, preferiblemente en una comida [FT].',
+      'Hemograma antes de empezar, al inicio de cada ciclo y el día 15 de los dos primeros ciclos [FT].',
       'No tomar con pomelo ni con zumo de pomelo [FT].',
     ],
     adv: [
       'Neutropenia: interrumpir, reducir la dosis o retrasar el ciclo según el grado, con monitorización del hemograma [FT].',
-      'Enfermedad pulmonar intersticial o neumonitis: vigilar hipoxia, tos y disnea [FT].',
+      'Enfermedad pulmonar intersticial o neumonitis, a veces mortal: vigilar hipoxia, tos y disnea; interrumpir si se sospecha y suspender para siempre si es grave [FT].',
+      'Infecciones por la baja de defensas: avisar de inmediato si hay fiebre [FT].',
+      'Anticoncepción eficaz durante el tratamiento y hasta al menos 3 semanas después en mujeres y 14 semanas en hombres [FT].',
     ],
     int: [
-      ['Inhibidores potentes del CYP3A', 'Aumentan la exposición y la toxicidad', 'Evitar; si no es posible, ajustar la dosis según la ficha técnica [FT]'],
+      ['Inhibidores potentes del CYP3A (claritromicina, itraconazol, ketoconazol, ritonavir)', 'Aumentan la exposición y la toxicidad', 'Evitar; si no es posible, ajustar la dosis según la ficha técnica [FT]'],
+      ['Inductores potentes del CYP3A (rifampicina, carbamazepina, fenitoína, enzalutamida)', 'Reducen la exposición: 85 % con rifampicina', 'Evitar; la hierba de San Juan está contraindicada [FT]'],
+      ['Sustratos del CYP3A de margen estrecho (ciclosporina, everolimus, sirolimus, tacrolimus, fentanilo)', 'Puede subir su exposición', 'Puede hacer falta reducir su dosis [FT]'],
+      ['Inhibidores de la bomba de protones', 'En ayunas bajan mucho la exposición de la cápsula', 'Tomar el palbociclib con alimentos [FT]'],
       ['Pomelo', 'Aumenta la exposición', 'Evitarlo [FT]'],
     ],
     est: [
@@ -391,6 +399,7 @@ export const DIRIGIDA_ORAL = [
       ['Con dexametasona', '4 mg una vez al día los días 1 a 21 de ciclos de 28 días; dexametasona 40 mg los días 1, 8, 15 y 22 [FT]'],
       ['Con bortezomib y dexametasona', '4 mg una vez al día los días 1 a 14 de ciclos de 21 días [FT]'],
       ['Con inhibidores potentes del CYP1A2', 'Reducir la dosis un 50 % [FT]'],
+      ['Mayores de 75 años', 'Reducir la dexametasona acompañante según la ficha técnica [FT]'],
     ],
     adm: [
       'Programa de Prevención de Embarazo para todas las pacientes con capacidad de gestación, aun con amenorrea [FT].',
@@ -398,12 +407,21 @@ export const DIRIGIDA_ORAL = [
     ],
     adv: [
       'Teratogenicidad: no debe tomarse durante el embarazo [FT].',
-      'Tromboembolismo venoso y arterial [FT].',
+      'Tromboembolismo venoso y arterial, incluidos infarto y accidente cerebrovascular: valorar la anticoagulación profiláctica. No se recomiendan los anticonceptivos orales combinados [FT].',
       'Neutropenia, trombocitopenia y anemia [FT].',
+      'Hepatitis B: hacer la prueba antes de iniciar; se ha reactivado, con casos de falla hepática aguda [FT].',
+      'Segundos tumores primarios, como cáncer de piel no melanoma: evaluar antes y durante el tratamiento [FT].',
+      'Reacciones graves de la piel (Stevens-Johnson, necrólisis epidérmica tóxica, DRESS), angioedema y anafilaxia: suspender y no reanudar. No debe tomarla quien tuvo una alergia grave a la talidomida o la lenalidomida [FT].',
+      'Leucoencefalopatía multifocal progresiva, a veces mortal: interrumpir ante síntomas neurológicos nuevos hasta descartarla [FT].',
+      'Enfermedad pulmonar intersticial, insuficiencia cardiaca y fibrilación auricular: evaluar de inmediato la falta de aire [FT].',
+      'Hígado y tiroides: hepatitis e hipotiroidismo; controlar la función hepática los primeros 6 meses y la tiroidea durante el tratamiento [FT].',
+      'Lisis tumoral, neuropatía, mareo y confusión: precaución al conducir y con otros medicamentos que los causen [FT].',
     ],
-    alerta: { tono: 'alto', titulo: 'Embarazo', texto: 'Teratógena: solo dentro del Programa de Prevención de Embarazo, con anticoncepción eficaz incluso si hay amenorrea [FT].' },
+    alerta: { tono: 'alto', titulo: 'Embarazo', texto: 'Teratógena: solo dentro del Programa de Prevención de Embarazo, con anticoncepción eficaz desde 4 semanas antes hasta 4 semanas después, incluso si hay amenorrea, y prueba de embarazo negativa antes de iniciar y cada 4 semanas. Los hombres usan preservativo hasta 7 días después, aun con vasectomía [FT].' },
     int: [
       ['Inhibidores potentes del CYP1A2 (ciprofloxacino, enoxacino, fluvoxamina)', 'Aumentan la exposición', 'Reducir la dosis de pomalidomida un 50 % [FT]'],
+      ['Anticonceptivos orales combinados', 'Más riesgo de trombosis', 'No recomendados; usar otro método eficaz [FT]'],
+      ['Warfarina, cuando se usa con dexametasona', 'Efecto desconocido', 'Vigilar la anticoagulación de cerca [FT]'],
       ['Otros medicamentos', 'No se esperan interacciones farmacocinéticas clínicamente relevantes causadas por la pomalidomida', 'Sin ajuste [FT]'],
     ],
     est: [
@@ -591,7 +609,9 @@ export const DIRIGIDA_ORAL = [
     pos: [
       ['Mielofibrosis, según plaquetas', 'Más de 200.000/mm³: 20 mg dos veces al día; 100.000 a 200.000: 15 mg; 75.000 a 100.000: 10 mg; 50.000 a 75.000: 5 mg [FT]'],
       ['Policitemia vera', '10 mg dos veces al día [FT]'],
-      ['Con inhibidores potentes del CYP3A4 o duales CYP2C9/3A4', 'Reducir la dosis según la ficha técnica [FT]'],
+      ['Enfermedad injerto contra receptor, desde los 12 años', '10 mg dos veces al día; en niños menores, dosis según la edad [FT]'],
+      ['Con inhibidores potentes del CYP3A4 o duales CYP2C9/3A4', 'Reducir la dosis cerca de un 50 % [FT]'],
+      ['Insuficiencia renal grave o insuficiencia hepática', 'Reducir la dosis inicial cerca de un 50 % [FT]'],
     ],
     adm: [
       'Antes de iniciar, evaluar la tuberculosis activa y latente según las recomendaciones locales [FT].',
@@ -599,11 +619,18 @@ export const DIRIGIDA_ORAL = [
     ],
     adv: [
       'Trombocitopenia, anemia y neutropenia; en mielofibrosis, interrumpir con plaquetas menores de 50.000/mm³ o neutrófilos menores de 500/mm³ [FT].',
-      'Infecciones graves, incluida la tuberculosis [FT].',
+      'Infecciones graves, incluidos la tuberculosis y el herpes zóster [FT].',
+      'Hepatitis B: hacer la prueba antes de iniciar; se ha descrito aumento de la carga viral [FT].',
+      'Leucoencefalopatía multifocal progresiva: suspender ante síntomas cognitivos o neurológicos nuevos hasta descartarla [FT].',
+      'Cáncer de piel no melanoma, linfomas y otros tumores: examen periódico de la piel [FT].',
+      'Trombosis e infarto o accidente cerebrovascular, observados con otro inhibidor de JAK y notificados con ruxolitinib: valorar en mayores de 65 años, fumadores y riesgo cardiovascular. También sube los lípidos [FT].',
+      'Al suspenderlo, los síntomas de la mielofibrosis vuelven en cerca de una semana: no interrumpir por cuenta propia; valorar una reducción gradual [FT].',
     ],
     int: [
-      ['Inhibidores potentes del CYP3A4 o duales CYP2C9/3A4 (fluconazol)', 'Aumentan la exposición', 'Reducir la dosis según la ficha técnica [FT]'],
+      ['Inhibidores potentes del CYP3A4 (claritromicina, itraconazol, ritonavir) o duales CYP2C9/3A4 (fluconazol)', 'Aumentan la exposición', 'Reducir la dosis cerca de un 50 % y vigilar el hemograma; evitar dosis altas de fluconazol [FT]'],
       ['Ketoconazol', 'La vida media pasó de 3,7 a 6,0 horas', 'Ajustar la dosis [FT]'],
+      ['Rifampicina, carbamazepina, fenitoína, hierba de San Juan', 'Reducen la exposición', 'Vigilar y ajustar la dosis [FT]'],
+      ['Dabigatrán, ciclosporina, rosuvastatina, digoxina', 'Puede subir su exposición', 'Separar las tomas y vigilar [FT]'],
     ],
     est: [
       ['COMFORT I y COMFORT II', 'Mielofibrosis', 'Fase 3; seguimiento a largo plazo de 301 pacientes aleatorizados a ruxolitinib [FT]'],
@@ -788,6 +815,8 @@ export const DIRIGIDA_ORAL = [
     pos: [
       ['Cáncer diferenciado de tiroides', '24 mg una vez al día (dos cápsulas de 10 mg y una de 4 mg) [FT]'],
       ['Carcinoma hepatocelular', '12 mg al día con 60 kg o más; 8 mg al día con menos de 60 kg [FT]'],
+      ['Cáncer de endometrio, con pembrolizumab', '20 mg una vez al día [FT]'],
+      ['Insuficiencia renal o hepática grave', 'Tiroides: 14 mg al día; endometrio: 10 mg al día; hepatocelular: no se recomienda en insuficiencia hepática grave y no hay dosis en la renal grave [FT]'],
       ['Reducciones', 'Escalonadas según la tabla de la ficha técnica [FT]'],
     ],
     adm: [
@@ -799,11 +828,20 @@ export const DIRIGIDA_ORAL = [
       'Proteinuria [FT].',
       'Prolongación del QT: interrumpir si supera 500 ms [FT].',
       'En el carcinoma hepatocelular, reacciones hepáticas como la encefalopatía hepática [FT].',
+      'Hemorragias graves, a veces mortales: valorar la invasión de vasos grandes y tratar las varices esofágicas antes de iniciar en cirrosis [FT].',
+      'Trombosis arterial (infarto, accidente cerebrovascular): suspender si ocurre; precaución si hubo una en los 6 meses previos [FT].',
+      'Perforación del estómago o el intestino y fístulas, sobre todo con cirugía o radioterapia previas [FT].',
+      'Insuficiencia cardiaca, falla renal por diarrea y deshidratación, y encefalopatía posterior reversible [FT].',
+      'Hipotiroidismo: controlar la TSH antes y durante el tratamiento [FT].',
+      'Mala cicatrización: valorar la suspensión temporal antes de una cirugía mayor. Osteonecrosis de la mandíbula: precaución con medicamentos que frenan la resorción del hueso [FT].',
+      'Anticoncepción muy eficaz hasta al menos un mes después; con anticonceptivos orales, añadir un método de barrera [FT].',
     ],
     alerta: { tono: 'alto', titulo: 'Presión arterial', texto: 'La presión debe estar controlada antes de la primera dosis; la hipertensión no controlada puede causar complicaciones graves como la disección aórtica [FT].' },
     int: [
       ['Carboplatino y paclitaxel', 'Sin efecto significativo sobre la farmacocinética de ninguno', 'Sin ajuste [FT]'],
       ['Sustratos del CYP3A4 y la gp-P (midazolam)', 'Sin cambios en sus concentraciones', 'No se esperan interacciones [FT]'],
+      ['Anticonceptivos hormonales orales', 'No se sabe si reduce su eficacia', 'Añadir un método de barrera [FT]'],
+      ['Medicamentos que prolongan el QT', 'Más riesgo de arritmia', 'Vigilar electrocardiograma y electrolitos [FT]'],
     ],
     est: [
       ['SELECT', 'Cáncer diferenciado de tiroides', 'Fase 3, pivotal [FT]'],

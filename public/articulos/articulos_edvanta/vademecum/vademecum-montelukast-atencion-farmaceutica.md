@@ -37,7 +37,7 @@ La atención farmacéutica de Montelukast se apoya en su clase (Antagonista de l
 ## Indicaciones y contexto
 
 - Asma persistente leve a moderada como tratamiento adicional [1].
-- Alivio de los síntomas de la rinitis alérgica estacional [1].
+- Alivio de los síntomas de la rinitis alérgica estacional en personas que lo toman por el asma [1].
 - Prevención de la broncoconstricción inducida por el ejercicio [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.

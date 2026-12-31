@@ -38,7 +38,7 @@ La seguridad de Naproxeno se lee junto a su clase (AINE) y su código ATC (M01AE
 
 Está contraindicado en [1]:
 
-- Reacciones alérgicas graves previas a otros AINE.
+- Hipersensibilidad al naproxeno o reacciones alérgicas graves previas a otros AINE.
 - Hemorragia o perforación digestiva previa por AINE; úlcera o hemorragia activa o recidivante.
 - Insuficiencia cardiaca grave; colitis ulcerosa; insuficiencia hepática o renal grave.
 - Tercer trimestre del embarazo y menores de 2 años.
@@ -57,6 +57,7 @@ Advertencias: hemorragia, úlcera y perforación digestiva; aumento moderado del
 | Furosemida, betabloqueadores, IECA | Menos efecto y riesgo renal | Vigilar presión y función renal [1] |
 | Litio, metotrexato | Aumentan sus niveles o toxicidad | Vigilar [1] |
 | Probenecid | Sube el naproxeno y alarga su semivida | Ajustar [1] |
+| Sulfonilureas, hidantoínas | Posible interacción por su unión a la albúmina | Vigilar la glucosa y los signos de toxicidad; ajustar si hace falta [1] |
 | Antiácidos, colestiramina | Retrasan su absorción | Separar tomas [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -74,6 +75,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 - Primer y segundo trimestre: solo si es claramente necesario; desde la semana 20 puede causar oligohidramnios y constricción del ductus arterioso [1].
 - Tercer trimestre: contraindicado [1].
 - Lactancia: pasa a la leche (cerca del 1 % de la concentración plasmática); no se recomienda [1].
+- Fertilidad: puede reducir la fertilidad femenina; no se recomienda si se busca un embarazo [1].
 
 ## Cómo documentar una señal de seguridad
 

@@ -36,7 +36,9 @@ La seguridad de Dimenhidrinato se lee junto a su clase (Antihistamínico H1 anti
 
 ## Advertencias y contraindicaciones
 
-Contraindicado en hipersensibilidad al dimenhidrinato o a la difenhidramina, porfiria y crisis asmáticas [1].
+Contraindicado en hipersensibilidad al dimenhidrinato o a la difenhidramina, porfiria y crisis asmáticas. No debe usarse en menores de 2 años [1].
+
+Usar con cuidado en asma, EPOC, hiperplasia prostática, retención urinaria, obstrucción digestiva, glaucoma, hipertensión, hipertiroidismo, arritmias, epilepsia e insuficiencia hepática o renal. Las personas mayores son más sensibles. Puede enmascarar una apendicitis o la ototoxicidad de otros fármacos. Produce sueño: no conducir. Evitar el alcohol, el sol y las temperaturas extremas [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

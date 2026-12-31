@@ -41,7 +41,7 @@ Para una comunidad, lo importante es explicar qué es Montelukast, a qué clase 
 Se une con gran afinidad y selectividad al receptor CysLT1 y bloquea la acción de los leucotrienos cisteinílicos en la vía aérea [1].
 
 - Asma persistente leve a moderada como tratamiento adicional [1].
-- Alivio de los síntomas de la rinitis alérgica estacional [1].
+- Alivio de los síntomas de la rinitis alérgica estacional en personas que lo toman por el asma [1].
 - Prevención de la broncoconstricción inducida por el ejercicio [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.

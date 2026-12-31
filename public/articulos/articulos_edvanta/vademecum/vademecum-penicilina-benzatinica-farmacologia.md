@@ -54,7 +54,7 @@ Es activa frente a Treponema pallidum, Streptococcus pyogenes y otros estreptoco
 | --- | --- |
 | Absorción | Intramuscular; liberación lenta desde el depósito [1] |
 | Concentración máxima | A las 12 a 24 horas de la inyección [1] |
-| Unión a proteínas | Alta [1] |
+| Unión a proteínas | Aproximadamente 60 % [1] |
 | Metabolismo | Hepático parcial [1] |
 | Semivida | La sal de depósito mantiene niveles detectables durante 2 a 4 semanas [1] |
 | Eliminación | Renal [1] |

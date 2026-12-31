@@ -47,6 +47,13 @@ Advertencias principales:
 - Proteinuria [1].
 - Prolongación del QT: interrumpir si supera 500 ms [1].
 - En el carcinoma hepatocelular, reacciones hepáticas como la encefalopatía hepática [1].
+- Hemorragias graves, a veces mortales: valorar la invasión de vasos grandes y tratar las varices esofágicas antes de iniciar en cirrosis [1].
+- Trombosis arterial (infarto, accidente cerebrovascular): suspender si ocurre; precaución si hubo una en los 6 meses previos [1].
+- Perforación del estómago o el intestino y fístulas, sobre todo con cirugía o radioterapia previas [1].
+- Insuficiencia cardiaca, falla renal por diarrea y deshidratación, y encefalopatía posterior reversible [1].
+- Hipotiroidismo: controlar la TSH antes y durante el tratamiento [1].
+- Mala cicatrización: valorar la suspensión temporal antes de una cirugía mayor. Osteonecrosis de la mandíbula: precaución con medicamentos que frenan la resorción del hueso [1].
+- Anticoncepción muy eficaz hasta al menos un mes después; con anticonceptivos orales, añadir un método de barrera [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -56,6 +63,8 @@ Advertencias principales:
 | --- | --- | --- |
 | Carboplatino y paclitaxel | Sin efecto significativo sobre la farmacocinética de ninguno | Sin ajuste [1] |
 | Sustratos del CYP3A4 y la gp-P (midazolam) | Sin cambios en sus concentraciones | No se esperan interacciones [1] |
+| Anticonceptivos hormonales orales | No se sabe si reduce su eficacia | Añadir un método de barrera [1] |
+| Medicamentos que prolongan el QT | Más riesgo de arritmia | Vigilar electrocardiograma y electrolitos [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

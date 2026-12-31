@@ -70,7 +70,7 @@ describe('artículos', () => {
     falla = true;
     const consola = vi.spyOn(console, 'error').mockImplementation(() => {});
     const r = abrir(`/articulos/${EXISTENTE}`);
-    expect(await screen.findByText(/hormona tiroidea T4/, {}, { timeout: 5000 })).toBeTruthy();
+    expect(await screen.findByText(/hormona T4 hecha en laboratorio/, {}, { timeout: 5000 })).toBeTruthy();
     r.unmount();
     abrir('/articulos/esto-no-existe');
     expect(await screen.findByText(/No encontramos este artículo/)).toBeTruthy();

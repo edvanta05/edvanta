@@ -43,9 +43,14 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+Los inhibidores potentes del CYP2D6 (paroxetina, fluoxetina, quinidina, cinacalcet o bupropión) deben evitarse siempre que sea posible: reducen el endoxifeno [1].
+
 - Mayor incidencia de cáncer de endometrio y sarcoma uterino: toda paciente con síntomas ginecológicos anormales, en especial hemorragia vaginal, debe examinarse de inmediato [1].
-- Riesgo de efectos tromboembólicos [1].
+- Trombosis venosa, embolia pulmonar y accidente cerebrovascular isquémico: valorar los factores de riesgo antes de iniciar y retirarlo de inmediato si hay trombosis. El riesgo sube con quimioterapia, cirugía o inmovilidad prolongada [1].
 - Hipercalcemia al iniciar en algunas pacientes con metástasis óseas [1].
+- Puede desencadenar o agravar el angioedema hereditario [1].
+- Reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica tóxica): suspender y no reiniciar nunca [1].
+- Puede prolongar el QT: control de electrocardiograma y electrolitos si hay riesgo cardiaco u otros medicamentos con ese efecto [1].
 - Evitar el embarazo durante el tratamiento con métodos anticonceptivos de barrera u otros no hormonales [1].
 - En mujeres premenopáusicas, medidas para mantener la salud ósea según las guías locales [1].
 
@@ -57,6 +62,10 @@ Advertencias principales:
 | --- | --- | --- |
 | Inhibidores potentes del CYP2D6 (paroxetina, fluoxetina, quinidina, cinacalcet, bupropión) | Reducen las concentraciones de endoxifeno, metabolito activo | Evitar siempre que sea posible; proponer alternativas [1] |
 | Anticoagulantes cumarínicos (warfarina) | Aumento significativo del efecto anticoagulante | Vigilar con cuidado al iniciar la combinación [1] |
+| Quimioterapia citotóxica | Más riesgo de trombosis | Vigilar signos de trombosis [1] |
+| Medicamentos que prolongan el QT | Prolongación adicional del QT | Precaución; electrocardiograma y electrolitos [1] |
+| Rifampicina | Baja el tamoxifeno | Relevancia desconocida; consultar a oncología [1] |
+| Inhibidores de la aromatasa | Sin más eficacia que el tamoxifeno solo en adyuvancia | No aportan juntos; confirmar el esquema [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

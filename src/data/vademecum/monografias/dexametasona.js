@@ -62,17 +62,24 @@ export default crearMonografia({
     ['Artritis reumatoide activa', '6 a 16 mg al día según la forma [FT]'],
     ['Náusea por citostáticos', '10 a 20 mg antes de la quimioterapia; luego 4 a 8 mg, 2 a 3 veces al día [FT]'],
     ['COVID-19 con oxígeno', '6 mg una vez al día, hasta 10 días [FT]'],
+    ['Asma grave aguda en niños', '0,15 a 0,3 mg/kg; luego 0,3 mg/kg cada 4 a 6 horas [FT]'],
   ])],
   contraindicaciones: [
     'Contraindicada en hipersensibilidad al principio activo o a los excipientes [FT].',
-    { alerta: { tono: 'alto', titulo: 'Infecciones latentes', texto: 'Puede reactivar la tuberculosis y la hepatitis B y enmascarar infecciones. Las vacunas vivas se evitan desde 8 semanas antes hasta 2 semanas después [FT].' } },
-    { alerta: { tono: 'alto', titulo: 'Supresión suprarrenal duradera', texto: 'La insuficiencia suprarrenal inducida puede persistir meses después de suspenderla [FT].' } },
-    { alerta: { tono: 'medio', titulo: 'Intestino y tendones', texto: 'Riesgo de perforación intestinal en colitis ulcerosa grave o diverticulitis, y de lesiones tendinosas con fluoroquinolonas [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Infecciones latentes', texto: 'Puede reactivar la tuberculosis y la hepatitis B y enmascarar infecciones. Las vacunas vivas se evitan desde 8 semanas antes hasta 2 semanas después. El sarampión y la varicela pueden ser graves en quien no los ha tenido [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Supresión suprarrenal duradera', texto: 'No suspenderla de golpe tras un tratamiento largo: puede causar insuficiencia suprarrenal aguda o recaída, y la dosis se baja en forma escalonada. La insuficiencia puede persistir meses; una infección, un trauma o una cirugía pueden exigir más dosis [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Intestino y tendones', texto: 'Riesgo de perforación intestinal en colitis ulcerosa grave o diverticulitis, y de lesiones tendinosas con fluoroquinolonas. También puede empeorar la insuficiencia cardiaca, la hipertensión, la diabetes, el glaucoma, la osteoporosis, la miastenia y los trastornos psiquiátricos, y causar síndrome de lisis tumoral en cánceres de la sangre [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Rifampicina, fenitoína, carbamazepina, barbitúricos, primidona', 'Inducen el metabolismo y reducen el efecto', 'Vigilar la respuesta [FT]'],
     ['Ketoconazol, itraconazol, cobicistat', 'Inhiben el CYP3A y aumentan las reacciones adversas sistémicas', 'Evitar o vigilar [FT]'],
     ['Fluoroquinolonas', 'Más riesgo de lesión tendinosa', 'Advertir al paciente [FT]'],
+    ['AINE y salicilatos', 'Más riesgo de úlcera y hemorragia digestiva', 'Evitar o proteger el estómago [FT]'],
+    ['Insulina y antidiabéticos', 'Menor efecto hipoglucemiante', 'Vigilar la glucosa y ajustar [FT]'],
+    ['Warfarina y otros cumarínicos', 'El efecto anticoagulante puede subir o bajar', 'Controlar el INR y ajustar [FT]'],
+    ['Diuréticos, laxantes, digoxina', 'Pérdida de potasio, que intensifica la digoxina', 'Vigilar el potasio [FT]'],
+    ['Ciclosporina y otros inmunosupresores', 'Más infecciones; la ciclosporina puede subir, con riesgo de convulsiones', 'Vigilar niveles e infecciones [FT]'],
+    ['Antiácidos con magnesio o aluminio', 'Menor absorción de la dexametasona', 'Separar 2 horas [FT]'],
   ])],
   adversas: [
     'Frecuentes [FT]:',
@@ -86,7 +93,7 @@ export default crearMonografia({
     ] },
   ],
   embarazo: [L([
-    'Embarazo: atraviesa la placenta; en el primer trimestre se valora riesgo y beneficio por el riesgo de atrofia suprarrenal fetal [FT].',
+    'Embarazo: atraviesa la placenta; se valora riesgo y beneficio, sobre todo en el primer trimestre. Los tratamientos largos pueden alterar el crecimiento fetal y, al final del embarazo, causar atrofia suprarrenal en el feto [FT].',
     'Lactancia: pasa a la leche; solo si es imprescindible y, con dosis altas, se recomienda destetar [FT].',
   ])],
   evidencia: [

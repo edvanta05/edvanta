@@ -45,9 +45,18 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+Solo se usa dentro del Programa de Prevención de Embarazo: anticoncepción eficaz desde 4 semanas antes hasta 4 semanas después, incluso si hay amenorrea, con prueba de embarazo negativa antes de iniciar y cada 4 semanas. Los hombres usan preservativo hasta 7 días después, aun con vasectomía [1].
+
 - Teratogenicidad: no debe tomarse durante el embarazo [1].
-- Tromboembolismo venoso y arterial [1].
+- Tromboembolismo venoso y arterial, incluidos infarto y accidente cerebrovascular: valorar la anticoagulación profiláctica. No se recomiendan los anticonceptivos orales combinados [1].
 - Neutropenia, trombocitopenia y anemia [1].
+- Hepatitis B: hacer la prueba antes de iniciar; se ha reactivado, con casos de falla hepática aguda [1].
+- Segundos tumores primarios, como cáncer de piel no melanoma: evaluar antes y durante el tratamiento [1].
+- Reacciones graves de la piel (Stevens-Johnson, necrólisis epidérmica tóxica, DRESS), angioedema y anafilaxia: suspender y no reanudar. No debe tomarla quien tuvo una alergia grave a la talidomida o la lenalidomida [1].
+- Leucoencefalopatía multifocal progresiva, a veces mortal: interrumpir ante síntomas neurológicos nuevos hasta descartarla [1].
+- Enfermedad pulmonar intersticial, insuficiencia cardiaca y fibrilación auricular: evaluar de inmediato la falta de aire [1].
+- Hígado y tiroides: hepatitis e hipotiroidismo; controlar la función hepática los primeros 6 meses y la tiroidea durante el tratamiento [1].
+- Lisis tumoral, neuropatía, mareo y confusión: precaución al conducir y con otros medicamentos que los causen [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -56,6 +65,8 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Inhibidores potentes del CYP1A2 (ciprofloxacino, enoxacino, fluvoxamina) | Aumentan la exposición | Reducir la dosis de pomalidomida un 50 % [1] |
+| Anticonceptivos orales combinados | Más riesgo de trombosis | No recomendados; usar otro método eficaz [1] |
+| Warfarina, cuando se usa con dexametasona | Efecto desconocido | Vigilar la anticoagulación de cerca [1] |
 | Otros medicamentos | No se esperan interacciones farmacocinéticas clínicamente relevantes causadas por la pomalidomida | Sin ajuste [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

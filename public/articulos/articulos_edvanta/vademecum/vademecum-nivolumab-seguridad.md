@@ -46,6 +46,10 @@ Advertencias principales:
 - Vigilancia continuada al menos hasta 5 meses después de la última dosis [1].
 - Reacciones adversas cardíacas y pulmonares, sobre todo en combinación con ipilimumab [1].
 - Reacciones a la perfusión, incluidas reacciones graves [1].
+- Enfermedad autoinmune previa: más riesgo de reacciones inmunorrelacionadas. También se han descrito diabetes con cetoacidosis y linfohistiocitosis hemofagocítica [1].
+- Trasplantes: puede aumentar el rechazo de un órgano sólido y la enfermedad injerto contra huésped, a veces mortal, antes o después de un trasplante alogénico de progenitores hematopoyéticos [1].
+- Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica, con casos mortales: se suspende de forma permanente [1].
+- Miocarditis, miositis, rabdomiólisis y miastenia grave, solas o superpuestas, con casos mortales: ante síntomas del corazón, los músculos o la respiración se evalúa sin demora y se detiene el tratamiento [1].
 - Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.

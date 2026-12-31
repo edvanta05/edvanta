@@ -44,11 +44,12 @@ export default crearMonografia({
     T(['Indicación', 'Más de 60 kg', 'Menos de 60 kg', 'Duración'], [
       ['Equinococosis quística', '400 mg dos veces al día [FT]', '15 mg/kg/día en 2 tomas, máx. 800 mg [FT]', 'Ciclos de 28 días, con 14 de descanso, hasta 3 ciclos [FT]'],
       ['Neurocisticercosis', '400 mg dos veces al día [FT]', '15 mg/kg/día en 2 tomas, máx. 800 mg [FT]', '7 a 30 días según la respuesta [FT]'],
+      ['Toma', 'Con las comidas [FT]', 'Con las comidas [FT]', 'Desde los 6 años en estas indicaciones [FT]'],
     ]),
     { alerta: { tono: 'medio', titulo: 'Parásitos intestinales', texto: 'La ficha técnica española de referencia solo incluye infecciones sistémicas. Las pautas cortas para parásitos intestinales se consultan en el registro sanitario de cada producto disponible en Colombia [FT,CUM].' } },
   ],
   contraindicaciones: [
-    'Contraindicado en hipersensibilidad y durante el embarazo o si la mujer puede estar embarazada [FT].',
+    'Contraindicado en hipersensibilidad y durante el embarazo o si la mujer puede estar embarazada [FT]. Puede frenar la médula ósea: pancitopenia, anemia aplásica y agranulocitosis, con más riesgo en enfermedad hepática. Hacer hemograma al inicio y cada dos semanas en cada ciclo de 28 días; suspender si baja de forma importante [FT]. En la neurocisticercosis, la muerte del parásito puede causar convulsiones e hipertensión intracraneal: se dan corticosteroides la primera semana y anticonvulsivos. Tratar otra parasitosis puede desenmascarar una neurocisticercosis no conocida [FT].',
     { alerta: { tono: 'alto', titulo: 'Hígado', texto: 'Puede elevar las transaminasas y causar hepatitis. Pruebas hepáticas antes de cada ciclo y cada dos semanas; suspender si superan el doble del límite normal [FT].' } },
     { alerta: { tono: 'alto', titulo: 'Embarazo', texto: 'No administrar durante el embarazo ni en mujeres que puedan estarlo [FT].' } },
   ],
@@ -57,7 +58,7 @@ export default crearMonografia({
     ['Ritonavir, fenitoína, carbamazepina, fenobarbital', 'Reducen el metabolito activo', 'Vigilar la eficacia [FT]'],
   ])],
   adversas: ['Muy frecuente: cefalea. Frecuentes: mareo y alteraciones gastrointestinales (dolor abdominal, náuseas, vómitos); elevación de enzimas hepáticas [FT].'],
-  embarazo: [L(['Embarazo: contraindicado [FT].', 'Lactancia: no se debe usar por falta de información [FT].'])],
+  embarazo: [L(['Embarazo: contraindicado. Las mujeres en edad fértil inician solo con prueba de embarazo negativa, que se repite antes de cada ciclo, y usan un anticonceptivo eficaz hasta un mes después de terminar un tratamiento por infección sistémica [FT].', 'Lactancia: no se debe usar por falta de información [FT].'])],
   evidencia: [
     { barras: {
       titulo: 'Duración máxima de un ciclo (días)',

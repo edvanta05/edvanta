@@ -38,15 +38,16 @@ Contraindicaciones de la ficha técnica [1]:
 
 - Hipersensibilidad a la ezetimiba o a los excipientes.
 - Cuando se administra con una estatina, deben respetarse las contraindicaciones de la estatina.
-- La combinación con una estatina está contraindicada en el embarazo, la lactancia y la enfermedad hepática activa.
+- La combinación con una estatina está contraindicada en el embarazo, la lactancia, la enfermedad hepática activa y la elevación persistente de transaminasas sin causa conocida.
 
 Advertencias principales [1]:
 
-- Miopatía y rabdomiólisis: la mayoría de los casos notificados ocurrieron en pacientes que también tomaban una estatina. Suspender si hay síntomas musculares con CK muy elevada.
+- Miopatía y rabdomiólisis: la mayoría de los casos notificados ocurrieron en pacientes que también tomaban una estatina. Si se sospecha por los síntomas, o si la CK supera 10 veces el límite normal, suspender de inmediato la ezetimiba y la estatina.
 - Enzimas hepáticas: controlar según la estatina asociada; la elevación de transaminasas es poco frecuente.
-- Fibratos: la combinación con fenofibrato puede aumentar el riesgo de colelitiasis y de enfermedad de la vesícula biliar.
+- Fibratos: la combinación con fenofibrato puede aumentar el riesgo de colelitiasis y de enfermedad de la vesícula biliar; si se sospecha, estudiar la vesícula y suspender la combinación.
 - Ciclosporina: puede aumentar la exposición a ezetimiba; vigilar las concentraciones de ciclosporina.
 - Anticoagulantes cumarínicos: vigilar el INR al añadir ezetimiba.
+- Insuficiencia hepática moderada o grave: no se recomienda.
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -55,9 +56,9 @@ Advertencias principales [1]:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Estatinas | Sin interacción farmacocinética clínicamente importante | Se pueden combinar; vigilar síntomas musculares [1] |
-| Fenofibrato y gemfibrozilo | Aumentan la exposición a ezetimiba y el riesgo de colelitiasis | Vigilar; considerar estudios de vesícula si hay sospecha [1] |
+| Fenofibrato y gemfibrozilo | Aumentan la exposición a ezetimiba y el riesgo de colelitiasis | Seguridad de la combinación no establecida; si se sospecha colelitiasis, estudiar la vesícula y suspender [1] |
 | Ciclosporina | Aumenta la exposición a ezetimiba varias veces | Vigilar las concentraciones de ciclosporina [1] |
-| Colestiramina | Reduce la absorción de ezetimiba | Separar al menos 2 horas [1] |
+| Colestiramina | Reduce la absorción de ezetimiba | Tomar la ezetimiba al menos 2 horas antes o 4 horas después [1] |
 | Warfarina y cumarínicos | Puede aumentar el INR | Controlar el INR [1] |
 | Antiácidos | Reducen la velocidad de absorción, sin cambio relevante de la biodisponibilidad | No requiere ajuste [1] |
 

@@ -192,13 +192,18 @@ export const DIRIGIDA_PARENTERAL = [
       'Vigilar al paciente durante la perfusión y advertirle que las reacciones pueden aparecer tarde [FT].',
     ],
     adv: [
-      'Reacciones a la perfusión, incluidas reacciones graves y de aparición tardía [FT].',
+      'Reacciones a la perfusión y anafilaxia, a veces mortales y de aparición tardía. El riesgo es mucho mayor en quien tiene alergia a la carne roja o a las picaduras de garrapata (alfa-gal) [FT].',
       'Reacciones cutáneas: son sus principales reacciones adversas y pueden volverse graves, sobre todo con quimioterapia [FT].',
       'Descenso progresivo del magnesio sérico hasta hipomagnesemia grave, reversible al suspender; también hipopotasemia [FT].',
+      'Queratitis, también ulcerativa: precaución si hubo queratitis u ojo seco grave; los lentes de contacto aumentan el riesgo [FT].',
+      'Eventos cardiovasculares graves, a veces mortales: valorar el estado cardiovascular y los medicamentos cardiotóxicos, como las fluoropirimidinas [FT].',
+      'Enfermedad pulmonar intersticial, con casos mortales: suspender si se confirma [FT].',
+      'Cáncer colorrectal con RAS mutado o desconocido: no se debe usar: el balance de riesgo y beneficio es negativo y acorta la supervivencia junto con FOLFOX [FT].',
       TRAZABILIDAD,
     ],
     int: [
       ['Quimioterapia basada en platino', 'Más leucopenia o neutropenia grave y más complicaciones infecciosas (neutropenia febril, neumonía, sepsis) que con fluoropirimidinas', 'Vigilar el hemograma y la fiebre [FT]'],
+      ['Fluoropirimidinas (5-fluorouracilo, capecitabina)', 'Más isquemia cardiaca, insuficiencia cardiaca y síndrome mano-pie; con XELOX, más diarrea grave', 'Vigilar [FT]'],
       ANTICUERPO,
     ],
     est: [
@@ -385,11 +390,12 @@ export const DIRIGIDA_PARENTERAL = [
     ],
     pos: [
       ['Dosis', '1,3 mg/m² por vía intravenosa o subcutánea [FT]'],
-      ['Frecuencia', 'Dos veces por semana, los días 1, 4, 8 y 11 de un ciclo de 21 días [FT]'],
+      ['Frecuencia', 'Mieloma en progresión: dos veces por semana, los días 1, 4, 8 y 11 de un ciclo de 21 días, con al menos 72 horas entre dosis. En combinación, el ciclo cambia según el esquema [FT]'],
       ['Neuropatía periférica', 'Reducir la dosis o cambiar la pauta según la tabla de la ficha técnica [FT]'],
+      ['Insuficiencia hepática moderada o grave', '0,7 mg/m² en el primer ciclo; luego 1,0 o 0,5 mg/m² según tolerancia [FT]'],
     ],
     adm: [
-      'Vía intravenosa o subcutánea según la presentación: la de 1 mg es solo intravenosa [FT].',
+      'Vía intravenosa o subcutánea según la presentación: la de 1 mg es solo intravenosa. El vial de 3,5 mg se reconstituye a 1 mg/ml para la vía intravenosa y a 2,5 mg/ml para la subcutánea: rotular la vía [FT].',
       'Nunca por vía intratecal: ha provocado muertes [FT].',
       'Se recomienda profilaxis antiviral frente al herpes zóster [FT].',
     ],
@@ -397,11 +403,17 @@ export const DIRIGIDA_PARENTERAL = [
       'Neuropatía periférica y dolor neuropático: ajustar según la tabla de la ficha técnica [FT].',
       'Reactivación del herpes zóster: profilaxis antiviral [FT].',
       'En combinación, revisar también las fichas técnicas de los otros medicamentos [FT].',
+      'Síndrome de lisis tumoral con carga tumoral alta, e insuficiencia hepática: dosis menor y vigilancia estrecha [FT].',
+      'Hipotensión al ponerse de pie, convulsiones, encefalopatía posterior reversible y, muy rara vez, leucoencefalopatía multifocal progresiva [FT].',
+      'Pulmón y corazón: neumonitis e insuficiencia respiratoria, a veces mortales, con radiografía de tórax previa; insuficiencia cardiaca nueva o agravada [FT].',
+      'Hepatitis B: con rituximab, hacer la prueba antes de iniciar y vigilar la reactivación; considerar profilaxis antiviral [FT].',
+      'Trombocitopenia, neutropenia y hemorragias digestivas o cerebrales: recuento de plaquetas antes de cada dosis; no aplicar si están por debajo del límite de la ficha técnica [FT].',
     ],
     alerta: { tono: 'alto', titulo: 'Vía de administración', texto: 'El bortezomib nunca se administra por vía intratecal: la administración intratecal ha provocado muertes [FT].' },
     int: [
       ['Ketoconazol y otros inhibidores potentes del CYP3A4', 'Aumento medio del AUC del 35 %', 'Vigilar de cerca la toxicidad [FT]'],
       ['Rifampicina y otros inductores potentes del CYP3A4', 'Reducción media del AUC del 45 %', 'No se recomienda la combinación [FT]'],
+      ['Antidiabéticos orales', 'Hipoglucemia o hiperglucemia', 'Vigilar la glucosa y ajustar [FT]'],
     ],
     est: [
       ['Ensayo de fase III en recaída', 'Mieloma múltiple en recaída', 'Frente a dexametasona: retraso de la progresión, más supervivencia y más respuestas [FT]'],

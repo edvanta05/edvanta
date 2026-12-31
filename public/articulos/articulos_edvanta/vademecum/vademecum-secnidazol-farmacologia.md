@@ -53,10 +53,10 @@ Su actividad se dirige a bacterias anaerobias y a protozoos como Trichomonas vag
 | Parámetro | Valor |
 | --- | --- |
 | Absorción | Oral, rápida y casi completa [1,2] |
-| Concentración máxima | Aproximadamente 1 a 2 horas [1,2] |
+| Concentración máxima | Aproximadamente 4 horas [1] |
 | Unión a proteínas | Baja [1] |
-| Metabolismo | Hepático [1,2] |
-| Semivida | 17 a 29 horas [1,2] |
+| Metabolismo | Oxidación hepática mínima [1] |
+| Semivida | Aproximadamente 17 horas [1] |
 | Eliminación | Renal y biliar [1,2] |
 | Alimentos | Pueden reducir las molestias digestivas; no impiden la absorción [1] |
 

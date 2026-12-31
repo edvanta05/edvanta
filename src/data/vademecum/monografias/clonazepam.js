@@ -43,6 +43,7 @@ export default crearMonografia({
   posologia: [
     T(['Paciente', 'Inicio', 'Mantenimiento'], [
       ['Adultos', 'No más de 1,5 mg al día en 3 tomas; subir 0,5 mg cada 72 horas [FT]', '3 a 6 mg al día; nunca más de 20 mg [FT]'],
+      ['Personas mayores', 'No más de 0,5 mg al día [FT]', 'La dosis más baja posible [FT]'],
       ['10 a 16 años', '1 a 1,5 mg al día en 2 o 3 tomas; subir 0,25 a 0,5 mg cada 72 horas [FT]', '3 a 6 mg al día [FT]'],
       ['Hasta 10 años o 30 kg', '0,01 a 0,03 mg/kg/día en 2 o 3 tomas [FT]', 'Cerca de 0,1 mg/kg/día [FT]'],
     ]),
@@ -59,17 +60,19 @@ export default crearMonografia({
     } },
   ],
   contraindicaciones: [
-    'Contraindicado en hipersensibilidad, insuficiencia respiratoria grave, alteración hepática grave (puede precipitar una encefalopatía), coma y en personas con farmacodependencia, drogodependencia o dependencia alcohólica [FT].',
+    'Contraindicado en hipersensibilidad, insuficiencia respiratoria grave, alteración hepática grave (puede precipitar una encefalopatía), coma y en personas con farmacodependencia, drogodependencia o dependencia alcohólica [FT]. Precaución en apnea del sueño, enfermedad pulmonar, miastenia, ataxia, depresión o intentos de suicidio previos y personas mayores. En lactantes y niños pequeños aumenta la saliva y las secreciones bronquiales: vigilar la vía aérea. Puede causar amnesia y reacciones paradójicas (agitación, agresividad), que obligan a suspenderlo [FT].',
     { alerta: { tono: 'alto', titulo: 'Abstinencia', texto: 'Con dependencia física, la suspensión brusca puede causar síntomas de abstinencia: temblor, sudoración, agitación y trastornos del sueño, entre otros. Se retira de forma gradual [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Ideación suicida', texto: 'Como otros antiepilépticos, se asocia con un pequeño aumento del riesgo de ideación y conducta suicida: vigilar y consultar si aparece [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Otros antiepilépticos', 'Más sedación y apatía', 'Ajustar las dosis [FT]'],
-    ['Fenitoína, primidona', 'Interacción descrita', 'Vigilar la respuesta [FT]'],
-    ['Alcohol y depresores del sistema nervioso', 'Más sedación', 'Evitar [FT]'],
+    ['Fenitoína, primidona', 'Pueden cambiar sus concentraciones, casi siempre suben', 'Vigilar niveles y toxicidad [FT]'],
+    ['Fenitoína, fenobarbital, carbamazepina, lamotrigina, valproato', 'Bajan el clonazepam hasta un 38 %', 'Vigilar el control de las crisis [FT]'],
+    ['Ácido valproico', 'Casos ocasionales de estado epiléptico de pequeño mal', 'Vigilar [FT]'],
+    ['Alcohol y depresores del sistema nervioso', 'Sedación intensa y depresión respiratoria y cardiovascular', 'Evitar [FT]'],
   ])],
   adversas: ['La frecuencia no puede estimarse con los datos disponibles. Incluyen alteraciones emocionales y del ánimo, confusión, desorientación, somnolencia y reacciones alérgicas [FT].'],
-  embarazo: [L(['Embarazo: no puede excluirse que cause malformaciones; los antiepilépticos en conjunto muestran indicios de teratogenia. Requiere valoración especializada [FT].'])],
+  embarazo: [L(['Embarazo: no puede excluirse que cause malformaciones; los antiepilépticos en conjunto muestran indicios de teratogenia. Requiere valoración especializada [FT].', 'Dosis altas al final del embarazo o en el parto pueden causar en el recién nacido hipotonía, hipotermia, depresión respiratoria y dificultad para succionar, y también abstinencia [FT].', 'Lactancia: no dar el pecho. Si el tratamiento es imprescindible, se abandona la lactancia [FT].'])],
   evidencia: [
     'Su ficha técnica española limita las indicaciones a la epilepsia. Cualquier uso fuera de ellas es una decisión médica que exige seguimiento de la dependencia [FT].',
     { triangulo: {

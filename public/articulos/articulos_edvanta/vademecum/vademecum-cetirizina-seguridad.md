@@ -38,6 +38,8 @@ La seguridad de Cetirizina se lee junto a su clase (Antihistamínico H1 de segun
 
 Contraindicada en hipersensibilidad a la cetirizina, a la hidroxizina o a derivados piperazínicos, y en la enfermedad renal terminal [1].
 
+Precaución si hay riesgo de retención urinaria (lesión medular, hiperplasia prostática), epilepsia o riesgo de convulsiones, y con el alcohol. Al suspenderla puede aparecer prurito o urticaria, a veces intensos. En insuficiencia renal se ajusta la dosis [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones

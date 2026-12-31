@@ -39,7 +39,7 @@ export default crearMonografia({
     ['Metabolismo', 'CYP2C8 principalmente; en menor medida CYP3A4 y CYP2C9 [FT]'],
     ['Aclaramiento plasmático', 'Unos 45 ml/min [FT]'],
   ])],
-  indicaciones: [L(['Asma persistente leve a moderada como tratamiento adicional [FT].', 'Alivio de los síntomas de la rinitis alérgica estacional [FT].', 'Prevención de la broncoconstricción inducida por el ejercicio [FT].'])],
+  indicaciones: [L(['Asma persistente leve a moderada como tratamiento adicional [FT].', 'Alivio de los síntomas de la rinitis alérgica estacional en personas que lo toman por el asma [FT].', 'Prevención de la broncoconstricción inducida por el ejercicio [FT].'])],
   posologia: [
     T(['Edad', 'Presentación y dosis'], [
       ['Desde 15 años', '10 mg en comprimido recubierto, una vez al día por la noche [FT]'],
@@ -62,10 +62,10 @@ export default crearMonografia({
   contraindicaciones: [
     'Contraindicado en hipersensibilidad al principio activo o a los excipientes [FT].',
     { alerta: { tono: 'alto', titulo: 'Cambios de conducta y ánimo', texto: 'Se han notificado acontecimientos neuropsiquiátricos: cambios de comportamiento, depresión y tendencias suicidas. Si aparecen, se suspende y se consulta [FT].' } },
-    { alerta: { tono: 'medio', titulo: 'No es un rescate', texto: 'No sirve para tratar una crisis aguda de asma y no debe reemplazar de forma brusca al corticoide inhalado [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'No es un rescate', texto: 'No sirve para tratar una crisis aguda de asma y no debe reemplazar de forma brusca al corticoide inhalado u oral. Si empeoran los pulmones o aparecen manchas en la piel, hormigueo o eosinofilia, descartar el síndrome de Churg-Strauss [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['Fenobarbital', 'Reduce el área bajo la curva del montelukast en un 40 %', 'Vigilar la respuesta [FT]'],
+    ['Fenobarbital, fenitoína, rifampicina', 'Bajan la concentración del montelukast; el fenobarbital, en un 40 %', 'Vigilar la respuesta, sobre todo en niños [FT]'],
     ['Gemfibrozilo (inhibe el CYP2C8)', 'Aumenta la exposición 4,4 veces', 'Vigilar [FT]'],
   ])],
   adversas: ['Frecuentes: cefalea, dolor abdominal, diarrea, náuseas, vómitos, aumento de transaminasas, erupción y fiebre. La infección respiratoria alta se notificó como muy frecuente, igual que con placebo [FT].'],

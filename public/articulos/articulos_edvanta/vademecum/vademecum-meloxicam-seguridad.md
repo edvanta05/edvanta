@@ -44,7 +44,7 @@ Está contraindicado en [1]:
 - Insuficiencia hepática grave, insuficiencia renal grave no dializada e insuficiencia cardiaca grave.
 - Hemorragia digestiva, hemorragia cerebrovascular u otros trastornos hemorrágicos.
 
-Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento del tratamiento; ligero aumento del riesgo trombótico arterial, sobre todo con dosis altas y tratamientos largos; retención de líquidos e hipertensión; insuficiencia renal funcional en pacientes con IECA, ARA-II, diuréticos o hipovolemia; y reacciones cutáneas graves como el síndrome de Stevens-Johnson y la necrólisis epidérmica tóxica [1].
+Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento del tratamiento; ligero aumento del riesgo trombótico arterial, sobre todo con dosis altas y tratamientos largos; retención de líquidos e hipertensión; insuficiencia renal funcional en pacientes con IECA, ARA-II, diuréticos o hipovolemia; hiperpotasemia; exantema fijo medicamentoso, que obliga a no volver a usarlo; y reacciones cutáneas graves como el síndrome de Stevens-Johnson y la necrólisis epidérmica tóxica. No es adecuado para aliviar un dolor agudo [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -56,6 +56,9 @@ Advertencias: hemorragia, úlcera o perforación digestiva en cualquier momento 
 | ISRS, antiagregantes, corticoides | Más riesgo de hemorragia o úlcera | Precaución y protector gástrico en riesgo [1] |
 | IECA, ARA-II, diuréticos | Menos efecto antihipertensivo y riesgo de insuficiencia renal aguda | Hidratar y controlar la función renal [1] |
 | Litio | Aumento de litio hasta valores tóxicos | No recomendado [1] |
+| Ciclosporina, tacrolimus | Más daño renal | Controlar la función renal, sobre todo en mayores [1] |
+| Pemetrexed | Menor eliminación del pemetrexed, con más toxicidad | Suspender el meloxicam desde 5 días antes hasta 2 días después; no recomendado si la función renal está más reducida [1] |
+| Ahorradores de potasio, sales de potasio, trimetoprim | Más riesgo de potasio alto | Controlar el potasio [1] |
 | Sulfonilureas, nateglinida | Más concentración de ambos por CYP2C9 | Vigilar la glucosa [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -75,6 +78,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 - Primer y segundo trimestre: no usar salvo que sea claramente necesario, con la dosis más baja y el menor tiempo [1].
 - Tercer trimestre: contraindicado por riesgo de cierre del ductus arterioso, hipertensión pulmonar y disfunción renal fetal, y de prolongación del parto [1].
 - Lactancia: no se recomienda [1].
+- Fertilidad: puede reducir la fertilidad femenina; no se recomienda si se busca un embarazo o se estudia una infertilidad [1].
 
 ## Cómo documentar una señal de seguridad
 

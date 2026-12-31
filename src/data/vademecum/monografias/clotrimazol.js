@@ -60,7 +60,7 @@ export default crearMonografia({
   ],
   interacciones: ['No se han descrito interacciones [FT].'],
   adversas: ['Identificadas tras la comercialización, sin frecuencia estimable: reacciones de hipersensibilidad, incluidos angioedema y anafilaxia, síncope e hipotensión, además de reacciones locales [FT].'],
-  embarazo: [L(['Embarazo: datos clínicos limitados; los estudios en animales no indican efectos perjudiciales [FT].'])],
+  embarazo: [L(['Embarazo: datos clínicos limitados; los estudios en animales no indican efectos perjudiciales. Puede usarse con supervisión de un profesional sanitario [FT].', 'Lactancia: puede usarse. Si se aplica en el pezón, lavar bien la zona antes de amamantar [FT].'])],
   evidencia: [
     { barras: {
       titulo: 'Duración máxima del tratamiento según la infección',

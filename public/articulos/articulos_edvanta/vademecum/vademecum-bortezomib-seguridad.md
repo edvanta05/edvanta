@@ -43,9 +43,16 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+Nunca se administra por vía intratecal: ha provocado muertes [1].
+
 - Neuropatía periférica y dolor neuropático: ajustar según la tabla de la ficha técnica [1].
 - Reactivación del herpes zóster: profilaxis antiviral [1].
 - En combinación, revisar también las fichas técnicas de los otros medicamentos [1].
+- Síndrome de lisis tumoral con carga tumoral alta, e insuficiencia hepática: dosis menor y vigilancia estrecha [1].
+- Hipotensión al ponerse de pie, convulsiones, encefalopatía posterior reversible y, muy rara vez, leucoencefalopatía multifocal progresiva [1].
+- Pulmón y corazón: neumonitis e insuficiencia respiratoria, a veces mortales, con radiografía de tórax previa; insuficiencia cardiaca nueva o agravada [1].
+- Hepatitis B: con rituximab, hacer la prueba antes de iniciar y vigilar la reactivación; considerar profilaxis antiviral [1].
+- Trombocitopenia, neutropenia y hemorragias digestivas o cerebrales: recuento de plaquetas antes de cada dosis; no aplicar si están por debajo del límite de la ficha técnica [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -55,6 +62,7 @@ Advertencias principales:
 | --- | --- | --- |
 | Ketoconazol y otros inhibidores potentes del CYP3A4 | Aumento medio del AUC del 35 % | Vigilar de cerca la toxicidad [1] |
 | Rifampicina y otros inductores potentes del CYP3A4 | Reducción media del AUC del 45 % | No se recomienda la combinación [1] |
+| Antidiabéticos orales | Hipoglucemia o hiperglucemia | Vigilar la glucosa y ajustar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -74,7 +82,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y el tiempo que indique el médico. La lactancia debe suspenderse durante el tratamiento [1].
+Se desconoce su efecto en el embarazo humano; las mujeres y los hombres deben usar anticoncepción eficaz durante el tratamiento y hasta 3 meses después. No se usa en el embarazo salvo que la situación clínica lo exija. La lactancia debe suspenderse durante el tratamiento [1].
 
 ## Cómo documentar una señal de seguridad
 

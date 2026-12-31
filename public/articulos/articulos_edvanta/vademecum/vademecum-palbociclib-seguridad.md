@@ -44,7 +44,9 @@ Contraindicaciones según la ficha técnica [1]:
 Advertencias principales:
 
 - Neutropenia: interrumpir, reducir la dosis o retrasar el ciclo según el grado, con monitorización del hemograma [1].
-- Enfermedad pulmonar intersticial o neumonitis: vigilar hipoxia, tos y disnea [1].
+- Enfermedad pulmonar intersticial o neumonitis, a veces mortal: vigilar hipoxia, tos y disnea; interrumpir si se sospecha y suspender para siempre si es grave [1].
+- Infecciones por la baja de defensas: avisar de inmediato si hay fiebre [1].
+- Anticoncepción eficaz durante el tratamiento y hasta al menos 3 semanas después en mujeres y 14 semanas en hombres [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,7 +54,10 @@ Advertencias principales:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inhibidores potentes del CYP3A | Aumentan la exposición y la toxicidad | Evitar; si no es posible, ajustar la dosis según la ficha técnica [1] |
+| Inhibidores potentes del CYP3A (claritromicina, itraconazol, ketoconazol, ritonavir) | Aumentan la exposición y la toxicidad | Evitar; si no es posible, ajustar la dosis según la ficha técnica [1] |
+| Inductores potentes del CYP3A (rifampicina, carbamazepina, fenitoína, enzalutamida) | Reducen la exposición: 85 % con rifampicina | Evitar; la hierba de San Juan está contraindicada [1] |
+| Sustratos del CYP3A de margen estrecho (ciclosporina, everolimus, sirolimus, tacrolimus, fentanilo) | Puede subir su exposición | Puede hacer falta reducir su dosis [1] |
+| Inhibidores de la bomba de protones | En ayunas bajan mucho la exposición de la cápsula | Tomar el palbociclib con alimentos [1] |
 | Pomelo | Aumenta la exposición | Evitarlo [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

@@ -85,6 +85,7 @@ export default {
             ['Dismenorrea y procesos musculoesqueléticos agudos', '500 mg y luego 250 mg cada 6 a 8 horas [1]'],
             ['Máximo', '1.500 mg al día en crisis, por no más de dos semanas [1]'],
             ['Personas mayores e insuficiencia renal o hepática', 'Dosis mínima eficaz; no recomendado con aclaramiento menor de 20 ml/min [1]'],
+            ['Artritis juvenil, desde los 2 años', '10 mg/kg al día en dos tomas, cada 12 horas [1]'],
           ],
         } },
       ],
@@ -95,7 +96,7 @@ export default {
       bloques: [
         'Está contraindicado en [1]:',
         { lista: [
-          'Reacciones alérgicas graves previas a otros AINE.',
+          'Hipersensibilidad al naproxeno o reacciones alérgicas graves previas a otros AINE.',
           'Hemorragia o perforación digestiva previa por AINE; úlcera o hemorragia activa o recidivante.',
           'Insuficiencia cardiaca grave; colitis ulcerosa; insuficiencia hepática o renal grave.',
           'Tercer trimestre del embarazo y menores de 2 años.',
@@ -116,6 +117,7 @@ export default {
             ['Furosemida, betabloqueadores, IECA', 'Menos efecto y riesgo renal', 'Vigilar presión y función renal [1]'],
             ['Litio, metotrexato', 'Aumentan sus niveles o toxicidad', 'Vigilar [1]'],
             ['Probenecid', 'Sube el naproxeno y alarga su semivida', 'Ajustar [1]'],
+            ['Sulfonilureas, hidantoínas', 'Posible interacción por su unión a la albúmina', 'Vigilar la glucosa y los signos de toxicidad; ajustar si hace falta [1]'],
             ['Antiácidos, colestiramina', 'Retrasan su absorción', 'Separar tomas [1]'],
           ],
         } },
@@ -139,6 +141,7 @@ export default {
           'Primer y segundo trimestre: solo si es claramente necesario; desde la semana 20 puede causar oligohidramnios y constricción del ductus arterioso [1].',
           'Tercer trimestre: contraindicado [1].',
           'Lactancia: pasa a la leche (cerca del 1 % de la concentración plasmática); no se recomienda [1].',
+          'Fertilidad: puede reducir la fertilidad femenina; no se recomienda si se busca un embarazo [1].',
         ] },
       ],
     },

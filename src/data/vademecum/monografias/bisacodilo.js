@@ -41,13 +41,15 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicado en [FT]:',
-    L(['Dolor abdominal de origen desconocido, apendicitis u obstrucción, perforación o hemorragia intestinal.', 'Íleo paralítico.', 'Enfermedad inflamatoria intestinal (colitis ulcerosa, Crohn).', 'Trastornos del equilibrio de agua y electrolitos.', 'Menores de 2 años.']),
-    'Advertencias: vigilar electrolitos en personas mayores o debilitadas; riesgo de deshidratación y de mareo o síncope por respuesta vasovagal [FT].',
+    L(['Dolor abdominal de origen desconocido, apendicitis u obstrucción, perforación o hemorragia intestinal.', 'Íleo paralítico.', 'Hipersensibilidad al bisacodilo o a los excipientes.', 'Enfermedad inflamatoria intestinal (colitis ulcerosa, Crohn).', 'Trastornos del equilibrio de agua y electrolitos.', 'Menores de 2 años.']),
+    'Advertencias: vigilar electrolitos en personas mayores o debilitadas; riesgo de deshidratación y de mareo o síncope por respuesta vasovagal; puede aparecer sangre en las heces, por lo general leve. No ayuda a bajar de peso [FT].',
   ],
   interacciones: [
     T(['Medicamento o alimento', 'Efecto', 'Qué hacer'], [
       ['Leche, antiácidos, IBP, antihistamínicos H2', 'Pueden disolver antes la cubierta gastrorresistente', 'Separar al menos 2 horas [FT]'],
-      ['Diuréticos tiazídicos y otros que bajan el potasio', 'Más desequilibrio electrolítico', 'Vigilar potasio [FT]'],
+      ['Diuréticos tiazídicos, corticoides, regaliz y otros que bajan el potasio', 'Más desequilibrio electrolítico', 'Vigilar potasio [FT]'],
+      ['Digoxina, antiarrítmicos', 'El potasio bajo por abuso de laxantes potencia la digoxina y altera los antiarrítmicos', 'Evitar el uso prolongado; vigilar potasio [FT]'],
+      ['Otros laxantes', 'Más efectos digestivos', 'No sumar laxantes [FT]'],
     ]),
     { triangulo: {
       titulo: 'Para que el comprimido llegue entero al colon',

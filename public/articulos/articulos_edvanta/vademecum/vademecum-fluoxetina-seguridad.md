@@ -36,7 +36,9 @@ La seguridad de Fluoxetina se lee junto a su clase (Antidepresivo inhibidor sele
 
 ## Advertencias y contraindicaciones
 
-Contraindicada en hipersensibilidad, con IMAO irreversibles no selectivos (como la iproniazida) y con metoprolol cuando se usa en la insuficiencia cardiaca [1].
+Contraindicada en hipersensibilidad, con IMAO irreversibles no selectivos (como la iproniazida) y con metoprolol cuando se usa en la insuficiencia cardiaca [1]. El riesgo de ideas o actos suicidas pide vigilancia estrecha, sobre todo al inicio y al cambiar la dosis. Otras advertencias: prolongación del QT y arritmias, síndrome serotoninérgico, manía, convulsiones, sangrado, inquietud intensa (acatisia), glaucoma de ángulo cerrado y cambios de la glucosa en diabetes. Suspenderla si aparece una erupción o alergia sin otra causa; en lo demás, no dejarla de golpe [1].
+
+En niños y adolescentes, los antidepresivos se asociaron con más conductas suicidas y hostilidad que el placebo. De 8 a 18 años solo se usa en depresión moderada a grave y con supervisión estrecha [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -44,9 +46,16 @@ Contraindicada en hipersensibilidad, con IMAO irreversibles no selectivos (como 
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| IMAO irreversibles no selectivos | Reacciones graves, a veces mortales | Contraindicado [1] |
-| Metoprolol en insuficiencia cardiaca | Interacción contraindicada | No combinar [1] |
-| Tamoxifeno | Interacción descrita en la ficha técnica | Consultar al oncólogo [1] |
+| IMAO irreversibles no selectivos | Reacciones graves, a veces mortales | Contraindicado: esperar 2 semanas tras el IMAO para iniciar la fluoxetina, y al menos 5 semanas tras la fluoxetina para iniciar el IMAO [1] |
+| Metoprolol en insuficiencia cardiaca | Bradicardia excesiva por inhibición de su metabolismo | Contraindicado [1] |
+| Tamoxifeno | Reduce entre 65 y 75 % el endoxifeno, su metabolito activo; puede perder eficacia | Evitar; consultar al oncólogo sin suspender el tamoxifeno [1] |
+| Linezolid, azul de metileno | Síndrome serotoninérgico | Evitar; si no se puede, dosis bajas y vigilancia estrecha [1] |
+| Tramadol, triptanos, litio, selegilina, triptófano, hierba de San Juan | Síndrome serotoninérgico | Precaución y vigilancia [1] |
+| Anticoagulantes, antiagregantes, ácido acetilsalicílico, AINE | Más riesgo de sangrado | Controlar el INR con más frecuencia, también al suspender la fluoxetina [1] |
+| Medicamentos que prolongan el QT | Arritmia ventricular | Precaución [1] |
+| Flecainida, propafenona, nebivolol, tricíclicos, risperidona, carbamazepina, atomoxetina | Suben sus concentraciones por inhibición del CYP2D6 | Usar el mínimo del rango, también en las 5 semanas siguientes a la fluoxetina [1] |
+| Fenitoína | Cambian sus niveles, con casos de toxicidad | Vigilar niveles y ajustar [1] |
+| Diuréticos y otros que bajan el sodio | Hiponatremia | Vigilar el sodio [1] |
 | Cualquier fármaco al cambiar de antidepresivo | La interacción puede durar semanas | Considerar la semivida larga [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -60,6 +69,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: algunos estudios sugieren más riesgo de defectos cardiovasculares con la exposición en el primer trimestre [1].
+- Embarazo: solo si la situación clínica lo exige y sin suspenderla de golpe. Al final del embarazo se asocia con hipertensión pulmonar persistente e irritabilidad, temblor o dificultad para succionar en el recién nacido, y con más hemorragia posparto [1].
+- Lactancia: pasa a la leche y se han descrito reacciones en lactantes. Si es necesaria, considerar suspender la lactancia; si se continúa, usar la menor dosis eficaz [1].
 
 ## Cómo documentar una señal de seguridad
 

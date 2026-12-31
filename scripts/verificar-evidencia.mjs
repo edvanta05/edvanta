@@ -132,7 +132,7 @@ const cifraSinCita = (texto) => texto.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿�
 /** Un artículo .md como { fuentes, textos }: una línea, una viñeta o una fila es un texto. */
 function leerMd(archivo) {
   const md = readFileSync(archivo, 'utf8').replace(/^---\n[\s\S]*?\n---\n/, '');
-  const [cuerpo, resto = ''] = md.split(/\n## Fuentes\s*\n/);
+  const [cuerpo, resto = ''] = md.split(/\n## (?:Fuentes|Referencias)\s*\n/);
   const fuentes = [...resto.split(/\n## /)[0].matchAll(/^\d+\.\s+(.+)$/gm)].map((m) => ({ texto: m[1], url: m[1].match(/https?:\/\/[^\s)>]+/)?.[0].replace(/\.$/, '') }));
   let enCaso = false; const textos = []; const sinCifras = new Set();
   for (const l of cuerpo.split('\n')) {

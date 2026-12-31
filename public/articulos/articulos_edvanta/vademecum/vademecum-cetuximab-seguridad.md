@@ -43,10 +43,14 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
-- Reacciones a la perfusión, incluidas reacciones graves y de aparición tardía [1].
+- Reacciones a la perfusión y anafilaxia, a veces mortales y de aparición tardía. El riesgo es mucho mayor en quien tiene alergia a la carne roja o a las picaduras de garrapata (alfa-gal) [1].
 - Reacciones cutáneas: son sus principales reacciones adversas y pueden volverse graves, sobre todo con quimioterapia [1].
 - Descenso progresivo del magnesio sérico hasta hipomagnesemia grave, reversible al suspender; también hipopotasemia [1].
 - Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+- Queratitis, también ulcerativa: precaución si hubo queratitis u ojo seco grave; los lentes de contacto aumentan el riesgo [1].
+- Eventos cardiovasculares graves, a veces mortales: valorar el estado cardiovascular y los medicamentos cardiotóxicos, como las fluoropirimidinas [1].
+- Enfermedad pulmonar intersticial, con casos mortales: suspender si se confirma [1].
+- Cáncer colorrectal con RAS mutado o desconocido: no se debe usar: el balance de riesgo y beneficio es negativo y acorta la supervivencia junto con FOLFOX [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -55,6 +59,7 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Quimioterapia basada en platino | Más leucopenia o neutropenia grave y más complicaciones infecciosas (neutropenia febril, neumonía, sepsis) que con fluoropirimidinas | Vigilar el hemograma y la fiebre [1] |
+| Fluoropirimidinas (5-fluorouracilo, capecitabina) | Más isquemia cardiaca, insuficiencia cardiaca y síndrome mano-pie; con XELOX, más diarrea grave | Vigilar [1] |
 | Interacciones farmacocinéticas | No se esperan: es un anticuerpo monoclonal y se elimina por catabolismo | Sin ajuste por esta vía [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

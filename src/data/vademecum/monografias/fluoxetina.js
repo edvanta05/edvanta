@@ -45,7 +45,12 @@ export default crearMonografia({
     T(['Indicación', 'Dosis en adultos'], [
       ['Depresión', '20 mg al día; revisar a las 3 a 4 semanas; máximo 60 mg [FT]'],
       ['Trastorno obsesivo-compulsivo', '20 mg al día; si no responde en 2 semanas, subir hasta 60 mg [FT]'],
+      ['Bulimia nerviosa', '60 mg al día [FT]'],
+      ['Depresión, desde los 8 años', 'La inicia un especialista: 10 mg al día; tras 1 a 2 semanas puede subir a 20 mg [FT]'],
+      ['Personas mayores', 'En general, no pasar de 40 mg al día; máximo 60 mg [FT]'],
+      ['Insuficiencia hepática', 'Dosis menor o menos frecuente, por ejemplo 20 mg cada dos días [FT]'],
       ['Duración en depresión', 'Al menos 6 meses para asegurar la remisión [FT]'],
+      ['Retirada', 'Gradual, en 1 a 2 semanas como mínimo [FT]'],
     ]),
     { ciclo: {
       titulo: 'Cambiar de fluoxetina a otro antidepresivo',
@@ -59,17 +64,24 @@ export default crearMonografia({
     } },
   ],
   contraindicaciones: [
-    'Contraindicada en hipersensibilidad, con IMAO irreversibles no selectivos (como la iproniazida) y con metoprolol cuando se usa en la insuficiencia cardiaca [FT].',
+    'Contraindicada en hipersensibilidad, con IMAO irreversibles no selectivos (como la iproniazida) y con metoprolol cuando se usa en la insuficiencia cardiaca [FT]. El riesgo de ideas o actos suicidas pide vigilancia estrecha, sobre todo al inicio y al cambiar la dosis. Otras advertencias: prolongación del QT y arritmias, síndrome serotoninérgico, manía, convulsiones, sangrado, inquietud intensa (acatisia), glaucoma de ángulo cerrado y cambios de la glucosa en diabetes. Suspenderla si aparece una erupción o alergia sin otra causa; en lo demás, no dejarla de golpe [FT].',
     { alerta: { tono: 'alto', titulo: 'Niños y adolescentes', texto: 'En los ensayos con antidepresivos se observaron más conductas suicidas y hostilidad que con placebo. De 8 a 18 años solo se usa en depresión moderada a grave y con supervisión estrecha [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['IMAO irreversibles no selectivos', 'Reacciones graves, a veces mortales', 'Contraindicado [FT]'],
-    ['Metoprolol en insuficiencia cardiaca', 'Interacción contraindicada', 'No combinar [FT]'],
-    ['Tamoxifeno', 'Interacción descrita en la ficha técnica', 'Consultar al oncólogo [FT]'],
+    ['IMAO irreversibles no selectivos', 'Reacciones graves, a veces mortales', 'Contraindicado: esperar 2 semanas tras el IMAO para iniciar la fluoxetina, y al menos 5 semanas tras la fluoxetina para iniciar el IMAO [FT]'],
+    ['Metoprolol en insuficiencia cardiaca', 'Bradicardia excesiva por inhibición de su metabolismo', 'Contraindicado [FT]'],
+    ['Tamoxifeno', 'Reduce entre 65 y 75 % el endoxifeno, su metabolito activo; puede perder eficacia', 'Evitar; consultar al oncólogo sin suspender el tamoxifeno [FT]'],
+    ['Linezolid, azul de metileno', 'Síndrome serotoninérgico', 'Evitar; si no se puede, dosis bajas y vigilancia estrecha [FT]'],
+    ['Tramadol, triptanos, litio, selegilina, triptófano, hierba de San Juan', 'Síndrome serotoninérgico', 'Precaución y vigilancia [FT]'],
+    ['Anticoagulantes, antiagregantes, ácido acetilsalicílico, AINE', 'Más riesgo de sangrado', 'Controlar el INR con más frecuencia, también al suspender la fluoxetina [FT]'],
+    ['Medicamentos que prolongan el QT', 'Arritmia ventricular', 'Precaución [FT]'],
+    ['Flecainida, propafenona, nebivolol, tricíclicos, risperidona, carbamazepina, atomoxetina', 'Suben sus concentraciones por inhibición del CYP2D6', 'Usar el mínimo del rango, también en las 5 semanas siguientes a la fluoxetina [FT]'],
+    ['Fenitoína', 'Cambian sus niveles, con casos de toxicidad', 'Vigilar niveles y ajustar [FT]'],
+    ['Diuréticos y otros que bajan el sodio', 'Hiponatremia', 'Vigilar el sodio [FT]'],
     ['Cualquier fármaco al cambiar de antidepresivo', 'La interacción puede durar semanas', 'Considerar la semivida larga [FT]'],
   ])],
   adversas: ['Las más frecuentes son cefalea, náuseas, insomnio, fatiga y diarrea; suelen disminuir con el tratamiento continuado. Puede producir sedación o mareo [FT].'],
-  embarazo: [L(['Embarazo: algunos estudios sugieren más riesgo de defectos cardiovasculares con la exposición en el primer trimestre [FT].'])],
+  embarazo: [L(['Embarazo: algunos estudios sugieren más riesgo de defectos cardiovasculares con la exposición en el primer trimestre [FT].', 'Embarazo: solo si la situación clínica lo exige y sin suspenderla de golpe. Al final del embarazo se asocia con hipertensión pulmonar persistente e irritabilidad, temblor o dificultad para succionar en el recién nacido, y con más hemorragia posparto [FT].', 'Lactancia: pasa a la leche y se han descrito reacciones en lactantes. Si es necesaria, considerar suspender la lactancia; si se continúa, usar la menor dosis eficaz [FT].'])],
   evidencia: [
     'Su larga semivida explica la ventaja clínica de menos síntomas de retirada y la desventaja de interacciones prolongadas [FT].',
     { triangulo: {

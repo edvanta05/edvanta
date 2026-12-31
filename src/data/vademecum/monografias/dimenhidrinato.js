@@ -45,7 +45,9 @@ export default crearMonografia({
   posologia: [
     T(['Situación', 'Dosis'], [
       ['Adultos y mayores de 12 años', '50 a 100 mg; repetir cada 4 a 6 horas si es necesario [FT]'],
-      ['Máximo diario', '400 mg [FT]'],
+      ['Niños de 7 a 12 años', '25 a 50 mg; repetir cada 6 a 8 horas si es necesario; máximo 150 mg al día [FT]'],
+      ['Máximo diario en adultos y mayores de 12 años', '400 mg [FT]'],
+      ['Menores de 2 años', 'No usar. De 2 a 6 años, solo presentaciones infantiles [FT]'],
       ['Momento de la toma', 'Al menos 30 minutos antes de viajar, mejor 1 a 2 horas antes, con comida, agua o leche [FT]'],
     ]),
     { ciclo: {
@@ -60,8 +62,8 @@ export default crearMonografia({
     } },
   ],
   contraindicaciones: [
-    'Contraindicado en hipersensibilidad al dimenhidrinato o a la difenhidramina, porfiria y crisis asmáticas [FT].',
-    { alerta: { tono: 'medio', titulo: 'Precaución con el perfil anticolinérgico', texto: 'Usar con cuidado en asma, EPOC, hiperplasia prostática, glaucoma, epilepsia e insuficiencia hepática o renal. Las personas mayores son más sensibles. Puede enmascarar una apendicitis o la ototoxicidad de otros fármacos; evitar alcohol, sol y temperaturas extremas [FT].' } },
+    'Contraindicado en hipersensibilidad al dimenhidrinato o a la difenhidramina, porfiria y crisis asmáticas. No debe usarse en menores de 2 años [FT].',
+    { alerta: { tono: 'medio', titulo: 'Precaución con el perfil anticolinérgico', texto: 'Usar con cuidado en asma, EPOC, hiperplasia prostática, retención urinaria, obstrucción digestiva, glaucoma, hipertensión, hipertiroidismo, arritmias y epilepsia. En insuficiencia hepática puede ser necesario reducir la dosis, y en la renal se acumula. Las personas mayores son más sensibles. Puede enmascarar una apendicitis o la ototoxicidad de otros fármacos; evitar alcohol, sol y temperaturas extremas [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Aminoglucósidos y otros ototóxicos', 'Enmascara los primeros síntomas de ototoxicidad', 'Vigilar la audición [FT]'],

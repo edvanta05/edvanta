@@ -45,7 +45,7 @@ Está contraindicado en [1]:
 - Porfiria hepática intermitente aguda y déficit de glucosa-6-fosfato deshidrogenasa.
 - Tercer trimestre del embarazo y antecedente de reacción cutánea grave.
 
-Advertencias: la agranulocitosis es idiosincrática, no depende de la dosis y puede ser mortal; puede causar hipotensión grave, más probable con hipovolemia, deshidratación o fiebre alta; y se han notificado casos de lesión hepática, incluida hepatitis aguda [1].
+Advertencias: la agranulocitosis es idiosincrática, no depende de la dosis y puede ser mortal; puede aparecer en cualquier momento, aunque ya se haya usado antes sin problemas e incluso poco después de suspenderla. Ante fiebre, escalofríos, dolor de garganta, llagas en la boca, la nariz o la zona genital, moretones o sangrado, suspenderla sin esperar el resultado y pedir un hemograma urgente. También puede causar hipotensión grave, más probable con hipovolemia, deshidratación o fiebre alta; y se han notificado casos de lesión hepática, incluida hepatitis aguda. No se debe volver a usar después de una agranulocitosis, una reacción cutánea grave o un daño hepático sin otra causa [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -58,6 +58,7 @@ Advertencias: la agranulocitosis es idiosincrática, no depende de la dosis y pu
 | Ácido acetilsalicílico como antiagregante | Menos efecto antiplaquetario | Valorar si el paciente lo usa como prevención [1] |
 | Bupropión, efavirenz, metadona, valproato, ciclosporina, tacrolimus, sertralina | Bajan sus concentraciones | Vigilar la eficacia [1] |
 | Alcohol | Potenciación mutua | Evitar [1] |
+| Anticoagulantes orales, litio, captopril, triamtereno | Interacción descrita con las pirazolonas; no se sabe cuánto se debe a la dipirona | Vigilar el INR, el litio y la presión arterial [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

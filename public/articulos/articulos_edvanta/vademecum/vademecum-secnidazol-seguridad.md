@@ -39,12 +39,13 @@ La seguridad de Secnidazol se lee junto a su clase (Nitroimidazol antiparasitari
 Contraindicaciones y precauciones principales [1,2]:
 
 - Hipersensibilidad al secnidazol u otros nitroimidazoles.
+- Síndrome de Cockayne: contraindicado, por riesgo de daño hepático irreversible y mortal descrito con metronidazol.
 - Primer trimestre del embarazo.
 - Enfermedad hepática grave o alteraciones hematológicas: valorar riesgo-beneficio.
 - Enfermedad neurológica activa o antecedente de neuropatía por nitroimidazoles.
-- Lactancia: individualizar y valorar la suspensión temporal.
+- Lactancia: no se recomienda durante el tratamiento ni en las 96 horas siguientes.
 
-Advertencias: evitar el alcohol durante el tratamiento y al menos 48 horas después; vigilar síntomas neurológicos en tratamientos prolongados; puede oscurecer la orina [1,2].
+Advertencias: evitar el alcohol durante el tratamiento y al menos 48 horas después; vigilar síntomas neurológicos en tratamientos prolongados; puede oscurecer la orina. Puede causar candidiasis vulvovaginal, y debe evitarse el uso crónico por el riesgo de tumores visto en animales con otros nitroimidazoles [1,2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,7 +53,7 @@ Advertencias: evitar el alcohol durante el tratamiento y al menos 48 horas despu
 
 | Medicamento o sustancia | Efecto | Qué hacer |
 | --- | --- | --- |
-| Alcohol | Reacción tipo disulfiram: rubor, náuseas, vómito y taquicardia | Evitar durante el tratamiento y 48 horas después [1,2] |
+| Alcohol y preparados con etanol o propilenglicol | Náuseas, vómito, diarrea, dolor abdominal, mareo y cefalea | Evitar durante el tratamiento y 48 horas después [1,2] |
 | Warfarina | Aumento del INR y del riesgo de sangrado | Controlar el INR [2] |
 | Litio | Aumento de sus concentraciones | Vigilar niveles y signos de toxicidad [1] |
 | Disulfiram | Confusión o reacciones psicóticas | Evitar la combinación [1] |
@@ -73,7 +74,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: evitar en el primer trimestre. En el segundo y el tercero se usa solo si el beneficio supera el riesgo [1,2].
-- Lactancia: se excreta en la leche; se debe individualizar y, en algunos casos, suspender la lactancia durante el tratamiento [1].
+- Lactancia: no se recomienda durante el tratamiento ni en las 96 horas siguientes a la dosis; en ese tiempo la leche se extrae y se desecha [1].
 - Fertilidad: no se han descrito efectos relevantes en humanos [2].
 
 ## Cómo documentar una señal de seguridad

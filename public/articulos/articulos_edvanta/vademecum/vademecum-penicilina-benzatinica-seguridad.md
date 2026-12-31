@@ -40,8 +40,10 @@ Contraindicaciones [1,2]:
 
 - Hipersensibilidad a penicilina o a otros betalactámicos.
 - Antecedente de anafilaxia con penicilina.
+- Nunca por vía intravenosa ni mezclada con soluciones intravenosas: se han descrito paro cardiorrespiratorio y muerte.
+- No inyectar dentro ni cerca de una arteria o de un nervio: puede causar daño neurológico permanente, gangrena o síndrome de Nicolau. No usar la cara anterolateral del muslo.
 
-Advertencias: anafilaxia, reacción de Jarisch-Herxheimer, reacción de Hoigné por inyección intravascular accidental, neurotoxicidad con dosis altas o insuficiencia renal, y dolor local intenso [1,2].
+Advertencias: anafilaxia, reacción de Jarisch-Herxheimer, reacción de Hoigné por inyección intravascular accidental, neurotoxicidad con dosis altas o insuficiencia renal, y dolor local intenso; también reacciones cutáneas graves (síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, DRESS) y diarrea por Clostridioides difficile, incluso más de dos meses después [1,2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

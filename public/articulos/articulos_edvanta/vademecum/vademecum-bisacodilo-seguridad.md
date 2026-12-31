@@ -40,11 +40,12 @@ Contraindicado en [1]:
 
 - Dolor abdominal de origen desconocido, apendicitis u obstrucción, perforación o hemorragia intestinal.
 - Íleo paralítico.
+- Hipersensibilidad al bisacodilo o a los excipientes.
 - Enfermedad inflamatoria intestinal (colitis ulcerosa, Crohn).
 - Trastornos del equilibrio de agua y electrolitos.
 - Menores de 2 años.
 
-Advertencias: vigilar electrolitos en personas mayores o debilitadas; riesgo de deshidratación y de mareo o síncope por respuesta vasovagal [1].
+Advertencias: vigilar electrolitos en personas mayores o debilitadas; riesgo de deshidratación y de mareo o síncope por respuesta vasovagal; puede aparecer sangre en las heces, por lo general leve. No ayuda a bajar de peso [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -53,7 +54,9 @@ Advertencias: vigilar electrolitos en personas mayores o debilitadas; riesgo de 
 | Medicamento o alimento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Leche, antiácidos, IBP, antihistamínicos H2 | Pueden disolver antes la cubierta gastrorresistente | Separar al menos 2 horas [1] |
-| Diuréticos tiazídicos y otros que bajan el potasio | Más desequilibrio electrolítico | Vigilar potasio [1] |
+| Diuréticos tiazídicos, corticoides, regaliz y otros que bajan el potasio | Más desequilibrio electrolítico | Vigilar potasio [1] |
+| Digoxina, antiarrítmicos | El potasio bajo por abuso de laxantes potencia la digoxina y altera los antiarrítmicos | Evitar el uso prolongado; vigilar potasio [1] |
+| Otros laxantes | Más efectos digestivos | No sumar laxantes [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

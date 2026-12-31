@@ -38,6 +38,8 @@ La seguridad de Clotrimazol se lee junto a su clase (Antifúngico imidazólico t
 
 Contraindicado en hipersensibilidad al clotrimazol u otros imidazoles [1].
 
+Puede dañar preservativos y diafragmas durante el tratamiento: usar otro método anticonceptivo adicional. No está indicado para la tiña de la cabeza ni de las uñas, que necesitan tratamiento sistémico. Evitar el contacto con los ojos y no ingerir [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -54,7 +56,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: datos clínicos limitados; los estudios en animales no indican efectos perjudiciales [1].
+- Embarazo: datos clínicos limitados; los estudios en animales no indican efectos perjudiciales. Puede usarse con supervisión de un profesional sanitario [1].
+- Lactancia: puede usarse. Si se aplica en el pezón, lavar bien la zona antes de amamantar [1].
 
 ## Cómo documentar una señal de seguridad
 

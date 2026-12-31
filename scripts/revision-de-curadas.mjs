@@ -60,7 +60,7 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.json'))) {
   let titulo; let cuerpo; let cambios; let fuentes;
   if (exp.pagina) {
     const md = readFileSync(path.join(RAIZ, exp.pagina), 'utf8');
-    const [antes, despues] = md.split(/\n## Fuentes\s*\n/);
+    const [antes, despues] = md.split(/\n## (?:Fuentes|Referencias)\s*\n/);
     fuentes = [...despues.matchAll(/^\d+\.\s+(.+)$/gm)].map((m) => m[1].replace(/https?:\/\/\S+/, '').trim());
     cuerpo = mdAHtml(antes, slug); cambios = exp.cambios || [];
     const { getArticulo } = await import('../src/data/articulos.js');

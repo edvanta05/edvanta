@@ -41,6 +41,10 @@ export const INMUNOTERAPIA = [
       'Vigilancia continuada al menos hasta 5 meses después de la última dosis [FT].',
       'Reacciones adversas cardíacas y pulmonares, sobre todo en combinación con ipilimumab [FT].',
       'Reacciones a la perfusión, incluidas reacciones graves [FT].',
+      'Enfermedad autoinmune previa: más riesgo de reacciones inmunorrelacionadas. También se han descrito diabetes con cetoacidosis y linfohistiocitosis hemofagocítica [FT].',
+      'Trasplantes: puede aumentar el rechazo de un órgano sólido y la enfermedad injerto contra huésped, a veces mortal, antes o después de un trasplante alogénico de progenitores hematopoyéticos [FT].',
+      'Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica, con casos mortales: se suspende de forma permanente [FT].',
+      'Miocarditis, miositis, rabdomiólisis y miastenia grave, solas o superpuestas, con casos mortales: ante síntomas del corazón, los músculos o la respiración se evalúa sin demora y se detiene el tratamiento [FT].',
       'Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [FT].',
     ],
     int: [

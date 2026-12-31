@@ -36,7 +36,11 @@ La seguridad de Clonazepam se lee junto a su clase (Benzodiacepina antiepilépti
 
 ## Advertencias y contraindicaciones
 
-Contraindicado en hipersensibilidad, insuficiencia respiratoria grave, alteración hepática grave (puede precipitar una encefalopatía), coma y en personas con farmacodependencia, drogodependencia o dependencia alcohólica [1].
+Contraindicado en hipersensibilidad, insuficiencia respiratoria grave, alteración hepática grave (puede precipitar una encefalopatía), coma y en personas con farmacodependencia, drogodependencia o dependencia alcohólica [1]. Precaución en apnea del sueño, enfermedad pulmonar, miastenia, ataxia, depresión o intentos de suicidio previos y personas mayores. En lactantes y niños pequeños aumenta la saliva y las secreciones bronquiales: vigilar la vía aérea. Puede causar amnesia y reacciones paradójicas (agitación, agresividad), que obligan a suspenderlo [1].
+
+Causa dependencia física y psicológica, más con dosis altas o tratamientos largos. No se suspende de golpe: puede causar abstinencia y, en epilepsia, estado epiléptico. Se retira de forma gradual con el médico [1].
+
+Como otros antiepilépticos, se asocia con un pequeño aumento del riesgo de ideación y conducta suicida: vigilar y consultar si aparece [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -45,8 +49,10 @@ Contraindicado en hipersensibilidad, insuficiencia respiratoria grave, alteraci�
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Otros antiepilépticos | Más sedación y apatía | Ajustar las dosis [1] |
-| Fenitoína, primidona | Interacción descrita | Vigilar la respuesta [1] |
-| Alcohol y depresores del sistema nervioso | Más sedación | Evitar [1] |
+| Fenitoína, primidona | Pueden cambiar sus concentraciones, casi siempre suben | Vigilar niveles y toxicidad [1] |
+| Fenitoína, fenobarbital, carbamazepina, lamotrigina, valproato | Bajan el clonazepam hasta un 38 % | Vigilar el control de las crisis [1] |
+| Ácido valproico | Casos ocasionales de estado epiléptico de pequeño mal | Vigilar [1] |
+| Alcohol y depresores del sistema nervioso | Sedación intensa y depresión respiratoria y cardiovascular | Evitar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -59,6 +65,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: no puede excluirse que cause malformaciones; los antiepilépticos en conjunto muestran indicios de teratogenia. Requiere valoración especializada [1].
+- Dosis altas al final del embarazo o en el parto pueden causar en el recién nacido hipotonía, hipotermia, depresión respiratoria y dificultad para succionar, y también abstinencia [1].
+- Lactancia: no dar el pecho. Si el tratamiento es imprescindible, se abandona la lactancia [1].
 
 ## Cómo documentar una señal de seguridad
 
