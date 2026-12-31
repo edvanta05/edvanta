@@ -75,7 +75,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: contraindicada en general. Atraviesa la placenta y puede causar embriopatía warfarínica (hipoplasia nasal, epífisis punteadas) y anomalías del sistema nervioso central. En prótesis mecánicas, la decisión se toma con un equipo especializado [1,3].
+- Embarazo: contraindicada en general. Atraviesa la placenta y puede causar embriopatía warfarínica (hipoplasia nasal, epífisis punteadas) y anomalías del sistema nervioso central. En prótesis mecánicas, la decisión se toma con un equipo especializado [1,2].
 - Lactancia: la warfarina no pasa a la leche materna en cantidades clínicamente relevantes y se considera compatible, pero debe individualizarse [1].
 - Fertilidad: no se han descrito efectos sobre la fertilidad en humanos [1].
 
@@ -106,3 +106,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Warfarina](/vademecum/warfarina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Aldocumar 5 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html](https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html)
+2. Joglar JA, Chung MK, Armbruster AL, Benjamin EJ, Chyou JY, Cronin EM, et al. 2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation: a report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2024;149(1):e1-e156. doi: [10.1161/CIR.0000000000001193](https://doi.org/10.1161/CIR.0000000000001193). PMID: [38033089](https://pubmed.ncbi.nlm.nih.gov/38033089/).

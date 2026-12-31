@@ -38,13 +38,13 @@ Dentro de Medicamentos para la obesidad, Naltrexona/bupropión se distingue por 
 
 ## Farmacoquímica y farmacodinamia
 
-Es un congénere sintético de la oximorfona sin actividad agonista opioide: el grupo metilo del nitrógeno se reemplaza por un ciclopropilmetilo. Se relaciona con la naloxona. Nombre químico: clorhidrato de (5α)-17-(ciclopropilmetil)-4,5-epoxi-3,14-dihidroximorfinan-6-ona; fórmula C20H23NO4·HCl y peso molecular 377,86 [2].
+Es un congénere sintético de la oximorfona sin actividad agonista opioide: el grupo metilo del nitrógeno se reemplaza por un ciclopropilmetilo. Se relaciona con la naloxona. Nombre químico: clorhidrato de (5α)-17-(ciclopropilmetil)-4,5-epoxi-3,14-dihidroximorfinan-6-ona; fórmula C20H23NO4·HCl y peso molecular 377,86 [1].
 
-Es un antidepresivo de la clase de las aminocetonas, de estructura parecida a la dietilpropiona y relacionado con las feniletilaminas. Nombre químico: clorhidrato de (±)-1-(3-clorofenil)-2-[(1,1-dimetiletil)amino]-1-propanona; fórmula C13H18ClNO·HCl y peso molecular 276,2 [2].
+Es un antidepresivo de la clase de las aminocetonas, de estructura parecida a la dietilpropiona y relacionado con las feniletilaminas. Nombre químico: clorhidrato de (±)-1-(3-clorofenil)-2-[(1,1-dimetiletil)amino]-1-propanona; fórmula C13H18ClNO·HCl y peso molecular 276,2 [1].
 
-Sus efectos neuroquímicos exactos sobre el apetito no se conocen por completo. Actúa en dos regiones del cerebro: el núcleo arcuato del hipotálamo y el sistema dopaminérgico mesolímbico de recompensa [1].
+Sus efectos neuroquímicos exactos sobre el apetito no se conocen por completo. Actúa en dos regiones del cerebro: el núcleo arcuato del hipotálamo y el sistema dopaminérgico mesolímbico de recompensa [2].
 
-En las mediciones por absorciometría (DEXA), el tratamiento redujo más que el placebo la grasa corporal total y el tejido adiposo visceral [1].
+En las mediciones por absorciometría (DEXA), el tratamiento redujo más que el placebo la grasa corporal total y el tejido adiposo visceral [2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,11 +52,11 @@ En las mediciones por absorciometría (DEXA), el tratamiento redujo más que el 
 
 | Parámetro | Naltrexona | Bupropión |
 | --- | --- | --- |
-| Tiempo hasta la concentración máxima | Unas 2 horas [1] | Unas 3 horas [1] |
-| Absorción oral | Más del 90 %, pero solo el 5 a 6 % llega intacto a la circulación por el primer paso hepático [1] | Más del 90 % [1] |
-| Efecto de una comida rica en grasa (dosis única) | AUC 2,1 veces y Cmáx 3,7 veces mayores [1] | AUC 1,4 veces y Cmáx 1,8 veces mayores [1] |
-| Metabolismo | Metabolito 6-β-naltrexol, en equilibrio en unos 3 días [1] | Por la CYP2B6 a hidroxibupropión; bupropión e hidroxibupropión inhiben la CYP2D6 [1] |
-| Semivida de eliminación | Unas 5 horas [1] | Unas 21 horas; sus metabolitos tienen semividas más largas y se acumulan más [1] |
+| Tiempo hasta la concentración máxima | Unas 2 horas [2] | Unas 3 horas [2] |
+| Absorción oral | Más del 90 %, pero solo el 5 a 6 % llega intacto a la circulación por el primer paso hepático [2] | Más del 90 % [2] |
+| Efecto de una comida rica en grasa (dosis única) | AUC 2,1 veces y Cmáx 3,7 veces mayores [2] | AUC 1,4 veces y Cmáx 1,8 veces mayores [2] |
+| Metabolismo | Metabolito 6-β-naltrexol, en equilibrio en unos 3 días [2] | Por la CYP2B6 a hidroxibupropión; bupropión e hidroxibupropión inhiben la CYP2D6 [2] |
+| Semivida de eliminación | Unas 5 horas [2] | Unas 21 horas; sus metabolitos tienen semividas más largas y se acumulan más [2] |
 
 La combinación es bioequivalente a cada componente por separado.
 
@@ -105,3 +105,8 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Naltrexona/bupropión](/vademecum/naltrexona-bupropion), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Contrave extended-release (naltrexone hydrochloride and bupropion hydrochloride) tablet [Internet]. Bethesda (MD): NLM; [actualizado 17 nov 2025; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=485ff360-32c8-11df-928b-0002a5d5c51b](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=485ff360-32c8-11df-928b-0002a5d5c51b)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Mysimba 8 mg/90 mg comprimidos de liberación prolongada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/114988001/FT_114988001.html](https://cima.aemps.es/cima/dochtml/ft/114988001/FT_114988001.html)

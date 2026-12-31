@@ -93,3 +93,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Enzalutamida](/vademecum/enzalutamida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Xtandi 40 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/113846002/FT_113846002.html](https://cima.aemps.es/cima/dochtml/ft/113846002/FT_113846002.html)

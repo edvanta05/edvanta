@@ -42,24 +42,24 @@ Tratamiento sintomático a corto plazo de los espasmos musculares dolorosos en t
 
 ## Evidencia clínica
 
-Una revisión sistemática con metaanálisis publicada en el BMJ incluyó 49 ensayos (31 analizados cuantitativamente, 6.505 participantes) de relajantes musculares en dolor lumbar inespecífico [3].
+Una revisión sistemática con metaanálisis publicada en el BMJ incluyó 49 ensayos (31 analizados cuantitativamente, 6.505 participantes) de relajantes musculares en dolor lumbar inespecífico [2].
 
-En el dolor lumbar agudo, los antiespasmódicos no benzodiacepínicos, grupo al que pertenece el metocarbamol, redujeron la intensidad del dolor a las dos semanas o antes (diferencia media de −7,7 puntos), una reducción que los autores consideraron pequeña y no clínicamente importante; no mejoraron la discapacidad y podrían aumentar el riesgo de eventos adversos (riesgo relativo 1,6). La certeza de la evidencia fue baja o muy baja [3].
+En el dolor lumbar agudo, los antiespasmódicos no benzodiacepínicos, grupo al que pertenece el metocarbamol, redujeron la intensidad del dolor a las dos semanas o antes (diferencia media de −7,7 puntos), una reducción que los autores consideraron pequeña y no clínicamente importante; no mejoraron la discapacidad y podrían aumentar el riesgo de eventos adversos (riesgo relativo 1,6). La certeza de la evidencia fue baja o muy baja [2].
 
-La lectura práctica: si se usa, que sea por pocos días, con objetivos claros y vigilando la sedación [1,3].
+La lectura práctica: si se usa, que sea por pocos días, con objetivos claros y vigilando la sedación [1,2].
 
 ## Situación regulatoria
 
-- Colombia: el CUM del INVIMA registra 33 registros sanitarios vigentes que contienen metocarbamol, en tabletas y tabletas recubiertas; varios lo combinan a dosis fija con ibuprofeno o con acetaminofén. Consulta del 16-nov-2026 [2].
+- Colombia: el CUM del INVIMA registra 33 registros sanitarios vigentes que contienen metocarbamol, en tabletas y tabletas recubiertas; varios lo combinan a dosis fija con ibuprofeno o con acetaminofén. Consulta del 16-nov-2026 [3].
 
 ## Atención farmacéutica
 
-El metocarbamol suele indicarse junto a un AINE para el dolor de espalda. Conviene revisar que el beneficio esperado sea pequeño y de corto plazo, y que la sedación no ponga en riesgo al paciente [1,3,4].
+El metocarbamol suele indicarse junto a un AINE para el dolor de espalda. Conviene revisar que el beneficio esperado sea pequeño y de corto plazo, y que la sedación no ponga en riesgo al paciente [1,2,4].
 
 | Necesidad | Qué revisar |
 | --- | --- |
 | Indicación | Espasmo muscular doloroso agudo [1] |
-| Efectividad | Dolor en los primeros días; sin mejoría, replantear [3] |
+| Efectividad | Dolor en los primeros días; sin mejoría, replantear [2] |
 | Seguridad | Epilepsia, miastenia, alcohol, conducción, edad [1] |
 | Adherencia | 3 o 4 tomas al día por su semivida corta [1] |
 
@@ -67,8 +67,8 @@ El metocarbamol suele indicarse junto a un AINE para el dolor de espalda. Convie
 | --- | --- | --- |
 | Reacción adversa | Mareo y somnolencia al conducir | Advertir y ajustar horarios [1] |
 | Interacción | Uso con alcohol o pastillas para dormir | Evitar [1] |
-| Farmacoterapia innecesaria | Uso de semanas en dolor lumbar crónico | Revisar con el médico [1,3] |
-| Duplicidad | Combinación de metocarbamol con ibuprofeno más otro AINE por separado | Suspender el duplicado [2] |
+| Farmacoterapia innecesaria | Uso de semanas en dolor lumbar crónico | Revisar con el médico [1,2] |
+| Duplicidad | Combinación de metocarbamol con ibuprofeno más otro AINE por separado | Suspender el duplicado [3] |
 
 ## Experiencia farmacoterapéutica
 
@@ -105,3 +105,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Metocarbamol](/vademecum/metocarbamol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Robaxin 500 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/32899/FT_32899.html](https://cima.aemps.es/cima/dochtml/ft/32899/FT_32899.html)
+2. Cashin AG, Folly T, Bagg MK, Wewege MA, Jones MD, Ferraro MC, et al. Efficacy, acceptability, and safety of muscle relaxants for adults with non-specific low back pain: systematic review and meta-analysis. BMJ. 2021;374:n1446. doi: [10.1136/bmj.n1446](https://doi.org/10.1136/bmj.n1446). PMID: [34233900](https://pubmed.ncbi.nlm.nih.gov/34233900/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

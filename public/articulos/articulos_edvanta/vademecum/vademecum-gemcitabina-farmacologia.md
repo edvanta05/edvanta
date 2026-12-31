@@ -98,3 +98,7 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Gemcitabina](/vademecum/gemcitabina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Gemcitabina Hospira 1000 mg concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/74082/FT_74082.html](https://cima.aemps.es/cima/dochtml/ft/74082/FT_74082.html)

@@ -100,3 +100,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Dicloxacilina](/vademecum/dicloxacilina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Dicloxacillin sodium capsule [Internet]. Bethesda (MD): NLM; [actualizado 3 mar 2025; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24e821aa-85b8-4f5a-aa13-83ff132952ca)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/9789240080379](https://www.who.int/publications/i/item/9789240080379)

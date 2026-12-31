@@ -66,7 +66,7 @@ Las más frecuentes son digestivas (dispepsia, náuseas, vómito, dolor abdomina
 
 - Poco frecuentes: hemorragia digestiva oculta o visible, anemia y angioedema [1].
 - Raras o muy raras: úlcera y perforación digestiva, asma en alérgicos a la aspirina, leucopenia, trombocitopenia, hepatitis, insuficiencia renal aguda, síndrome de Stevens-Johnson y necrólisis epidérmica tóxica [1].
-- En un metaanálisis de ensayos con AINE, todos aumentaron las complicaciones digestivas altas; el riesgo depende del fármaco y de la dosis [3].
+- En un metaanálisis de ensayos con AINE, todos aumentaron las complicaciones digestivas altas; el riesgo depende del fármaco y de la dosis [2].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -103,3 +103,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Meloxicam](/vademecum/meloxicam), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Meloxicam Cinfa 15 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html](https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).

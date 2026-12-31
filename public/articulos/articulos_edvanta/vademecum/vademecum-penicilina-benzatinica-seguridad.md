@@ -100,3 +100,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Penicilina benzatínica](/vademecum/penicilina-benzatinica), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Bicillin L-A (penicillin G benzathine) injection, suspension [Internet]. Bethesda (MD): NLM; [actualizado 12 dic 2024; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/9789240080379](https://www.who.int/publications/i/item/9789240080379)

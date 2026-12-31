@@ -46,20 +46,20 @@ Según la ficha técnica europea, está indicada para la obesidad y el control d
 
 ## Evidencia clínica
 
-Dos ensayos de fase 3 abiertos y de un solo grupo evaluaron la setmelanotida en déficit de POMC (10 participantes) y de LEPR (11 participantes) [3]:
+Dos ensayos de fase 3 abiertos y de un solo grupo evaluaron la setmelanotida en déficit de POMC (10 participantes) y de LEPR (11 participantes) [2]:
 
 | Resultado a cerca de un año | Déficit de POMC | Déficit de LEPR |
 | --- | --- | --- |
-| Pérdida de al menos el 10 % del peso | 8 de 10 (80 %) | 5 de 11 (45 %) [3] |
-| Cambio medio de la puntuación de hambre máxima | −27,1 % | −43,7 % [3] |
+| Pérdida de al menos el 10 % del peso | 8 de 10 (80 %) | 5 de 11 (45 %) [2] |
+| Cambio medio de la puntuación de hambre máxima | −27,1 % | −43,7 % [2] |
 
-Las reacciones más frecuentes fueron las del lugar de inyección y la hiperpigmentación; no hubo eventos adversos graves relacionados con el tratamiento [3].
+Las reacciones más frecuentes fueron las del lugar de inyección y la hiperpigmentación; no hubo eventos adversos graves relacionados con el tratamiento [2].
 
 ## Situación regulatoria
 
-- Colombia: sin registro sanitario en el CUM consultado [4].
+- Colombia: sin registro sanitario en el CUM consultado [3].
 - Unión Europea: Imcivree está autorizado para las tres indicaciones descritas [1].
-- Estados Unidos: Imcivree tiene etiqueta vigente de la FDA [2].
+- Estados Unidos: Imcivree tiene etiqueta vigente de la FDA [4].
 
 ## Atención farmacéutica
 
@@ -81,10 +81,10 @@ La setmelanotida se usa en enfermedades raras, a menudo en niños, con un equipo
 
 En estas enfermedades, la experiencia con el medicamento es también la de la familia: conocerla ayuda a prevenir problemas [5,6].
 
-- La hiperfagia como carga familiar: lo que significa para los cuidadores ver menos hambre en el niño, y sus expectativas [3].
+- La hiperfagia como carga familiar: lo que significa para los cuidadores ver menos hambre en el niño, y sus expectativas [2].
 - La hiperpigmentación: cómo la viven la persona y su familia, sobre todo en niños y adolescentes [1].
 - La inyección diaria: quién la aplica, cómo se organiza y qué pasa en vacaciones o en el colegio [1].
-- El acceso: al no tener registro en Colombia, preguntar cómo se obtiene el medicamento y garantizar su procedencia [4].
+- El acceso: al no tener registro en Colombia, preguntar cómo se obtiene el medicamento y garantizar su procedencia [3].
 
 ## Cómo convertir la monografía en seguimiento
 
@@ -113,3 +113,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Setmelanotida](/vademecum/setmelanotida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Imcivree 10 mg/ml solución inyectable [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1211564001/FT_1211564001.html](https://cima.aemps.es/cima/dochtml/ft/1211564001/FT_1211564001.html)
+2. Clément K, van den Akker E, Argente J, Bahm A, Chung WK, Connors H, et al. Efficacy and safety of setmelanotide, an MC4R agonist, in individuals with severe obesity due to LEPR or POMC deficiency: single-arm, open-label, multicentre, phase 3 trials. Lancet Diabetes Endocrinol. 2020;8(12):960-970. doi: [10.1016/S2213-8587(20)30364-8](https://doi.org/10.1016/S2213-8587%2820%2930364-8). PMID: [33137293](https://pubmed.ncbi.nlm.nih.gov/33137293/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. National Library of Medicine (US). DailyMed: Imcivree (setmelanotide) solution [Internet]. Bethesda (MD): NLM; [actualizado 2 abr 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c3ccf7-4df0-4c75-ba07-fede9970c8d9](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c3ccf7-4df0-4c75-ba07-fede9970c8d9)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

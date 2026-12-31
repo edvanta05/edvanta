@@ -38,6 +38,7 @@ export default crearMonografia({
     ['Semivida', 'Unas 3 horas [FT]'],
   ])],
   indicaciones: [
+    'La ficha técnica lo indica en náuseas y vómitos por quimioterapia o radioterapia y en los posoperatorios de adultos; por vía oral en niños, solo en los causados por quimioterapia, desde los 6 meses [FT].',
     { mapa: {
       centro: 'Ondansetrón',
       ramas: [

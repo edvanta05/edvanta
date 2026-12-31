@@ -44,13 +44,13 @@ Está indicado en adultos para el alivio sintomático de [1]:
 
 ## Evidencia clínica
 
-El desenlace cardiovascular primario ocurrió en 2,3 % con celecoxib, 2,5 % con naproxeno y 2,7 % con ibuprofeno; el celecoxib fue no inferior a ambos. Los eventos digestivos fueron menos con celecoxib que con naproxeno o ibuprofeno, y los renales, menos que con ibuprofeno [3].
+El desenlace cardiovascular primario ocurrió en 2,3 % con celecoxib, 2,5 % con naproxeno y 2,7 % con ibuprofeno; el celecoxib fue no inferior a ambos. Los eventos digestivos fueron menos con celecoxib que con naproxeno o ibuprofeno, y los renales, menos que con ibuprofeno [2].
 
-El metaanálisis CNT mostró que los coxibs aumentan los eventos vasculares mayores frente a placebo [4]. La lectura conjunta: a dosis moderadas, el celecoxib no es más riesgoso para el corazón que el ibuprofeno o el naproxeno a dosis plenas, pero ninguno es inocuo.
+El metaanálisis CNT mostró que los coxibs aumentan los eventos vasculares mayores frente a placebo [3]. La lectura conjunta: a dosis moderadas, el celecoxib no es más riesgoso para el corazón que el ibuprofeno o el naproxeno a dosis plenas, pero ninguno es inocuo.
 
 ## Situación regulatoria
 
-- Colombia: el CUM del INVIMA registra 13 registros sanitarios vigentes con celecoxib (código ATC M01AH01), consulta del 16-nov-2026 [2].
+- Colombia: el CUM del INVIMA registra 13 registros sanitarios vigentes con celecoxib (código ATC M01AH01), consulta del 16-nov-2026 [4].
 - Unión Europea: autorizado en adultos para artrosis, artritis reumatoide y espondilitis anquilosante [1].
 
 ## Atención farmacéutica
@@ -106,3 +106,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Celecoxib](/vademecum/celecoxib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Celecoxib Cinfa 200 mg cápsulas duras EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/78565/FT_78565.html](https://cima.aemps.es/cima/dochtml/ft/78565/FT_78565.html)
+2. Nissen SE, Yeomans ND, Solomon DH, Lüscher TF, Libby P, Husni ME, et al. Cardiovascular Safety of Celecoxib, Naproxen, or Ibuprofen for Arthritis. N Engl J Med. 2016;375(26):2519-29. doi: [10.1056/NEJMoa1611593](https://doi.org/10.1056/NEJMoa1611593). PMID: [27959716](https://pubmed.ncbi.nlm.nih.gov/27959716/).
+3. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

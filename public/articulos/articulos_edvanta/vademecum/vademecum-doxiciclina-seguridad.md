@@ -103,3 +103,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Doxiciclina](/vademecum/doxiciclina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Doxiciclina Normon 100 mg comprimidos recubiertos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/47077/FT_47077.html](https://cima.aemps.es/cima/dochtml/ft/47077/FT_47077.html)
+2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: [https://www.who.int/publications/i/item/9789240080379](https://www.who.int/publications/i/item/9789240080379)

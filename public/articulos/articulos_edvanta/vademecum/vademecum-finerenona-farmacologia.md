@@ -35,7 +35,7 @@ La finerenona es una molécula no esteroidea, lipofílica y altamente selectiva 
 
 El receptor de mineralocorticoides regula la transcripción de genes implicados en la inflamación, la fibrosis y la retención de sodio. La finerenona bloquea el reclutamiento de coactivadores y reduce esos mediadores, lo que se traduce en menos albuminuria y menos remodelado cardíaco [1].
 
-La finerenona reduce el cociente albúmina/creatinina en orina de forma sostenida. En FIDELIO-DKD y FIGARO-DKD, la reducción relativa frente a placebo fue del 31 % y 32 % al mes 4, respectivamente [1,3,4]. En FINEARTS-HF, la reducción fue del 30 % a los 6 meses en insuficiencia cardíaca con FEVI ≥40 % [1,5].
+La finerenona reduce el cociente albúmina/creatinina en orina de forma sostenida. En FIDELIO-DKD y FIGARO-DKD, la reducción relativa frente a placebo fue del 31 % y 32 % al mes 4, respectivamente [1,2,3]. En FINEARTS-HF, la reducción fue del 30 % a los 6 meses en insuficiencia cardíaca con FEVI ≥40 % [1,4].
 
 El efecto natriurético es modesto y no produce la diuresis intensa de otros diuréticos. La presión arterial puede bajar ligeramente. No prolonga el intervalo QT en los estudios específicos [1].
 
@@ -100,3 +100,10 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Finerenona](/vademecum/finerenona), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Kerendia 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 17 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1211616002/FT_1211616002.html](https://cima.aemps.es/cima/dochtml/ft/1211616002/FT_1211616002.html)
+2. Bakris GL, Agarwal R, Anker SD, Pitt B, Ruilope LM, Rossing P, et al. Effect of finerenone on chronic kidney disease outcomes in type 2 diabetes. N Engl J Med. 2020;383(23):2219-2229. doi: [10.1056/NEJMoa2025845](https://doi.org/10.1056/NEJMoa2025845). PMID: [33264825](https://pubmed.ncbi.nlm.nih.gov/33264825/).
+3. Pitt B, Filippatos G, Agarwal R, Anker SD, Bakris GL, Rossing P, et al. Cardiovascular events with finerenone in kidney disease and type 2 diabetes. N Engl J Med. 2021;385(24):2252-2263. doi: [10.1056/NEJMoa2110956](https://doi.org/10.1056/NEJMoa2110956). PMID: [34449181](https://pubmed.ncbi.nlm.nih.gov/34449181/).
+4. Solomon SD, McMurray JJV, Vaduganathan M, Claggett B, Jhund PS, Desai AS, et al. Finerenone in heart failure with mildly reduced or preserved ejection fraction. N Engl J Med. 2024;391(16):1475-1485. doi: [10.1056/NEJMoa2407107](https://doi.org/10.1056/NEJMoa2407107). PMID: [39225278](https://pubmed.ncbi.nlm.nih.gov/39225278/).

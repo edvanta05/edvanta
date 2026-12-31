@@ -93,3 +93,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Cetuximab](/vademecum/cetuximab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Erbitux 5 mg/ml solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/04281003/FT_04281003.html](https://cima.aemps.es/cima/dochtml/ft/04281003/FT_04281003.html)

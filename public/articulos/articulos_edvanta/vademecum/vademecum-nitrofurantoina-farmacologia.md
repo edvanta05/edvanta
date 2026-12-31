@@ -38,24 +38,24 @@ Dentro de Antibióticos de uso ambulatorio y hospitalario, Nitrofurantoína se d
 
 ## Farmacoquímica y farmacodinamia
 
-La nitrofurantoína es un nitrofurano: un anillo de furano con un grupo nitro unido a una hidantoína. Su fórmula es C8H6N4O5 y su peso molecular, 238,16 g/mol [2].
+La nitrofurantoína es un nitrofurano: un anillo de furano con un grupo nitro unido a una hidantoína. Su fórmula es C8H6N4O5 y su peso molecular, 238,16 g/mol [1].
 
-En el mercado estadounidense existe en forma de macrocristales y monohidrato (Macrobid) [4].
+En el mercado estadounidense existe en forma de macrocristales y monohidrato (Macrobid) [2].
 
-Es bactericida. Su mecanismo no está bien establecido: inhibe varios sistemas enzimáticos bacterianos de gramnegativos y grampositivos. Tampoco están bien definidos los mecanismos de resistencia [1].
+Es bactericida. Su mecanismo no está bien establecido: inhibe varios sistemas enzimáticos bacterianos de gramnegativos y grampositivos. Tampoco están bien definidos los mecanismos de resistencia [3].
 
-Mantiene su actividad con frecuencia frente a bacterias con mecanismos de multirresistencia: enterobacterias productoras de BLEE, serinocarbapenemasas como KPC, metalobetalactamasas de clase B o cefalosporinasas AmpC, y Enterococcus [1].
+Mantiene su actividad con frecuencia frente a bacterias con mecanismos de multirresistencia: enterobacterias productoras de BLEE, serinocarbapenemasas como KPC, metalobetalactamasas de clase B o cefalosporinasas AmpC, y Enterococcus [3].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Farmacocinética
 
-- Absorción oral rápida, aumentada por los alimentos [1].
-- Cerca del 40 % de la dosis absorbida se recupera en la orina como fármaco activo sin cambios [1].
-- Atraviesa la placenta y pasa en trazas a la leche materna [1].
-- La orina puede tomar color amarillo o marrón [1].
+- Absorción oral rápida, aumentada por los alimentos [3].
+- Cerca del 40 % de la dosis absorbida se recupera en la orina como fármaco activo sin cambios [3].
+- Atraviesa la placenta y pasa en trazas a la leche materna [3].
+- La orina puede tomar color amarillo o marrón [3].
 
-Con función renal disminuida aumenta el riesgo de efectos adversos como la neuropatía periférica, y la ficha técnica fija un límite de aclaramiento de creatinina [1].
+Con función renal disminuida aumenta el riesgo de efectos adversos como la neuropatía periférica, y la ficha técnica fija un límite de aclaramiento de creatinina [3].
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 
@@ -95,3 +95,9 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Nitrofurantoína](/vademecum/nitrofurantoina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Center for Biotechnology Information. PubChem Compound Summary for CID 6604200, Nitrofurantoin [Internet]. Bethesda (MD): National Library of Medicine (US); [citado 12 nov 2026]. Disponible en: [https://pubchem.ncbi.nlm.nih.gov/compound/6604200](https://pubchem.ncbi.nlm.nih.gov/compound/6604200)
+2. National Library of Medicine (US). DailyMed: Macrobid (nitrofurantoin monohydrate/macrocrystalline) capsule [Internet]. Bethesda (MD): NLM; [actualizado 12 oct 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f270a9f-12a1-44d4-bc7e-873613555801](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f270a9f-12a1-44d4-bc7e-873613555801)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Furantoína 50 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html](https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html)

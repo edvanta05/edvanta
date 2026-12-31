@@ -55,7 +55,7 @@ La evidencia de las tiazidas en hipertensión es amplia, pero conviene precisar 
 - La revisión sistemática Cochrane de 2018 concluyó que los diuréticos tiazídicos reducen la mortalidad y los eventos cardiovasculares en hipertensión y son una opción de primera línea, con un perfil de efectos adversos predecible [3].
 - El metaanálisis de 147 ensayos de Law y colaboradores mostró que la reducción de la presión arterial explica la mayor parte del beneficio cardiovascular, independientemente del grupo farmacológico [4].
 
-La hidroclorotiazida no tiene un ensayo pivotal propio con desenlaces cardiovasculares comparable a LIFE o SOLVD. Su lugar se sostiene por la evidencia de clase de las tiazidas, su eficacia antihipertensiva y su uso extendido en combinaciones [2-4].
+La hidroclorotiazida no tiene un ensayo pivotal propio con desenlaces cardiovasculares comparable a LIFE o SOLVD. Su lugar se sostiene por la evidencia de clase de las tiazidas, su eficacia antihipertensiva y su uso extendido en combinaciones [2,3,4].
 
 ## Situación regulatoria
 
@@ -120,3 +120,13 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Hidroclorotiazida](/vademecum/hidroclorotiazida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Hidroclorotiazida Normon 25 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/90833/FT_90833.html](https://cima.aemps.es/cima/dochtml/ft/90833/FT_90833.html)
+2. ALLHAT Officers and Coordinators for the ALLHAT Collaborative Research Group. Major outcomes in high-risk hypertensive patients randomized to angiotensin-converting enzyme inhibitor or calcium channel blocker vs diuretic: the Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT). JAMA. 2002;288(23):2981-97. doi: [10.1001/jama.288.23.2981](https://doi.org/10.1001/jama.288.23.2981). PMID: [12479763](https://pubmed.ncbi.nlm.nih.gov/12479763/).
+3. Wright JM, Musini VM, Gill R. First-line drugs for hypertension. Cochrane Database Syst Rev. 2018;4(4):CD001841. doi: [10.1002/14651858.CD001841.pub3](https://doi.org/10.1002/14651858.CD001841.pub3). PMID: [29667175](https://pubmed.ncbi.nlm.nih.gov/29667175/).
+4. Law MR, Morris JK, Wald NJ. Use of blood pressure lowering drugs in the prevention of cardiovascular disease: meta-analysis of 147 randomised trials in the context of expectations from prospective epidemiological studies. BMJ. 2009;338:b1665. doi: [10.1136/bmj.b1665](https://doi.org/10.1136/bmj.b1665). PMID: [19454737](https://pubmed.ncbi.nlm.nih.gov/19454737/).
+5. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+6. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+7. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

@@ -46,21 +46,21 @@ No tiene indicaciones en niños, y no se ha estudiado en personas con trastornos
 
 En los datos agrupados de cinco estudios de dos años con dieta hipocalórica, a las 12 semanas el 37 % de los pacientes con orlistat y el 19 % con placebo habían perdido al menos el 5 % del peso; de ellos, el 49 % y el 40 % siguieron hasta perder el 10 % o más al año [1].
 
-| XENDOS (4 años) [5] | Orlistat | Placebo |
+| XENDOS (4 años) [2] | Orlistat | Placebo |
 | --- | --- | --- |
-| Completaron el tratamiento | 52 % | 34 % [5] |
-| Incidencia acumulada de diabetes tipo 2 | 6,2 % | 9,0 % (reducción del riesgo del 37,3 %) [5] |
-| Pérdida de peso media | 5,8 kg | 3,0 kg [5] |
+| Completaron el tratamiento | 52 % | 34 % [2] |
+| Incidencia acumulada de diabetes tipo 2 | 6,2 % | 9,0 % (reducción del riesgo del 37,3 %) [2] |
+| Pérdida de peso media | 5,8 kg | 3,0 kg [2] |
 
-La reducción de la diabetes se explicó por el subgrupo con intolerancia a la glucosa al inicio; la pérdida de peso fue similar con o sin esa alteración [5].
+La reducción de la diabetes se explicó por el subgrupo con intolerancia a la glucosa al inicio; la pérdida de peso fue similar con o sin esa alteración [2].
 
 ## Situación regulatoria
 
-- Estados Unidos: Xenical tiene etiqueta vigente de la FDA [2].
+- Estados Unidos: Xenical tiene etiqueta vigente de la FDA [3].
 
 ## Atención farmacéutica
 
-Con el orlistat, la atención farmacéutica se centra en la relación entre la grasa de la dieta y los efectos adversos, y en las interacciones por menor absorción. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [7].
+Con el orlistat, la atención farmacéutica se centra en la relación entre la grasa de la dieta y los efectos adversos, y en las interacciones por menor absorción. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [4].
 
 | Necesidad | Qué revisar con el orlistat |
 | --- | --- |
@@ -79,11 +79,11 @@ Con el orlistat, la atención farmacéutica se centra en la relación entre la g
 
 ## Experiencia farmacoterapéutica
 
-La forma en que la persona vive el medicamento explica muchos abandonos que la fórmula no muestra [7,8].
+La forma en que la persona vive el medicamento explica muchos abandonos que la fórmula no muestra [4,5].
 
 - Vergüenza e incomodidad social por las manchas oleosas, la urgencia fecal o la flatulencia [1].
 - Uso como «compensación»: tomar el orlistat para poder comer más grasa, lo que aumenta los efectos adversos y no es su objetivo [1].
-- Expectativas: en XENDOS la pérdida media fue de 5,8 kg a los 4 años; conviene hablar de metas realistas desde el inicio [5].
+- Expectativas: en XENDOS la pérdida media fue de 5,8 kg a los 4 años; conviene hablar de metas realistas desde el inicio [2].
 - Otros tratamientos que la persona considera intocables (anticonvulsivantes, levotiroxina, anticoagulantes) y su temor a que fallen [1].
 
 ## Cómo convertir la monografía en seguimiento
@@ -113,3 +113,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Orlistat](/vademecum/orlistat), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Xenical 120 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html](https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html)
+2. Torgerson JS, Hauptman J, Boldrin MN, Sjöström L. XENical in the prevention of diabetes in obese subjects (XENDOS) study: a randomized study of orlistat as an adjunct to lifestyle changes for the prevention of type 2 diabetes in obese patients. Diabetes Care. 2004;27(1):155-61. doi: [10.2337/diacare.27.1.155](https://doi.org/10.2337/diacare.27.1.155). PMID: [14693982](https://pubmed.ncbi.nlm.nih.gov/14693982/).
+3. National Library of Medicine (US). DailyMed: Xenical (orlistat) capsule [Internet]. Bethesda (MD): NLM; [actualizado 3 nov 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

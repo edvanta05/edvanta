@@ -38,21 +38,21 @@ Dentro de Antibióticos de uso ambulatorio y hospitalario, Clindamicina se disti
 
 ## Farmacoquímica y farmacodinamia
 
-La clindamicina es un antibiótico semisintético que se obtiene al sustituir con cloro, con configuración 7(S), el hidroxilo 7(R) de la lincomicina [2]. Su fórmula es C18H33ClN2O5S y su peso molecular, 425,0 g/mol [3].
+La clindamicina es un antibiótico semisintético que se obtiene al sustituir con cloro, con configuración 7(S), el hidroxilo 7(R) de la lincomicina [1]. Su fórmula es C18H33ClN2O5S y su peso molecular, 425,0 g/mol [2].
 
-En las presentaciones inyectables se usa como fosfato de clindamicina, un éster hidrosoluble [2].
+En las presentaciones inyectables se usa como fosfato de clindamicina, un éster hidrosoluble [1].
 
-Se une a la subunidad 50S del ribosoma bacteriano e inhibe las primeras etapas de la síntesis proteica, bloqueando la unión del ribosoma y la traducción [1].
+Se une a la subunidad 50S del ribosoma bacteriano e inhibe las primeras etapas de la síntesis proteica, bloqueando la unión del ribosoma y la traducción [3].
 
-También tiene propiedades bloqueantes neuromusculares, que pueden potenciar otros bloqueantes [1].
+También tiene propiedades bloqueantes neuromusculares, que pueden potenciar otros bloqueantes [3].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Farmacocinética
 
-- Absorción oral no influida de forma cuantificable por los alimentos, aunque la comida la retrasa algo [1].
-- Semivida de 1,5 a 3,5 horas, que puede prolongarse en la insuficiencia renal o hepática grave [1].
-- Concentraciones respecto al suero: cerca del 40 % en hueso, 50 % en líquido sinovial, 50 a 90 % en líquido pleural y 50 a 100 % en leche materna [1].
+- Absorción oral no influida de forma cuantificable por los alimentos, aunque la comida la retrasa algo [3].
+- Semivida de 1,5 a 3,5 horas, que puede prolongarse en la insuficiencia renal o hepática grave [3].
+- Concentraciones respecto al suero: cerca del 40 % en hueso, 50 % en líquido sinovial, 50 a 90 % en líquido pleural y 50 a 100 % en leche materna [3].
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 
@@ -92,3 +92,9 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Clindamicina](/vademecum/clindamicina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Cleocin Phosphate (clindamycin phosphate) injection, solution [Internet]. Bethesda (MD): NLM; [actualizado 29 oct 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=184acaee-6129-479e-850f-d89575b8b391](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=184acaee-6129-479e-850f-d89575b8b391)
+2. National Center for Biotechnology Information. PubChem Compound Summary for CID 446598, Clindamycin [Internet]. Bethesda (MD): National Library of Medicine (US); [citado 12 nov 2026]. Disponible en: [https://pubchem.ncbi.nlm.nih.gov/compound/446598](https://pubchem.ncbi.nlm.nih.gov/compound/446598)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Dalacin 150 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/49152/FT_49152.html](https://cima.aemps.es/cima/dochtml/ft/49152/FT_49152.html)

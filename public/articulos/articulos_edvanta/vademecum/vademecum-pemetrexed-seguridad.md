@@ -94,3 +94,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Pemetrexed](/vademecum/pemetrexed), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Alimta 100 mg polvo para concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/04290002/FT_04290002.html](https://cima.aemps.es/cima/dochtml/ft/04290002/FT_04290002.html)

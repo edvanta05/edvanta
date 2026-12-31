@@ -53,29 +53,29 @@ La ficha técnica sustenta su uso en el tratamiento del cáncer de mama y recomi
 | Metabolismo y eficacia | Los metabolizadores lentos del CYP2D6 producen menos endoxifeno [1] |
 | Seguridad a largo plazo | Más cáncer de endometrio, sarcoma uterino y eventos tromboembólicos [1] |
 
-Por eso, en el seguimiento pesan tanto la adherencia durante años como la revisión de los antidepresivos que recibe la paciente [1,3].
+Por eso, en el seguimiento pesan tanto la adherencia durante años como la revisión de los antidepresivos que recibe la paciente [1,2].
 
 ## Situación regulatoria
 
-- Colombia: 3 registros sanitarios vigentes con tamoxifeno como principio activo; consulta del 21-nov-2026 [2].
+- Colombia: 3 registros sanitarios vigentes con tamoxifeno como principio activo; consulta del 21-nov-2026 [3].
 - Para el paciente, la ficha de Edvanta explica cómo se tramita el acceso con la EPS y qué hacer ante una negación.
 
 ## Atención farmacéutica
 
-Tamoxifeno se toma en casa, sin una enfermera que lo administre. La adherencia, las interacciones y la detección temprana de la toxicidad dependen de lo que el paciente entienda en la farmacia. El farmacéutico revisa cada dispensación como una validación del tratamiento [1,3].
+Tamoxifeno se toma en casa, sin una enfermera que lo administre. La adherencia, las interacciones y la detección temprana de la toxicidad dependen de lo que el paciente entienda en la farmacia. El farmacéutico revisa cada dispensación como una validación del tratamiento [1,2].
 
 | Necesidad | Qué revisar |
 | --- | --- |
 | Indicación | Enfermedad hormonosensible, estado menopáusico o de castración y tiempo de tratamiento según la indicación [1] |
 | Efectividad | Control de la enfermedad y, en el tratamiento adyuvante, continuidad durante el tiempo indicado [1] |
 | Seguridad | Sangrado vaginal y síntomas ginecológicos, Signos de trombosis, Medicamentos inhibidores del CYP2D6, Adherencia durante años [1] |
-| Adherencia | Horario de toma, relación con las comidas, dosis olvidadas y entrega sin interrupciones [3] |
+| Adherencia | Horario de toma, relación con las comidas, dosis olvidadas y entrega sin interrupciones [2] |
 
 | Categoría | Situación típica | Intervención |
 | --- | --- | --- |
 | Interacción | Le formulan fluoxetina o paroxetina para los sofocos o el ánimo | Comunicar al médico: evitar inhibidores potentes del CYP2D6 [1] |
 | Dosis inadecuada | Tras una reducción por toxicidad, sigue tomando la dosis anterior | Confirmar la dosis vigente y la presentación dispensada; las reducciones siguen la ficha técnica [1] |
-| Incumplimiento | Interrumpe por demoras en la entrega o por efectos adversos | Coordinar la entrega y el manejo de los efectos con oncología; registrar el estado del problema [3] |
+| Incumplimiento | Interrumpe por demoras en la entrega o por efectos adversos | Coordinar la entrega y el manejo de los efectos con oncología; registrar el estado del problema [2] |
 
 ## Experiencia farmacoterapéutica
 
@@ -113,3 +113,10 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Tamoxifeno](/vademecum/tamoxifeno), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Tamoxifeno Cinfa 10 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63754/FT_63754.html](https://cima.aemps.es/cima/dochtml/ft/63754/FT_63754.html)
+2. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

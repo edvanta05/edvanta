@@ -38,16 +38,16 @@ Dentro de Medicamentos para la obesidad, Liraglutida se distingue por su clase (
 
 ## Farmacoquímica y farmacodinamia
 
-La liraglutida se obtiene a partir de un precursor peptídico expresado por ADN recombinante en Saccharomyces cerevisiae. Su fórmula molecular es C172H265N43O51 y su peso molecular, 3.751,2 Da [2].
+La liraglutida se obtiene a partir de un precursor peptídico expresado por ADN recombinante en Saccharomyces cerevisiae. Su fórmula molecular es C172H265N43O51 y su peso molecular, 3.751,2 Da [1].
 
-- Sustitución de lisina por arginina en la posición 34: deja una sola lisina libre (la 26) y la molécula conserva un 97 % de homología con el GLP-1 humano [2].
-- Ácido palmítico (C16) unido a la lisina 26 mediante un espaciador de ácido glutámico: permite la unión reversible a la albúmina y prolonga la acción [2].
+- Sustitución de lisina por arginina en la posición 34: deja una sola lisina libre (la 26) y la molécula conserva un 97 % de homología con el GLP-1 humano [1].
+- Ácido palmítico (C16) unido a la lisina 26 mediante un espaciador de ácido glutámico: permite la unión reversible a la albúmina y prolonga la acción [1].
 
-La liraglutida se une al receptor de GLP-1 y lo activa. En animales, la liraglutida administrada por vía periférica llegó a regiones del cerebro que regulan el apetito, donde aumentó la saciedad y redujo las señales de hambre [1]. El GLP-1 también retrasa el vaciamiento gástrico y estimula la secreción de insulina según la glucemia [6].
+La liraglutida se une al receptor de GLP-1 y lo activa. En animales, la liraglutida administrada por vía periférica llegó a regiones del cerebro que regulan el apetito, donde aumentó la saciedad y redujo las señales de hambre [2]. El GLP-1 también retrasa el vaciamiento gástrico y estimula la secreción de insulina según la glucemia [3].
 
-En humanos reduce el peso sobre todo a expensas de la masa grasa. El receptor de GLP-1 también está en el corazón, los vasos, el sistema inmunitario y los riñones; en modelos animales la liraglutida frenó la progresión de la placa aórtica y mejoró los lípidos plasmáticos [1].
+En humanos reduce el peso sobre todo a expensas de la masa grasa. El receptor de GLP-1 también está en el corazón, los vasos, el sistema inmunitario y los riñones; en modelos animales la liraglutida frenó la progresión de la placa aórtica y mejoró los lípidos plasmáticos [2].
 
-Aumenta la frecuencia cardiaca, por lo que la ficha técnica pide controlarla de forma periódica [1].
+Aumenta la frecuencia cardiaca, por lo que la ficha técnica pide controlarla de forma periódica [2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -55,16 +55,16 @@ Aumenta la frecuencia cardiaca, por lo que la ficha técnica pide controlarla de
 
 | Parámetro | Valor |
 | --- | --- |
-| Absorción | Lenta; concentración máxima unas 11 horas después de la inyección [1] |
-| Biodisponibilidad absoluta (subcutánea) | Cerca del 55 % [1] |
-| Volumen de distribución aparente | 20 a 25 l en una persona de unos 100 kg [1] |
-| Unión a proteínas | Más del 98 % [1] |
-| Metabolismo | Como las proteínas grandes, sin un órgano específico; dos metabolitos menores en plasma [1] |
-| Eliminación | No se detecta liraglutida intacta en orina ni heces; 6 % y 5 % de la radiactividad como metabolitos [1] |
-| Aclaramiento | 0,9 a 1,4 l/h [1] |
-| Semivida de eliminación | Unas 13 horas [1] |
+| Absorción | Lenta; concentración máxima unas 11 horas después de la inyección [2] |
+| Biodisponibilidad absoluta (subcutánea) | Cerca del 55 % [2] |
+| Volumen de distribución aparente | 20 a 25 l en una persona de unos 100 kg [2] |
+| Unión a proteínas | Más del 98 % [2] |
+| Metabolismo | Como las proteínas grandes, sin un órgano específico; dos metabolitos menores en plasma [2] |
+| Eliminación | No se detecta liraglutida intacta en orina ni heces; 6 % y 5 % de la radiactividad como metabolitos [2] |
+| Aclaramiento | 0,9 a 1,4 l/h [2] |
+| Semivida de eliminación | Unas 13 horas [2] |
 
-La edad no tuvo un efecto clínicamente relevante. Las mujeres tienen un aclaramiento ajustado por peso un 24 % menor que los hombres, sin necesidad de ajustar la dosis [1].
+La edad no tuvo un efecto clínicamente relevante. Las mujeres tienen un aclaramiento ajustado por peso un 24 % menor que los hombres, sin necesidad de ajustar la dosis [2].
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 
@@ -111,3 +111,9 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Liraglutida](/vademecum/liraglutida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Saxenda (liraglutide) injection, solution [Internet]. Bethesda (MD): NLM; [actualizado 15 jun 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3946d389-0926-4f77-a708-0acb8153b143](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3946d389-0926-4f77-a708-0acb8153b143)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Saxenda 6 mg/ml solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/115992002/FT_115992002.html](https://cima.aemps.es/cima/dochtml/ft/115992002/FT_115992002.html)
+3. Drucker DJ. Mechanisms of Action and Therapeutic Application of Glucagon-like Peptide-1. Cell Metab. 2018;27(4):740-756. doi: [10.1016/j.cmet.2018.03.001](https://doi.org/10.1016/j.cmet.2018.03.001). PMID: [29617641](https://pubmed.ncbi.nlm.nih.gov/29617641/).

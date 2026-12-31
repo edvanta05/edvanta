@@ -45,7 +45,7 @@ Según la ficha técnica europea, la warfarina está indicada en [1]:
 
 ## Evidencia clínica
 
-El metaanálisis de Hart y colaboradores reunió los ensayos de anticoagulación en fibrilación auricular no valvular y encontró que la warfarina ajustada por dosis redujo el ictus en aproximadamente 64 % frente al control, con un aumento del riesgo de hemorragia extracraneal [4].
+El metaanálisis de Hart y colaboradores reunió los ensayos de anticoagulación en fibrilación auricular no valvular y encontró que la warfarina ajustada por dosis redujo el ictus en aproximadamente 64 % frente al control, con un aumento del riesgo de hemorragia extracraneal [2].
 
 Los anticoagulantes directos se compararon después con warfarina en ensayos pivotales. En ARISTOTLE, el apixabán redujo el ictus o la embolia sistémica, el sangrado mayor y la mortalidad frente a warfarina; en ROCKET AF, el rivaroxabán fue no inferior para el ictus o la embolia sistémica, con menos hemorragia intracraneal y fatal [3].
 
@@ -53,7 +53,7 @@ En las prótesis valvulares mecánicas, la warfarina sigue siendo el anticoagula
 
 ## Situación regulatoria
 
-- Colombia: el CUM registra warfarina en varias presentaciones; consultar la vigencia y la concentración [2].
+- Colombia: el CUM registra warfarina en varias presentaciones; consultar la vigencia y la concentración [4].
 - Unión Europea: la warfarina está autorizada para las indicaciones descritas [1].
 - Estados Unidos: la FDA mantiene etiquetas vigentes de warfarina sódica [1].
 
@@ -113,3 +113,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Warfarina](/vademecum/warfarina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Aldocumar 5 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html](https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html)
+2. Hart RG, Pearce LA, Aguilar MI. Meta-analysis: antithrombotic therapy to prevent stroke in patients who have nonvalvular atrial fibrillation. Ann Intern Med. 2007;146(12):857-67. doi: [10.7326/0003-4819-146-12-200706190-00007](https://doi.org/10.7326/0003-4819-146-12-200706190-00007). PMID: [17577005](https://pubmed.ncbi.nlm.nih.gov/17577005/).
+3. Joglar JA, Chung MK, Armbruster AL, Benjamin EJ, Chyou JY, Cronin EM, et al. 2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation: a report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2024;149(1):e1-e156. doi: [10.1161/CIR.0000000000001193](https://doi.org/10.1161/CIR.0000000000001193). PMID: [38033089](https://pubmed.ncbi.nlm.nih.gov/38033089/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

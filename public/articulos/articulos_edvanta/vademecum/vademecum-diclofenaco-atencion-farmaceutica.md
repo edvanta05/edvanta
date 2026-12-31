@@ -48,22 +48,22 @@ Según la ficha técnica de referencia está indicado en [1]:
 
 ## Evidencia clínica
 
-En el metaanálisis CNT, el diclofenaco aumentó los eventos vasculares mayores (razón de tasas 1,41) y los coronarios mayores (1,70), en un grado similar al de los coxibs [3].
+En el metaanálisis CNT, el diclofenaco aumentó los eventos vasculares mayores (razón de tasas 1,41) y los coronarios mayores (1,70), en un grado similar al de los coxibs [2].
 
-La conclusión práctica: el diclofenaco oral no es una opción «suave» para el corazón. En Colombia también está registrado en gel tópico, una alternativa a valorar en el dolor localizado [2].
+La conclusión práctica: el diclofenaco oral no es una opción «suave» para el corazón. En Colombia también está registrado en gel tópico, una alternativa a valorar en el dolor localizado [3].
 
 ## Situación regulatoria
 
-- Colombia: el CUM del INVIMA registra 82 registros sanitarios vigentes que contienen diclofenaco (código ATC M01AB05). Con ese código predominan las soluciones inyectables, seguidas de gel tópico, tabletas y cápsulas de liberación prolongada. Consulta del 16-nov-2026 [2].
+- Colombia: el CUM del INVIMA registra 82 registros sanitarios vigentes que contienen diclofenaco (código ATC M01AB05). Con ese código predominan las soluciones inyectables, seguidas de gel tópico, tabletas y cápsulas de liberación prolongada. Consulta del 16-nov-2026 [3].
 
 ## Atención farmacéutica
 
-El diclofenaco se pide en la droguería en tableta, en gel y en inyección. Los problemas más frecuentes son la inyección sin indicación, la suma con otros AINE y el uso continuo en personas con riesgo cardiovascular [1,5].
+El diclofenaco se pide en la droguería en tableta, en gel y en inyección. Los problemas más frecuentes son la inyección sin indicación, la suma con otros AINE y el uso continuo en personas con riesgo cardiovascular [1,4].
 
 | Necesidad | Qué revisar |
 | --- | --- |
 | Indicación | Dolor e inflamación musculoesquelética, reumática, gota o dismenorrea [1] |
-| Efectividad | Alivio en pocos días; en dolor localizado, valorar la presentación tópica [1,2] |
+| Efectividad | Alivio en pocos días; en dolor localizado, valorar la presentación tópica [1,3] |
 | Seguridad | Cardiopatía, úlcera, función renal, asma, embarazo [1] |
 
 | Categoría | Situación típica | Intervención |
@@ -75,7 +75,7 @@ El diclofenaco se pide en la droguería en tableta, en gel y en inyección. Los 
 
 ## Experiencia farmacoterapéutica
 
-Para muchas personas, «la inyección de diclofenaco» es lo que más rápido quita el dolor. Esa creencia explica pedidos repetidos sin fórmula y la falta de información sobre el riesgo cardiovascular [6].
+Para muchas personas, «la inyección de diclofenaco» es lo que más rápido quita el dolor. Esa creencia explica pedidos repetidos sin fórmula y la falta de información sobre el riesgo cardiovascular [5].
 
 - ¿Para qué dolor lo usa y en qué presentación?
 - ¿Tiene presión alta, angina o le han hecho un cateterismo?
@@ -108,3 +108,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Diclofenaco](/vademecum/diclofenaco), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Diclofenaco Normon 50 mg comprimidos gastrorresistentes EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html](https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

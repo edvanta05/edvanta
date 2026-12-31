@@ -91,3 +91,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Cefalexina](/vademecum/cefalexina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. National Library of Medicine (US). DailyMed: Cephalexin capsule [Internet]. Bethesda (MD): NLM; [actualizado 9 nov 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2506895d-f3e0-4be9-95cb-7a6fd44de46d](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2506895d-f3e0-4be9-95cb-7a6fd44de46d)

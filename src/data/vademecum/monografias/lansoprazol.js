@@ -40,6 +40,7 @@ export default crearMonografia({
     ]),
   ],
   indicaciones: [
+    'La ficha técnica lo indica en úlcera duodenal y gástrica, esofagitis y reflujo, erradicación de H. pylori, úlceras asociadas a AINE y síndrome de Zollinger-Ellison [FT].',
     { mapa: {
       centro: 'Lansoprazol',
       ramas: [

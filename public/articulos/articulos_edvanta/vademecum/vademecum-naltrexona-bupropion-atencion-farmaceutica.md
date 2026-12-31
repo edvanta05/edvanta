@@ -42,21 +42,21 @@ Según la ficha técnica europea, está indicada como coadyuvante de una dieta b
 
 ## Evidencia clínica
 
-Solo el 50 % completó el tratamiento [3].
+Solo el 50 % completó el tratamiento [2].
 
 | Resultado a las 56 semanas | Naltrexona dosis revisada + bupropión | Placebo |
 | --- | --- | --- |
-| Cambio de peso | −6,1 % | −1,3 % [3] |
-| Pérdida de al menos el 5 % | 48 % | 16 % [3] |
-| Náuseas | 29,8 % | 5,3 % [3] |
+| Cambio de peso | −6,1 % | −1,3 % [2] |
+| Pérdida de al menos el 5 % | 48 % | 16 % [2] |
+| Náuseas | 29,8 % | 5,3 % [2] |
 
-La presión arterial subió alrededor de 1,5 mmHg de forma transitoria y luego quedó cerca de 1 mmHg por debajo del valor inicial. No hubo más depresión ni eventos de suicidio que con placebo [3].
+La presión arterial subió alrededor de 1,5 mmHg de forma transitoria y luego quedó cerca de 1 mmHg por debajo del valor inicial. No hubo más depresión ni eventos de suicidio que con placebo [2].
 
 ## Situación regulatoria
 
-- Colombia: el CUM no registra la combinación. La naltrexona solo aparece como solución oral (Nalden) y el bupropión, en productos para otras indicaciones [4].
+- Colombia: el CUM no registra la combinación. La naltrexona solo aparece como solución oral (Nalden) y el bupropión, en productos para otras indicaciones [3].
 - Unión Europea: Mysimba tiene ficha técnica vigente [1].
-- Estados Unidos: se comercializa como Contrave [2].
+- Estados Unidos: se comercializa como Contrave [4].
 
 ## Atención farmacéutica
 
@@ -81,7 +81,7 @@ Con esta combinación, la valoración de la indicación pesa más que en otros m
 
 La experiencia del paciente con sus medicamentos ayuda a prevenir y resolver problemas que la fórmula no muestra [5,6].
 
-- Significado de los componentes: la naltrexona es un antagonista opioide y el bupropión, un antidepresivo [2]; algunas personas pueden sentir estigma o rechazo al saberlo.
+- Significado de los componentes: la naltrexona es un antagonista opioide y el bupropión, un antidepresivo [4]; algunas personas pueden sentir estigma o rechazo al saberlo.
 - Historia de salud mental y de la conducta alimentaria, que la persona puede no mencionar si no se le pregunta con respeto [1].
 - Consumo de alcohol, de benzodiacepinas o de opioides, incluidos los antitusivos [1].
 - Tolerancia a las náuseas al inicio, la causa más frecuente de abandono [1].
@@ -113,3 +113,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Naltrexona/bupropión](/vademecum/naltrexona-bupropion), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Mysimba 8 mg/90 mg comprimidos de liberación prolongada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/114988001/FT_114988001.html](https://cima.aemps.es/cima/dochtml/ft/114988001/FT_114988001.html)
+2. Greenway FL, Fujioka K, Plodkowski RA, Mudaliar S, Guttadauria M, Erickson J, et al. Effect of naltrexone plus bupropion on weight loss in overweight and obese adults (COR-I): a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial. Lancet. 2010;376(9741):595-605. doi: [10.1016/S0140-6736(10)60888-4](https://doi.org/10.1016/S0140-6736%2810%2960888-4). PMID: [20673995](https://pubmed.ncbi.nlm.nih.gov/20673995/).
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+4. National Library of Medicine (US). DailyMed: Contrave extended-release (naltrexone hydrochloride and bupropion hydrochloride) tablet [Internet]. Bethesda (MD): NLM; [actualizado 17 nov 2025; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=485ff360-32c8-11df-928b-0002a5d5c51b](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=485ff360-32c8-11df-928b-0002a5d5c51b)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

@@ -95,3 +95,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Rituximab](/vademecum/rituximab), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de MabThera 100 mg concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/98067001/FT_98067001.html](https://cima.aemps.es/cima/dochtml/ft/98067001/FT_98067001.html)

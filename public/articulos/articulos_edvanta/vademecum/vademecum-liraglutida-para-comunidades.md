@@ -38,7 +38,7 @@ Para una comunidad, lo importante es explicar qué es Liraglutida, a qué clase 
 
 ## Qué puedes explicar
 
-La liraglutida se une al receptor de GLP-1 y lo activa. En animales, la liraglutida administrada por vía periférica llegó a regiones del cerebro que regulan el apetito, donde aumentó la saciedad y redujo las señales de hambre [1]. El GLP-1 también retrasa el vaciamiento gástrico y estimula la secreción de insulina según la glucemia [6].
+La liraglutida se une al receptor de GLP-1 y lo activa. En animales, la liraglutida administrada por vía periférica llegó a regiones del cerebro que regulan el apetito, donde aumentó la saciedad y redujo las señales de hambre [1]. El GLP-1 también retrasa el vaciamiento gástrico y estimula la secreción de insulina según la glucemia [2].
 
 - Adultos con IMC inicial de 30 kg/m² o más, o de 27 a menos de 30 kg/m² con al menos una comorbilidad relacionada con el peso (alteraciones de la glucemia, hipertensión, dislipidemia o apnea obstructiva del sueño).
 - Adolescentes de 12 años en adelante con obesidad (IMC equivalente a 30 kg/m² del adulto según los puntos de corte internacionales) y peso superior a 60 kg.
@@ -90,3 +90,8 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Liraglutida](/vademecum/liraglutida), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Saxenda 6 mg/ml solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/115992002/FT_115992002.html](https://cima.aemps.es/cima/dochtml/ft/115992002/FT_115992002.html)
+2. Drucker DJ. Mechanisms of Action and Therapeutic Application of Glucagon-like Peptide-1. Cell Metab. 2018;27(4):740-756. doi: [10.1016/j.cmet.2018.03.001](https://doi.org/10.1016/j.cmet.2018.03.001). PMID: [29617641](https://pubmed.ncbi.nlm.nih.gov/29617641/).

@@ -94,3 +94,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Letrozol](/vademecum/letrozol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Femara 2,5 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 22 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/61628/FT_61628.html](https://cima.aemps.es/cima/dochtml/ft/61628/FT_61628.html)

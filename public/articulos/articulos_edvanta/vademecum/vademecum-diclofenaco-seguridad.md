@@ -67,7 +67,7 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Frecuentes: cefalea, mareo, vértigo, náuseas, vómito, diarrea, dispepsia, dolor abdominal, flatulencia, menos apetito, aumento de transaminasas y erupción [1].
 
 - Graves: infarto de miocardio, insuficiencia cardiaca, accidente cerebrovascular, hemorragia y perforación digestiva, hepatitis fulminante, agranulocitosis, anafilaxia, síndrome de Stevens-Johnson y fallo renal agudo [1].
-- En el metaanálisis CNT, las complicaciones digestivas altas aumentaron con el diclofenaco (razón de tasas 1,89) [3].
+- En el metaanálisis CNT, las complicaciones digestivas altas aumentaron con el diclofenaco (razón de tasas 1,89) [2].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -104,3 +104,8 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Diclofenaco](/vademecum/diclofenaco), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Diclofenaco Normon 50 mg comprimidos gastrorresistentes EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html](https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).

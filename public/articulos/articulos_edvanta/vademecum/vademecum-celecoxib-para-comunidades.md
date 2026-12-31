@@ -36,7 +36,7 @@ Para una comunidad, lo importante es explicar qué es Celecoxib, a qué clase pe
 
 ## Qué puedes explicar
 
-La selectividad reduce las complicaciones digestivas frente a los AINE clásicos, pero la ficha técnica advierte un aumento de eventos cardiovasculares graves, sobre todo infarto, por lo que se usa la dosis eficaz más baja durante el menor tiempo [1,4].
+La selectividad reduce las complicaciones digestivas frente a los AINE clásicos, pero la ficha técnica advierte un aumento de eventos cardiovasculares graves, sobre todo infarto, por lo que se usa la dosis eficaz más baja durante el menor tiempo [1,2].
 
 Está indicado en adultos para el alivio sintomático de [1]:
 
@@ -86,3 +86,8 @@ Puedes mencionarlo si ayuda a reconocer el medicamento, pero aclara que la decis
 Lee [la monografía de Celecoxib](/vademecum/celecoxib), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Celecoxib Cinfa 200 mg cápsulas duras EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/78565/FT_78565.html](https://cima.aemps.es/cima/dochtml/ft/78565/FT_78565.html)
+2. Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).

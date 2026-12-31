@@ -52,7 +52,7 @@ La gonorrea puede persistir aunque se haya eliminado la tricomona, por lo que no
 
 ## Situación regulatoria
 
-Colombia: 71 registros sanitarios vigentes en suspensión oral, óvulos, cápsulas, tabletas, crema vaginal y solución inyectable [4]. En Estados Unidos se comercializa como Flagyl [2].
+Colombia: 71 registros sanitarios vigentes en suspensión oral, óvulos, cápsulas, tabletas, crema vaginal y solución inyectable [2]. En Estados Unidos se comercializa como Flagyl [3].
 
 ## Atención farmacéutica
 
@@ -63,11 +63,11 @@ Colombia: 71 registros sanitarios vigentes en suspensión oral, óvulos, cápsul
 | Seguridad | Alcohol (también en jarabes y enjuagues), warfarina, litio, amiodarona; primer trimestre del embarazo; síntomas neurológicos [1] |
 | Adherencia | Completar la pauta; la alteración del sabor y las náuseas pueden llevar a abandonarla [1] |
 
-Problemas típicos: reacción por alcohol (seguridad), INR elevado en un paciente anticoagulado (seguridad) y abandono por la alteración del sabor (adherencia). El seguimiento registra el estado de cada problema según el modelo [5].
+Problemas típicos: reacción por alcohol (seguridad), INR elevado en un paciente anticoagulado (seguridad) y abandono por la alteración del sabor (adherencia). El seguimiento registra el estado de cada problema según el modelo [4].
 
 ## Experiencia farmacoterapéutica
 
-Conocer lo que el paciente cree y teme de su medicamento previene problemas [5,6]. Con el metronidazol conviene explorar:
+Conocer lo que el paciente cree y teme de su medicamento previene problemas [4,5]. Con el metronidazol conviene explorar:
 
 - Las expectativas sobre el alcohol en reuniones o fechas especiales durante el tratamiento y en las 48 horas siguientes.
 - La vergüenza o el temor al hablar de una infección de transmisión sexual y de tratar a la pareja.
@@ -101,3 +101,11 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Metronidazol](/vademecum/metronidazol), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metronidazol Normon 250 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html](https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+3. National Library of Medicine (US). DailyMed: Flagyl (metronidazole) capsule [Internet]. Bethesda (MD): NLM; [actualizado 25 may 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384)
+4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+5. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).

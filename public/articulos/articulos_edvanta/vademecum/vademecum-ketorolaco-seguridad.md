@@ -103,3 +103,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Ketorolaco](/vademecum/ketorolaco), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ketorolaco trometamol Qualigen 10 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/70105/FT_70105.html](https://cima.aemps.es/cima/dochtml/ft/70105/FT_70105.html)

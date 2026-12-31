@@ -38,11 +38,11 @@ Dentro de Medicamentos para la obesidad, Orlistat se distingue por su clase (Inh
 
 ## Farmacoquímica y farmacodinamia
 
-El orlistat (tetrahidrolipstatina) deriva de la lipstatina, un inhibidor de la lipasa pancreática aislado de Streptomyces toxytricini. La lipstatina contiene un anillo de β-lactona al que se atribuye la inhibición irreversible de la enzima; inhibe la lipasa pancreática con una CI50 de 0,14 µM y no inhibe la fosfolipasa A2 ni la tripsina [3,4].
+El orlistat (tetrahidrolipstatina) deriva de la lipstatina, un inhibidor de la lipasa pancreática aislado de Streptomyces toxytricini. La lipstatina contiene un anillo de β-lactona al que se atribuye la inhibición irreversible de la enzima; inhibe la lipasa pancreática con una CI50 de 0,14 µM y no inhibe la fosfolipasa A2 ni la tripsina [1,2].
 
-Su nombre químico es éster (S)-1-[[(2S,3S)-3-hexil-4-oxo-2-oxetanil]metil]dodecílico del ácido (S)-2-formilamino-4-metilpentanoico. Su fórmula empírica es C29H53NO5 y su peso molecular, 495,7. Es una sola molécula diastereomérica con cuatro centros quirales, prácticamente insoluble en agua y sin pKa en el intervalo fisiológico [2].
+Su nombre químico es éster (S)-1-[[(2S,3S)-3-hexil-4-oxo-2-oxetanil]metil]dodecílico del ácido (S)-2-formilamino-4-metilpentanoico. Su fórmula empírica es C29H53NO5 y su peso molecular, 495,7. Es una sola molécula diastereomérica con cuatro centros quirales, prácticamente insoluble en agua y sin pKa en el intervalo fisiológico [3].
 
-El orlistat es un inhibidor potente, específico y de larga acción de las lipasas gastrointestinales. Actúa en la luz del estómago y del intestino delgado formando un enlace covalente con la serina del sitio activo de las lipasas gástrica y pancreática. La enzima inactivada no puede hidrolizar los triglicéridos de la dieta a ácidos grasos libres y monoglicéridos absorbibles [1].
+El orlistat es un inhibidor potente, específico y de larga acción de las lipasas gastrointestinales. Actúa en la luz del estómago y del intestino delgado formando un enlace covalente con la serina del sitio activo de las lipasas gástrica y pancreática. La enzima inactivada no puede hidrolizar los triglicéridos de la dieta a ácidos grasos libres y monoglicéridos absorbibles [4].
 
 El aumento de la grasa fecal se aprecia a las 24-48 horas de empezar y desaparece entre 48 y 72 horas después de suspender.
 
@@ -52,10 +52,10 @@ El aumento de la grasa fecal se aprecia a las 24-48 horas de empezar y desaparec
 
 | Parámetro | Valor |
 | --- | --- |
-| Absorción | Mínima: el orlistat intacto no es detectable (menos de 5 ng/ml) 8 horas después de la dosis; sin acumulación [1] |
-| Distribución | No determinable por la absorción mínima; in vitro se une en más del 99 % a lipoproteínas y albúmina [1] |
-| Metabolismo | Probablemente en la pared gastrointestinal; los metabolitos M1 y M3 (anillo de β-lactona abierto) tienen actividad despreciable [1] |
-| Eliminación | Cerca del 97 % en las heces, el 83 % sin cambios; menos del 2 % por vía renal; excreción completa en 3 a 5 días [1] |
+| Absorción | Mínima: el orlistat intacto no es detectable (menos de 5 ng/ml) 8 horas después de la dosis; sin acumulación [4] |
+| Distribución | No determinable por la absorción mínima; in vitro se une en más del 99 % a lipoproteínas y albúmina [4] |
+| Metabolismo | Probablemente en la pared gastrointestinal; los metabolitos M1 y M3 (anillo de β-lactona abierto) tienen actividad despreciable [4] |
+| Eliminación | Cerca del 97 % en las heces, el 83 % sin cambios; menos del 2 % por vía renal; excreción completa en 3 a 5 días [4] |
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 
@@ -102,3 +102,10 @@ Puedes usar la explicación general, sin dosis ni cambios de tratamiento.
 Lee [la monografía de Orlistat](/vademecum/orlistat), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Weibel EK, Hadvary P, Hochuli E, Kupfer E, Lengsfeld H. Lipstatin, an inhibitor of pancreatic lipase, produced by Streptomyces toxytricini. I. Producing organism, fermentation, isolation and biological activity. J Antibiot (Tokyo). 1987;40(8):1081-5. doi: [10.7164/antibiotics.40.1081](https://doi.org/10.7164/antibiotics.40.1081). PMID: [3680018](https://pubmed.ncbi.nlm.nih.gov/3680018/).
+2. Hadváry P, Sidler W, Meister W, Vetter W, Wolfer H. The lipase inhibitor tetrahydrolipstatin binds covalently to the putative active site serine of pancreatic lipase. J Biol Chem. 1991;266(4):2021-7. PMID: [1899234](https://pubmed.ncbi.nlm.nih.gov/1899234/).
+3. National Library of Medicine (US). DailyMed: Xenical (orlistat) capsule [Internet]. Bethesda (MD): NLM; [actualizado 3 nov 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Xenical 120 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html](https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html)

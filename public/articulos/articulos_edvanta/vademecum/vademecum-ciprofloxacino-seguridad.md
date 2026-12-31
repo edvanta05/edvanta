@@ -96,3 +96,7 @@ Porque este artículo no es una prescripción. La posología revisada está en l
 Lee [la monografía de Ciprofloxacino](/vademecum/ciprofloxacino), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Ciprofloxacino Normon comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/62300/FT_62300.html](https://cima.aemps.es/cima/dochtml/ft/62300/FT_62300.html)

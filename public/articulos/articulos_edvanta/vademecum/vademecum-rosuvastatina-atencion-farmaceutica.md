@@ -46,40 +46,40 @@ Según la ficha técnica europea, la rosuvastatina está indicada en [1]:
 
 La rosuvastatina redujo el LDL un 45 % y disminuyó de forma significativa los eventos vasculares mayores frente a placebo (HR 0,56). También se observó un pequeño aumento de la diabetes diagnosticada, principalmente en personas con glucemia basal alterada [2].
 
-JUPITER respalda el uso de estatinas en prevención primaria en personas con inflamación sistémica y LDL no muy elevado, pero no significa que todas las personas sin enfermedad cardiovascular deban recibir una estatina. La decisión depende del riesgo global [2,6].
+JUPITER respalda el uso de estatinas en prevención primaria en personas con inflamación sistémica y LDL no muy elevado, pero no significa que todas las personas sin enfermedad cardiovascular deban recibir una estatina. La decisión depende del riesgo global [2,3].
 
 ## Situación regulatoria
 
-- Colombia: el CUM registra múltiples presentaciones de rosuvastatina, sola y en combinaciones [3].
+- Colombia: el CUM registra múltiples presentaciones de rosuvastatina, sola y en combinaciones [4].
 - Unión Europea: la rosuvastatina está autorizada para las indicaciones descritas [1].
 - Estados Unidos: la FDA tiene etiquetas vigentes de rosuvastatina y de sus combinaciones [1].
 
 ## Atención farmacéutica
 
-Con la rosuvastatina, la atención farmacéutica se centra en la dosis según la función renal y el origen étnico, los síntomas musculares y la adherencia. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [4].
+Con la rosuvastatina, la atención farmacéutica se centra en la dosis según la función renal y el origen étnico, los síntomas musculares y la adherencia. La revisión sigue el orden de Minnesota: indicación, efectividad, seguridad y adherencia [5].
 
 | Necesidad | Qué revisar con la rosuvastatina |
 | --- | --- |
-| Indicación | Riesgo cardiovascular, LDL basal, meta y causas secundarias [1,6] |
+| Indicación | Riesgo cardiovascular, LDL basal, meta y causas secundarias [1,3] |
 | Efectividad | LDL de control, dosis, tiempo desde el ajuste y adherencia [1] |
 | Seguridad | Función renal, síntomas musculares, transaminasas, glucemia e interacciones [1] |
-| Adherencia | Miedo a efectos adversos, costo, número de tabletas y creencias [4] |
+| Adherencia | Miedo a efectos adversos, costo, número de tabletas y creencias [5] |
 
 | Categoría de PRF | Situación típica | Intervención |
 | --- | --- | --- |
-| Necesita farmacoterapia adicional | LDL fuera de meta con la dosis máxima tolerada | Proponer ezetimiba o derivar [1,6] |
+| Necesita farmacoterapia adicional | LDL fuera de meta con la dosis máxima tolerada | Proponer ezetimiba o derivar [1,3] |
 | Reacción adversa | Mialgia con CK elevada o síntomas limitantes | Suspender, evaluar y proponer una alternativa [1] |
 | Reacción adversa | Elevación de transaminasas o proteinuria | Revisar la causa y ajustar [1] |
-| Incumplimiento | Abandono por miedo a los efectos | Explicar el balance beneficio-riesgo y acordar un plan [4] |
+| Incumplimiento | Abandono por miedo a los efectos | Explicar el balance beneficio-riesgo y acordar un plan [5] |
 
 ## Experiencia farmacoterapéutica
 
-La rosuvastatina se percibe como “una estatina fuerte”, y esa idea puede aumentar el miedo a los efectos adversos o llevar a suspensiones por síntomas leves [4,5].
+La rosuvastatina se percibe como “una estatina fuerte”, y esa idea puede aumentar el miedo a los efectos adversos o llevar a suspensiones por síntomas leves [5,6].
 
 - Qué ha escuchado sobre su potencia y si eso le preocupa [1].
 - Si ha tenido dolor, calambres o debilidad muscular [1].
-- Si ha suspendido la estatina por su cuenta y por qué [4].
-- El costo, el número de tabletas y la rutina diaria [3].
+- Si ha suspendido la estatina por su cuenta y por qué [5].
+- El costo, el número de tabletas y la rutina diaria [4].
 - El uso de otros medicamentos o suplementos que puedan interactuar [1].
 
 ## Cómo convertir la monografía en seguimiento
@@ -109,3 +109,12 @@ Sí, como base profesional. En la comunidad no des dosis ni interpretes casos in
 Lee [la monografía de Rosuvastatina](/vademecum/rosuvastatina), revisa el curso o la comunidad relacionada y lleva tus dudas concretas al equipo o al foro.
 
 > Contenido educativo para profesionales. No indica dosis, no cambia tratamientos y no sustituye la valoración del equipo tratante.
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Rosuvastatina Cinfa 10 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/80213/FT_80213.html](https://cima.aemps.es/cima/dochtml/ft/80213/FT_80213.html)
+2. Ridker PM, Danielson E, Fonseca FA, Genest J, Gotto AM Jr, Kastelein JJ, et al. Rosuvastatin to prevent vascular events in men and women with elevated C-reactive protein. N Engl J Med. 2008;359(21):2195-207. doi: [10.1056/NEJMoa0807646](https://doi.org/10.1056/NEJMoa0807646). PMID: [18997196](https://pubmed.ncbi.nlm.nih.gov/18997196/).
+3. Mach F, Baigent C, Catapano AL, Koskinas KC, Casula M, Badimon L, et al. 2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk. Eur Heart J. 2020;41(1):111-188. doi: [10.1093/eurheartj/ehz455](https://doi.org/10.1093/eurheartj/ehz455). PMID: [31504418](https://pubmed.ncbi.nlm.nih.gov/31504418/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+6. Ramalho-de Oliveira D, Shoemaker SJ, Ekstrand M, Alves MR. Preventing and resolving drug therapy problems by understanding patients' medication experiences. J Am Pharm Assoc (2003). 2012;52(1):71-80. doi: [10.1331/JAPhA.2012.10239](https://doi.org/10.1331/JAPhA.2012.10239). PMID: [22257619](https://pubmed.ncbi.nlm.nih.gov/22257619/).
