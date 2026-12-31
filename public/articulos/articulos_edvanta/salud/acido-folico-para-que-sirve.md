@@ -1,132 +1,142 @@
-El ácido fólico es la forma sintética de la vitamina B9. Su uso más importante es prevenir defectos del tubo neural del bebé, como la espina bífida, por eso se recomienda a todas las mujeres que pueden quedar embarazadas, empezando al menos un mes antes de la concepción. También se usa para tratar la anemia por falta de folato y en personas con mayor necesidad de esta vitamina.
+El ácido fólico es la forma sintética de la vitamina B9. Sirve, sobre todo, para prevenir defectos del cerebro y la columna del bebé, como la espina bífida: por eso se recomienda a toda mujer que pueda quedar embarazada, desde al menos un mes antes de la concepción [1,2]. También trata la anemia por falta de folato [3].
 
 > **En resumen**
-> - Previene defectos del cerebro y la columna del bebé, que se forman en las primeras semanas del embarazo.
-> - La dosis habitual de prevención es de 400 microgramos (0,4 mg) al día.
-> - Debe empezarse antes del embarazo, porque muchas veces la mujer aún no sabe que está embarazada cuando el tubo neural se forma.
+> - Previene los defectos del tubo neural, que se forman en las primeras semanas del embarazo, y no sirve para tratarlos después.
+> - La dosis habitual de prevención es de 400 microgramos (0,4 mg) al día [1].
+> - Se empieza antes del embarazo, porque el tubo neural se forma cuando muchas mujeres aún no saben que están embarazadas.
 > - Algunas mujeres necesitan dosis más altas: lo decide el médico.
-> - No reemplaza una alimentación variada ni sirve para diagnosticar o tratar una anemia sin evaluación profesional.
+> - Una anemia se estudia antes de tratarla con ácido fólico, porque puede ocultar una falta de vitamina B12 [1].
 
 ## ¿Qué es el ácido fólico?
 
-El ácido fólico es una vitamina del complejo B, concretamente la forma sintética de la vitamina B9. El folato es la forma natural que aparece en alimentos como lentejas, espinaca, brócoli, aguacate y cítricos; el ácido fólico es la forma que se usa en suplementos y en alimentos fortificados.
+El folato es la vitamina B9 que está de forma natural en los alimentos. El ácido fólico es la forma que se usa en la mayoría de los suplementos y en los alimentos fortificados [4].
 
-La vitamina B9 participa en la fabricación de ADN y ARN, en la división celular y en la maduración de los glóbulos rojos. Por eso su deficiencia afecta sobre todo a los tejidos que se renuevan rápido, como la médula ósea y, durante el embarazo, el sistema nervioso en formación del bebé.
+El cuerpo necesita folato para fabricar ADN y para que las células se dividan [4]. Por eso su falta afecta más a los tejidos que se renuevan rápido, como la médula ósea, donde se producen los glóbulos rojos [3].
 
 ## ¿Para qué sirve el ácido fólico?
 
-- **Prevención de defectos del tubo neural** en el embarazo. El tubo neural da origen al cerebro y a la médula espinal; cuando no se cierra bien puede producir espina bífida o anencefalia.
-- **Anemia megaloblástica** por falta de folato, en la que los glóbulos rojos quedan grandes e inmaduros.
-- **Personas que toman medicamentos que reducen el folato**, como metotrexato o algunos antiepilépticos, siempre por indicación médica.
-- **Situaciones con mayor necesidad**, como algunas enfermedades intestinales que dificultan la absorción o la hemodiálisis.
-- **Preparación del embarazo** en mujeres que buscan concebir, incluso antes de saber que están embarazadas.
+- **Prevenir defectos del tubo neural.** El tubo neural da origen al cerebro y a la médula espinal del bebé. Si no se cierra bien puede haber espina bífida, anencefalia o encefalocele [1].
+- **Tratar la anemia megaloblástica por falta de folato**, en la que los glóbulos rojos son grandes e inmaduros [3,5].
+- **Corregir la falta de folato** cuando hay consumo alto de alcohol o enfermedades que dificultan la absorción, como la celiaquía o la enfermedad inflamatoria intestinal [3,4].
+- **Compensar el efecto de algunos medicamentos** que aumentan la necesidad de folato, siempre por indicación médica [3].
 
 ## Cómo funciona
 
-El ácido fólico se convierte en el cuerpo en tetrahidrofolato, una molécula necesaria para transferir unidades de carbono en muchas reacciones. Es clave para sintetizar las bases nitrogenadas del ADN, para convertir la homocisteína en metionina y para producir células sanguíneas.
+El ácido fólico se transforma en el cuerpo en tetrahidrofolato, que participa en la fabricación del ADN y en el paso de homocisteína a metionina [3].
 
-En el embarazo, esa función es crítica durante las primeras cuatro semanas después de la concepción, cuando el tubo neural se cierra. Si el aporte de folato es insuficiente en ese momento, el riesgo de un defecto del tubo neural aumenta. La suplementación corrige ese déficit antes de que ocurra el cierre.
+En el embarazo, el sistema nervioso del bebé empieza a formarse entre los días 15 y 28 después de la concepción [3]. Si en ese momento falta folato, aumenta el riesgo de un defecto del tubo neural. Todavía no se conoce con exactitud el mecanismo de esa protección, pero el beneficio sí está demostrado [3,6].
 
 ## ¿Cuánto tarda en hacer efecto?
 
-El ácido fólico no actúa como un analgésico: no alivia un síntoma en minutos. Los niveles en sangre aumentan en días o semanas con la toma regular, pero su efecto preventivo depende de que esté presente **antes y durante** las primeras semanas del embarazo.
+No es un medicamento que alivie un síntoma en minutos. Su efecto preventivo depende de que esté presente **antes y durante** las primeras semanas del embarazo. Por eso se empieza al menos un mes antes de la gestación y se continúa durante el primer trimestre [1].
 
-Por eso la recomendación es empezar al menos un mes antes de la concepción y continuar durante el primer trimestre, o según la indicación del equipo de salud. Si el embarazo no se planeó, se empieza tan pronto como se confirme y se consulta.
+Si el embarazo no fue planeado, consulta apenas lo confirmes para empezar el suplemento y el control prenatal.
+
+En la anemia por falta de folato el tratamiento dura más: la ficha técnica habla de cuatro meses [3].
 
 ## Cómo se toma
 
-- **Prevención general:** 400 microgramos (0,4 mg) al día.
-- **Dosis más altas** (por ejemplo, 4 o 5 mg al día) se indican a mujeres con un embarazo previo afectado por un defecto del tubo neural, con antecedentes familiares, que toman ciertos antiepilépticos o con otras condiciones. Esta decisión la toma el médico.
-- Se puede tomar con o sin alimentos, todos los días y a la misma hora para no olvidarlo.
-- Muchos multivitamínicos prenatales ya contienen ácido fólico: revisa la etiqueta para no duplicar sin necesidad.
-- En anemia, primero hay que saber la causa. El ácido fólico no reemplaza el estudio de una anemia por sangrado, enfermedad renal o déficit de vitamina B12.
+- **Prevención general:** 400 microgramos (0,4 mg) al día [1]. El grupo de expertos en prevención de Estados Unidos recomienda entre 400 y 800 microgramos diarios [2].
+- **Dosis más altas (4 a 5 mg al día):** se usan en mujeres que ya tuvieron un embarazo con un defecto del tubo neural [5,7] y en algunas que toman antiepilépticos, como ácido valproico o carbamazepina [3]. Las formula y vigila el médico.
+- **Más de 1 mg al día** solo se toma con fórmula médica y después de descartar una falta de vitamina B12 [1].
+- De preferencia, antes de las comidas [1]. Tomarlo todos los días a la misma hora ayuda a no olvidarlo.
+- Las vitaminas prenatales suelen traer folato [4]: revisa la etiqueta y suma lo que ya tomas.
 
 ## Alimentos con folato
 
-Lentejas, fríjoles, garbanzos, espinaca y otras verduras de hoja verde, espárragos, brócoli, aguacate, naranja y cereales o harinas fortificados. Aun con una buena alimentación, en el periodo previo al embarazo se recomienda el suplemento, porque es difícil garantizar la cantidad necesaria solo con la dieta.
+Son buenas fuentes las verduras de hoja verde intenso, los espárragos, las coles de Bruselas, la naranja y su jugo, el maní y las leguminosas como el fríjol. También lo son los panes, harinas y cereales fortificados [4].
+
+Antes del embarazo se recomienda el suplemento o los alimentos fortificados **además** del folato que ya trae una alimentación saludable [4].
 
 ## Efectos secundarios
 
-En las dosis habituales es muy bien tolerado. Rara vez produce molestias digestivas, náuseas o reacciones alérgicas. Las dosis altas pueden causar malestar abdominal, diarrea o erupción cutánea, y deben usarse solo con indicación médica.
+En las dosis habituales se tolera bien [1]. Los efectos descritos son poco comunes [3]:
+
+- Raros: náuseas, vómito, diarrea, brote en la piel y fiebre por alergia.
+- De frecuencia desconocida: reacción alérgica grave (anafilaxia).
+
+Ve a urgencias si aparece dificultad para respirar o hinchazón de la cara o la garganta.
 
 ## Precauciones e interacciones
 
-- **Vitamina B12:** dosis altas de ácido fólico pueden ocultar una anemia por falta de vitamina B12. La anemia mejora, pero el daño neurológico puede avanzar si no se diagnostica. En una anemia, hay que saber la causa antes de suplementar.
-- **Antiepilépticos** como fenitoína y fenobarbital: el ácido fólico puede modificar sus niveles; informa a tu médico.
-- **Metotrexato:** interactúa con el folato; la suplementación se decide en el contexto del tratamiento.
-- **Algunos antibióticos** y otros medicamentos pueden alterar la absorción o el metabolismo del folato.
-- **Alcohol:** el consumo habitual dificulta la absorción y el uso del folato.
+- **Vitamina B12:** el ácido fólico puede mejorar la anemia por falta de vitamina B12, pero no evita el daño de los nervios que esa falta produce [3]. Por eso está contraindicado en la anemia perniciosa y en la anemia por falta de esta vitamina [3].
+- **Fenitoína, fenobarbital y primidona:** puede bajar sus niveles y aumentar las crisis convulsivas [3]. Si tomas alguno, no empieces el ácido fólico por tu cuenta; tampoco suspendas el antiepiléptico.
+- **Metotrexato, trimetoprim, sulfasalazina y antiácidos:** reducen la absorción o el uso del folato [3]. Si el metotrexato es para un cáncer, el folato podría interferir con el tratamiento [4]: pregunta antes a tu médico.
+- **Alcohol:** dificulta la absorción del folato y aumenta su pérdida por la orina [5].
+- **Pólipos o cáncer colorrectal:** quienes han tenido adenomas en el colon deben tener cuidado con las dosis altas, por encima de 1.000 microgramos al día [4].
 
 ## Embarazo, lactancia y niños
 
-La suplementación con 400 microgramos al día se recomienda desde antes de la concepción y durante el primer trimestre. Las mujeres con mayor riesgo necesitan dosis más altas, indicadas por el médico. En lactancia, una dieta variada y el suplemento prenatal habitual suelen cubrir la necesidad; consulta si tienes dudas.
+El ácido fólico puede usarse durante el embarazo y la lactancia [3]. En lactancia la necesidad de folato es mayor que la de una mujer adulta que no amamanta [4]; pregunta si debes seguir con el suplemento prenatal.
 
-En niños, el ácido fólico se usa en situaciones específicas y la dosis depende de la edad y del problema de salud. No se debe suplementar a un niño por cuenta propia.
+En niños, la cantidad depende de la edad y tiene un límite máximo más bajo que en adultos [4]. No le des un suplemento a un niño por tu cuenta.
 
-## Evidencia y recomendaciones
+## Qué dice la evidencia
 
-La evidencia es sólida: la suplementación con ácido fólico antes y durante el inicio del embarazo reduce el riesgo de defectos del tubo neural. Por eso organismos como los CDC, la Organización Mundial de la Salud y las guías de prevención recomiendan 400 microgramos al día a todas las mujeres que pueden quedar embarazadas, además de una alimentación con folato y, en muchos países, alimentos fortificados.
+Una revisión Cochrane reunió cinco ensayos con 7.391 mujeres. El ácido fólico, solo o con otras vitaminas, redujo cerca de un 69 % el riesgo de defectos del tubo neural, con evidencia de calidad alta. No mostró un efecto claro sobre otros defectos de nacimiento ni sobre los abortos espontáneos [6].
 
-La fortificación de harinas con ácido fólico ha reducido los defectos del tubo neural en varios países. En Colombia, la harina de trigo fortificada es una fuente adicional, pero no garantiza por sí sola la dosis recomendada en el periodo preconcepcional.
+Añadirlo a las harinas también ayuda. Un metaanálisis de 14 estudios observacionales encontró un 44 % menos de estos defectos después de la fortificación obligatoria [8]. En Colombia, la harina de trigo debe llevar al menos 1,54 mg de ácido fólico por kilogramo [9]. Es una ayuda para toda la población, pero no reemplaza el suplemento antes del embarazo.
 
 ## Errores frecuentes
 
-- **Empezar el suplemento cuando ya hay un embarazo avanzado.** El tubo neural se cierra muy temprano; el efecto protector depende de empezar antes.
-- **Creer que la alimentación sola siempre alcanza.** En el periodo preconcepcional se recomienda el suplemento de 400 microgramos, aunque la dieta sea buena.
-- **Tomar dosis altas sin indicación.** Más no es mejor; las dosis de 4 o 5 mg son para mujeres con riesgo específico.
-- **Usarlo para tratar cualquier anemia.** La anemia puede deberse a hierro, vitamina B12, sangrado o enfermedad renal; el tratamiento cambia.
-- **Olvidar revisar el multivitamínico prenatal.** La duplicación de ácido fólico o de otras vitaminas puede ser innecesaria.
+- **Empezar cuando el embarazo ya está avanzado.** El tubo neural se cierra muy temprano.
+- **Creer que una dosis más alta protege más.** En la revisión Cochrane, el beneficio no cambió con dosis mayores de 400 microgramos [6]. Las dosis de 4 o 5 mg son para situaciones específicas.
+- **Usarlo para cualquier anemia.** Puede deberse a falta de hierro, falta de vitamina B12, sangrado o enfermedad renal, y cada causa se trata distinto.
+- **Tomar varios productos con ácido fólico** sin sumar cuánto trae cada uno.
 
 ## Cuándo consultar
 
-Consulta antes de empezar si estás planeando un embarazo, si tuviste un embarazo previo con un defecto del tubo neural, si tienes antecedentes familiares, si tomas antiepilépticos o metotrexato, o si tienes una anemia.
+Consulta antes de empezar si planeas un embarazo, si tuviste un embarazo con un defecto del tubo neural, si hay casos en tu familia, si tomas antiepilépticos o metotrexato, o si tienes anemia.
 
-Busca atención si aparecen síntomas de anemia (cansancio intenso, palidez, falta de aire), hormigueo en manos o pies, úlceras en la boca o cambios en el estado de ánimo, especialmente si tienes factores de riesgo.
+Pide una cita si notas cansancio intenso, palidez, falta de aire, palpitaciones o llagas en la boca, que pueden ser señales de falta de folato [4]. Consulta pronto si sientes hormigueo en las manos o los pies: la falta de vitamina B12 daña el sistema nervioso y no se corrige con ácido fólico [4].
 
 ## Preguntas frecuentes
 
+### ¿Cuáles son los beneficios de tomar ácido fólico?
+
+El beneficio mejor demostrado es prevenir defectos del cerebro y la columna del bebé cuando se toma antes y al comienzo del embarazo [6]. También corrige la anemia causada por falta de folato [3].
+
 ### ¿El ácido fólico sirve para quedar embarazada?
 
-No aumenta la fertilidad, pero es parte de la preparación recomendada para un embarazo saludable.
+No está indicado para tratar la infertilidad. Se toma como preparación para el embarazo, para proteger al bebé [1].
 
 ### ¿Los hombres pueden tomar ácido fólico?
 
-Solo si tienen una indicación, como anemia por falta de folato o algunos tratamientos.
+Los hombres también necesitan folato y lo obtienen de la comida: 400 microgramos de equivalentes de folato al día en adultos [4]. El suplemento se usa si hay una deficiencia u otra indicación médica.
 
 ### ¿El ácido fólico hace crecer el cabello?
 
-No hay evidencia de que lo haga en personas sin deficiencia.
+La falta de folato puede cambiar el color del cabello, la piel o las uñas [4]. Pero no encontramos una fuente confiable que diga que hace crecer el cabello en personas sin esa deficiencia.
 
 ### ¿Puedo tomar ácido fólico si ya estoy embarazada?
 
-Sí, pero la recomendación ideal es haberlo empezado antes. Si no lo hiciste, comienza cuanto antes y consulta para ajustar la dosis según tu caso.
+Sí, se usa durante el primer trimestre [1]. Lo ideal es haberlo empezado antes. Si no lo hiciste, consulta cuanto antes para que te indiquen la dosis.
 
 ### ¿Cuánto ácido fólico necesito si tuve un bebé con espina bífida?
 
-Las dosis altas (4 o 5 mg al día) se usan en ese contexto, pero siempre con indicación médica. No las inicies por tu cuenta.
+En ese caso se usan dosis altas, de 4 a 5 mg al día, desde antes de la concepción y con supervisión médica [5]. No las empieces por tu cuenta: planea la consulta antes de buscar otro embarazo.
 
 ### ¿El ácido fólico engorda?
 
-No. No aporta calorías de forma significativa ni se ha asociado con aumento de peso.
-
-### ¿Se puede tomar con otras vitaminas prenatales?
-
-Sí, pero revisa la cantidad total para no duplicar. Muchos prenatales ya traen 400 microgramos o más.
-
-## Para profesionales
-
-Si eres profesional de la salud, revisa la historia clínica, los medicamentos que interfieren con el folato y el antecedente obstétrico antes de recomendar dosis altas. La suplementación debe quedar documentada en la historia y en el plan de cuidado prenatal.
+El aumento de peso no aparece entre los efectos secundarios de la ficha técnica [3].
 
 ## Artículos relacionados
 
-- [Cómo preparar un embarazo saludable](/articulos/presion-alta-en-el-embarazo)
-- [Anemia: síntomas y causas](/articulos/anemia-sintomas-y-alimentos-con-hierro)
-- [Ácido fólico en el embarazo: preguntas frecuentes](/articulos/presion-alta-en-el-embarazo)
+- [Anemia: síntomas y alimentos con hierro](/articulos/anemia-sintomas-y-alimentos-con-hierro)
+- [Presión alta en el embarazo: señales de alarma](/articulos/presion-alta-en-el-embarazo)
+- [Trimetoprim-sulfametoxazol: para qué sirve](/articulos/trimetoprim-sulfametoxazol-para-que-sirve)
 
-## Fuentes
+## Referencias
 
-- MedlinePlus en español. [Ácido fólico](https://medlineplus.gov/spanish/druginfo/meds/a682591-es.html).
-- Centros para el Control y la Prevención de Enfermedades (CDC). [Ácido fólico](https://espanol.cdc.gov/ncbddd/folicacid/about.html).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Zolico 400 microgramos comprimidos (ácido fólico) [Internet]. Madrid: AEMPS; actualizada en abril de 2018 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64808/FT_64808.html)
+2. Barry MJ, Nicholson WK, Silverstein M, Chelmow D, Coker TR, Davis EM, et al. Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement. JAMA. 2023;330(5):454-459. doi: [10.1001/jama.2023.12876](https://doi.org/10.1001/jama.2023.12876). PMID: [37526713](https://pubmed.ncbi.nlm.nih.gov/37526713/).
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Acfol 5 mg comprimidos (ácido fólico) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2020 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/11265/FT_11265.html)
+4. National Institutes of Health, Office of Dietary Supplements. Folato: hoja informativa para consumidores [Internet]. Bethesda: NIH; actualizada el 1 de noviembre de 2022 [citado 31 dic 2026]. Disponible en: [ods.od.nih.gov](https://ods.od.nih.gov/factsheets/Folate-DatosEnEspanol/)
+5. National Institutes of Health, Office of Dietary Supplements. Folate: fact sheet for health professionals [Internet]. Bethesda: NIH; actualizada el 30 de noviembre de 2022 [citado 31 dic 2026]. Disponible en: [ods.od.nih.gov](https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/)
+6. De-Regil LM, Peña-Rosas JP, Fernández-Gaxiola AC, Rayco-Solon P. Effects and safety of periconceptional oral folate supplementation for preventing birth defects. Cochrane Database Syst Rev. 2015;2015(12):CD007950. doi: [10.1002/14651858.CD007950.pub3](https://doi.org/10.1002/14651858.CD007950.pub3). PMID: [26662928](https://pubmed.ncbi.nlm.nih.gov/26662928/).
+7. Arth A, Tinker S, Moore C, Canfield M, Agopian A, Reefhuis J. Supplement use and other characteristics among pregnant women with a previous pregnancy affected by a neural tube defect - United States, 1997-2009. MMWR Morb Mortal Wkly Rep. 2015;64(1):6-9. PMID: [25590679](https://pubmed.ncbi.nlm.nih.gov/25590679/).
+8. Moges S, Kotiso KS, Jaldo MM. The effectiveness of mandatory folic acid fortification compared with pre-fortification periods on reducing neural tube defects (NTDs): a systematic review and meta-analysis. BMC Nutr. 2026;12(1):31. doi: [10.1186/s40795-026-01244-0](https://doi.org/10.1186/s40795-026-01244-0). PMID: [41526993](https://pubmed.ncbi.nlm.nih.gov/41526993/).
+9. Colombia. Ministerio de Salud Pública. Decreto 1944 de 1996, por el cual se reglamenta la fortificación de la harina de trigo [Internet]. Diario Oficial 42.909; 30 oct 1996 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1944_1996.htm)
 
 ## Sobre este artículo
 

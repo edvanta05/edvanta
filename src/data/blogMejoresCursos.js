@@ -106,7 +106,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-diabetes-para-profesionales-de-la-salud',
     title: 'Cursos de diabetes para profesionales de la salud: online y con certificado',
-    seoTitle: 'Cursos de diabetes para profesionales de la salud',
+    seoTitle: 'Cursos de diabetes para profesionales de la salud 2026',
     description: 'Cursos de diabetes online con certificado: farmacoterapia con casos clínicos, endocrinología y nutrición, según tu rol en el equipo de salud.',
     readingTime: '7 min',
     image: '/img/escuelas/salud.webp',
@@ -205,7 +205,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-primeros-auxilios-y-pediatria',
     title: 'Cursos de primeros auxilios y pediatría online: qué aprender y qué practicar en persona',
-    seoTitle: 'Cursos de primeros auxilios y pediatría online',
+    seoTitle: 'Cursos de primeros auxilios pediátricos y pediatría',
     description: 'Cursos online de primeros auxilios pediátricos, pediatría y enfermería en español, qué parte exige práctica presencial y cómo dosificar bien en niños.',
     readingTime: '7 min',
     image: '/img/escuelas/salud.webp',
@@ -260,7 +260,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-urgencias-y-soporte-vital-acls',
     title: 'Cursos de urgencias y soporte vital avanzado (ACLS) online: qué sirven y qué no certifican',
-    seoTitle: 'Cursos de urgencias y soporte vital avanzado ACLS online',
+    seoTitle: 'Cursos de urgencias y ACLS online: qué certifican y qué no',
     description: 'Cursos de ACLS, urgencias obstétricas y ginecológicas en Edutin, en qué se diferencian de la certificación oficial y la farmacología de urgencias.',
     readingTime: '8 min',
     image: '/img/escuelas/salud.webp',

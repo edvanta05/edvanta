@@ -115,7 +115,7 @@ export const BLOG_EDVANTA = [
   post({
     slug: 'cuanto-cuesta-certificado-edvanta',
     title: '¿Cuánto cuesta un certificado de Edvanta? Precio, qué incluye y cómo pagarlo',
-    description: 'En los cursos propios de Edvanta el contenido es gratis y el certificado cuesta de COP 60.000 a COP 120.000 según el nivel del curso, en un pago único con Mercado Pago o PayPal.',
+    description: 'La primera unidad es gratis. El curso completo, con certificado incluido, cuesta de COP 60.000 a 120.000 en tus primeros 7 días y de 86.000 a 171.000 después, en un pago único.',
     readingTime: '5 min',
     imagenes: [
       ['portada', null, 'Captura de la ficha de un curso con el bloque del precio del curso completo con certificado y el botón de carrito.', 'Ficha de curso de Edvanta con el precio del certificado'],
@@ -217,7 +217,7 @@ const SEO = {
   'marketing-farmaceutico-con-criterio': ['Marketing farmacéutico con ética: el criterio de Edvanta', 'Las reglas de comunicación de Edvanta: sin promesas de resultados, sin cifras ni testimonios inventados y con lo propio separado de lo ajeno.', '/img/escuelas/marketing.webp', 'Escuela de Marketing y Comunicación Farmacéutica de Edvanta'],
   'vigencia-certificados-edvanta': ['Vigencia de los certificados de Edvanta', 'Los certificados de Edvanta no se vencen: quedan vigentes salvo revocación y se verifican en línea. Qué significa la vigencia y cuándo actualizarte.', '/img/certificado/sello-edvanta.png', 'Sello de certificación de Edvanta'],
   'como-verificar-certificado-edvanta': ['Cómo verificar un certificado de Edvanta', 'Escanea el QR o escribe el código EDV-XXXX-XXXX en edvanta.co/certificados: verás titular, curso, fecha y estado, sin exponer el documento.', '/img/empresas/panel-capacitacion-edvanta.webp', 'Panel de seguimiento de capacitación de Edvanta'],
-  'cuanto-cuesta-certificado-edvanta': ['Cuánto cuesta un certificado de Edvanta: desde COP 60.000', 'En los cursos propios de Edvanta el contenido es gratis y el certificado cuesta de COP 60.000 a COP 120.000 según el nivel del curso, en un pago único.', '/img/fotos/equipo-carrera-farmaceutica-movil.webp', 'Profesional farmacéutico consultando su curso en el celular'],
+  'cuanto-cuesta-certificado-edvanta': ['Cuánto cuesta un certificado de Edvanta: desde COP 60.000', 'El certificado va incluido en el curso: COP 60.000 a 120.000 en los primeros 7 días y 86.000 a 171.000 después. Qué incluye y cómo pagarlo.', '/img/fotos/equipo-carrera-farmaceutica-movil.webp', 'Profesional farmacéutico consultando su curso en el celular'],
   'certificados-edvanta-educacion-informal': ['Qué acredita un certificado de Edvanta: educación informal', 'Los cursos de Edvanta son educación informal según el Decreto 1075 de 2015: acreditan la aprobación de un curso de actualización, no un título.', '/img/escuelas/regulatorios.webp', 'Escuela de Asuntos Regulatorios de Edvanta'],
   'como-se-disena-un-curso-en-edvanta': ['Cómo se diseña un curso en Edvanta: casos y Bloom', 'Cada unidad tiene una actividad con un caso, un quiz ordenado según Bloom y un foro de interacción; cada curso, un proyecto integrador.', '/img/fotos/equipo-carrera-farmaceutica.webp', 'Equipo farmacéutico en formación'],
   'edvanta-profesionales-pacientes-instituciones': ['Edvanta para profesionales, pacientes e instituciones', 'Cinco escuelas para profesionales, Edvanta Contigo para pacientes y programas con evidencia para instituciones, con un mismo criterio farmacéutico.', '/img/contigo/aulas-contigo.webp', 'Espacios de aprendizaje de Edvanta'],
