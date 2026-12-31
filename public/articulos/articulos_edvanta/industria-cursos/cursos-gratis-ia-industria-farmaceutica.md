@@ -1,94 +1,123 @@
 # Cursos de inteligencia artificial en la industria farmacéutica: usos reales, regulación y riesgos
 
-La inteligencia artificial ya está en todas las etapas de la vida de un medicamento: ayuda a descubrir moléculas, a diseñar ensayos clínicos, a detectar defectos en una línea de producción, a revisar documentos y a encontrar señales de farmacovigilancia. Las autoridades sanitarias también se están organizando para evaluar cómo se usa. Esta guía resume los usos más extendidos en la industria, lo que dicen las agencias y los cursos que sirven para formarte con criterio.
+No encontramos un curso de inteligencia artificial hecho para la industria farmacéutica regulada. Lo que hay son cursos generales de datos y documentos, más la lectura de lo que ya publicaron la FDA y la EMA. Esta guía compara lo disponible y te enseña a evaluar un modelo antes de dejarlo entrar en un proceso GMP.
 
 > **En resumen**
 >
-> - La IA se usa en descubrimiento, desarrollo clínico, manufactura, calidad, farmacovigilancia y asuntos regulatorios.
-> - La FDA publicó en enero de 2025 un borrador de guía sobre el uso de IA para respaldar decisiones regulatorias de medicamentos, y la EMA adoptó en 2024 una reflexión sobre la IA en el ciclo de vida del medicamento.
-> - La clave es la credibilidad: definir para qué se usa el modelo, qué riesgo tiene y cómo se demuestra que funciona.
+> - La guía de la FDA sobre inteligencia artificial sigue siendo un borrador de enero de 2025: útil para trabajar, pero no es norma.
+> - El nuevo anexo 22 de buenas prácticas de manufactura, sobre inteligencia artificial, todavía no se ha publicado en su versión final.
+> - Lo que sí puedes aplicar ya: definir la pregunta, el contexto de uso y el riesgo del modelo antes de validarlo.
+> - Si trabajas con lotes o con datos de pacientes, la responsabilidad sigue siendo de la persona que firma, no del modelo.
 
-## Dónde se usa la IA en la industria
+> **Curso recomendado: [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica).** No enseña a programar modelos: enseña a clasificar y sustentar el riesgo según la ICH Q9(R1), que es lo que necesitas antes de aceptar uno. Le sirve al químico farmacéutico de calidad, validaciones o producción. Son 5 unidades y 20 horas. Cuesta COP 120.000 en tus primeros 7 días desde la inscripción y 171.000 después; la primera unidad es gratis. Incluye certificado verificable de educación informal.
 
-| Etapa | Ejemplos de uso |
+## ¿Qué curso de IA para la industria farmacéutica te conviene?
+
+| Curso | Qué cubre | Idioma | Qué se paga |
+|---|---|---|---|
+| [IA para análisis de datos](/curso-de-ia-para-analisis-de-datos) (Edutin Academy) | Uso de herramientas de inteligencia artificial para analizar datos. No es farmacéutico | Español | Contenido gratuito; el certificado se paga. [Ver en Edutin](https://edutin.com/sh-14528) |
+| [IA para análisis de datos II](/curso-de-ia-para-analisis-de-datos-ii) (Edutin Academy) | El enlace abre el mismo curso anterior | Español | [Ver en Edutin](https://edutin.com/sh-22406) |
+| [IA para gestión documental](/curso-de-ia-para-gestion-documental) (Edutin Academy) | Organización y búsqueda de documentos con apoyo de inteligencia artificial | Español | Contenido gratuito; el certificado se paga. [Ver en Edutin](https://edutin.com/sh-17245) |
+| [Healthcare IT](/curso-de-especializacion-healthcare-it) (Johns Hopkins) | Soporte de tecnología en servicios de salud. No trata de inteligencia artificial | Inglés, principiante | [Ver en Coursera](https://imp.i384100.net/k4b2nL) |
+| [Gestión de Riesgos en la Calidad](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) (Edvanta) | El método con el que se clasifica el riesgo de cualquier sistema nuevo | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) (Edvanta) | Cómo se demuestra que un sistema hace lo que debe | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+
+Si tu objetivo es usar inteligencia artificial dentro de un sistema de calidad, los dos últimos te sirven más que un curso de herramientas: el problema rara vez es la herramienta, es demostrar que el resultado es confiable.
+
+## ¿Dónde se usa hoy en la industria?
+
+| Etapa | Usos |
 |---|---|
 | Descubrimiento | Predicción de estructuras de proteínas, cribado virtual, diseño de moléculas |
 | Desarrollo clínico | Selección de centros, búsqueda de pacientes elegibles, análisis de imágenes |
-| Manufactura | Mantenimiento predictivo, inspección visual automatizada, control avanzado de procesos |
-| Calidad | Clasificación de desviaciones y reclamos, revisión de tendencias, apoyo en investigaciones |
-| Farmacovigilancia | Lectura y clasificación de reportes, codificación, búsqueda en literatura, detección de señales |
-| Asuntos regulatorios | Redacción y revisión de documentos, búsqueda de requisitos, comparación de versiones |
+| Manufactura | Mantenimiento predictivo, inspección visual automatizada, verificación continua del proceso |
+| Calidad | Clasificación de desviaciones y reclamos, análisis de tendencias |
+| Farmacovigilancia | Lectura y codificación de reportes, búsqueda en literatura |
+| Asuntos regulatorios | Redacción, comparación de versiones, búsqueda de requisitos |
 
-## Qué dicen las autoridades
+No es una proyección: la FDA dice que ha visto un aumento significativo de solicitudes que incluyen componentes de inteligencia artificial, en fases no clínicas, clínicas, poscomercialización y de manufactura [1].
 
-- **FDA (Estados Unidos):** en enero de 2025 publicó un borrador de guía sobre consideraciones para el uso de la IA en apoyo de decisiones regulatorias sobre medicamentos y productos biológicos. Propone un marco basado en el riesgo para establecer la credibilidad del modelo según su contexto de uso.
-- **EMA (Unión Europea):** en septiembre de 2024 adoptó un documento de reflexión sobre el uso de la IA en el ciclo de vida del medicamento, que pide un enfoque centrado en el riesgo y en la validez de los datos.
-- **Unión Europea, en general:** el Reglamento (UE) 2024/1689, conocido como Ley de IA, regula los sistemas de inteligencia artificial según su nivel de riesgo.
+## ¿Qué piden las autoridades?
 
-La idea común es que no basta con que un modelo «funcione»: hay que definir su contexto de uso, entender qué pasa si se equivoca, demostrar su desempeño con datos adecuados y vigilarlo en el tiempo.
+| | Qué es | Estado |
+|---|---|---|
+| Guía de la FDA sobre inteligencia artificial | Marco basado en riesgo para establecer la credibilidad de un modelo según su contexto de uso | Borrador de enero de 2025, no implementable [2] |
+| Documento de reflexión de la EMA | Principios para usar inteligencia artificial en cualquier etapa del ciclo de vida del medicamento | Adoptado el 30 de septiembre de 2024 [3] |
+| Anexo 22 de GMP | Reglas de inteligencia artificial en manufactura | Consulta pública cerrada en octubre de 2025 [4]; sin versión final [5] |
+| Ley europea de inteligencia artificial | Clasifica los sistemas por nivel de riesgo y prohíbe nueve prácticas | Vigente, con aplicación escalonada [6] |
 
-## La credibilidad de un modelo, en cinco preguntas
+Que la guía de la FDA sea un borrador no la hace inútil. Te da un orden de trabajo concreto. Pero no la cites como requisito obligatorio en un documento interno; cítala como lo que es.
 
-1. **¿Para qué decisión se usa?** No es lo mismo sugerir una búsqueda bibliográfica que decidir la liberación de un lote.
-2. **¿Qué pasa si se equivoca?** El riesgo define cuánta evidencia se necesita.
-3. **¿Con qué datos se entrenó y se probó?** ¿Representan la población o el proceso real?
-4. **¿Cómo se mide su desempeño?** Con métricas definidas antes de evaluarlo.
-5. **¿Cómo se vigila después?** Los modelos pueden perder desempeño cuando cambian los datos.
+Quienes han analizado el borrador del anexo 22 coinciden en algo que vale la pena anticipar: define expectativas de uso previsto, validación, gestión del ciclo de vida, explicabilidad y supervisión humana en el circuito [7]. Esa supervisión humana no es decorativa. Para la persona que certifica la liberación de un lote en Europa, la inteligencia artificial puede apoyar con detección de anomalías y tendencias, pero hoy no reemplaza su juicio ni su responsabilidad legal [8].
 
-## IA generativa en el trabajo diario
+## Evalúa un modelo en cinco preguntas
 
-Los asistentes como Claude o ChatGPT ayudan a redactar, resumir, traducir y revisar documentos, y a escribir código. En un entorno regulado, hay que cuidar tres cosas:
+El borrador de la FDA ordena el trabajo en pasos que empiezan por definir la pregunta de interés y el contexto de uso, y luego evaluar el riesgo del modelo [2]. Llevado al día a día:
 
-- **Confidencialidad:** no subir información confidencial ni datos de pacientes a herramientas no autorizadas por la empresa.
-- **Verificación:** los modelos pueden inventar referencias o datos; todo se verifica contra la fuente.
-- **Responsabilidad:** el documento firmado sigue siendo responsabilidad de quien lo firma.
+1. **¿Qué decisión apoya?** No es lo mismo sugerir bibliografía que proponer un ajuste de proceso.
+2. **¿Qué pasa si se equivoca?** El daño posible define cuánta evidencia necesitas.
+3. **¿Con qué datos se entrenó y se probó?** Si el modelo no vio tu producto, tu equipo y tu turno de noche, no sabes cómo se comporta ahí.
+4. **¿Cómo mides el desempeño?** Con criterios escritos antes de probar.
+5. **¿Quién lo vigila después?** Los datos cambian y el desempeño se degrada.
 
-Para aprender a usar estos asistentes, revisa la guía de [cursos de inteligencia artificial para profesionales de la salud](/articulos/cursos-de-inteligencia-artificial-para-profesionales-de-la-salud) y la de [cursos de Claude Code](/articulos/cursos-de-claude-code).
+### Ejercicio: un caso ficticio
 
-## Cursos de inteligencia artificial
+Una planta quiere reemplazar la inspección visual de ampollas con un modelo que detecta partículas. El equipo lo entrenó con 5.000 imágenes y reporta 98 % de aciertos.
 
-| Curso | Plataforma | Idioma | Inscribirte |
-|---|---|---|---|
-| [IA para análisis de datos](/curso-de-ia-para-analisis-de-datos) | Edutin Academy | Español | [Ver en Edutin](https://edutin.com/sh-14528) |
-| [IA para análisis de datos II](/curso-de-ia-para-analisis-de-datos-ii) | Edutin Academy | Español | [Ver en Edutin](https://edutin.com/sh-22406) |
-| [IA para gestión documental](/curso-de-ia-para-gestion-documental) | Edutin Academy | Español | [Ver en Edutin](https://edutin.com/sh-17245) |
-| [Especialización Healthcare IT](/curso-de-especializacion-healthcare-it) | Coursera | Inglés | [Ver en Coursera](https://imp.i384100.net/k4b2nL) |
+- **Pregunta de interés:** ¿esta ampolla tiene partícula visible?
+- **Contexto de uso:** decide el rechazo del envase, sin revisión humana. Riesgo alto, porque un falso negativo sale al mercado.
+- **Lo que falta:** cuántas ampollas con defecto había entre esas 5.000. Si solo había 50, un modelo que diga «buena» siempre acierta el 99 %. El dato que importa es cuántos defectos reales detecta.
+- **Decisión sensata:** correrlo en paralelo con la inspección actual, comparar sobre defectos conocidos y mantener la revisión humana hasta tener datos propios.
 
-> **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
+Ese razonamiento es gestión de riesgos de toda la vida aplicada a una herramienta nueva. Lo mismo que harías con un equipo: calificarlo antes de confiar en él. Si el tema te interesa, continúa con las guías de [cursos de validación de procesos](/articulos/cursos-gratis-validacion-de-procesos) y de [cursos de CSV y GAMP 5](/articulos/cursos-gratis-csv-gamp5).
 
-Para el lado de la calidad, los cursos de Edvanta (primera unidad gratis) de [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) y [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) dan la base para evaluar y validar sistemas: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Y si quieres programar tus propios análisis, revisa la guía de [cursos gratis de Python para farmacia](/articulos/cursos-gratis-python-para-farmacia).
+## Asistentes generativos en el trabajo diario
 
-## Errores frecuentes
+Sirven para redactar, resumir, traducir y revisar. En un entorno regulado hay tres reglas que no cambian:
 
-- **Empezar por la herramienta y no por el problema.**
-- **Usar un modelo sin definir su contexto de uso** ni su nivel de riesgo.
-- **Confiar en una respuesta sin verificarla.**
-- **Subir datos confidenciales** a herramientas no autorizadas.
-- **Olvidar la vigilancia** del desempeño del modelo después de implementarlo.
+- **Confidencialidad.** Nada de información de la empresa ni de pacientes en herramientas que no autorizó tu organización.
+- **Verificación.** Estos modelos inventan referencias con buena ortografía. Todo se comprueba contra la fuente.
+- **Responsabilidad.** Quien firma responde. El modelo no firma.
+
+Para usarlos mejor, revisa las guías de [cursos de inteligencia artificial para profesionales de la salud](/articulos/cursos-de-inteligencia-artificial-para-profesionales-de-la-salud) y de [cursos de Claude Code](/articulos/cursos-de-claude-code).
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Edutin Academy ni de Coursera. Confirma precio y certificado en cada plataforma.
 
 ## Preguntas frecuentes
 
-### ¿Cómo se usa la IA en la industria farmacéutica?
+### ¿La FDA ya regula el uso de inteligencia artificial en medicamentos?
 
-En el descubrimiento de moléculas, el desarrollo clínico, la manufactura, la calidad, la farmacovigilancia y la redacción y revisión regulatoria.
-
-### ¿La FDA regula el uso de IA en medicamentos?
-
-En enero de 2025 publicó un borrador de guía sobre el uso de IA para respaldar decisiones regulatorias, con un marco basado en el riesgo y en la credibilidad del modelo.
+Publicó en enero de 2025 un borrador con un marco basado en el riesgo. Sigue marcado como no implementable y con recomendaciones no vinculantes [2].
 
 ### ¿Qué es el contexto de uso de un modelo?
 
-La definición de qué decisión apoya el modelo y en qué condiciones, que determina cuánta evidencia se necesita para confiar en él.
+La definición del papel y el alcance del modelo frente a la pregunta que se quiere responder. De ahí sale cuánta evidencia de credibilidad se necesita [2].
 
-### ¿Puedo usar ChatGPT o Claude en mi trabajo en la industria?
+### ¿Puedo usar un asistente de inteligencia artificial en la industria farmacéutica?
 
-Solo con las herramientas y las reglas que autorice tu empresa, sin información confidencial ni datos de pacientes, y verificando siempre los resultados.
+Solo con las herramientas que autorice tu empresa, sin datos confidenciales ni de pacientes, y verificando cada resultado. La responsabilidad del documento es de quien lo firma.
 
-### ¿Qué curso sirve para empezar con IA en la industria?
+### ¿Hay cursos gratis de inteligencia artificial para la industria farmacéutica?
 
-IA para análisis de datos, en Edutin Academy, en español, junto con los cursos de calidad de Edvanta.
+De Edutin Academy puedes estudiar el contenido sin costo y pagar solo el certificado, aunque no son cursos farmacéuticos. Los documentos de la FDA y la EMA también son gratuitos.
 
-## Fuentes
+### ¿Necesito saber programar?
 
-- **Considerations for the Use of Artificial Intelligence to Support Regulatory Decision-Making for Drug and Biological Products (borrador).** U.S. Food and Drug Administration. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological (consultado el 12 de noviembre de 2026).
-- **Reglamento (UE) 2024/1689, Ley de Inteligencia Artificial.** EUR-Lex. https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado el 12 de noviembre de 2026).
+No para evaluar un modelo. Sí ayuda si vas a construir análisis propios; en ese caso empieza por Python.
+
+## Siguiente paso
+
+Elige un uso de inteligencia artificial que alguien esté proponiendo en tu empresa y escribe sus cinco respuestas en una página. Si no puedes responder la tercera, ya sabes qué pedirle al proveedor antes de seguir.
+
+Si te cuesta clasificar el riesgo, empieza por la primera unidad gratis de [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica). El curso completo cuesta COP 120.000 en tus primeros 7 días. Para el análisis de datos, mira la guía de [cursos de Python para farmacia](/articulos/cursos-gratis-python-para-farmacia).
+
+## Referencias
+
+1. US Food and Drug Administration, Center for Drug Evaluation and Research. Artificial intelligence in drug development [Internet]. Silver Spring: FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/artificial-intelligence-drug-development)
+2. US Food and Drug Administration. Considerations for the use of artificial intelligence to support regulatory decision-making for drug and biological products: draft guidance for industry and other interested parties [Internet]. Silver Spring: FDA; ene 2025 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological)
+3. European Medicines Agency. Reflection paper on the use of artificial intelligence (AI) in the medicinal product lifecycle [Internet]. Ámsterdam: EMA; 30 sep 2024 [citado 31 dic 2026]. EMA/CHMP/CVMP/83833/2023. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/use-artificial-intelligence-ai-medicinal-product-lifecycle-scientific-guideline)
+4. Comisión Europea. Stakeholders' consultation on EudraLex volume 4, good manufacturing practice guidelines: chapter 4, annex 11 and new annex 22 [Internet]. Bruselas: Comisión Europea; 2025 [citado 31 dic 2026]. Disponible en: [health.ec.europa.eu](https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en)
+5. Comisión Europea. EudraLex, volumen 4: good manufacturing practice (GMP) guidelines [Internet]. Bruselas: Comisión Europea; [citado 31 dic 2026]. Disponible en: [health.ec.europa.eu](https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en)
+6. Comisión Europea. Regulatory framework for artificial intelligence [Internet]. Bruselas: Comisión Europea; [citado 31 dic 2026]. Disponible en: [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+7. Stassen M, Schmucki M, Valero F, Manzano T. Bridging Guidance and Regulation: Interpreting the Draft Annex 22 on Artificial Intelligence in GMP Manufacturing. PDA J Pharm Sci Technol. 2026;80(2):248-254. doi: [10.5731/pdajpst.2025-000076.1](https://doi.org/10.5731/pdajpst.2025-000076.1). PMID: [41698693](https://pubmed.ncbi.nlm.nih.gov/41698693/).
+8. Stassen M. The European Qualified Person: Legal Accountability, Quality Leadership, and AI Integration in Modern Pharmaceutical Manufacturing: Navigating Complex Therapies and AI-Supported Oversight to Safeguard Patient Safety. PDA J Pharm Sci Technol. 2026;80(2):239-247. doi: [10.5731/pdajpst.2025-000067.1](https://doi.org/10.5731/pdajpst.2025-000067.1). PMID: [41402135](https://pubmed.ncbi.nlm.nih.gov/41402135/).

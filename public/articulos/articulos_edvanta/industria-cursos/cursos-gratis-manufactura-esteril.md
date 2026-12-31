@@ -1,100 +1,121 @@
 # Cursos de manufactura estéril: áreas limpias, llenado aséptico y la estrategia de control de la contaminación
 
-Un inyectable, un colirio o una solución para infusión no pueden tener microorganismos: un solo lote contaminado puede causar infecciones graves en muchos pacientes. Por eso la manufactura estéril es el área más exigente de la producción farmacéutica, con áreas limpias clasificadas, personal entrenado para trabajar sin contaminar y validaciones que simulan el proceso completo. Es también un área que busca profesionales con formación específica.
+Un curso de manufactura estéril debe darte criterios concretos: grado A significa cero crecimiento microbiano y una sola unidad contaminada hace fallar la simulación de llenado [1]. Aquí reunimos los que pide el Anexo 1 europeo y comparamos los cursos disponibles para químicos farmacéuticos, con su precio.
 
 > **En resumen**
 >
-> - Un producto estéril se fabrica por esterilización terminal (en su envase final) o por procesamiento aséptico (cuando no resiste la esterilización final).
-> - En Colombia, la Resolución 1160 de 2016 adopta, entre otros, el manual de buenas prácticas de manufactura para medicamentos estériles.
-> - El Anexo 1 de las GMP europeas, revisado en 2022, introdujo la estrategia de control de la contaminación como eje del sistema.
+> - El Anexo 1 revisado se aplica por completo desde el 25 de agosto de 2024, cuando entró en vigor su punto sobre liofilización.
+> - La estrategia de control de la contaminación debe definir todos los puntos críticos de control y evaluar la efectividad de los controles y del monitoreo.
+> - En grado A, el límite de contaminación microbiana es «sin crecimiento»; en grado B son 10 UFC/m³ de aire.
+> - En Colombia, las buenas prácticas de manufactura de estériles están en los manuales que adopta la Resolución 1160 de 2016.
+
+> **Curso recomendado: [Buenas Prácticas de Manufactura (BPM)](/curso-de-buenas-practicas-de-manufactura-bpm).** Dedica una unidad completa a productos estériles y al Anexo 1, dentro del marco general de las BPM. Le sirve al químico farmacéutico de producción, calidad o microbiología en planta. Son 5 unidades y 20 horas. Cuesta COP 120.000 en tus primeros 7 días desde la inscripción y 171.000 después; la primera unidad es gratis. Incluye certificado verificable de educación informal. Si trabajas en un hospital, el indicado es [Central de Mezclas](/curso-de-central-de-mezclas), con el mismo precio.
 
 ## Esterilización terminal frente a procesamiento aséptico
 
 | Método | Cómo funciona | Cuándo se usa |
 |---|---|---|
-| Esterilización terminal | El producto se llena y se cierra, y luego se esteriliza en su envase, normalmente con calor húmedo | Cuando el producto y el envase resisten el proceso; es la opción preferida |
-| Procesamiento aséptico | Cada componente se esteriliza por separado y se ensambla en un ambiente estéril | Cuando el producto no resiste el calor, como muchas proteínas y biológicos |
+| Esterilización terminal | El producto se llena, se cierra y se esteriliza dentro de su envase | Cuando producto y envase resisten el proceso |
+| Procesamiento aséptico | Cada componente se esteriliza por separado y se ensambla en ambiente estéril | Cuando el producto no resiste el calor, como muchas proteínas |
 
-El procesamiento aséptico tiene más riesgo, porque la esterilidad depende de que nada se contamine durante el ensamble. Por eso exige más controles.
+El procesamiento aséptico es más riesgoso porque la esterilidad depende de que nada se contamine durante el ensamble. Y hay una frase del Anexo 1 que conviene aprenderse: el monitoreo o el ensayo por sí solos no dan garantía de esterilidad [1].
 
-## Las áreas limpias y sus grados
+## Los cuatro grados y sus límites reales
 
-Las áreas de fabricación estéril se clasifican por la cantidad de partículas y microorganismos permitidos:
+Para fabricar productos estériles hay cuatro grados de sala limpia o zona [1]:
 
-- **Grado A:** la zona crítica donde el producto o los componentes estériles están expuestos, como el punto de llenado. Suele estar protegida con flujo unidireccional, aisladores o barreras de acceso restringido (RABS).
-- **Grado B:** el entorno de fondo del grado A en el procesamiento aséptico.
-- **Grados C y D:** áreas para etapas menos críticas, como la preparación de soluciones que luego se filtran o se esterilizan.
+| Grado | Qué es | Límite microbiano en aire (UFC/m³) |
+|---|---|---|
+| A | La zona crítica de las operaciones de alto riesgo: línea de llenado, zona de llenado, tolva de tapones, envase primario abierto o conexiones asépticas protegidas por el primer aire | Sin crecimiento |
+| B | El entorno de fondo del grado A en preparación y llenado asépticos, cuando no es aislador | 10 |
+| C | Etapas menos críticas | 100 |
+| D | Etapas menos críticas | 200 |
 
-Las diferencias de presión entre áreas, los cambios de aire, la vestimenta y el monitoreo ambiental mantienen esa clasificación en operación.
+Las condiciones del grado A se logran normalmente con protección de flujo localizado, como estaciones de flujo unidireccional dentro de barreras de acceso restringido o aisladores, y el flujo unidireccional debe demostrarse y calificarse en toda el área [1]. La intervención directa del operario en grado A, sin la protección de barrera y puertos de guantes, debe minimizarse por diseño de instalaciones, equipos, proceso y procedimientos [1].
+
+Un dato para tu cronograma: el intervalo máximo para recalificar áreas de grado A y B es de 6 meses; para grado C y D, de 12 [1].
 
 ## La estrategia de control de la contaminación
 
-La revisión del **Anexo 1** de las GMP de la Unión Europea, publicada en 2022 y aplicable desde agosto de 2023, pide a cada fabricante una **estrategia de control de la contaminación**: un documento que reúne todas las medidas que previenen la contaminación microbiana, por partículas y por endotoxinas, y muestra cómo se relacionan entre sí. Incluye el diseño de las instalaciones y los equipos, los servicios (agua, aire, gases), las materias primas, el personal, la limpieza y desinfección, el monitoreo y la mejora continua basada en datos.
+Debe implementarse en toda la planta para definir todos los puntos críticos de control y evaluar la efectividad de los controles (de diseño, de procedimiento, técnicos y organizacionales) y de las medidas de monitoreo que gestionan los riesgos para la calidad y la seguridad del medicamento [1]. No es un documento que se escribe una vez: se revisa activamente.
 
-## Las validaciones clave
+Una forma sencilla de comprobar si la de tu planta sirve: toma un punto crítico, por ejemplo la carga del liofilizador, y sigue en el documento qué controles lo protegen y con qué dato se demuestra que funcionan. Si el hilo se corta, la estrategia es un índice, no una estrategia.
 
-1. **Simulación del proceso aséptico (llenado con medio de cultivo):** se reemplaza el producto por un medio de cultivo y se ejecuta el proceso con todas sus intervenciones. Si crece algo, el proceso no es confiable.
-2. **Validación de la esterilización:** autoclaves, hornos de despirogenización y filtración esterilizante.
-3. **Validación de la limpieza y la desinfección** de las áreas.
-4. **Calificación de las áreas limpias** y de los sistemas de aire.
-5. **Integridad del cierre del envase:** que el envase cerrado no deje entrar microorganismos.
+## La simulación del proceso aséptico, con cifras
 
-## El personal: la mayor fuente de contaminación
-
-Las personas liberan partículas y microorganismos todo el tiempo. Por eso el personal de áreas asépticas recibe entrenamiento en técnica aséptica, vestimenta y comportamiento, se califica participando en las simulaciones del proceso y se monitorea con muestras de guantes y vestimenta. Movimientos lentos, mínimas intervenciones y nunca interponerse entre el aire filtrado y el producto expuesto son reglas básicas.
-
-## Cursos de manufactura estéril
-
-En Edvanta, estos cursos gratuitos te dan la base, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
-
-| Curso | Para qué sirve |
+| Criterio | Qué dice el Anexo 1 |
 |---|---|
-| [Buenas Prácticas de Manufactura (BPM)](/curso-de-buenas-practicas-de-manufactura-bpm) | El marco general de las BPM |
-| [Central de Mezclas](/curso-de-central-de-mezclas) | Preparación aséptica en el entorno hospitalario |
-| [BPE y Preparaciones Magistrales](/curso-de-bpe-y-preparaciones-magistrales) | Buenas prácticas de elaboración en servicios farmacéuticos |
-| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Calificación de equipos y validación de procesos |
+| Tamaño | Normalmente se llena un mínimo de 5.000 a 10.000 unidades, con el número justificado en la estrategia de control; en lotes pequeños, al menos el tamaño del lote de producción [1] |
+| Frecuencia | Se repite dos veces al año, aproximadamente cada seis meses, por proceso aséptico, línea de llenado y turno [1] |
+| Personal | Cada operario debe participar al menos en una simulación exitosa al año [1] |
+| Resultado esperado | El objetivo es cero crecimiento [1] |
+| Si hay una unidad contaminada | La simulación se considera fallida: investigación de causa raíz, medidas correctivas y normalmente un mínimo de tres simulaciones consecutivas exitosas [1] |
 
-| Curso | Plataforma | Enlace |
-|---|---|---|
-| Sterile Drug Product Manufacturing in Pharma Industry | Udemy | [Ver curso](https://trk.udemy.com/vDmGXy) |
-| Introduction to the Pharmaceutical Industry | Coursera | [Ver curso](https://imp.i384100.net/7Xx0Ag) |
+Todas las unidades íntegras se incuban y evalúan, incluidas las que tienen defectos cosméticos [1]. Y los microorganismos aislados de unidades contaminadas se identifican hasta especie cuando es posible, para ayudar a determinar el origen probable [1]. Ese paso es el que convierte una falla en información: no es lo mismo un contaminante de piel humana que uno de agua.
 
-> **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
+*Caso ficticio.* En una simulación de 7.200 unidades aparece una sola positiva. Tentación habitual: buscar la forma de invalidarla. Lo que corresponde: declarar fallida la simulación, investigar, corregir y repetir hasta tres simulaciones exitosas consecutivas antes de volver a producir rutina en esa línea.
 
 ## Qué exige la norma colombiana
 
-La **Resolución 1160 de 2016** del Ministerio de Salud adopta los manuales de buenas prácticas de manufactura de medicamentos, entre ellos el de medicamentos estériles, y las guías de inspección. Es obligatoria para los fabricantes ubicados en Colombia o en el exterior que comercializan medicamentos en el país, y ha sido modificada, entre otras, por la Resolución 2190 de 2020. El trámite de certificación de BPM ante el INVIMA se rige por el Decreto 335 de 2022.
+La Resolución 1160 de 2016 adopta los manuales de buenas prácticas de manufactura de medicamentos, incluidos los estériles, y los instrumentos para verificarlos [2]. En la inspección de una planta de estériles se aplican la guía general y la de estériles, no solo la segunda [3]. El trámite del certificado ante el INVIMA sigue el Decreto 335 de 2022 [4].
+
+El Anexo 1 europeo no es ley en Colombia, pero sus criterios son públicos y muy concretos. Vale la pena estudiarlo aunque tu planta se certifique con la norma nacional, y más si exporta a Europa.
+
+## ¿Qué curso de manufactura estéril te conviene?
+
+| Curso | Qué cubre | Idioma | Qué se paga |
+|---|---|---|---|
+| [Buenas Prácticas de Manufactura (BPM)](/curso-de-buenas-practicas-de-manufactura-bpm) (Edvanta) | El marco general de las BPM, con una unidad de productos estériles (Anexo 1) | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| [Central de Mezclas](/curso-de-central-de-mezclas) (Edvanta) | Preparación aséptica en el entorno hospitalario | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| [BPE y Preparaciones Magistrales](/curso-de-bpe-y-preparaciones-magistrales) (Edvanta) | Buenas prácticas de elaboración en servicios farmacéuticos | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) (Edvanta) | Calificación de áreas y equipos, validación de procesos | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| Sterile Drug Product Manufacturing in Pharma Industry | Fabricación de productos estériles, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/vDmGXy) |
+| Introduction to the Pharmaceutical Industry (Glasgow) | Panorama general de la industria, un módulo de unas 3 horas; no trata manufactura estéril | Inglés | [Ver en Coursera](https://imp.i384100.net/7Xx0Ag) |
+
+Udemy no permitió consultar sus páginas el 31 de diciembre de 2026, así que de ese curso no afirmamos temario, idioma ni certificado. El Anexo 1, en cambio, se descarga gratis.
+
+Para lo que viene después de la calificación de áreas, continúa con la guía de [cursos de validación de procesos](/articulos/cursos-gratis-validacion-de-procesos); para el marco general de la certificación, con la de [cursos de BPM y GMP](/articulos/cursos-gratis-bpm-gmp).
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Udemy ni de Coursera. Confirma precio y certificado en cada plataforma.
 
 ## Errores frecuentes
 
-- **Diseñar la simulación del proceso sin las intervenciones reales:** si no incluye lo que pasa en la operación diaria, no prueba nada.
-- **Tratar el monitoreo ambiental como un trámite:** las tendencias anuncian los problemas antes que los resultados fuera de límite.
-- **Aceptar intervenciones manuales innecesarias** en el grado A.
-- **Olvidar las endotoxinas:** un producto estéril también debe estar libre de pirógenos.
+- **Simulaciones sin las intervenciones reales:** si no incluye lo que pasa en la operación, no prueba nada.
+- **Monitoreo ambiental como trámite:** la tendencia avisa antes que el resultado fuera de límite.
+- **Intervención manual innecesaria en grado A**, que el Anexo pide minimizar por diseño [1].
+- **Olvidar endotoxinas y partículas:** la estrategia de control cubre las tres contaminaciones, no solo la microbiana [1].
 
 ## Preguntas frecuentes
 
-### ¿Qué diferencia hay entre esterilización terminal y procesamiento aséptico?
+### ¿Desde cuándo aplica el Anexo 1 revisado?
 
-En la esterilización terminal, el producto se esteriliza en su envase final. En el procesamiento aséptico, los componentes se esterilizan por separado y se ensamblan en un ambiente estéril.
+Desde el 25 de agosto de 2023, con excepción del punto 8.123, sobre liofilizadores y su carga y descarga, cuyo plazo fue de dos años: por eso el anexo es plenamente aplicable desde el 25 de agosto de 2024 [1].
 
-### ¿Qué es una simulación del proceso aséptico?
+### ¿Cuántas unidades lleva una simulación de llenado?
 
-Una prueba en la que se reemplaza el producto por un medio de cultivo y se ejecuta el proceso con sus intervenciones, para demostrar que no se contamina.
+Normalmente un mínimo de 5.000 a 10.000, según lo que justifique el fabricante; en lotes pequeños, al menos tantas unidades como el lote de producción [1].
+
+### ¿Qué pasa si una unidad de la simulación crece?
+
+La simulación se considera fallida. Hay que investigar la causa raíz, corregir y hacer normalmente un mínimo de tres simulaciones consecutivas exitosas [1].
 
 ### ¿Qué es la estrategia de control de la contaminación?
 
-El documento que reúne y conecta todas las medidas de un fabricante para prevenir la contaminación microbiana, por partículas y por endotoxinas. La exige el Anexo 1 de las GMP europeas.
+El documento que define todos los puntos críticos de control de la planta y evalúa la efectividad de los controles y del monitoreo frente a los riesgos de contaminación [1].
 
 ### ¿Qué norma regula la manufactura estéril en Colombia?
 
-La Resolución 1160 de 2016, que adopta el manual de buenas prácticas de manufactura para medicamentos estériles, con sus modificaciones.
+Los manuales de buenas prácticas de manufactura que adopta la Resolución 1160 de 2016, entre ellos el de estériles [2].
 
-### ¿Qué curso sirve para empezar en manufactura estéril?
+## Siguiente paso
 
-Sterile Drug Product Manufacturing in Pharma Industry, en Udemy, junto con los cursos de BPM y Central de Mezclas de Edvanta (primera unidad gratis).
+Busca el último informe de simulación de proceso de tu planta y revisa dos datos: cuántas unidades se llenaron y si participaron todos los turnos. Si falta un turno, ahí tienes un hallazgo antes de que lo encuentre un auditor.
 
-## Fuentes
+Para estudiar el tema completo, empieza por la primera unidad gratis de [Buenas Prácticas de Manufactura](/curso-de-buenas-practicas-de-manufactura-bpm). El curso completo cuesta COP 120.000 en tus primeros 7 días.
 
-- **Resolución 1160 de 2016.** Ministerio de Salud y Protección Social, en el normograma del INVIMA. https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_1160_2016.htm (consultado el 12 de noviembre de 2026).
-- **EudraLex – Volume 4, Annex 1: Manufacture of Sterile Medicinal Products.** Comisión Europea. https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en (consultado el 12 de noviembre de 2026).
+## Referencias
+
+1. Comisión Europea. EudraLex, volumen 4: good manufacturing practice, Annex 1: manufacture of sterile medicinal products [Internet]. Bruselas: Comisión Europea; 2022 [citado 31 dic 2026]. Disponible en: [health.ec.europa.eu](https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)
+3. Colombia. Ministerio de Salud y Protección Social. Resolución 2190 de 2020, por la cual se modifican los artículos 5, 6 y 10 de la Resolución 1160 de 2016 [Internet]. Bogotá: Ministerio de Salud y Protección Social; 2020 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_2190_2020.htm)
+4. Colombia. Presidencia de la República. Decreto 335 de 2022, por el cual se establece el procedimiento para la obtención de los certificados de cumplimiento de Buenas Prácticas de Manufactura, de Laboratorio, de Elaboración y de Elaboración de Radiofármacos [Internet]. Diario Oficial 51.970; 8 mar 2022 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0335_2022.htm)

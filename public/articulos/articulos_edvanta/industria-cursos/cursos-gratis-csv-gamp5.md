@@ -1,107 +1,139 @@
 # Cursos de CSV y GAMP 5: validación de sistemas computarizados
 
-Hoy casi todo en una empresa farmacéutica pasa por un software: el cromatógrafo, el sistema de gestión del laboratorio, el ERP que controla inventarios, el sistema de gestión documental o la balanza conectada a la red. La validación de sistemas computarizados (CSV, por sus siglas en inglés) demuestra que esos sistemas hacen lo que deben, de forma confiable, y que protegen la integridad de los datos. Es un campo donde se cruzan la calidad y la tecnología, con buena demanda y pocos perfiles que entiendan ambos mundos.
+Un curso de CSV y GAMP 5 te enseña a demostrar que el software de una planta farmacéutica hace lo que debe y protege los datos. El marco se está moviendo: la FDA tiene guía nueva desde febrero de 2026 y Europa revisa su Anexo 11. Aquí comparamos los cursos y lo que debes estudiar.
 
 > **En resumen**
 >
-> - GAMP 5, de la ISPE, es la guía de referencia; su segunda edición se publicó en 2022 y refuerza el pensamiento crítico y el enfoque basado en riesgos.
-> - El esfuerzo de validación se ajusta según la categoría del software y el impacto del sistema en el paciente, el producto y los datos.
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Validaciones y Calificaciones y Buenas Prácticas de Documentación Farmacéutica como base para el CSV.
+> - La guía final de la FDA sobre aseguramiento de software informático se emitió el 3 de febrero de 2026 y reemplaza la versión de septiembre de 2025.
+> - Ese enfoque ajusta el esfuerzo al riesgo y admite pruebas no guionadas y monitoreo continuo.
+> - El Anexo 11 europeo sigue siendo el de la revisión de enero de 2011; la consulta pública para actualizarlo y para un nuevo Anexo 22 sobre inteligencia artificial ya se realizó.
+> - GAMP 5 segunda edición es una guía de la ISPE que se compra: no es una norma gratuita.
+
+> **Curso recomendado: [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones).** No es un curso de software: te da la base de calificación, protocolos y validación sobre la que se construye el CSV. Le sirve al químico farmacéutico que entra a validaciones o a aseguramiento de calidad. Tiene 3 unidades, de nivel avanzado. Cuesta COP 120.000 en tus primeros 7 días desde la inscripción y 171.000 después; la primera unidad es gratis. Incluye certificado verificable de educación informal.
 
 ## Qué sistemas se validan
 
-Se validan los sistemas que tienen impacto en las buenas prácticas, es decir, los que afectan la calidad del producto, la seguridad del paciente o la integridad de los datos regulados. Algunos ejemplos:
+Los que afectan la calidad del producto, la seguridad del paciente o la integridad de los datos regulados:
 
 - Software de cromatografía y de otros equipos de laboratorio.
-- Sistemas de gestión de información de laboratorio (LIMS).
-- Sistemas de registros de lote electrónicos.
-- Sistemas de gestión documental y de capacitación.
-- Módulos del ERP que controlan el estado de los materiales, como cuarentena, aprobado o rechazado.
-- Sistemas de monitoreo de temperatura y humedad.
+- Sistemas de gestión de información de laboratorio.
+- Registros de lote electrónicos y gestión documental.
+- Módulos del ERP que controlan el estado de los materiales.
+- Monitoreo de temperatura y humedad.
 
-## Las categorías de software de GAMP 5
+## Lo que cambió en la FDA
+
+La guía de aseguramiento de software informático para software de producción y del sistema de gestión de calidad se emitió el 3 de febrero de 2026 y reemplaza la de 24 de septiembre de 2025 [1].
+
+| Idea de la guía | Qué significa en la práctica |
+|---|---|
+| El esfuerzo de aseguramiento es basado en riesgo y sigue un enfoque de la menor carga posible: la validación no debe ser mayor de lo necesario para atender el riesgo [1] | Menos páginas en lo trivial, más pruebas donde el fallo afecta al producto |
+| Se pueden aprovechar pruebas basadas en riesgo, pruebas no guionadas, monitoreo continuo del desempeño y de los datos [1] | La captura de pantalla de cada clic deja de ser el objetivo |
+| Se pueden aprovechar actividades de validación hechas por otros, como desarrolladores, proveedores y servicios en la nube [1] | La documentación del proveedor sirve, si se evalúa |
+| El software debe mantenerse en estado validado a lo largo de su ciclo de vida [1] | La validación no termina con el informe |
+
+Un matiz que conviene decir en una entrevista: esa guía se dirige a la industria y al personal de la FDA, y habla del software de producción y del sistema de gestión de calidad de los fabricantes de dispositivos [1]. Sus principios se citan de forma general, pero no es la norma de medicamentos.
+
+## Lo que está pasando en Europa
+
+El Anexo 11 de las buenas prácticas de manufactura, sobre sistemas computarizados, aparece en el volumen 4 como revisión de enero de 2011 [2]. La Comisión Europea abrió una consulta a las partes interesadas sobre el capítulo 4, el Anexo 11 y un nuevo Anexo 22 [3]. El Anexo 22 borrador trata la inteligencia artificial en la fabricación, y ya hay literatura que interpreta sus implicaciones para la verificación continua del proceso [4].
+
+Para quien estudia hoy: aprende el Anexo 11 vigente, pero no te sorprendas si en 2027 el temario cambia.
+
+## GAMP 5, sin confusiones
+
+GAMP 5, segunda edición, se publicó en julio de 2022, tiene 404 páginas y se vende: 540 dólares para miembros y 1.125 para no miembros [5]. Mantiene los principios de la primera edición y actualiza su aplicación: mayor importancia de los proveedores de servicios, nuevos enfoques de desarrollo de software y más uso de herramientas y automatización [5]. 
+
+Subraya además el pensamiento crítico de expertos con conocimiento y experiencia para definir el enfoque adecuado en cada caso [5]. La segunda edición añadió además la discusión de la actividad de la FDA sobre aseguramiento de software y enlaces a la guía de integridad de datos de ISPE, y amplió los apéndices a temas como blockchain e inteligencia artificial [5].
+
+Si un curso promete «la guía GAMP 5 incluida», desconfía: la guía es un producto con precio.
+
+### Las categorías de software, para orientarte
 
 | Categoría | Tipo | Esfuerzo típico |
 |---|---|---|
-| 1 | Infraestructura: sistemas operativos, bases de datos | Se califica y se controla, sin validar su funcionalidad |
-| 3 | Software no configurado, usado tal como viene | Verificar que cumple los requisitos de uso |
-| 4 | Software configurado para el proceso de la empresa | Verificar la configuración y los requisitos |
-| 5 | Software a la medida | Ciclo completo, incluida la revisión del diseño y del código |
+| 1 | Infraestructura: sistemas operativos, bases de datos | Se califica y se controla |
+| 3 | Software no configurado, usado tal como viene | Verificar que cumple el uso previsto |
+| 4 | Software configurado para el proceso de la empresa | Verificar configuración y requisitos |
+| 5 | Software a la medida | Ciclo completo, con revisión de diseño |
 
-La categoría 2, de firmware, se retiró en versiones anteriores de la guía. Clasificar bien evita sobrevalidar sistemas simples y quedarse corto en los complejos.
+Esta clasificación es la de uso común en la industria; el detalle exacto está en la guía, que es de pago. Clasificar bien evita sobrevalidar lo simple y quedarse corto en lo complejo.
 
-## El ciclo de vida de un sistema validado
+## El ciclo de vida, en siete pasos
 
-1. **Requisitos de usuario (URS):** qué necesita el proceso, escrito de forma verificable.
+1. **Requisitos de usuario:** qué necesita el proceso, escrito de forma verificable.
 2. **Evaluación de riesgos:** qué funciones son críticas y qué podría fallar.
-3. **Especificaciones** funcionales y de configuración, sobre todo en sistemas de categoría 4 y 5.
-4. **Verificación:** pruebas de instalación, de funcionamiento y de desempeño, enfocadas en las funciones de mayor riesgo.
+3. **Especificaciones** funcionales y de configuración.
+4. **Verificación:** pruebas de instalación, funcionamiento y desempeño, enfocadas en el riesgo.
 5. **Matriz de trazabilidad:** cada requisito enlazado con su prueba.
-6. **Informe de validación** y liberación para uso.
-7. **Operación:** control de cambios, gestión de incidentes, copias de seguridad, revisión periódica y, al final, retiro del sistema con la conservación de los datos.
+6. **Informe y liberación para uso.**
+7. **Operación:** control de cambios, incidentes, copias de seguridad, revisión periódica y retiro con conservación de los datos.
+
+*Caso ficticio.* Un laboratorio compra un software de cromatografía. Requisito de usuario mal escrito: «el sistema debe ser seguro». No se puede probar. Bien escrito: «el sistema debe impedir que un analista modifique un resultado integrado sin dejar registro de auditoría con usuario, fecha y motivo». Eso sí se puede probar, con un resultado de cumple o no cumple.
 
 ## El marco regulatorio que debes conocer
 
-- **21 CFR Part 11:** requisitos de la FDA para registros y firmas electrónicas.
-- **Anexo 11 de las GMP de la Unión Europea:** sistemas computarizados.
-- **Guías de integridad de datos** de la FDA, la MHRA y la OMS, que exigen rastros de auditoría, controles de acceso y revisión de datos.
+- **21 CFR parte 11:** la norma estadounidense de registros y firmas electrónicas, con una parte de registros electrónicos y otra de firmas electrónicas [6].
+- **Anexo 11 europeo:** sistemas computarizados, revisión de enero de 2011 [2].
+- **Validación de procesos:** la misma lógica de riesgo aplicada a la fabricación, en la guía de [cursos de validación de procesos](/articulos/cursos-gratis-validacion-de-procesos).
+- **Integridad de datos:** los principios que estos sistemas deben proteger. La guía de [cursos de integridad de datos](/articulos/cursos-gratis-integridad-de-datos) los explica con los principios ALCOA+.
 
-En Colombia, las BPM y las BPL exigen que los sistemas que generan o conservan registros sean confiables. La guía de [integridad de datos](/articulos/cursos-gratis-integridad-de-datos) explica los principios ALCOA+ que estos sistemas deben proteger.
+## ¿Qué curso de CSV y GAMP 5 te conviene?
 
-## Cursos de CSV y validación en Edvanta
+| Curso | Qué cubre | Idioma | Qué se paga |
+|---|---|---|---|
+| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) (Edvanta) | Calificación y validación, la lógica que sostiene el CSV | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| [Buenas Prácticas de Documentación Farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica) (Edvanta) | Registros, trazabilidad y control documental | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) (Edvanta) | El análisis de riesgo que define el alcance de las pruebas | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| Computerised System Validation (CSV) as per GAMP 5 | CSV según GAMP 5, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/k4ADn3) |
+| Computer System Validation (CSV) Mastermind: Level 1 | CSV de nivel inicial, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/5kz2e3) |
+| Computer System Validation Introduction | Introducción al CSV, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/PznJLN) |
 
-| Curso | Dónde | Costo |
-|---|---|---|
-| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Buenas Prácticas de Documentación Farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-
-## Cursos de CSV en otras plataformas
-
-| Curso | Plataforma | Enlace |
-|---|---|---|
-| Computerised System Validation (CSV) as per GAMP 5 | Udemy | [Ver curso](https://trk.udemy.com/k4ADn3) |
-| Computer System Validation (CSV) Mastermind: Level 1 | Udemy | [Ver curso](https://trk.udemy.com/5kz2e3) |
-| Computer System Validation Introduction | Udemy | [Ver curso](https://trk.udemy.com/PznJLN) |
-
-> **Contenido editorial:** algunos enlaces pueden ser de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
-
-## Del papel al pensamiento crítico
-
-Un problema histórico del CSV fue la documentación excesiva: cientos de páginas de pruebas con capturas de pantalla de funciones sin riesgo, mientras las funciones críticas se probaban poco. La segunda edición de GAMP 5 insiste en el pensamiento crítico: entender el proceso, enfocar las pruebas donde está el riesgo, aprovechar la documentación del proveedor cuando es confiable y usar herramientas automatizadas. Menos papel no significa menos control; significa control donde importa.
+Udemy no permitió consultar sus páginas el 31 de diciembre de 2026, así que de esos tres cursos no afirmamos temario, idioma ni certificado. Lo que sí es gratis: la guía de la FDA y el Anexo 11, que se descargan de sus sitios oficiales.
 
 ## Cómo entrar al mundo del CSV
 
-- **Si vienes de calidad:** aprende los fundamentos de bases de datos, redes, usuarios y permisos, y cómo funcionan las copias de seguridad.
+- **Si vienes de calidad:** aprende bases de datos, redes, usuarios y permisos, y cómo funcionan las copias de seguridad.
 - **Si vienes de sistemas:** aprende BPM, integridad de datos y la lógica de los procesos farmacéuticos.
-- **En ambos casos:** practica redactando requisitos de usuario verificables y casos de prueba con criterios claros.
+- **En ambos casos:** practica escribiendo requisitos verificables y casos de prueba con criterios claros.
 
-El curso curado de [IA para gestión documental](/curso-de-ia-para-gestion-documental) y la guía [Claude para automatización de tareas farmacéuticas](/guia/claude-automatizacion-de-tareas-farmaceuticas) muestran cómo la tecnología cambia el trabajo documental, siempre con validación y revisión humana.
+Para el trabajo documental que acompaña a la validación, el curso curado de [IA para gestión documental](/curso-de-ia-para-gestion-documental) y la guía [Claude para automatización de tareas farmacéuticas](/guia/claude-automatizacion-de-tareas-farmaceuticas) muestran cómo apoyarse en herramientas sin perder la revisión humana.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Udemy. Confirma precio y certificado en la plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Qué es CSV en la industria farmacéutica?
 
-Es la validación de sistemas computarizados: la evidencia documentada de que un sistema hace lo que debe de forma confiable y protege la integridad de los datos regulados durante todo su ciclo de vida.
+La validación de sistemas computarizados: la evidencia documentada de que un sistema hace lo que debe y mantiene su estado validado durante todo el ciclo de vida [1].
 
 ### ¿Qué es GAMP 5?
 
-Es la guía de la ISPE para gestionar y validar sistemas computarizados en entornos regulados con un enfoque basado en riesgos. Su segunda edición se publicó en 2022.
+La guía de la ISPE para sistemas computarizados en entornos regulados. Su segunda edición es de julio de 2022 y se compra [5].
 
-### ¿Qué categorías de software define GAMP 5?
+### ¿La FDA ya no exige validar?
 
-Las categorías 1 (infraestructura), 3 (software no configurado), 4 (software configurado) y 5 (software a la medida). A mayor categoría y riesgo, mayor esfuerzo de validación.
+La sigue exigiendo. Lo que cambió, en la guía para fabricantes de dispositivos, es el enfoque: el esfuerzo se ajusta al riesgo, con la menor carga necesaria para atenderlo, y se admiten pruebas no guionadas y monitoreo continuo [1].
+
+### ¿Qué va a pasar con el Anexo 11?
+
+Sigue vigente la revisión de enero de 2011 [2]. La Comisión Europea consultó a las partes interesadas una actualización y un nuevo Anexo 22 sobre inteligencia artificial [3].
 
 ### ¿Hay cursos de CSV gratis?
 
-En Edvanta puedes empezar gratis con Validaciones y Calificaciones y Buenas Prácticas de Documentación Farmacéutica, con la primera unidad gratis y certificado verificable en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)) cada uno.
+Gratis están los documentos: la guía de la FDA y el Anexo 11. Los cursos de Edvanta abren la primera unidad y cobran el resto; los de Udemy tienen sus propias condiciones.
 
-### ¿Un químico farmacéutico puede trabajar en CSV?
+## Siguiente paso
 
-Sí. Muchos especialistas en CSV vienen de calidad y aprenden la parte tecnológica. Su ventaja es entender el proceso y el riesgo para el paciente.
+Abre el expediente de validación de un sistema de tu empresa y busca la matriz de trazabilidad. Si hay requisitos sin prueba, o pruebas que no responden a ningún requisito, ya tienes el primer informe útil que puedes escribir esta semana.
 
-## Fuentes
+Si te falta la base de validación, empieza por la primera unidad gratis de [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones). El curso completo cuesta COP 120.000 en tus primeros 7 días.
 
-- [ISPE — GAMP 5](https://ispe.org)
-- [FDA — 21 CFR Part 11, registros y firmas electrónicas](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11)
-- [Comisión Europea — EudraLex volumen 4, GMP (Anexo 11)](https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en)
+## Referencias
+
+1. Food and Drug Administration. Computer software assurance for production and quality management system software: guidance for industry and Food and Drug Administration staff [Internet]. Silver Spring: FDA; 2026 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-software-assurance-production-and-quality-system-software)
+2. Comisión Europea. EudraLex, volumen 4: good manufacturing practice (GMP) guidelines [Internet]. Bruselas: Comisión Europea; [citado 31 dic 2026]. Disponible en: [health.ec.europa.eu](https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en)
+3. Comisión Europea. Stakeholders' consultation on EudraLex volume 4, good manufacturing practice guidelines: chapter 4, annex 11 and new annex 22 [Internet]. Bruselas: Comisión Europea; 2025 [citado 31 dic 2026]. Disponible en: [health.ec.europa.eu](https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en)
+4. Stassen M, Schmucki M, Valero F, Manzano T. Bridging Guidance and Regulation: Interpreting the Draft Annex 22 on Artificial Intelligence in GMP Manufacturing. PDA J Pharm Sci Technol. 2026;80(2):248-254. doi: [10.5731/pdajpst.2025-000076.1](https://doi.org/10.5731/pdajpst.2025-000076.1). PMID: [41698693](https://pubmed.ncbi.nlm.nih.gov/41698693/).
+5. International Society for Pharmaceutical Engineering. GAMP 5: a risk-based approach to compliant GxP computerized systems. 2.ª ed. [Internet]. North Bethesda: ISPE; 2022 [citado 31 dic 2026]. Disponible en: [ispe.org](https://ispe.org/publications/guidance-documents/gamp-5-guide-2nd-edition)
+6. Legal Information Institute. 21 CFR part 11: electronic records; electronic signatures [Internet]. Ithaca: Cornell Law School [citado 31 dic 2026]. Disponible en: [law.cornell.edu](https://www.law.cornell.edu/cfr/text/21/part-11)

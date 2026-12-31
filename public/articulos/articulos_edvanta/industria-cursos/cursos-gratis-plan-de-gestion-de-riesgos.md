@@ -1,103 +1,133 @@
 # Cursos de planes de gestión de riesgo (PGR) de medicamentos: qué son y cómo se elaboran en Colombia
 
-Ningún medicamento está libre de riesgos. Lo que sí se puede hacer es conocerlos, vigilarlos y reducirlos. El plan de gestión de riesgo (PGR) es el documento que organiza ese trabajo para un medicamento concreto: qué riesgos tiene, qué falta saber, cómo se va a vigilar y qué medidas se toman para minimizarlos. En Colombia es una obligación para los titulares de registro sanitario de ciertos medicamentos, y es un tema cada vez más pedido en las vacantes de farmacovigilancia y asuntos regulatorios.
+Un curso sobre el plan de gestión de riesgo de medicamentos (PGR) debe enseñarte a escribir tres cosas: qué riesgos importan, cómo se vigilarán y qué medidas los reducen. En Colombia lo exige la Resolución 213 de 2022 y lo evalúa el INVIMA [1]. Aquí te explicamos cómo se arma y qué cursos sirven.
 
 > **En resumen**
 >
-> - En Colombia, la Resolución 213 de 2022 del Ministerio de Salud adopta la guía para elaborar los PGR de medicamentos de síntesis química con nuevos ingredientes activos y de medicamentos biológicos.
-> - La Resolución INVIMA 2024015321 de 2024 ratifica que los titulares deben contar con PGR según esa resolución.
-> - Un PGR tiene tres partes centrales: la especificación de seguridad, el plan de farmacovigilancia y las medidas de minimización de riesgos.
+> - El PGR tiene tres partes: especificación de seguridad, plan de farmacovigilancia y plan de minimización de riesgos, con evaluación de su efectividad.
+> - Lo presentan los solicitantes de registro de medicamentos de síntesis química con nuevos ingredientes activos y de medicamentos biológicos, y los titulares en los casos que fija la norma.
+> - El INVIMA evalúa y aprueba el PGR, y puede pedir ajustes de oficio durante la vigencia del registro.
+> - En Europa, casi 4 de cada 10 estudios que evaluaron estas medidas no llegaron a una conclusión sobre su efectividad.
 
-## El marco colombiano
+> **Curso recomendado: [Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos).** Incluye una unidad sobre las guías técnicas de inmunogenicidad, estabilidad y gestión de riesgo, además de las rutas del Decreto 1782 de 2014. Le sirve al químico farmacéutico de asuntos regulatorios o farmacovigilancia. Son 5 unidades y 20 horas. Cuesta COP 100.000 en tus primeros 7 días desde la inscripción y 143.000 después; la primera unidad es gratis. Incluye certificado verificable de educación informal.
 
-La **Resolución 213 de 2022** del Ministerio de Salud y Protección Social, expedida el 15 de febrero de 2022, adoptó la guía para la elaboración de planes de gestión de riesgo de medicamentos de síntesis química con nuevos ingredientes activos y de medicamentos biológicos. Tomó como referencia técnica las Buenas Prácticas de Farmacovigilancia de la Agencia Europea de Medicamentos y empezó a aplicarse un año después de su publicación.
+## Quién debe presentar un PGR en Colombia
 
-Después, la **Resolución INVIMA 2024015321 de 2024**, vigente desde el 1 de marzo de 2025, estableció que los titulares de registro sanitario deben contar con PGR según lo dispuesto en la Resolución 213 de 2022. Los gases medicinales y los productos fitoterapéuticos no están sujetos a PGR.
+La Resolución 213 de 2022 adoptó la guía para elaborar los planes de gestión de riesgo de medicamentos de síntesis química con nuevos ingredientes farmacéuticos activos y de medicamentos biológicos [1]. Sus disposiciones deben cumplirlas [1]:
 
-## Las partes de un PGR
+| Quién | Cuándo |
+|---|---|
+| Solicitantes de registro sanitario | Medicamentos de síntesis química con nuevo ingrediente activo y biológicos que se vayan a comercializar en el país |
+| Titulares de registro de biológicos | Al solicitar la renovación |
+| Titulares con PGR ya presentado | Cuando hay modificaciones relevantes al plan aprobado |
+| Titulares de cualquiera de esos medicamentos | Cuando existe evidencia de riesgos significativos, nacionales o internacionales, que afecte el balance beneficio-riesgo |
+
+Además, el reglamento de farmacovigilancia del INVIMA, vigente desde el 1 de marzo de 2025, establece en su artículo 11 que los titulares de registro sanitario deben contar con PGR conforme a esa resolución [2].
+
+La presentación se hace por medicamento o por conjunto de medicamentos con el mismo ingrediente activo, y el INVIMA evalúa y aprueba el plan tanto en la evaluación farmacológica como en la renovación o en las modificaciones relevantes [1].
+
+## Las tres partes, con lo que pide la norma
+
+El objetivo del PGR es documentar el sistema de gestión de riesgos necesario para identificar, caracterizar y minimizar los riesgos importantes del medicamento [1].
 
 ### 1. Especificación de seguridad
 
-Es el resumen de lo que se sabe y lo que no se sabe sobre la seguridad del medicamento. Se organiza en:
+Caracteriza el perfil de seguridad con énfasis en riesgos identificados importantes, riesgos potenciales importantes e información faltante, además de las preocupaciones de seguridad que hay que gestionar o estudiar más [1].
 
-| Categoría | Qué incluye | Ejemplo |
+| Categoría | Qué es | Ejemplo |
 |---|---|---|
-| Riesgos identificados importantes | Riesgos con evidencia suficiente de relación con el medicamento | Sangrado con un anticoagulante |
-| Riesgos potenciales importantes | Riesgos sospechados, sin confirmación | Un efecto visto en animales pero no en humanos |
-| Información faltante | Lo que no se ha estudiado | Uso en embarazo, en niños o en insuficiencia hepática |
+| Riesgo identificado importante | Hay evidencia suficiente de relación con el medicamento | Sangrado con un anticoagulante |
+| Riesgo potencial importante | Hay sospecha, sin confirmación | Un hallazgo en animales no visto aún en humanos |
+| Información faltante | Poblaciones o situaciones no estudiadas | Uso en embarazo, en niños o en insuficiencia hepática |
 
 ### 2. Plan de farmacovigilancia
 
-Describe cómo se van a vigilar esos riesgos:
+Planifica las actividades para caracterizar y cuantificar esos riesgos e identificar reacciones adversas nuevas [1]. Incluye lo rutinario (recepción y evaluación de casos, detección de señales, informes periódicos) y lo adicional (estudios posautorización, registros de pacientes).
 
-- **Actividades rutinarias:** el sistema habitual de recepción, evaluación y reporte de casos, la detección de señales y los informes periódicos.
-- **Actividades adicionales:** estudios posautorización de seguridad, registros de pacientes o seguimiento específico de un riesgo.
+### 3. Plan de minimización de riesgos
 
-### 3. Medidas de minimización de riesgos
+Planifica e implementa las medidas, **incluida la evaluación de su efectividad** [1]. Medidas rutinarias: la información del producto, la condición de venta, el tamaño del empaque. Adicionales: materiales educativos, tarjetas de alerta, programas de acceso controlado o de prevención del embarazo.
 
-Son las acciones para prevenir o reducir los riesgos:
+## Lo que la evidencia dice sobre las medidas adicionales
 
-- **Rutinarias:** la información de la ficha técnica y el inserto, el tamaño del empaque y la condición de venta con fórmula médica.
-- **Adicionales:** materiales educativos para profesionales o pacientes, tarjetas de alerta, programas de acceso controlado o programas de prevención del embarazo con medicamentos teratogénicos.
+Estos tres estudios muestran por qué conviene planear la medición desde el principio.
 
-Las medidas adicionales deben evaluarse para saber si funcionan: un material educativo que nadie lee no minimiza ningún riesgo.
+| Hallazgo | Dato |
+|---|---|
+| Estudios posautorización evaluados por el comité europeo de riesgos entre 2016 y 2021 | De 93 estudios, 62,4 % buscaban medir conciencia, conocimiento y comportamiento de los profesionales; casi 40 % no llegó a ninguna conclusión sobre la efectividad [3] |
+| Revisión sistemática europea de evaluaciones de minimización de riesgos | En encuestas a profesionales, la mediana fue 57 % de recepción del material, 92 % de lectura, 77 % de conocimiento y 74 % de comportamiento; en pacientes, 56 %, 87 %, 47 % y 69 % [4] |
+| Encuesta en seis países europeos sobre las medidas adicionales de valproato | Ni los profesionales ni los pacientes alcanzaron los criterios de éxito en ninguna dimensión [5] |
 
-## Cómo se relaciona con los informes periódicos
+La lectura práctica: un material educativo que se envía no es una medida que funciona. Entre que llegue y que cambie la conducta hay una brecha medible, y medirla es parte del plan.
 
-El PGR no es un documento estático. Se actualiza cuando cambia el perfil de beneficio y riesgo del medicamento, por ejemplo cuando una señal se confirma como riesgo identificado. Los informes periódicos de seguridad (PSUR o PBRER), que la Resolución INVIMA 2024015321 de 2024 también exige a los titulares, son una de las fuentes que alimentan esas actualizaciones.
+La experiencia regulatoria europea, donde los PGR son obligatorios en todas las solicitudes nuevas desde la legislación de 2010, muestra además que los requisitos varían entre autoridades aunque el fin sea el mismo [6]. Por eso no basta con copiar un plan hecho para otro país.
 
-## Cursos de planes de gestión de riesgo
+## Cómo se actualiza y qué lo conecta con lo demás
 
-| Curso | Plataforma | Enlace |
-|---|---|---|
-| Advanced Certification in Pharmacovigilance and Drug Safety | Udemy | [Ver curso](https://trk.udemy.com/oNbZ3e) |
-| Pharmacovigilance Aggregate Writing for DSUR & PBRER | Udemy | [Ver curso](https://trk.udemy.com/n4VrO9) |
-| Drug Safety and Pharmacovigilance | Coursera | [Ver curso](https://imp.i384100.net/KB9dQx) |
-| Drug Development and Pharmacoepidemiology Specialization | Coursera | [Ver curso](https://imp.i384100.net/L0rdvM) |
+El titular debe actualizar o ajustar el PGR ante modificaciones que afecten seguridad y eficacia, en la renovación del registro de biológicos, por actuación oficiosa del INVIMA y cuando su propia revisión lo amerite con base en la evidencia del ingrediente activo tras la comercialización [1]. El INVIMA puede requerir ajustes y exigir actividades adicionales de farmacovigilancia o de minimización durante la poscomercialización [1].
 
-> **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
+Un detalle operativo que se olvida: si durante un trimestre no hubo eventos adversos, el establecimiento debe informar al INVIMA un reporte sin evento el primer día hábil del trimestre siguiente [2].
 
-Un PGR se presenta ante la autoridad y se integra al expediente del medicamento. Los cursos de Edvanta (primera unidad gratis) de [Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos), [Modificaciones al Registro Sanitario de Medicamentos](/curso-de-modificaciones-al-registro-sanitario-de-medicamentos) y [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) complementan esta formación: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+*Caso ficticio.* Un biológico nuevo tiene como riesgo identificado importante las infecciones graves. El plan incluye tarjeta para el paciente con los signos de alarma, guía para el prescriptor sobre tamización de tuberculosis antes de iniciar, y un indicador: porcentaje de prescriptores que recibieron, leyeron y aplican la guía, medido a los doce meses. Sin ese último punto, el plan no cumple lo que pide la norma sobre evaluar la efectividad.
 
-## Un ejemplo de medida adicional
+## ¿Qué curso de plan de gestión de riesgo te conviene?
 
-Un medicamento biológico nuevo tiene como riesgo identificado importante las infecciones graves. Además de la información en la ficha técnica, el PGR incluye:
+| Curso | Qué aporta | Idioma | Qué se paga |
+|---|---|---|---|
+| [Advanced Certification in Pharmacovigilance and Drug Safety](/curso-de-advanced-certification-in-pharmacovigilance-and-drug-safety) | Farmacovigilancia y seguridad de medicamentos, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/oNbZ3e) |
+| Pharmacovigilance Aggregate Writing for DSUR & PBRER | Redacción de informes agregados, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/n4VrO9) |
+| Drug Safety and Pharmacovigilance (Johns Hopkins) | Cuarto curso de una serie; 4 módulos, unas 5 horas, centrado en requisitos de Estados Unidos | Inglés | [Ver en Coursera](https://imp.i384100.net/KB9dQx) |
+| Drug Development and Pharmacoepidemiology (Johns Hopkins) | Especialización de 4 cursos, nivel intermedio | Inglés | [Ver en Coursera](https://imp.i384100.net/L0rdvM) |
+| [Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos) (Edvanta) | El trámite colombiano donde se presenta el PGR | Español | Primera unidad gratis. COP 100.000 los primeros 7 días, luego 143.000 |
+| [Modificaciones al Registro Sanitario de Medicamentos](/curso-de-modificaciones-al-registro-sanitario-de-medicamentos) (Edvanta) | Las modificaciones que obligan a actualizar el plan | Español | Primera unidad gratis. COP 100.000 los primeros 7 días, luego 143.000 |
 
-- **Una tarjeta para el paciente** que explica los signos de infección y que debe mostrar a cualquier profesional que lo atienda.
-- **Una guía para el prescriptor** sobre la tamización de tuberculosis antes de empezar el tratamiento.
-- **Un indicador de efectividad:** el porcentaje de prescriptores que conocen la guía, medido con una encuesta.
+Udemy no permitió consultar sus páginas el 31 de diciembre de 2026, así que de esos dos cursos no afirmamos temario, idioma ni certificado. Y una advertencia útil: los cursos en inglés enseñan el marco de Estados Unidos o de Europa. El contenido técnico sirve; el trámite colombiano hay que estudiarlo en la norma.
+
+Para el reglamento de farmacovigilancia completo, con plazos y formatos, mira la guía de [farmacovigilancia industrial y la Resolución 2024015321](/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321). Si lo que buscas es el riesgo del proceso de fabricación y no el del medicamento en el mercado, la guía que te sirve es la de [cursos de gestión de riesgos en calidad](/articulos/cursos-gratis-gestion-de-riesgos), que se apoya en el curso de [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica).
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Udemy ni de Coursera. Confirma precio y certificado en cada plataforma.
 
 ## Errores frecuentes al elaborar un PGR
 
-- **Copiar el plan de otro país sin adaptarlo** a la población y al sistema de salud colombiano.
-- **Listar riesgos sin priorizar:** el PGR debe centrarse en los importantes.
-- **Proponer medidas que no se pueden medir.**
-- **No actualizarlo** cuando aparece información nueva.
-- **Desconectarlo del resto del sistema:** el PGR debe hablar con los informes periódicos, las señales y la información del producto.
+- **Copiar el plan de otra agencia** sin ajustarlo al uso y al sistema de salud colombianos.
+- **Listar todos los riesgos** en lugar de los importantes.
+- **Proponer medidas que no se pueden medir**, cuando la norma pide evaluar la efectividad [1].
+- **No actualizarlo** cuando aparece información nueva [1].
+- **Desconectarlo** de los informes periódicos y de la detección de señales.
 
 ## Preguntas frecuentes
 
 ### ¿Qué es un plan de gestión de riesgo de un medicamento?
 
-Es el documento que describe los riesgos conocidos y potenciales de un medicamento, la información que falta, cómo se van a vigilar y qué medidas se toman para minimizarlos.
+El documento que registra el sistema de gestión de riesgos de ese medicamento: su perfil de seguridad, las actividades de farmacovigilancia planificadas y las medidas de minimización con su evaluación [1].
 
 ### ¿Qué norma regula los PGR en Colombia?
 
-La Resolución 213 de 2022 del Ministerio de Salud, que adopta la guía para elaborarlos. La Resolución INVIMA 2024015321 de 2024 ratifica la obligación de los titulares.
+La Resolución 213 de 2022 del Ministerio de Salud, que adopta la guía [1]. El reglamento de farmacovigilancia del INVIMA ratifica en su artículo 11 que los titulares deben contar con PGR [2].
 
 ### ¿A qué medicamentos aplica?
 
-La guía de la Resolución 213 de 2022 cubre los medicamentos de síntesis química con nuevos ingredientes activos y los medicamentos biológicos. Los gases medicinales y los fitoterapéuticos no están sujetos a PGR.
+A los de síntesis química con nuevos ingredientes farmacéuticos activos y a los medicamentos biológicos, en los supuestos del artículo 2 de la resolución [1].
 
-### ¿Qué son las medidas adicionales de minimización de riesgos?
+### ¿Quién aprueba el PGR?
 
-Acciones que van más allá de la ficha técnica y el inserto, como materiales educativos, tarjetas de alerta o programas de acceso controlado.
+El INVIMA, en la evaluación farmacológica, en la renovación del registro y en las modificaciones relevantes; puede además pedir información adicional [1].
 
-### ¿Qué curso sirve para aprender a elaborar un PGR?
+### ¿Hay cursos gratis de planes de gestión de riesgo?
 
-Advanced Certification in Pharmacovigilance and Drug Safety, en Udemy, y los cursos de farmacoepidemiología de Coursera, complementados con los cursos regulatorios de Edvanta.
+El documento que de verdad se estudia gratis es la norma. En Edvanta la primera unidad es gratis y el resto se paga; los cursos de Udemy y Coursera tienen sus propias condiciones.
 
-## Fuentes
+## Siguiente paso
 
-- **Resolución 213 de 2022.** Ministerio de Salud y Protección Social, en el normograma del INVIMA. https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_0213_2022.htm (consultado el 12 de noviembre de 2026).
-- **Resolución 2024015321 de 2024.** INVIMA, en su normograma. https://normograma.invima.gov.co/compilacion/docs/resolucion_invima_15321_2024.htm (consultado el 12 de noviembre de 2026).
+Toma un PGR aprobado de tu empresa y busca una sola cosa: cómo se mide la efectividad de cada medida adicional. Si no hay indicador, fecha y responsable, ahí tienes trabajo concreto para proponer.
+
+Para ver dónde encaja el PGR en el expediente, empieza por la primera unidad gratis de [Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos). El curso completo cuesta COP 100.000 en tus primeros 7 días.
+
+## Referencias
+
+1. Colombia. Ministerio de Salud y Protección Social. Resolución 213 de 2022, por la cual se adopta la Guía para la Elaboración de Planes de Gestión de Riesgo de medicamentos [Internet]. Bogotá: Minsalud; 2022 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_0213_2022.htm)
+2. Colombia. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Resolución 2024015321 de 2024, sobre el programa de farmacovigilancia de los titulares de registros sanitarios, laboratorios farmacéuticos y establecimientos fabricantes [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_invima_15321_2024.htm)
+3. Grupstra RJ, Goedecke T, Scheffers J, Strassmann V, Gardarsdottir H. Review of Studies Evaluating Effectiveness of Risk Minimization Measures Assessed by the European Medicines Agency Between 2016 and 2021. Clin Pharmacol Ther. 2023;114(6):1285-1292. doi: [10.1002/cpt.3034](https://doi.org/10.1002/cpt.3034). PMID: [37634124](https://pubmed.ncbi.nlm.nih.gov/37634124/).
+4. Artime E, Qizilbash N, Herruzo R, Garrido-Estepa M. Risk Minimisation Evaluation with Process Indicators and Behavioural or Health Outcomes in Europe: Systematic Review. Pharmaceut Med. 2020;34(6):387-400. doi: [10.1007/s40290-020-00361-w](https://doi.org/10.1007/s40290-020-00361-w). PMID: [33141411](https://pubmed.ncbi.nlm.nih.gov/33141411/).
+5. Colas S, Nishikawa T, Dresco I, Kaplan S, Marinier K, Lachacinski A, et al. Effectiveness of the Additional Risk Minimisation Measures for Valproate Among Healthcare Professionals and Patients: A Cross-Sectional Survey in Six European Countries. Pharmacoepidemiol Drug Saf. 2024;33(11):e70046. doi: [10.1002/pds.70046](https://doi.org/10.1002/pds.70046). PMID: [39532540](https://pubmed.ncbi.nlm.nih.gov/39532540/).
+6. Butler D, Vucic K, Straus S, Cupelli A, Micallef B, Serracino-Inglott A, et al. Regulatory experience of handling Risk Management Plans (RMPs) for medicinal products in the EU. Expert Opin Drug Saf. 2021;20(7):815-826. doi: [10.1080/14740338.2021.1909569](https://doi.org/10.1080/14740338.2021.1909569). PMID: [33843379](https://pubmed.ncbi.nlm.nih.gov/33843379/).

@@ -1,99 +1,134 @@
 # Cursos de gestión de riesgos en calidad farmacéutica: guía práctica
 
-Gestionar riesgos no es llenar una matriz para la auditoría. Es decidir, con método, dónde poner la atención y los recursos para proteger al paciente. En la industria farmacéutica esa forma de pensar tiene nombre propio: **gestión de riesgos para la calidad**, y su referencia internacional es la guía ICH Q9. Quien la domina participa en decisiones de cambios, validaciones, proveedores y desviaciones, que son las conversaciones donde se construye una carrera en calidad.
+Un curso de gestión de riesgos en calidad farmacéutica sirve si sales sabiendo decidir: cuánto análisis merece cada problema, cómo evitar que los puntajes digan lo que convenga y qué hacer con el resultado. Aquí comparamos los que hay, con su precio, y resolvemos un análisis completo según la guía ICH Q9(R1).
 
 > **En resumen**
 >
-> - La referencia es ICH Q9(R1), revisada en 2023 para reducir la subjetividad y pedir una formalidad proporcional al riesgo.
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Gestión de Riesgos en la Calidad Farmacéutica, con ejercicios de análisis de modo de falla.
-> - El objetivo final siempre es el mismo: la protección del paciente.
+> - El esfuerzo, la formalidad y la documentación deben ser proporcionales al nivel de riesgo. No todo necesita una matriz enorme.
+> - La subjetividad existe y hay que manejarla: distintas personas califican distinto el mismo peligro.
+> - Un problema de calidad que deja a los pacientes sin medicamento también es un riesgo para el paciente.
+> - La gestión de riesgos nunca sirve para justificar algo que la norma no permite.
 
-## Las cuatro etapas del proceso
+> **Curso recomendado: [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica).** Aprendes el proceso de la ICH Q9(R1), las herramientas y su aplicación en el ciclo de vida del producto, con un caso integrador. Le sirve al químico farmacéutico de aseguramiento, validaciones, producción o auditoría. Son 5 unidades y 20 horas. Cuesta COP 120.000 en tus primeros 7 días desde la inscripción y 171.000 después; la primera unidad es gratis. Incluye certificado verificable de educación informal.
 
-ICH Q9 describe un ciclo que se repite durante toda la vida del producto:
+## ¿Qué curso de gestión de riesgos te conviene?
 
-1. **Evaluación del riesgo:** identificar los peligros, analizar la probabilidad y la gravedad, y valorar si el riesgo es aceptable.
-2. **Control del riesgo:** reducirlo o aceptarlo de forma justificada.
-3. **Comunicación del riesgo:** compartir las decisiones con quienes las necesitan.
-4. **Revisión del riesgo:** volver a mirar cuando aparecen datos nuevos, por ejemplo, después de una desviación o una queja.
+| Curso | Para quién | Idioma | Qué se paga |
+|---|---|---|---|
+| [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) (Edvanta) | Industria farmacéutica: cambios, validaciones, proveedores y desviaciones | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| [Gestión de Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) (Edvanta) | Quien investiga y clasifica desviaciones | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) (Edvanta) | Quien define el alcance de las pruebas según el riesgo | Español | Primera unidad gratis. COP 120.000 los primeros 7 días, luego 171.000 |
+| [Gestión del riesgo](/curso-de-gestion-del-riesgo) (Edutin Academy) | Riesgo en gestión empresarial, no farmacéutico | Español | Contenido gratuito; el certificado se paga. [Ver en Edutin](https://edutin.com/sh-15970) |
 
-Tres preguntas resumen todo el ejercicio: ¿qué podría salir mal?, ¿qué tan probable es? y ¿qué tan graves serían las consecuencias?
+El curso de Edutin es útil para el vocabulario general del riesgo, pero no cubre las decisiones de una planta farmacéutica. Si tu meta es trabajar en calidad, estudia el criterio de la guía ICH.
 
-## Qué cambió con ICH Q9(R1)
+## Las cuatro etapas, sin adornos
 
-La revisión adoptada en 2023 no cambió la estructura, pero aclaró puntos que generaban problemas en la práctica:
+La gestión de riesgos para la calidad es un proceso sistemático de evaluación, control, comunicación y revisión de los riesgos para la calidad del medicamento, a lo largo de su ciclo de vida [1].
 
-- **Subjetividad:** las puntuaciones dependen de quién las asigna; hay que reconocerlo y controlarlo.
-- **Formalidad:** no todo necesita un estudio extenso; el esfuerzo debe ser proporcional a la complejidad y al riesgo.
-- **Toma de decisiones basada en riesgos:** el análisis debe servir para decidir, no para archivarse.
-- **Disponibilidad del producto:** los problemas de calidad que pueden causar desabastecimiento también son un riesgo para el paciente.
+Todo se reduce a tres preguntas: ¿qué puede salir mal?, ¿qué tan probable es?, ¿qué tan grave sería? Y una cuarta que la gente olvida: ¿cómo me enteraría a tiempo?
 
-## Herramientas que conviene conocer
+## Cinco ideas de la ICH Q9(R1) que cambian cómo trabajas
 
-| Herramienta | Cuándo usarla |
+| Tema | Qué dice la guía |
 |---|---|
-| Análisis de modo y efecto de falla (FMEA) | Procesos y equipos: qué puede fallar en cada paso y cómo se detectaría |
-| Análisis de árbol de fallas (FTA) | Investigar las combinaciones de causas que llevan a un evento |
-| HACCP | Identificar puntos críticos de control en un proceso |
-| Análisis preliminar de peligros (PHA) | Etapas tempranas, cuando aún hay poca información |
-| Clasificación y filtrado de riesgos | Priorizar muchos riesgos para decidir por dónde empezar |
+| Formalidad | Los asuntos de menor riesgo se atienden con medios menos formales, lo que libera recursos para los problemas mayores [1] |
+| Decisión basada en riesgo | El nivel de formalidad refleja la importancia de la decisión y el grado de incertidumbre y complejidad [1] |
+| Subjetividad | Cada parte percibe distintos daños, les da distinta probabilidad y distinta gravedad; hay que manejarla y reducirla [1] |
+| Disponibilidad | Cuando un problema de calidad o de fabricación amenaza el suministro, eso también es daño potencial al paciente [1] |
+| Límite | La gestión de riesgos no sirve para justificar una práctica que las normas o las guías considerarían inaceptable [1] |
 
-No hace falta dominar todas desde el primer día. Con FMEA y clasificación de riesgos resuelves la mayoría de situaciones de una planta o un laboratorio.
+Ese último punto es el que más conviene memorizar. «Hicimos un análisis de riesgos» no es una respuesta válida cuando el requisito es obligatorio.
 
-## Un ejemplo sencillo de FMEA
+## Las herramientas que nombra la guía
 
-Imagina el paso de pesaje de materias primas. Un modo de falla es pesar la cantidad equivocada. Su efecto puede ser un lote fuera de especificación. Se califica la gravedad, la probabilidad de que ocurra y la capacidad de detectarlo antes de que llegue al paciente. Si el número de prioridad resulta alto, se agregan controles: balanza conectada al registro electrónico, doble verificación o alarmas de tolerancia. Después se vuelve a calificar para demostrar que el riesgo bajó.
+La guía menciona métodos básicos de facilitación, FMEA, FMECA, árbol de fallas, HACCP, HAZOP, análisis preliminar de peligros, clasificación y filtrado de riesgos, y herramientas estadísticas de apoyo [1].
 
-## Cursos de gestión de riesgos en Edvanta
+Con dos te defiendes casi siempre: clasificación y filtrado para priorizar muchas cosas, y FMEA para mirar un proceso paso a paso.
 
-| Curso | Dónde | Costo |
-|---|---|---|
-| [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Gestión de Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Gestión del riesgo](/curso-de-gestion-del-riesgo) | Curso curado | Lo define la plataforma |
+## Un FMEA resuelto, con números
 
-## Dónde aparece el riesgo en tu trabajo diario
+*Caso ficticio.* Pesaje de materia prima en una planta de sólidos. Escala de 1 a 5 para gravedad (G), ocurrencia (O) y detección (D), donde 5 en detección significa «casi no se detecta».
 
-- **Control de cambios:** antes de aprobar un cambio, se evalúa su impacto en el producto.
-- **Validación:** el alcance de las pruebas se define según el riesgo de cada función.
-- **Proveedores:** la frecuencia de auditoría depende de lo crítico que sea el material.
-- **Desviaciones:** la profundidad de la investigación depende de la clasificación por riesgo.
-- **Limpieza y contaminación cruzada:** los límites y los controles se justifican con el riesgo.
+| Modo de falla | G | O | D | Producto |
+|---|---|---|---|---|
+| Se pesa menos activo del requerido | 5 | 2 | 4 | 40 |
+| Se confunden dos excipientes de aspecto similar | 4 | 3 | 3 | 36 |
+| La balanza está fuera de calibración | 5 | 1 | 5 | 25 |
+| Se transcribe mal el peso al registro | 3 | 3 | 2 | 18 |
 
-Si te piden participar en un análisis de riesgos y nunca lo has hecho, empieza por entender el proceso paso a paso con quien lo opera. La herramienta es lo de menos; el conocimiento del proceso es lo que hace bueno un análisis.
+Dos lecturas, y la segunda es la que distingue a quien sabe. La primera dice: empieza por la fila de arriba. La segunda mira solo la columna de detección: la balanza descalibrada tiene el peor valor posible. Su número total es bajo porque ocurre poco, pero si ocurre no te enteras. Ese riesgo se controla con verificación diaria con pesas patrón, no con capacitación.
 
-## Errores comunes en los análisis de riesgos
+Qué controles pondrías:
 
-- Calificar todo con puntajes medios para no comprometerse.
-- Hacer el análisis después de tomar la decisión, solo para justificarla.
-- No volver a revisarlo cuando aparecen desviaciones o quejas.
-- Confundir riesgo para el negocio con riesgo para el paciente.
-- Hacerlo en solitario: un buen análisis reúne a producción, calidad, mantenimiento y, cuando aplica, al laboratorio, porque cada área ve fallas distintas.
+- **Peso incorrecto:** doble verificación con segunda persona o captura automática del peso.
+- **Excipientes parecidos:** separación física y etiquetado por color en bodega.
+- **Balanza:** verificación diaria registrada, con criterio de rechazo escrito.
+- **Transcripción:** impresión del peso en lugar de copiarlo a mano.
+
+Después se vuelve a calificar, y solo baja el número lo que de verdad cambió en el proceso. Si bajas la ocurrencia porque «ahora el personal está capacitado», no bajaste nada.
+
+### Tres trampas de la calificación
+
+1. **Todo en 3.** Nadie se compromete y la matriz no prioriza nada.
+2. **El análisis después de la decisión.** Se hace para justificar lo que ya se compró.
+3. **Confundir riesgo del negocio con riesgo del paciente.** Perder un lote cuesta dinero; una dosis equivocada es otra cosa. La guía pone la protección del paciente como lo primero [1].
+
+## Lo que casi nadie hace: revisar
+
+El análisis no termina cuando se firma. La gestión de riesgos debe ser parte continua del sistema de calidad: hay que tener un mecanismo para revisar o vigilar los eventos, y volver sobre los resultados cuando aparecen conocimiento y experiencia nuevos [1]. El proceso sigue usándose para los eventos que puedan afectar la decisión original [1].
+
+Eso significa tres disparadores concretos para abrir de nuevo el archivo:
+
+- Una desviación o una queja relacionada con el riesgo que analizaste.
+- Un cambio de proveedor, de equipo o de fórmula.
+- Un control que falló, aunque no haya afectado el producto.
+
+Y un detalle que aclara la guía: en su diagrama, «inaceptable» no se refiere solo a los requisitos legales o de la autoridad, sino también a la necesidad de volver a la evaluación del riesgo [1].
+
+*Caso ficticio de clasificación.* Se detecta una etiqueta de lote mal impresa en diez frascos que no salieron de la planta. ¿Desviación crítica o menor? El dato que decide no es el número de frascos: es si el error pudo llegar al paciente y si el control que lo detectó funcionó por diseño o por casualidad. Si lo vio un operario de pura suerte, la clasificación sube, porque el riesgo real sigue ahí.
+
+## ¿Dónde aparece el riesgo en tu trabajo?
+
+- **Control de cambios:** evaluar el impacto antes de aprobar.
+- **Validación:** el alcance de las pruebas depende del riesgo de cada función. En Colombia, las validaciones de proceso para el certificado de buenas prácticas se cumplen de forma escalonada con enfoque de riesgo sanitario [2].
+- **Proveedores:** la frecuencia de auditoría sale de lo crítico del material.
+- **Desviaciones:** la profundidad de la investigación depende de la clasificación.
+- **Contaminación cruzada:** los límites se justifican con datos de seguridad, no con costumbre.
+
+Para lo que viene después del análisis, sigue con las guías de [cursos de validación de procesos](/articulos/cursos-gratis-validacion-de-procesos) y de [cursos de plan de gestión de riesgos](/articulos/cursos-gratis-plan-de-gestion-de-riesgos), que trata del riesgo del medicamento ya en el mercado.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Edutin Academy. Confirma precio y certificado en la plataforma.
 
 ## Preguntas frecuentes
 
-### ¿Qué es ICH Q9?
+### ¿Qué es la ICH Q9?
 
-Es la guía internacional de gestión de riesgos para la calidad en la industria farmacéutica. Describe los principios, el proceso y ejemplos de herramientas. Su versión revisada, ICH Q9(R1), se adoptó en 2023.
+La guía internacional de gestión de riesgos para la calidad. Su versión vigente es Q9(R1), que añadió formalidad proporcional, manejo de la subjetividad, decisión basada en riesgo y riesgos de disponibilidad [1].
 
 ### ¿Hay un curso gratis de gestión de riesgos farmacéuticos?
 
-Sí. En Edvanta, Gestión de Riesgos en la Calidad Farmacéutica se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+No con certificado. En Edvanta la primera unidad es gratis y el resto es pago; en Edutin el contenido es gratuito y se paga el certificado, aunque su curso no es farmacéutico. La guía ICH Q9(R1) se descarga sin costo.
 
 ### ¿Qué es FMEA y para qué sirve?
 
-Es el análisis de modo y efecto de falla. Sirve para revisar un proceso paso a paso, identificar qué puede fallar, priorizar los riesgos y decidir qué controles agregar.
+El análisis de modo y efecto de falla: revisar un proceso paso a paso, estimar gravedad, ocurrencia y detección, y decidir qué controles agregar. Es una de las herramientas que lista la guía [1].
 
-### ¿La gestión de riesgos es obligatoria en BPM?
+### ¿La gestión de riesgos es obligatoria?
 
-Las BPM esperan que las decisiones de calidad estén basadas en el conocimiento científico y en el riesgo. En la práctica, los inspectores revisan cómo se justificaron cambios, validaciones y clasificaciones de desviaciones.
+El principio de que el esfuerzo sea proporcional al riesgo está en la guía internacional [1], y en Colombia aparece de forma concreta en el cumplimiento escalonado de las validaciones [2].
 
-### ¿Qué diferencia hay con la gestión de riesgos laborales?
+### ¿Puedo hacer un análisis de riesgos solo?
 
-La gestión de riesgos para la calidad protege al paciente y al producto. La de seguridad y salud en el trabajo protege a las personas que trabajan en la empresa. Usan herramientas parecidas, pero responden a normas distintas.
+No es lo recomendable. Producción, calidad, mantenimiento y laboratorio ven fallas distintas; la guía señala que normalmente lo hacen equipos interdisciplinarios [1].
 
-## Fuentes
+## Siguiente paso
 
-- [ICH — Guías de calidad (Q9(R1), gestión de riesgos para la calidad)](https://www.ich.org/page/quality-guidelines)
-- [EMA — ICH Q9 Quality risk management](https://www.ema.europa.eu/en/ich-q9-quality-risk-management-scientific-guideline)
+Toma el último análisis de riesgos de tu área y revisa solo la columna de detección. Lo que esté calificado como difícil de detectar es tu lista de tareas para este mes, sin importar su puntaje total.
+
+Para practicar con más casos, empieza por la primera unidad gratis de [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica). El curso completo cuesta COP 120.000 en tus primeros 7 días. Si prefieres leer, el [ebook de herramientas de gestión de riesgos](/ebooks/gestion-de-riesgos-en-la-calidad-farmaceutica-guia-profesional-vol-3) cuesta COP 100.000.
+
+## Referencias
+
+1. International Council for Harmonisation. ICH harmonised guideline: quality risk management Q9(R1) [Internet]. Ginebra: ICH; 2023 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/ICH_Q9%28R1%29_Guideline_Step4_2022_1219.pdf)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 2190 de 2020, por la cual se modifican los artículos 5, 6 y 10 de la Resolución 1160 de 2016 [Internet]. Bogotá: Ministerio de Salud y Protección Social; 2020 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_2190_2020.htm)
