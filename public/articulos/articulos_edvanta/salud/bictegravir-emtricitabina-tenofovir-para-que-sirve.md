@@ -110,7 +110,7 @@ Sí, con o sin comida. Lo importante es tomarlo todos los días a una hora parec
 
 Tómala apenas lo recuerdes si han pasado pocas horas; si ya es casi la hora de la siguiente, sáltala. Confirma la pauta con tu equipo y no tomes dosis dobles.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Biktarvy 50 mg/200 mg/25 mg comprimidos recubiertos con película, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1181289001/FT_1181289001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Biktarvy 50 mg/200 mg/25 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1181289001/FT_1181289001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

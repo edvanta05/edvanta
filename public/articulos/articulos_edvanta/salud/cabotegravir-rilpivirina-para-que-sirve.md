@@ -105,7 +105,7 @@ Los niveles bajan y el virus puede volverse resistente. Avisa antes de faltar pa
 
 Las molestias en el sitio son el efecto más frecuente y suelen durar pocos días.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Vocabria 600 mg suspensión inyectable de liberación prolongada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/1201481003/FT_1201481003.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Vocabria 600 mg suspensión inyectable de liberación prolongada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1201481003/FT_1201481003.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

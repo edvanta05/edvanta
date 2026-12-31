@@ -105,12 +105,12 @@ En el estudio que apoyó la aprobación, el efecto adverso más frecuente fue el
 
 Con cuidado. La ficha técnica de la FDA indica evitar el esomeprazol y el rabeprazol, evitar el omeprazol y el lansoprazol en dosis mayores de 20 mg al día y el pantoprazol en dosis mayores de 40 mg, y espaciar los antagonistas H2 y los antiácidos. El médico debe revisar la combinación.
 
-## Fuentes primarias
+## Referencias
 
-1. U.S. Food and Drug Administration (FDA). FDA Approves Drug to Treat Lesions Caused by Herpes Simplex Virus. Contenido vigente al 9 de octubre de 2026; consultado el 12 de diciembre de 2026. [fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treat-lesions-caused-herpes-simplex-virus)
-2. FDA. Hovilpri (pritelivir) tablets, prescribing information. Revisada en octubre de 2026; consultada el 12 de diciembre de 2026. [accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221154Orig1s000lbl.pdf)
-3. INVIMA, datos abiertos. Código Único de Medicamentos vigentes. Consultado el 12 de diciembre de 2026. [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
-4. INVIMA, datos abiertos. Código Único de Medicamentos en trámite de renovación o registro. Consultado el 12 de diciembre de 2026. [datos.gov.co](https://www.datos.gov.co/d/vgr4-gemg)
+1. Food and Drug Administration (FDA). FDA Approves Drug to Treat Lesions Caused by Herpes Simplex Virus. Contenido vigente al 9 de octubre de 2026 [Internet]. Silver Spring (MD): FDA; [citado 12 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treat-lesions-caused-herpes-simplex-virus)
+2. Food and Drug Administration (FDA). Hovilpri (pritelivir) tablets, prescribing information. Revisada en octubre de 2026 [Internet]. Silver Spring (MD): FDA; [citado 12 dic 2026]. Disponible en: [accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221154Orig1s000lbl.pdf)
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos en trámite de renovación o registro [Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/vgr4-gemg)
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes oficiales el 12 de diciembre de 2026. Es información educativa: no reemplaza la indicación de tu médico.*
 

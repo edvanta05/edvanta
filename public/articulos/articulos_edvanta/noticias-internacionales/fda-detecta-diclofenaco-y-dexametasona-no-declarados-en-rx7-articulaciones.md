@@ -78,11 +78,11 @@ No encontramos una alerta del INVIMA sobre este producto específico al 12 de di
 
 Sospecha si se anuncia como natural pero promete alivio muy rápido, si se vende solo por internet o redes sociales, si no tiene registro sanitario o si su etiqueta está en otro idioma. La FDA aclara que su lista cubre solo una parte de estos productos, así que no aparecer en ella no garantiza que sea seguro.
 
-## Fuentes primarias
+## Referencias
 
-1. U.S. Food and Drug Administration (FDA). RX7 Articulaciones may be harmful due to hidden ingredients. 28 de octubre de 2026; consultado el 12 de diciembre de 2026. [fda.gov](https://www.fda.gov/drugs/medication-health-fraud-notifications/rx7-articulaciones-may-be-harmful-due-hidden-ingredients)
-2. FDA. Pain and Arthritis Products Containing Hidden Ingredients. Consultado el 12 de diciembre de 2026. [fda.gov](https://www.fda.gov/drugs/medication-health-fraud/pain-and-arthritis-products-containing-hidden-ingredients)
-3. INVIMA. Alerta sanitaria No. 148-2020, ARTROVEX, producto fraudulento. Publicada el 11 de septiembre de 2020; consultada el 12 de diciembre de 2026. [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/artrovex)
+1. Food and Drug Administration (FDA). RX7 Articulaciones may be harmful due to hidden ingredients. 28 de octubre de 2026 [Internet]. Silver Spring (MD): FDA; [citado 12 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/medication-health-fraud-notifications/rx7-articulaciones-may-be-harmful-due-hidden-ingredients)
+2. Food and Drug Administration (FDA). Pain and Arthritis Products Containing Hidden Ingredients [Internet]. Silver Spring (MD): FDA; [citado 12 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/medication-health-fraud/pain-and-arthritis-products-containing-hidden-ingredients)
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 148-2020, ARTROVEX, producto fraudulento. Publicada el 11 de septiembre de 2020 [Internet]. Bogotá: INVIMA; [citado 12 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/artrovex)
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes oficiales el 12 de diciembre de 2026. Es información educativa: no reemplaza la indicación de tu médico.*
 

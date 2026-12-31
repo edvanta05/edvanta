@@ -189,11 +189,11 @@ Tienen más riesgo que la infusión. Se han asociado a náuseas, aumento de la p
 - [Infusión de jengibre y cúrcuma: propiedades y precauciones](/articulos/infusion-jengibre-curcuma-tiroides)
 - [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria)
 
-## Fuentes
+## Referencias
 
-1. AEMPS (CIMA). Ficha técnica de Eutirox 100 microgramos comprimidos, secciones 4.2 y 4.5. Consultada el 13 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
-2. National Center for Complementary and Integrative Health (NCCIH). Green Tea. Actualizado en febrero de 2025; consultado el 13 de diciembre de 2026. [nccih.nih.gov](https://www.nccih.nih.gov/health/green-tea)
-3. FDA. Spilling the Beans: How Much Caffeine Is Too Much? Contenido vigente al 28 de agosto de 2024; consultado el 13 de diciembre de 2026. [fda.gov](https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos, secciones 4.2 y 4.5 [Internet]. Madrid: AEMPS; [citado 13 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+2. National Center for Complementary and Integrative Health (NCCIH). Green Tea. Actualizado en febrero de 2025 [Internet]. [citado 13 dic 2026]. Disponible en: [nccih.nih.gov](https://www.nccih.nih.gov/health/green-tea)
+3. Food and Drug Administration (FDA). Spilling the Beans: How Much Caffeine Is Too Much? Contenido vigente al 28 de agosto de 2024 [Internet]. Silver Spring (MD): FDA; [citado 13 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much)
 4. Mazzanti G, Menniti-Ippolito F, Moro PA, Cassetti F, Raschetti R, Santuccio C, et al. Hepatotoxicity from green tea: a review of the literature and two unpublished cases. Eur J Clin Pharmacol. 2009;65(4):331-41. doi: [10.1007/s00228-008-0610-7](https://doi.org/10.1007/s00228-008-0610-7). PMID: [19198822](https://pubmed.ncbi.nlm.nih.gov/19198822/).
 5. Zheng XX, Xu YL, Li SH, Liu XX, Hui R, Huang XH. Green tea intake lowers fasting serum total and LDL cholesterol in adults: a meta-analysis of 14 randomized controlled trials. Am J Clin Nutr. 2011;94(2):601-10. doi: [10.3945/ajcn.110.010926](https://doi.org/10.3945/ajcn.110.010926). PMID: [21715508](https://pubmed.ncbi.nlm.nih.gov/21715508/).
 6. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).

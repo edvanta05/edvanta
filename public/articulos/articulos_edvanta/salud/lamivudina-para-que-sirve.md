@@ -104,7 +104,7 @@ Tiene actividad contra la hepatitis B, pero las presentaciones y dosis para esa 
 
 Sí, existe solución oral para niños o personas que no pueden tragar comprimidos.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Epivir 10 mg/ml solución oral, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/96015002/FT_96015002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Epivir 10 mg/ml solución oral [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/96015002/FT_96015002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

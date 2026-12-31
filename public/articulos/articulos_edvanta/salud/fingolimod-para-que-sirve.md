@@ -115,7 +115,7 @@ La enfermedad puede reactivarse, a veces con fuerza. La suspensión se planea co
 
 Puede causar edema macular, sobre todo en los primeros meses. Por eso se revisan los ojos.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Gilenya 0,5 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/11677005/FT_11677005.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Gilenya 0,5 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/11677005/FT_11677005.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -117,7 +117,7 @@ Sí, puede producir zumbidos o pérdida de audición, sobre todo en tonos altos.
 
 Los dos son platinos. El cisplatino afecta más el riñón, el oído y produce más náuseas; el carboplatino afecta más las plaquetas.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Cisplatino Pharmacia 1 mg/ml concentrado para solución para perfusión EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/62107/FT_62107.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cisplatino Pharmacia 1 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62107/FT_62107.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

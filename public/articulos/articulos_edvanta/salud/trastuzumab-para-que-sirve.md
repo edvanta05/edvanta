@@ -111,7 +111,7 @@ Porque puede disminuir la fuerza de bombeo del corazón. Detectarlo a tiempo per
 
 Que las células del tumor tienen la proteína HER2 en exceso. Solo esos tumores se benefician del trastuzumab.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Herceptin 150 mg polvo para concentrado para solución para perfusión, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/00145001/FT_00145001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Herceptin 150 mg polvo para concentrado para solución para perfusión [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/00145001/FT_00145001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

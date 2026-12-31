@@ -111,7 +111,7 @@ Son síntomas durante la infusión como sudoración, cólicos y salivación. Se 
 
 Es la combinación de ácido folínico, fluorouracilo e irinotecán, usada en cáncer colorrectal.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Irinotecán Glenmark 20 mg/ml concentrado para solución para perfusión EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/88929/FT_88929.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Irinotecán Glenmark 20 mg/ml concentrado para solución para perfusión EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/88929/FT_88929.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

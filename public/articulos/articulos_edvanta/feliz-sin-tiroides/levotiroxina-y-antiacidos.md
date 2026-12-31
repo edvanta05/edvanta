@@ -162,8 +162,8 @@ Solo si tu médico lo indica después de revisar tu TSH y tus síntomas. Algunas
 - [Omeprazol: para qué sirve y cómo tomarlo](/articulos/omeprazol-para-que-sirve)
 - [Gastritis: síntomas, causas y tratamiento](/articulos/gastritis-sintomas-causas-tratamiento)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos, sección 4.5. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
-2. MedlinePlus en español, Biblioteca Nacional de Medicina de EE. UU. Levotiroxina. Consultada el 12 de diciembre de 2026. [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
-3. AEMPS, CIMA. Prospecto de Eutirox comprimidos, sección 2. Consultado el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos, sección 4.5 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+2. MedlinePlus en español. Levotiroxina [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); [citado 12 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). AEMPS, CIMA. Prospecto de Eutirox comprimidos, sección 2 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)

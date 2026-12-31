@@ -108,10 +108,10 @@ No. El Decreto 3249 de 2006 define el suplemento como un complemento de la dieta
 
 Busca su número de registro sanitario en la etiqueta y verifícalo en la consulta de registros del INVIMA, seleccionando el grupo suplemento dietario. Revisa también que tenga la leyenda obligatoria que aclara que no es un medicamento.
 
-## Fuentes primarias
+## Referencias
 
-1. INVIMA. Alerta sanitaria No. 357-2026: DIALUX, producto fraudulento. Publicada el 21 de octubre de 2026; consultada el 12 de diciembre de 2026. [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/dialux)
-2. Ministerio de la Protección Social. Decreto 3249 de 2006, sobre suplementos dietarios: artículos 2, 20, 21 (modificado por el Decreto 3863 de 2008) y 25. Normograma del INVIMA, consultado el 12 de diciembre de 2026. [normograma.invima.gov.co](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)
+1. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 357-2026: DIALUX, producto fraudulento. Publicada el 21 de octubre de 2026 [Internet]. Bogotá: INVIMA; [citado 12 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/dialux)
+2. Ministerio de la Protección Social. Decreto 3249 de 2006, sobre suplementos dietarios: artículos 2, 20, 21 (modificado por el Decreto 3863 de 2008) y 25. Normograma del INVIMA [Internet]. [citado 12 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes oficiales el 12 de diciembre de 2026. Es información educativa: no reemplaza la indicación de tu médico.*
 

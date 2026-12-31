@@ -118,7 +118,7 @@ Es enrojecimiento, dolor y descamación de palmas y plantas. Se previene hidrata
 
 No. Se toma dentro de los 30 minutos siguientes a una comida.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Capecitabina Glenmark 150 mg comprimidos recubiertos con película EFG, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/84871/FT_84871.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Capecitabina Glenmark 150 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/84871/FT_84871.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

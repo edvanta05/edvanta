@@ -151,7 +151,7 @@ Solo si el médico los indica después de revisar tus exámenes. Por tu cuenta p
 - [Medicamentos para la insuficiencia cardíaca: preguntas frecuentes](/articulos/insuficiencia-cardiaca-medicamentos-preguntas-frecuentes)
 - [Monografía de furosemida en el vademécum](/vademecum/furosemida)
 
-## Fuentes
+## Referencias
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Furosemida Cinfa 40 mg comprimidos EFG (revisión de febrero de 2024) [Internet]. Madrid: AEMPS; [citado 26 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/64140/FT_64140.html](https://cima.aemps.es/cima/dochtml/ft/64140/FT_64140.html)
 2. McDonagh TA, Metra M, Adamo M, Gardner RS, Baumbach A, Böhm M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J. 2021;42(36):3599-3726. doi: [10.1093/eurheartj/ehab368](https://doi.org/10.1093/eurheartj/ehab368). PMID: [34447992](https://pubmed.ncbi.nlm.nih.gov/34447992/).

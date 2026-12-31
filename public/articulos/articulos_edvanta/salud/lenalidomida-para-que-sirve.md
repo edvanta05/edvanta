@@ -115,7 +115,7 @@ Aumenta el riesgo, sobre todo combinada con dexametasona. El médico decide la p
 
 Sí. Deben usar preservativo y no donar semen ni esperma durante el tratamiento y al menos 7 días después.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Revlimid 10 mg cápsulas duras, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/07391002/FT_07391002.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Revlimid 10 mg cápsulas duras [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/07391002/FT_07391002.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

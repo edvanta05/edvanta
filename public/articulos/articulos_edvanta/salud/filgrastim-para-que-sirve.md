@@ -116,7 +116,7 @@ El pegfilgrastim dura más en el cuerpo: se aplica una vez por ciclo. El filgras
 
 No. Acorta el tiempo con defensas bajas, pero la fiebre sigue siendo una emergencia durante la quimioterapia.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Neupogen 30 MU (0,6 mg/ml) solución inyectable en jeringa precargada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/64314/FT_64314.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Neupogen 30 MU (0,6 mg/ml) solución inyectable en jeringa precargada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64314/FT_64314.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

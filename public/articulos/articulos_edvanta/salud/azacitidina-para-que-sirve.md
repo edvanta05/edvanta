@@ -102,7 +102,7 @@ Sí, es un agente hipometilante. Sus efectos son en general más suaves que los 
 
 Bajo la piel o por la vena, en un centro de salud, durante 7 días de cada ciclo.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Vidaza 25 mg/ml polvo para suspensión inyectable, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/08488001/FT_08488001.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Vidaza 25 mg/ml polvo para suspensión inyectable [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/08488001/FT_08488001.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

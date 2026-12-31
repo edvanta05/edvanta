@@ -96,10 +96,10 @@ Según el ICH: módulo 1, información administrativa y regional; módulo 2, res
 
 No es obligatorio todavía, pero conviene empezar el diagnóstico. Haz un inventario de qué expedientes ya siguen la estructura del ICH y cuáles no, empezando por el módulo de calidad. Así llegarás preparado a las mesas de trabajo y a la fecha de obligatoriedad, cuando el INVIMA la publique.
 
-## Fuentes primarias
+## Referencias
 
-1. INVIMA, Sala de prensa. El Invima precisa la ruta de implementación del CTD de cara a las solicitudes de medicamentos biológicos y de síntesis química. Bogotá, 12 de octubre de 2026 (publicado el 13 de octubre). Consultado el 12 de diciembre de 2026. [invima.gov.co](https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-precisa-la-ruta-de-implementacion-del-ctd-de-cara-a-las-solicitudes-de-medicamentos-biologicos-y-de-sintesis-quimica-623)
-2. International Council for Harmonisation (ICH). CTD: The Common Technical Document. Consultado el 12 de diciembre de 2026. [ich.org](https://ich.org/ctd/)
+1. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). El Invima precisa la ruta de implementación del CTD de cara a las solicitudes de medicamentos biológicos y de síntesis química. Bogotá, 12 de octubre de 2026 (publicado el 13 de octubre) [Internet]. Bogotá: INVIMA; [citado 12 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-precisa-la-ruta-de-implementacion-del-ctd-de-cara-a-las-solicitudes-de-medicamentos-biologicos-y-de-sintesis-quimica-623)
+2. International Council for Harmonisation (ICH). CTD: The Common Technical Document [Internet]. [citado 12 dic 2026]. Disponible en: [ich.org](https://ich.org/ctd/)
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes oficiales el 12 de diciembre de 2026.*
 

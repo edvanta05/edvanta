@@ -142,10 +142,10 @@ Sí, en algunos casos. Busca atención urgente si tienes dolor abdominal intenso
 - [Cómo organizar un menú semanal si tienes hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
 - [Qué revisar si tomas levotiroxina junto con hierro o calcio](/articulos/levotiroxina-hierro-calcio)
 
-## Fuentes
+## Referencias
 
-1. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Eating, Diet, & Nutrition for Constipation. Consultada el 12 de diciembre de 2026. [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition)
-2. American Thyroid Association. Adult Hypothyroidism. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/hypothyroidism/)
-3. MedlinePlus en español. Levotiroxina. Consultada el 12 de diciembre de 2026. [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
-4. American Thyroid Association. Post Operative Expectations. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/post-operative-expectations/)
-5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos, sección 4.2. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+1. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Eating, Diet, & Nutrition for Constipation [Internet]. Bethesda (MD): NIDDK; [citado 12 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition)
+2. American Thyroid Association. Adult Hypothyroidism [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/hypothyroidism/)
+3. MedlinePlus en español. Levotiroxina [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); [citado 12 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
+4. American Thyroid Association. Post Operative Expectations [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/post-operative-expectations/)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos, sección 4.2 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)

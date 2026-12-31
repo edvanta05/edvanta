@@ -193,7 +193,7 @@ Catorce días seguidos, y no más de un tratamiento cada 4 meses. Si necesitas m
 - [Esomeprazol: farmacología](/vademecum/esomeprazol)
 - [Medicamentos para el aparato digestivo](/vademecum/medicamentos-para-el-aparato-digestivo)
 
-## Fuentes
+## Referencias
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Omeprazol Cinfa 20 mg cápsulas duras gastrorresistentes EFG (revisión de marzo de 2023) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html](https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html)
 2. MedlinePlus en español. Omeprazol (revisado el 15 nov 2023) [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 8 dic 2026]. Disponible en: [https://medlineplus.gov/spanish/druginfo/meds/a693050-es.html](https://medlineplus.gov/spanish/druginfo/meds/a693050-es.html)

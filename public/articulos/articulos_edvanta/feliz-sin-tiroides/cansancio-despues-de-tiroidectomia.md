@@ -153,9 +153,9 @@ Puede ser una señal de calcio bajo. La ATA explica que, al quitar toda la tiroi
 - [Cómo tomar la levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [TSH y T4 libre: qué miden y cómo se leen juntas](/articulos/tsh-y-t4-libre)
 
-## Fuentes
+## Referencias
 
-1. American Thyroid Association. Post Operative Expectations. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/post-operative-expectations/)
-2. American Thyroid Association. Thyroid Surgery. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/thyroid-surgery/)
-3. American Thyroid Association. Adult Hypothyroidism. Consultada el 12 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/hypothyroidism/)
-4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Ficha técnica de Eutirox 100 microgramos comprimidos, sección 4.2. Consultada el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+1. American Thyroid Association. Post Operative Expectations [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/post-operative-expectations/)
+2. American Thyroid Association. Thyroid Surgery [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/thyroid-surgery/)
+3. American Thyroid Association. Adult Hypothyroidism [Internet]. Alexandria (VA): ATA; [citado 12 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/hypothyroidism/)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos, sección 4.2 [Internet]. Madrid: AEMPS; [citado 12 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)

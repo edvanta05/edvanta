@@ -116,7 +116,7 @@ No. La ficha técnica pide no lactar durante el tratamiento ni hasta 6 meses des
 
 Sí, está aprobado para la colitis ulcerosa activa cuando otros tratamientos no han funcionado o no se toleran.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Simponi 100 mg solución inyectable en pluma precargada, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/109546005/FT_109546005.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Simponi 100 mg solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/109546005/FT_109546005.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

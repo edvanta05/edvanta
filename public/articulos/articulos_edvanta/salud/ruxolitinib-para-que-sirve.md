@@ -103,7 +103,7 @@ Porque los síntomas pueden regresar rápido y con fuerza. Se reduce de forma gr
 
 El aumento de peso es frecuente. Coméntalo en tus controles.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Jakavi 10 mg comprimidos, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/112773015/FT_112773015.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Jakavi 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/112773015/FT_112773015.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

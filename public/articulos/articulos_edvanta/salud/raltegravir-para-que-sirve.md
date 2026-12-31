@@ -104,7 +104,7 @@ Puede elevar la CPK y, rara vez, causar dolor o debilidad muscular. Avisa si los
 
 Los de aluminio y magnesio no se recomiendan a la vez. Pregunta por alternativas.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Isentress 100 mg comprimidos masticables, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/107436004/FT_107436004.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Isentress 100 mg comprimidos masticables [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/107436004/FT_107436004.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

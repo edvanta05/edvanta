@@ -110,7 +110,7 @@ Hay datos tranquilizadores de más de 1.000 embarazos. Se puede considerar si es
 
 No. Hay presentaciones bajo la piel y en el músculo, con frecuencias distintas.
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Rebif 22 microgramos/0,5 ml solución inyectable en cartucho, consultada el 21-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/98063008/FT_98063008.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 21-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Rebif 22 microgramos/0,5 ml solución inyectable en cartucho [Internet]. Madrid: AEMPS; [citado 21 nov 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/98063008/FT_98063008.html)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [Internet]. Bogotá: Datos Abiertos Colombia; [citado 21 nov 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
