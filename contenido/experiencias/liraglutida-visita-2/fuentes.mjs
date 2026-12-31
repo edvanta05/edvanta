@@ -22,6 +22,11 @@ export const TAMAYO = r('Tamayo-Trujillo R, Ruiz-Pozo VA, Cadena-Ullauri S, Guev
 export const EMA_DIABETES = web('European Medicines Agency. Victoza: EPAR - product information [Internet]. Ámsterdam: EMA; actualizado el 20 de octubre de 2026 [consultado el 26 de diciembre de 2026].', 'https://www.ema.europa.eu/en/documents/product-information/victoza-epar-product-information_en.pdf');
 export const EMA_PESO = web('European Medicines Agency. Saxenda: EPAR - product information [Internet]. Ámsterdam: EMA; actualizado el 31 de julio de 2025 [consultado el 26 de diciembre de 2026].', 'https://www.ema.europa.eu/en/documents/product-information/saxenda-epar-product-information_en.pdf');
 
+/* Lo aprobado en Colombia: conceptos de la Comisión Revisora del INVIMA, leídos
+   completos en el PDF de cada acta el 31-dic-2026. */
+export const INVIMA_DIABETES_2026 = web('Instituto Nacional de Vigilancia de Medicamentos y Alimentos, Comisión Revisora. Acta No. 01 de 2026 SEMPB, primera parte, numeral 3.6.3, liraglutida para diabetes tipo 2 [Internet]. Bogotá: INVIMA; 2026 [consultado el 31 de diciembre de 2026].', 'https://invima.gov.co/biblioteca/download/144037');
+export const INVIMA_PESO_2025 = web('Instituto Nacional de Vigilancia de Medicamentos y Alimentos, Comisión Revisora. Acta No. 01 de 2025 SEMPB, segunda parte, numeral 3.6.15, liraglutida para manejo del peso [Internet]. Bogotá: INVIMA; 2025 [consultado el 31 de diciembre de 2026].', 'https://invima.gov.co/legacy-files/medicamentos_sala_especializada_medicamentos_sintesis/acta_no._01_de_2025_sempb_segunda_parte.pdf');
+
 /* Titulación, tolerancia y errores de medicación. */
 export const GORGOJO = r('Gorgojo-Martínez JJ, Mezquita-Raya P, Carretero-Gómez J, Castro A, Cebrián-Cuenca A, de Torres-Sánchez A, et al. Clinical recommendations to manage gastrointestinal adverse events in patients treated with Glp-1 receptor agonists: a multidisciplinary expert consensus. J Clin Med. 2022;12(1):145.', '10.3390/jcm12010145');
 export const GAW = r('Gaw CE, Hays HL, Kemp CA, Kistamgari S, Spiller HA, Rine NI, et al. Glucagon-like peptide-1 receptor agonist cases reported to United States poison centers, 2017-2022. J Med Toxicol. 2024;20(2):193-204.', '10.1007/s13181-024-00999-x');

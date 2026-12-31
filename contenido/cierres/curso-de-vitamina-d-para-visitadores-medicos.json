@@ -1,17 +1,89 @@
 {
   "curso": "Curso de vitamina D para visitadores médicos",
   "clases": [
-    {"unidad":"Unidad 1. La vitamina D y su deficiencia","titulo":"Introducción al curso: la vitamina D y su deficiencia","tipo":"pregunta","situacion":"Un médico de Cartagena se ríe cuando le hablas de la deficiencia de vitamina D: «¿Aquí? ¡Si lo que sobra es sol!». En su sala de espera hay una vigilante nocturna, un pescador y una monja de hábito largo.","pregunta":"¿Qué le preguntarías al médico sobre esas tres personas para seguir la conversación?"},
-    {"unidad":"Unidad 1. La vitamina D y su deficiencia","titulo":"Metabolismo de la vitamina D: de la piel al riñón","tipo":"propone","situacion":"Leonor inventa un juego para su equipo de Itagüí: cada persona es un órgano y la vitamina D es una pelota que va de mano en mano. Ya eligió quién hace de piel. Le faltan los demás jugadores y lo que cada uno le hace a la pelota.","pregunta":"¿Cómo completarías el juego para que el equipo recuerde el recorrido?"},
-    {"unidad":"Unidad 1. La vitamina D y su deficiencia","titulo":"La deficiencia de vitamina D en Colombia: quién está en riesgo","tipo":"detecta","situacion":"En la junta comercial, el gerente señala un mapa: «En Bogotá hace frío, así que allá está toda la deficiencia». Con ese argumento piensa enviar a sus nueve visitadores a la capital y a ninguno a la costa ni a los Llanos.","pregunta":"¿Qué deja por fuera ese mapa?"},
-    {"unidad":"Unidad 2. Diagnóstico y tratamiento","titulo":"La 25-hidroxivitamina D y sus puntos de corte","tipo":"responde","situacion":"Una paciente llevó el mismo resultado de 25-hidroxivitamina D a dos consultorios de Medellín. En uno le dijeron «está baja»; en el otro, «está bien». La doctora Quiroga te cuenta la historia y pregunta cuál de sus colegas se equivocó.","pregunta":"¿Qué le responderías a la doctora Quiroga sobre esas dos lecturas?"},
-    {"unidad":"Unidad 2. Diagnóstico y tratamiento","titulo":"El colecalciferol: farmacología, dosis y presentaciones","tipo":"decide","situacion":"La fórmula que recibe una auxiliar de Girardot dice «colecalciferol, una a la semana», sin concentración. En el estante hay presentaciones muy distintas, unas en unidades internacionales y otras en microgramos. «Deme cualquiera, al fin y al cabo es vitamina», dice la clienta.","pregunta":"¿Qué harías antes de entregar el producto, y qué le explicarías a la clienta?"},
-    {"unidad":"Unidad 2. Diagnóstico y tratamiento","titulo":"El tratamiento de la deficiencia según las guías actuales","tipo":"debate","situacion":"Una empresa de Yumbo quiere medirles la vitamina D a sus trescientos empleados y regalarle un frasco a cada uno. El gerente dice que más vale prevenir. Rosalba, la médica ocupacional, prefiere elegir a quiénes. La jornada de salud es en quince días.","pregunta":"¿Cuál de los dos planes defenderías, y con qué argumento de las guías?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"Lo que muestran los grandes ensayos de suplementación","tipo":"responde","situacion":"Un colega de Popayán te reenvía un titular para usar en visita: «Estudio con miles de personas demuestra que la vitamina D previene el cáncer». Abres el ensayo original y ves que, en su resultado principal, no encontró esa diferencia.","pregunta":"¿Qué le escribirías a tu colega sobre ese titular?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"Toxicidad, hipercalcemia y contraindicaciones","tipo":"detecta","situacion":"Don Evelio, de Barbosa, usa unas gotas de vitamina D que le mandó su hija, un multivitamínico y una ampolla «para los huesos». Su médica, que ya le pidió exámenes, te cuenta que llegó con sed, náuseas y estreñimiento.","pregunta":"¿Qué te llama la atención de esa historia, y qué información de seguridad le acercarías a la médica?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"Interacciones y poblaciones especiales","tipo":"prioriza","situacion":"Un geriatra de Sonsón va a formular vitamina D a una señora que ya toma un diurético, un anticonvulsivo y calcio, y que tiene la función renal disminuida. Te da cinco minutos. La ficha técnica está abierta en tu tableta.","pregunta":"¿Qué buscarías primero en la ficha para esa paciente?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Medicamento o suplemento: lo que dice la regulación colombiana","tipo":"detecta","situacion":"En una vitrina de Envigado hay dos frascos de vitamina D casi iguales. Uno tiene registro de medicamento; el otro, de suplemento dietario, y promete «Cura la osteoporosis». Una clienta los compara por el color de la tapa.","pregunta":"¿Qué mirarías en cada frasco, y qué habría que revisar en esa promesa?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Preguntas frecuentes del médico y límites de lo que se puede afirmar","tipo":"responde","situacion":"Feria médica en Cali. Un pediatra, una ginecóloga y un deportólogo se acercan a tu mesa con la misma idea: «Esto sirve para todo, ¿cierto? Defensas, ánimo, músculo». Los tres sonríen y esperan un sí.","pregunta":"¿Qué les dirías para mantener vivo su interés y ser fiel a la evidencia?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Proyecto final: plan de visita para la vitamina D3","tipo":"propone","situacion":"Natalí tiene lista su visita sobre vitamina D3. Empieza con la foto de una anciana fracturada y la frase «Usted puede evitar esto». A su compañero Wilson le parece impactante. Ella, después de releer sus estudios, ya no está tan segura.","pregunta":"¿Con qué otra apertura empezarías la visita?"}
+    {
+      "unidad": "Unidad 1. La vitamina D y su deficiencia",
+      "titulo": "Introducción al curso: la vitamina D y su deficiencia",
+      "tipo": "responde",
+      "situacion": "Una médica de Fusagasugá te confiesa que la formula «a todo el que llega cansado». Después se ríe: «Eso a usted le conviene, ¿o no?». La pregunta queda flotando y la cuota del mes todavía no se cumple.",
+      "pregunta": "¿Qué le responderías, aunque tu respuesta te cueste ventas?"
+    },
+    {
+      "unidad": "Unidad 1. La vitamina D y su deficiencia",
+      "titulo": "Metabolismo de la vitamina D: de la piel al riñón",
+      "tipo": "propone",
+      "situacion": "Vas a explicarles el viaje de la vitamina D a unos estudiantes de Pamplona, sin diapositivas porque se dañó el proyector. En el salón hay dos mesas, una mochila grande, una puerta y quince caras de sueño.",
+      "pregunta": "¿Qué papel le darías a cada objeto para que recuerden cómo se activa y dónde se guarda?"
+    },
+    {
+      "unidad": "Unidad 1. La vitamina D y su deficiencia",
+      "titulo": "La deficiencia de vitamina D en Colombia: quién está en riesgo",
+      "tipo": "debate",
+      "situacion": "En la fila del aeropuerto de Riohacha, la doctora Ruby dice que con ese sol nadie tiene deficiencia. La doctora Catalina asegura que medio país la tiene. Las dos se voltean a mirarte: llevas la encuesta de 2015.",
+      "pregunta": "¿Qué tiene de cierto cada postura y qué límite de la encuesta les contarías?"
+    },
+    {
+      "unidad": "Unidad 2. Diagnóstico y tratamiento",
+      "titulo": "La 25-hidroxivitamina D y sus puntos de corte",
+      "tipo": "detecta",
+      "situacion": "A un consultorio de Duitama llegan dos exámenes de laboratorios distintos. Uno dice 50 y el otro, 20. El médico felicita al primer paciente y se preocupa por el segundo. Algo no te cuadra.",
+      "pregunta": "¿Qué revisarías en esos dos papeles antes de aceptar la conclusión del médico?"
+    },
+    {
+      "unidad": "Unidad 2. Diagnóstico y tratamiento",
+      "titulo": "El colecalciferol: farmacología, dosis y presentaciones",
+      "tipo": "pregunta",
+      "situacion": "Una enfermera de Aguadas le dicta por teléfono a Nidia, la regente: «Vitamina D de cincuenta… no, de cinco mil… la que tenga, y que la tome como siempre». Se corta la llamada. La paciente espera con el dinero en la mano.",
+      "pregunta": "¿Qué tendría que preguntar Nidia, y a quién, antes de entregar algo?"
+    },
+    {
+      "unidad": "Unidad 2. Diagnóstico y tratamiento",
+      "titulo": "El tratamiento de la deficiencia según las guías actuales",
+      "tipo": "propone",
+      "situacion": "Un paciente de Buga lleva catorce meses con 5.000 UI diarias porque cada fórmula dice «continuar igual». Su nueva médica, la doctora Lucero, quiere que eso no les pase a otros y te pide lo que dicen las guías.",
+      "pregunta": "¿Qué datos le llevarías y qué casilla le agregarías a esa fórmula?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "Lo que muestran los grandes ensayos de suplementación",
+      "tipo": "decide",
+      "situacion": "Un laboratorio de Itagüí prueba un lema para médicos: «Corazón tranquilo, huesos felices». Al equipo le encanta porque «no promete nada de frente». Ya está diseñado, y solo falta tu visto bueno.",
+      "pregunta": "¿Qué harías con ese lema y qué estudio llevarías para sustentar tu decisión?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "Toxicidad, hipercalcemia y contraindicaciones",
+      "tipo": "responde",
+      "situacion": "«Es una vitamina: lo que sobra se orina», les repite un entrenador de Envigado a sus alumnos. Uno de ellos se lo dijo tal cual a la doctora Salomé, que ahora te pide ayuda para desmontar esa idea.",
+      "pregunta": "¿Qué explicación corta le darías a la doctora sobre lo que pasa cuando sobra esta vitamina?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "Interacciones y poblaciones especiales",
+      "tipo": "prioriza",
+      "situacion": "Doña Etelvina llega a consulta en Cereté con una bolsa: once cajas, dos frascos sin etiqueta y algo que le dio la vecina. El médico piensa agregarle vitamina D, tiene diez minutos y te consulta sobre los cruces.",
+      "pregunta": "¿Qué le sugerirías buscar primero en esa bolsa, y por qué eso antes que lo demás?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Medicamento o suplemento: lo que dice la regulación colombiana",
+      "tipo": "detecta",
+      "situacion": "Te llega la foto de un supermercado de Cajicá. Bajo el letrero «Vitamina D: adiós a la osteoporosis» hay suplementos de varias marcas y, en medio, el medicamento de 5.000 UI con descuento.",
+      "pregunta": "¿Qué problemas encuentras en esa foto y a quién le avisarías?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Preguntas frecuentes del médico y límites de lo que se puede afirmar",
+      "tipo": "debate",
+      "situacion": "Dos ginecólogos de Popayán comparten consultorio. Iván suplementa a sus gestantes porque lo sugiere la guía de Estados Unidos. Leonor no lo hace de rutina, como dice el consenso colombiano. Te preguntan quién está desactualizado.",
+      "pregunta": "¿Cómo les presentarías las dos posturas y cuál te parece mejor argumentada para Colombia?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Proyecto final: plan de visita para la vitamina D3",
+      "tipo": "decide",
+      "situacion": "La doctora Marcela, de Turbaco, te recibe con una condición: «Empiece por a quién no se la formulo. Si me gusta cómo lo dice, seguimos». Tú traías esa parte de última, en letra pequeña.",
+      "pregunta": "¿Cómo reorganizarías la visita a partir de ahí, sin perder de vista la indicación?"
+    }
   ]
 }

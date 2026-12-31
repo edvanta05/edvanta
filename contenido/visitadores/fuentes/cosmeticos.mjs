@@ -39,6 +39,8 @@
  * - Efectos adversos: c1 obliga al titular a informar los comprobados que vengan de
  *   incumplir la norma, sin dar un plazo. No se encontró en Colombia un plazo ni un formato propio para
  *   cosméticos. Los plazos de los medicamentos no se le prestan a los cosméticos.
+ * - Dónde se reporta una reacción: c53 (agosto de 2026) manda usar el formulario de
+ *   PQRSD, el mismo de las denuncias de c12. c13 habla de «reportes en línea».
  * - Cannabis: c11 tiene una errata («THC > al 1%» para el ingrediente). La misma
  *   página dice varias veces que debe ser menor del 1 %. En el producto
  *   terminado, menor de 0,2 % (c11, c15). El decreto 811 de 2021 se cita por el
@@ -242,7 +244,7 @@ export const FUENTES = {
       { es: 'El INVIMA suspendió las notificaciones de unos cosméticos que se promovían para inyectarse y con otros usos no autorizados.', literal: 'aplicación de la medida sanitaria de suspensión de los códigos' },
       { es: 'Y suspendió la publicidad: folletos, catálogos por WhatsApp y videos en redes.', literal: 'Suspensión total de publicidad de productos cosméticos, por medios de brochure digital o impreso, catálogos en líneas de whatsapp, reels en las redes sociales' },
       { es: 'Un efecto adverso se informa al titular o importador y al INVIMA.', literal: 'reporte al titular/importador y al Invima.' },
-      { es: 'El reporte se hace en la página del INVIMA, en el formulario de PQRSD, opción denuncias.', literal: 'ingrese su solicitud en “Radicar PQRSD” y escoja denuncias en el tipo de PQRSD.' },
+      { es: 'Los usos indebidos y la publicidad terapéutica se denuncian en la página del INVIMA, en el formulario de PQRSD, opción denuncias.', literal: 'ingrese su solicitud en “Radicar PQRSD” y escoja denuncias en el tipo de PQRSD.' },
       { es: 'Las secretarías de salud también deben pasar esos casos al INVIMA y al titular.', literal: 'Monitorear los efectos adversos asociados al uso de productos cosméticos que se presenten en su jurisdicción y comunicarlos al Invima y al titular o importador' },
     ],
   },
@@ -632,6 +634,30 @@ export const FUENTES = {
     solo_resumen: true,
     dice: [
       { es: 'Nigeria, 60 recién nacidos con falta de una enzima (G6PD): el polvo con mentol en el ombligo aumentó la ictericia. Los autores piden no usar mentol ni alcanfor en recién nacidos.', literal: 'the use of menthol and/or camphor-containing commerical products on neonates be discontinued' },
+    ],
+  },
+  c53: {
+    cita: 'Instituto Nacional de Vigilancia de Medicamentos y Alimentos. El Invima advierte sobre la comercialización ilegal de productos capilares [Internet]. Bogotá: INVIMA; 28 de agosto de 2026.',
+    url: 'https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-advierte-sobre-la-comercializacion-ilegal-de-productos-capilares-582',
+    dice: [
+      { es: 'El INVIMA pide reportar cualquier efecto adverso no esperado de un cosmético.', literal: 'Reportar cualquier efecto adverso no esperado asociado a la aplicación o uso de estos productos u otros productos cosméticos.' },
+      { es: 'El reporte se hace en su formulario de PQRSD, opción «Denuncias/Reacciones adversas comprobadas del producto», con los documentos y fotos que haya.', literal: 'seleccionando la opción “Denuncias/Reacciones adversas comprobadas del producto” y adjuntando la documentación e imágenes disponibles' },
+    ],
+  },
+  c54: {
+    cita: 'Biblioteca Nacional de Medicina de EE. UU. Insomnio. En: MedlinePlus enciclopedia médica [Internet]. Bethesda (MD) [consultado el 31 de diciembre de 2026].',
+    url: 'https://medlineplus.gov/spanish/ency/article/000805.htm',
+    dice: [
+      { es: 'Muchas personas con depresión consultan por el insomnio.', literal: 'Con frecuencia, el insomnio es el síntoma que hace que las personas con depresión busquen ayuda médica' },
+      { es: 'Un problema de tiroides puede causar o empeorar el insomnio.', literal: 'Otras afecciones médicas como reflujo ácido, alergias y problemas de tiroides' },
+      { es: 'También algunos medicamentos.', literal: 'Otros medicamentos, hierbas o suplementos de venta libre o recetados' },
+    ],
+  },
+  c55: {
+    cita: 'U.S. Food and Drug Administration. Microbiological Safety and Cosmetics [Internet]. Silver Spring (MD): FDA [consultado el 31 de diciembre de 2026].',
+    url: 'https://www.fda.gov/cosmetics/potential-contaminants-cosmetics/microbiological-safety-and-cosmetics',
+    dice: [
+      { es: 'Estados Unidos: no es común, pero cosméticos contaminados para los ojos y lociones usadas en hospitales han causado infecciones serias.', literal: 'contaminated tattoo inks, eye-area cosmetic products, and lotions and mouthwashes used in hospitals all have caused serious infections' },
     ],
   },
 };

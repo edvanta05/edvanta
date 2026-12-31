@@ -1,17 +1,89 @@
 {
   "curso": "Curso de dapoxetina para visitadores médicos",
   "clases": [
-    {"unidad":"Unidad 1. La eyaculación precoz","titulo":"Introducción al curso: la eyaculación precoz como problema de salud","tipo":"propone","situacion":"Un médico general de Manizales te asegura que en quince años nadie le ha consultado por eyaculación precoz. «Aquí eso no existe». En las paredes del consultorio hay afiches de diabetes, vacunas y próstata. La puerta permanece abierta durante la consulta.","pregunta":"¿Cómo explicarías ese silencio, y qué cambio pequeño le propondrías para su consultorio?"},
-    {"unidad":"Unidad 1. La eyaculación precoz","titulo":"Definiciones, prevalencia y fisiopatología","tipo":"detecta","situacion":"En una capacitación en Bogotá, Fredy proyecta: «Si dura menos de lo que su pareja quisiera, tiene eyaculación precoz». Un urólogo invitado levanta las cejas y pregunta de dónde salió esa definición. Fredy busca la fuente y no la encuentra.","pregunta":"¿Qué le falta a la frase de Fredy para parecerse a una definición clínica?"},
-    {"unidad":"Unidad 1. La eyaculación precoz","titulo":"Diagnóstico y guías de tratamiento","tipo":"pregunta","situacion":"Un residente de Cali quiere formular apenas oye «termino muy rápido». La doctora Ocampo, su profesora, le quita con suavidad el recetario y le pide sentarse. El paciente tiene veintiocho años y hace un mes empezó una relación nueva.","pregunta":"¿Qué le preguntarías al paciente antes de hablar de tratamientos, y para qué serviría cada respuesta?"},
-    {"unidad":"Unidad 2. La molécula","titulo":"Farmacología de la dapoxetina","tipo":"responde","situacion":"«Los inhibidores de la recaptación de serotonina que yo formulo se toman todos los días y tardan semanas. ¿Por qué este se toma solo cuando se necesita?», pregunta una psiquiatra de Pereira. Quiere la explicación en un minuto y sin frases de folleto.","pregunta":"¿Qué le responderías a la psiquiatra en ese minuto?"},
-    {"unidad":"Unidad 2. La molécula","titulo":"Tratamiento a demanda: posología y ajuste","tipo":"detecta","situacion":"Un médico de Barranquilla le cuenta a Nelson cómo formula la dapoxetina: «Les digo que empiecen con la dosis más alta y que, si no les sirve, repitan esa misma noche». Lo dice con orgullo mientras escribe la siguiente fórmula.","pregunta":"¿Qué hay por revisar en esa indicación, y cómo sacarías la ficha sin ponerlo a la defensiva?"},
-    {"unidad":"Unidad 2. La molécula","titulo":"Contraindicaciones, interacciones y prueba ortostática","tipo":"responde","situacion":"Consulta en Ibagué. Antes de formular dapoxetina, el médico quiere tomar la presión con el paciente acostado y luego de pie. El hombre protesta: «Doctor, vine por otra cosa. Yo del corazón estoy perfecto». El médico te pide una forma sencilla de explicarlo.","pregunta":"¿Qué frase le sugerirías al médico para que el paciente entienda el porqué de esa prueba?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"La evidencia clínica de la dapoxetina","tipo":"decide","situacion":"En el estudio que vas a mostrar, el tiempo hasta la eyaculación aumentó con la dapoxetina y también, aunque menos, con el placebo. Angélica, tu compañera, propone recortar el gráfico y dejar solo la barra del medicamento, «para no enredar al urólogo».","pregunta":"¿Qué versión del gráfico llevarías, y cómo la explicarías al urólogo?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"Seguridad: síncope, efectos adversos y abandono","tipo":"propone","situacion":"Un urólogo de Villavicencio se queja: de diez pacientes que empezaron, seis no volvieron por la segunda caja. Uno le contó que casi se desmaya al levantarse de la cama. De los otros cinco no sabe nada.","pregunta":"¿Qué le propondrías para saber por qué abandonan, y qué harías con el relato del casi desmayo?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"La dapoxetina frente a otras opciones de tratamiento","tipo":"debate","situacion":"Dos colegas preparan una charla en Cartagena. Rubén quiere decir que las cremas anestésicas «son cosa del pasado». Maritza insiste en una tabla con todas las opciones, incluida la propia, con lo bueno y lo molesto de cada una. Hay espacio para una diapositiva.","pregunta":"¿Cuál diapositiva llevarías a la charla, y por qué le serviría al público?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Hablar de salud sexual con el médico: lenguaje y confidencialidad","tipo":"responde","situacion":"Sala de espera llena en una clínica de Neiva. La recepcionista pregunta en voz alta a qué viene el visitador. Édgar contesta, también en voz alta, con un chiste sobre los que «no aguantan ni un minuto». Dos hombres bajan la mirada.","pregunta":"¿Qué habrías contestado tú en esa recepción, y qué harías después del chiste?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Preguntas frecuentes del médico y límites de la indicación","tipo":"decide","situacion":"Un médico de Santa Marta te pregunta por la dapoxetina para tres personas: un joven con problemas de erección, un señor de setenta años y una mujer «que quiere probar». Recuerdas a medias qué población figura en la indicación aprobada.","pregunta":"¿Cómo manejarías las tres consultas, y qué verificarías antes de dar una respuesta?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Proyecto final: plan de visita para la dapoxetina","tipo":"detecta","situacion":"Julio entrega su plan de visita con tres mensajes: eficacia, toma a demanda y discreción del empaque. La revisora regulatoria se lo devuelve sin tachones, solo con un cuadro vacío dibujado al final y una palabra: «Falta».","pregunta":"¿Qué crees que falta en el plan de Julio?"}
+    {
+      "unidad": "Unidad 1. La eyaculación precoz",
+      "titulo": "Introducción al curso: la eyaculación precoz como problema de salud",
+      "tipo": "responde",
+      "situacion": "En una convención en Melgar, un colega te presenta entre risas: «Este es el que trae la pastilla de los campeones». El urólogo invitado no se ríe. Te da la mano y espera a ver qué dices.",
+      "pregunta": "¿Qué dirías en ese momento para corregir el chiste y presentar bien tu trabajo?"
+    },
+    {
+      "unidad": "Unidad 1. La eyaculación precoz",
+      "titulo": "Definiciones, prevalencia y fisiopatología",
+      "tipo": "pregunta",
+      "situacion": "Un taxista de Soacha suelta en consulta, mirando el piso: «Yo duro como dos minutos. ¿Eso es enfermedad?». Después, la doctora Pilar te pregunta qué usan las definiciones para responder algo así.",
+      "pregunta": "¿Qué más convendría saber de ese hombre antes de ponerle un nombre a lo que le pasa?"
+    },
+    {
+      "unidad": "Unidad 1. La eyaculación precoz",
+      "titulo": "Diagnóstico y guías de tratamiento",
+      "tipo": "debate",
+      "situacion": "En Tunja, el doctor Sebastián pide exámenes de sangre y ecografía a todo el que consulta por esto, «para estar seguros». La doctora Rosario prefiere media hora de conversación y un cuestionario. Te preguntan qué dice la guía.",
+      "pregunta": "¿A quién apoyas y en qué paciente el otro también tendría algo de razón?"
+    },
+    {
+      "unidad": "Unidad 2. La molécula",
+      "titulo": "Farmacología de la dapoxetina",
+      "tipo": "propone",
+      "situacion": "Heriberto, farmacéutico de un hospital de Girardot, no entiende por qué este ISRS no se toma a diario, como los otros que él despacha. En la mesa solo hay una servilleta, un lapicero y dos minutos.",
+      "pregunta": "¿Qué dibujarías en esa servilleta y qué le dirías mientras tanto?"
+    },
+    {
+      "unidad": "Unidad 2. La molécula",
+      "titulo": "Tratamiento a demanda: posología y ajuste",
+      "tipo": "detecta",
+      "situacion": "Un cliente de Caucasia cuenta su rutina del sábado: una tableta cuando empieza la fiesta, otra antes de irse y un traguito para pasarlas. «Nunca me ha pasado nada», remata. Omaira, la regente, te llama aparte.",
+      "pregunta": "¿Qué detalles de esa rutina no pueden pasarse por alto y qué debería hacer Omaira?"
+    },
+    {
+      "unidad": "Unidad 2. La molécula",
+      "titulo": "Contraindicaciones, interacciones y prueba ortostática",
+      "tipo": "propone",
+      "situacion": "El consultorio del doctor Fajardo, en Aguachica, es tan pequeño que la camilla terminó de archivador. Él reconoce que toma la presión con el paciente sentado, «y rapidito, porque la fila no espera».",
+      "pregunta": "¿Cómo le hablarías de la prueba acostado y de pie, y qué solución práctica le propondrías?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "La evidencia clínica de la dapoxetina",
+      "tipo": "responde",
+      "situacion": "Un paciente de Sincelejo le dijo a su urólogo: «¿Y todo eso para ganar uno o dos minutos?». El doctor te repite la frase, se cruza de brazos y agrega: «Respóndame usted, que trae los estudios».",
+      "pregunta": "¿Qué le contestarías con las cifras de los ensayos, sin adornarlas ni menospreciarlas?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "Seguridad: síncope, efectos adversos y abandono",
+      "tipo": "prioriza",
+      "situacion": "Un camionero de La Dorada piensa estrenar la primera tableta el viernes, a mitad de ruta, porque su novia lo espera en el destino. Su médico tiene poco tiempo para advertirle y te pregunta qué trae la ficha.",
+      "pregunta": "¿Qué advertencia pondrías de primera para ese paciente, y por qué esa antes que las demás?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "La dapoxetina frente a otras opciones de tratamiento",
+      "tipo": "detecta",
+      "situacion": "Wilson arranca su presentación en Montería: «Somos la única opción de primera línea, y la que mejor evidencia tiene». Una uróloga del público busca algo en el celular mientras él pasa a la siguiente diapositiva.",
+      "pregunta": "¿Qué crees que encontró la uróloga y cómo debería Wilson corregir su frase?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Hablar de salud sexual con el médico: lenguaje y confidencialidad",
+      "tipo": "decide",
+      "situacion": "Un muchacho entra tres veces a una droguería de Soledad y siempre compra mentas. A la cuarta le pasa a la vendedora un papel doblado que dice «dapoxetina». Hay fila y un conocido suyo va de tercero.",
+      "pregunta": "¿Qué harías en el lugar de la vendedora para cuidar su privacidad y también su seguridad?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Preguntas frecuentes del médico y límites de la indicación",
+      "tipo": "pregunta",
+      "situacion": "Un médico de Villeta revisa su agenda: les formuló dapoxetina a diez hombres y ocho no volvieron. «Será que quedaron bien», dice, y pasa la página. Nadie los ha llamado.",
+      "pregunta": "¿Qué otras explicaciones son posibles y qué le preguntarías al primero que regrese?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Proyecto final: plan de visita para la dapoxetina",
+      "tipo": "decide",
+      "situacion": "Tu ruta de mañana en Barrancabermeja tiene un psiquiatra, una uróloga y un médico que atiende sobre todo a mayores de setenta. Tu presentación es la misma para los tres y todavía estás a tiempo de cambiarla.",
+      "pregunta": "¿Qué le dirías a cada uno sobre la dapoxetina, y a quién quizá no se la presentarías?"
+    }
   ]
 }

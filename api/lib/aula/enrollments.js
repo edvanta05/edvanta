@@ -122,7 +122,7 @@ async function describeTarget(db, type, targetId) {
   return { companyId: c.id, label: c.name };
 }
 
-export async function createAssignment(db, { courseId, targetType, targetId, startsAt = null, dueAt = null, actor, ip, now = new Date() }) {
+export async function createAssignment(db, { courseId, targetType, targetId, startsAt = null, dueAt = null, sinCorreos = false, actor, ip, now = new Date() }) {
   if (dueAt && startsAt && dueAt <= startsAt) {
     throw badRequest('La fecha límite debe ser posterior a la fecha de inicio.', { field: 'dueAt' });
   }
@@ -135,15 +135,15 @@ export async function createAssignment(db, { courseId, targetType, targetId, sta
     }
     const assignment = await one(
       tx,
-      `INSERT INTO aula_assignments (course_id, target_type, user_id, group_id, company_id, starts_at, due_at, created_by, created_at)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9)
+      `INSERT INTO aula_assignments (course_id, target_type, user_id, group_id, company_id, starts_at, due_at, created_by, created_at, sin_correos)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)
        RETURNING *`,
       [
         course.id, targetType,
         targetType === 'usuario' ? targetId : null,
         targetType === 'grupo' ? targetId : null,
         targetType === 'empresa' ? targetId : null,
-        startsAt, dueAt, actor.id, now,
+        startsAt, dueAt, actor.id, now, sinCorreos,
       ],
     );
     let userIds = await targetUserIds(tx, assignment);

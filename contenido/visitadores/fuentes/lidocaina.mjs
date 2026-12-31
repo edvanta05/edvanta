@@ -14,6 +14,9 @@
  *   versión del inserto. No se halló acta posterior sobre este parche.
  * - Las actas NO dicen edad, horas ni número de parches. Eso sale de l3 (España),
  *   l4 (Reino Unido) y l5 (Estados Unidos), que NO son lo aprobado en Colombia.
+ * - La ficha del producto que se visita, según docs/cursos-de-producto/DISENO.md,
+ *   retira el parche a las 8 horas como máximo: no coincide con las 12 horas de
+ *   l3, l4 y l5. Por eso las clases dan ese dato con su país y mandan al inserto.
  * - Las actas son conceptos sobre un producto de otro titular; no reemplazan el
  *   registro sanitario ni el inserto vigente del producto que se visita.
  * - l6 y l8 no coinciden en la línea de tratamiento; l7 y l10 son los límites de
@@ -54,6 +57,7 @@ export const FUENTES = {
       { es: 'Ficha española: cada parche se lleva 12 horas como máximo y después se descansa al menos 12 horas.', literal: 'Cada apósito debe llevarse durante un tiempo no superior a 12 horas. El intervalo posterior sin apósito debe ser de al menos 12 horas.' },
       { es: 'Ficha española: no hay datos de seguridad ni eficacia en menores de 18 años.', literal: 'en niños menores de 18 años. No hay datos disponibles.' },
       { es: 'Ficha española: la respuesta se reevalúa después de 2 a 4 semanas.', literal: 'El resultado del tratamiento debe reevaluarse después de 2-4 semanas.' },
+      { es: 'Ficha española: si después de ese periodo no hay respuesta, el tratamiento debe suspenderse.', literal: 'el tratamiento debe suspenderse, porque los riesgos potenciales pueden superar a los beneficios en este contexto' },
       { es: 'Ficha española: el parche se puede cortar con tijeras antes de retirar la lámina protectora.', literal: 'los apósitos pueden cortarse en tamaños más pequeños, con tijeras, antes de retirar la lámina de liberación.' },
       { es: 'Ficha española: va sobre piel intacta, seca y no irritada, cuando el herpes ya curó.', literal: 'El apósito debe ponerse en la piel intacta, seca y no irritada (después de la curación del herpes).' },
       { es: 'Ficha española: el vello de la zona se corta con tijeras, no se afeita.', literal: 'Deben cortarse con unas tijeras (no afeitarse) los pelos que haya en el área afectada.' },
@@ -70,7 +74,7 @@ export const FUENTES = {
     ],
   },
   l4: {
-    cita: 'Electronic Medicines Compendium. Lidocaine Grünenthal 700 mg medicated plaster: summary of product characteristics. Leatherhead: Datapharm; revisión del 18 de agosto de 2026 [consultado el 31 de diciembre de 2026].',
+    cita: 'Electronic Medicines Compendium. Lidocaine 700 mg medicated plaster: summary of product characteristics. Leatherhead: Datapharm; revisión del 18 de agosto de 2026 [consultado el 31 de diciembre de 2026].',
     url: 'https://www.medicines.org.uk/emc/product/2469/smpc',
     dice: [
       { es: 'Ficha del Reino Unido de 2026: indicado para el dolor neuropático periférico localizado en adultos, incluida la neuralgia posherpética.', literal: 'indicated for the treatment of localised peripheral neuropathic pain in adults including the symptomatic relief of neuropathic pain associated with previous herpes zoster infection (post-herpetic neuralgia, PHN) in adults.' },
@@ -94,7 +98,8 @@ export const FUENTES = {
       { es: 'Etiqueta de Estados Unidos: no se ha establecido la seguridad ni la eficacia en pacientes pediátricos.', literal: 'Safety and effectiveness in pediatric patients have not been established.' },
       { es: 'La lidocaína que entra en la piel intacta alivia el dolor, pero no alcanza para dejar la zona dormida del todo.', literal: 'is sufficient to produce an analgesic effect, but less than the amount necessary to produce a complete sensory block.' },
       { es: 'Tres parches cubren 420 cm². Una hoja carta mide cerca de 600.', literal: 'three […] patches were applied over an area of 420 cm 2 of intact skin' },
-      { es: 'El zumbido en los oídos está entre las reacciones descritas con anestésicos locales.', literal: 'dizziness, drowsiness, tinnitus, blurred or double vision' },
+      { es: 'Señales de demasiada lidocaína en la sangre, según la etiqueta de Estados Unidos: mareo, somnolencia, zumbido en los oídos y visión borrosa o doble.', literal: 'dizziness, drowsiness, tinnitus, blurred or double vision' },
+      { es: 'También puede haber convulsiones y pérdida del conocimiento.', literal: 'convulsions, unconsciousness, respiratory depression and arrest' },
       { es: 'La alergia grave es rara, pero puede ocurrir: hinchazón, ronchas y dificultad para respirar.', literal: 'Allergic and anaphylactoid reactions associated with lidocaine, although rare, can occur.' },
       { es: 'Las personas de bajo peso pueden tener más lidocaína en la sangre.', literal: 'smaller patients, or impaired elimination may all contribute to increasing the blood concentration of lidocaine' },
       { es: 'Después de tocar el parche se lavan las manos, y no se toca el ojo.', literal: 'Hands should be washed after the handling' },
@@ -105,6 +110,9 @@ export const FUENTES = {
       { es: 'La lidocaína que se absorbe depende de las horas de uso y del tamaño de la zona cubierta.', literal: 'is directly related to both the duration of application and the surface area over which it is applied.' },
       { es: 'No se recomienda poner calor sobre el parche, como almohadillas o mantas eléctricas: puede subir la lidocaína en sangre.', literal: 'is not recommended as this has not been evaluated and may increase plasma lidocaine levels.' },
       { es: 'Se han informado casos de metahemoglobinemia con el uso de anestésicos locales.', literal: 'Cases of methemoglobinemia have been reported in association with local anesthetic use.' },
+      { es: 'El riesgo de metahemoglobinemia es mayor con la deficiencia de G-6PD y con problemas del corazón o del pulmón.', literal: 'patients with glucose-6-phosphate dehydrogenase deficiency, congenital or idiopathic methemoglobinemia, cardiac or pulmonary compromise' },
+      { es: 'También sube si se combina con otros medicamentos que la causan, como dapsona, sulfas, fenobarbital o acetaminofén.', literal: 'Patients who are administered local anesthetics are at increased risk of developing methemoglobinemia when concurrently exposed to the following drugs […] dapsone, nitrofurantoin, para-aminosalicylic acid, sulfonamides […] Phenobarbital, phenytoin, sodium valproate […] acetaminophen, metoclopramide' },
+      { es: 'La piel pálida, gris o azul, con dolor de cabeza, corazón acelerado o falta de aire, pide atención inmediata.', literal: 'pale, gray, or blue colored skin (cyanosis); headache; rapid heart rate; shortness of breath; lightheadedness; or fatigue' },
       { es: 'En un paciente debilitado o que elimina mal el medicamento se recomienda tratar zonas más pequeñas.', literal: 'Smaller areas of treatment are recommended in a debilitated patient, or a patient with impaired elimination.' },
       { es: 'Si arde o irrita, se retira y no se vuelve a poner hasta que la irritación ceda.', literal: 'remove the patch(es) and do not reapply until the irritation subsides.' },
       { es: 'Puede despegarse si se moja: se evita en el baño, la ducha o la piscina.', literal: 'may not stick if it gets wet. Avoid contact with water, such as bathing, swimming or showering.' },
@@ -136,6 +144,7 @@ export const FUENTES = {
     dice: [
       { es: 'Cochrane, en 2014, no halló evidencia de buena calidad que apoye la lidocaína tópica en dolor neuropático, aunque los estudios sueltos indicaban alivio.', literal: 'This review found no evidence from good quality randomised controlled studies to support the use of topical lidocaine to treat neuropathic pain, although individual studies indicated that it was effective for relief of pain.' },
       { es: 'Reunió 12 estudios con 508 participantes.', literal: 'We included 12 studies (508 participants) in comparisons with placebo or an active control.' },
+      { es: 'Juntó cuatro presentaciones de lidocaína: parche, crema, gel y aerosol.', literal: 'Four different formulations were used: 5% medicated patch, 5% cream, 5% gel, and 8% spray.' },
       { es: 'Todos los estudios tenían riesgo alto de sesgo.', literal: 'We judged all of the studies at high risk of bias because of small size or incomplete outcome assessment, or both.' },
     ],
   },
@@ -197,6 +206,7 @@ export const FUENTES = {
       { es: 'Los efectos adversos fueron parecidos: 33,33 % con el parche y 37,29 % con placebo.', literal: '[adverse event (AE) incidence rate: 33.33% versus 37.29%, p = 0.5857]' },
       { es: 'Incluyó adultos de 18 a 80 años con dolor moderado a intenso por más de 3 meses.', literal: 'Patients included adults aged 18 (included)—80 (included) years with moderate to severe neuropathic pain' },
       { es: 'El límite: solo duró 4 semanas.', literal: 'Patients were randomized to receive lidocaine patches or placebo every day for 4 weeks.' },
+      { es: 'Las reacciones en la zona de aplicación fueron parecidas: 8,55 % con el parche y 6,78 % con placebo.', literal: 'reaction at the administration area (8.55% versus 6.78%)' },
     ],
   },
   l14: {
@@ -275,6 +285,23 @@ export const FUENTES = {
     solo_resumen: true,
     dice: [
       { es: 'Después de una hernia inguinal, en 21 hombres con dolor persistente, el parche no bajó el dolor más que el placebo.', literal: 'Lidocaine patch treatment did not reduce combined resting and dynamic pain ratings compared with placebo' },
+    ],
+  },
+  l22: {
+    cita: 'MedlinePlus. Parche transdérmico de lidocaína. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; revisado el 15 de octubre de 2026 [consultado el 31 de diciembre de 2026].',
+    url: 'https://medlineplus.gov/spanish/druginfo/meds/a603026-es.html',
+    dice: [
+      { es: 'MedlinePlus, Estados Unidos: con urticaria, sarpullido o ampollas se llama al médico de inmediato.', literal: 'urticaria, sarpullido, picazón, ampollas' },
+      { es: 'Si el ardor o el enrojecimiento son graves o no se quitan, también se avisa al médico.', literal: 'Informe a su médico si alguno de estos síntomas es grave o persiste' },
+      { es: 'Señales de sobredosis: mareo, somnolencia, zumbido en los oídos, visión borrosa o doble y vómito, entre otras.', literal: 'zumbido en los oídos visión borrosa o doble vómitos' },
+      { es: 'Si alguien se desmaya, convulsiona, respira mal o no despierta, se llama de inmediato a emergencias.', literal: 'Si la víctima se ha desmayado, ha tenido una convulsión, tiene problemas para respirar o no puede despertarse, llame inmediatamente a los servicios de emergencia' },
+    ],
+  },
+  l23: {
+    cita: 'Comisión de Regulación de Comunicaciones. Concepto sobre el respaldo de la línea telefónica de emergencia 123, radicado de salida 2024517221. Bogotá: CRC; 12 de junio de 2024.',
+    url: 'https://crcom.gov.co/sites/default/files/normatividad/2024517221.pdf',
+    dice: [
+      { es: 'La línea 123 es el número único nacional de emergencias de Colombia y la llamada no tiene costo.', literal: 'la línea de marcación 1XY-123 atiende la necesidad del servicio de “Número único nacional de Emergencias”' },
     ],
   },
 };

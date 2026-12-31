@@ -2,7 +2,7 @@
  * Clases cortas de 15 minutos: lidocaína en parche al 5 % para visitadores
  * médicos. Mismo método del curso de inglés (metodo.mjs).
  *
- * No tiene clases largas: cada cifra sale de fuentes/lidocaina.mjs (l1 a l20) o
+ * No tiene clases largas: cada cifra sale de fuentes/lidocaina.mjs (l1 a l23) o
  * de norma.mjs (r1 a r7). La indicación y las contraindicaciones de Colombia
  * salen del INVIMA (l2). El INVIMA no dice allí edad, horas ni número de
  * parches: eso sale de España, Reino Unido y Estados Unidos, y se nombra así.
@@ -52,7 +52,7 @@ export const UNIDADES = [
           ['6,9 a 10 %', 'De la población del mundo tiene dolor con rasgos neuropáticos [l17].'],
           ['90 días', 'Tardó en promedio el diagnóstico en un estudio con 624 pacientes en Colombia [l19].'],
         ],
-        mira: { tipo: 'tabla', titulo: '¿Es para este dolor?', columnas: ['Lo que cuenta el paciente', '¿Encaja en la indicación?'], filas: [['Ardor en una franja del costado, después de un herpes ya curado', 'Sí: es neuropático y localizado [l2]'], ['Ardor en una zona pequeña junto a una cicatriz', 'Puede ser: el médico confirma si es neuropático [l20]'], ['Dolor de espalda después de cargar peso', 'No: no es neuropático por sí solo'], ['Ardor en todo el cuerpo', 'No: no es localizado [l20]']], nota: 'Hoja carta es el límite de «localizado», no la medida del parche: tres parches no la cubren toda, y nunca se pasa de 3 [l3,l5].' },
+        mira: { tipo: 'tabla', titulo: '¿Es para este dolor?', columnas: ['Lo que cuenta el paciente', '¿Encaja en la indicación?'], filas: [['Ardor en una franja del costado, después de un herpes ya curado', 'Sí: es neuropático y localizado [l2]'], ['Ardor en una zona pequeña junto a una cicatriz', 'Puede ser: el médico confirma si es neuropático [l20]'], ['Dolor de espalda después de cargar peso', 'No: no es neuropático por sí solo'], ['Ardor en todo el cuerpo', 'No: no es localizado [l20]']], nota: 'Hoja carta es el límite de «localizado», no la medida del parche: tres parches no la cubren toda, y las fichas de España y Estados Unidos no permiten más de 3 [l3,l5].' },
         pares: [
           ['Sirve para cualquier dolor.', 'Es para el dolor neuropático localizado.', 'Es la indicación que recomendó el INVIMA [l2].'],
           ['Es solo para dolor leve.', 'La indicación no limita la intensidad.', 'El INVIMA la dejó sin ese límite [l2].'],
@@ -170,42 +170,42 @@ export const UNIDADES = [
         tarea: 'Practica con un adhesivo común: dóblalo con el pegante hacia adentro.',
       },
       {
-        titulo: 'Doce horas sí, doce no', es: 'Enseña a ponerlo bien', dibujo: 'lidocaina-2',
+        titulo: 'Horas y parches: manda el inserto', es: 'Enseña a ponerlo bien', dibujo: 'lidocaina-2',
         puedo: ['Contar la aplicación en cinco pasos.', 'Decir de dónde salen las horas y el número.'],
-        recuerda: 'De la clase 4: ¿cuánto llega a la sangre? Ahora intenta: ¿cuántas horas seguidas se deja?',
+        recuerda: 'De la clase 4: ¿cuánto llega a la sangre? Ahora intenta: ¿qué documento manda en las horas y el número?',
         escena: 'Marta recibe a un paciente que lo dejó puesto un día entero.',
         dialogo: [
           ['Marta', 'Un paciente se lo dejó puesto un día entero. ¿Qué le digo?'],
           ['Camilo', 'Que se lo quite. ¿Tiene mareo, zumbido, vómito o mucho sueño? Si es así, a urgencias.'],
           ['Marta', 'Nada de eso, solo le pica un poco.'],
-          ['Camilo', 'Entonces 12 horas sin parche, como mínimo, y hasta que pase la picazón. Que llame a su médico. ¿Me da los datos? Lo reporto hoy.'],
+          ['Camilo', 'Entonces, sin parche hasta que pase la picazón y se cumpla el descanso del inserto. Que llame a su médico. ¿Me da los datos? Lo reporto hoy.'],
           ['Marta', '¿Cuánto se debe dejar?'],
-          ['Camilo', 'Las fichas dicen hasta 12 horas y luego al menos 12 de descanso. Confirme en el inserto de su producto.'],
+          ['Camilo', 'En Colombia manda el inserto de su producto. Las fichas de España y Reino Unido dicen hasta 12 horas y al menos 12 de descanso; el suyo puede traer menos horas.'],
         ],
-        preguntas: [['¿Cuántas horas se deja?', 'Hasta 12.'], ['¿Y después?', 'Otras 12 de descanso.'], ['¿Qué pregunta Camilo primero?', 'Si hay mareo, zumbido, vómito o sueño.']],
+        preguntas: [['¿Qué manda en las horas y el número?', 'El inserto del producto.'], ['¿Qué dicen España y Reino Unido?', 'Hasta 12 horas y al menos 12 de descanso.'], ['¿Qué pregunta Camilo primero?', 'Si hay mareo, zumbido, vómito o sueño.']],
         datos: [
           ['12 y 12', 'Horas: 12 como máximo con el parche y al menos 12 sin él, según España y Reino Unido [l3,l4].'],
-          ['Hasta 3', 'Parches al mismo tiempo, no más. Y solo los necesarios [l3].'],
+          ['Hasta 3', 'Parches al mismo tiempo, según España, Reino Unido y Estados Unidos. Y solo los necesarios [l3,l4,l5].'],
           ['Piel sana', 'Intacta, seca y sin irritación; si hubo herpes, ya curado [l3].'],
           ['Tijeras', 'Para cortar el parche y también el vello: no se afeita [l3].'],
-          ['2 a 4 semanas', 'Y se reevalúa si está sirviendo [l3].'],
+          ['2 a 4 semanas', 'Y se reevalúa si está sirviendo, según la ficha española [l3].'],
         ],
-        mira: { tipo: 'pasos', titulo: 'Cinco pasos para ponerlo', pasos: [['Mira', 'Piel sana y seca. Vello cortado, no afeitado [l3].'], ['Corta', 'Si hace falta, antes de quitar la lámina [l3].'], ['Cubre', 'La zona que duele, sin pasar de 3 parches. Lávate las manos [l3,l5].'], ['Cuenta', 'Hasta 12 horas, sin calor encima [l3,l5].'], ['Descansa', 'Al menos 12 horas sin parche [l3].']], nota: 'El concepto del INVIMA no da horas ni número de parches. Manda el inserto de tu producto.' },
+        mira: { tipo: 'pasos', titulo: 'Cinco pasos para ponerlo', pasos: [['Mira', 'Piel sana y seca. Vello cortado, no afeitado [l3].'], ['Corta', 'Si hace falta, antes de quitar la lámina [l3].'], ['Cubre', 'La zona que duele, con los parches de la fórmula: en España, no más de 3. Lávate las manos [l3,l5].'], ['Cuenta', 'Las horas del inserto: en España, hasta 12. Sin calor encima [l3,l5].'], ['Descansa', 'El tiempo del inserto: en España, al menos 12 horas [l3].']], nota: 'El concepto del INVIMA no da horas ni número de parches. En Colombia manda el inserto de tu producto: si trae menos horas, valen esas.' },
         pares: [
-          ['Déjelo puesto todo el día.', 'Hasta 12 horas y luego al menos 12 de descanso.', 'Es lo que dicen las fichas [l3,l4].'],
+          ['Déjelo puesto todo el día.', 'Las horas de su inserto. En España son hasta 12, y al menos 12 de descanso.', 'Más horas de uso suben lo que se absorbe [l3,l5].'],
           ['Póngale una almohadilla caliente encima.', 'Sin calor sobre el parche.', 'El calor puede subir la lidocaína en sangre [l5].'],
           ['Aféitese antes.', 'El vello se corta con tijeras.', 'La piel debe estar intacta [l3].'],
         ],
-        practica: [['El paciente se va a duchar.', 'Que no lo moje: se puede despegar.'], ['¿Se puede usar de noche?', 'Sí, de día o de noche, según la ficha española.'], ['Le duelen cuatro zonas y quiere cuatro parches.', 'No más de 3 a la vez; que lo vea su médico.']],
-        conversa: [['¿Cuánto tiempo lo dejo?', 'Hasta…, y después…'], ['¿Cuántos puedo poner?', 'Según las fichas, no más de…'], ['¿Eso lo dice el INVIMA?', 'El concepto no da horas. Sale de…']],
-        dilo: 'Se pone sobre piel sana y seca, donde duele. Hasta doce horas, y luego al menos doce de descanso. No más de tres a la vez. Sin calor encima y sin mojarlo. A las dos a cuatro semanas, el médico revisa si está sirviendo.',
-        repaso: [['Tiempo puesto', 'Hasta 12 horas'], ['Descanso', 'Al menos 12 horas'], ['Máximo a la vez', '3 parches'], ['De la clase 4: el parche usado', 'Doblado, lejos de niños']],
+        practica: [['El paciente se va a duchar.', 'Que no lo moje: se puede despegar.'], ['¿Se puede usar de noche?', 'Sí, de día o de noche, según la ficha española.'], ['Le duelen cuatro zonas y quiere cuatro parches.', 'No. Las fichas de otros países no pasan de 3 a la vez. Manda su inserto, y que lo vea su médico.']],
+        conversa: [['¿Cuánto tiempo lo dejo?', 'Lo que diga su inserto. En España son…'], ['¿Cuántos puedo poner?', 'Los de la fórmula. Las fichas de otros países no pasan de…'], ['¿Eso lo dice el INVIMA?', 'El concepto no da horas. Sale de…']],
+        dilo: 'Se pone sobre piel sana y seca, donde duele. En Colombia, las horas y el número los da el inserto del producto. La ficha de España dice hasta doce horas, al menos doce de descanso y no más de tres a la vez. Sin calor encima y sin mojarlo. A las dos a cuatro semanas, el médico revisa si está sirviendo.',
+        repaso: [['Horas y número en Colombia', 'Los del inserto del producto'], ['Horas en la ficha española', 'Hasta 12, y al menos 12 de descanso'], ['Máximo a la vez en la ficha española', '3 parches'], ['De la clase 4: el parche usado', 'Doblado, lejos de niños']],
         tarea: 'Compara las horas y el número de parches con el inserto de tu producto.',
       },
       {
         titulo: 'Cuánto llega a la sangre', es: 'Di en quién hay que tener más cuidado', dibujo: 'lidocaina-1',
         puedo: ['Explicar por qué la absorción es baja.', 'Nombrar a los pacientes de cuidado.'],
-        recuerda: 'De la clase 5: ¿cuántas horas de descanso? Ahora intenta: ¿qué puede subir la lidocaína en sangre?',
+        recuerda: 'De la clase 5: ¿qué manda en las horas, la ficha de España o tu inserto? Ahora intenta: ¿qué puede subir la lidocaína en sangre?',
         escena: 'La Dra. Rojas tiene un paciente que toma un antiarrítmico.',
         dialogo: [
           ['Dra. Rojas', 'Mi paciente toma mexiletina. ¿Hay problema con el parche?'],
@@ -223,7 +223,7 @@ export const UNIDADES = [
           ['Clase I', 'Antiarrítmicos de esa clase, como la mexiletina, y otros anestésicos locales: se pueden sumar [l3].'],
           ['18 años', 'Por debajo de esa edad no hay datos, según España y Reino Unido [l3,l4].'],
         ],
-        mira: { tipo: 'tabla', titulo: 'En quién hay que pensarlo más', columnas: ['Paciente', 'Qué dicen las fuentes'], filas: [['Falla cardíaca, renal o hepática grave', 'Precaución, según el INVIMA [l2]'], ['Toma antiarrítmicos de clase I', 'Los efectos se pueden sumar [l3]'], ['Embarazo y lactancia', 'En embarazo, solo si es claramente necesario. En lactancia, sin estudios del parche [l3]'], ['Menor de 18 años', 'Sin datos de seguridad ni eficacia [l3]'], ['Persona muy debilitada o de bajo peso', 'Puede tener más en la sangre: zonas más pequeñas [l5]']], nota: 'La edad y el embarazo salen de fichas de otros países. Revisa tu inserto.' },
+        mira: { tipo: 'tabla', titulo: 'En quién hay que pensarlo más', columnas: ['Paciente', 'Qué dicen las fuentes'], filas: [['Falla cardíaca, renal o hepática grave', 'Precaución, según el INVIMA [l2]'], ['Toma antiarrítmicos de clase I', 'Los efectos se pueden sumar [l3]'], ['Embarazo y lactancia', 'En embarazo, solo si es claramente necesario. En lactancia, sin estudios del parche [l3]'], ['Menor de 18 años', 'Sin datos de seguridad ni eficacia [l3]'], ['Persona de bajo peso, debilitada o que elimina mal el medicamento', 'Puede tener más en la sangre. En las dos últimas se aconsejan zonas más pequeñas [l5]'], ['Deficiencia de G-6PD, o toma dapsona, sulfas o fenobarbital', 'Más riesgo de que la sangre lleve mal el oxígeno, según Estados Unidos [l5]']], nota: 'La edad y el embarazo salen de fichas de otros países. Revisa tu inserto.' },
         pares: [
           ['No se absorbe nada.', 'Se absorbe poco si se usa bien.', 'Sube con más horas y más superficie [l5].'],
           ['No tiene interacciones.', 'Precaución con antiarrítmicos de clase I.', 'Los efectos se pueden sumar [l3].'],
@@ -232,7 +232,7 @@ export const UNIDADES = [
         practica: [['Paciente en cirugía dental con anestesia local.', 'Que avise que usa el parche: los anestésicos locales se pueden sumar.'], ['¿Qué pasa con una manta eléctrica encima?', 'Puede subir la lidocaína en sangre.'], ['Falla renal leve: ¿se ajusta?', 'Según la ficha española, no.']],
         conversa: [['Si casi no se absorbe, ¿qué riesgo hay?', 'Poco, si se usa bien. Pero sube con…'], ['¿Se lo pongo a una embarazada?', 'La ficha española dice que…'], ['Tiene cirrosis avanzada.', 'El INVIMA pide…']],
         dilo: 'Con el uso correcto llega muy poca lidocaína a la sangre. Sube con más parches, más horas, calor o piel lesionada. Hay que tener precaución en falla cardíaca, renal o hepática grave, y con antiarrítmicos de clase uno.',
-        repaso: [['Sube la absorción', 'Más horas, más parches, calor, piel lesionada'], ['Precaución en Colombia', 'Falla grave de corazón, riñón o hígado'], ['Menores de 18 años', 'Sin datos'], ['De la clase 5: máximo a la vez', '3 parches']],
+        repaso: [['Sube la absorción', 'Más horas, más parches, calor, piel lesionada'], ['Precaución en Colombia', 'Falla grave de corazón, riñón o hígado'], ['Menores de 18 años', 'Sin datos'], ['De la clase 5: horas y número de parches', 'Manda el inserto']],
         tarea: 'Nombra de memoria las cuatro cosas que suben la absorción.',
       },
     ],
@@ -304,7 +304,7 @@ export const UNIDADES = [
         practica: [['Paciente con diabetes y dolor hasta las rodillas.', 'Es extenso: la guía dice que ahí no sirve.'], ['¿Qué quiere decir 14,5?', 'Que se tratan unas 14 o 15 personas para que una más responda que con placebo.'], ['Dolor en la cicatriz de una hernia inguinal.', 'Un ensayo pequeño no halló ventaja sobre el placebo; el médico valora.']],
         conversa: [['¿Sirve en el diabético?', 'Los datos son…, y si es extenso…'], ['¿Y en la cicatriz?', 'Un ensayo de 363 pacientes no…'], ['¿Entonces para qué me lo trae?', 'Para el dolor neuropático…, sobre todo…']],
         dilo: 'La mejor evidencia es después de un herpes zóster. En diabetes los datos son limitados y no sirve si el dolor es extenso. Después de cirugía, un ensayo no encontró diferencia con el placebo. La certeza general es muy baja, y hay que decirlo.',
-        repaso: [['Tratar para que una más responda', 'Unas 14,5 personas'], ['Después de cirugía', 'No superó al placebo'], ['Dolor extenso', 'No sirve'], ['De la clase 7: placebo en 2023', '16 de cada 100']],
+        repaso: [['Tratar para que una más responda', 'Unas 14,5 personas'], ['Después de cirugía', 'No superó al placebo'], ['Dolor extenso en diabetes', 'No sirve, según la guía de 2027'], ['De la clase 7: placebo en 2023', '16 de cada 100']],
         tarea: 'Explícale a alguien qué significa tratar a 14 o 15 personas para que una más responda que con placebo.',
       },
       {
@@ -315,7 +315,7 @@ export const UNIDADES = [
         dialogo: [
           ['Marta', 'A un paciente se le puso roja la piel y le arde debajo del parche.'],
           ['Camilo', 'Que se lo quite y no se ponga otro hasta que pase. Y que le cuente al médico.'],
-          ['Marta', '¿Y si le da mareo o se le duerme la boca?'],
+          ['Marta', '¿Y si le da mareo o le zumban los oídos?'],
           ['Camilo', 'Puede ser lidocaína en la sangre: se lo quita y va a urgencias.'],
           ['Marta', '¿Eso se reporta?'],
           ['Camilo', 'Los dos casos. ¿Me da iniciales, edad, sexo, lote, fechas y qué pasó? Lo entrego hoy.'],
@@ -325,10 +325,10 @@ export const UNIDADES = [
           ['16 %', 'De los pacientes puede tener reacciones, casi siempre en la piel, según España [l3].'],
           ['Alergia', 'A la lidocaína, a otra amida o a un excipiente, como los parabenos: contraindicado [l2].'],
           ['Dónde no', 'En heridas, herpes activo, dermatitis ni mucosas. Tampoco cerca de los ojos [l2].'],
-          ['Alergia grave', 'Es muy rara: hinchazón, ronchas o falta de aire. Urgencias ya [l3,l5].'],
+          ['Alergia grave', 'Es muy rara: hinchazón de cara o garganta, o falta de aire. Urgencias ya [l3,l5].'],
           ['15 días', 'Calendario tiene la empresa para reportar un evento serio [r1]. Entregarlo el mismo día es tu regla de trabajo.'],
         ],
-        mira: { tipo: 'tabla', titulo: 'Qué hacer con cada señal', columnas: ['Señal', 'Qué hace el paciente'], filas: [['Ardor o enrojecimiento', 'Se lo quita y no se pone otro hasta que pase [l5]'], ['Hinchazón de cara o garganta, ronchas o falta de aire', 'Se lo quita y va a urgencias ya: puede ser alergia grave [l3,l5]'], ['Mareo, zumbido, vómito, mucho sueño o boca dormida', 'Se lo quita y va a urgencias, acompañado [l3,l5]'], ['Convulsión, desmayo o latido lento', 'Se retira el parche y se llama una ambulancia [l3]'], ['Labios azules', 'Urgencias: la sangre puede estar llevando mal el oxígeno [l5]'], ['Un niño o una mascota lo mordió', 'Urgencias, aunque el parche sea usado [l5]']], nota: 'Tú no decides la conducta: remites y reportas todas hoy.' },
+        mira: { tipo: 'tabla', titulo: 'Qué hacer con cada señal', columnas: ['Señal', 'Qué hace el paciente'], filas: [['Ardor o enrojecimiento', 'Se lo quita y no se pone otro hasta que pase [l5]'], ['Ampollas, ronchas o piel que no mejora', 'Se lo quita y llama a su médico el mismo día [l22]'], ['Hinchazón de cara o garganta, o falta de aire', 'Se lo quita y va a urgencias ya: puede ser alergia grave [l3,l5]'], ['Mareo, zumbido en los oídos, vómito, mucho sueño o visión doble', 'Se lo quita y va a urgencias, acompañado [l3,l5]'], ['Convulsión, desmayo o latido lento', 'Se retira el parche y se llama a la línea 123 [l3,l5,l23]'], ['Labios azules', 'Urgencias: la sangre puede estar llevando mal el oxígeno [l5]'], ['Un niño o una mascota lo mordió', 'Urgencias, aunque el parche sea usado [l5]']], nota: 'Tú no decides la conducta: remites y reportas todas hoy.' },
         pares: [
           ['Si arde, es que está funcionando.', 'Si arde, se retira y se espera.', 'No se vuelve a poner hasta que pase [l5].'],
           ['Póngalo sobre las ampollas, ahí duele.', 'Nunca sobre piel lesionada.', 'Es contraindicación en Colombia [l2].'],
@@ -337,7 +337,7 @@ export const UNIDADES = [
         practica: [['Paciente con herpes activo, con ampollas.', 'No se pone: la piel debe haber sanado.'], ['Alergia a la anestesia del odontólogo.', 'Hay que saber cuál fue; si es una amida, está contraindicado.'], ['No funcionó. ¿Se reporta?', 'Sí, los fallos terapéuticos también se notifican.']],
         conversa: [['¿Qué reacciones veo más?', 'En la piel, en cerca del…'], ['Tiene herpes activo. ¿Se lo pongo?', 'No, porque la piel…'], ['A un paciente le ardió.', 'Que se lo quite. ¿Me da…?']],
         dilo: 'Lo más común son reacciones en la piel. Si arde, se retira y se espera. No se pone sobre heridas, ampollas ni dermatitis, ni en alérgicos a anestésicos tipo amida. Mareo, zumbido, mucho sueño, hinchazón o falta de aire: se retira y va a urgencias.',
-        repaso: [['Si arde', 'Se retira y se espera'], ['Piel lesionada', 'Contraindicado'], ['Mareo o boca dormida', 'Retirar e ir a urgencias'], ['De la clase 8: después de cirugía', 'No superó al placebo']],
+        repaso: [['Si arde', 'Se retira y se espera'], ['Piel lesionada', 'Contraindicado'], ['Mareo o zumbido en los oídos', 'Retirar e ir a urgencias'], ['De la clase 8: después de cirugía', 'No superó al placebo']],
         tarea: 'Guarda en tu teléfono el contacto de farmacovigilancia de tu empresa.',
       },
     ],
@@ -376,7 +376,7 @@ export const UNIDADES = [
         practica: [['Paciente joven, dolor extenso, sin tratamiento.', 'Los orales van primero.'], ['Paciente mayor, dolor en una franja, se cae con la pregabalina.', 'Es un caso para conversar el parche; decide el médico.'], ['¿Quién gana en eficacia?', 'Los tricíclicos, en comparación indirecta.']],
         conversa: [['¿Es mejor que la pregabalina?', 'En eficacia, los orales… En tolerancia…'], ['¿Y ese estudio es bueno?', 'Tiene un límite: fue…'], ['Dígame que la otra marca es mala.', 'No puedo…']],
         dilo: 'Los orales siguen siendo la primera línea y, en comparaciones indirectas, más eficaces. El parche se tolera mejor: en un estudio abierto, diecinueve de cada cien tuvieron efectos adversos, frente a cuarenta y seis con pregabalina. Puede servir en quien no tolera las pastillas.',
-        repaso: [['Más eficaces, en comparación indirecta', 'Los orales'], ['Mejor tolerado', 'El parche, en un estudio abierto'], ['Desacreditar a otro', 'Prohibido'], ['De la clase 9: boca dormida', 'Retirar e ir a urgencias']],
+        repaso: [['Más eficaces, en comparación indirecta', 'Los orales'], ['Mejor tolerado', 'El parche, en un estudio abierto'], ['Desacreditar a otro', 'Prohibido'], ['De la clase 9: zumbido en los oídos', 'Retirar e ir a urgencias']],
         tarea: 'Practica empezar una comparación reconociendo lo bueno del otro.',
       },
       {

@@ -2,7 +2,7 @@
  * Clases cortas de 15 minutos: cosméticos para visitadores médicos. Mismo
  * método del curso de inglés (metodo.mjs).
  *
- * Cada cifra sale de fuentes/cosmeticos.mjs (c1 a c48) o de norma.mjs (r1 a r7).
+ * Cada cifra sale de fuentes/cosmeticos.mjs (c1 a c55) o de norma.mjs (r1 a r7).
  * El ejemplo del curso es un aceite corporal con mentol, alcanfor, salicilato de
  * metilo y aceite de semilla de cannabis. No se nombra marca ni laboratorio.
  *
@@ -303,10 +303,10 @@ export const UNIDADES = [
           ['5 ml', 'De esencia de gaulteria, casi pura en salicilato de metilo, han matado niños menores de 6 años [c29].'],
           ['500 mg', 'De alcanfor se citan como mortales en un niño: caben en 5 ml de un producto al 10 % [c28].'],
           ['5 a 20 minutos', 'Después de tragar alcanfor pueden empezar los síntomas [c22].'],
-          ['11 pacientes', 'Con warfarina usaron mucha pomada: a todos les subió el INR y 3 sangraron [c34]. También pasó con poca [c35].'],
-          ['12 años', 'Por debajo de esa edad, España prohíbe medicamentos con estos ingredientes [c22,c23].'],
+          ['11 pacientes', 'Con warfarina usaron mucha pomada: a todos les subió el INR y 3 sangraron [c34]. También pasó en un caso con poca [c35].'],
+          ['12 años', 'Por debajo de esa edad no se usan dos medicamentos de España con estos ingredientes [c22,c23].'],
         ],
-        mira: { tipo: 'tabla', titulo: 'A quién no se le pone', columnas: ['Situación', 'Por qué o qué hacer'], filas: [['Menores de 12 años', 'No [c22,c23]. A un bebé puede cerrarle la garganta [c26]'], ['Alergia a la aspirina o a salicilatos; asma', 'No: puede reaccionar [c22]'], ['Úlcera de estómago, ahora o antes', 'No [c22]'], ['Warfarina u otro anticoagulante', 'No sin su médico: con warfarina hubo sangrados [c22,c34]'], ['Final del embarazo', 'No [c22]'], ['Resto del embarazo y lactancia', 'No se recomienda; lo decide su médico [c22,c23]'], ['Adulto que ha convulsionado', 'Consulta antes'], ['Cara, ojos, mucosas o piel herida', 'No [c22]']], nota: 'Vienen de medicamentos con estos ingredientes. Si tu etiqueta es más estricta, manda la etiqueta. Poca cantidad, zona pequeña, sin calor ni vendaje [c22,c23].' },
+        mira: { tipo: 'tabla', titulo: 'A quién no se le pone', columnas: ['Situación', 'Por qué o qué hacer'], filas: [['Menores de 12 años', 'No [c22,c23]. A un bebé puede cerrarle la garganta [c26]'], ['Alergia a la aspirina o a salicilatos; asma', 'No: con alergia está contraindicado, y el asma puede empeorar [c22]'], ['Úlcera de estómago, ahora o antes', 'No [c22]'], ['Warfarina u otro anticoagulante', 'No sin su médico: con warfarina hubo sangrados [c22,c34]'], ['Final del embarazo', 'No [c22]'], ['Resto del embarazo y lactancia', 'No se recomienda; lo decide su médico [c22,c23]'], ['Ha tenido convulsiones', 'Un menor, no: con aceite de menta, Europa lo prohíbe a niños [c26]. Un adulto consulta antes'], ['Cara, ojos, mucosas o piel herida', 'No [c22]']], nota: 'Vienen de medicamentos con estos ingredientes. Si tu etiqueta es más estricta, manda la etiqueta. Poca cantidad, zona pequeña, sin calor, sin vendaje y sin sumarle otra pomada para el dolor [c22,c23].' },
         pares: [
           ['Un poquito en el pecho del bebé.', 'En menores de 12 años, no.', 'A un bebé le puede frenar la respiración [c22,c26].'],
           ['Si lo traga, hágalo vomitar.', 'Urgencias, sin provocar el vómito.', 'En Colombia ya no se recomienda [c48].'],
@@ -335,11 +335,11 @@ export const UNIDADES = [
         datos: [
           ['018000-916012', 'Línea nacional de toxicología: gratis, 24 horas, para cualquier persona [c47].'],
           ['Dos avisos', 'El efecto se informa al titular o importador y al INVIMA [c12].'],
-          ['En línea', 'La página del INVIMA recibe reportes de eventos adversos [c13]. Las denuncias por publicidad indebida van por PQRSD [c12].'],
+          ['En línea', 'El formulario PQRSD del INVIMA, opción «Denuncias/Reacciones adversas», recibe las reacciones [c53]. Por ahí se denuncia también la publicidad indebida [c12].'],
           ['Sin plazo', 'El titular informa los efectos comprobados; la norma no da un plazo [c1]. Tu regla: toda sospecha, el mismo día.'],
           ['El lote', 'Sirve para investigar: si hay un lote afectado, se le sigue el rastro [c6].'],
         ],
-        mira: { tipo: 'pasos', titulo: 'Del aviso al reporte', pasos: [['Persona', 'Primero, que la atiendan.'], ['Datos', 'Qué pasó, cuándo, edad, producto y lote.'], ['Empresa', 'Lo entregas el mismo día.'], ['INVIMA', 'Reporte en línea [c13].'], ['Frasco', 'Se guarda; no se bota.']], nota: 'Si convulsiona, no despierta o respira mal, primero la ambulancia: 123. Vómito, mucho sueño o zumbido en los oídos son señales de intoxicación por salicilatos [c48].' },
+        mira: { tipo: 'pasos', titulo: 'Del aviso al reporte', pasos: [['Persona', 'Primero, que la atiendan.'], ['Datos', 'Qué pasó, cuándo, edad, producto y lote.'], ['Empresa', 'Lo entregas el mismo día.'], ['INVIMA', 'Formulario PQRSD, opción «Denuncias/Reacciones adversas» [c53].'], ['Frasco', 'Se guarda; no se bota.']], nota: 'Si convulsiona, no despierta o respira mal, primero la ambulancia: 123. Vómito, mucho sueño o zumbido en los oídos son señales de intoxicación por salicilatos [c48].' },
         pares: [
           ['Es un cosmético, eso no se reporta.', 'También se reporta.', 'Se informa al titular y al INVIMA [c12].'],
           ['Tengo quince días.', 'Lo entrego hoy.', 'Los plazos de los medicamentos no son de los cosméticos.'],
@@ -406,7 +406,7 @@ export const UNIDADES = [
         preguntas: [['¿De dónde sale el aceite?', 'De la semilla.'], ['¿Sirve para el dolor?', 'No se dice: es un cosmético.'], ['¿Qué hizo cuando no sabía?', 'Ofreció la respuesta por escrito.']],
         datos: [
           ['0,2 %', 'De THC es el tope del producto terminado: debe tener menos. En el ingrediente, menos de 1 % [c11].'],
-          ['90 personas', 'Con artrosis de rodilla mejoraron más con aceite de semilla que con placebo [c49]. Una revisión oficial dice que no basta [c50].'],
+          ['90 personas', 'Con artrosis de rodilla, en tres grupos: con aceite de semilla mejoraron más que con placebo [c49]. Una revisión oficial dice que no basta [c50].'],
           ['0,06 %', 'Es el tope europeo de salicilato de metilo en lo que no se enjuaga [c18]. En Colombia no es automático [c1].'],
           ['6 años', 'Por debajo de esa edad, Europa lo prohíbe en cosméticos, salvo en crema dental [c18].'],
           ['5 a 28 g', 'De salicilato de metilo por 100 g llevan medicamentos vigentes en Colombia [c24].'],
@@ -452,7 +452,7 @@ export const UNIDADES = [
         ],
         practica: [['«Le doy uno a cada paciente».', 'Le recuerdas a quién no se le pone.'], ['«¿Me deja diez para mí?».', 'No lo ofreces: lo define tu área jurídica.'], ['Se acaba el tiempo.', 'Di la advertencia y acuerda qué le traes.']],
         conversa: [['Tiene tres minutos.', 'Doctora, le presento…'], ['¿A quién no se lo doy?', 'A…, … y…'], ['¿Qué me deja?', 'Por escrito…']],
-        dilo: 'Doctora, le presento un aceite corporal cosmético, con notificación sanitaria. Suaviza y perfuma la piel; no trata el dolor. Se usa en zonas pequeñas de piel sana y sin calor. No se pone en menores de doce años ni al final del embarazo, y con warfarina, no sin usted. Se guarda lejos de los niños. Le traigo los porcentajes por escrito.',
+        dilo: 'Doctora, le presento un aceite corporal cosmético, con notificación sanitaria. Suaviza y perfuma la piel; no trata el dolor. Se usa en zonas pequeñas de piel sana y sin calor. No se pone en menores de doce años, ni al final del embarazo, ni con úlcera, asma o alergia a la aspirina. Con warfarina, no sin usted. Se guarda lejos de los niños. Le traigo los porcentajes por escrito.',
         repaso: [['Primera frase', 'Es un cosmético'], ['Beneficios', 'Solo los de la NSO'], ['Muestras y regalos', 'Los define jurídica'], ['De la clase 11: si no sabes', 'Respondes por escrito']],
         tarea: 'Graba tu visita de tres minutos y revisa si dijiste a quién no se le pone.',
       },

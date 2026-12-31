@@ -19,6 +19,8 @@
  *                           institución con capacitación asignada. Uno por semana.
  *
  *  Cuidados:
+ *   · Una asignación marcada sin_correos (340) no cuenta para los cuatro
+ *     primeros: la persona ve el curso en su campus y no recibe mensajes.
  *   · Una persona recibe a lo sumo un correo de estos por día, en ese orden
  *     de prioridad.
  *   · Salen de 8:00 a 20:00 en Bogotá. Cada uno se reserva en
@@ -48,6 +50,7 @@ const BASE = `
   JOIN aula_companies co ON co.id = u.company_id AND co.deleted_at IS NULL AND co.status = 'activa' AND co.correos_equipo
   JOIN aula_courses c ON c.id = e.course_id AND c.status = 'publicado' AND c.deleted_at IS NULL AND c.current_version_id IS NOT NULL
  WHERE e.withdrawn_at IS NULL AND e.assignment_id IS NOT NULL
+   AND NOT EXISTS (SELECT 1 FROM aula_assignments sc WHERE sc.id = e.assignment_id AND sc.sin_correos)
    AND NOT EXISTS (SELECT 1 FROM correos_bajas b WHERE b.correo = lower(u.email))`;
 
 const COLUMNAS = `lower(u.email) AS correo, u.first_name, c.id AS course_id, c.title, c.duration_minutes,

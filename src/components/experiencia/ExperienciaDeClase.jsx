@@ -372,7 +372,7 @@ export default function ExperienciaDeClase({ data, permitirDescarga = false, mod
         {d.bienvenida ? (
           <>
             <section id={ancla('bienvenida')} aria-labelledby={titulo('bienvenida')}>
-              <h2 id={titulo('bienvenida')}>Bienvenida al curso</h2>
+              <h2 id={titulo('bienvenida')}>{d.bienvenida.titulo || 'Bienvenida al curso'}</h2>
               <p className="lead" data-voz="bienvenida"><Rico>{d.bienvenida.texto}</Rico></p>
               {imagenesDe(0)}
             </section>

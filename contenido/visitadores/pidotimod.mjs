@@ -2,7 +2,7 @@
  * Clases cortas de 15 minutos: pidotimod 400 mg/7 ml en solución oral para
  * visitadores médicos. Mismo método del curso de inglés (metodo.mjs).
  *
- * No tiene clases largas: cada cifra sale de fuentes/pidotimod.mjs (p1 a p23) o
+ * No tiene clases largas: cada cifra sale de fuentes/pidotimod.mjs (p1 a p28) o
  * de norma.mjs (r1 a r7). La indicación sale de un registro colombiano (p3) y de
  * un acta (p4). La dosis y la edad mínima NO están ahí: vienen de Italia, China
  * y México, y se nombran así.
@@ -154,7 +154,7 @@ export const UNIDADES = [
         ],
         preguntas: [['¿Qué se propone que aumenta?', 'Receptores que reconocen microbios.'], ['¿Es seguro el mecanismo?', 'No: una ficha dice que se desconoce.'], ['¿Qué le dice a la mamá?', 'Que apoya, y no es antibiótico.']],
         datos: [
-          ['TLR-2', 'Y HLA-DR: receptores que aumentaría, y ayudan a reconocer microbios [p14].'],
+          ['TLR-2', 'Y HLA-DR: proteínas de las defensas que aumentaría, y que ayudan a reconocer microbios [p14].'],
           ['Se propone', 'Es la palabra correcta: falta prueba directa en los linfocitos B [p14].'],
           ['45 %', 'De la dosis se aprovecha por la boca, según la ficha italiana [p9].'],
           ['50 %', 'Menos se aprovecha con comida, según el prospecto chino [p10].'],
@@ -163,7 +163,7 @@ export const UNIDADES = [
         mira: { tipo: 'barras', titulo: 'Lo que hace la comida', unidad: 'aprovechamiento, si en ayunas es 100', barras: [['Lejos de la comida', 100, '100'], ['Con comida', 50, '50']], nota: 'Cálculo a partir del prospecto chino: con comida se aprovecha un 50 % menos [p10]. La ficha de México dice que puede bajar hasta 50 % [p22].' },
         pares: [
           ['Activa las defensas, está comprobado.', 'Se propone que ayuda a reconocer microbios.', 'Parte de la prueba es de laboratorio y de animales [p14].'],
-          ['Mata virus y bacterias.', 'No mata microbios.', 'Es un inmunomodulador, según el registro [p3].'],
+          ['Mata virus y bacterias.', 'No es un antimicrobiano.', 'Es un inmunomodulador [p3]. La ficha de México dice que no tiene acción antimicrobiana propia [p22].'],
           ['Con la lonchera le cae mejor.', 'Va lejos de la comida.', 'Con comida se aprovecha la mitad [p10].'],
         ],
         practica: [['Te piden el mecanismo exacto.', 'Dices lo que se propone y que no está del todo claro.'], ['Mamá que lo mezcla con jugo y pan.', 'Se da lejos de la comida.'], ['¿Es como una vacuna?', 'No: una vacuna prepara contra un microbio concreto.']],
@@ -193,7 +193,7 @@ export const UNIDADES = [
           ['15 y 60', 'Días en la ficha de México: dos veces al día y luego una vez al día [p22].'],
           ['2 horas', 'Antes o después de comer, dice el consenso internacional [p14].'],
         ],
-        mira: { tipo: 'tabla', titulo: 'La pauta de los niños, según el país', columnas: ['País', 'Cuánto', 'Hasta cuándo'], filas: [['Colombia', 'La del inserto vigente', 'La del inserto y la fórmula'], ['Italia', '400 mg, dos veces al día [p9]', 'Menos de 60 días [p9]'], ['China', '400 mg, dos veces al día [p10]', 'No más de 60 días [p10]'], ['México', '400 mg, dos veces al día y luego una [p22]', '15 días y luego 60 [p22]']], nota: 'Italia y China: desde los 3 años [p9,p10]. Un consenso italiano dice «estómago lleno», al revés de las fichas [p13]: manda el inserto.' },
+        mira: { tipo: 'tabla', titulo: 'La pauta de los niños, según el país', columnas: ['País', 'Cuánto', 'Hasta cuándo'], filas: [['Colombia', 'La del inserto vigente', 'La del inserto y la fórmula'], ['Italia', '400 mg, dos veces al día [p9]', 'Menos de 60 días [p9]'], ['China', '400 mg, dos veces al día [p10]', 'No más de 60 días [p10]'], ['México', '400 mg, dos veces al día y luego una [p22]', '15 días y luego 60 [p22]']], nota: 'Italia y China: desde los 3 años [p9,p10]. Un consenso italiano se contradice: una frase dice «estómago lleno» y su recomendación, lejos de las comidas [p13]. Manda el inserto.' },
         pares: [
           ['Son 15 días y luego 60, siempre.', 'Esa es la ficha de México.', 'Italia da otra pauta, de menos de 60 días [p9,p22].'],
           ['Désela al bebé, con media dosis.', 'En Italia y China no se da a menores de 3 años.', 'Está contraindicado a esa edad [p9,p10].'],
@@ -223,10 +223,10 @@ export const UNIDADES = [
           ['Embarazo', 'Y lactancia: contraindicado en Colombia, en todo el embarazo [p3,p4].'],
           ['Alergia', 'Contraindicado si es alérgico al medicamento [p3]. Con otras alergias, cautela [p9,p10].'],
           ['Púrpura', 'Alérgica, angioedema y choque alérgico: raros, en la ficha italiana [p9].'],
-          ['Estómago', 'Dolor abdominal y diarrea: poco comunes, en la ficha italiana [p9].'],
+          ['Estómago y piel', 'Dolor abdominal, diarrea y erupción en la piel: poco comunes, en la ficha italiana [p9].'],
           ['15 días', 'Calendario tiene la empresa para reportar un evento serio [r1]. Entregarlo el mismo día es tu regla de trabajo.'],
         ],
-        mira: { tipo: 'tabla', titulo: 'Qué hacer con cada señal', columnas: ['Señal', 'Qué hace la familia'], filas: [['Dolor de barriga o diarrea leve', 'Llama al médico y vigila que tome líquidos'], ['Ronchas, sin nada más', 'Suspende y consulta ese día [p9]'], ['Llagas en la boca, ampollas o piel que se pela', 'Suspende y va a urgencias ya [p9]'], ['Manchas rojas o moradas que no se borran al presionar', 'Suspende y va a urgencias ya [p9]'], ['Esas manchas con fiebre, o el niño muy decaído', 'Ambulancia: 123. Puede ser una infección grave'], ['Hinchazón de cara o lengua, o falta de aire', 'Ambulancia: 123. No toma más']], nota: 'Puede chocar con medicamentos que bloquean o estimulan los linfocitos [p3]. La ficha de México no permite darlo con inmunosupresores [p22].' },
+        mira: { tipo: 'tabla', titulo: 'Qué hacer con cada señal', columnas: ['Señal', 'Qué hace la familia'], filas: [['Dolor de barriga o diarrea leve [p9]', 'Llama al médico y vigila que tome líquidos. Si es fuerte o no logra beber, urgencias'], ['Erupción o ronchas, sin nada más [p9]', 'Suspende y consulta ese día'], ['Llagas en la boca, ampollas o piel que se pela [p9]', 'Suspende y va a urgencias ya'], ['Manchas rojas o moradas que no se borran al presionar [p9]', 'Suspende y va a urgencias ya'], ['Esas manchas con fiebre, cuello rígido o el niño muy decaído', 'Ambulancia: 123. Puede ser una infección grave [p27]'], ['Hinchazón de cara o lengua, falta de aire o desmayo', 'No toma más. Ambulancia: 123 [p26]']], nota: 'Puede chocar con medicamentos que bloquean o estimulan los linfocitos [p3]. La ficha de México no permite darlo con inmunosupresores [p22].' },
         pares: [
           ['Es natural, no tiene riesgos.', 'Tiene reacciones raras, algunas graves.', 'La ficha italiana nombra el choque alérgico [p9].'],
           ['Desde el cuarto mes ya se puede.', 'En Colombia no se da en ningún mes del embarazo.', 'Italia lo prohíbe en el primer trimestre; China lo desaconseja en todo el embarazo [p3,p9,p10].'],
@@ -255,13 +255,13 @@ export const UNIDADES = [
           ['Dra. Ospina', '¿Y son buenos?'],
           ['Camilo', 'Pocos. Solo 8 fueron doble ciego con placebo. Los autores no la llaman evidencia de alta calidad.'],
           ['Dra. Ospina', '¿Qué dicen las sociedades?'],
-          ['Camilo', 'Las italianas no lo recomiendan de rutina. Lo aceptan en niños seleccionados, con recomendación débil.'],
+          ['Camilo', 'Las italianas, en 2021, no lo recomiendan de rutina. Lo aceptan en niños seleccionados, con recomendación débil.'],
         ],
         preguntas: [['¿Cuántos ensayos?', '29.'], ['¿Cuántos doble ciego con placebo?', '8.'], ['¿Se recomienda de rutina?', 'No.']],
         datos: [
           ['29 ensayos', 'Con 4.344 niños: el resultado favorece al pidotimod [p15].'],
           ['8 de 29', 'Fueron doble ciego con placebo [p15].'],
-          ['1,59', 'Veces más niños con pocas infecciones, frente al tratamiento habitual [p15].'],
+          ['1,59', 'Veces los niños con pocas infecciones que hubo con el tratamiento habitual [p15].'],
           ['No de rutina', 'El consenso italiano lo acepta solo en niños seleccionados [p13].'],
           ['1,05', 'Riesgo relativo de eventos adversos: sin diferencia demostrada [p15].'],
         ],
@@ -298,7 +298,7 @@ export const UNIDADES = [
           ['Urinaria', 'En la indicación de Italia y China, no en la de Colombia [p3,p9,p10].'],
           ['Inferiores', 'En 2017 el INVIMA pidió más y mejores estudios [p4].'],
         ],
-        mira: { tipo: 'tabla', titulo: 'Más allá de la indicación', columnas: ['Uso', 'Qué se sabe', '¿En Colombia?'], filas: [['Infecciones que se repiten', 'Un ensayo italiano no las bajó [p13]', 'Es la indicación, si hay defensas bajas'], ['Niños sanos', 'No superó al placebo [p17]', 'No'], ['Asma', 'No mejoró el control [p19]', 'No'], ['Vías inferiores', 'El INVIMA pidió más estudios [p4]', 'No'], ['Infección urinaria', 'Está en Italia y China [p9,p10]', 'No'], ['Adultos', 'Italia da una dosis [p9]', 'Revisa el inserto']], nota: 'El INVIMA respondió en 2017 que las indicaciones son las del registro o las aprobadas en actas [p5].' },
+        mira: { tipo: 'tabla', titulo: 'Más allá de la indicación', columnas: ['Uso', 'Qué se sabe', '¿En Colombia?'], filas: [['Infecciones que se repiten', 'Mezclado: un ensayo italiano no las bajó; otros sí, de baja calidad [p13]', 'Es la indicación, si hay defensas bajas'], ['Niños sanos', 'No superó al placebo [p17]', 'No'], ['Asma', 'No mejoró el control [p19]', 'No'], ['Vías inferiores', 'El INVIMA pidió más estudios [p4]', 'No'], ['Infección urinaria', 'Está en Italia y China [p9,p10]', 'No'], ['Adultos', 'Italia da una dosis [p9]', 'Revisa el inserto']], nota: 'El INVIMA respondió en 2017 que las indicaciones son las del registro o las aprobadas en actas [p5].' },
         pares: [
           ['Déselo a los sanos, por prevención.', 'En niños sanos no superó al placebo.', 'Fue un ensayo italiano pequeño [p17].'],
           ['También ayuda en el asma.', 'En asma no mejoró el control.', 'Es un solo ensayo, de la India [p19].'],
@@ -331,7 +331,7 @@ export const UNIDADES = [
           ['40 %', 'Menos infecciones con todos los inmunoestimulantes juntos, en ensayos de mala calidad [p16].'],
           ['Sin resultados', 'Está el ensayo chino con 338 niños que terminó en 2021 [p12].'],
         ],
-        mira: { tipo: 'tabla', titulo: 'Preguntas para leer un modelo', columnas: ['Pregunta', 'En este modelo'], filas: [['¿Es un ensayo?', 'No, es un cálculo [p20]'], ['¿Qué es de Colombia?', 'Los costos; el riesgo no [p20]'], ['¿De dónde sale la eficacia?', 'Del análisis de 29 ensayos [p15,p20]'], ['¿Quién lo pagó?', 'Los propios autores [p20]'], ['¿Cuánto tiempo mira?', '6 meses [p20]']], nota: 'En 2018 China pidió nuevos ensayos de eficacia, con resultados en 3 años [p11]. No hallamos esos resultados.' },
+        mira: { tipo: 'tabla', titulo: 'Preguntas para leer un modelo', columnas: ['Pregunta', 'En este modelo'], filas: [['¿Es un ensayo?', 'No, es un cálculo [p20]'], ['¿Qué es de Colombia?', 'Los costos; el riesgo no [p20]'], ['¿De dónde sale la eficacia?', 'Del análisis de 29 ensayos [p15,p20]'], ['¿Quién lo pagó?', 'Los propios autores [p20]'], ['¿Cuánto tiempo mira?', '6 meses, aunque el artículo llama «anual» al costo [p20]']], nota: 'En 2018 China pidió nuevos ensayos de eficacia, con resultados en 3 años [p11]. No hallamos esos resultados.' },
         pares: [
           ['Está demostrado que ahorra en Colombia.', 'Un modelo calcula un ahorro.', 'La eficacia y el riesgo no son de aquí [p20].'],
           ['Cochrane dice que el pidotimod baja 40 %.', 'Cochrane juntó todos los inmunoestimulantes.', 'Y avisa que puede exagerar el efecto [p16].'],
@@ -391,7 +391,7 @@ export const UNIDADES = [
           ['Dra. Ospina', '¿Le quito el antibiótico?'],
           ['Camilo', 'No. Es un apoyo. El antibiótico lo define usted.'],
           ['Dra. Ospina', '¿Y si vuelve a enfermarse?'],
-          ['Camilo', 'Puede pasar. En un ensayo ruso, sin ciego, se enfermó el 92,3 % con pidotimod, y todos en el otro grupo.'],
+          ['Camilo', 'Puede pasar. En un ensayo ruso se enfermó el 92,3 % con pidotimod, y todos en el grupo control.'],
           ['Dra. Ospina', '¿Tiene azúcar o colorantes?'],
           ['Camilo', 'La italiana tiene sorbitol y un colorante. La de aquí la confirmo en el inserto y le escribo mañana.'],
         ],

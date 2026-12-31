@@ -215,7 +215,12 @@ export function leerPiezas(d, h) {
     };
   }
   if (d.bienvenida) {
-    salida.bienvenida = { texto: texto(obj(d.bienvenida).texto, 'bienvenida.texto', 'la bienvenida', MAX.largo) };
+    const { titulo } = d.bienvenida;
+    salida.bienvenida = {
+      texto: texto(obj(d.bienvenida).texto, 'bienvenida.texto', 'la bienvenida', MAX.largo),
+      // Solo la primera clase da la bienvenida al curso; las demás dicen de qué van.
+      ...(titulo ? { titulo: texto(titulo, 'bienvenida.titulo', 'el título de la bienvenida', MAX.corto) } : {}),
+    };
   }
   if (d.objetivo) salida.objetivo = texto(d.objetivo, 'objetivo', 'el objetivo de la clase', largo);
   if (d.ilustraciones) {

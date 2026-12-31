@@ -63,7 +63,7 @@ export default {
   mapa: {
     centro: 'Seguridad del interferón en gotas',
     ramas: [
-      { titulo: 'Frecuentes', icono: 'Eye', nodos: ['Enrojecimiento', 'Dolor leve', 'Conjuntivitis folicular'] },
+      { titulo: 'Frecuentes', icono: 'Eye', nodos: ['Ojo seco', 'Enrojecimiento', 'Dolor leve', 'Conjuntivitis folicular'] },
       { titulo: 'Raras', icono: 'AlertTriangle', nodos: ['Uveítis anterior', 'Reactivación del herpes', 'Crecimiento paradójico'] },
       { titulo: 'La norma', icono: 'Scale', nodos: ['Serio: 15 días', 'No serio: 90 días', 'Incluye fallos terapéuticos'] },
       { titulo: 'Magistrales', icono: 'FlaskConical', nodos: ['También se reportan', 'Programa del elaborador', 'Formato del INVIMA'] },
@@ -72,11 +72,11 @@ export default {
   },
   secciones: [
     {
-      titulo: 'Las reacciones frecuentes: leves y pasajeras',
+      titulo: 'Las reacciones frecuentes: casi siempre leves',
       parrafos: [
         'De las tres gotas para la neoplasia escamosa, el interferón es el que tiene el perfil de seguridad más favorable [1]. Su forma de actuar, sobre las defensas y no como veneno celular, explica por qué daña poco la superficie del ojo [1].',
         'La serie de Miami, con 143 pacientes, registró sobre todo enrojecimiento leve, en 19 de cada 100, y dolor, en 11 de cada 100 [3]. Con menos frecuencia hubo lagrimeo, picazón, sensibilidad a la luz, párpado hinchado y una queratopatía leve [3]. El enrojecimiento fue pasajero y no obligó a suspender el tratamiento a nadie [3].',
-        'En el ensayo mexicano, los efectos del interferón fueron conjuntivitis folicular, en 2 de 8 pacientes, y microquistes en la córnea, en 1 [4]. Ninguno fue grave [4]. Cuando el interferón se inyecta bajo la conjuntiva, puede aparecer un cuadro parecido a la gripe [1]. En el metaanálisis, 13 de cada 100 pacientes con interferón tuvieron síntomas generales, sobre todo de ese tipo [5].',
+        'En el ensayo mexicano, los efectos del interferón fueron conjuntivitis folicular, en 2 de 8 pacientes, y microquistes en la córnea, en 1 [4]. Ninguno fue grave [4]. Cuando el interferón se inyecta bajo la conjuntiva, puede aparecer un cuadro parecido a la gripe [1]. En el metaanálisis, 13 de cada 100 pacientes con interferón tuvieron síntomas generales, sobre todo de ese tipo, y 34 de cada 100 tuvieron ojo seco [5].',
         'La mayoría de estas molestias se manejan sin suspender las gotas. Una revisión de 2025 menciona lágrimas artificiales y, a veces, un corticoide suave [1]. Esa decisión es del oftalmólogo, nunca del visitador.',
         'En la serie de Miami, un paciente tuvo daño de las células madre del limbo. Pero ocurrió después de una cirugía que se hizo porque el interferón no había funcionado [3]. En el seguimiento no se describieron efectos de largo plazo atribuibles al interferón [3].',
       ],
@@ -113,15 +113,15 @@ export default {
       titulo: 'Qué hace el visitador',
       parrafos: [
         'El visitador no diagnostica, no evalúa la causa y no recomienda suspender ni seguir el tratamiento. Pero suele ser la primera persona de la empresa que escucha un evento adverso. Por eso su papel es sencillo y muy importante.',
-        'Primero, escucha y anota lo que el profesional quiera contar. No necesita el nombre ni el documento del paciente. Segundo, entrega esa información al área de farmacovigilancia de su compañía, siguiendo su procedimiento interno y sin demora, porque los plazos de la norma corren desde que se conoce el evento [2]. Tercero, anima al profesional a reportarlo también por su cuenta.',
+        'Primero, escucha y anota lo que el profesional quiera contar. No necesita el nombre completo ni el documento del paciente: la norma pide el sexo o la edad, el medicamento con su dosis y sus fechas, lo que pasó y el contacto de quien reporta [9]. Las iniciales y el lote también ayudan. Segundo, entrega esa información al área de farmacovigilancia de su compañía, siguiendo su procedimiento interno y sin demora, porque los plazos de la norma corren desde que se conoce el evento [2]. Tercero, anima al profesional a reportarlo también por su cuenta.',
         'Ese último paso pesa. Los eventos adversos se reportan poco, y la revisión de 2025 reconoce que en estos tratamientos están subregistrados [1]. Un metaanálisis encontró que capacitar a los profesionales de la salud aumenta los reportes casi cinco veces, y los talleres fueron lo más eficaz [10]. Cada conversación de Andrés sobre farmacovigilancia es una pequeña capacitación.',
-        'Volvamos al oftalmólogo de Rionegro. Andrés le agradece el dato y le pregunta si puede pasarlo a farmacovigilancia, para que lo contacten. Anota la fecha, lo que le contó y su forma de contacto. Ese mismo día lo envía según el procedimiento de su empresa. No opina sobre si el interferón fue la causa.',
+        'Volvamos al oftalmólogo de Rionegro. En el caso de Estados Unidos, el dolor y el ojo rojo que iban en aumento eran una uveítis, que sin tratamiento a tiempo puede quitar visión [6]. Por prudencia, un ojo rojo que duele lo debe ver un oftalmólogo ese mismo día o, si no se consigue, urgencias. A este paciente ya lo vio su médico. Andrés le agradece el dato y le pregunta si puede pasarlo a farmacovigilancia, para que lo contacten. Anota la fecha, lo que le contó y su forma de contacto. Ese mismo día lo envía según el procedimiento de su empresa. No opina sobre si el interferón fue la causa.',
       ],
     },
     {
       titulo: 'Hablar de seguridad con honestidad',
       parrafos: [
-        'La seguridad también se comunica. Decir que el interferón «no tiene efectos adversos» es falso. Lo correcto es decir que, según la literatura, sus efectos frecuentes son leves y pasajeros, y que hay casos raros de inflamación dentro del ojo [1,3].',
+        'La seguridad también se comunica. Decir que el interferón «no tiene efectos adversos» es falso. Lo correcto es decir que, según la literatura, lo más frecuente es ojo seco, ojo rojo leve y dolor, y que hay casos raros de inflamación dentro del ojo [1,3,5].',
         'Los autores de los casos raros dejaron sugerencias para los médicos. Los del caso de herpes proponen preguntar por antecedentes de herpes en el ojo antes de empezar y vigilar más de cerca a quienes los tengan [8]. También piden pensar en el herpes si un paciente con interferón pierde visión de forma brusca [8]. Los del caso español aconsejan prudencia en pacientes con antecedente o predisposición a la uveítis [7].',
         'Andrés puede mencionar esas sugerencias como lo que son: recomendaciones publicadas por otros médicos, no indicaciones de la empresa. Y siempre con su fuente.',
         'Hablar así no espanta al oftalmólogo. Al contrario, le muestra que el visitador conoce el producto completo, también sus riesgos, y que se toma en serio la seguridad de sus pacientes.',
@@ -136,10 +136,11 @@ export default {
       filas: [
         ['Enrojecimiento leve', 'Unos 19 de cada 100 [3]', 'Pasajero; nadie suspendió por él [3]'],
         ['Dolor', 'Unos 11 de cada 100 [3]', 'Leve en la serie de Miami [3]'],
+        ['Ojo seco', '34 de cada 100 en el metaanálisis [5]', 'La molestia más común en ese análisis [5]'],
         ['Conjuntivitis folicular', '2 de 8 en el ensayo mexicano [4]', 'Ningún efecto grave [4]'],
         ['Microquistes en la córnea', '1 de 8 en el ensayo mexicano [4]', 'Ningún efecto grave [4]'],
         ['Cuadro parecido a la gripe', 'Unos 13 de cada 100 en el metaanálisis [5]', 'Sobre todo con inyección; alivio con analgésico [1]'],
-        ['Uveítis anterior', 'Casos aislados [6,7]', 'Se suspendió y se trató con corticoide [6,7]'],
+        ['Uveítis anterior', 'Casos aislados [6,7]', 'Se suspendió y se dio corticoide; en un caso la lesión creció [6] y en otro se reanudó sin problemas [7]'],
         ['Queratitis por herpes', 'Un caso publicado [8]', 'Se suspendió y se trató con antiviral [8]'],
       ],
       nota: 'Las frecuencias vienen de estudios distintos y no se pueden sumar.',
@@ -272,8 +273,8 @@ export default {
     { objetivo: 5, pregunta: '¿Qué tres cosas hace el visitador ante un evento adverso?', respuesta: 'Escucha y anota, lo entrega a farmacovigilancia sin demora y anima al profesional a reportarlo.' },
   ],
   resumen: [
-    'El interferón en gotas tiene el perfil de seguridad más favorable de las tres opciones; sus efectos frecuentes son leves y pasajeros [1,3].',
-    'Hay casos raros de uveítis y de queratitis por herpes, con relación presunta, que se resolvieron al suspender y tratar [6,7,8].',
+    'El interferón en gotas tiene el perfil de seguridad más favorable de las tres opciones; sus efectos más frecuentes son ojo seco, ojo rojo leve y dolor [1,3,5].',
+    'Hay casos raros de uveítis y de queratitis por herpes, con relación presunta, que mejoraron con tratamiento; en uno, además, la lesión creció [6,7,8].',
     'En Colombia, los eventos con preparaciones magistrales también se reportan: los serios en quince días y los no serios en noventa [2].',
     'Quien elabora la preparación debe tener un programa de farmacovigilancia con el formato del INVIMA [9].',
     'El visitador escucha, anota, entrega a farmacovigilancia y anima al profesional a reportar [2,10].',

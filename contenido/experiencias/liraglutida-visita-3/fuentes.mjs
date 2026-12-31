@@ -9,7 +9,7 @@ const r = (cita, doi) => ({ cita, url: `https://doi.org/${doi}` });
 const web = (cita, url) => ({ cita, url });
 
 /* Ya citadas en las unidades 1 y 2. */
-export { EMA_DIABETES, EMA_PESO } from '../liraglutida-visita-2/fuentes.mjs';
+export { EMA_DIABETES, EMA_PESO, INVIMA_DIABETES_2026, INVIMA_PESO_2025 } from '../liraglutida-visita-2/fuentes.mjs';
 export { OMS_GLP1, CELLETTI } from '../liraglutida-visita-1/fuentes.mjs';
 
 /* Evidencia cardiovascular y renal. */

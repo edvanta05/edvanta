@@ -2,7 +2,7 @@
  * Clases cortas de 15 minutos: vitamina D3 (colecalciferol) de 5.000 UI para
  * visitadores médicos. Mismo método del curso de inglés (metodo.mjs).
  *
- * No tiene clases largas: cada cifra sale de fuentes/vitamina-d.mjs (d1 a d22) o
+ * No tiene clases largas: cada cifra sale de fuentes/vitamina-d.mjs (d1 a d23) o
  * de norma.mjs (r1 a r7). La indicación sale del registro (d1) y del concepto
  * en que se apoya (d2): solo tratar la deficiencia. No se promete hueso, caídas,
  * corazón, cáncer, diabetes ni defensas.
@@ -25,7 +25,7 @@ export const CURSO = {
   id: 'vitamina-d', titulo: 'Curso de vitamina D3 para visitadores médicos', corto: 'Vitamina D3 para visitadores médicos',
   tutora: 'megan-collins',
   meta: 'Al terminar explicas la vitamina D3 de 5.000 UI en tres minutos: para quién es, qué no se puede prometer, cuándo hace daño y en qué no coinciden las guías.',
-  aviso: 'La indicación y las advertencias salen de un registro del INVIMA de 2024 y del concepto de 2017 en que se apoya. Hay otro registro de 5.000 UI que no pudimos leer. Ninguno de los que leímos dice cuánto dura el tratamiento ni en qué edad se usa. Antes de una visita, revisa el inserto y el registro vigentes de tu producto.',
+  aviso: 'La indicación y las advertencias salen de un registro del INVIMA de 2024 y del concepto de 2017 en que se apoya. Hay otro registro de 5.000 UI que no pudimos leer. Ninguno de esos dos documentos dice cuánto dura el tratamiento ni en qué edad se usa. Antes de una visita, revisa el inserto y el registro vigentes de tu producto.',
 };
 
 export const UNIDADES = [
@@ -59,7 +59,7 @@ export const UNIDADES = [
           ['Todos deberíamos tomarla.', 'Es para quien tiene la deficiencia.', 'No reemplaza dieta, ejercicio ni sol [d1].'],
           ['Es una vitamina, no hace nada malo.', 'Es un medicamento con contraindicaciones.', 'No se da con calcio alto, falla renal ni miocardiopatía [d1].'],
         ],
-        practica: [['Un médico la quiere para la gripa.', 'No es la indicación, y no hablas de ese uso como si lo fuera.'], ['Un amigo te pide un frasco.', 'No. Se vende con fórmula médica.'], ['¿Reemplaza el sol y la comida?', 'No, lo dice el mismo registro.']],
+        practica: [['Un médico la quiere para la gripa.', 'No es la indicación, y no hablas de ese uso como si lo fuera.'], ['Un amigo te pide unas cápsulas.', 'No. Se vende con fórmula médica.'], ['¿Reemplaza el sol y la comida?', 'No, lo dice el mismo registro.']],
         conversa: [['¿Para qué sirve?', 'Para tratar…'], ['¿Y para la osteoporosis?', 'En esta concentración…'], ['Yo se la doy a todos.', 'La indicación es para quien…']],
         dilo: 'La vitamina D3 de cinco mil unidades tiene una sola indicación en Colombia: tratar la deficiencia de vitamina D. No está aprobada para fracturas, defensas ni prevención. Se vende con fórmula y no reemplaza la dieta, el ejercicio ni el sol.',
         repaso: [['Indicación', 'Tratar la deficiencia de vitamina D'], ['Fracturas', 'No quedaron en la indicación'], ['Venta', 'Con fórmula médica'], ['No reemplaza', 'Dieta, ejercicio ni sol']],
@@ -83,7 +83,7 @@ export const UNIDADES = [
           ['Hígado', 'Hace el primer paso: forma la 25-hidroxi, que es la que se mide [d7,d8].'],
           ['Riñón', 'Hace el segundo: forma el calcitriol, la versión activa [d7].'],
           ['Calcio', 'La forma activa aumenta su absorción en el intestino [d7].'],
-          ['15 días', 'Es la vida media de la 25-hidroxi. La activa dura 15 horas [d13].'],
+          ['15 días', 'Es la vida media de la 25-hidroxi. La de la activa es de 15 horas [d13].'],
           ['Grasa', 'Ahí se guarda. Por eso el exceso puede durar mucho tiempo [d13].'],
         ],
         mira: { tipo: 'pasos', titulo: 'El viaje en cinco paradas', pasos: [['Entrada', 'Sol, comida o cápsula.'], ['Hígado', 'Primer cambio: 25-hidroxi [d7].'], ['Riñón', 'Segundo cambio: calcitriol [d7].'], ['Intestino', 'Entra más calcio [d7].'], ['Grasa', 'Se guarda lo que sobra [d13].']], nota: 'Por el papel del riñón y del calcio, la falla renal es una de las advertencias del INVIMA [d1].' },
@@ -139,7 +139,7 @@ export const UNIDADES = [
     clases: [
       {
         titulo: 'El número del examen', es: 'Lee un resultado sin asustar ni diagnosticar', dibujo: 'vitamina-d-1',
-        puedo: ['Decir el corte de deficiencia.', 'Explicar a quién se le pide el examen.'],
+        puedo: ['Decir el corte de deficiencia.', 'Explicar a quién no se le pide el examen de rutina.'],
         recuerda: 'De la clase 3: ¿a quién no midió la encuesta? Ahora intenta: ¿desde qué número hay deficiencia?',
         escena: 'La Dra. Rojas mira un resultado de 16.',
         dialogo: [
@@ -158,7 +158,7 @@ export const UNIDADES = [
           ['No de rutina', 'Ni en población general ni en embarazadas, dice el consenso [d8].'],
           ['12 a 20', 'El consenso habla de dosis de mantenimiento o ajustes moderados [d8].'],
         ],
-        mira: { tipo: 'escalera', titulo: 'Los cortes de la 25-hidroxivitamina D, en ng/ml', series: [['Lo que dice cada número', ['12', '20', '50', '150'], 'Relevante, deficiencia, atención e intoxicación [d8,d11,d13]']], nota: 'Menos de 12: deficiencia relevante. Menos de 20: deficiencia. Más de 50: posibles efectos adversos. Más de 150: intoxicación.' },
+        mira: { tipo: 'tabla', titulo: 'Los cortes de la 25-hidroxivitamina D, en ng/ml', columnas: ['Resultado', 'Qué dice'], filas: [['Menos de 12 ng/ml', 'Deficiencia clínicamente relevante [d8]'], ['Menos de 20 ng/ml', 'Deficiencia, según el consenso colombiano [d8]'], ['Más de 50 ng/ml', 'Pensar en posibles efectos adversos [d11]'], ['Más de 150 ng/ml', 'Intoxicación por exceso [d13]']], nota: 'Estos números son en ng/ml. Si el papel dice nmol/L, son otros: 20 ng/ml equivalen a 50 nmol/L.' },
         pares: [
           ['Pídaselo a todos sus pacientes.', 'De rutina no; el médico decide a quién.', 'El consenso no recomienda medir de rutina [d8].'],
           ['Con 28 ya está en deficiencia.', 'El corte colombiano es 20.', 'Está en el consenso de 2025 [d8].'],
@@ -191,7 +191,7 @@ export const UNIDADES = [
           ['5 mg', 'Dice la resolución del registro, y no cuadra con esa cuenta. Habla en UI [d1].'],
           ['50.000 diarias', 'O más pueden causar calcio alto, vómito y deshidratación [d4].'],
         ],
-        mira: { tipo: 'tabla', titulo: 'Un cero cambia todo', columnas: ['', '5.000 UI', '50.000 UI'], filas: [['Indicación en Colombia', 'Tratar la deficiencia [d1]', 'Prevenir y tratar la deficiencia; osteoporosis posmenopáusica [d4]'], ['Pauta del concepto', '1 al día [d2]', '1 a la semana, luego 1 al mes o según el médico [d4]'], ['Venta', 'Con fórmula [d1]', 'Confirma en su registro'], ['Error más grave', 'Prometer lo que es de la otra', 'Tomarla todos los días [d4]']], nota: 'Los miligramos de un documento pueden traer un error de equivalencia. Avisa a tu área regulatoria y habla siempre en UI.' },
+        mira: { tipo: 'tabla', titulo: 'Un cero cambia todo', columnas: ['', '5.000 UI', '50.000 UI'], filas: [['Indicación en Colombia', 'Tratar la deficiencia [d1]', 'Prevenir y tratar la deficiencia; osteoporosis posmenopáusica [d4]'], ['Pauta del concepto', '1 al día [d2]', '1 a la semana, luego 1 al mes o según el médico [d4]'], ['Venta', 'Con fórmula [d1]', 'Con fórmula [d4]'], ['Error más grave', 'Prometer lo que es de la otra', 'Tomarla todos los días [d4]']], nota: 'Los miligramos de un documento pueden traer un error de equivalencia. Avisa a tu área regulatoria y habla siempre en UI.' },
         pares: [
           ['Diez de estas son una de las otras.', 'No se reemplazan una por otra.', 'Tienen indicación y pauta distintas [d2,d4].'],
           ['Trae 5 mg de vitamina D.', 'Trae 5.000 UI.', 'Los 5 mg de la resolución no cuadran: son 0,125 mg [d1,d3].'],
@@ -214,7 +214,7 @@ export const UNIDADES = [
           ['Marta', '¿Alguna guía llega a 5.000?'],
           ['Camilo', 'La latinoamericana: de 4.000 a 5.000 al día, por 2 a 3 meses, si está por debajo de 12.'],
           ['Marta', '¿Y después?'],
-          ['Camilo', 'Esa guía baja a 800 o 1.000 al día. Por eso la fórmula necesita una fecha de control.'],
+          ['Camilo', 'Esa guía baja a una dosis de 800 a 1.000 al día. Por eso la fórmula necesita una fecha de control.'],
         ],
         preguntas: [['¿5.000 supera el máximo del consenso?', 'Sí.'], ['¿Cuánto dura la carga latinoamericana?', 'De 2 a 3 meses.'], ['¿Qué necesita la fórmula?', 'Una fecha de control.']],
         datos: [
@@ -230,7 +230,7 @@ export const UNIDADES = [
           ['Todas las guías aceptan esta dosis.', 'El consenso colombiano pone el tope en 4.000.', 'La latinoamericana admite hasta 5.000 por 2 a 3 meses [d8,d9].'],
           ['Estas guías son independientes.', 'Las dos tuvieron dinero de la industria.', 'Ambas dicen que no influyó en el resultado [d8,d9].'],
         ],
-        practica: [['Paciente con 18 ng/ml y fórmula por un año.', 'Con 18, ninguna de las dos guías llega a 5.000 UI. Se le cuenta al médico antes de despachar.'], ['Te preguntan por qué supera el tope.', 'El concepto del INVIMA dice 1 al día; el consenso no llega a 5.000. Decide el médico, con control.'], ['¿Qué viene después de la carga?', 'En la guía latinoamericana, 800 a 1.000 UI al día.']],
+        practica: [['Paciente con 18 ng/ml y fórmula por un año.', 'Ninguna de las dos guías da 5.000 UI por un año, y la carga latinoamericana es para menos de 12. Se le cuenta al médico antes de despachar.'], ['Te preguntan por qué supera el tope.', 'El concepto del INVIMA dice 1 al día; el consenso no llega a 5.000. Decide el médico, con control.'], ['¿Qué viene después de la carga?', 'En la guía latinoamericana, 800 a 1.000 UI al día.']],
         conversa: [['¿No es demasiada dosis?', 'Supera el máximo de…'], ['¿Cuánto tiempo la dejo?', 'El concepto no… La guía…'], ['¿Quién pagó esas guías?', 'Las dos tuvieron…']],
         dilo: 'Cinco mil unidades al día superan el máximo del consenso colombiano, que es cuatro mil. La guía latinoamericana admite hasta cinco mil por dos a tres meses, solo si está por debajo de doce. Por eso se necesita una fecha de control.',
         repaso: [['Máximo del consenso', '4.000 UI al día'], ['Carga latinoamericana', 'Hasta 5.000, por 2 a 3 meses'], ['Duración en el INVIMA', 'No la dice'], ['De la clase 5: 50.000 al día', 'Se llama al médico']],
@@ -291,18 +291,18 @@ export const UNIDADES = [
         preguntas: [['¿Qué señales tenía?', 'Vómito y mucha sed.'], ['¿Qué pregunta Daniela primero?', 'Si ya la vieron.'], ['¿Hay que probar la causa?', 'No.']],
         datos: [
           ['Calcio', 'Es lo que sube. Se mide con regularidad si la dosis es alta, junto con el fosfato [d1].'],
-          ['No se da con', 'Alergia, calcio alto en sangre o en orina, falla renal o miocardiopatía [d1].'],
-          ['4 de 1.000', 'Personas más tuvieron calcio alto con 3.200 a 4.000 UI al día por 6 meses o más [d14].'],
-          ['150 ng/ml', 'De 25-hidroxi o más hablan de intoxicación. Es rara, pero puede ser grave [d13].'],
+          ['No se da con', 'Alergia a algún componente, calcio alto en sangre o en orina, falla renal o miocardiopatía [d1].'],
+          ['4 por 1.000', 'Casos adicionales de calcio alto con 3.200 a 4.000 UI al día por 6 meses o más [d14].'],
+          ['Más de 150', 'Los ng/ml de 25-hidroxi que hablan de intoxicación. Es rara, pero puede ser grave [d13].'],
           ['15 días', 'Calendario tiene la empresa para reportar un evento serio [r1]. Entregarlo el mismo día es tu regla de trabajo.'],
         ],
-        mira: { tipo: 'tabla', titulo: 'Qué hacer con cada señal', columnas: ['Señal', 'Qué hace el paciente'], filas: [['Náusea, estreñimiento o poco apetito', 'Suspende y llama a su médico: puede necesitar medir el calcio [d2]'], ['Mucha sed y mucha orina', 'Suspende y consulta ese mismo día [d2,d13]'], ['Vómito repetido, dolor abdominal o deshidratación', 'Urgencias, con el frasco [d13]'], ['Confusión, mucho sueño o latido irregular', 'Ambulancia: 123. No se deja solo [d7,d13]'], ['Hinchazón de cara o falta de aire', 'Ambulancia: puede ser alergia grave'], ['Un niño se tomó varias cápsulas', 'Urgencias, aunque se vea bien']], nota: 'Como se guarda en la grasa, el calcio puede seguir alto después de suspenderla [d13]. Por eso necesita control médico.' },
+        mira: { tipo: 'tabla', titulo: 'Qué hacer con cada señal', columnas: ['Señal', 'Qué hace el paciente'], filas: [['Náusea, estreñimiento o poco apetito [d2]', 'Llama a su médico ese mismo día, antes de la próxima dosis: puede necesitar medir el calcio'], ['Mucha sed y mucha orina [d2,d13]', 'Llama a su médico ese mismo día, antes de la próxima dosis'], ['Vómito repetido o deshidratación, con o sin dolor abdominal [d13]', 'Urgencias, con el empaque'], ['Confusión, mucho sueño o latido irregular [d13,d23]', 'Ambulancia: 123. No se deja solo'], ['Garganta o lengua hinchada, o falta de aire [d23]', 'Ambulancia: 123. Puede ser una alergia grave'], ['Un niño se tomó varias cápsulas', 'Urgencias, aunque se vea bien']], nota: 'Como se guarda en la grasa, el calcio puede seguir alto después de suspenderla [d13]. Por eso necesita control médico.' },
         pares: [
           ['Si una es buena, dos son mejores.', 'Más de lo formulado puede hacer daño.', 'El exceso puede dañar riñón y corazón [d1].'],
-          ['Se le pasa dejando de tomarla.', 'Se suspende y se mide el calcio.', 'El efecto puede durar mucho [d13].'],
+          ['Se le pasa dejando de tomarla.', 'El médico decide si se suspende y mide el calcio.', 'El calcio alto puede durar mucho después de la última cápsula [d13].'],
           ['Con falla renal, media dosis.', 'Con falla renal no se debe administrar.', 'Lo dice el registro en Colombia [d1].'],
         ],
-        practica: [['Toma la cápsula, un multivitamínico y calcio.', 'Que lo cuente todo al médico: las dosis se suman.'], ['Paciente con miocardiopatía.', 'No se debe administrar, según el INVIMA.'], ['Un niño abrió el frasco.', 'Urgencias, aunque no tenga síntomas.']],
+        practica: [['Toma la cápsula, un multivitamínico y calcio.', 'Que lo cuente todo al médico: las dosis se suman.'], ['Paciente con miocardiopatía.', 'No se debe administrar, según el INVIMA.'], ['Un niño alcanzó el empaque y tomó varias.', 'Urgencias, aunque no tenga síntomas.']],
         conversa: [['¿Se puede intoxicar?', 'Es raro, pero…'], ['¿Qué le vigilo?', 'El calcio y…'], ['¿A quién no se la doy?', 'A quien tenga…']],
         dilo: 'Cuando sobra vitamina D, sube el calcio. Las señales son vómito, mucha sed, mucha orina y confusión. No se da con alergia, calcio alto en sangre u orina, falla renal ni miocardiopatía. Con dosis altas se miden calcio y fosfato, y todo evento lo reporto el mismo día.',
         repaso: [['Lo que sube', 'El calcio'], ['No se da con', 'Alergia, calcio alto en sangre u orina, falla renal, miocardiopatía'], ['Vómito y confusión', 'Urgencias'], ['De la clase 7: fracturas', 'Poco o ningún efecto']],
@@ -350,8 +350,8 @@ export const UNIDADES = [
       {
         titulo: '¿Medicamento o suplemento?', es: 'Explica la diferencia en el mostrador', dibujo: 'vitamina-d-2',
         puedo: ['Decir qué los diferencia en Colombia.', 'Responder al que busca «la vitamina barata».'],
-        recuerda: 'De la clase 9: ¿qué toma quien puede tener arritmia? Ahora intenta: ¿un suplemento puede decir que trata?',
-        escena: 'Un cliente de Marta compara dos frascos.',
+        recuerda: 'De la clase 9: ¿con qué medicamento hay riesgo de arritmia? Ahora intenta: ¿un suplemento puede decir que trata?',
+        escena: 'Un cliente de Marta compara dos productos con vitamina D.',
         dialogo: [
           ['Marta', 'Me preguntan por qué una pide fórmula y la otra está en el estante.'],
           ['Camilo', 'La de 5.000 es un medicamento: trata una deficiencia. El suplemento solo completa la dieta.'],
@@ -368,7 +368,7 @@ export const UNIDADES = [
           ['Prohibido', 'Que un suplemento diga que previene, rehabilita o trata [d6].'],
           ['WhatsApp no', 'La norma prohíbe la publicidad de medicamentos con fórmula por mensajería y redes [r3].'],
         ],
-        mira: { tipo: 'tabla', titulo: 'Dos frascos, dos reglas', columnas: ['', 'Medicamento de 5.000 UI', 'Suplemento'], filas: [['Para qué', 'Tratar la deficiencia [d1]', 'Completar la dieta [d6]'], ['Cuánto', '5.000 UI por cápsula [d1]', 'Hasta 2.000 UI al día [d5]'], ['Cómo se consigue', 'Con fórmula [d1]', 'Revisa su registro'], ['Puede decir que trata', 'Solo su indicación [d1]', 'No [d6]']], nota: 'Si alguien toma los dos, las cantidades se suman. Hay que contarlo en la consulta.' },
+        mira: { tipo: 'tabla', titulo: 'Dos productos, dos reglas', columnas: ['', 'Medicamento de 5.000 UI', 'Suplemento'], filas: [['Para qué', 'Tratar la deficiencia [d1]', 'Completar la dieta [d6]'], ['Cuánto', '5.000 UI por cápsula [d1]', 'Hasta 2.000 UI al día [d5]'], ['Cómo se consigue', 'Con fórmula [d1]', 'Revisa su registro'], ['Puede decir que trata', 'Solo su indicación [d1]', 'No [d6]']], nota: 'Si alguien toma los dos, las cantidades se suman. Hay que contarlo en la consulta.' },
         pares: [
           ['Es lo mismo, pero más fuerte.', 'Uno trata una deficiencia y el otro completa la dieta.', 'Son categorías distintas en Colombia [d1,d6].'],
           ['Los suplementos no sirven para nada.', 'Tienen otro uso: completar la dieta.', 'Desacreditar está prohibido [r3].'],
@@ -397,11 +397,11 @@ export const UNIDADES = [
         datos: [
           ['Diabetes', 'No de rutina, ni en prediabetes, dice el consenso colombiano [d8].'],
           ['15 %', 'Más caídas con 500.000 UI una vez al año, en mujeres de 70 o más [d20].'],
-          ['Cuatro grupos', 'Menores de 18, mayores de 75, gestantes y prediabetes de alto riesgo: ahí la guía de Estados Unidos sí sugiere suplementar [d10].'],
+          ['Cuatro grupos', 'De 1 a 18 años, mayores de 75, gestantes y prediabetes de alto riesgo: ahí la guía de Estados Unidos sí sugiere suplementar [d10].'],
           ['Diaria', 'La prefiere esa guía en mayores de 50, si hay indicación, a las dosis altas espaciadas [d10].'],
           ['Por escrito', 'Responder una inquietud científica no se considera publicidad [r2].'],
         ],
-        mira: { tipo: 'tabla', titulo: 'Respuesta corta y lo que no se dice', columnas: ['Pregunta', 'Respuesta', 'No digas'], filas: [['¿A todos los mayores?', 'Las guías no coinciden; esta trata la deficiencia [d1,d10]', '«A todos»'], ['¿En gestantes?', 'No de rutina. Con riesgo de preeclampsia y deficiencia, 2.000 al día, no 5.000 [d8]', '«Es natural»'], ['¿Para las defensas?', 'No es la indicación [d1]', '«Ayuda bastante»'], ['¿Cuánto tiempo?', 'El concepto no lo dice; se fija un control [d2]', '«De por vida»'], ['¿Y si tiene falla renal?', 'No se debe administrar [d1]', '«Con cuidado»'], ['¿Una dosis grande al año?', 'Aumentó caídas y fracturas [d20]', '«Es más cómodo»']], nota: 'El consenso colombiano y la guía de Estados Unidos no dicen lo mismo en gestantes y prediabetes. Cuenta las dos.' },
+        mira: { tipo: 'tabla', titulo: 'Respuesta corta y lo que no se dice', columnas: ['Pregunta', 'Respuesta', 'No digas'], filas: [['¿A todos los mayores?', 'Las guías no coinciden; esta trata la deficiencia [d1,d10]', '«A todos»'], ['¿En gestantes?', 'No de rutina. Si hay deficiencia, el consenso habla de 2.000 al día, no de 5.000 [d8]', '«Es natural»'], ['¿Para las defensas?', 'No es la indicación [d1]', '«Ayuda bastante»'], ['¿Cuánto tiempo?', 'El concepto no lo dice; se fija un control [d2]', '«De por vida»'], ['¿Y si tiene falla renal?', 'No se debe administrar [d1]', '«Con cuidado»'], ['¿Una dosis grande al año?', 'Aumentó caídas y fracturas [d20]', '«Es más cómodo»']], nota: 'El consenso colombiano y la guía de Estados Unidos no dicen lo mismo en gestantes y prediabetes. Cuenta las dos.' },
         pares: [
           ['Sí, en todos los diabéticos.', 'De rutina no; en quien tenga deficiencia.', 'Lo dice el consenso colombiano [d8].'],
           ['En niños, una al día también.', 'De 1 a 10 años supera el máximo de 2.000.', 'Lo dice el consenso colombiano [d8].'],
@@ -440,7 +440,7 @@ export const UNIDADES = [
           ['Los riesgos están en el inserto.', 'Estos son los pacientes a quienes no se les da.', 'La norma pide información completa [r2].'],
           ['Le mando el folleto por WhatsApp.', 'Se lo envío por el canal que aprueba mi empresa.', 'La mensajería está prohibida para publicidad [r3].'],
         ],
-        practica: [['Médico que no mide ni trata deficiencia.', 'La visita puede ser corta: no hay paciente para la indicación.'], ['Te piden frascos de regalo.', 'No. Las dádivas están prohibidas.'], ['Al salir te cuentan de un calcio alto.', 'Preguntas si lo están atendiendo, pides los datos y lo entregas hoy.']],
+        practica: [['Médico que no mide ni trata deficiencia.', 'La visita puede ser corta: no hay paciente para la indicación.'], ['Te piden cápsulas de regalo.', 'No. Las dádivas están prohibidas.'], ['Al salir te cuentan de un calcio alto.', 'Preguntas si lo están atendiendo, pides los datos y lo entregas hoy.']],
         conversa: [['Tiene tres minutos.', '¿Tiene pacientes con…?'], ['¿A quién no se la doy?', 'Con…, ni con…'], ['Mándemelo al celular.', 'Se lo envío por…']],
         dilo: 'Doctora, ¿tiene pacientes con deficiencia confirmada? Esa es la única indicación. Si está por debajo de doce, la guía latinoamericana admite hasta cinco mil unidades por dos a tres meses; el consenso colombiano pone su tope en cuatro mil. No se da con alergia, falla renal, calcio alto ni miocardiopatía, y se mide el calcio.',
         repaso: [['Los cinco pasos', 'Pregunta, ubica, prueba, riesgos, cierra'], ['Primero', 'La deficiencia confirmada'], ['Evento adverso', 'Lo entregas el mismo día'], ['De la clase 11: en gestantes', 'No de rutina']],

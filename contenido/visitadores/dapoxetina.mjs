@@ -2,7 +2,7 @@
  * Clases cortas de 15 minutos: dapoxetina de 30 y 60 mg para visitadores
  * médicos. Mismo método del curso de inglés (metodo.mjs).
  *
- * No tiene clases largas: cada cifra sale de fuentes/dapoxetina.mjs (x1 a x23)
+ * No tiene clases largas: cada cifra sale de fuentes/dapoxetina.mjs (x1 a x24)
  * o de norma.mjs (r1 a r7). Lo de Colombia sale de un acta del INVIMA de 2014
  * (x1), de otro titular. Esa acta no trae prueba ortostática, corazón, inicio
  * con 30 mg ni CYP3A4: eso sale de las fichas de España e Irlanda (x3, x4) y se
@@ -183,7 +183,7 @@ export const UNIDADES = [
           ['Marta', '¿Y la dosis?'],
           ['Daniela', 'España e Irlanda empiezan con 30 mg. El acta de Colombia no trae ese dato: revise el inserto.'],
           ['Marta', '¿Cuándo se sube a 60?'],
-          ['Daniela', 'Según España, solo si 30 mg no bastan y no hubo mareo fuerte ni aviso de desmayo.'],
+          ['Daniela', 'Según España, solo si 30 mg no bastan y no hubo efectos moderados o graves ni aviso de desmayo.'],
         ],
         preguntas: [['¿Qué hace Marta primero?', 'Llama al médico.'], ['¿Con cuánto empiezan España e Irlanda?', 'Con 30 mg.'], ['¿Quién puede subir a 60 mg?', 'Quien toleró bien 30 mg.']],
         datos: [
@@ -199,7 +199,7 @@ export const UNIDADES = [
           ['Tómela todos los días.', 'Se toma cuando hace falta.', 'No es para uso diario continuo, dice Irlanda [x4].'],
           ['Un trago para relajarse ayuda.', 'No se toma con alcohol.', 'Es una advertencia de la etiqueta en Colombia [x1].'],
         ],
-        practica: [['Se le olvidó y la toma en el momento.', 'Se toma de 1 a 3 horas antes; no se repite la dosis.'], ['Con 30 mg se mareó mucho al pararse.', 'No se sube a 60 mg; se consulta al médico.'], ['Lleva ocho meses sin control.', 'España pide revisar al menos cada 6 meses.']],
+        practica: [['Se le olvidó y la toma en el momento.', 'Se toma de 1 a 3 horas antes; no se repite la dosis.'], ['Con 30 mg se mareó mucho al pararse.', 'No se sube a 60 mg ni se toma otra sin hablar con el médico.'], ['Lleva ocho meses sin control.', 'España pide revisar al menos cada 6 meses.']],
         conversa: [['¿Con cuánto se empieza?', 'En España e Irlanda… En el acta…'], ['¿Puede tomar dos?', 'No. Máximo…'], ['¿Con una cerveza?', 'No, porque…']],
         dilo: 'Se toma de una a tres horas antes, máximo una vez al día, entera, con un vaso lleno de agua y sin alcohol. España e Irlanda empiezan con treinta miligramos. A las cuatro semanas el médico revisa si vale la pena seguir.',
         repaso: [['Cuándo', 'De 1 a 3 horas antes'], ['Máximo', 'Una vez al día'], ['Inicio en España e Irlanda', '30 mg'], ['De la clase 4: a las 24 horas', 'Queda menos del 5 %']],
@@ -216,7 +216,7 @@ export const UNIDADES = [
           ['Marta', '¿Y si deja la sertralina unos días?'],
           ['Daniela', 'Que no la deje por su cuenta. No se suspende un tratamiento para la depresión solo para empezar este.'],
           ['Marta', '¿Qué más pregunto?'],
-          ['Daniela', 'Desmayos, corazón, hígado, riñón, epilepsia, salud mental, alcohol, drogas y todo lo que toma, también plantas. El médico mide la presión acostado y de pie.'],
+          ['Daniela', 'Alergias, desmayos, corazón, hígado, riñón, epilepsia, salud mental, alcohol, drogas y todo lo que toma, también plantas. El médico mide la presión acostado y de pie.'],
         ],
         preguntas: [['¿Sertralina con dapoxetina?', 'Contraindicado.'], ['¿Deja la sertralina por su cuenta?', 'No.'], ['¿Cómo se mide la presión?', 'Acostado y de pie.']],
         datos: [
@@ -253,7 +253,7 @@ export const UNIDADES = [
           ['Dr. Mejía', '¿Cuánto se gana de verdad?'],
           ['Camilo', 'En cinco ensayos, el promedio pasó de 0,9 minutos a 3,1 con 30 mg y a 3,6 con 60 mg.'],
           ['Dr. Mejía', '¿Y con placebo?'],
-          ['Camilo', 'Llegó a 1,9. La diferencia real es de 1,2 a 1,7 minutos.'],
+          ['Camilo', 'Llegó a 1,9. La diferencia real, en promedio, es de 1,2 a 1,7 minutos.'],
           ['Dr. Mejía', 'Es poco.'],
           ['Camilo', 'Es modesto. También mejoraron el control y la angustia. Pero fueron estudios cortos, de 24 semanas o menos.'],
         ],
@@ -273,7 +273,7 @@ export const UNIDADES = [
         ],
         practica: [['«Con 60 mg dura el triple».', 'Falta el placebo, que subió 1,6 veces.'], ['¿Cuánto se gana con 30 mg frente a placebo?', 'Cerca de 1,2 minutos en promedio.'], ['¿Y a dos años?', 'Los datos más allá de 24 semanas son limitados.']],
         conversa: [['¿Cuánto se gana?', 'De… a…; con placebo…'], ['¿Eso le sirve al paciente?', 'Se sintió mejor el…, frente al…'], ['¿Y a largo plazo?', 'Los datos…']],
-        dilo: 'En cinco ensayos, el tiempo promedio pasó de menos de un minuto a poco más de tres. Con placebo llegó a casi dos. La ganancia es modesta, de uno a dos minutos, y los estudios duraron hasta veinticuatro semanas.',
+        dilo: 'En cinco ensayos, el tiempo promedio pasó de menos de un minuto a poco más de tres. Con placebo llegó a casi dos. La ganancia es modesta, de uno a dos minutos en promedio, y los estudios duraron hasta veinticuatro semanas.',
         repaso: [['Con 30 mg', '3,1 minutos'], ['Con placebo', '1,9 minutos'], ['Duración de los estudios', '24 semanas o menos'], ['De la clase 6: con tramadol', 'Contraindicada']],
         tarea: 'Practica la frase completa: resultado, placebo y límite, en una sola respiración.',
       },
@@ -298,7 +298,7 @@ export const UNIDADES = [
           ['3 horas', 'Después de la toma ocurrió la mayoría, sobre todo con la primera dosis [x3].'],
           ['15 días', 'Calendario tiene la empresa para reportar un evento serio [r1]. Entregarlo el mismo día es tu regla de trabajo.'],
         ],
-        mira: { tipo: 'tabla', titulo: 'Qué hacer con cada señal', columnas: ['Señal', 'Qué hace el paciente'], filas: [['Náusea o dolor de cabeza, sin nada más', 'Se lo cuenta al médico antes de la siguiente dosis'], ['Náusea con mareo, sudor, palpitaciones o debilidad', 'Se acuesta ya, con la cabeza más baja que el cuerpo, hasta que pase. No toma otra sin hablar con el médico [x1,x3]'], ['Desmayo, aunque se recupere', 'No toma otra y lo valora un médico ese día'], ['Desmayo con golpe, dolor en el pecho, que no despierta, o convulsión', 'Ambulancia: 123. No se deja solo y no toma más'], ['Fiebre, rigidez, agitación o confusión', 'Urgencias ya: puede ser exceso de serotonina. No toma más'], ['Ideas de hacerse daño', 'Urgencias ya, sin quedarse solo. No toma más']], nota: 'También hay precaución con anticoagulantes y antiinflamatorios, por sangrado, y con riesgo de glaucoma [x3].' },
+        mira: { tipo: 'tabla', titulo: 'Qué hacer con cada señal', columnas: ['Señal', 'Qué hace el paciente'], filas: [['Náusea o dolor de cabeza, sin nada más', 'Se lo cuenta al médico antes de la siguiente dosis'], ['Náusea con mareo, sudor, palpitaciones o debilidad', 'Se acuesta ya, con la cabeza más baja que el cuerpo, hasta que pase. No toma otra sin hablar con el médico [x1,x3]'], ['Desmayo corto, y ya está bien', 'No toma otra y lo valora un médico ese día. Si tiene más de 50 años o diabetes, 123 [x24]'], ['Desmayo con golpe fuerte, dolor en el pecho o palpitaciones, que no despierta o le cuesta hablar, o convulsión', 'Ambulancia: 123. No se deja solo y no toma más [x24]'], ['Fiebre, rigidez, agitación o confusión', 'Urgencias ya: puede ser exceso de serotonina. No toma más'], ['Ideas de hacerse daño', 'Urgencias ya, sin quedarse solo. No toma más']], nota: 'También hay precaución con anticoagulantes y antiinflamatorios, por sangrado, y con riesgo de glaucoma [x3].' },
         pares: [
           ['Un mareo es normal, siga caminando.', 'Se acuesta de inmediato.', 'El desmayo puede venir después del mareo [x3].'],
           ['Si no se marea, puede manejar.', 'No conduce después de tomarla.', 'El desmayo puede llegar sin aviso [x3].'],
@@ -307,7 +307,7 @@ export const UNIDADES = [
         practica: [['Siente sudor frío y náusea al levantarse.', 'Se acuesta con la cabeza más baja que el cuerpo.'], ['La mezcló con una droga recreativa y tiene fiebre y agitación.', 'Urgencias ya: puede ser exceso de serotonina.'], ['¿Quién se desmaya más, 30 o 60 mg?', '60 mg: 0,23 % frente a 0,06 %.']],
         conversa: [['Mi paciente se mareó.', '¿Se desmayó o se golpeó?…'], ['¿Es muy frecuente el desmayo?', 'Raro: …, pero…'], ['Eso no hay que reportarlo.', 'Sí, doctor. Necesito…']],
         dilo: 'Lo más común es la náusea. Lo que más cuidamos es el desmayo: raro, sobre todo en las primeras tres horas y con la primera dosis, pero puede llegar sin aviso. Si hay mareo o sudor, se acuesta de inmediato. No se conduce, y todo evento lo reporto el mismo día.',
-        repaso: [['Más frecuente', 'Náuseas'], ['Si hay mareo', 'Acostarse con la cabeza baja'], ['Riesgo de desmayo', 'Primeras 3 horas'], ['De la clase 7: ganancia', 'Modesta, de 1 a 2 minutos']],
+        repaso: [['Más frecuente', 'Náuseas'], ['Si hay mareo', 'Acostarse con la cabeza baja'], ['Riesgo de desmayo', 'Primeras 3 horas'], ['De la clase 7: ganancia', 'Modesta: de 1 a 2 minutos en promedio']],
         tarea: 'Enséñale a alguien cómo acostarse si se marea y por qué.',
       },
       {
@@ -409,7 +409,7 @@ export const UNIDADES = [
           ['Casi nadie la deja.', 'Muchos la dejan en los primeros meses.', 'En Corea, 61,6 % a los 3 meses [x15].'],
           ['Creo que sí sirve en mayores de 65.', 'La indicación llega a los 64 años.', 'En consulta real, el 21,4 % de los mayores de 65 tuvo efectos adversos [x1,x14].'],
         ],
-        practica: [['¿Crea dependencia?', 'No lo afirmas: España vio síntomas leves al suspender el uso diario. Envías la ficha.'], ['¿Sirve para la disfunción eréctil?', 'No es la indicación; es otro diagnóstico.'], ['Te preguntan algo que no sabes.', 'Lo dices, lo buscas y respondes por escrito.']],
+        practica: [['¿Crea dependencia?', 'No lo afirmas: la ficha de España describe síntomas de leves a moderados al suspender el uso diario. Envías la ficha.'], ['¿Sirve para la disfunción eréctil?', 'No es la indicación; es otro diagnóstico.'], ['Te preguntan algo que no sabes.', 'Lo dices, lo buscas y respondes por escrito.']],
         conversa: [['¿Eso lo cura?', 'No. Ayuda…'], ['¿Por qué la dejan?', 'Por…, y porque…'], ['¿Y en un señor de 70?', 'La indicación…']],
         dilo: 'La dapoxetina no cura: ayuda la vez que se toma. En un centro de Corea, seis de cada diez la dejaron a los tres meses, sobre todo por el costo y por esperar una cura. Por eso conviene decir desde el principio qué se puede esperar.',
         repaso: [['¿Cura?', 'No, ayuda cuando se toma'], ['A los 3 meses en Corea', 'La dejó el 61,6 %'], ['Motivo más común', 'El costo'], ['De la clase 10: hablar', 'Aparte y sin nombres']],
@@ -423,7 +423,7 @@ export const UNIDADES = [
         dialogo: [
           ['Camilo', 'Doctor, ¿ve hombres menores de 65 que consultan por eyaculación precoz?'],
           ['Dr. Mejía', 'Uno por semana. Casi todos de toda la vida.'],
-          ['Camilo', 'Ahí la guía europea la pone en primera línea. Se gana entre 1 y 2 minutos frente al placebo.'],
+          ['Camilo', 'Ahí la guía europea la pone en primera línea. En promedio se gana entre 1 y 2 minutos frente al placebo.'],
           ['Dr. Mejía', '¿A quién no se la doy?'],
           ['Camilo', 'A quien toma antidepresivos o tramadol, ni con depresión. Colombia no la recomienda con hígado grave ni riñón. España suma corazón y desmayos. Mida la presión de pie.'],
           ['Dr. Mejía', 'Envíeme el análisis de los cinco ensayos.'],
@@ -444,7 +444,7 @@ export const UNIDADES = [
         ],
         practica: [['Médico que no ve estos pacientes.', 'La visita puede ser corta: no hay paciente para la indicación.'], ['Te piden cajas de regalo para probarla.', 'No. Las dádivas están prohibidas.'], ['Al salir te cuentan de un desmayo.', 'Preguntas si está bien, pides los datos y lo entregas hoy.']],
         conversa: [['Tiene tres minutos.', '¿Ve hombres que…?'], ['¿A quién no se la doy?', 'A quien toma…, ni a quien…'], ['Mándemelo al celular.', 'Se lo envío por…']],
-        dilo: 'Doctor, ¿ve hombres menores de sesenta y cinco con eyaculación precoz? La guía europea la pone en primera línea si es de toda la vida. La ganancia es de uno a dos minutos frente al placebo. No va con antidepresivos, tramadol ni alcohol. Puede causar desmayo: antes se mide la presión de pie, y no se conduce.',
+        dilo: 'Doctor, ¿ve hombres menores de sesenta y cinco con eyaculación precoz? La guía europea la pone en primera línea si es de toda la vida. La ganancia, en promedio, es de uno a dos minutos frente al placebo. No va con antidepresivos, tramadol ni alcohol. Puede causar desmayo: antes se mide la presión de pie, y no se conduce.',
         repaso: [['Los cinco pasos', 'Pregunta, ubica, prueba, riesgos, cierra'], ['Primero', 'El paciente, no el producto'], ['Evento adverso', 'Lo entregas el mismo día'], ['De la clase 11: a los 3 meses', 'Muchos la dejan']],
         tarea: 'Escribe tu plan completo y pídele a un colega que haga de médico.',
       },

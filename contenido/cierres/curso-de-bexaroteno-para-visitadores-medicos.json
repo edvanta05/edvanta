@@ -1,17 +1,89 @@
 {
   "curso": "Curso de bexaroteno para visitadores médicos",
   "clases": [
-    {"unidad":"Unidad 1. El linfoma cutáneo de células T","titulo":"Introducción al curso: el linfoma cutáneo de células T","tipo":"pregunta","situacion":"Durante seis años trataron como eccema las manchas de don Gerardo, de Sogamoso. La última biopsia mostró un linfoma cutáneo de células T. Cuando la dermatóloga le explicó que el tratamiento sería largo, él solo dijo: «¿Y cuándo termino?».","pregunta":"¿Qué le preguntarías a la dermatóloga para entender mejor lo que vive un paciente como don Gerardo?"},
-    {"unidad":"Unidad 1. El linfoma cutáneo de células T","titulo":"Micosis fungoide y síndrome de Sézary: clasificación y estadios","tipo":"detecta","situacion":"Reunión en Medellín. Un visitador usa «micosis fungoide» y «síndrome de Sézary» como si fueran sinónimos, y una asistente nueva anota en su cuaderno: «hongo de la piel». El hematooncólogo invitado deja el lápiz sobre la mesa.","pregunta":"¿Cómo aclararías esas confusiones en dos frases?"},
-    {"unidad":"Unidad 1. El linfoma cutáneo de células T","titulo":"El tratamiento por estadios según las guías","tipo":"decide","situacion":"Una dermatóloga de Pasto sigue a una paciente con pocas lesiones, limitadas a la piel y en estadio temprano. Tu jefe te pide que le presentes el bexaroteno oral «como primera opción, para ganarle tiempo a la competencia».","pregunta":"¿Qué revisarías en las guías antes de la visita, y qué le responderías a tu jefe?"},
-    {"unidad":"Unidad 2. La molécula","titulo":"Farmacología de los retinoides y del bexaroteno","tipo":"propone","situacion":"«Ah, eso es lo mismo que la isotretinoína del acné», dice un médico de Bucaramanga al oír la palabra «retinoide». Llevas un dibujo de dos cerraduras y dos llaves, pero aún no le has puesto nombre a ninguna.","pregunta":"¿Cómo completarías el dibujo para explicarle qué hace un rexinoide?"},
-    {"unidad":"Unidad 2. La molécula","titulo":"Dosis por superficie corporal y ajustes","tipo":"pregunta","situacion":"Un químico farmacéutico de Cali recibe una fórmula de bexaroteno con una dosis diaria en miligramos. No trae el peso, la talla ni la fecha del último control. El familiar viajó desde Jamundí y el consultorio no contesta el teléfono.","pregunta":"¿Qué datos pedirías para revisar esa dosis, y qué harías mientras el consultorio responde?"},
-    {"unidad":"Unidad 2. La molécula","titulo":"Controles de laboratorio antes y durante el tratamiento","tipo":"propone","situacion":"Una hematóloga de Armenia va a iniciar bexaroteno en una señora que vive en una vereda, a cinco horas de camino. Para ella, cada examen de sangre es un día perdido, y propone hacérselos «cuando se pueda».","pregunta":"¿Qué plan de exámenes ayudarías a organizar, y qué parte le corresponde definir solo a la hematóloga?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"La evidencia clínica del bexaroteno oral","tipo":"decide","situacion":"El comité de un hospital de Bogotá te pide el porcentaje de respuesta al bexaroteno oral. En los artículos hay varios: cambian según la dosis, el estadio y la forma de medir. El formulario trae una sola casilla.","pregunta":"¿Qué escribirías en esa única casilla para no confundir al comité?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"Hiperlipidemia, hipotiroidismo y otros efectos adversos","tipo":"responde","situacion":"Rosario empezó bexaroteno hace un mes en Montería. Está agotada y siente frío a toda hora; su hija cree que es tristeza. El dermatólogo, que ya le ordenó exámenes, te pregunta si algo así se ha descrito con el medicamento.","pregunta":"¿Qué le responderías al dermatólogo, y qué harías con el relato de Rosario?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"Embarazo, anticoncepción e interacciones","tipo":"detecta","situacion":"Una dermatóloga de Cúcuta va a formular bexaroteno a una paciente de treinta y dos años. «Por embarazo no se preocupe, doctora, nosotros nos cuidamos», dice ella. La médica anota «anticoncepción: sí» y pasa al siguiente punto.","pregunta":"¿Qué quedó sin preguntar en esa consulta?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Medicamentos vitales no disponibles: acceso y reglas en Colombia","tipo":"responde","situacion":"La esposa de un paciente de Valledupar llama a la empresa. Le dijeron que el bexaroteno «no se consigue legalmente en Colombia» y que se lo encargue a un conocido que viaja. Contesta Deisy, que lleva dos semanas en servicio al cliente.","pregunta":"¿Qué le dirías a la señora si fueras Deisy, y hacia dónde la orientarías?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Preguntas frecuentes del dermatólogo y del hematooncólogo","tipo":"decide","situacion":"En una mesa de Barranquilla, un hematooncólogo pregunta por el bexaroteno en un linfoma que no es de la piel, y un dermatólogo, por la psoriasis. Desde atrás, tu supervisor asiente con la cabeza para que les digas que sí a los dos.","pregunta":"¿Cómo manejarías las dos preguntas y qué hablarías después con tu supervisor?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Proyecto final: plan de visita para el bexaroteno","tipo":"debate","situacion":"Olga y Patricia ensayan la visita final en Manizales. Olga abre con la respuesta que mostraron los estudios. Patricia abre con los lípidos y la tiroides, porque «eso es lo que al médico le quita el sueño». Solo pueden presentar una versión.","pregunta":"¿Qué apertura elegirías, pensando en el médico que las va a oír?"}
+    {
+      "unidad": "Unidad 1. El linfoma cutáneo de células T",
+      "titulo": "Introducción al curso: el linfoma cutáneo de células T",
+      "tipo": "pregunta",
+      "situacion": "Rubiela ordeña vacas en Arauca y lleva dos años con un «eccema» que se va y vuelve. Su médico general leyó un artículo y te escribe un correo de una línea: «¿El bexaroteno le serviría?».",
+      "pregunta": "¿Qué faltaría aclarar antes de hablar de ese medicamento, y por qué canal responderías?"
+    },
+    {
+      "unidad": "Unidad 1. El linfoma cutáneo de células T",
+      "titulo": "Micosis fungoide y síndrome de Sézary: clasificación y estadios",
+      "tipo": "responde",
+      "situacion": "«¿Micosis? Ah, un hongo. Compro la crema y listo», dice Teófilo, aliviado, con su informe en la mano. La enfermera de dermatología, en Bucaramanga, lo ve irse contento y no sabe cómo corregirlo.",
+      "pregunta": "¿Qué palabras le sugerirías a la enfermera para aclarar el nombre sin quitarle la calma?"
+    },
+    {
+      "unidad": "Unidad 1. El linfoma cutáneo de células T",
+      "titulo": "El tratamiento por estadios según las guías",
+      "tipo": "debate",
+      "situacion": "Junta médica en Medellín. El paciente tiene enfermedad temprana y está cansado de tanta fototerapia. La doctora Inés defiende seguir tratando la piel. El doctor Ramiro propone pasar ya a un medicamento para todo el cuerpo.",
+      "pregunta": "¿Qué postura encuentras mejor sustentada y qué le preguntarías al paciente antes de cerrar la junta?"
+    },
+    {
+      "unidad": "Unidad 2. La molécula",
+      "titulo": "Farmacología de los retinoides y del bexaroteno",
+      "tipo": "prioriza",
+      "situacion": "Berenice, farmacéutica de un hospital de Cúcuta, prepara una tarjeta para el único paciente que recibe bexaroteno. Caben tres advertencias. Su jefe quiere gastar la primera línea en explicar los receptores.",
+      "pregunta": "¿Qué tres advertencias escogerías y cuánto espacio le darías al mecanismo?"
+    },
+    {
+      "unidad": "Unidad 2. La molécula",
+      "titulo": "Dosis por superficie corporal y ajustes",
+      "tipo": "detecta",
+      "situacion": "Siete cápsulas juntas le parecen una exageración a Anselmo, así que las reparte: tres en ayunas, dos a media tarde y dos antes de dormir. Lo cuenta con naturalidad en la farmacia de una clínica de Neiva.",
+      "pregunta": "¿Qué se aparta de la ficha española y qué debería hacer la farmacia con esa información?"
+    },
+    {
+      "unidad": "Unidad 2. La molécula",
+      "titulo": "Controles de laboratorio antes y durante el tratamiento",
+      "tipo": "propone",
+      "situacion": "Un paciente vive en Inírida, y el laboratorio que le mide los lípidos queda a un vuelo de distancia. Su hematóloga, en Bogotá, quiere seguir el calendario de la ficha española y teme que se pierdan controles.",
+      "pregunta": "¿Qué plan de exámenes y de avisos propondrías para que la distancia no gane?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "La evidencia clínica del bexaroteno oral",
+      "tipo": "detecta",
+      "situacion": "Para una charla en Tunja, la hematóloga Consuelo escribe en su diapositiva: «El bexaroteno les funciona a casi la mitad de los pacientes». Te pide revisarla porque algo le suena demasiado redondo.",
+      "pregunta": "¿Qué le falta a esa frase para que nadie entienda más de lo que mostró el estudio?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "Hiperlipidemia, hipotiroidismo y otros efectos adversos",
+      "tipo": "pregunta",
+      "situacion": "Una paciente llega a consulta prioritaria en Yumbo con frío, sueño y una TSH baja. El médico de turno anota «tiroides acelerada». Ella menciona, casi al salir, que toma «unas cápsulas para la piel».",
+      "pregunta": "¿Qué le preguntarías a la paciente y qué dato falta para entender ese examen?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "Embarazo, anticoncepción e interacciones",
+      "tipo": "propone",
+      "situacion": "Una mujer de veintiocho años va a empezar bexaroteno en Pasto. En la historia solo dice: «No desea hijos». Nadie le ha hablado de embarazo, porque al equipo le pareció un tema incómodo.",
+      "pregunta": "¿Cómo propondrías abrir esa conversación para que sea clara, respetuosa y quede registrada?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Medicamentos vitales no disponibles: acceso y reglas en Colombia",
+      "tipo": "responde",
+      "situacion": "«Un primo mío viaja de Madrid el jueves y trae las cápsulas en la maleta. Más rápido que cualquier trámite», te dice un hematólogo de Barranquilla, convencido de que resolvió el problema de su paciente.",
+      "pregunta": "¿Qué le dirías sobre el camino que se ha usado en Colombia y lo que se pierde al saltárselo?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Preguntas frecuentes del dermatólogo y del hematooncólogo",
+      "tipo": "decide",
+      "situacion": "En un simposio en Cartagena, un especialista pone en la misma tabla el mogamulizumab y el bexaroteno. Te ve en la tercera fila y pide por el micrófono: «Que el laboratorio nos confirme cuál gana».",
+      "pregunta": "¿Qué harías frente al auditorio y qué dejarías para una respuesta escrita?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Proyecto final: plan de visita para el bexaroteno",
+      "tipo": "prioriza",
+      "situacion": "La respuesta escrita para la doctora Olarte, de Ibagué, ocupa nueve páginas. Ella ya te advirtió: «Leo la primera; el resto lo guardo». El área médica pregunta qué debe quedar en esa página.",
+      "pregunta": "¿Qué pedirías poner en la primera página, en qué orden y por qué?"
+    }
   ]
 }

@@ -136,10 +136,10 @@ export const POSOLOGIA = [
         puntos: [
           'Diabetes tipo 2 mal controlada desde los 10 años, junto con dieta y ejercicio.',
           'Manejo del peso en adultos con índice de masa corporal de 30 o más, o de 27 a 30 con al menos una comorbilidad.',
-          'Manejo del peso en adolescentes desde los 12 años y en niños de 6 a 11 años, con criterios de obesidad y de peso.',
+          'En Colombia, el INVIMA limitó la dosis de 3,0 mg a mayores de 18 años. La ficha europea sí incluye menores.',
         ],
-        nota: 'Cada producto tiene las indicaciones de su propio registro sanitario: no todos tienen indicación en niños y adolescentes.',
-        fuentes: [2, 3],
+        nota: 'Cada producto tiene las indicaciones de su propio registro sanitario.',
+        fuentes: [2, 3, 5],
       },
       {
         titulo: 'Posología y vía',
@@ -202,29 +202,29 @@ export const POSOLOGIA = [
           'Adultos, adolescentes y niños desde los 10 años con diabetes tipo 2 mal controlada.',
           'Siempre junto con dieta y ejercicio.',
           'Sola, si la metformina no se tolera o está contraindicada; o sumada a otros medicamentos para la diabetes.',
+          'En Colombia, los niños desde los 10 años la usan con metformina, si la metformina sola no bastó.',
           'La combinación con sulfonilurea solo está aprobada en adultos.',
         ],
-        fuentes: [2],
+        fuentes: [2, 4],
       },
       {
         titulo: 'Manejo del peso: los criterios de entrada',
         puntos: [
           'Adultos con índice de masa corporal de 30 o más.',
           'O de 27 a menos de 30 con al menos una comorbilidad: prediabetes o diabetes tipo 2, hipertensión, dislipidemia o apnea obstructiva del sueño.',
-          'Adolescentes desde los 12 años con obesidad y más de 60 kilos.',
-          'Niños de 6 a 11 años con obesidad y al menos 45 kilos.',
+          'En Colombia, solo mayores de 18 años. La ficha europea incluye menores, pero aquí ese uso no está aprobado.',
         ],
-        fuentes: [3],
+        fuentes: [3, 5],
       },
       {
         titulo: 'Cuándo se suspende en manejo del peso',
         tono: 'alerta',
         puntos: [
           'Adultos: si no pierden al menos el 5 % del peso inicial tras 12 semanas en 3,0 mg.',
-          'Adolescentes y niños: se suspende y se reevalúa si no bajan al menos el 4 % del índice de masa corporal o del puntaje z.',
+          'El INVIMA fija la misma regla en Colombia.',
           'Si no tolera el siguiente escalón durante dos semanas seguidas, se considera suspender.',
         ],
-        fuentes: [3],
+        fuentes: [3, 5],
       },
       {
         titulo: 'No se usa',
@@ -243,9 +243,10 @@ export const POSOLOGIA = [
           'Insuficiencia cardiaca clase IV de la NYHA: no hay experiencia.',
           'Enfermedad inflamatoria intestinal y gastroparesia diabética.',
           'Diabetes tipo 2: enfermedad renal terminal e insuficiencia hepática grave.',
-          'Manejo del peso: depuración de creatinina menor de 30 ml por minuto, insuficiencia hepática grave y personas de 75 años o más.',
+          'Manejo del peso: depuración de creatinina menor de 30 ml por minuto e insuficiencia hepática grave.',
+          'Manejo del peso desde los 75 años: la ficha europea no la recomienda y el INVIMA pide precaución.',
         ],
-        fuentes: [2, 3],
+        fuentes: [2, 3, 5],
       },
       {
         titulo: 'Advertencias que el médico debe conocer',
@@ -315,9 +316,9 @@ export const POSOLOGIA = [
         dato: { valor: '5 %', texto: 'del peso inicial es la pérdida mínima en adultos tras 12 semanas en 3,0 mg' },
         puntos: [
           'Si no se logra, el tratamiento se suspende.',
-          'En adolescentes y niños, el umbral es el 4 % del índice de masa corporal o del puntaje z.',
+          'Es la misma regla en la ficha europea y en el concepto del INVIMA.',
         ],
-        fuentes: [3],
+        fuentes: [3, 5],
       },
       {
         titulo: 'Con insulina o sulfonilurea',
@@ -335,7 +336,7 @@ export const POSOLOGIA = [
           'El consenso propone alargar la fase actual de 2 a 4 semanas, pausar o volver unos días a la dosis anterior.',
         ],
         nota: 'Es una decisión clínica, no un mensaje de visita.',
-        fuentes: [4],
+        fuentes: [6],
       },
       {
         titulo: 'La hora y la dosis olvidada',

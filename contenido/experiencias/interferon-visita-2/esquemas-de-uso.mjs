@@ -71,7 +71,7 @@ export default {
     {
       titulo: 'El esquema más repetido',
       parrafos: [
-        'Si lees varias revisiones, encontrarás casi siempre el mismo esquema. El colirio se prepara a 1 millón de unidades por mililitro y se aplica cuatro veces al día [2,5]. Se sigue hasta que la lesión desaparece y luego entre uno y tres meses más [2,5]. En promedio, la lesión tarda unos cuatro meses en desaparecer [2]. El colirio de este curso tiene esa concentración: 5 millones de unidades en 5 mililitros.',
+        'Si lees varias revisiones, encontrarás casi siempre el mismo esquema. El colirio se prepara a 1 millón de unidades por mililitro y se aplica cuatro veces al día [2,5]. Se sigue hasta que la lesión desaparece y luego entre uno y tres meses más [2,5]. En promedio, la lesión tarda unos cuatro meses en desaparecer [2].',
         'También se han usado concentraciones mayores. Un estudio iraní usó 3 millones por mililitro, cuatro veces al día [4]. Pero un estudio que comparó las dos concentraciones no encontró diferencias en el resultado [2,5]. Con la menor hubo menos efectos adversos [2]. Por eso el esquema más usado es el de 1 millón por mililitro [2].',
         '¿Por qué seguir después de que la lesión desaparece? Porque el examen del ojo puede no ver células anormales que quedan en la superficie. Las gotas bañan toda la superficie del ojo y alcanzan esa enfermedad que no se ve [5]. Por eso los esquemas publicados no se detienen el día de la resolución [2,5].',
       ],
@@ -81,7 +81,7 @@ export default {
       parrafos: [
         'Los estudios coinciden en que el interferón actúa despacio. En un grupo de Miami con 143 pacientes, la lesión desapareció en ocho de cada diez, con un promedio de algo más de cuatro meses [3]. En un estudio iraní con 92 tumores, el tiempo típico fue de cinco meses y el tratamiento completo duró cerca de nueve [4]. En un hospital español, con 15 pacientes, todas las lesiones desaparecieron, en promedio a los 77 días [1].',
         'El tamaño y la forma pesan. En el estudio iraní, los tumores más grandes tardaron más en desaparecer [4]. En un estudio de Filadelfia, los tumores abultados necesitaron casi el doble de tratamiento que los planos: unos seis meses frente a unos cuatro [6]. Aun así, más de nueve de cada diez quedaron controlados en los dos grupos [6]. En el estudio español, en cambio, el tamaño inicial no predijo el tiempo [1].',
-        'Ahora vuelve al gancho. En el estudio español, dos pacientes tenían una lesión más grande a los quince días de empezar [1]. Ninguno suspendió y ambos terminaron con la lesión resuelta [1]. Ese dato no prueba que todo aumento sea inofensivo. Pero sí muestra por qué los médicos siguen al paciente con fotos y no juzgan por una sola visita [1].',
+        'Ahora vuelve al gancho. En el estudio español, dos pacientes tenían una lesión más grande a los quince días de empezar [1]. Ninguno suspendió y ambos terminaron con la lesión resuelta [1]. Ese dato no prueba que todo aumento sea inofensivo. En la serie de Miami, una de cada cinco lesiones no resolvió y pasó a otras gotas o a cirugía [3]. Si no hay respuesta, el oftalmólogo la reevalúa. Pero el dato español sí muestra por qué los médicos siguen al paciente con fotos y no juzgan por una sola visita [1].',
       ],
     },
     {
@@ -97,7 +97,7 @@ export default {
       titulo: 'Después de la cirugía',
       parrafos: [
         'El interferón también se usa como tratamiento adyuvante, es decir, después de operar. Cuando el patólogo informa que los bordes de la pieza tienen células tumorales, el riesgo de que la lesión vuelva es mayor [2]. En un estudio citado por una revisión de 2022, el interferón en gotas durante dos meses bajó la recurrencia de 13 a 4 de cada 100 [2]. Quedó en un nivel parecido al de los pacientes con bordes limpios [2].',
-        'Un hospital de Madrid comparó el interferón con el fluorouracilo como adyuvantes en 54 pacientes [9]. Ambos fueron eficaces y bien tolerados. El fluorouracilo causó algo más de molestias en el ojo, pero costó mucho menos: unos 166 euros frente a unos 1.025 del interferón [9]. Por eso los autores lo consideraron más costo-efectivo [9]. Es un dato que un oftalmólogo puede conocer. Mencionarlo con honestidad te da credibilidad.',
+        'Un hospital de Madrid comparó el interferón con el fluorouracilo como adyuvantes en 54 pacientes [9]. Ambos fueron eficaces y bien tolerados. El fluorouracilo causó algo más de molestias en el ojo, pero costó mucho menos: unos 166 euros frente a unos 1.025 del interferón [9]. Por eso los autores lo consideraron más costo-efectivo [9]. Es un dato que un oftalmólogo puede conocer. Ocultarlo sería dar información incompleta.',
         'Un protocolo de 2026, armado con una revisión sistemática y un panel de expertos, resume cuándo se prefiere cada camino [10]. Recomienda la cirugía si el diagnóstico es dudoso, si hay pocos recursos o si el paciente no puede cumplir con las gotas [10]. En los demás casos prefiere el interferón o el fluorouracilo, según sus efectos adversos y su disponibilidad [10]. Y aconseja tratamiento adyuvante cuando los bordes quirúrgicos están comprometidos [10].',
       ],
     },
@@ -108,7 +108,7 @@ export default {
         'Esas cifras vienen de estudios con pacientes elegidos, en centros con experiencia. Muchos son retrospectivos y algunos son pequeños [1,11]. Además, en el estudio de Miami dos autores declararon una patente en trámite y uno entró al consejo asesor de una empresa de biotecnología [3]. Nada de eso invalida los resultados, pero sí obliga a citarlos con su contexto.',
         'También conviene saber qué incomoda al paciente durante esos meses. En el grupo de Miami, los efectos más comunes fueron ojo rojo leve, en cerca de 19 de cada 100, y dolor, en unos 11 [3]. Además, el colirio requiere nevera y no es barato: en Estados Unidos ronda los 800 dólares al mes [5]. Un tratamiento de varios meses exige constancia. Y la constancia depende de que el paciente entienda por qué debe seguir.',
         'Por eso la fórmula correcta es «según la literatura». Andrés puede decir: «En los estudios publicados, el esquema más usado es una gota cuatro veces al día, y la lesión tarda en promedio unos cuatro meses». No puede decir: «Úselo cuatro meses y el paciente se cura». La primera frase informa. La segunda prescribe y promete, y ninguna de las dos cosas le corresponde.',
-        'Con esto, Andrés le responde al oftalmólogo del gancho. Le cuenta lo que vio el estudio español a los quince días y que las lesiones tardan meses [1,3]. Le recuerda que la decisión de seguir o suspender es suya, con base en su examen. Y le ofrece enviarle los artículos para que los revise.',
+        'Con esto, Andrés le responde al oftalmólogo del gancho. Le cuenta lo que vio el estudio español a los quince días y que las lesiones tardan meses [1,3]. Le recuerda que si la lesión no responde hay que reevaluarla, y que seguir o suspender lo decide él, con base en su examen. Y le ofrece enviarle los artículos para que los revise.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export default {
       { titulo: 'Recordar el esquema publicado', accion: 'Menciona que el esquema más usado es cuatro veces al día hasta la resolución y uno a tres meses más.', porque: 'Es lo que repiten las revisiones [2,5].' },
       { titulo: 'Recordar los tiempos', accion: 'Explica que la lesión tarda en promedio unos cuatro meses en desaparecer.', porque: 'Lo muestran el estudio de Miami y las revisiones [2,3].' },
       { titulo: 'Citar el dato concreto', accion: 'Cuenta que en un estudio español dos pacientes tuvieron una lesión más grande a los quince días y luego se resolvieron.', porque: 'Es el dato publicado más cercano a su pregunta [1].' },
-      { titulo: 'Devolver la decisión', accion: 'Aclara que seguir o suspender depende de su examen y ofrece enviarle el artículo.', porque: 'La prescripción es del médico; el visitador informa [10].' },
+      { titulo: 'Devolver la decisión', accion: 'Aclara que seguir, suspender o reevaluar la lesión depende de su examen, y ofrece enviarle el artículo.', porque: 'La prescripción es del médico; el visitador informa [10].' },
     ],
     conclusion: 'El oftalmólogo recibe datos publicados y concretos, y la decisión sigue siendo suya.',
   },
@@ -221,10 +221,10 @@ export default {
     { error: 'Decir que el tratamiento se suspende cuando la lesión desaparece.', correccion: 'Los esquemas publicados siguen entre uno y tres meses más [2,5].' },
     { error: 'Afirmar que más concentración da mejor resultado.', correccion: 'Un estudio no halló diferencia entre 1 y 3 millones por mililitro, y con 1 hubo menos efectos adversos [2].' },
     { error: 'Prometer la resolución en un número fijo de semanas.', correccion: 'Cuatro meses es un promedio; las lesiones grandes o abultadas tardan más [4,6].' },
-    { error: 'Ocultar que el fluorouracilo cuesta menos.', correccion: 'Un estudio español lo halló más costo-efectivo como adyuvante. Decirlo da credibilidad [9].' },
+    { error: 'Ocultar que el fluorouracilo cuesta menos.', correccion: 'Un estudio español lo halló más costo-efectivo como adyuvante. Callarlo es dar información incompleta [9].' },
   ],
   comprueba: [
-    { objetivo: 1, pregunta: '¿Qué concentración tiene el colirio de este curso?', respuesta: '1 millón de unidades por mililitro: 5 millones en 5 mililitros.' },
+    { objetivo: 1, pregunta: '¿Qué concentración es la más usada en los estudios?', respuesta: '1 millón de unidades por mililitro.' },
     { objetivo: 1, pregunta: '¿Cuántas veces al día se aplica en el esquema más repetido?', respuesta: 'Cuatro veces al día.' },
     { objetivo: 2, pregunta: '¿Cuánto tarda en promedio la lesión en desaparecer?', respuesta: 'Unos cuatro meses.' },
     { objetivo: 2, pregunta: '¿Qué tumores necesitaron más tiempo de tratamiento en Filadelfia?', respuesta: 'Los abultados, frente a los planos.' },

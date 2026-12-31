@@ -80,7 +80,7 @@ export default {
       titulo: 'Qué hace magistral a un colirio',
       parrafos: [
         'En Colombia, una preparación magistral se hace para un paciente concreto, según la fórmula de su médico, y se dispensa de inmediato [3]. No se fabrica en serie ni se guarda en una bodega esperando compradores. Esa definición ya anuncia dos cosas: cada frasco empieza con una fórmula y cada frasco tiene un tiempo de uso limitado.',
-        'En los estudios publicados, el colirio de interferón alfa-2b no es un medicamento industrial: lo prepara una farmacia [8,9,10]. La literatura lo describe como un preparado que hay que elaborar, guardar en nevera y pagar a un costo alto [8,10]. El colirio de este curso lo elabora la central de mezclas de la Universidad de Antioquia como solución oftálmica estéril.',
+        'En los estudios publicados, el colirio de interferón alfa-2b no es un medicamento industrial: lo prepara una farmacia [8,9,10]. La literatura lo describe como un preparado que hay que elaborar, guardar en nevera y pagar a un costo alto [8,10]. En Colombia se elabora con fórmula médica, para un paciente concreto [3], en un establecimiento que debe seguir las Buenas Prácticas de Elaboración [4]. El resultado es una solución oftálmica estéril.',
         'Quien elabora magistrales debe cumplir las buenas prácticas de elaboración y tener un certificado del INVIMA [4]. La norma pide un área independiente para esta tarea y que se prepare solo contra una fórmula que indique cada componente y su cantidad [4]. Pide también procedimientos escritos, incluidos los de estabilidad y control microbiológico, y un registro de cada preparación [4].',
       ],
     },

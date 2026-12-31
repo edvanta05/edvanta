@@ -12,12 +12,13 @@
  * tratamiento. Los frascos de dosis múltiples de los que habla Gaw son de
  * semaglutida magistral; la clase lo dice así.
  *
- * Las fichas son las europeas. Lo que se puede afirmar en Colombia depende del
- * registro sanitario de cada producto: lo trata la unidad 4.
+ * Las fichas son las europeas. Lo aprobado en Colombia sale de dos conceptos
+ * del INVIMA, de 2025 y 2026: la dosis de 3,0 mg es solo para mayores de 18
+ * años, y en niños con diabetes la liraglutida va con metformina.
  *
  * Lucía y los profesionales de esta clase son ficticios.
  */
-import { GAW, EMA_DIABETES, EMA_PESO, GORGOJO } from './fuentes.mjs';
+import { GAW, EMA_DIABETES, EMA_PESO, INVIMA_DIABETES_2026, INVIMA_PESO_2025, GORGOJO } from './fuentes.mjs';
 import { POSOLOGIA } from './presentaciones.mjs';
 
 export default {
@@ -43,7 +44,7 @@ export default {
       tipo: 'revista', despuesDe: 4, src: '/img/clases/ajustes-de-la-titulacion-ante-efectos-gastrointestinales.webp', ancho: 786, alto: 278,
       credito: { fuente: 'Gorgojo-Martínez JJ, Mezquita-Raya P, Carretero-Gómez J, et al. J Clin Med. 2022;12(1):145, figura 4', url: 'https://doi.org/10.3390/jcm12010145', licencia: 'CC BY 4.0', cambios: 'Recorte: recuadro 2, escalada de dosis.' },
       alt: 'Recuadro de escalada de dosis con cuatro viñetas: alargar la fase actual de 2 a 4 semanas, suspender por un tiempo, volver unos días a la dosis previa y mantener una dosis menor que la máxima si el problema persiste. Un círculo a la derecha dice: si aparecen efectos gastrointestinales, ir más despacio.',
-      pie: 'Opciones del consenso de expertos cuando aparecen efectos gastrointestinales durante la escalada de dosis. La decisión es siempre del médico tratante [4].',
+      pie: 'Opciones del consenso de expertos cuando aparecen efectos gastrointestinales durante la escalada de dosis. La decisión es siempre del médico tratante [6].',
     },
   ],
   activacion: [
@@ -78,9 +79,9 @@ export default {
       titulo: 'Una molécula, dos fichas técnicas',
       parrafos: [
         'La liraglutida se presenta en solución de 6 mg por mililitro. Cada pluma precargada contiene 18 mg en 3 mililitros. Esa concentración es la misma en la ficha de diabetes tipo 2 y en la de manejo del peso [2,3]. Lo que cambia es la indicación, la dosis máxima y lo que puede entregar cada pluma.',
-        'La ficha de diabetes la indica en adultos, adolescentes y niños desde los 10 años con diabetes tipo 2 mal controlada. Siempre se usa junto con dieta y ejercicio. Puede ir sola, cuando la metformina no se tolera o está contraindicada, o sumada a otros medicamentos para la diabetes [2].',
+        'La ficha europea de diabetes la indica en adultos, adolescentes y niños desde los 10 años con diabetes tipo 2 mal controlada. Siempre se usa junto con dieta y ejercicio. Puede ir sola, cuando la metformina no se tolera o está contraindicada, o sumada a otros medicamentos para la diabetes [2]. En Colombia, el INVIMA también la aprobó desde los 10 años. En los niños va con metformina, cuando la metformina sola no bastó [4].',
         'La ficha de manejo del peso la indica en adultos junto con una dieta baja en calorías y más actividad física. Exige un índice de masa corporal de 30 o más. También sirve con un índice entre 27 y 30 si hay al menos una comorbilidad ligada al peso. Por ejemplo: prediabetes o diabetes tipo 2, hipertensión, dislipidemia o apnea obstructiva del sueño [3].',
-        'Esa misma ficha incluye adolescentes desde los 12 años con obesidad y más de 60 kilos. También incluye niños de 6 a 11 años con obesidad y al menos 45 kilos [3]. Fíjate en un detalle: una persona con diabetes tipo 2 puede entrar en la indicación de manejo del peso. Esa es la primera pista para la farmacéutica de Barranquilla.',
+        'En Colombia, el INVIMA limitó la dosis de 3,0 mg a mayores de 18 años. Dijo que no hay información suficiente de eficacia y seguridad en menores [5]. La ficha europea sí incluye menores, con criterios de obesidad y de peso [3], pero aquí ese uso no está aprobado: no lo ofrezcas. Fíjate en otro detalle: una persona con diabetes tipo 2 puede entrar en la indicación de manejo del peso. Esa es la primera pista para la farmacéutica de Barranquilla.',
       ],
     },
     {
@@ -98,16 +99,16 @@ export default {
       parrafos: [
         'En manejo del peso también se empieza con 0,6 mg al día. La dosis sube de 0,6 en 0,6 mg, con al menos una semana entre un escalón y otro. Son cuatro semanas de escalada: 0,6, 1,2, 1,8 y 2,4 mg. Después llega la dosis de mantenimiento de 3,0 mg [3].',
         'La ficha no recomienda pasar de 3,0 mg al día. Y añade una regla de tolerancia. Si un paciente no tolera el siguiente escalón durante dos semanas seguidas, se debe considerar suspender el tratamiento [3].',
-        'La regla de suspensión es la parte que más se olvida. En adultos, el tratamiento se suspende tras 12 semanas en 3,0 mg si la persona no perdió al menos el 5 % de su peso inicial. En adolescentes y niños, el umbral es otro. Se suspende y se reevalúa si no bajaron al menos el 4 % de su índice de masa corporal o de su puntaje z. Ese plazo de 12 semanas se cuenta en 3,0 mg o en la dosis máxima tolerada [3].',
-        'Para niños y adolescentes, la escalada es igual a la de adultos, hasta 3,0 mg o la dosis máxima tolerada [3]. En personas con diabetes tipo 2, la liraglutida para el peso no se combina con otro agonista del receptor de GLP-1. Además, se considera bajar la insulina o la sulfonilurea al iniciar [3].',
+        'La regla de suspensión es la parte que más se olvida. En adultos, el tratamiento se suspende tras 12 semanas en 3,0 mg si la persona no perdió al menos el 5 % de su peso inicial. Lo dicen igual la ficha europea y el INVIMA [3,5]. El plazo empieza a contar cuando la persona llega a 3,0 mg, no desde la primera inyección.',
+        'En personas con diabetes tipo 2, la liraglutida para el peso no se combina con otro agonista del receptor de GLP-1. Además, se considera bajar la insulina o la sulfonilurea al iniciar [3].',
       ],
     },
     {
       titulo: 'Cuando la titulación no sale como se planeó',
       parrafos: [
-        'Los efectos adversos más frecuentes de estos medicamentos son digestivos, y la náusea es el más común en todos los ensayos. Son algo más frecuentes en los estudios de obesidad, probablemente porque las dosis son más altas [4].',
-        'El consenso de expertos resume la regla en una frase: empezar bajo e ir despacio. Si aparecen síntomas durante la escalada, el médico puede alargar la fase actual de 2 a 4 semanas. También puede suspender por un tiempo, o volver a la dosis anterior unos días antes de subir otra vez [4].',
-        'El mismo consenso propone, si la intolerancia persiste, mantener una dosis menor que la máxima de la ficha [4]. Aquí debes ser preciso. En adultos con manejo del peso, la regla de las 12 semanas se cuenta en 3,0 mg [3]. Cómo combinar ambas cosas es una decisión clínica, no un mensaje de visita.',
+        'Los efectos adversos más frecuentes de estos medicamentos son digestivos, y la náusea es el más común en todos los ensayos. Son algo más frecuentes en los estudios de obesidad, probablemente porque las dosis son más altas [6].',
+        'El consenso de expertos resume la regla en una frase: empezar bajo e ir despacio. Si aparecen síntomas durante la escalada, el médico puede alargar la fase actual de 2 a 4 semanas. También puede suspender por un tiempo, o volver a la dosis anterior unos días antes de subir otra vez [6].',
+        'El mismo consenso propone, si la intolerancia persiste, mantener una dosis menor que la máxima de la ficha [6]. Aquí debes ser preciso. En adultos con manejo del peso, la regla de las 12 semanas se cuenta en 3,0 mg [3]. Cómo combinar ambas cosas es una decisión clínica, no un mensaje de visita.',
         'La hora de la dosis es flexible. La liraglutida se aplica una vez al día, a cualquier hora y sin relación con las comidas. Se prefiere aplicarla más o menos a la misma hora cada día. El sitio y la hora se pueden cambiar sin ajustar la dosis [2].',
         '¿Y si el paciente olvida una dosis? Si han pasado menos de 12 horas desde la hora habitual, la aplica apenas se acuerde. Si faltan menos de 12 horas para la siguiente, omite la olvidada y sigue con su horario. Nunca se aplica una dosis extra ni se sube la dosis para compensar [3]. El prospecto de diabetes da la misma regla de las 12 horas [2].',
       ],
@@ -116,7 +117,7 @@ export default {
       titulo: 'Poblaciones especiales y errores de medicación',
       parrafos: [
         'Las dos fichas coinciden en casi todo, pero no en todo. En diabetes no se ajusta la dosis por insuficiencia renal leve, moderada ni grave. Solo no se recomienda en la enfermedad renal terminal [2]. En manejo del peso, no se recomienda con una depuración de creatinina menor de 30 mililitros por minuto [3].',
-        'En insuficiencia hepática grave, ninguna de las dos se recomienda [2,3]. En manejo del peso, además, la experiencia en personas de 75 años o más es limitada y su uso no se recomienda [3].',
+        'En insuficiencia hepática grave, ninguna de las dos se recomienda [2,3]. En manejo del peso, además, la experiencia desde los 75 años es limitada: la ficha europea no la recomienda y el INVIMA pide precaución [3,5].',
         'Ahora los errores. Entre 2017 y 2022, los centros toxicológicos de Estados Unidos recibieron 5713 casos con un solo agonista del receptor de GLP-1. El 79,9 % fueron errores terapéuticos. En los casos de liraglutida, la cifra llegó al 85,6 % [1].',
         'Los errores más comunes fueron sencillos. Aplicar la dosis dos veces por descuido explicó el 29,8 %. Otra dosis incorrecta, el 21,9 %. Dosis demasiado seguidas, el 17,7 % [1]. Con liraglutida se han reportado sobredosis de hasta 72 mg, con náusea y vómito intensos e hipoglucemia grave [3].',
         'El mismo estudio advierte otro riesgo con la semaglutida de preparación magistral, que viene en frascos de dosis múltiples. La confusión entre mililitros, miligramos y unidades podría llevar a sobredosis de hasta 10 o 20 veces [1]. Por eso, cuando hables de dosis, hazlo siempre en miligramos y nombrando la indicación. Vuelve a la farmacéutica: una dosis de 3 mg en diabetes tipo 2 puede ser correcta si la indicación es el manejo del peso. Debe confirmarla con el médico.',
@@ -130,13 +131,13 @@ export default {
       columnas: ['Aspecto', 'Diabetes tipo 2', 'Manejo del peso'],
       filas: [
         ['Indicación', 'Diabetes tipo 2 mal controlada, con dieta y ejercicio [2]', 'Índice de masa corporal de 30 o más, o de 27 a 30 con comorbilidad [3]'],
-        ['Edad', 'Desde los 10 años [2]', 'Desde los 6 años, con criterios de peso [3]'],
+        ['Edad', 'Desde los 10 años; en Colombia, los niños la usan con metformina [2,4]', 'En Colombia, solo mayores de 18 años [5]. La ficha europea incluye menores [3]'],
         ['Dosis inicial', '0,6 mg al día [2]', '0,6 mg al día [3]'],
         ['Escalones', '1,2 mg y luego 1,8 mg, con al menos una semana entre ellos [2]', 'De 0,6 en 0,6 mg cada semana [3]'],
         ['Dosis máxima', '1,8 mg al día [2]', '3,0 mg al día [3]'],
         ['Regla de suspensión', 'La ficha no fija una regla por respuesta [2]', 'Adultos: menos del 5 % del peso tras 12 semanas en 3,0 mg [3]'],
       ],
-      fuente: 'Fichas técnicas europeas de la liraglutida, 2025 y 2026.',
+      fuente: 'Fichas técnicas europeas de la liraglutida y conceptos del INVIMA, 2025 y 2026.',
     },
     {
       tipo: 'clave', despuesDe: 2, variante: 'alerta', titulo: 'Dos techos distintos',
@@ -257,7 +258,7 @@ export default {
     solucion: [
       '1,2 mg una vez al día [3].',
       'En la semana 5, cuando empieza con 3,0 mg al día [3].',
-      'El médico tratante: el consenso permite alargar el escalón de 2 a 4 semanas, pero es una decisión clínica [4].',
+      'El médico tratante: el consenso permite alargar el escalón de 2 a 4 semanas, pero es una decisión clínica [6].',
     ],
   },
   caso: {
@@ -280,7 +281,7 @@ export default {
   ],
   comprueba: [
     { objetivo: 1, pregunta: '¿Qué concentración tiene la solución de liraglutida?', respuesta: '6 mg por mililitro; 18 mg en una pluma de 3 mililitros.' },
-    { objetivo: 1, pregunta: '¿Desde qué edad indica la ficha de diabetes la liraglutida?', respuesta: 'Desde los 10 años.' },
+    { objetivo: 1, pregunta: '¿Desde qué edad indica la ficha de diabetes la liraglutida?', respuesta: 'Desde los 10 años. La dosis de 3,0 mg para el peso, en Colombia, es solo para mayores de 18.' },
     { objetivo: 2, pregunta: '¿Cuántas semanas dura la escalada en manejo del peso?', respuesta: 'Cuatro semanas: 0,6, 1,2, 1,8 y 2,4 mg, antes de 3,0 mg.' },
     { objetivo: 2, pregunta: '¿Qué dosis se pueden aplicar con la pluma de diabetes?', respuesta: '0,6, 1,2 y 1,8 mg.' },
     { objetivo: 3, pregunta: '¿Cuál es la regla de suspensión en adultos con manejo del peso?', respuesta: 'Suspender si no pierden al menos el 5 % del peso inicial tras 12 semanas en 3,0 mg.' },
@@ -289,13 +290,13 @@ export default {
     { objetivo: 4, pregunta: '¿Cuál fue el error más común?', respuesta: 'Aplicar la dosis dos veces por descuido.' },
   ],
   resumen: [
-    'La misma liraglutida de 6 mg por mililitro tiene dos fichas: diabetes tipo 2 desde los 10 años y manejo del peso desde los 6 años con criterios de peso [2,3].',
+    'La misma liraglutida de 6 mg por mililitro tiene dos fichas: diabetes tipo 2, desde los 10 años, y manejo del peso, que en Colombia es solo para mayores de 18 años [2,3,5].',
     'En diabetes se empieza en 0,6 mg y se sube semanalmente a 1,2 y hasta 1,8 mg; en peso se sube de 0,6 en 0,6 mg hasta 3,0 mg [2,3].',
     'En adultos con manejo del peso se suspende si no hay al menos 5 % de pérdida tras 12 semanas en 3,0 mg [3].',
     'Una dosis olvidada se aplica o se omite según la regla de las 12 horas, y nunca se duplica [3].',
     'Cuatro de cada cinco casos reportados a centros toxicológicos fueron errores terapéuticos: hay que hablar en miligramos y por indicación [1].',
   ],
   presentaciones: POSOLOGIA,
-  referencias: [GAW, EMA_DIABETES, EMA_PESO, GORGOJO],
+  referencias: [GAW, EMA_DIABETES, EMA_PESO, INVIMA_DIABETES_2026, INVIMA_PESO_2025, GORGOJO],
   keywords: ['posología de la liraglutida', 'dosis de liraglutida', 'titulación de liraglutida', 'liraglutida 3 mg', 'liraglutida 1,8 mg', 'liraglutida para bajar de peso', 'liraglutida en diabetes tipo 2', 'dosis olvidada de liraglutida', 'errores de medicación', 'regla de suspensión', 'agonistas del receptor de GLP-1'],
 };

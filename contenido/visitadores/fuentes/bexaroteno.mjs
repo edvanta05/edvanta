@@ -30,8 +30,14 @@
  * - Contraindicaciones: España da una lista larga (b9); Estados Unidos solo dos (b10).
  * - Controles: España cada mes (b9); Estados Unidos cada ocho semanas en lípidos
  *   e hígado (b10).
- * - Anticoncepción: España desde la prueba negativa (b9); Estados Unidos desde un
- *   mes antes y con prueba de embarazo cada mes (b10).
+ * - Anticoncepción: la ficha técnica española la cuenta desde la prueba negativa (b9);
+ *   el prospecto español (b26) y Estados Unidos (b10), desde un mes antes. Estados
+ *   Unidos pide además prueba de embarazo cada mes. El curso usa lo más prudente:
+ *   un mes antes.
+ * - Fiebre: Estados Unidos pide llamar de inmediato (b10); el Instituto Nacional del
+ *   Cáncer, atención urgente (b25). El curso usa lo más prudente: atención urgente.
+ * - Ketoconazol: España dice que en teoría puede subir el bexaroteno (b9); Estados
+ *   Unidos no vio cambio en un estudio (b10).
  * - Dosis inicial: 300 mg/m² en las fichas (b9, b10); el consenso internacional
  *   de 2026 acepta empezar con 150 a 225 (b11).
  * - Tiroides: el resumen británico de 2013 dice hipotiroidismo «primario» (b13).
@@ -165,6 +171,10 @@ export const FUENTES = {
       { es: 'Ficha española: se recomiendan dos formas fiables de anticoncepción a la vez.', literal: 'se recomienda el empleo simultáneo de dos formas fiables de anticoncepción.' },
       { es: 'Ficha española: uno de los métodos debe ser no hormonal, porque podría bajar el efecto de los anticonceptivos orales.', literal: 'se recomienda el uso concomitante de un método anticonceptivo fiable no hormonal.' },
       { es: 'Ficha española: el hombre usa condón si su pareja está o puede quedar embarazada, hasta al menos un mes después de la última dosis.', literal: 'deberán usar condones durante el coito mientras estén tomando bexaroteno y por lo menos durante un mes después de la última dosis.' },
+      { es: 'Ficha española: en teoría, ketoconazol, itraconazol, claritromicina o eritromicina pueden subir el bexaroteno en sangre.', literal: 'tales como ketoconazol, itraconazol, inhibidores de las proteasas, claritromicina y eritromicina pueden producir, en teoría, un aumento de las concentraciones de bexaroteno en plasma.' },
+      { es: 'Ficha española: en teoría, rifampicina, fenitoína, dexametasona o fenobarbital pueden bajarlo.', literal: 'tales como rifampicina, fenitoína, dexametasona o fenobarbital pueden producir en teoría una reducción de las concentraciones de bexaroteno en plasma.' },
+      { es: 'Ficha española: en teoría, el jugo de pomelo (toronja) puede subir el bexaroteno en sangre.', literal: 'el zumo de pomelo puede potenciar, en teoría, las concentraciones plasmáticas de bexaroteno.' },
+      { es: 'Ficha española: también son factores de riesgo de pancreatitis el exceso de alcohol, la diabetes sin controlar y la enfermedad del conducto biliar.', literal: 'consumo excesivo de alcohol, diabetes mellitus incontrolada, afección del conducto biliar' },
       { es: 'Ficha española: quien toma bexaroteno no debe donar sangre.', literal: 'Los pacientes que estén recibiendo bexaroteno no deberán donar sangre.' },
       { es: 'Ficha española: en 109 pacientes con 300 mg/m² al día, lo más frecuente fue lípidos altos (74 %), hipotiroidismo (29 %) y colesterol alto (28 %).', literal: 'fueron hiperlipemia (principalmente triglicéridos elevados) (74%), hipotiroidismo (29%), hipercolesterolemia (28%), cefalea (27%), leucopenia (20%)' },
       { es: 'Ficha española: activa los receptores de retinoides X (RXR), que regulan cómo la célula madura, se multiplica y muere.', literal: 'dichos receptores funcionan como factores de transcripción que regulan procesos tales como diferenciación y proliferación celular, apoptosis y sensibilización a la insulina.' },
@@ -191,8 +201,11 @@ export const FUENTES = {
       { es: 'Etiqueta de Estados Unidos: con 300 mg/m² o más, cerca de 70 % tuvo triglicéridos por encima de 2,5 veces el límite normal.', literal: 'About 70% of patients with CTCL who received an initial dose of ≥300 mg/m2/day of bexarotene had fasting triglyceride levels greater than 2.5 times the upper limit of normal.' },
       { es: 'Etiqueta de Estados Unidos: el 60 % del grupo de 300 mg/m² recibió medicamentos para bajar los lípidos.', literal: 'In the 300 mg/m2/day initial dose group, 60% of patients were given lipid lowering drugs.' },
       { es: 'Etiqueta de Estados Unidos: hay que evitar gemfibrozilo con bexaroteno.', literal: 'avoid gemfibrozil use with bexarotene' },
-      { es: 'Etiqueta de Estados Unidos: bexaroteno bajó a la mitad la exposición a la atorvastatina.', literal: 'The exposure (AUC) to atorvastatin (a substrate for CYP3A4) decreased by half when atorvastatin was co-administered with bexarotene' },
+      { es: 'Etiqueta de Estados Unidos: bexaroteno, a 400 mg/m² al día, bajó a la mitad la exposición a la atorvastatina.', literal: 'The exposure (AUC) to atorvastatin (a substrate for CYP3A4) decreased by half when atorvastatin was co-administered with bexarotene (400 mg/m2 orally once daily).' },
+      { es: 'Etiqueta de Estados Unidos: en un estudio, ketoconazol no cambió el bexaroteno en sangre.', literal: 'concomitant administration of multiple doses of ketoconazole with bexarotene did not alter bexarotene plasma concentrations.' },
       { es: 'Etiqueta de Estados Unidos: hubo pancreatitis aguda en 4 pacientes con este linfoma y en 6 con otros cánceres. Un caso fue mortal.', literal: 'Acute pancreatitis, including a fatal case, has been reported in four patients with CTCL and in six patients with non-CTCL cancers treated with bexarotene' },
+      { es: 'Etiqueta de Estados Unidos: en esos casos de pancreatitis, el valor más bajo de triglicéridos fue de 770 mg/dL.', literal: 'the lowest being 770 mg/dL in one patient' },
+      { es: 'Etiqueta de Estados Unidos: quien murió por pancreatitis tenía otro cáncer, no este linfoma.', literal: 'CTCL cancer died of pancreatitis' },
       { es: 'Etiqueta de Estados Unidos: si se sospecha pancreatitis, se interrumpe y se evalúa.', literal: 'Interrupt bexarotene and evaluate if pancreatitis is suspected.' },
       { es: 'Etiqueta de Estados Unidos: el hígado se controla a la primera, segunda y cuarta semana, y luego al menos cada ocho semanas.', literal: 'monitor LFTs after one, two and four weeks of treatment initiation, and if stable, at least every eight weeks thereafter during treatment.' },
       { es: 'Etiqueta de Estados Unidos: cerca de la mitad de los tratados tiene hipotiroidismo. Es reversible y bajan la T4 y la TSH.', literal: 'Bexarotene induces hypothyroidism in about half of all patients treated by causing a reversible reduction in levels of thyroid hormone (total thyroxine [total T4]) and thyroid-stimulating hormone (TSH).' },
@@ -209,6 +222,7 @@ export const FUENTES = {
       { es: 'Etiqueta de Estados Unidos: los dos ensayos principales sumaron 152 pacientes. Fueron abiertos y se compararon con datos históricos, no con otro grupo.', literal: 'in two multicenter, open-label, historically-controlled clinical trials' },
       { es: 'Etiqueta de Estados Unidos: con 300 mg/m² al día, 1 de 62 pacientes (1,6 %) tuvo respuesta completa y 19 de 62 (30 %), parcial.', literal: 'At the initial dose of 300 mg/m2/day, 1/62 (1.6%) of patients had a complete clinical tumor response and 19/62 (30%) of patients had a partial tumor response.' },
       { es: 'Etiqueta de Estados Unidos: un ensayo posterior con 59 personas comparó dosis. Respondió el 34,5 % con 300 mg/m² y el 23,3 % con 150, según los signos de la piel.', literal: 'with respect to the CA (34.5% vs 23.3%), Physicians Global Assessment (PGA) (37.9% vs 20.0%)' },
+      { es: 'Etiqueta de Estados Unidos: en ese ensayo, con 300 mg/m² la respuesta duró una mediana de 60 a 86,5 días, según la medida.', literal: 'was 86.5 days, 72.0 days and 60.0 days respectively.' },
       { es: 'Etiqueta de Estados Unidos: en ese ensayo, nadie con 150 mg/m² tuvo triglicéridos de 800 mg/dL o más.', literal: 'Severe hypertriglyceridemia (≥800 mg/dL) was not seen in any subject in the lower dosage arm.' },
     ],
   },
@@ -237,7 +251,7 @@ export const FUENTES = {
     solo_resumen: true,
     dice: [
       { es: 'Guía europea EORTC 2023: en estadios tempranos lo más apropiado sigue siendo tratar la piel.', literal: 'skin-directed therapies are the most appropriate option for early-stage MF' },
-      { es: 'Guía europea EORTC 2023: la mayoría recibe varios tratamientos seguidos, y la respuesta a cada uno suele durar poco.', literal: 'Most patients receive multiple consecutive therapies with treatments often having a relatively short duration of response.' },
+      { es: 'Guía europea EORTC 2023: en enfermedad avanzada, la mayoría recibe varios tratamientos seguidos, y la respuesta a cada uno suele durar poco.', literal: 'Most patients receive multiple consecutive therapies with treatments often having a relatively short duration of response.' },
     ],
   },
   b13: {
@@ -319,6 +333,7 @@ export const FUENTES = {
     dice: [
       { es: 'Revisión Cochrane 2020, sobre todo de Europa, Norteamérica y Australia: reunió 20 ensayos con 1369 pacientes con micosis fungoide.', literal: 'This review includes 20 RCTs (1369 participants) covering a wide range of interventions.' },
       { es: 'Revisión Cochrane 2020: sumar bexaroteno a la fototerapia PUVA puede cambiar poco o nada la respuesta. Son 93 pacientes y la certeza es baja.', literal: 'There may be little to no difference between bexarotene plus PUVA and PUVA alone in CR (RR 1.41, 95% CI 0.71 to 2.80) and ORR (RR 0.94, 95% CI 0.61 to 1.44) (93 participants; low-certainty evidence).' },
+      { es: 'Revisión Cochrane 2020: solo un ensayo comparó PUVA más bexaroteno con PUVA sola.', literal: 'One trial comparing bexarotene plus PUVA versus PUVA alone' },
       { es: 'Revisión Cochrane 2020: falta evidencia de alta certeza para decidir el tratamiento de la micosis fungoide.', literal: 'There is a lack of high-certainty evidence to support decision making in the treatment of MF.' },
     ],
   },
@@ -329,7 +344,7 @@ export const FUENTES = {
       { es: 'Vida real en España: se revisaron 216 pacientes, 174 con micosis fungoide y 42 con Sézary, en 19 hospitales.', literal: '216 pacientes con micosis fungoide (174) o síndrome de Sézary (42) tratados con bexaroteno solo o en combinación con otras terapias en 19 hospitales universitarios de referencia en España durante 10 años.' },
       { es: 'Vida real en España: respondió el 70,3 % de los pacientes.', literal: 'La tasa de respuesta global fue del 70,3%.' },
       { es: 'Vida real en España: la respuesta fue completa en 26 % y parcial en 45 %.', literal: 'Se lograron respuestas completas y parciales en el 26% y el 45% de los pacientes, respectivamente.' },
-      { es: 'Vida real en España: la mitad de los pacientes lo tomó por más de 20,78 meses.', literal: 'La mediana de duración del tratamiento fue de 20,78 meses (1-114).' },
+      { es: 'Vida real en España: la mitad de los pacientes lo tomó por más de 20,78 meses (unos 20).', literal: 'La mediana de duración del tratamiento fue de 20,78 meses (1-114).' },
       { es: 'Vida real en España: subieron los triglicéridos en 79 % y el colesterol en 71 %, y hubo hipotiroidismo en 52 %.', literal: 'hypertriglyceridemia (79%), hypercholesterolemia (71%), and hypothyroidism (52%).' },
       { es: 'Límite: solo el 45 % recibió bexaroteno solo todo el tiempo. El resto lo combinó, así que el 70,3 % no es de bexaroteno solo.', literal: 'El 45% recibió monoterapia con bexaroteno durante todo el período de estudio' },
       { es: 'Límite: es un estudio retrospectivo y no alcanza para comparar bexaroteno solo con sus combinaciones.', literal: 'Our study is underpowered to compare the effectiveness of bexarotene monotherapy vs its combination with other therapies' },
@@ -353,6 +368,7 @@ export const FUENTES = {
     dice: [
       { es: 'Colombia, dos centros de Bogotá: 112 pacientes con micosis fungoide temprana, con edad mediana de 53 años.', literal: '112 patients diagnosed with early mycosis fungoides were included. 56.2% were male (n = 63), with a median age of 53 years' },
       { es: 'Colombia, dos centros de Bogotá: entre 2010 y 2019, la enfermedad avanzó en 9 pacientes (8 %) y murieron 14 (12,5 %).', literal: 'The global rate of disease progression was 8% (n = 9), with an overall mortality of 12.5% (n = 14).' },
+      { es: 'Colombia, dos centros de Bogotá: de las 14 muertes, 10 fueron por el linfoma.', literal: 'with 10 patients dying from lymphoma' },
       { es: 'Colombia, dos centros de Bogotá: el primer tratamiento más usado fue la fototerapia UVB de banda estrecha, en 27,7 %.', literal: 'The most common first-line treatment was NB-UVB phototherapy (27.7%; n = 31)' },
       { es: 'Límite: es retrospectivo y de dos centros. No es una cifra de todo el país.', literal: 'Its retrospective design and the lack of molecular studies for case characterization.' },
     ],
@@ -370,6 +386,22 @@ export const FUENTES = {
     url: 'https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-vitales-no-disponibles',
     dice: [
       { es: 'Colombia: si un medicamento no está en normas farmacológicas, el INVIMA revisa cada solicitud por separado.', literal: 'Se revisa cada solicitud en forma individual, incluyendo si el paciente tiene diagnóstico confirmado y si existen alternativas terapéuticas en el país.' },
+    ],
+  },
+  b25: {
+    cita: 'Instituto Nacional del Cáncer de EE. UU. Infección y neutropenia durante el tratamiento del cáncer [Internet]. Bethesda (MD): NCI [consultado el 31 de diciembre de 2026].',
+    url: 'https://www.cancer.gov/espanol/cancer/tratamiento/efectos-secundarios/infecciones',
+    dice: [
+      { es: 'Instituto Nacional del Cáncer de Estados Unidos: una fiebre de 38 °C o más es signo de infección.', literal: 'Fiebre de 100,5 °F (38 °C) o más alta' },
+      { es: 'Instituto Nacional del Cáncer de Estados Unidos: una infección durante el tratamiento del cáncer necesita atención médica urgente.', literal: 'Las infecciones durante el tratamiento del cáncer ponen en peligro su vida y debe obtener atención médica urgente.' },
+      { es: 'Instituto Nacional del Cáncer de Estados Unidos: antes de tomar algo para la fiebre se consulta, porque puede tapar un problema más grave.', literal: 'Estos medicamentos bajan la fiebre pero a veces tapan los signos de un problema más grave.' },
+    ],
+  },
+  b26: {
+    cita: 'Agencia Española de Medicamentos y Productos Sanitarios, CIMA. Prospecto: información para el usuario. Bexaroteno 75 mg cápsulas, registro 86479. Madrid: AEMPS; 2026 [consultado el 31 de diciembre de 2026].',
+    url: 'https://cima.aemps.es/cima/dochtml/p/86479/P_86479.html',
+    dice: [
+      { es: 'Prospecto español: la anticoncepción empieza un mes antes del tratamiento y sigue hasta un mes después.', literal: 'Debe emplear continuamente un sistema anticonceptivo eficaz (control de natalidad) que empezará un mes antes de iniciar el tratamiento, hasta un mes después de dejar de tomar este medicamento.' },
     ],
   },
 };

@@ -18,7 +18,7 @@ export default {
   estiloCitas: 'vancouver',
   duracion: 30,
   bienvenida: {
-    texto: 'Te damos la bienvenida a la duodécima clase del Curso de interferón alfa-2b en colirio para visitadores médicos. Es la última y es tu proyecto final. Vas a reunir todo lo que aprendiste en un plan de visita científica: a quién visitas, con qué evidencia, qué mensajes llevas, cómo pasa la revisión regulatoria y qué haces después.',
+    texto: 'Te damos la bienvenida a la duodécima clase del Curso de interferón alfa-2b en colirio para visitadores médicos. Es la última y es tu proyecto final. Vas a reunir todo lo que aprendiste en un plan de visita científica: a quién visitas, con qué evidencia, qué respuestas llevas listas, cómo pasa la revisión regulatoria y qué haces después.',
   },
   objetivo: 'Al terminar vas a poder preparar una visita de información científica sostenida en evidencia y su revisión regulatoria.',
   gancho: {
@@ -36,7 +36,7 @@ export default {
       tipo: 'revista', despuesDe: 3, src: '/img/clases/resolucion-con-gotas-frente-a-cirugia-en-un-metaanalisis.webp', ancho: 669, alto: 355,
       credito: { fuente: 'Kozma K, Dömötör ZR, Csutak A, et al. Sci Rep. 2022;12:14221, figura 2', url: 'https://doi.org/10.1038/s41598-022-18545-6', licencia: 'CC BY 4.0' },
       alt: 'Gráfico de bosque con cuatro estudios y un rombo final. Todas las líneas horizontales cruzan la línea vertical del uno.',
-      pie: 'El metaanálisis de 2022 comparó el éxito de las gotas y de la cirugía en cuatro estudios. Cada fila, en inglés, es un estudio: dos usaron interferón, uno mitomicina y otro las tres gotas. El cuadro marca el resultado y la línea, su incertidumbre. A la izquierda del uno se favorecen las gotas; a la derecha, la cirugía. Todas las líneas y el rombo final cruzan el uno. Hubo 77 éxitos en 79 pacientes con gotas y 79 en 80 con cirugía [7].',
+      pie: 'El metaanálisis de 2022 comparó el éxito de las gotas y de la cirugía en cuatro estudios. Cada fila, en inglés, es un estudio: dos usaron interferón, uno mitomicina y otro las tres gotas. El cuadro marca el resultado y la línea, su incertidumbre. A la izquierda del uno se favorecen las gotas; a la derecha, la cirugía. Todas las líneas y el rombo final cruzan el uno. Hubo 77 éxitos en 79 pacientes con gotas y 79 en 80 con cirugía; el estudio más grande solo incluyó casos tratados con éxito [7].',
     },
   ],
   activacion: [
@@ -62,7 +62,7 @@ export default {
     ramas: [
       { titulo: 'Conocer', icono: 'Users', nodos: ['Especialidad', 'Práctica', 'Dudas'] },
       { titulo: 'Evidencia', icono: 'FileSearch', nodos: ['Pocas fuentes', 'Artículos completos', 'Seis preguntas'] },
-      { titulo: 'Mensaje', icono: 'Target', nodos: ['Tres ideas', 'Equilibrio', 'Sin promesas'] },
+      { titulo: 'Mensaje', icono: 'Target', nodos: ['Solo si preguntan', 'Equilibrio', 'Sin promesas'] },
       { titulo: 'Revisión', icono: 'ShieldCheck', nodos: ['Lista de chequeo', 'Área regulatoria', 'Sin regalos'] },
       { titulo: 'Después', icono: 'CalendarClock', nodos: ['Farmacovigilancia', 'Envíos', 'Autoevaluación'] },
     ],
@@ -90,7 +90,7 @@ export default {
     {
       titulo: 'Paso 2: reúne la evidencia',
       parrafos: [
-        'Elige pocas fuentes y sólidas. Para el interferón en colirio, el núcleo puede tener cuatro piezas. La primera, el metaanálisis de 2022 frente a la cirugía [7]. La segunda, la serie de Miami, con seguimiento a cinco años [8]. La tercera, el ensayo mexicano frente a la mitomicina [9]. La cuarta, una revisión de 2025 sobre efectos adversos [12].',
+        'Elige pocas fuentes y sólidas. Para el interferón en colirio, el núcleo puede tener cuatro piezas. La primera, el metaanálisis de 2022 frente a la cirugía [7]. La segunda, la serie de Miami, con seguimiento a cinco años [8]. La tercera, el ensayo mexicano frente a la mitomicina, solo en lesiones intraepiteliales localizadas [9]. La cuarta, una revisión de 2025 sobre efectos adversos [12].',
         'A cada fuente hazle las preguntas de la unidad 3: diseño, número de pacientes, tipo de lesiones, forma de medir la resolución, tiempo de seguimiento e intereses de los autores. Anota las respuestas junto a cada dato. Así sabrás cuánto peso darle cuando lo cites.',
         'Mira la figura del metaanálisis. Cada línea es un estudio, y todas cruzan la línea vertical del uno, que marca la ausencia de diferencia [7]. El rombo final también la cruza, y es muy ancho [7]. Esa imagen dice «sin diferencias», pero también «mucha incertidumbre».',
         'Lleva los artículos completos, no un resumen hecho por la empresa. Y nunca uses un dato que no puedas mostrar con su fuente. La norma prohíbe usar mal las citas de investigaciones y las estadísticas [3].',
@@ -99,7 +99,7 @@ export default {
     {
       titulo: 'Paso 3: construye un mensaje equilibrado',
       parrafos: [
-        'Resume la visita en tres mensajes, cada uno con su cita. Por ejemplo: qué muestra la evidencia sobre la resolución, qué muestra sobre la tolerancia y cuáles son sus límites [7,8,9]. Tres ideas claras caben en una visita corta; diez no.',
+        'La visita trata de la enfermedad. Del colirio hablas solo si el médico pregunta, y para eso llevas listas tres respuestas, cada una con su cita. Por ejemplo: qué muestra la evidencia sobre la resolución, qué muestra sobre la tolerancia y cuáles son sus límites [7,8,9]. Tres ideas claras caben en una visita corta; diez no.',
         'Cada mensaje debe ser equilibrado. La norma pide información precisa, equilibrada, honesta, objetiva y completa [3]. Si dices que el colirio dio menos efectos adversos que la mitomicina, di también que es más lento y que la diferencia en efectos no fue significativa [9]. Si citas la recurrencia baja de Miami, di que es una serie retrospectiva [8].',
         'Revisa las palabras. Nada de «cura», «garantizado» ni «sin efectos adversos»: crean falsas expectativas [4]. Nada de frases que desprestigien a la mitomicina o al fluorouracilo: la norma prohíbe las comparaciones peyorativas [4]. Una revisión de 2025 propone un lugar para cada gota según la lesión y el ojo [12]. Y siempre el nombre de la molécula, no una marca.',
         'Prepara también las respuestas a las preguntas probables. Usa la tabla de la clase 11 como base y agrega las que te sugiera el paso 1. Para cada una, anota la respuesta corta y la fuente que la sostiene.',
@@ -121,7 +121,7 @@ export default {
         'Si el médico pregunta por un uso que la literatura no respalda, no improvises. Dile lo que sabes y lo que no, y anótalo como pendiente para responder por escrito [3].',
         'Después de la visita, registra qué preguntó el médico, qué respondiste y qué quedó pendiente. Envía los artículos prometidos por un canal aprobado [3]. Un compromiso cumplido en pocos días vale más que cualquier material.',
         'Por último, evalúa tu propia visita. ¿Hablaste más que el médico? ¿Algún dato salió sin cita? ¿Prometiste algo? Una revisión de 2026 describe cómo la confianza y la familiaridad crecen con cada visita repetida [11]. Esa confianza solo se sostiene si cada dato resiste la lectura del artículo original.',
-        'Con estos seis pasos, Andrés entrega su plan. No lleva folletos ni promesas. Lleva cuatro artículos, tres mensajes, una lista de preguntas probables y el formato de farmacovigilancia. Es todo lo que necesita una visita científica.',
+        'Con estos seis pasos, Andrés entrega su plan. No lleva folletos ni promesas. Lleva cuatro artículos, tres respuestas por si le preguntan por el colirio, una lista de preguntas probables y el formato de farmacovigilancia. Es todo lo que necesita una visita científica.',
       ],
     },
   ],
@@ -133,7 +133,7 @@ export default {
         { cuando: 'Semanas antes', titulo: 'Conocer al profesional', texto: 'Su especialidad, su práctica y sus dudas [2].', tono: 'normal' },
         { cuando: 'Días antes', titulo: 'Reunir la evidencia', texto: 'Pocas fuentes, evaluadas y completas [7,8,9].', tono: 'normal' },
         { cuando: 'Antes de imprimir', titulo: 'Revisión regulatoria', texto: 'El plan y la lista de chequeo van al área regulatoria [4].', tono: 'alerta' },
-        { cuando: 'Durante la visita', titulo: 'Escuchar y responder', texto: 'Tres mensajes con cita y preguntas abiertas.', tono: 'bien' },
+        { cuando: 'Durante la visita', titulo: 'Escuchar y responder', texto: 'La enfermedad y preguntas abiertas; del colirio, solo lo que pregunten.', tono: 'bien' },
         { cuando: 'El mismo día', titulo: 'Reportar', texto: 'Cualquier evento adverso va al área de farmacovigilancia [10].', tono: 'alto' },
         { cuando: 'Días después', titulo: 'Cumplir', texto: 'Enviar los artículos prometidos y registrar lo pendiente.', tono: 'bien' },
       ],
@@ -145,7 +145,7 @@ export default {
       filas: [
         ['Profesional', 'Especialidad, práctica y dudas conocidas', 'Oftalmóloga general; pregunta por el tiempo de respuesta'],
         ['Fuentes', 'Tres a cinco artículos completos y evaluados', 'Metaanálisis, serie de Miami, ensayo mexicano y revisión de 2025 [7,8,9,12]'],
-        ['Mensajes', 'Tres mensajes equilibrados con cita', 'Resolución, tolerancia y límites de la evidencia'],
+        ['Mensajes', 'Tres respuestas equilibradas con cita, por si preguntan', 'Resolución, tolerancia y límites de la evidencia'],
         ['Preguntas probables', 'Respuesta corta y fuente de cada una', 'Tiempo, carcinoma invasor y costo'],
         ['Revisión regulatoria', 'Lista de chequeo y aprobación escrita', 'Sin publicidad, sin mensajería y sin regalos [3,4,5]'],
         ['Farmacovigilancia', 'Formato y plazos a mano', 'Serios en quince días y no serios en noventa [10]'],
@@ -194,11 +194,11 @@ export default {
   ],
   ejemploResuelto: {
     titulo: 'Andrés arma sus tres mensajes',
-    enunciado: 'Con sus fuentes evaluadas, Andrés escribe tres mensajes y los pasa por revisión [4,7,9].',
+    enunciado: 'Con sus fuentes evaluadas, Andrés escribe tres mensajes, que solo dirá si le preguntan por el colirio, y los pasa por revisión [4,7,9].',
     pasos: [
       { titulo: 'Mensaje de eficacia', accion: 'Escribe: «Un metaanálisis de 2022 no encontró diferencias frente a la cirugía, con evidencia de baja calidad».', porque: 'Da el resultado y su límite en la misma frase [7].' },
       { titulo: 'Mensaje de tolerancia', accion: 'Escribe: «En un ensayo, la mitad tuvo algún efecto adverso con interferón, ninguno grave, frente a 77 de cada 100 con mitomicina».', porque: 'Es un dato verificable y aclara que no hubo efectos graves [9].' },
-      { titulo: 'Mensaje de límites', accion: 'Escribe: «Es más lento: unos 144 días frente a 59 con mitomicina».', porque: 'Decir lo que no favorece al colirio es parte del equilibrio [9].' },
+      { titulo: 'Mensaje de límites', accion: 'Escribe: «Es más lento: unos 144 días frente a 59 con mitomicina, en lesiones localizadas. Si no hay respuesta, puede ser invasora».', porque: 'Decir lo que no favorece al colirio es parte del equilibrio [9].' },
       { titulo: 'Revisión', accion: 'Envía los tres mensajes, con sus fuentes, al área regulatoria.', porque: 'La empresa responde por sus mensajes [4].' },
     ],
     conclusion: 'El área regulatoria le pide agregar al segundo mensaje que la diferencia no fue significativa. Andrés lo agrega.',
@@ -235,7 +235,7 @@ export default {
     ],
   },
   errores: [
-    { error: 'Llevar diez mensajes a una visita corta.', correccion: 'Tres mensajes con cita caben y se ajustan a cada profesional [2].' },
+    { error: 'Llevar diez mensajes a una visita corta.', correccion: 'Bastan tres respuestas con cita, y solo si el médico pregunta por el colirio [3].' },
     { error: 'Usar el resumen de la empresa en lugar del artículo.', correccion: 'Lleva los artículos completos; la norma prohíbe usar mal las citas y las estadísticas [3].' },
     { error: 'Decir de palabra lo que el área regulatoria quitó.', correccion: 'La empresa responde por sus materiales y mensajes [4].' },
     { error: 'Ofrecer un almuerzo para facilitar la visita.', correccion: 'Las dádivas a los profesionales de la salud están prohibidas [5].' },
@@ -245,14 +245,14 @@ export default {
     { objetivo: 1, pregunta: '¿Qué es una visita académica?', respuesta: 'Una visita educativa e interactiva que lleva evidencia sobre medicamentos a quienes prescriben.' },
     { objetivo: 1, pregunta: '¿Con qué se asociaron las interacciones promocionales en la revisión Cochrane de 2026?', respuesta: 'Con una prescripción probablemente menos apropiada, con más cantidad y más costo.' },
     { objetivo: 2, pregunta: '¿Qué preguntas le haces a cada fuente?', respuesta: 'Diseño, número de pacientes, tipo de lesiones, cómo midió la resolución, seguimiento e intereses de los autores.' },
-    { objetivo: 3, pregunta: '¿Cuántos mensajes conviene llevar a una visita corta?', respuesta: 'Tres, cada uno con su cita y su contexto.' },
+    { objetivo: 3, pregunta: '¿Cuántas respuestas sobre el colirio conviene llevar listas, por si el médico pregunta?', respuesta: 'Tres, cada una con su cita y su contexto.' },
     { objetivo: 4, pregunta: '¿Qué revisa la lista de chequeo?', respuesta: 'Que no haya publicidad, envíos por redes o mensajería, datos sin cita ni regalos.' },
     { objetivo: 5, pregunta: '¿En qué plazo se comunican al INVIMA los eventos adversos serios?', respuesta: 'Dentro de los quince días calendario siguientes a conocerlos.' },
   ],
   resumen: [
     'La visita académica, individual e interactiva, cambia la prescripción en muchos estudios [2].',
     'El plan empieza por conocer al profesional y la enfermedad que ve en su consulta [1,2].',
-    'La evidencia se elige con criterio y se lleva completa; los mensajes son pocos, equilibrados y con cita [3,7].',
+    'La evidencia se elige con criterio y se lleva completa; del colirio se habla solo si preguntan, con pocas respuestas, equilibradas y con cita [3,7].',
     'Nada sale sin revisión regulatoria: ni publicidad, ni mensajería, ni regalos [3,4,5].',
     'La visita termina con farmacovigilancia, envíos cumplidos y una autoevaluación honesta [10].',
   ],

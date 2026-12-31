@@ -419,7 +419,7 @@ export function htmlDeExperiencia(d) {
   const portada = htmlDeIlustraciones(d, 0, enLinea);
   const situacion = `<section id="situacion"><h2>${d.bienvenida ? 'Empecemos: ' : ''}${enLinea(d.gancho.titulo)}</h2><p>${enLinea(d.gancho.texto)}</p>${d.bienvenida ? '' : portada}</section>`;
   if (d.bienvenida) {
-    partes.push(`<section id="bienvenida"><h2>Bienvenida al curso</h2><p>${enLinea(d.bienvenida.texto)}</p>${portada}</section>`);
+    partes.push(`<section id="bienvenida"><h2>${enLinea(d.bienvenida.titulo || 'Bienvenida al curso')}</h2><p>${enLinea(d.bienvenida.texto)}</p>${portada}</section>`);
     partes.push(`<section id="objetivos"><h2>Objetivo</h2>${d.objetivo ? `<p>${enLinea(d.objetivo)}</p>` : ''}<h3>Al terminar podrás</h3>${ul(d.objetivos)}</section>`);
     partes.push(situacion, htmlDeActivacion(d, enLinea));
   } else {

@@ -20,6 +20,10 @@
  * - 5.000 UI al día supera el máximo de d8 (4.000 UI al día, Colombia) y el de
  *   d11 (4.000 UI al día, Norteamérica), pero cabe en la dosis de carga de d9
  *   (4.000 a 5.000 UI al día por 2 a 3 meses). Se cuentan las tres.
+ * - d8 no es del todo parejo: fija el máximo en 4.000 UI al día y su tabla 11 da
+ *   de 2.000 a 4.800 en mujeres posmenopáusicas. Ninguna cifra llega a 5.000.
+ * - d9, tabla 2: la carga es «si está por debajo de 12 ng/ml», pero otra nota de
+ *   la misma tabla da 2 meses de carga entre 10 y 20. Se enseña la primera.
  * - Puntos de corte: d8, d9 y d11 trabajan con 20 ng/ml; d10 dice que no hay un
  *   nivel objetivo claro para prevenir enfermedades. Van juntas. d10 no habla de
  *   quien ya tiene una indicación de tratamiento.
@@ -87,6 +91,7 @@ export const FUENTES = {
     dice: [
       { es: 'Otra concentración, 50.000 UI, tiene otra indicación en Colombia: osteoporosis posmenopáusica, y prevención y tratamiento de la deficiencia.', literal: 'Indicaciones: Tratamiento de la osteoporosis postmenopáusica, Prevención y tratamiento de la deficiencia de vitamina D.' },
       { es: 'La de 50.000 UI no es diaria: 1 cápsula a la semana por 4 a 8 semanas, y luego una al mes o según el médico.', literal: '1 cápsula semanal por 4 a 8 semanas, seguida de una capsula mensual o de acuerdo a criterio médico.' },
+      { es: 'La de 50.000 UI también es de venta con fórmula médica.', literal: 'Condición de Venta: Venta con fórmula médica' },
       { es: 'Acta de 50.000 UI: con cálculos renales hay que controlar el calcio en sangre.', literal: 'Se debe controlar la calcemia en pacientes con litiasis renal en tratamiento con vitamina D' },
       { es: 'Acta de 50.000 UI: el calcio alto puede aumentar los efectos y la toxicidad de la digoxina.', literal: 'la hipercalcemia puede potenciar los efectos y toxicidad de la digoxina.' },
       { es: 'Acta de 50.000 UI: precaución si el intestino absorbe mal, como en la enfermedad de Crohn o tras cirugía intestinal.', literal: 'como síndrome de malabsorción, enfermedad de Crohn o en resecciones quirúrgicas intestinales.' },
@@ -132,6 +137,10 @@ export const FUENTES = {
       { es: 'Ficha española: la fenitoína y los barbitúricos pueden reducir su efecto.', literal: 'El uso concomitante de anticonvulsivos (como fenitoína) o barbitúricos (y posiblemente otros medicamentos que inducen enzimas hepáticas) puede reducir el efecto de la vitamina D3' },
       { es: 'Ficha española: no se recomiendan dosis altas de vitamina D en el embarazo.', literal: 'No se recomienda el tratamiento de mujeres embarazadas con altas dosis de vitamina D.' },
       { es: 'Ficha española: la presentación de 50.000 UI no se recomienda en menores de 18 años.', literal: 'Colecalciferol no está recomendado en niños y adolescentes menores de 18 años.' },
+      { es: 'Ficha española: la forma activa también ayuda a poner calcio en el hueso y a sacarlo de él.', literal: 'la incorporación de calcio en el osteoide y la liberación de calcio desde el tejido óseo' },
+      { es: 'Ficha española: con insuficiencia renal grave, el colecalciferol no se procesa como debería.', literal: 'En pacientes con insuficiencia renal grave, la vitamina D en forma de colecalciferol no se metaboliza normalmente' },
+      { es: 'Ficha española: la rifampicina puede reducir su eficacia.', literal: 'La rifampicina puede reducir la eficacia del colecalciferol' },
+      { es: 'Ficha española: la isoniazida también puede reducirla.', literal: 'La isoniazida puede reducir la eficacia del colecalciferol' },
       { es: 'Ficha española: se interrumpe si el calcio pasa de 10,6 mg/dl en sangre o de 300 mg en orina de 24 horas en adultos.', literal: 'debería interrumpirse cuando la calcemia supere los 10,6 mg/dl (2,65 mmol/l) o si la calciuria supera los 300 mg/24 horas en adultos' },
     ],
   },
@@ -143,6 +152,10 @@ export const FUENTES = {
       { es: 'Consenso colombiano, tabla 11: adultos, 2.000 UI al día.', literal: 'Adultos 2000 UI/día.' },
       { es: 'Consenso colombiano, tabla 11: con menos de 12 ng/ml, 100.000 UI al mes por 3 a 6 meses.', literal: '100 000 UI/mes, por 3-6 meses.' },
       { es: 'Consenso colombiano: entre 12 y 20 ng/ml, dosis de mantenimiento o ajustes moderados.', literal: 'podrían abordarse con dosis de mantenimiento o ajustes moderados en el tratamiento' },
+      { es: 'Consenso colombiano, tabla 11: mujeres posmenopáusicas, de 2.000 a 4.800 UI al día.', literal: 'De 2000 a 4800 UI /día.' },
+      { es: 'Consenso colombiano: el examen sí podría considerarse en pacientes con cáncer y cirugía gastrointestinal previa.', literal: 'sí podría considerarse en pacientes oncológicos con antecedentes de cirugía gastrointestinal' },
+      { es: 'Consenso colombiano: cinco subgrupos podrían beneficiarse: cánceres de buen pronóstico, sarcopenia leve a moderada, gestantes con riesgo de preeclampsia, alto riesgo cardiovascular y mayores de 70 años.', literal: 'cinco subgrupos podrían beneficiarse de la suplementación' },
+      { es: 'Consenso colombiano: con calcio, puede reducir fracturas en mayores de 70 años que viven en instituciones y tienen menos de 12 ng/ml.', literal: 'con la suplementación de la vitamina D y calcio en personas mayores de 70 años, que viven en instituciones de cuidado a largo plazo y que presenten niveles de 25(OH) vitamina D <12 ng/ml.' },
       { es: 'Consenso colombiano, tabla 11: embarazadas, 2.000 UI al día.', literal: 'Embarazadas 2000 UI/día.' },
       { es: 'Consenso colombiano: puede ser beneficiosa en gestantes con alto riesgo de preeclampsia y deficiencia.', literal: 'la suplementación con vitamina D en gestantes con alto riesgo de preeclampsia y deficiencia de vitamina D puede ser beneficiosa' },
       { es: 'Consenso colombiano: el máximo en niños de 1 a 10 años es de 2.000 UI al día, y de 1.000 UI en menores de 1 año.', literal: '1000 UI/día para niños de 0 a 12 meses y de 2000 UI/día para niños de 1 a 10 años' },
@@ -165,6 +178,7 @@ export const FUENTES = {
       { es: 'Guía latinoamericana: sugiere suplementar cuando se identifica deficiencia, con recomendación débil.', literal: 'We suggest initiating vitamin D supplementation for the general population where deficiency is identified to maintain a 25(OH)D level above 20 ng/ml (developed, weak recommendation).' },
       { es: 'Guía latinoamericana: una dosis de carga posible es de 4.000 a 5.000 UI al día por 2 a 3 meses, y después 800 a 1.000 UI al día.', literal: '4,000 to 5,000 IU/day 2 to 3 mos‡ 800 to 1000 IU/day†' },
       { es: 'Guía latinoamericana: la carga es para niveles por debajo de 12 ng/ml, es decir, deficiencia severa.', literal: 'Use loading dose if 25(OH)D below 12 ng/ml (severe deficiency).' },
+      { es: 'Guía latinoamericana, tabla 2: la respuesta se mide a los 3 meses si se empezó con carga y a los 6 si la dosis es baja o de mantenimiento.', literal: '3 months if started at loading dose. 6 months if low or maintenance dose is used.' },
       { es: 'América Latina: el 34,76 % tenía menos de 20 ng/ml al reunir 79 estudios muy distintos entre sí. No es un dato de Colombia.', literal: 'overall prevalence of vitamin D deficiency to be 34.76% (79 studies; 95% CI [29.68–40.21]; I2 = 99%)' },
       { es: 'Límite: la guía la pagó una empresa farmacéutica, que según los autores no participó en su diseño ni desarrollo.', literal: 'had access to the document’s content but did not participate in the design or development of the project.' },
     ],
@@ -212,6 +226,9 @@ export const FUENTES = {
     dice: [
       { es: 'La intoxicación por exceso se reconoce por 25(OH)D mayor de 150 ng/ml, es decir, 375 nmol/L.', literal: 'concentrations higher than 150 ng/ml (375 nmol/l) are the hallmark of VDT due to vitamin D overdosing.' },
       { es: 'Síntomas más señalados: confusión, apatía, vómito repetido, dolor abdominal, mucha orina, mucha sed y deshidratación.', literal: 'Confusion, apathy, recurrent vomiting, abdominal pain, polyuria, polydipsia, and dehydration are the most often noted clinical symptoms of vitamin D toxicity' },
+      { es: 'La vitamina D es una prohormona que ayuda a mantener el calcio y los huesos. Su falta baja el calcio y altera la mineralización del hueso.', literal: 'Vitamin D deficiency leads to hypocalcemia and defects in bone mineralization.' },
+      { es: 'El exceso también puede dar somnolencia, confusión y, en casos extremos, coma.', literal: 'confusion, apathy, drowsiness, depression, psychosis, and in extreme cases, a stupor and coma' },
+      { es: 'En el corazón, el exceso puede causar latidos lentos e irregulares.', literal: 'bradyarrhythmias with first-degree heart block' },
       { es: 'Es rara, pero puede ser grave si no se detecta a tiempo.', literal: 'Although VDT is rare, the health effects can be serious if it is not promptly identified.' },
       { es: 'La vida media de la 25(OH)D es de 15 días, y la de la forma activa, de 15 horas.', literal: 'the half-lives of 25(OH)D and 1,25(OH)2D in the body are much shorter, at 15 days and 15 h, respectively.' },
       { es: 'La vitamina D se guarda en la grasa: en teoría, el calcio alto podría durar hasta 18 meses después de suspenderla.', literal: 'hypercalcemia due to a vitamin D overdose theoretically can last up to 18 months after the administration of vitamin D is discontinued.' },
@@ -312,6 +329,14 @@ export const FUENTES = {
       { es: 'Cochrane 2025, personas mayores en hogares de cuidado: la vitamina D probablemente reduce el número de caídas (razón de tasas de 0,63).', literal: 'probably reduces the rate of falls (RaR 0.63, 95% CI 0.46 to 0.86; I² = 72%; 5 trials; 4603 participants; moderate-certainty evidence)' },
       { es: 'Pero probablemente no cambia cuántas personas se caen (riesgo relativo de 0,99).', literal: 'probably makes little or no difference to the risk of falling (RR 0.99, 95% CI 0.90 to 1.08' },
       { es: 'Límite: eran personas con vitamina D baja que vivían en instituciones. No se extiende a todos.', literal: 'The population in these trials had low vitamin D levels.' },
+    ],
+  },  d23: {
+    cita: 'National Health Service. Colecalciferol: a form of vitamin D to treat and prevent vitamin D deficiency [Internet]. Londres: NHS; 2026 [revisado el 15 de diciembre de 2026; consultado el 31 de diciembre de 2026].',
+    url: 'https://www.nhs.uk/medicines/colecalciferol/',
+    dice: [
+      { es: 'Reino Unido: puede causar una reacción alérgica grave, con garganta o lengua hinchada, ronchas que pican o dificultad para respirar.', literal: 'a swollen throat or tongue, a raised, itchy rash or difficulty breathing' },
+      { es: 'Reino Unido: con sospecha de reacción alérgica grave se llama a emergencias.', literal: "you're taking colecalciferol and think you might be having anaphylaxis" },
+      { es: 'Reino Unido: el corazón muy rápido o que se salta un latido es un efecto grave posible.', literal: 'feeling like your heart is beating very fast or skipping a beat (arrhythmia)' },
     ],
   },
 };

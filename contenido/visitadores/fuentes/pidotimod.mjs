@@ -35,8 +35,9 @@
  *   de 2011, que podría decirlo, no está publicada en la página del INVIMA.
  * - Dosis: p9 y p10 dan 400 mg dos veces al día hasta 60 días. El esquema de
  *   15 días y luego 60 días una vez al día es de p22 (México).
- * - Comida: p9, p10, p14 y p22 dicen lejos de las comidas. p13 dice «full
- *   stomach» y queda sola contra todas: no se enseña.
+ * - Comida: p9, p10, p14 y p22 dicen lejos de las comidas. p13 se contradice:
+ *   en la farmacocinética dice «full stomach» y en la dosis recomendada, «away
+ *   from meals». Se enseña lejos de las comidas.
  * - Embarazo: en Colombia está contraindicado en todo el embarazo y en la
  *   lactancia (p3, p4). Italia lo prohíbe en el primer trimestre; China, además,
  *   lo desaconseja en todo el embarazo.
@@ -49,7 +50,16 @@
  * - Guillain-Barré: no se halló ninguna alerta. Púrpura: p9, p10 y p13.
  * - Evidencia: p15 es a favor y va siempre con sus límites. p17 es negativo, en
  *   niños sanos. p18 NO es negativo: sus autores lo dan como favorable, aunque
- *   se enfermó el 92,3 % contra el 100 %; p13 lo califica de muy baja calidad.
+ *   se enfermó el 92,3 % contra el 100 %; p13 lo califica de muy baja calidad,
+ *   dice que fue sin ciego y que el control recibió amoxicilina con clavulánico
+ *   (nada de eso está en el resumen de p18). Un autor firma desde el laboratorio
+ *   titular de la ficha p9.
+ * - p13 no es solo el ensayo que no bajó las infecciones: cita otros a favor, de
+ *   baja calidad. Las dos cosas se cuentan.
+ * - p28 (2025) es más nuevo que p13 y más favorable, pero es una votación de 39
+ *   especialistas e incluye usos que Colombia no aprueba.
+ * - p24 a p27 son las mismas páginas que k1, k6, k14 y k15 del curso para
+ *   pacientes: prospecto italiano, defensas, anafilaxia y prueba del vaso.
  * - p16 y p13 valoran grupos distintos: p16 mira todos los inmunoestimulantes.
  *   El resumen de PubMed es el de 2006;
  *   el texto en PMC ya es la actualización de 2011. Los mismos autores publicaron otra
@@ -93,6 +103,7 @@ export const FUENTES = {
       { es: 'En Colombia está contraindicado en embarazo, en lactancia y en hipersensibilidad al medicamento.', literal: 'Embarazo y lactancia, hipersensibilidad al medicamento' },
       { es: 'El registro colombiano advierte que puede interactuar con medicamentos que bloquean o estimulan la actividad de los linfocitos.', literal: 'Puede interactuar con aquellos medicamentos que bloquean o estimulan la actividad linfocítica' },
       { es: 'En Colombia, toda información científica, promocional o publicitaria debe ajustarse a las condiciones del registro sanitario.', literal: 'Toda información científica, promocional o publicitaria sobre los medicamentos deberá ser realizada con arreglo a las condiciones del Registro sanitario' },
+      { es: 'En Colombia se guarda a no más de 30 °C, en su envase y empaque original.', literal: 'Almacenar a temperatura no mayor a 30°C en su envase y empaque original' },
       { es: 'La evaluación farmacológica del pidotimod se apoyó en el Acta No. 42 de 2011 de la Comisión Revisora del INVIMA.', literal: 'Acta No. 42 del 20 de septiembre de 2011, numeral 3.1.1.12.' },
     ],
   },
@@ -164,6 +175,7 @@ export const FUENTES = {
       { es: 'La solución oral italiana tiene el colorante E 124, que puede causar reacciones alérgicas.', literal: 'rosso cocciniglia A (E 124): può causare reazioni allergiche;' },
       { es: 'En Italia se pide cautela en pacientes con síndrome de hiper-IgE.', literal: 'Nei pazienti con sindromi da iper-IgE il medicinale deve essere usato con cautel' },
       { es: 'Reacciones raras en la ficha italiana: angioedema, urticaria, dermatitis alérgica, púrpura alérgica y choque alérgico.', literal: 'Angioedema, orticaria, dermatite allergica, porpora allergica, shock allergico' },
+      { es: 'La erupción en la piel también es una reacción poco común en la ficha italiana.', literal: 'Non comuni Eruzione cutanea' },
       { es: 'Reacciones poco comunes en la ficha italiana: dolor abdominal y diarrea.', literal: 'Non comuni Dolore addominale, diarrea' },
       { es: 'Farmacocinética en la ficha italiana: por vía oral se aprovecha el 45 % de la dosis y la semivida es de 4 horas.', literal: 'biodisponibilità orale pari al 45% della dose somministrata, emivita di 4 ore' },
     ],
@@ -220,7 +232,17 @@ export const FUENTES = {
       { es: 'El consenso italiano sí acepta el pidotimod en niños seleccionados, con una recomendación positiva débil.', literal: 'Pidotimod has demonstrated a consistent likelihood of efficacy and can be recommended in selected populations of children, always considering the cost-benefit ratio (weak positive recommendation).' },
       { es: 'Límite: los ensayos son pocos, la mayoría de baja calidad y con pocos niños, según el consenso italiano.', literal: 'although the currently available RCTs are limited in number, and most of them of low quality, in limited numbers of children' },
       { es: 'Seguridad: el consenso italiano recoge un caso sospechoso de púrpura de Schönlein-Henoch y ningún otro evento grave en humanos.', literal: 'no serious adverse events were reported in human studies except for one case of suspected Henoch-Schönlein purpura' },
-      { es: 'Contradicción: este consenso dice que se toma con el estómago lleno. Las fichas de Italia, China y México dicen lo contrario.', literal: 'taken orally on a full stomach' },
+      { es: 'Contradicción: en la farmacocinética, este consenso dice que se toma con el estómago lleno. Las fichas de Italia, China y México dicen lo contrario.', literal: 'taken orally on a full stomach' },
+      { es: 'Más adelante, el mismo consenso recomienda darlo lejos de las comidas.', literal: 'to be taken in both cases away from meals' },
+      { es: 'No hay una definición acordada de infecciones respiratorias recurrentes en las publicaciones.', literal: 'there is currently no agreed definition of the term RRIs in the literature' },
+      { es: 'Las infecciones recurrentes bajan la calidad de vida del niño y de su familia, y tienen costos médicos y sociales.', literal: 'RRIs significantly reduce child and family quality of life and lead to significant medical and social costs' },
+      { es: 'El diagnóstico es de exclusión: antes se descartan otras enfermedades crónicas, como fibrosis quística e inmunodeficiencias de nacimiento.', literal: 'The diagnosis of RRIs is basically a diagnosis of exclusion of other chronic conditions, such as genetic pathologies, cystic fibrosis, congenital immunodeficiencies' },
+      { es: 'Las infecciones graves y atípicas hacen sospechar una inmunodeficiencia y piden un estudio a fondo de las defensas.', literal: 'In a child with a positive history of serious and atypical infections' },
+      { es: 'También se atienden el poco crecimiento y la diarrea crónica, que pueden señalar otra enfermedad.', literal: 'Equal attention should be paid to a history of reduced growth, chronic diarrhea' },
+      { es: 'El ensayo que no bajó las infecciones era pequeño: 55 niños repartidos en 4 grupos.', literal: '55 children with a history of RRIs were enrolled and divided into 4 groups' },
+      { es: 'Un ensayo sin ciego, en 100 niños, sí informó menos infecciones con pidotimod.', literal: 'A statistically significant reduction in the number of acute respiratory infections was observed in the children who received pidotimod, compared to the control group' },
+      { es: 'Otro ensayo, con placebo y 63 niños, también informó menos infecciones. El consenso califica esos dos estudios de baja calidad.', literal: 'A major difference between the 2 studies, both of which are of low quality' },
+      { es: 'El consenso describe el ensayo de Rusia como un estudio sin ciego y de muy baja calidad. El grupo control recibió amoxicilina con ácido clavulánico, un antibiótico.', literal: 'in an unblinded RCT of very low quality, compared 78 children with RRIs treated with pidotimod at a dose of 400 mg/day for 30 days to a control group of 79 children treated with amoxicillin-clavulanic acid' },
       { es: 'El consenso italiano recomienda las vacunas de influenza y neumococo en niños, aunque hay poca prueba específica en infecciones recurrentes.', literal: 'There is little evidence regarding the role of influenza and anti-pneumococcal vaccinations specifically for the prevention of RRIs.' },
       { es: 'El consenso italiano desaconseja con fuerza exponer al niño al humo de tabaco.', literal: 'exposure to second-hand smoke is strongly discouraged' },
       { es: 'Conflicto de interés: un laboratorio italiano ayudó a pagar la organización de las reuniones del panel. Tres autores declararon vínculos con ese laboratorio.', literal: 'financially supported by a non-conditioning contribution from Valeas Inc., Milan, Italy regarding the organization of panel meetings.' },
@@ -235,6 +257,12 @@ export const FUENTES = {
       { es: 'Mecanismo propuesto: aumenta los receptores TLR-2 y HLA-DR, que ayudan a reconocer microbios. Viene de estudios de laboratorio, en animales y en humanos.', literal: 'The administration of PDT is associated with the increased expression of Toll-like receptor (TLR) 2 and HLA-DR molecules' },
       { es: 'Límite del mecanismo: falta prueba directa de que actúe sobre los linfocitos B.', literal: 'direct evidence of activity on B cells is lacking' },
       { es: 'El consenso internacional propone darlo al menos 2 horas antes o 2 horas después de comer.', literal: 'PDT should be given at least 2 h before or 2 h after meals' },
+      { es: 'No hay consenso sobre qué niños tienen infecciones recurrentes: cada país usa criterios distintos de sitio, número y edad.', literal: 'as different countries use different criteria' },
+      { es: 'En los primeros años las defensas son inmaduras y no logran frenar todos los microbios.', literal: 'in the first years of life the immune system is immature and partially unable to defend against infectious agents' },
+      { es: 'La mayoría de los episodios son por virus.', literal: 'Most infectious episodes that occur in children with recurrent RTIs are of viral origin' },
+      { es: 'En 2020, de esos virus, solo la influenza tenía vacuna y medicamentos, según este consenso.', literal: 'vaccines and drugs are currently available only against influenza viruses' },
+      { es: 'El pidotimod se elimina por el riñón sin cambios.', literal: 'is eliminated unchanged by the kidney' },
+      { es: 'La duración del efecto no está definida con precisión.', literal: 'The duration of the effect of PDT is not precisely defined' },
       { es: 'La edad mínima autorizada es de 3 años, según el consenso internacional. Es una limitación, porque las infecciones son muy frecuentes antes de esa edad.', literal: 'PDT is licensed for children ≥3 years of age, and this is a partial limitation' },
       { es: 'El consenso internacional pide cautela y más estudios antes de incluir el pidotimod entre las medidas de prevención.', literal: 'results on PDT efficacy in RTI prevention must be interpreted with caution and that further studies are needed before PDT can be included among the measures to use' },
       { es: 'Límite: los primeros ensayos de Italia, de los años 90, tenían fallas de método importantes.', literal: 'The first studies carried out in Italy in the early 1990s generally had significant methodological limitations and cannot provide reliable results' },
@@ -286,6 +314,7 @@ export const FUENTES = {
       { es: 'A los 6 meses tuvo alguna infección el 92,3 % de los niños con pidotimod y el 100 % del grupo control (Rusia).', literal: 'ARIs had developed in 72 children (92.3%) in the main group and in 79 patients (100%) in the control group' },
       { es: 'Los autores de Rusia lo presentan como favorable, con menos recurrencia en un periodo de 3 meses.', literal: 'led to improvement/reduction in the rate of acute respiratory infection recurrence in ailing children within a 3-month period' },
       { es: 'Límite: casi todos los niños se enfermaron en los dos grupos. El resumen habla de un grupo control, no de placebo.', literal: 'a main pidotimod treatment group or a control group' },
+      { es: 'Conflicto de interés: uno de los autores firma desde el departamento científico del laboratorio titular de la ficha italiana.', literal: 'Scientific Department, Polichem SA' },
     ],
   },
   p19: {
@@ -306,6 +335,7 @@ export const FUENTES = {
     dice: [
       { es: 'Los costos sí son de Colombia: vienen de 275 pacientes hospitalizados, de estudios de neumonía y bronquiolitis.', literal: 'based on information obtained from 275 patients hospitalized' },
       { es: 'Un modelo económico para Colombia, con un horizonte de 6 meses, calculó un costo por paciente de 797 dólares con pidotimod y 1175 dólares con placebo.', literal: 'The expected annual cost per patient with PDT was US$797 (CI 95% US$794–US$801) and with placebo was US$1175 (CI 95% US$1169–US$1181).' },
+      { es: 'Contradicción: el texto llama «anual» a ese costo, pero el modelo solo mira 6 meses.', literal: 'The time horizon defined was six months.' },
       { es: 'En el modelo de Colombia, la diferencia en años de vida ajustados por calidad fue mínima: 0,95 con pidotimod y 0,94 con placebo.', literal: 'The QALYs per person estimated with PDT was 0.95 (CI 95% 0.94–0.95) and with placebo was 0.94 (CI 95% 0.94–0.94).' },
       { es: 'Límite: es un modelo, no un ensayo. El riesgo y la calidad de vida no vienen de población colombiana.', literal: 'Some inputs they do not come from Colombian population, such as risk, utilities, transition probabilities and were extracted from the literature.' },
       { es: 'Límite: la eficacia del modelo sale del metaanálisis de Niu, con sus mismos problemas de calidad.', literal: 'A total of 29 RCTs consisting of 4344 pediatric patients were included in this meta-analysis.' },
@@ -334,7 +364,8 @@ export const FUENTES = {
       { es: 'La ficha de México no permite darlo junto con un tratamiento inmunosupresor.', literal: 'No debe administrarse simultáneamente en el tratamiento inmunosupresor, ni en pacientes con hipersensibilidad conocida al producto.' },
       { es: 'La ficha de México no lo recomienda en el primer trimestre del embarazo.', literal: 'no se recomienda durante el primer trimestre del embarazo.' },
       { es: 'La ficha de México recomienda no darlo durante la lactancia.', literal: 'se recomienda no sea administrado durante la lactancia.' },
-      { es: 'La propia ficha de México dice que el mecanismo de acción se desconoce.', literal: 'Su mecanismo de acción se desconoce' },
+      { es: 'La propia ficha de México dice que el mecanismo de acción se desconoce. Supone que actúa a través de los linfocitos.', literal: 'Su mecanismo de acción se desconoce, pero se supone que actúa' },
+      { es: 'La ficha de México dice que no tiene una acción antimicrobiana propia.', literal: 'no se debe a una propiedad antimicrobiana intrínseca del Pidotimod' },
     ],
   },
   p23: {
@@ -344,6 +375,57 @@ export const FUENTES = {
     dice: [
       { es: 'Ensayo doble ciego en 13 hospitales de China, en niños de 2 a 6 años. Se diseñó para probar otro producto, y el pidotimod era el comparador.', literal: 'YPF granules were noninferior to the active control drug pidotimod oral solution' },
       { es: 'En el seguimiento de un año volvió a lo normal el 67,15 % con pidotimod y el 38,81 % con placebo.', literal: 'the proportion of RRTI returning to normal standard level was 73.13%, 67.15%, and 38.81% with YPF, pidotimod, and placebo, respectively' },
+    ],
+  },
+  p24: {
+    cita: 'Agenzia Italiana del Farmaco. Foglio illustrativo: informazioni per il paziente. Pidotimod 800 mg granulato per soluzione orale e 400 mg soluzione orale. Roma: AIFA; revisión de mayo de 2022 [consultado el 31 de diciembre de 2026].',
+    url: 'https://api.aifa.gov.it/aifa-bdf-eif-be/1.0.0/organizzazione/2513/farmaci/27633/stampati?ts=FI',
+    dice: [
+      { es: 'Prospecto italiano: si se olvida una dosis, no se toma una doble para compensar.', literal: 'Non prenda una dose doppia per compensare la dimenticanza della dose.' },
+      { es: 'Prospecto italiano: si se toma de más, se habla de inmediato con el médico.', literal: 'contatti immediatamente il suo medico' },
+      { es: 'Poco comunes, hasta 1 persona de cada 100: dolor abdominal, diarrea y erupción en la piel.', literal: 'Effetti non comuni (possono interessare fino ad 1 persona su 100)' },
+      { es: 'Sin frecuencia conocida: náuseas, vómito, dolor de cabeza, mareo, sueño, presión en el pecho, palpitaciones y fiebre, entre otros.', literal: 'Effetti non noti (la frequenza non può essere valutata sulla base dei dati disponibili)' },
+    ],
+  },
+  p25: {
+    cita: 'Respuesta inmunitaria. MedlinePlus enciclopedia médica. Bethesda (MD): Biblioteca Nacional de Medicina de EE. UU.; revisado el 20 de enero de 2026 [consultado el 31 de diciembre de 2026].',
+    url: 'https://medlineplus.gov/spanish/ency/article/000821.htm',
+    dice: [
+      { es: 'La inmunidad innata es el sistema de defensas con el que se nace. Protege contra todos los antígenos, sin distinguirlos.', literal: 'La inmunidad innata, o inespecífica, es un sistema de defensas con el cual usted nació y que lo protege contra todos los antígenos.' },
+      { es: 'La piel, el moco, la tos y el ácido del estómago son la primera línea de defensa.', literal: 'Estas barreras forman la primera línea de defensa en la respuesta inmunitaria.' },
+      { es: 'Lo que traspasa las barreras es atacado por otras partes del sistema.', literal: 'Si un antígeno traspasa estas barreras, es atacado y destruido por otras partes del sistema inmunitario.' },
+      { es: 'La inmunidad adquirida, o adaptativa, se desarrolla con la exposición a cada antígeno.', literal: 'Es la inmunidad que se desarrolla con la exposición a diversos antígenos.' },
+      { es: 'Algunas células guardan memoria y la próxima respuesta es más rápida.', literal: 'Esto permite responder más rápida y eficientemente la próxima vez' },
+      { es: 'Las vacunas provocan inmunidad adquirida sin pasar primero por la infección.', literal: 'Las vacunas funcionan provocando inmunidad adquirida sin necesidad de tener la infección primero.' },
+    ],
+  },
+  p26: {
+    cita: 'National Health Service. Anaphylaxis. Londres: NHS; revisado el 21 de junio de 2023 [consultado el 31 de diciembre de 2026].',
+    url: 'https://www.nhs.uk/conditions/anaphylaxis/',
+    dice: [
+      { es: 'Es una emergencia si se hinchan de repente los labios, la boca, la garganta o la lengua.', literal: 'your lips, mouth, throat or tongue suddenly become swollen' },
+      { es: 'Es una emergencia si cuesta respirar.', literal: 'breathing very fast or struggling to breathe' },
+      { es: 'Es una emergencia si la persona se desmaya y no despierta.', literal: 'someone faints and cannot be woken up' },
+    ],
+  },
+  p27: {
+    cita: 'National Health Service. Henoch-Schönlein purpura (HSP). Londres: NHS; revisado el 18 de octubre de 2023 [consultado el 31 de diciembre de 2026].',
+    url: 'https://www.nhs.uk/conditions/henoch-schonlein-purpura-hsp/',
+    dice: [
+      { es: 'Las manchas parecen moretones pequeños o puntos de sangre.', literal: 'The spots look like small bruises or blood spots.' },
+      { es: 'Salen sobre todo en piernas, nalgas, barriga, pecho o espalda.', literal: 'The rash usually appears on the legs, bottom, tummy, chest or back.' },
+      { es: 'Si no se borran al presionar con un vaso y la persona se siente muy mal, por ejemplo con el cuello rígido, es una emergencia.', literal: 'a rash does not fade when a glass is pressed against it and you feel very unwell' },
+      { es: 'Esas manchas pueden ser algo grave, como una meningitis.', literal: 'This could be something serious like meningitis.' },
+    ],
+  },
+  p28: {
+    cita: 'Marseglia G, Gelardi M, Marchisio P, Santus P, Ucciferri C, Ciprandi G. An Italian multidisciplinary Delphi Consensus on new insights about the clinical relevance of Pidotimod. Multidiscip Respir Med. 2025;20(1):1062. doi:10.5826/mrm.2025.1062. PMID: 41324496.',
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12732328/',
+    dice: [
+      { es: 'En 2025, un panel de especialistas italianos votó a favor del pidotimod en infecciones respiratorias recurrentes, en niños y adultos.', literal: 'All the statements obtained full agreement from the panel' },
+      { es: 'También votó a favor en usos que Colombia no aprueba, como neumonía e infección urinaria.', literal: 'combined therapy (antibiotics plus pidotimod) for pneumonia, Down syndrome, COVID-19, PFAPA, wheezing, and urinary infections' },
+      { es: 'Es una votación: 39 especialistas participaron en la segunda ronda.', literal: '39 panelists participated in the second round' },
+      { es: 'Límites que reconocen los autores: criterios arbitrarios para definir el acuerdo y escoger a los participantes, y pocos participantes.', literal: 'the arbitrary criteria to define Consensus and select participants, the lack of validated statements, and the limited number of participants' },
     ],
   },
 };

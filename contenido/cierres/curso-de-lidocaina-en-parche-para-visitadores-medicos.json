@@ -1,17 +1,89 @@
 {
   "curso": "Curso de lidocaína en parche para visitadores médicos",
   "clases": [
-    {"unidad":"Unidad 1. El dolor neuropático localizado","titulo":"Introducción al curso: el dolor neuropático localizado y su tratamiento tópico","tipo":"pregunta","situacion":"A Nohora le dio culebrilla hace un año. La piel sanó, pero en una franja del costado le arde hasta el roce de la blusa. Su médico de Chía te comenta que ella señala el dolor siempre en el mismo sitio, con la palma de la mano.","pregunta":"¿Qué te dice esa descripción sobre el tipo de dolor, y qué más preguntarías para entenderlo?"},
-    {"unidad":"Unidad 1. El dolor neuropático localizado","titulo":"Cómo se produce el dolor neuropático periférico","tipo":"propone","situacion":"En un entrenamiento de Medellín, Rodrigo compara un nervio lesionado con un cable pelado que echa chispas. A la instructora le gusta la imagen, pero le pide que incluya los canales de sodio, porque así como está no explica por qué el cable no descansa.","pregunta":"¿Cómo completarías la comparación de Rodrigo, o qué otra imagen usarías?"},
-    {"unidad":"Unidad 1. El dolor neuropático localizado","titulo":"Diagnóstico y guías de tratamiento del dolor neuropático","tipo":"responde","situacion":"Una fisiatra de Ibagué saca del cajón una guía de dolor neuropático impresa hace doce años y llena de notas. «Aquí no veo el tratamiento tópico por ninguna parte», reclama. Tú llevas en la tableta una guía más reciente.","pregunta":"¿Cómo conversarías sobre las dos guías sin descalificar la suya ni exagerar lo que dice la tuya?"},
-    {"unidad":"Unidad 2. El parche de lidocaína al 5 %","titulo":"Farmacología de la lidocaína tópica","tipo":"responde","situacion":"«Si es lidocaína, se me va a dormir todo el brazo, como cuando voy al odontólogo», le dijo un paciente a la doctora Salcedo, en Ubaté. Ella no supo bien qué contestarle y ahora te hace la misma pregunta a ti.","pregunta":"¿Qué explicación le darías a la doctora para que pueda usarla con su próximo paciente?"},
-    {"unidad":"Unidad 2. El parche de lidocaína al 5 %","titulo":"Cómo se usa el parche: aplicación, tiempos y número de parches","tipo":"propone","situacion":"Un reumatólogo de Cúcuta te cuenta que una paciente se dejó el parche puesto todo un fin de semana «para que rindiera» y después se puso varios más al lado. Él reconoce que la explicó de afán y quiere evitar que se repita.","pregunta":"¿Qué puntos de la ficha le llevarías resumidos para que pueda explicarlos en un minuto?"},
-    {"unidad":"Unidad 2. El parche de lidocaína al 5 %","titulo":"Absorción sistémica, interacciones y poblaciones especiales","tipo":"pregunta","situacion":"Un anestesiólogo de Tuluá piensa en el parche para un señor que tiene enfermedad del hígado y toma un medicamento para las arritmias. «Como es por fuera, no debe haber problema», dice. Espera que se lo confirmes.","pregunta":"¿Qué buscarías antes de responderle al anestesiólogo?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"La evidencia en neuralgia posherpética","tipo":"decide","situacion":"Tu folleto resume un estudio en neuralgia posherpética con dos palabras: «Alivio significativo». Una neuróloga de Armenia te pide la letra menuda: cuántas personas, cuántas semanas, contra qué se comparó y quién lo pagó. El artículo completo está en tu correo.","pregunta":"¿Cómo le presentarías ese estudio para que ella juzgue cuánto confiar en él?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"La evidencia en otros dolores neuropáticos localizados","tipo":"detecta","situacion":"Un deportólogo de Duitama cuenta que usa el parche en esguinces, en dolor de espalda y en neuropatía diabética, «porque dolor es dolor». Te pide un solo estudio que respalde las tres cosas para enseñárselo a sus residentes.","pregunta":"¿Qué hay por revisar en su razonamiento, y cómo atenderías la petición del estudio?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"Seguridad local y sistémica, contraindicaciones y farmacovigilancia","tipo":"prioriza","situacion":"Siete de la noche. Una enfermera de Quibdó te llama: al quitar el parche, la piel de una señora quedó roja y con ampollas. Ya la vio el médico. «Fue el adhesivo, eso no se reporta», cree ella. Tú estás en la fila del cine.","pregunta":"¿Qué harías antes de entrar a la película y qué dejarías para mañana?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"El lugar del parche frente a otros tratamientos del dolor neuropático","tipo":"debate","situacion":"Para el nuevo ciclo, Ricardo quiere abrir así: «Las pastillas para el dolor dejan al paciente como un zombi; el parche, no». Constanza prefiere mostrar qué hace bien y qué molesta de cada opción. El gerente de la regional Caribe aprobará una sola versión.","pregunta":"¿Qué versión defenderías ante el gerente, y qué frase de apertura le propondrías?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Preguntas frecuentes del médico y límites de la indicación","tipo":"decide","situacion":"En Montelíbano te reciben juntos una odontóloga y un médico general. Ella pregunta si el parche sirve dentro de la boca; él, si lo puede usar en un dolor de rodilla. Llevas la ficha, pero ninguna de las dos respuestas te la sabes con seguridad.","pregunta":"¿Qué contestarías en el momento, qué consultarías y cómo cumplirías con lo pendiente?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Proyecto final: plan de visita para el parche de lidocaína","tipo":"responde","situacion":"A tres días de la visita, el área regulatoria le devuelve a Vanessa dos de sus cuatro mensajes: uno no tiene cita y el otro habla de un dolor que no está en el registro. «Los digo de palabra y ya», te escribe por el chat.","pregunta":"¿Qué le responderías a Vanessa en ese chat?"}
+    {
+      "unidad": "Unidad 1. El dolor neuropático localizado",
+      "titulo": "Introducción al curso: el dolor neuropático localizado y su tratamiento tópico",
+      "tipo": "pregunta",
+      "situacion": "Un médico de Envigado le pide a Edilma, costurera, que señale dónde le arde. Ella pasa la mano por el costado, después por media espalda, y al final dice: «Es como por ahí, doctor, eso camina».",
+      "pregunta": "¿Qué preguntas ayudarían a saber si ese dolor es de un nervio y si es localizado?"
+    },
+    {
+      "unidad": "Unidad 1. El dolor neuropático localizado",
+      "titulo": "Cómo se produce el dolor neuropático periférico",
+      "tipo": "responde",
+      "situacion": "«Me dicen que ya sané, pero no aguanto ni la camisa», reclama don Libardo, carpintero de Chiquinquirá que tuvo un herpes zóster. Cree que nadie le cree. Su médica te pide ayuda para explicarle sin palabras raras.",
+      "pregunta": "¿Qué explicación le prestarías a la médica, en tres frases que don Libardo entienda?"
+    },
+    {
+      "unidad": "Unidad 1. El dolor neuropático localizado",
+      "titulo": "Diagnóstico y guías de tratamiento del dolor neuropático",
+      "tipo": "debate",
+      "situacion": "Dos docentes de Manizales preparan una clase sobre dolor neuropático y solo les cabe una guía en la diapositiva. Beatriz quiere poner la francesa; Orlando, la internacional de 2025. Las dos ubican el parche en lugares distintos.",
+      "pregunta": "¿A quién apoyas y cómo mostrarías a los estudiantes que las guías no coinciden?"
+    },
+    {
+      "unidad": "Unidad 2. El parche de lidocaína al 5 %",
+      "titulo": "Farmacología de la lidocaína tópica",
+      "tipo": "propone",
+      "situacion": "En un hogar geriátrico de Soledad, los parches usados van a una caneca destapada, junto a la cama. Los domingos, un bisnieto de cuatro años juega en ese rincón. «Si ya están gastados», dice la auxiliar Zulma.",
+      "pregunta": "¿Qué le explicarías a Zulma y qué rutina propondrías para botar los parches?"
+    },
+    {
+      "unidad": "Unidad 2. El parche de lidocaína al 5 %",
+      "titulo": "Cómo se usa el parche: aplicación, tiempos y número de parches",
+      "tipo": "detecta",
+      "situacion": "Una hoja pegada en la nevera de una casa de Sahagún dice: «Parche de ocho de la mañana a ocho de la noche. Otro nuevo a las nueve. Si duele mucho, cuatro. Encima, paño caliente».",
+      "pregunta": "¿Qué renglones de esa hoja te preocupan y a quién se los harías saber?"
+    },
+    {
+      "unidad": "Unidad 2. El parche de lidocaína al 5 %",
+      "titulo": "Absorción sistémica, interacciones y poblaciones especiales",
+      "tipo": "responde",
+      "situacion": "Agustín siembra papa en Ubaté y trabaja todo el día al sol con el parche puesto, a veces sobre un raspón. Su médico no le ve problema: «Tranquilo, eso casi no se absorbe».",
+      "pregunta": "¿Qué le dirías al médico para completar esa frase, sin alarmarlo ni contradecirlo de frente?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "La evidencia en neuralgia posherpética",
+      "tipo": "detecta",
+      "situacion": "Un minuto antes de enviar el boletín a todos los visitadores, Sandra lee el titular en su oficina de Bogotá: «El 34 % de los pacientes alivió su dolor con el parche». Debajo no hay nada más.",
+      "pregunta": "¿Qué le falta a ese titular para contar la historia completa de la evidencia?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "La evidencia en otros dolores neuropáticos localizados",
+      "tipo": "decide",
+      "situacion": "Una cirujana de Pereira te cuenta, contenta, que manda el parche para todas sus cicatrices dolorosas. En tu maleta va el ensayo de 363 pacientes operados, y por lo que dice, ella no lo conoce.",
+      "pregunta": "¿Qué harías con ese ensayo durante la visita para que le sirva y no suene a regaño?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "Seguridad local y sistémica, contraindicaciones y farmacovigilancia",
+      "tipo": "prioriza",
+      "situacion": "Entrando a una visita en Valledupar te llegan tres mensajes: a un paciente se le enrojeció la piel, otra dice que el parche no le hizo nada y una enfermera pregunta si sirve sobre una dermatitis.",
+      "pregunta": "¿En qué orden los atenderías, cuáles tratarías como reporte y qué datos pedirías?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "El lugar del parche frente a otros tratamientos del dolor neuropático",
+      "tipo": "debate",
+      "situacion": "Marlon quiere abrir todas sus visitas en Ibagué con una frase: «El parche tuvo menos efectos adversos que la pregabalina». Yaneth le dice que ese dato, solo, se queda cojo y puede meterlo en problemas.",
+      "pregunta": "¿A quién apoyas y cómo quedaría una apertura honesta que use ese dato?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Preguntas frecuentes del médico y límites de la indicación",
+      "tipo": "pregunta",
+      "situacion": "Don Próspero lleva cinco meses con el parche «por costumbre». En su clínica de Barrancabermeja la fórmula se renueva igual cada mes, y nadie ha anotado si el dolor cambió. Su nuevo médico te consulta.",
+      "pregunta": "¿Qué preguntas le ayudarían al médico a decidir si ese parche todavía tiene sentido?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Proyecto final: plan de visita para el parche de lidocaína",
+      "tipo": "decide",
+      "situacion": "Preparaste toda la visita sobre el ardor que queda después del herpes. Pero la dermatóloga de Apartadó te recibe así: «Yo los veo antes, con las ampollas vivas. ¿Qué me sirve de lo suyo?».",
+      "pregunta": "¿Cómo ajustarías tu plan para serle útil y dejar claro dónde no va el parche?"
+    }
   ]
 }

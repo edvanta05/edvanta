@@ -1,17 +1,89 @@
 {
   "curso": "Curso de pidotimod para visitadores médicos",
   "clases": [
-    {"unidad":"Unidad 1. Las infecciones que se repiten","titulo":"Introducción al curso: las infecciones respiratorias recurrentes","tipo":"pregunta","situacion":"En una consulta de Zipaquirá, una mamá saca el celular y muestra su lista: siete gripas desde enero. «Este niño no tiene defensas», dice. Emiliano, de tres años, entró al jardín hace unos meses y corre feliz por el consultorio.","pregunta":"¿Qué te gustaría saber de Emiliano antes de hablar de defensas, y por qué?"},
-    {"unidad":"Unidad 1. Las infecciones que se repiten","titulo":"Infecciones recurrentes en niños y adultos mayores: definición y carga","tipo":"detecta","situacion":"Preguntas en una IPS de Soacha cuántas infecciones al año son «recurrentes». Una médica da un número, otro dice que depende de la edad y el tercero responde: «Cuando la mamá se desespera». Tu material trae una sola cifra, sin fuente.","pregunta":"¿Qué le corregirías a tu material antes de volver a esa IPS?"},
-    {"unidad":"Unidad 1. Las infecciones que se repiten","titulo":"El sistema inmune y por qué se repiten las infecciones","tipo":"propone","situacion":"Para un taller en Palmira, Carolina compara la inmunidad innata con el celador de un edificio, y la adaptativa, con un detective que guarda expedientes. Alguien la interrumpe: «¿Y por qué al mismo apartamento se le meten todos los meses?».","pregunta":"¿Cómo seguirías la comparación para explicar por qué algunas personas se infectan más?"},
-    {"unidad":"Unidad 2. La molécula","titulo":"Farmacología del pidotimod: un inmunomodulador","tipo":"responde","situacion":"Un médico de Ocaña cree que el pidotimod es «un antibiótico suavecito». Piensa formularlo en lugar del antibiótico que le corresponde a un niño con una infección bacteriana. Te lo comenta con naturalidad mientras busca el recetario.","pregunta":"¿Qué le aclararías en ese momento, y con qué palabras?"},
-    {"unidad":"Unidad 2. La molécula","titulo":"Posología: fase aguda y profilaxis","tipo":"propone","situacion":"En la nevera de una casa de Rionegro hay un calendario lleno de tachones: quince días, sesenta días, «si se enferma, vuelvo a empezar». La pediatra de la familia ha visto tres calendarios así y te pide ayuda para explicar mejor las dos fases.","pregunta":"¿Qué ayuda sencilla, basada en la ficha, le llevarías a la pediatra para esas familias?"},
-    {"unidad":"Unidad 2. La molécula","titulo":"Contraindicaciones, embarazo e interacciones","tipo":"decide","situacion":"Una profesora de jardín de Tunja, con doce semanas de embarazo, le pide a su médica «eso que les dan a los niños para no enfermarse». La médica te llama en plena consulta, pone el altavoz y te pregunta por el pidotimod.","pregunta":"¿Qué dirías con la paciente escuchando, y qué le harías llegar después a la médica?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"La evidencia en infecciones respiratorias recurrentes pediátricas","tipo":"responde","situacion":"Tu empresa quiere citar un metaanálisis que favorece al pidotimod en niños. Un pediatra de Cali ya lo leyó y te muestra lo que subrayó: estudios pequeños y con métodos poco claros. «¿Y usted qué tanto le cree?», pregunta.","pregunta":"¿Qué le contestarías sobre el resultado y sobre la confianza que merece?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"La evidencia en otras poblaciones y en infección urinaria recidivante","tipo":"decide","situacion":"Una uróloga de Bucaramanga leyó el resumen de un estudio de pidotimod en infección urinaria que se repite. Quiere empezar a usarlo en sus pacientes adultas y te pide el artículo completo y «unos argumentos para convencerlas».","pregunta":"¿Qué harías con cada petición, y cómo le hablarías de lo que aún es incierto?"},
-    {"unidad":"Unidad 3. Evidencia y seguridad","titulo":"Calidad de la evidencia y análisis económico en Colombia","tipo":"pregunta","situacion":"Un comité de Bogotá recibe un análisis que concluye que el pidotimod «le ahorra plata al sistema». Marleny, la economista, pasa las hojas buscando de dónde salieron los costos y quién pagó el trabajo. El presentador pide votar ya.","pregunta":"¿Qué le preguntarías al presentador antes de votar?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Medicamentos vitales no disponibles: acceso y reglas en Colombia","tipo":"detecta","situacion":"Hernán, de mercadeo, diseña un afiche para salas de espera pediátricas: «Pidotimod, ya disponible en Colombia. Pregunte a su médico». El producto entra al país como vital no disponible. «No es publicidad, es un aviso de servicio», defiende.","pregunta":"¿Qué le revisarías al afiche y al argumento de Hernán?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Preguntas frecuentes del pediatra y límites de la indicación","tipo":"prioriza","situacion":"«¿Reemplaza la vacuna de la influenza? ¿Se lo doy a mi sobrino, que nunca se enferma? ¿Y a un bebé de meses?». Una pediatra de Riohacha dispara las tres preguntas mientras se lava las manos. Tienes hasta que se las seque.","pregunta":"¿Cuál contestarías primero, y qué harías con las otras dos?"},
-    {"unidad":"Unidad 4. Comunicación responsable con el profesional de la salud","titulo":"Proyecto final: plan de visita para el pidotimod","tipo":"debate","situacion":"Fabián y Jimena ensayan cómo cerrar la visita sobre pidotimod. Con Fabián, el pediatra promete probarlo en cinco pacientes. Con Jimena, el pediatra se queda con un artículo y una duda anotada para la próxima cita. Su tutora pide escoger un cierre.","pregunta":"¿Cuál cierre preferirías, y qué te dice cada uno sobre el propósito de la visita?"}
+    {
+      "unidad": "Unidad 1. Las infecciones que se repiten",
+      "titulo": "Introducción al curso: las infecciones respiratorias recurrentes",
+      "tipo": "responde",
+      "situacion": "En la fila de una droguería de El Espinal, una abuela cuenta feliz que a su nieto le mandaron «un antibiótico suavecito para las defensas», y muestra el pidotimod. Jairo, el regente, te mira como pidiendo ayuda.",
+      "pregunta": "¿Qué le dirías a la abuela para aclarar la confusión sin desautorizar al pediatra?"
+    },
+    {
+      "unidad": "Unidad 1. Las infecciones que se repiten",
+      "titulo": "Infecciones recurrentes en niños y adultos mayores: definición y carga",
+      "tipo": "pregunta",
+      "situacion": "«Vive enfermo», dice la mamá de Thiago, de cuatro años, en un consultorio de Funza. El pediatra le pregunta cuántas veces en el último año. Ella suspira: «Uf, doctor, todas». Y no hay nada escrito.",
+      "pregunta": "¿Qué preguntas ayudarían a convertir ese «todas» en un dato que sirva?"
+    },
+    {
+      "unidad": "Unidad 1. Las infecciones que se repiten",
+      "titulo": "El sistema inmune y por qué se repiten las infecciones",
+      "tipo": "prioriza",
+      "situacion": "Una familia de siete vive en dos cuartos en Samacá y cocina con leña. La niña tiene vacunas pendientes y tose seguido. La mamá le pidió al pediatra «algo para subirle las defensas», y él te pregunta por el pidotimod.",
+      "pregunta": "¿Qué pondrías de primero en esa conversación y en qué lugar dejarías el medicamento?"
+    },
+    {
+      "unidad": "Unidad 2. La molécula",
+      "titulo": "Farmacología del pidotimod: un inmunomodulador",
+      "tipo": "detecta",
+      "situacion": "En un entrenamiento en Itagüí, Karina resume el mecanismo: «Está demostrado que despierta las defensas del niño, como una vacuna en jarabe». El grupo aplaude. El instructor subraya dos partes de la frase en el tablero.",
+      "pregunta": "¿Qué dos partes subrayarías tú y cómo dirías la frase con honestidad?"
+    },
+    {
+      "unidad": "Unidad 2. La molécula",
+      "titulo": "Posología: fase aguda y profilaxis",
+      "tipo": "propone",
+      "situacion": "Emiliano desayuna a las seis, recibe refrigerio en el jardín a las nueve y almuerza a las doce. Con el frasco en la mano, su papá pregunta en una farmacia de Cota: «¿Y a qué hora le cabe esto?».",
+      "pregunta": "¿Qué horario propondrías consultar con el médico y qué datos debería traer la fórmula?"
+    },
+    {
+      "unidad": "Unidad 2. La molécula",
+      "titulo": "Contraindicaciones, embarazo e interacciones",
+      "tipo": "decide",
+      "situacion": "Una mamá de Jamundí, con su bebé al pecho, recibe el pidotimod de su hijo mayor. Mientras paga, comenta que ella también se va a tomar unos frasquitos, «para no contagiarme». Tú estás al lado de la regente.",
+      "pregunta": "¿Qué harías en ese momento, y por qué?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "La evidencia en infecciones respiratorias recurrentes pediátricas",
+      "tipo": "debate",
+      "situacion": "Discusión de pasillo en un hospital infantil de Cali. Mireya: «Son 29 ensayos y el resultado lo favorece, ¿qué más quieren?». Germán: «Cuente mejor cuántos estaban bien hechos». Los dos te piden opinión.",
+      "pregunta": "¿A quién apoyas y qué dato le reconocerías al otro?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "La evidencia en otras poblaciones y en infección urinaria recidivante",
+      "tipo": "responde",
+      "situacion": "Preparaste una hoja de evidencia para un pediatra de Girón. Tu supervisor tacha los renglones del asma y de los niños sanos que entran al jardín: «Ahí no nos fue bien, no te dañes la visita».",
+      "pregunta": "¿Qué le dirías a tu supervisor para defender esos renglones?"
+    },
+    {
+      "unidad": "Unidad 3. Evidencia y seguridad",
+      "titulo": "Calidad de la evidencia y análisis económico en Colombia",
+      "tipo": "detecta",
+      "situacion": "El gerente de una clínica de Montería encierra en un círculo dos cifras del modelo económico: 797 y 1.175 dólares. «Me ahorro la diferencia por cada niño. Lo pedimos para todos», anuncia en la reunión.",
+      "pregunta": "¿Qué está pasando por alto el gerente sobre el origen de esas cifras?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Medicamentos vitales no disponibles: acceso y reglas en Colombia",
+      "tipo": "propone",
+      "situacion": "Dos visitadores de la misma empresa pasaron por un consultorio de Bello. Uno dijo que el pidotimod era vital no disponible; la otra, que tenía registro. La pediatra te muestra las dos tarjetas y pregunta a cuál le cree.",
+      "pregunta": "¿Qué rutina propondrías en tu empresa para que todos respondan lo mismo y con prueba?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Preguntas frecuentes del pediatra y límites de la indicación",
+      "tipo": "responde",
+      "situacion": "Una mamá de Ipiales tiene pegada en la nevera la lista de colorantes que le caen mal a su hija alérgica. El pediatra te pregunta si el pidotimod trae alguno. Tú solo recuerdas la ficha italiana.",
+      "pregunta": "¿Qué le contestarías al pediatra en ese instante y con qué compromiso cerrarías?"
+    },
+    {
+      "unidad": "Unidad 4. Comunicación responsable con el profesional de la salud",
+      "titulo": "Proyecto final: plan de visita para el pidotimod",
+      "tipo": "decide",
+      "situacion": "Un jardín infantil de Chía te invita el sábado a hablarles a los papás «sobre las defensas». Habrá cincuenta familias, micrófono y una mesa para poner los frascos. Esa mañana también podrías visitar a un pediatra.",
+      "pregunta": "¿Qué harías con la invitación y cómo aprovecharías mejor esa mañana?"
+    }
   ]
 }
