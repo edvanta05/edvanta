@@ -1,61 +1,69 @@
-**El 15 de octubre de 2026, el Comité de Medicamentos de Uso Humano (CHMP) de la Agencia Europea de Medicamentos emitió una opinión positiva para modificar la indicación de Kyinsu, la combinación de insulina icodec y semaglutida de Novo Nordisk. La nueva redacción incluye a los adultos con diabetes tipo 2 insuficientemente controlada con insulina basal o con agonistas del receptor de GLP-1.**
+**Kyinsu, la combinación semanal de insulina icodec y semaglutida, ya puede usarse en Europa sin haber probado antes una insulina basal o un agonista de GLP-1 [1].** La Comisión Europea aprobó el cambio el 13 de noviembre de 2026. Sigue siendo para adultos con diabetes tipo 2 mal controlada y junto con antidiabéticos orales. No tiene registro en Colombia [2].
 
-## Qué cambió en la indicación
+Una pluma con dos principios activos y una sola aplicación por semana cambia la forma de titular y de equivocarse. La insulinización y los GLP-1 se trabajan en el [curso de Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes).
 
-La ficha europea de Kyinsu describía su uso en adultos con diabetes tipo 2 que no alcanzaban el control con insulina basal o con un agonista de GLP-1. La modificación aprobada por el CHMP precisa que el medicamento se usa como complemento de la dieta y el ejercicio, y además de los antidiabéticos orales, en esos mismos pacientes.
+## Qué mostró el estudio COMBINE 4
 
-En la práctica, el cambio ordena la forma de leer la indicación: Kyinsu no reemplaza a los antidiabéticos orales ni sustituye el estilo de vida, y tampoco está pensado para personas que nunca han recibido insulina basal o un agonista de GLP-1. Es una alternativa para quienes ya usan una de esas dos bases y no logran la meta.
+Participaron 485 adultos que solo tomaban pastillas y tenían una hemoglobina glicosilada de 8 % o más. Durante 40 semanas recibieron Kyinsu o insulina glargina U100 diaria [3]:
 
-## Qué es Kyinsu
+| Resultado | Kyinsu, 1 vez por semana | Glargina, 1 vez al día |
+|---|---|---|
+| Cambio en HbA1c | −3,32 puntos | −2,44 puntos |
+| Cambio de peso | −0,79 kg | +3,81 kg |
+| Hipoglucemias importantes por persona y año | 0,29 | 0,59 |
 
-Kyinsu combina dos principios activos en una sola pluma:
+Fuente de la tabla: COMBINE 4 [3]. El estudio fue abierto: todos sabían qué recibían. Y comparó dos medicamentos contra uno, así que no responde si es mejor que aplicar los dos por separado.
 
-- **Insulina icodec,** un análogo de insulina basal de acción prolongada que se aplica una vez por semana.
-- **Semaglutida,** un agonista del receptor de GLP-1 que aumenta la saciedad, retrasa el vaciamiento gástrico y mejora la secreción de insulina dependiente de la glucosa.
+## Cómo se dosifica y dónde está el riesgo
 
-Su código ATC es A10AE57 y está bajo monitorización adicional en la Unión Europea, una categoría que la EMA reserva a los medicamentos cuya seguridad se sigue con especial atención durante los primeros años de comercialización. La opinión del CHMP no publica todavía la ficha técnica completa actualizada; esa versión llegará después de la decisión de la Comisión Europea.
+- La pluma marca **pasos de dosis**. Diez pasos son 10 unidades de icodec y 0,029 mg de semaglutida [1].
+- La dosis máxima es de 350 pasos **a la semana** [1].
+- Antes de empezar se suspenden la insulina basal y cualquier otro agonista de GLP-1. Si toma una sulfonilurea, el médico valora reducirla o retirarla [1].
+- En una enfermedad aguda no se recomienda ajustar la dosis, porque el efecto dura muchos días [1].
 
-## Por qué importa esta modificación
+El error más grave es aplicar **cada día** lo que va cada semana. El segundo es sumar otra semaglutida por su cuenta para bajar de peso.
 
-La diabetes tipo 2 es una enfermedad progresiva: muchas personas empiezan con metformina, después necesitan un segundo o un tercer fármaco y, con los años, insulina basal. Cuando la insulina basal sola no basta, las guías suelen plantear intensificar el tratamiento. La combinación fija de insulina basal y un agonista de GLP-1 reduce el número de aplicaciones y de dispositivos frente a usar ambos por separado, algo que puede ayudar a la adherencia.
+## Advertencia nueva: pérdida súbita de la visión
 
-También importa para el equipo de farmacia porque obliga a revisar tres cosas antes de dispensar:
+La ficha incluye la neuropatía óptica isquémica anterior no arterítica, conocida como NAION. Con semaglutida se calcula un caso adicional por cada 10.000 personas tratadas durante un año [1]. Es rara, pero **perder la visión de repente en un ojo es una urgencia**. El INVIMA ya había informado de este riesgo en 2025 [4].
 
-1. **La indicación:** que la persona esté realmente en tratamiento con insulina basal o con un agonista de GLP-1 y siga con control insuficiente.
-2. **La educación:** la pluma semanal no se usa igual que una insulina diaria; hay que enseñar la técnica, la rotación de sitios y el manejo de dosis olvidadas.
-3. **La seguridad:** la hipoglucemia y los efectos gastrointestinales son los riesgos que más se vigilan con esta clase de combinaciones.
-
-## Una opinión no es una autorización
-
-El CHMP es el comité científico que recomienda, pero la autorización final corresponde a la Comisión Europea. Hasta que esa decisión se publique, la indicación modificada no está vigente en la Unión Europea. Este matiz es importante para asuntos regulatorios: una opinión positiva sirve para anticipar el cambio, no para anunciarlo como aprobación definitiva.
+Quien tiene retinopatía diabética necesita además seguimiento del oftalmólogo.
 
 ## Qué significa para Colombia
 
-La decisión europea no modifica el registro sanitario colombiano. En Colombia, la indicación de Kyinsu es la que conste en su registro ante el INVIMA, que se consulta en la [base de registros sanitarios](https://www.invima.gov.co/consulta-registros-sanitarios). Cualquier uso fuera de esa indicación es una decisión del equipo tratante y no una consecuencia automática de la opinión europea.
+Ni Kyinsu ni la insulina icodec sola tienen registro [2]. La semaglutida sí: Ozempic, Rybelsus y Wegovy [2]. Repase su uso en el [vademécum de semaglutida](/vademecum/semaglutida).
+
+**Prepárese para las insulinas semanales:**
+
+1. Escriba «una vez por SEMANA» y el día elegido en la etiqueta y en la fórmula.
+2. Pida al paciente que muestre todas las plumas que tiene en casa.
+3. Verifique que no haya duplicidad de GLP-1.
+4. Enseñe a reconocer una hipoglucemia y explique que puede repetirse.
+5. No haga equivalencias de dosis por su cuenta. Las unidades de una insulina semanal no se comparan con las diarias.
 
 ## Preguntas frecuentes
 
-### ¿Qué aprobó el CHMP sobre Kyinsu?
+### ¿Sirve para la diabetes tipo 1?
 
-Una opinión positiva para modificar su indicación en adultos con diabetes tipo 2 insuficientemente controlada con insulina basal o con agonistas de GLP-1, como complemento de la dieta, el ejercicio y los antidiabéticos orales.
+No está autorizada para eso. La indicación es para diabetes tipo 2 en adultos [1].
 
-### ¿Kyinsu reemplaza a los antidiabéticos orales?
+### ¿Es un medicamento para adelgazar?
 
-No. La indicación lo sitúa como un tratamiento adicional, no como sustituto de los antidiabéticos orales ni del estilo de vida.
+No. En el estudio el peso bajó menos de un kilo en promedio [3].
 
-### ¿Ya se puede prescribir con la nueva indicación en Europa?
+### ¿Se puede combinar con Ozempic?
 
-Todavía no. Falta la decisión de la Comisión Europea y la publicación de la ficha técnica actualizada.
+No. Los dos contienen semaglutida.
 
-## Fuentes primarias
+### ¿Dónde se aprende a manejar insulinas y GLP-1?
 
-- **Kyinsu - opinion on variation to marketing authorisation.** European Medicines Agency (EMA). https://www.ema.europa.eu/en/medicines/human/variation/kyinsu (consultado el 12 de noviembre de 2026).
-- **Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 October 2026.** EMA. https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2026 (consultado el 12 de noviembre de 2026).
+En el [curso de Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes): inicio y titulación de insulina, GLP-1 e hipoglucemia. Son 20 horas; cuesta COP 100.000 en los primeros 7 días y COP 143.000 después, con certificado de educación informal. Si prefiere consulta rápida, vea el [vademécum de diabetes tipo 2 y enfermedad renal crónica](/ebooks/vademecum-diabetes-tipo-2-y-enfermedad-renal-cronica).
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Guía: regulación EMA](/articulos/cursos-gratis-regulacion-ema)
-- [Curso gratuito de Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes)
-- [Monografía de semaglutida en el vademécum](/vademecum/semaglutida)
+1. European Medicines Agency (EMA). Kyinsu (insulina icodec y semaglutida): EPAR [Internet]. Ámsterdam: EMA; 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+3. Ji L, Benamar M, Mohan V, Pletsch-Borba L, Porcellati F, Wang N, et al. Once-weekly IcoSema versus once-daily insulin glargine U100 in type 2 diabetes management (COMBINE 4): an open-label, multicentre, treat-to-target, randomised, phase 3b trial. Lancet Diabetes Endocrinol. 2026;14(10):831-840. doi: [10.1016/S2213-8587(26)00136-1](https://doi.org/10.1016/S2213-8587%2826%2900136-1). PMID: [42594928](https://pubmed.ncbi.nlm.nih.gov/42594928/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Informe de seguridad No. 147-2025: riesgo de neuropatía óptica isquémica no arterial (NAION) con el uso de semaglutida [Internet]. Bogotá: INVIMA; 30 jul 2025 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/riesgo-de-neuropatia-optica-isquemica-no-arterial-naion-con-el-uso-de-semaglutida)

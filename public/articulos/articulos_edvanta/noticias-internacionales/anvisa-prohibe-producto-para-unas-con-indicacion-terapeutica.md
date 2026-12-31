@@ -1,51 +1,64 @@
-**El 21 de octubre de 2026, la Anvisa de Brasil ordenó recoger todos los productos de la empresa SDK Indústria de Cosméticos que en su etiqueta dicen ser un «regenerador de uñas» que «elimina el 99 % de los hongos y bacterias».** Los productos estaban registrados como cosméticos, pero su etiqueta les atribuía una indicación terapéutica. La medida se publicó en la Resolución 4.140 de 2026.
+**La Anvisa ordenó el 21 de octubre de 2026 recoger los productos de SDK Indústria de Cosméticos rotulados como «regenerador de uñas» que «elimina 99 % de los hongos y bacterias» [1].** Estaban inscritos como cosméticos, pero prometían tratar una enfermedad. En Colombia esa mezcla también está prohibida [2].
 
-## Lo que decidió la Anvisa
+Decidir si un producto es cosmético o medicamento es la primera pregunta de cualquier expediente. Así empieza el [curso de Asuntos Regulatorios Sanitarios ante INVIMA](/curso-de-asuntos-regulatorios-sanitarios-ante-invima).
 
-- **Empresa:** SDK Indústria de Cosméticos.
-- **Productos afectados:** todos los de la empresa con la frase «regenerador de uñas, elimina el 99 % de los hongos y bacterias» en la etiqueta.
-- **Motivo:** se regularizaron como cosméticos, pero sus etiquetas tienen indicaciones terapéuticas, algo que la ley brasileña prohíbe para ese tipo de productos.
-- **Medida:** recogida de todos los productos con esa etiqueta.
+## Dónde estuvo el problema
 
-## Cosmético o medicamento: por qué importa la diferencia
+No fue la calidad del lote ni un ingrediente: fue la frase del rótulo. La agencia dijo que los productos estaban «regularizados indebidamente como cosméticos» y que la indicación terapéutica viola su ley sanitaria [1]. La medida cubre todos los productos de la empresa que lleven esa frase, sin importar el lote.
 
-Un cosmético limpia, perfuma, protege o mejora la apariencia; no trata enfermedades. Un producto que promete eliminar hongos o bacterias está haciendo una afirmación terapéutica: para hacerla, debe demostrar eficacia y seguridad y registrarse como medicamento. Cuando un cosmético promete curar, el consumidor puede confiar en un producto que no ha demostrado nada.
+## La línea en Colombia: Decisión 833
 
-## El caso de los hongos en las uñas
+Un cosmético limpia, perfuma, protege o mejora el aspecto. **No previene, trata ni diagnostica enfermedades**, y no puede declarar indicaciones terapéuticas [2]. La regla cubre también la publicidad.
 
-La infección por hongos en las uñas (onicomicosis) es frecuente y difícil de tratar: requiere un diagnóstico correcto y tratamientos que pueden durar meses. Usar un producto sin eficacia demostrada puede retrasar el tratamiento adecuado y permitir que la infección avance.
+| Frase | Cómo se lee |
+|---|---|
+| «Fortalece la apariencia de la uña» | Función cosmética, si hay soporte |
+| «Hidrata la cutícula» | Función cosmética, si hay soporte |
+| «Elimina hongos» | Indicación terapéutica |
+| «Cura la onicomicosis» | Indicación terapéutica |
 
-## Consejos para el consumidor
+Fuente de la tabla: ejemplos propios elaborados con las definiciones de la Decisión 833 [2].
 
-- **Desconfía de los porcentajes milagrosos** en productos cosméticos.
-- **Si tienes las uñas engrosadas, amarillas o quebradizas,** consulta antes de comprar un producto.
-- **En la farmacia,** pregunta si el producto es un cosmético o un medicamento.
+## Qué sí tiene estudios para los hongos de las uñas
 
-## Qué significa para Colombia
+- **Tratamiento tópico.** Una revisión Cochrane reunió 56 estudios y 12.501 personas. La laca de ciclopirox al 8 % probablemente ayuda a eliminar el hongo, pero las tasas de curación completa con tópicos son relativamente bajas [3].
+- **Tratamiento oral.** La terbinafina logró curación clínica con más frecuencia que el placebo, con evidencia de alta calidad [4]. Requiere fórmula y puede pedir control del hígado [5].
 
-La medida aplica en Brasil. En Colombia, los cosméticos tienen un régimen propio y no pueden atribuirse propiedades terapéuticas. Su notificación sanitaria y el registro de los medicamentos se consultan en la [base del INVIMA](https://www.invima.gov.co/consulta-registros-sanitarios).
+En Colombia hay lacas con registro de medicamento: ciclopirox (Primax Laca, 2013M-0014342) y amorolfina (Loceryl, 2019M-014392-R3) [6]. La letra M del registro indica que es un medicamento. Un cosmético lleva Notificación Sanitaria Obligatoria (NSO).
+
+## Qué hacer en la farmacia y en la industria
+
+**En el mostrador:** si un producto promete matar hongos, busque su número en la consulta del INVIMA. Si es una NSO o no aparece, retírelo de la venta y repórtelo.
+
+**En la empresa:** revise el arte, la página web y lo que publican los distribuidores. Una frase agregada en redes sociales puede convertir un cosmético legal en un producto fuera de norma.
+
+**Con la persona que consulta:** no toda uña gruesa o amarilla tiene hongos. Debe ir al médico si tiene diabetes, defensas bajas o si la infección se extiende a otras uñas [5].
 
 ## Preguntas frecuentes
 
-### ¿Por qué se recogieron los productos?
+### ¿El producto brasileño se vende en Colombia?
 
-Porque estaban registrados como cosméticos pero su etiqueta prometía eliminar hongos y bacterias, una indicación terapéutica.
+La nota no menciona exportaciones [1]. No tenemos información de su venta aquí.
 
-### ¿Un cosmético puede tratar los hongos de las uñas?
+### ¿Puede un cosmético decir «antibacterial»?
 
-No. Tratar una infección es una indicación de medicamento, que requiere demostrar eficacia y seguridad.
+Depende de la función y del soporte. Si la frase sugiere tratar una infección, deja de ser cosmética. Consulte la norma antes de imprimir.
 
-### ¿Cómo sé si un producto es cosmético o medicamento en Colombia?
+### ¿Cuánto tarda en verse la mejoría de una uña con hongos?
 
-Consultando su notificación o su registro sanitario en la base de datos del INVIMA.
+Meses, porque la uña sana debe crecer desde la base. El tratamiento oral puede durar hasta seis meses [5].
 
-## Fuentes primarias
+### ¿Dónde aprendo a clasificar productos ante el INVIMA?
 
-- **Anvisa proíbe produto para unhas com indicação terapêutica.** Anvisa (Brasil). 21 de octubre de 2026. https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-proibe-produto-para-unhas-com-indicacao-terapeutica (consultado el 12 de noviembre de 2026).
+En el [curso de Asuntos Regulatorios Sanitarios ante INVIMA](/curso-de-asuntos-regulatorios-sanitarios-ante-invima): clasificación, expediente, publicidad, visitas y sanciones. Vale COP 100.000 los primeros 7 días y COP 143.000 después; el certificado es de educación informal. Para repasar los antimicóticos, está el [vademécum de antimicóticos, antivirales y antiparasitarios](/ebooks/vademecum-antimicoticos-antivirales-y-antiparasitarios).
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Guía: etiquetado y publicidad de medicamentos](/articulos/cursos-gratis-etiquetado-y-publicidad)
-- [Curso gratuito de Asuntos Regulatorios Sanitarios ante el INVIMA](/curso-de-asuntos-regulatorios-sanitarios-ante-invima)
+1. Agência Nacional de Vigilância Sanitária (Anvisa). Anvisa proíbe produto para unhas com indicação terapêutica [Internet]. Brasília: Anvisa; 21 oct 2026 [citado 31 dic 2026]. Disponible en: [gov.br](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-proibe-produto-para-unhas-com-indicacao-terapeutica)
+2. Comunidad Andina. Decisión 833 de 2018: armonización de legislaciones en materia de productos cosméticos [Internet]. Gaceta Oficial del Acuerdo de Cartagena. 26 nov 2018;(3450) [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decision_comisioncandina_dec833.htm)
+3. Foley K, Gupta AK, Versteeg S, Mays R, Villanueva E, John D. Topical and device-based treatments for fungal infections of the toenails. Cochrane Database Syst Rev. 2020;1(1):CD012093. doi: [10.1002/14651858.CD012093.pub2](https://doi.org/10.1002/14651858.CD012093.pub2). PMID: [31978269](https://pubmed.ncbi.nlm.nih.gov/31978269/).
+4. Kreijkamp-Kaspers S, Hawke K, Guo L, Kerin G, Bell-Syer SE, Magin P, et al. Oral antifungal medication for toenail onychomycosis. Cochrane Database Syst Rev. 2017;7(7):CD010031. doi: [10.1002/14651858.CD010031.pub2](https://doi.org/10.1002/14651858.CD010031.pub2). PMID: [28707751](https://pubmed.ncbi.nlm.nih.gov/28707751/).
+5. National Health Service (NHS). Fungal nail infection [Internet]. Londres: NHS; revisado el 27 mar 2024 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/fungal-nail-infection/)
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

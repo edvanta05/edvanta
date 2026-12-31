@@ -1,54 +1,72 @@
-**La Anvisa de Brasil aprobó el 5 de octubre de 2026 Elfabrio (pegunigalsidasa alfa), una terapia de reemplazo enzimático de largo plazo para adultos con enfermedad de Fabry confirmada.** La aprobación se publicó en la Resolución 3.880 de 2026.
+**La Anvisa de Brasil aprobó el 5 de octubre de 2026 Elfabrio (pegunigalsidasa alfa) para adultos con enfermedad de Fabry confirmada [1].** En Colombia ya está registrado: el INVIMA le otorgó el registro 2025MBT-0000163 el 23 de diciembre de 2025, más de nueve meses antes que Brasil [2].
 
-## Lo que aprobó la Anvisa
+Ese dato cambia el trabajo del químico farmacéutico. Con registro vigente, el medicamento se gestiona por la vía ordinaria, no como importación especial. El [curso de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos) explica cómo se evalúa en el país una proteína recombinante como esta.
 
-- **Medicamento:** Elfabrio (pegunigalsidasa alfa), solución estéril para diluir, en vial de 10 ml.
-- **Cómo se administra:** por infusión intravenosa.
-- **Para quién:** pacientes adultos con diagnóstico confirmado de enfermedad de Fabry.
-- **Cómo actúa:** reemplaza de forma prolongada a la enzima alfa-galactosidasa que falta. Ayuda a degradar la sustancia que se acumula, facilita su eliminación y contribuye a frenar el avance de los problemas cardíacos y de la falla renal.
+## Qué aprobó la Anvisa
 
-## Qué es la enfermedad de Fabry
+- **Producto:** solución estéril para diluir, en vial de 10 mL, para infusión intravenosa [1].
+- **Indicación:** terapia de reemplazo enzimático de largo plazo en adultos con diagnóstico confirmado [1].
+- **Acto:** Resolución 3.880 de 2026 [1].
 
-Es una enfermedad genética rara del grupo de las enfermedades lisosomales. Se produce por la deficiencia de la enzima alfa-galactosidasa A, lo que hace que una grasa llamada globotriaosilceramida (Gb3) se acumule en muchos tejidos. Por eso afecta a varios órganos. Según la Anvisa, sus manifestaciones incluyen:
+## Qué enfermedad trata
 
-- falla renal y enfermedad del corazón;
-- enfermedad cerebrovascular;
-- neuropatía periférica, con dolor en manos y pies, y alteraciones sensitivas;
-- pérdida de audición;
-- lesiones típicas de la piel, llamadas angioqueratomas;
-- trastornos digestivos, como diarrea y dolor abdominal.
+En la enfermedad de Fabry falta la enzima alfa-galactosidasa A y se acumula una grasa, la globotriaosilceramida, en tejidos y órganos. Puede causar falla renal, enfermedad del corazón y cerebrovascular, neuropatía, pérdida de audición, lesiones de piel y molestias digestivas [1].
 
-Como sus síntomas se parecen a los de otras enfermedades, el diagnóstico suele tardar años.
+## Qué muestra la evidencia
 
-## Por qué importa una terapia de reemplazo enzimático
+El ensayo BALANCE comparó pegunigalsidasa alfa con agalsidasa beta en 77 adultos cuya función renal venía empeorando. A los dos años, el filtrado glomerular cayó a un ritmo similar en ambos grupos: fue **no inferior**, no superior [3]. Las reacciones a la infusión leves o moderadas fueron menos frecuentes con pegunigalsidasa [3].
 
-Estas terapias aportan desde afuera la enzima que el cuerpo no produce. Son tratamientos de por vida, de alto costo y que requieren infusiones periódicas, por lo que su manejo involucra al especialista, al servicio farmacéutico y, en muchos países, a programas específicos para enfermedades raras.
+Es un estudio pequeño, algo habitual en enfermedades raras. No autoriza a decir que un producto es mejor que el otro.
 
-## Qué significa para Colombia
+## Opciones con registro vigente en Colombia
 
-La aprobación de la Anvisa aplica en Brasil. En Colombia, las enfermedades raras o huérfanas tienen un marco propio, y los medicamentos se consultan en la [base de registros del INVIMA](https://www.invima.gov.co/consulta-registros-sanitarios). Cuando un medicamento necesario no tiene registro, en algunos casos puede importarse como medicamento vital no disponible.
+| Medicamento | Principio activo | Registro INVIMA |
+|---|---|---|
+| Elfabrio | Pegunigalsidasa alfa, 2 mg/mL | 2025MBT-0000163 |
+| Fabrazyme 35 mg | Agalsidasa beta | 2015MBT-0004768-R1 |
+| Fabrazyme 5 mg | Agalsidasa beta | 2015MBT-0004771-R1 |
+| Replagal | Agalsidasa alfa | 2018MBT-0013254-R1 |
+| Galafold (cápsulas) | Migalastat | 2019M-0019525 |
+
+Fuente de la tabla: listado de medicamentos vigentes del INVIMA, consultado el 31 de diciembre de 2026 [2]. Tener registro no garantiza que haya existencias ni define la cobertura.
+
+## Qué debe revisar el químico farmacéutico
+
+1. **No intercambie enzimas por su cuenta.** Son moléculas distintas, con dosis propias. El cambio lo decide el especialista.
+2. **Prepare la infusión para una reacción.** En los estudios, cuatro pacientes tuvieron hipersensibilidad grave mediada por IgE con la primera infusión. Debe haber medidas de soporte a la mano [4].
+3. **Anote los antecedentes.** Una reacción grave previa a otra enzima exige más vigilancia [4].
+4. **Vigile el riñón.** Se describió un caso de glomerulonefritis por depósito de inmunocomplejos, con mejoría al suspender el medicamento [4].
+5. **Reporte lo que vea.** Aquí explicamos [cómo reportar un efecto adverso](/articulos/como-reportar-efecto-adverso-medicamento).
 
 ## Preguntas frecuentes
 
-### ¿Qué es Elfabrio?
+### ¿Elfabrio está aprobado en Colombia?
 
-Es pegunigalsidasa alfa, una terapia de reemplazo enzimático por infusión intravenosa para adultos con enfermedad de Fabry.
+Sí. Tiene registro sanitario vigente a nombre de Chiesi Farmaceutici desde el 23 de diciembre de 2025 [2].
 
-### ¿Qué causa la enfermedad de Fabry?
+### ¿Hay que pedirlo como medicamento vital no disponible?
 
-La deficiencia de la enzima alfa-galactosidasa A, que provoca la acumulación de Gb3 en varios órganos.
+No debería. Esa vía es para medicamentos indispensables que no están disponibles en el país o cuya cantidad no alcanza, y que no tienen sustitutos en el mercado [5]. Si el problema es de abastecimiento, documente la falta antes de cambiar de ruta.
 
-### ¿Qué órganos afecta?
+### ¿Cura la enfermedad de Fabry?
 
-Principalmente los riñones, el corazón y el sistema nervioso, además de la piel, el oído y el aparato digestivo.
+No. Reemplaza la enzima que falta. La Anvisa señala que contribuye a prevenir el avance de los problemas del corazón y del riñón [1].
 
-## Fuentes primarias
+### ¿Fabry tiene un marco especial en Colombia?
 
-- **Anvisa aprova novo medicamento para tratamento da doença de Fabry.** Anvisa (Brasil). 5 de octubre de 2026. https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-novo-medicamento-para-tratamento-da-doenca-de-fabry (consultado el 12 de noviembre de 2026).
+Las enfermedades huérfanas se reconocen como de especial interés en la Ley 1392 de 2010 [6]. El diagnóstico y el seguimiento corresponden al equipo especializado.
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+### ¿Qué formación sirve para trabajar con biológicos?
 
-## Contenido relacionado
+El [curso de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos) cubre rutas de evaluación, inmunogenicidad, estabilidad y plan de gestión de riesgo en 20 horas virtuales. Vale COP 100.000 en los primeros 7 días y COP 143.000 después, y da un certificado de educación informal. Si su tarea es traer productos sin registro, el indicado es el de [Importación de Medicamentos Vitales No Disponibles](/curso-de-medicamentos-vitales-no-disponibles).
 
-- [Curso gratuito de Importación de Medicamentos Vitales No Disponibles](/curso-de-medicamentos-vitales-no-disponibles)
-- [Curso gratuito de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos)
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
+
+## Referencias
+
+1. Agência Nacional de Vigilância Sanitária (Anvisa). Anvisa aprova novo medicamento para tratamento da doença de Fabry [Internet]. Brasília: Anvisa; 5 oct 2026 [citado 31 dic 2026]. Disponible en: [gov.br](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-novo-medicamento-para-tratamento-da-doenca-de-fabry)
+2. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+3. Wallace EL, Goker-Alpan O, Wilcox WR, Holida M, Bernat J, Longo N, et al. Head-to-head trial of pegunigalsidase alfa versus agalsidase beta in patients with Fabry disease and deteriorating renal function: results from the 2-year randomised phase III BALANCE study. J Med Genet. 2024;61(6):520-530. doi: [10.1136/jmg-2023-109445](https://doi.org/10.1136/jmg-2023-109445). PMID: [37940383](https://pubmed.ncbi.nlm.nih.gov/37940383/).
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Elfabrio 2 mg/ml concentrado para solución para perfusión (pegunigalsidasa alfa) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1231724002/FT_1231724002.html)
+5. Colombia. Ministerio de la Protección Social. Decreto 481 de 2004, por el cual se dictan normas tendientes a incentivar la oferta de medicamentos vitales no disponibles en el país [Internet]. Diario Oficial 45.466; 19 feb 2004 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0481_2004.htm)
+6. Colombia. Congreso de la República. Ley 1392 de 2010, por medio de la cual se reconocen las enfermedades huérfanas como de especial interés [Internet]. Diario Oficial 47.758; 2 jul 2010 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1392_2010.html)

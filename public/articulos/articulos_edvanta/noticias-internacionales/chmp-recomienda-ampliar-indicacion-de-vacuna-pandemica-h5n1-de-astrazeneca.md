@@ -1,58 +1,73 @@
-**El CHMP adoptó el 15 de octubre de 2026 una opinión positiva para ampliar la indicación de la vacuna pandémica H5N1 de AstraZeneca, una vacuna viva atenuada de administración nasal. La extensión cubre a niños y adolescentes desde los 12 meses hasta menos de 18 años, siempre en una situación de pandemia oficialmente declarada.**
+**La vacuna nasal H5N1 de AstraZeneca, que en Europa era solo para niños y adolescentes, ya puede usarse también en adultos si se declara una pandemia [1].** La Comisión Europea aprobó el cambio el 12 de noviembre de 2026. No es una vacuna para la gripe de cada año ni para usar hoy: es una reserva para una emergencia.
 
-## La decisión, punto por punto
+Una vacuna así se evalúa sin poder probar su eficacia contra una pandemia que aún no existe. Ese problema se trabaja en el [curso de Registro Sanitario de Vacunas](/curso-de-registro-sanitario-de-vacunas).
 
-- **Producto:** Pandemic influenza vaccine H5N1 AstraZeneca, antes Pandemic influenza vaccine H5N1 Medimmune.
-- **Titular:** AstraZeneca AB.
-- **Tipo:** vacuna viva atenuada, de administración nasal, contra el virus de influenza A(H5N1).
-- **Cepa:** virus reasortante derivado de A/Vietnam/1203/2004 (H5N1).
-- **Nuevo grupo de edad:** desde los 12 meses hasta menos de 18 años.
-- **Condición de uso:** profilaxis en una pandemia de influenza oficialmente declarada, conforme a las recomendaciones de las autoridades sanitarias.
-- **Código ATC:** J07BB03.
+## Qué cambió
 
-La vacuna ya estaba autorizada en la Unión Europea para adultos y tiene una autorización condicional, una figura que la EMA usa cuando el beneficio de la disponibilidad inmediata supera el riesgo de contar con menos datos de los habituales. También está bajo monitorización adicional.
+| | Antes | Ahora |
+|---|---|---|
+| Edad | De 12 meses a menos de 18 años | Desde 12 meses, sin límite superior |
+| Condición | Pandemia declarada oficialmente | Pandemia declarada oficialmente |
+| Dosis | 0,1 mL en cada fosa nasal, dos veces | Igual, con al menos 4 semanas entre dosis |
 
-## Qué es una vacuna pandémica y por qué tiene su propia autorización
+Fuente de la tabla: opinión del comité [2] y ficha aprobada en noviembre [1].
 
-Una vacuna pandémica no es la vacuna de la influenza estacional. La vacuna estacional se actualiza cada año con las cepas que circulan y se aplica a la población general según las recomendaciones de cada país. La vacuna pandémica, en cambio, se autoriza para un escenario en el que aparece un virus nuevo con transmisión sostenida y al que la población no tiene inmunidad.
+En menores de 12 meses **no debe usarse**, porque se han visto más hospitalizaciones y sibilancias. En mayores de 50 años los datos son limitados [1].
 
-Por eso su indicación habla de una pandemia "oficialmente declarada". Fuera de ese escenario, no se usa como una vacuna de rutina. La extensión a niños y adolescentes es relevante porque, en una pandemia, ese grupo también necesita opciones preventivas y las formulaciones nasales pueden facilitar la administración sin agujas.
+## Qué evidencia hay en adultos
 
-## Qué significa la vía nasal
+Tres estudios con 107 adultos sirvieron de base a la autorización original [3]. El resultado es curioso: después de vacunarse, casi nadie mostraba anticuerpos en sangre. Pero el sistema inmune sí había aprendido.
 
-La vacuna se aplica en la nariz, que es la puerta de entrada del virus respiratorio. Las vacunas vivas atenuadas contienen un virus debilitado que no debería causar la enfermedad en personas sanas, pero que puede estar contraindicado en personas inmunodeprimidas o con ciertas condiciones. Esa valoración corresponde al profesional de la salud y a las recomendaciones oficiales del momento.
+Se vio al aplicar más tarde otra vacuna H5N1, esta vez inactivada. Quienes habían recibido antes la nasal respondieron con una sola dosis en el 82 % de los casos. Quienes nunca la recibieron necesitaron dos dosis y respondió el 50 % [4].
 
-## Una opinión positiva no cierra el trámite
+Son grupos pequeños y miden anticuerpos, no casos evitados. Por eso la autorización sigue siendo **condicional**: la empresa debe entregar más datos durante la próxima pandemia [1].
 
-La opinión del CHMP es un paso científico. La autorización final la concede la Comisión Europea y, hasta entonces, la ampliación no forma parte de la ficha técnica vigente. Para los equipos de asuntos regulatorios, la fecha clave será la decisión de la Comisión y la publicación de la información del producto actualizada.
+## Puntos críticos para quien maneja vacunas
+
+- **Es un virus vivo atenuado.** Puede transmitirse a personas con defensas muy bajas. La ficha pide sopesar ese riesgo cuando el contacto es inevitable [1].
+- **Nunca se inyecta.** Es un aerosol nasal. Un error de vía es previsible en una campaña masiva.
+- **Alergias.** Contiene trazas de huevo y gentamicina, además de gelatina. En una pandemia podría aplicarse con equipo de reanimación a la mano [1].
+- **Aspirina en menores de 18 años.** Hay riesgo de síndrome de Reye con salicilatos [1].
+- **Frío.** Se guarda entre 2 y 8 °C, sin congelar [1].
+
+Lo más frecuente en adultos sanos fue el dolor de cabeza (37,3 %) y la congestión nasal (15,3 %) [1].
 
 ## Qué significa para Colombia
 
-Colombia no autoriza vacunas por una decisión europea. Cada vacuna necesita su registro sanitario ante el INVIMA y su inclusión en los planes y recomendaciones nacionales. La opinión del CHMP es útil como inteligencia regulatoria y para anticipar conversaciones con el regulador, pero no equivale a disponibilidad en el país.
+Entre los medicamentos con registro vigente no aparece ninguna vacuna contra H5N1. Las de influenza que encontramos son estacionales [5]. En una emergencia, el país tendría que usar rutas excepcionales, así que conviene dejar listo lo que no depende de la marca:
+
+1. Capacidad de refrigeración medida, no estimada.
+2. Un formato que registre marca, lote, vía y dosis.
+3. Entrenamiento en vía nasal para quien solo ha inyectado.
+4. Un circuito para reportar eventos después de la vacunación.
+5. Una lista de pacientes inmunosuprimidos y sus convivientes.
+
+Las bases del transporte y la conservación están en [cadena de frío de medicamentos](/articulos/cadena-de-frio-medicamentos).
 
 ## Preguntas frecuentes
 
-### ¿Para quién se amplió la vacuna H5N1 de AstraZeneca?
+### ¿Hay una pandemia de H5N1?
 
-Para niños y adolescentes desde los 12 meses hasta menos de 18 años, en una pandemia de influenza oficialmente declarada.
+La indicación solo aplica cuando la autoridad la declare. Tener la vacuna autorizada no significa que ya exista.
 
-### ¿Es la misma vacuna de la influenza estacional?
+### ¿La vacuna de la gripe estacional protege contra H5N1?
 
-No. Es una vacuna pandémica específica para H5N1, con una indicación limitada al escenario de pandemia declarada.
+No está hecha para ese virus. Aun así, sigue siendo importante para prevenir la gripe de cada temporada.
 
-### ¿Ya está autorizada con la nueva edad en Europa?
+### ¿Puede causar gripe?
 
-Todavía no. El CHMP emitió una opinión positiva; falta la decisión de la Comisión Europea.
+El virus está debilitado. Puede dar síntomas leves, como congestión o dolor de cabeza.
 
-## Fuentes primarias
+### ¿Hay formación sobre evaluación de vacunas?
 
-- **Pandemic influenza vaccine H5N1 AstraZeneca - opinion on variation to marketing authorisation.** European Medicines Agency (EMA). https://www.ema.europa.eu/en/medicines/human/variation/pandemic-influenza-vaccine-h5n1-astrazeneca-previously-pandemic-influenza-vaccine-h5n1-medimmune (consultado el 12 de noviembre de 2026).
-- **Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 October 2026.** EMA. https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2026 (consultado el 12 de noviembre de 2026).
+El [curso de Registro Sanitario de Vacunas](/curso-de-registro-sanitario-de-vacunas) aborda plataformas, liberación de lotes, uso en emergencias y vigilancia de eventos. Son 20 horas virtuales por COP 100.000 en los primeros 7 días, o COP 143.000 después, con certificado de educación informal.
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Curso gratuito de Registro Sanitario de Vacunas](/curso-de-registro-sanitario-de-vacunas)
-- [Guía: regulación EMA](/articulos/cursos-gratis-regulacion-ema)
-- [Curso gratuito de Asuntos Regulatorios Farmacéuticos en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia)
+1. European Commission. Commission implementing decision C(2026) 8234 of 12 November 2026 amending the conditional marketing authorisation for Pandemic influenza vaccine H5N1 AstraZeneca: annex I, summary of product characteristics [Internet]. Bruselas: Union Register of medicinal products; 2026 [citado 31 dic 2026]. Disponible en: [ec.europa.eu](https://ec.europa.eu/health/documents/community-register/2026/20261112171445/anx_171445_en.pdf)
+2. European Medicines Agency (EMA). Pandemic influenza vaccine H5N1 AstraZeneca: opinion on variation to marketing authorisation [Internet]. Ámsterdam: EMA; oct 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/variation/pandemic-influenza-vaccine-h5n1-astrazeneca-previously-pandemic-influenza-vaccine-h5n1-medimmune)
+3. European Medicines Agency (EMA). Pandemic influenza vaccine H5N1 AstraZeneca (vacuna antigripal viva atenuada): EPAR [Internet]. Ámsterdam: EMA; 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/pandemic-influenza-vaccine-h5n1-astrazeneca)
+4. Talaat KR, Luke CJ, Khurana S, Manischewitz J, King LR, McMahon BA, et al. A live attenuated influenza A(H5N1) vaccine induces long-term immunity in the absence of a primary antibody response. J Infect Dis. 2014;209(12):1860-9. doi: [10.1093/infdis/jiu123](https://doi.org/10.1093/infdis/jiu123). PMID: [24604819](https://pubmed.ncbi.nlm.nih.gov/24604819/).
+5. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
