@@ -103,7 +103,7 @@ En un hospital pediátrico, los errores de diez veces se debieron sobre todo a c
 
 ## ¿Qué medicamentos exigen más cuidado por la edad?
 
-La lista KIDs reúne 67 medicamentos o grupos y 10 excipientes que pueden ser inapropiados en niños [11]. Es un buen equivalente pediátrico de los criterios para personas mayores.
+La lista KIDs, en su segunda edición de 2025, reúne 39 medicamentos o grupos y 10 excipientes que pueden ser inapropiados en niños [11]. Es un buen equivalente pediátrico de los criterios para personas mayores.
 
 **Tabla 3.** Ejemplos.
 
@@ -223,7 +223,7 @@ Este contenido es educativo y está dirigido a profesionales y estudiantes de la
 8. Schwartz GJ, Muñoz A, Schneider MF, Mak RH, Kaskel F, Warady BA, et al. New equations to estimate GFR in children with CKD. J Am Soc Nephrol. 2009;20(3):629-37. doi: [10.1681/ASN.2008030287](https://doi.org/10.1681/ASN.2008030287). PMID: [19158356](https://pubmed.ncbi.nlm.nih.gov/19158356/).
 9. Doherty C, Mc Donnell C. Tenfold medication errors: 5 years' experience at a university-affiliated pediatric hospital. Pediatrics. 2012;129(5):916-24. doi: [10.1542/peds.2011-2526](https://doi.org/10.1542/peds.2011-2526). PMID: [22473367](https://pubmed.ncbi.nlm.nih.gov/22473367/).
 10. Kaushal R, Bates DW, Abramson EL, Soukup JR, Goldmann DA. Unit-based clinical pharmacists' prevention of serious medication errors in pediatric inpatients. Am J Health Syst Pharm. 2008;65(13):1254-60. doi: [10.2146/ajhp070522](https://doi.org/10.2146/ajhp070522). PMID: [18574016](https://pubmed.ncbi.nlm.nih.gov/18574016/).
-11. Meyers RS, Thackray J, Matson KL, McPherson C, Lubsch L, Hellinga RC, et al. Key Potentially Inappropriate Drugs in Pediatrics: The KIDs List. J Pediatr Pharmacol Ther. 2020;25(3):175-191. doi: [10.5863/1551-6776-25.3.175](https://doi.org/10.5863/1551-6776-25.3.175). PMID: [32265601](https://pubmed.ncbi.nlm.nih.gov/32265601/).
+11. McPherson C, Meyers RS, Thackray J, Stutzman DL, Mills KP, Said SJ, et al. Pediatric Pharmacy Association 2025 KIDs List of Key Potentially Inappropriate Drugs in Pediatrics. J Pediatr Pharmacol Ther. 2025;30(4):422-439. doi: [10.5863/JPPT-25-00061](https://doi.org/10.5863/JPPT-25-00061). PMID: [40821415](https://pubmed.ncbi.nlm.nih.gov/40821415/).
 12. Cipro (ciprofloxacin): prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; versión de marzo de 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0)
 13. Andrade SRA, Santos PANM, Andrade PHS, da Silva WB. Unlicensed and off-label prescription of drugs to children in primary health care: A systematic review. J Evid Based Med. 2020;13(4):292-300. doi: [10.1111/jebm.12402](https://doi.org/10.1111/jebm.12402). PMID: [33047516](https://pubmed.ncbi.nlm.nih.gov/33047516/).
 14. Shehab N, Lewis CL, Streetman DD, Donn SM. Exposure to the pharmaceutical excipients benzyl alcohol and propylene glycol among critically ill neonates. Pediatr Crit Care Med. 2009;10(2):256-9. doi: [10.1097/PCC.0b013e31819a383c](https://doi.org/10.1097/PCC.0b013e31819a383c). PMID: [19188870](https://pubmed.ncbi.nlm.nih.gov/19188870/).

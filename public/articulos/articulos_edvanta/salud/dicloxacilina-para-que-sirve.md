@@ -151,7 +151,7 @@ La ficha técnica no describe una interacción con el alcohol, pero beber puede 
 7. Oganesyan A, Sivesind T, Dellavalle R. From the Cochrane Library: Interventions for Cellulitis and Erysipelas. JMIR Dermatol. 2022;5(3):e37888. doi: [10.2196/37888](https://doi.org/10.2196/37888). PMID: [37632897](https://pubmed.ncbi.nlm.nih.gov/37632897/).
 8. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
 9. Pottegård A, Broe A, Stage TB, Brøsen K, Hallas J, Damkier P. Use of Dicloxacillin and Risk of Pregnancy among Users of Oral Contraceptives. Basic Clin Pharmacol Toxicol. 2018;123(3):288-293. doi: [10.1111/bcpt.13000](https://doi.org/10.1111/bcpt.13000). PMID: [29504695](https://pubmed.ncbi.nlm.nih.gov/29504695/).
-10. . Dicloxacillin. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000871](https://pubmed.ncbi.nlm.nih.gov/30000871/).
+10. Dicloxacillin. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000871](https://pubmed.ncbi.nlm.nih.gov/30000871/).
 
 ## Sobre este artículo
 

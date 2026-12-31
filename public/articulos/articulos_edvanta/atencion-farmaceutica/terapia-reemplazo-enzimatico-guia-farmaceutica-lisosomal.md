@@ -130,7 +130,7 @@ La mayoría de los pacientes con Fabry formó anticuerpos contra la agalsidasa b
 |---|---|---|
 | Gaucher tipo 1 | Sangre, tamaño de bazo e hígado, hueso, y también fatiga, calidad de vida y participación social [19] | Las metas son individuales |
 | Fabry | Riñón, corazón y sistema nervioso, con evaluación completa antes de empezar [20] | Conviene empezar temprano; con daño renal extenso la respuesta puede ser menor [3] |
-| Pompe de inicio tardío | Función muscular y respiratoria cada seis meses [21] | Sin estabilidad tras dos años, y con reacciones que no se logran controlar, los expertos plantean suspender |
+| Pompe de inicio tardío | Función muscular y respiratoria cada 6 a 12 meses [21] | Sin estabilidad tras dos años, y con reacciones que no se logran controlar, los expertos plantean suspender |
 
 En estas enfermedades, **estar estable puede ser un buen resultado.** Dígaselo al paciente con sus propias cifras. Muchos abandonan porque esperaban sentirse mejor.
 

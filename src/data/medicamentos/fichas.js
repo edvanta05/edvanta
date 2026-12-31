@@ -83,7 +83,7 @@ formoterol|Formoterol|Agonista beta-2 de larga acción|Asma y EPOC, siempre con 
 salmeterol|Salmeterol|Agonista beta-2 de larga acción|Asma y EPOC, siempre con corticoide en asma.|No usar solo en asma; temblor; palpitaciones.|Temblor; palpitaciones; cefalea.
 tiotropio|Tiotropio|Anticolinérgico de larga acción|EPOC y asma en casos seleccionados.|Sequedad de boca; glaucoma; retención urinaria.|Sequedad de boca; tos; retención urinaria.
 umeclidinio|Umeclidinio|Anticolinérgico de larga acción|Enfermedad pulmonar obstructiva crónica.|Sequedad de boca; glaucoma; retención urinaria.|Sequedad de boca; tos; retención urinaria.
-ipratropio|Ipratropio|Anticolinérgico de corta acción|Crisis de asma y EPOC.|Glaucoma; retención urinaria; sequedad.|Sequedad de boca; tos; irritación.
+ipratropio|Ipratropio|Anticolinérgico de corta acción|EPOC, como tratamiento de mantenimiento. No se usa solo en un ataque.|Glaucoma; retención urinaria; sequedad.|Sequedad de boca; tos; irritación.
 roflumilast|Roflumilast|Inhibidor de PDE4|EPOC con bronquitis crónica y exacerbaciones.|Pérdida de peso; digestivo; salud mental.|Diarrea; náuseas; pérdida de peso.
 omalizumab|Omalizumab|Anticuerpo anti-IgE|Asma alérgica grave y urticaria crónica.|Reacciones alérgicas; uso especializado.|Reacciones locales; anafilaxia rara; cefalea.
 dupilumab|Dupilumab|Anticuerpo anti-IL-4/IL-13|Asma grave, dermatitis atópica y poliposis nasal.|Uso especializado; conjuntivitis; reacciones locales.|Conjuntivitis; reacciones locales; cefalea.
@@ -96,7 +96,7 @@ misoprostol|Misoprostol|Análogo de prostaglandina|Prevención de úlcera por AI
 granisetron|Granisetrón|Antiemético 5-HT3|Náuseas y vómito por quimioterapia.|QT; estreñimiento; uso especializado.|Estreñimiento; cefalea; elevación de enzimas.
 trimebutina|Trimebutina|Modulador de la motilidad|Síndrome de intestino irritable y molestias digestivas.|Embarazo; obstrucción intestinal; somnolencia.|Sequedad de boca; somnolencia; náuseas.
 mebeverina|Mebeverina|Antiespasmódico|Síndrome de intestino irritable.|Embarazo; obstrucción; no usar en niños pequeños.|Sequedad de boca; mareo; náuseas.
-rifaximina|Rifaximina|Antibiótico intestinal|Sobrecrecimiento bacteriano y colon irritable seleccionado.|Embarazo; diarrea; resistencia.|Flatulencia; dolor abdominal; náuseas.
+rifaximina|Rifaximina|Antibiótico intestinal|Algunas infecciones del intestino y amonio alto en la sangre por enfermedad del hígado.|Embarazo; diarrea; resistencia.|Flatulencia; dolor abdominal; náuseas.
 mesalazina|Mesalazina|Aminosalicilato|Colitis ulcerosa y enfermedad inflamatoria intestinal.|Función renal; alergia a salicilatos; embarazo.|Dolor abdominal; diarrea; cefalea.
 sulfasalazina|Sulfasalazina|Aminosalicilato|Colitis ulcerosa y artritis inflamatoria.|Alergia a sulfas; función renal; embarazo.|Náuseas; erupción; alteraciones sanguíneas.
 acido-ursodesoxicolico|Ácido ursodesoxicólico|Ácido biliar|Colestasis y enfermedades hepáticas seleccionadas.|Diarrea; control hepático; embarazo.|Diarrea; náuseas; prurito.

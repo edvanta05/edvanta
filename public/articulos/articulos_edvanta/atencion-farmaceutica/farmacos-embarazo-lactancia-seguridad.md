@@ -91,7 +91,7 @@ Labetalol y nifedipino de liberación prolongada fueron los medicamentos de prim
 
 ### Diabetes
 
-La ficha técnica de la metformina recomienda insulina al planear el embarazo y durante él [28]. En diabetes gestacional, la glibenclamida duplicó la hipoglucemia neonatal frente a la insulina y aumentó la macrosomía [29]. La metformina produjo menos aumento de peso materno, pero más partos prematuros [29].
+La ficha técnica de la metformina permite considerarla antes de concebir y durante el embarazo, sumada a la insulina o en su lugar, si es clínicamente necesario. Los datos sobre el peso del niño a largo plazo son limitados [28]. En diabetes gestacional, la glibenclamida duplicó la hipoglucemia neonatal frente a la insulina y aumentó la macrosomía [29]. La metformina produjo menos aumento de peso materno, pero más partos prematuros [29].
 
 ### Hipotiroidismo
 
@@ -104,7 +104,7 @@ La levotiroxina se continúa y con frecuencia la dosis sube [30]. En un estudio 
 | Medicamento | Malformaciones mayores |
 |---|---|
 | Valproato | 10,3 %; aumenta con la dosis |
-| Fenobarbital | 6,5 % |
+| Fenobarbital | 6,5 %; aumenta con la dosis |
 | Fenitoína | 6,4 % (pocos casos) |
 | Carbamazepina | 5,5 %; aumenta con la dosis |
 | Topiramato | 3,9 % (pocos casos) |
@@ -112,31 +112,31 @@ La levotiroxina se continúa y con frecuencia la dosis sube [30]. En un estudio 
 | Lamotrigina | 2,9 %; aumenta con la dosis |
 | Levetiracetam | 2,8 % |
 
-La guía estadounidense de 2024 recomienda considerar lamotrigina, levetiracetam u oxcarbazepina, evitar el valproato si es posible y dar al menos 0,4 mg diarios de ácido fólico desde antes de la concepción. También advierte que cambiar un anticonvulsivo que funciona, con el embarazo ya en curso, exige cautela [34].
+La guía estadounidense de 2024 recomienda considerar lamotrigina, levetiracetam u oxcarbazepina, evitar el valproato y el topiramato si es posible (se asocian a bebés pequeños para la edad gestacional) y dar al menos 0,4 mg diarios de ácido fólico desde antes de la concepción. También advierte que cambiar un anticonvulsivo que funciona, con el embarazo ya en curso, exige cautela [34]. La ficha técnica del topiramato lo contraindica en el embarazo cuando se usa para prevenir la migraña; en epilepsia, también, salvo que no haya otra opción adecuada [35].
 
 ### Depresión y ansiedad
 
-Con sertralina hay muchos datos y no indican malformaciones. Al final del embarazo puede causar síntomas transitorios en el recién nacido y algo más de sangrado posparto [35]. La paroxetina se asoció con un aumento de cardiopatías (OR 1,28) [36]. Suspender de golpe un antidepresivo también tiene consecuencias; la decisión es del equipo tratante.
+Con sertralina hay muchos datos y no indican malformaciones. Al final del embarazo puede causar síntomas transitorios en el recién nacido y algo más de sangrado posparto [36]. La paroxetina se asoció con un aumento de cardiopatías (OR 1,28) [37]. Suspender de golpe un antidepresivo también tiene consecuencias; la decisión es del equipo tratante.
 
 ## ¿Cómo valorar un medicamento durante la lactancia?
 
-La medida más útil es la dosis relativa del lactante: qué porcentaje de la dosis materna, ajustada por peso, recibe el bebé con la leche. Por debajo del 10 % suele considerarse aceptable [37]. Pesan además la edad del bebé, si fue prematuro y si el medicamento se absorbe por vía oral.
+La medida más útil es la dosis relativa del lactante: qué porcentaje de la dosis materna, ajustada por peso, recibe el bebé con la leche. Por debajo del 10 % suele considerarse aceptable [38]. Pesan además la edad del bebé, si fue prematuro y si el medicamento se absorbe por vía oral.
 
 **Tabla 3.** Ejemplos con datos de LactMed.
 
 | Medicamento | Qué se sabe |
 |---|---|
-| Ibuprofeno | Niveles muy bajos; opción preferida como analgésico [38] |
-| Paracetamol | Buena opción; llega menos de lo que se da a un bebé [39] |
-| Sertralina | Niveles bajos; una de las preferidas; cuidado en prematuros [40] |
-| Enalapril | Niveles muy bajos; no obliga a suspender la lactancia [41] |
-| Labetalol | Niveles bajos; en prematuros puede preferirse otro [42] |
-| Warfarina | Riesgo bajo para el lactante [43] |
-| Litio | Muy variable; no es una contraindicación absoluta, pero exige vigilancia [44] |
-| Amiodarona | El bebé puede recibir entre 3,5 % y 45 % de la dosis materna; aporta yodo [45] |
-| Codeína | Se prefieren otros analgésicos; riesgo de somnolencia y depresión del sistema nervioso [46] |
+| Ibuprofeno | Niveles muy bajos; opción preferida como analgésico [39] |
+| Paracetamol | Buena opción; llega menos de lo que se da a un bebé [40] |
+| Sertralina | Niveles bajos; una de las preferidas; cuidado en prematuros [41] |
+| Enalapril | Niveles muy bajos; no obliga a suspender la lactancia [42] |
+| Labetalol | Niveles bajos; en prematuros puede preferirse otro [43] |
+| Warfarina | Riesgo bajo para el lactante [44] |
+| Litio | Muy variable; no es una contraindicación absoluta, pero exige vigilancia [45] |
+| Amiodarona | El bebé puede recibir entre 3,5 % y 45 % de la dosis materna; aporta yodo [46] |
+| Codeína | Se prefieren otros analgésicos; riesgo de somnolencia y depresión del sistema nervioso [47] |
 
-**Las fuentes no siempre coinciden.** Con metformina, LactMed calcula una exposición menor del 0,5 % y no describe daños [47]. La ficha técnica europea no recomienda amamantar durante el tratamiento [28]. En ese caso muestra las dos posturas al médico y documenta la decisión.
+**Las fuentes no siempre coinciden.** Con metformina, LactMed calcula una exposición menor del 0,5 % y no describe daños [48]. La ficha técnica europea no recomienda amamantar durante el tratamiento [28]. En ese caso muestra las dos posturas al médico y documenta la decisión.
 
 Los compuestos radiactivos sí requieren suspender la lactancia por un tiempo [9].
 
@@ -146,7 +146,7 @@ Los compuestos radiactivos sí requieren suspender la lactancia por un tiempo [9
 
 **Situación.** Mujer de 32 años con hipertensión crónica, ocho semanas de embarazo y enalapril. Leyó en internet que «es categoría D» y quiere botarlo.
 
-**Paso 1. Ubicar el riesgo.** En el primer trimestre no se recomienda; el daño renal fetal se describe en el segundo y el tercero [6]. En un metaanálisis, la exposición temprana a IECA o ARA-II se asoció con más malformaciones (OR 1,82); otros antihipertensivos no mostraron ese aumento [48].
+**Paso 1. Ubicar el riesgo.** En el primer trimestre no se recomienda; el daño renal fetal se describe en el segundo y el tercero [6]. En un metaanálisis, la exposición temprana a IECA o ARA-II se asoció con más malformaciones (OR 1,82); otros antihipertensivos no mostraron ese aumento [49].
 
 **Paso 2. Pesar la enfermedad.** Dejar la presión sin tratar también aumenta las complicaciones, como mostró el ensayo CHAP [25].
 
@@ -171,15 +171,15 @@ Sí, cuando hace falta, a la dosis mínima eficaz, por el menor tiempo y con la 
 
 ### ¿Qué hago si una mujer se entera del embarazo tomando un medicamento de riesgo?
 
-Registra la fecha de la última regla, el medicamento, la dosis y los días de uso. No le digas que «no pasa nada» ni que habrá malformaciones. En la población general, entre el 2 % y el 3 % de los embarazos presenta una anomalía congénita sin relación con medicamentos [49]. Contacta al médico; con isotretinoína la suspensión es inmediata [2].
+Registra la fecha de la última regla, el medicamento, la dosis y los días de uso. No le digas que «no pasa nada» ni que habrá malformaciones. En la población general, entre el 2 % y el 3 % de los embarazos presenta una anomalía congénita sin relación con medicamentos [50]. Contacta al médico; con isotretinoína la suspensión es inmediata [2].
 
 ### ¿Las plantas medicinales son seguras en el embarazo?
 
-No se puede suponer. Una revisión de 111 estudios no encontró un aumento claro de daños en conjunto, pero sí señales con algunos productos, como el regaliz y el parto prematuro. La evidencia es limitada y la conclusión es usarlas con prudencia [50]. Pregunta por infusiones, gotas y aceites, porque casi nadie los menciona.
+No se puede suponer. Una revisión de 111 estudios no encontró un aumento claro de daños en conjunto, pero sí señales con algunos productos, como el regaliz y el parto prematuro. La evidencia es limitada y la conclusión es usarlas con prudencia [51]. Pregunta por infusiones, gotas y aceites, porque casi nadie los menciona.
 
 ### ¿Hay que esperar varias horas para amamantar después de una dosis?
 
-Depende del medicamento. Con metformina, por ejemplo, los niveles en la leche son constantes y separar las tomas aporta poco [47]. Con otros, una dosis después de la toma puede reducir la exposición. Consulta la monografía antes de recomendar horarios que dificulten la lactancia.
+Depende del medicamento. Con metformina, por ejemplo, los niveles en la leche son constantes y separar las tomas aporta poco [48]. Con otros, una dosis después de la toma puede reducir la exposición. Consulta la monografía antes de recomendar horarios que dificulten la lactancia.
 
 ### ¿Qué curso sirve para profundizar en este tema?
 
@@ -241,26 +241,27 @@ Este contenido es educativo y está dirigido a profesionales y estudiantes de la
 25. Tita AT, Szychowski JM, Boggess K, Dugoff L, Sibai B, Lawrence K, et al. Treatment for Mild Chronic Hypertension during Pregnancy. N Engl J Med. 2022;386(19):1781-1792. doi: [10.1056/NEJMoa2201295](https://doi.org/10.1056/NEJMoa2201295). PMID: [35363951](https://pubmed.ncbi.nlm.nih.gov/35363951/).
 26. Sanusi AA, Leach J, Boggess K, Dugoff L, Sibai B, Lawrence K, et al. Pregnancy Outcomes of Nifedipine Compared With Labetalol for Oral Treatment of Mild Chronic Hypertension. Obstet Gynecol. 2024;144(1):126-134. doi: [10.1097/AOG.0000000000005613](https://doi.org/10.1097/AOG.0000000000005613). PMID: [38949541](https://pubmed.ncbi.nlm.nih.gov/38949541/).
 27. Easterling T, Mundle S, Bracken H, Parvekar S, Mool S, Magee LA, et al. Oral antihypertensive regimens (nifedipine retard, labetalol, and methyldopa) for management of severe hypertension in pregnancy: an open-label, randomised controlled trial. Lancet. 2019;394(10203):1011-1021. doi: [10.1016/S0140-6736(19)31282-6](https://doi.org/10.1016/S0140-6736%2819%2931282-6). PMID: [31378394](https://pubmed.ncbi.nlm.nih.gov/31378394/).
-28. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metformina Cinfa 850 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
+28. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Dianben 850 mg comprimidos recubiertos con película (metformina) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/55211/FT_55211.html)
 29. Balsells M, García-Patterson A, Solà I, Roqué M, Gich I, Corcoy R. Glibenclamide, metformin, and insulin for the treatment of gestational diabetes: a systematic review and meta-analysis. BMJ. 2015;350:h102. doi: [10.1136/bmj.h102](https://doi.org/10.1136/bmj.h102). PMID: [25609400](https://pubmed.ncbi.nlm.nih.gov/25609400/).
 30. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eutirox 100 microgramos comprimidos (levotiroxina sódica) [Internet]. Madrid: AEMPS; actualizada en enero de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
 31. Alexander EK, Marqusee E, Lawrence J, Jarolim P, Fischer GA, Larsen PR. Timing and magnitude of increases in levothyroxine requirements during pregnancy in women with hypothyroidism. N Engl J Med. 2004;351(3):241-9. doi: [10.1056/NEJMoa040079](https://doi.org/10.1056/NEJMoa040079). PMID: [15254282](https://pubmed.ncbi.nlm.nih.gov/15254282/).
 32. Korevaar TIM, Leung AM, Alexander EK, Bliddal S, Boelaert K, Brenta G, et al. American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum. Thyroid. 2026;36(5):481-544. doi: [10.1177/10507256261445624](https://doi.org/10.1177/10507256261445624). PMID: [42219800](https://pubmed.ncbi.nlm.nih.gov/42219800/).
 33. Tomson T, Battino D, Bonizzoni E, Craig J, Lindhout D, Perucca E, et al. Comparative risk of major congenital malformations with eight different antiepileptic drugs: a prospective cohort study of the EURAP registry. Lancet Neurol. 2018;17(6):530-538. doi: [10.1016/S1474-4422(18)30107-8](https://doi.org/10.1016/S1474-4422%2818%2930107-8). PMID: [29680205](https://pubmed.ncbi.nlm.nih.gov/29680205/).
 34. Pack AM, Oskoui M, Williams Roberson S, Donley DK, French J, Gerard EE, et al. Teratogenesis, Perinatal, and Neurodevelopmental Outcomes After In Utero Exposure to Antiseizure Medication: Practice Guideline From the AAN, AES, and SMFM. Neurology. 2024;102(11):e209279. doi: [10.1212/WNL.0000000000209279](https://doi.org/10.1212/WNL.0000000000209279). PMID: [38748979](https://pubmed.ncbi.nlm.nih.gov/38748979/).
-35. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Besitran 100 mg comprimidos recubiertos con película (sertralina) [Internet]. Madrid: AEMPS; actualizada en agosto de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/59718/FT_59718.html)
-36. Bérard A, Iessa N, Chaabane S, Muanda FT, Boukhris T, Zhao JP. The risk of major cardiac malformations associated with paroxetine use during the first trimester of pregnancy: a systematic review and meta-analysis. Br J Clin Pharmacol. 2016;81(4):589-604. doi: [10.1111/bcp.12849](https://doi.org/10.1111/bcp.12849). PMID: [26613360](https://pubmed.ncbi.nlm.nih.gov/26613360/).
-37. Nishimura A, Furugen A, Umazume T, Kitamura S, Soma M, Noshiro K, et al. Benzodiazepine Concentrations in the Breast Milk and Plasma of Nursing Mothers: Estimation of Relative Infant Dose. Breastfeed Med. 2021;16(5):424-431. doi: [10.1089/bfm.2020.0259](https://doi.org/10.1089/bfm.2020.0259). PMID: [33449825](https://pubmed.ncbi.nlm.nih.gov/33449825/).
-38. . Ibuprofen. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000045](https://pubmed.ncbi.nlm.nih.gov/30000045/).
-39. . Acetaminophen. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000253](https://pubmed.ncbi.nlm.nih.gov/30000253/).
-40. . Sertraline. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000250](https://pubmed.ncbi.nlm.nih.gov/30000250/).
-41. . Enalapril. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [29999642](https://pubmed.ncbi.nlm.nih.gov/29999642/).
-42. . Labetalol. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000210](https://pubmed.ncbi.nlm.nih.gov/30000210/).
-43. . Warfarin. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000196](https://pubmed.ncbi.nlm.nih.gov/30000196/).
-44. . Lithium. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000212](https://pubmed.ncbi.nlm.nih.gov/30000212/).
-45. . Amiodarone. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [29999620](https://pubmed.ncbi.nlm.nih.gov/29999620/).
-46. . Codeine. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000271](https://pubmed.ncbi.nlm.nih.gov/30000271/).
-47. . Metformin. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000079](https://pubmed.ncbi.nlm.nih.gov/30000079/).
-48. Fu J, Tomlinson G, Feig DS. Increased risk of major congenital malformations in early pregnancy use of angiotensin-converting-enzyme inhibitors and angiotensin-receptor-blockers: a meta-analysis. Diabetes Metab Res Rev. 2021;37(8):e3453. doi: [10.1002/dmrr.3453](https://doi.org/10.1002/dmrr.3453). PMID: [33779043](https://pubmed.ncbi.nlm.nih.gov/33779043/).
-49. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ventolin 100 microgramos/inhalación suspensión para inhalación en envase a presión (salbutamol) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/53010/FT_53010.html)
-50. Chen C, Li Y, Wang W, Liu C, Luo Q, Ren Y, et al. Benefits and risks of herbal medicine use during pregnancy on offspring outcomes: A systematic review and meta-analysis of randomized controlled trials and observational studies. Pharmacol Res. 2026;224:108092. doi: [10.1016/j.phrs.2026.108092](https://doi.org/10.1016/j.phrs.2026.108092). PMID: [41519415](https://pubmed.ncbi.nlm.nih.gov/41519415/).
+35. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Topamax Dispersable 25 mg cápsulas duras (topiramato) [Internet]. Madrid: AEMPS; 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63959/FT_63959.html)
+36. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Besitran 100 mg comprimidos recubiertos con película (sertralina) [Internet]. Madrid: AEMPS; actualizada en agosto de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/59718/FT_59718.html)
+37. Bérard A, Iessa N, Chaabane S, Muanda FT, Boukhris T, Zhao JP. The risk of major cardiac malformations associated with paroxetine use during the first trimester of pregnancy: a systematic review and meta-analysis. Br J Clin Pharmacol. 2016;81(4):589-604. doi: [10.1111/bcp.12849](https://doi.org/10.1111/bcp.12849). PMID: [26613360](https://pubmed.ncbi.nlm.nih.gov/26613360/).
+38. Nishimura A, Furugen A, Umazume T, Kitamura S, Soma M, Noshiro K, et al. Benzodiazepine Concentrations in the Breast Milk and Plasma of Nursing Mothers: Estimation of Relative Infant Dose. Breastfeed Med. 2021;16(5):424-431. doi: [10.1089/bfm.2020.0259](https://doi.org/10.1089/bfm.2020.0259). PMID: [33449825](https://pubmed.ncbi.nlm.nih.gov/33449825/).
+39. Ibuprofen. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000045](https://pubmed.ncbi.nlm.nih.gov/30000045/).
+40. Acetaminophen. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000253](https://pubmed.ncbi.nlm.nih.gov/30000253/).
+41. Sertraline. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000250](https://pubmed.ncbi.nlm.nih.gov/30000250/).
+42. Enalapril. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [29999642](https://pubmed.ncbi.nlm.nih.gov/29999642/).
+43. Labetalol. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000210](https://pubmed.ncbi.nlm.nih.gov/30000210/).
+44. Warfarin. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000196](https://pubmed.ncbi.nlm.nih.gov/30000196/).
+45. Lithium. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000212](https://pubmed.ncbi.nlm.nih.gov/30000212/).
+46. Amiodarone. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [29999620](https://pubmed.ncbi.nlm.nih.gov/29999620/).
+47. Codeine. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000271](https://pubmed.ncbi.nlm.nih.gov/30000271/).
+48. Metformin. In: Drugs and Lactation Database (LactMed®). Bethesda (MD): National Institute of Child Health and Human Development; 2006. PMID: [30000079](https://pubmed.ncbi.nlm.nih.gov/30000079/).
+49. Fu J, Tomlinson G, Feig DS. Increased risk of major congenital malformations in early pregnancy use of angiotensin-converting-enzyme inhibitors and angiotensin-receptor-blockers: a meta-analysis. Diabetes Metab Res Rev. 2021;37(8):e3453. doi: [10.1002/dmrr.3453](https://doi.org/10.1002/dmrr.3453). PMID: [33779043](https://pubmed.ncbi.nlm.nih.gov/33779043/).
+50. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ventolin 100 microgramos/inhalación suspensión para inhalación en envase a presión (salbutamol) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/53010/FT_53010.html)
+51. Chen C, Li Y, Wang W, Liu C, Luo Q, Ren Y, et al. Benefits and risks of herbal medicine use during pregnancy on offspring outcomes: A systematic review and meta-analysis of randomized controlled trials and observational studies. Pharmacol Res. 2026;224:108092. doi: [10.1016/j.phrs.2026.108092](https://doi.org/10.1016/j.phrs.2026.108092). PMID: [41519415](https://pubmed.ncbi.nlm.nih.gov/41519415/).

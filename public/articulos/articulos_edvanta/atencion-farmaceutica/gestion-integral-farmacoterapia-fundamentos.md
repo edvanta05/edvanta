@@ -94,7 +94,7 @@ La conclusión honesta: mejora parámetros clínicos y resuelve problemas. Que e
 
 ## ¿Qué permite la norma colombiana?
 
-El Decreto 2200 de 2005 pide contacto directo con el paciente, entrevista, perfil farmacoterapéutico, detección y resolución de problemas, intervenciones y seguimiento permanente con otros profesionales [3]. Es casi la misma lista de los cinco pasos.
+El Decreto 780 de 2016, que recogió el Decreto 2200 de 2005, pide contacto directo con el paciente, entrevista, perfil farmacoterapéutico, detección y resolución de problemas, intervenciones y seguimiento permanente con otros profesionales [3]. Es casi la misma lista de los cinco pasos.
 
 El límite está claro. El farmacéutico **propone** cambios; la prescripción la modifica quien formula. El regente de farmacia aporta en la dispensación, la educación y la detección, y remite lo clínico.
 
@@ -197,7 +197,7 @@ Este contenido es educativo y está dirigido a profesionales y estudiantes de la
 
 1. CMM in Primary Care Research Team. The Patient Care Process for Delivering Comprehensive Medication Management (CMM): optimizing medication use in patient-centered, team-based care settings [Internet]. Lenexa (KS): American College of Clinical Pharmacy; 2018 [citado 31 dic 2026]. Disponible en: [accp.com](https://www.accp.com/docs/positions/misc/CMM_Care_Process.pdf)
 2. Strand LM, Cipolle RJ, Morley PC, Frakes MJ. The impact of pharmaceutical care practice on the practitioner and the patient in the ambulatory practice setting: twenty-five years of experience. Curr Pharm Des. 2004;10(31):3987-4001. doi: [10.2174/1381612043382576](https://doi.org/10.2174/1381612043382576). PMID: [15579084](https://pubmed.ncbi.nlm.nih.gov/15579084/).
-3. Colombia. Presidencia de la República. Decreto 2200 de 2005, por el cual se reglamenta el servicio farmacéutico y se dictan otras disposiciones [Internet]. Diario Oficial 45.954; 29 jun 2005 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_2200_2005.htm)
+3. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
 4. Hepler CD, Strand LM. Opportunities and responsibilities in pharmaceutical care. Am J Hosp Pharm. 1990;47(3):533-43. PMID: [2316538](https://pubmed.ncbi.nlm.nih.gov/2316538/).
 5. Shoemaker SJ, Ramalho de Oliveira D. Understanding the meaning of medications for patients: the medication experience. Pharm World Sci. 2008;30(1):86-91. doi: [10.1007/s11096-007-9148-5](https://doi.org/10.1007/s11096-007-9148-5). PMID: [17653833](https://pubmed.ncbi.nlm.nih.gov/17653833/).
 6. Brajković A, Bosnar L, Nascimento MMGD, Prkačin I, Balenović A, Ramalho de Oliveira D, et al. Healthcare Utilisation and Clinical Outcomes in Older Cardiovascular Patients Receiving Comprehensive Medication Management Services: A Nonrandomised Clinical Study. Int J Environ Res Public Health. 2022;19(5). doi: [10.3390/ijerph19052781](https://doi.org/10.3390/ijerph19052781). PMID: [35270472](https://pubmed.ncbi.nlm.nih.gov/35270472/).

@@ -73,7 +73,7 @@ De la guía, ajustados a la persona. Tres ejemplos vigentes:
 
 - **HbA1c:** menos de 7 % sirve para muchos adultos. Puede ser más flexible si hay fragilidad, varias enfermedades o riesgo de hipoglucemia [3].
 - **Presión arterial:** menos de 130/80 mmHg como meta general en adultos [4].
-- **LDL en diabetes:** menos de 100 mg/dL como base, menos de 70 si el riesgo es alto y menos de 55 si ya hubo enfermedad cardiovascular por aterosclerosis [5].
+- **LDL en diabetes:** menos de 100 mg/dL como base, menos de 70 entre los 40 y los 75 años si el riesgo es alto o hay otros factores de riesgo cardiovascular, y menos de 55 si ya hubo enfermedad cardiovascular por aterosclerosis [5].
 
 ### Pregunta también por su meta
 
@@ -164,7 +164,7 @@ En cada control, marca un estado:
 | 1 | Olvida dosis por los turnos | No más de 2 olvidos en dos semanas | Una sola hora de toma, unida al desayuno después del turno; organizador; preguntar por presentaciones de una vez al día | Farmacéutico, Rocío y médica | Llamada en 2 semanas |
 | 2 | Presión alta | Menos de 130/80 en casa | Medirla tres días por semana. No subir la dosis todavía | Rocío | 4 semanas |
 | 3 | HbA1c 9,1 % | Menos de 7 % sin hipoglucemias | Repetir tras tres meses con toma regular. Enseñar signos de azúcar baja, porque usa glimepirida | Médica y farmacéutico | 3 meses |
-| 4 | LDL 145 | Menos de 100, o menos de 70 si la médica la clasifica en riesgo alto | Perfil lipídico con toma regular | Médica | 4 a 12 semanas |
+| 4 | LDL 145 | Menos de 70, porque suma la hipertensión a la diabetes; la médica la confirma | Perfil lipídico con toma regular | Médica | 4 a 12 semanas |
 
 **Paso 4. Revisar.** A las cuatro semanas olvidó una sola dosis. La presión promedio es 136/84: mejoró sin cambiar la dosis, pero no llegó. Ahora sí hay una razón clara para que la médica ajuste.
 
@@ -233,4 +233,4 @@ Este contenido es educativo y está dirigido a profesionales y estudiantes de la
 6. Verdoorn S, Kwint HF, Blom JW, Gussekloo J, Bouvy ML. Effects of a clinical medication review focused on personal goals, quality of life, and health problems in older persons with polypharmacy: A randomised controlled trial (DREAMeR-study). PLoS Med. 2019;16(5):e1002798. doi: [10.1371/journal.pmed.1002798](https://doi.org/10.1371/journal.pmed.1002798). PMID: [31067214](https://pubmed.ncbi.nlm.nih.gov/31067214/).
 7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aldocumar 1 mg comprimidos (warfarina sódica) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2021 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63062/FT_63062.html)
 8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metformina Cinfa 850 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
-9. Colombia. Presidencia de la República. Decreto 2200 de 2005, por el cual se reglamenta el servicio farmacéutico y se dictan otras disposiciones [Internet]. Diario Oficial 45.954; 29 jun 2005 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_2200_2005.htm)
+9. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
