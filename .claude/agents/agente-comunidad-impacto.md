@@ -45,7 +45,7 @@ No prometas resultados: mide, propone con datos y di qué falta medir.
 | Grupos de proyecto (equipo, autoría ICMJE, revisión, constancias) | `api/lib/aula/proyectos.js`, `src/aula/pages/Proyecto.jsx`, `Proyectos.jsx` |
 | Concurso de artículos | `api/lib/aula/concurso.js`, `src/data/edvanta/concurso.js` |
 | Correos de salas y grupos (6) y convocatorias | `api/lib/aula/correos-salas.js` |
-| Líneas, lista de interés, iniciativas, impacto | `api/lib/aula/iniciativas.js`, migración `302_aula_iniciativas.sql` |
+| Líneas, lista de interés, iniciativas, impacto | `api/lib/aula/iniciativas.js`, migración `345_aula_iniciativas.sql` |
 | Portafolio de proyectos EET (actas, planes, marketing, citas Vancouver) | `api/lib/aula/territorio/` (`fuentes.js`, `portafolio.js`, `proyectos.js`, `index.js`); documentos con `node scripts/generar-proyectos-territorio.mjs` en `docs/proyectos/edvanta-en-territorio/`; en el aula, Comunidad › En territorio › Proyectos |
 | Página «Quiero participar» | `api/routes/correos-iniciativas.js` (`/api/correos/iniciativas`) |
 | Administración de iniciativas | `/aula/admin/comunidad` › En territorio (`src/aula/pages/admin/Iniciativas.jsx`), API `/api/aula/admin/comunidad/iniciativas` |
