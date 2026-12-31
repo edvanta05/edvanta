@@ -44,6 +44,10 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Mielosupresión [1].
+- Úlceras cutáneas y vasculíticas: contraindicada si existen o las hubo con hidroxicarbamida o interferón alfa [1].
+- Leucemia secundaria tras terapia prolongada en síndromes mieloproliferativos [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -60,6 +64,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Lo más frecuente es la disminución de glóbulos, plaquetas y defensas. En tratamientos largos pueden aparecer cambios en la piel y las uñas, llagas en la boca, molestias digestivas y úlceras en las piernas [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Úlceras o heridas en las piernas que no cierran
+- Sangrados o moretones sin causa
+- Lesiones nuevas en la piel
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

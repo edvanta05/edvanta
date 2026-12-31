@@ -42,6 +42,12 @@ Es un compuesto no esteroideo con marcadas propiedades antiinflamatorias, analg�
 
 Según la ficha técnica de referencia está indicado en [1]:
 
+- Enfermedades reumáticas crónicas inflamatorias: artritis reumatoide, espondilitis anquilosante y artrosis.
+- Reumatismo extraarticular.
+- Ataque agudo de gota.
+- Dismenorrea primaria.
+- Inflamación y tumefacción postraumáticas.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

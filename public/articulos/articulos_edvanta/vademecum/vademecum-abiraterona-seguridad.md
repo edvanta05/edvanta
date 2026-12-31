@@ -44,6 +44,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Hipertensión, hipopotasemia y retención de líquidos por exceso de mineralocorticoides: monitorizar la presión arterial, el potasio y los líquidos [1].
+- Precaución en enfermedad cardiovascular; en riesgo de insuficiencia cardíaca, control cada 2 semanas los primeros tres meses y luego mensual [1].
+- Hepatotoxicidad: transaminasas al menos cada dos semanas durante tres meses y luego una vez al mes [1].
+- La combinación con radio-223 está contraindicada [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -61,6 +66,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la hinchazón de las piernas, el potasio bajo, la presión alta, la infección urinaria y la elevación de las enzimas del hígado [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Debilidad muscular, calambres o palpitaciones: pueden indicar potasio bajo
+- Piel u ojos amarillos, orina oscura o dolor en el lado derecho del abdomen
+- Falta de aire o hinchazón que aumenta
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

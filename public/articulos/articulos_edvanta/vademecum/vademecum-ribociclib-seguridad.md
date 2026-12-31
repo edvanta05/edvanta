@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Prolongación del intervalo QT: ECG basal, en el día 14 del primer ciclo y según la clínica [1].
+- Toxicidad hepatobiliar: pruebas hepáticas antes y durante el tratamiento [1].
+- Neutropenia [1].
+- No se recomienda en combinación con tamoxifeno [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +64,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la neutropenia, las infecciones, las náuseas, el dolor de cabeza, el cansancio, la disminución de glóbulos blancos y las alteraciones de las pruebas del hígado [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Palpitaciones, mareo o desmayo: puede alterar el ritmo del corazón
+- Piel u ojos amarillos, orina oscura o dolor en el lado derecho del abdomen
+- Erupción extensa, ampollas o llagas
+- Tos o falta de aire nuevas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

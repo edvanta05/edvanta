@@ -44,6 +44,10 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Mielosupresión: vigilar los recuentos [1].
+- Toxicidad que se reduce con ácido fólico y vitamina B12 [1].
+- En insuficiencia renal leve o moderada, evitar AINE en dosis altas alrededor de cada dosis [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -60,6 +64,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Lo más frecuente es la disminución de glóbulos y plaquetas. También son frecuentes el cansancio, las náuseas, el vómito, las llagas en la boca, la erupción y la pérdida del apetito [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Erupción con ampollas o descamación
+- Orina escasa o hinchazón
+- Tos o falta de aire nuevas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

@@ -40,6 +40,10 @@ La rosuvastatina inhibe de forma competitiva y selectiva la HMG-CoA reductasa, l
 
 Según la ficha técnica europea, la rosuvastatina está indicada en [1]:
 
+- Hipercolesterolemia primaria, incluida la hipercolesterolemia familiar heterocigótica, y dislipidemia mixta en adultos, adolescentes y niños desde los 6 años, como complemento de la dieta.
+- Hipercolesterolemia familiar homocigótica en adultos, adolescentes y niños desde los 6 años, en combinación con dieta y otros tratamientos hipolipemiantes o cuando estos no son apropiados.
+- Prevención de eventos cardiovasculares mayores en adultos con alto riesgo de un primer evento.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

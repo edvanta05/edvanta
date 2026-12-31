@@ -44,6 +44,10 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Neutropenia e infecciones [1].
+- En LLC, contraindicado con inhibidores potentes del CYP3A al inicio y durante el ajuste de dosis [1].
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Venetoclax](/vademecum/venetoclax).
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -61,6 +65,9 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la neutropenia, la diarrea, las náuseas, la anemia, las infecciones respiratorias, el cansancio y alteraciones de electrolitos [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre, escalofríos, náuseas, vómito, confusión, falta de aire, convulsiones, latidos irregulares, orina oscura o turbia, cansancio inusual o dolor muscular en los primeros días: pueden ser signos de lisis tumoral
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

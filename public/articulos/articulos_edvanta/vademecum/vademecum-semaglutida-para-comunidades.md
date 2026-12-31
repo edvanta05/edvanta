@@ -42,6 +42,8 @@ La semaglutida se une de forma selectiva al receptor de GLP-1 y lo activa [1]. E
 
 Según la ficha técnica europea, la semaglutida (Wegovy) está indicada como complemento de una dieta baja en calorías y de más actividad física para el control del peso, incluida la pérdida y el mantenimiento [1]:
 
+- Llevan cifras de dosis: léelas completas en la [monografía de Semaglutida](/vademecum/semaglutida).
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

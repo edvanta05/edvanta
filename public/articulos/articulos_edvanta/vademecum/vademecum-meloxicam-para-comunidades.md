@@ -42,6 +42,10 @@ Como todos los AINE, inhibe la biosíntesis de prostaglandinas, mediadores de la
 
 Según la ficha técnica, el meloxicam está indicado en adultos y en mayores de 16 años para [1]:
 
+- Tratamiento sintomático de corta duración de las crisis agudas de artrosis.
+- Tratamiento sintomático a largo plazo de la artritis reumatoide.
+- Tratamiento sintomático a largo plazo de la espondilitis anquilosante.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

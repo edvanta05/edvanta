@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Esplenomegalia y ruptura esplénica: evaluar el dolor en la parte superior izquierda del abdomen o en el hombro [1].
+- Síndrome de fuga capilar, potencialmente mortal si se retrasa el tratamiento [1].
+- Dolor musculoesquelético, incluido el dolor óseo, entre las reacciones más frecuentes [1].
+- Glomerulonefritis: se recomienda el análisis de orina [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -57,6 +62,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 El más frecuente es el dolor en los huesos y los músculos, por lo general leve a moderado, que se controla con analgésicos comunes. También pueden aparecer dolor de cabeza, cansancio y reacciones en el sitio de la inyección [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor en la parte alta izquierda del abdomen o en el hombro izquierdo: puede indicar agrandamiento o ruptura del bazo
+- Tos, fiebre y falta de aire
+- Hinchazón generalizada, orina escasa o mareo
+- Ronchas o dificultad para respirar
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

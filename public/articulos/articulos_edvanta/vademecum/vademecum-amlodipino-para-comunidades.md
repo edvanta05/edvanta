@@ -42,6 +42,10 @@ El amlodipino bloquea la entrada de calcio a través de los canales tipo L del m
 
 Según la ficha técnica europea, el amlodipino está indicado en [1]:
 
+- Hipertensión arterial.
+- Angina de pecho crónica estable.
+- Angina vasoespástica o de Prinzmetal.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

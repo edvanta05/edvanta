@@ -43,6 +43,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Crisis epilépticas: la decisión de continuar se valora caso por caso [1].
+- Síndrome de encefalopatía posterior reversible: interrumpir el tratamiento [1].
+- Advertir que acudan de inmediato si notan sangrado gastrointestinal, hematuria macroscópica u otros síntomas de sangrado [1].
+- Es un inductor enzimático potente: puede reducir de forma sustancial el efecto de muchos medicamentos comunes [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +64,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son el cansancio, los sofocos, la presión alta, las fracturas, las caídas y el dolor de cabeza [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Convulsiones o pérdida del conocimiento
+- Dolor en el pecho o síntomas de infarto
+- Dolor de cabeza intenso con confusión o cambios en la visión
+- Erupción extensa con ampollas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

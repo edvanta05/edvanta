@@ -48,6 +48,10 @@ Según la ficha técnica europea, la empagliflozina está indicada en [1]:
 
 La empagliflozina tiene uno de los programas de evidencia más amplios entre los antidiabéticos:
 
+- EMPA-REG OUTCOME: diabetes y enfermedad cardiovascular.
+- EMPA-KIDNEY: enfermedad renal crónica.
+- EMPEROR: insuficiencia cardíaca.
+
 En 7.020 adultos con diabetes tipo 2 y enfermedad cardiovascular establecida, la empagliflozina redujo el objetivo compuesto de muerte cardiovascular, infarto de miocardio no mortal o accidente cerebrovascular no mortal (10,5 % frente a 12,1 %; HR 0,86). La muerte cardiovascular bajó de 5,9 % a 3,7 % (HR 0,62), la hospitalización por insuficiencia cardíaca de 4,1 % a 2,7 % (HR 0,65) y la muerte por cualquier causa de 8,3 % a 5,7 % (HR 0,68) [2].
 
 En 6.609 adultos con enfermedad renal crónica, con o sin diabetes, la empagliflozina redujo el objetivo de progresión renal o muerte cardiovascular en un 28 % (HR 0,72) [3].

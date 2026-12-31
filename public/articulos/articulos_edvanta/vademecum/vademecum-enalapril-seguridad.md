@@ -41,10 +41,19 @@ Contraindicaciones de la ficha técnica [1]:
 - Hipersensibilidad al enalapril, a otros IECA o a los excipientes.
 - Antecedentes de angioedema asociado con un IECA.
 - Angioedema hereditario o idiopático.
-- Segundo y tercer trimestre del embarazo.
+- Embarazo: contraindicado en el segundo y tercer trimestre; tampoco se inicia ni se recomienda en el primero, y se cambia antes si se planea un embarazo.
 - Uso con sacubitrilo/valsartán, o dentro de las 36 horas siguientes a su suspensión, por el riesgo de angioedema.
 
 Advertencias principales [1]:
+
+- Hipotensión sintomática, sobre todo con depleción de volumen, insuficiencia cardíaca grave o dosis altas de diuréticos.
+- Deterioro de la función renal en estenosis bilateral de la arteria renal, insuficiencia cardíaca grave o deshidratación.
+- Hiperpotasemia, especialmente con insuficiencia renal, diabetes, edad avanzada, ahorradores de potasio o suplementos.
+- Angioedema de cara, extremidades, labios, lengua, glotis o laringe; puede aparecer en cualquier momento y requiere suspensión inmediata.
+- Neutropenia y agranulocitosis, raras pero más frecuentes en enfermedad del colágeno, inmunosupresión o insuficiencia renal.
+- Tos seca persistente que desaparece al suspender el medicamento.
+- Ictericia colestásica o hepatitis, que obligan a suspender el IECA.
+- Hipoglucemia en pacientes diabéticos tratados con insulina o antidiabéticos orales, sobre todo al inicio.
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -53,10 +62,13 @@ Advertencias principales [1]:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Suplementos de potasio, ahorradores de potasio, sustitutos de la sal | Aumentan el riesgo de hiperpotasemia | Evitar o monitorizar el potasio [1] |
+| Trimetoprim (solo o con sulfametoxazol) | Aumenta el potasio | Evitar o monitorizar el potasio [1] |
 | Diuréticos tiazídicos o del asa | Pueden sumar hipotensión al inicio | Reducir o suspender el diurético antes de iniciar [1] |
 | Antiinflamatorios no esteroideos | Reducen el efecto antihipertensivo y aumentan el riesgo renal y de hiperpotasemia | Usar con precaución y vigilar la función renal [1] |
 | Litio | Aumenta el litio y su toxicidad | Evitar si es posible; si se usa, monitorizar [1] |
 | Sacubitrilo/valsartán | Riesgo de angioedema por inhibición dual de neprilisina y ECA | Contraindicado; respetar 36 horas entre uno y otro [1] |
+| Aliskirén | Bloqueo dual: más hipotensión, hiperpotasemia y daño renal | Contraindicado en diabetes o insuficiencia renal; evitar en general [1] |
+| ARA-II (losartán y otros) | Bloqueo dual: más hipotensión, hiperpotasemia y daño renal | No se recomienda usarlos juntos [1] |
 | Inhibidores de mTOR (sirolimus, everolimus, temsirolimus) | Mayor riesgo de angioedema | Vigilar y advertir [1] |
 | Oro inyectable | Reacciones nitritoides | Evitar o vigilar [1] |
 | Insulina y antidiabéticos orales | Pueden aumentar el efecto hipoglucemiante | Vigilar la glucemia al inicio [1] |

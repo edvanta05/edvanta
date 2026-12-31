@@ -42,6 +42,10 @@ Como antiemético antagoniza los receptores D2 y 5-HT3 y tiene agonismo 5-HT4; c
 
 En adultos, la ficha técnica la indica para [1]:
 
+- Prevención de náuseas y vómitos retardados por quimioterapia.
+- Prevención de náuseas y vómitos por radioterapia.
+- Tratamiento sintomático de náuseas y vómitos, incluidos los de la migraña aguda.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones relacionadas con la perfusión: control durante toda la perfusión y después, hasta que remitan los síntomas [1].
+- Interferencia con la prueba de Coombs indirecta, que puede persistir tras la última dosis: tipificar y cribar al paciente antes de iniciar [1].
+- Reactivación del virus de la hepatitis B, algunos casos mortales [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +63,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las reacciones a la infusión, el cansancio, las náuseas, la diarrea, el estreñimiento, la fiebre, la falta de aire, la tos, la disminución de glóbulos y plaquetas, la hinchazón y las infecciones respiratorias [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Durante o después de la infusión: congestión nasal, tos, garganta irritada, escalofríos, vómito o dificultad para respirar
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Sangrados o moretones sin causa
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

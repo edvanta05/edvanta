@@ -48,6 +48,9 @@ Según la ficha técnica europea, el enalapril está indicado en [1]:
 
 El enalapril cuenta con dos ensayos de la misma familia, SOLVD, que cambiaron el tratamiento de la insuficiencia cardíaca:
 
+- SOLVD tratamiento.
+- SOLVD prevención.
+
 En 2.569 pacientes con insuficiencia cardíaca sintomática y fracción de eyección de 35 % o menos, el enalapril redujo la mortalidad total en un 16 % frente a placebo (35,2 % frente a 39,7 %) y la mortalidad cardiovascular en un 18 %. También redujo las muertes por insuficiencia cardíaca progresiva y las hospitalizaciones por empeoramiento de la enfermedad [2].
 
 En 4.228 pacientes con disfunción ventricular izquierda asintomática, el enalapril redujo la aparición de insuficiencia cardíaca o la muerte en un 29 % (29,8 % frente a 38,6 %), y la muerte o hospitalización por insuficiencia cardíaca nueva o empeorada en un 20 % [3].

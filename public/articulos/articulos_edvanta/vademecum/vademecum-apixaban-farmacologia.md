@@ -59,7 +59,7 @@ El efecto anticoagulante es dosis dependiente. Prolonga el tiempo de protrombina
 | Semivida | Aproximadamente 12 horas [1] |
 | Eliminación | 27 % renal y 56 % fecal [1] |
 | Alimentos | No modifican de forma clínicamente relevante la exposición [1] |
-| Insuficiencia hepática | Evitar en enfermedad hepática con coagulopatía [1] |
+| Insuficiencia hepática | Contraindicado en hepatopatía con coagulopatía; no se recomienda si es grave [1] |
 
 La administración dos veces al día mantiene concentraciones con menor fluctuación que una pauta diaria y explica la importancia de no olvidar dosis [1].
 

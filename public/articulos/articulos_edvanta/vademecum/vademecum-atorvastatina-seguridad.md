@@ -43,6 +43,13 @@ Contraindicaciones de la ficha técnica [1]:
 
 Advertencias principales [1]:
 
+- Miopatía y rabdomiólisis: raras, pero potencialmente graves. El riesgo aumenta con dosis altas, insuficiencia renal, hipotiroidismo, edad avanzada, alcohol, ejercicio extremo y ciertas interacciones.
+- Miopatía necrosante inmunomediada: debilidad proximal persistente con CK elevada que no mejora al suspender la estatina.
+- Hepatotoxicidad: controlar transaminasas antes de iniciar y si aparecen síntomas; suspender si la elevación persistente supera 3 veces el límite superior normal.
+- Diabetes: las estatinas pueden elevar la glucemia; el beneficio cardiovascular supera el riesgo en la mayoría de los pacientes.
+- Enfermedad pulmonar intersticial y miastenia grave: raras; suspender si se sospechan.
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Atorvastatina](/vademecum/atorvastatina).
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -50,10 +57,13 @@ Advertencias principales [1]:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Inhibidores potentes de CYP3A4 (claritromicina, itraconazol, ritonavir, ciclosporina) | Aumentan la exposición a atorvastatina y el riesgo de miopatía | Evitar o reducir la dosis y vigilar [1] |
+| Inhibidores moderados de CYP3A4 (eritromicina, diltiazem, verapamilo, fluconazol, amiodarona) | Aumentan la exposición a atorvastatina | Considerar una dosis máxima más baja y vigilar [1] |
+| Glecaprevir/pibrentasvir | Aumenta mucho la exposición a atorvastatina | Contraindicado [1] |
+| Rifampicina, efavirenz, hierba de San Juan | Pueden bajar la concentración de atorvastatina | Con rifampicina, tomar las dos a la vez, no la atorvastatina después; vigilar el LDL [1] |
 | Gemfibrozilo y otros fibratos | Aumentan el riesgo de miopatía | Usar la dosis más baja posible y vigilar [1] |
 | Ezetimiba | Puede aumentar el riesgo de eventos musculares | Vigilancia clínica [1] |
 | Ácido fusídico sistémico | Riesgo de rabdomiólisis, incluso mortal | Suspender la estatina durante el tratamiento y 7 días después [1] |
-| Colchicina y daptomicina | Mayor riesgo de miopatía | Precaución y vigilancia [1] |
+| Colchicina y daptomicina | Mayor riesgo de miopatía | Precaución y vigilancia; con daptomicina, considerar suspender la estatina por un tiempo [1] |
 | Warfarina | Puede alterar el tiempo de protrombina | Controlar el INR al iniciar o cambiar la dosis [1] |
 | Digoxina | Aumento leve de su concentración | Vigilar [1] |
 | Anticonceptivos orales | Aumento de noretindrona y etinilestradiol | Considerar la relevancia clínica [1] |

@@ -42,6 +42,10 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacción cutánea mano-pie y exantema, por lo general de grado 1 o 2: tratamiento tópico, interrupción o ajuste de dosis [1].
+- Hipertensión, por lo general leve o moderada y al inicio, controlable con antihipertensivos [1].
+- Con warfarina, hemorragias o aumentos del INR [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +62,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, el cansancio, la caída del cabello, las infecciones, el síndrome mano-pie, la erupción y la presión alta [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor en el pecho o síntomas de infarto
+- Sangrado, heces negras o vómito con sangre
+- Dolor abdominal intenso y súbito
+- Piel u ojos amarillos
+- Palmas o plantas dolorosas o con ampollas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

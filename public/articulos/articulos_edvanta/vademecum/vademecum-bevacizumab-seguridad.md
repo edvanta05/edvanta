@@ -43,6 +43,12 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Perforación gastrointestinal y de la vesícula biliar, y fístulas [1].
+- Complicaciones graves de la cicatrización, incluidas complicaciones anastomóticas mortales [1].
+- Hipertensión: mayor incidencia; tratarla de forma adecuada [1].
+- Proteinuria, con más riesgo en pacientes con antecedente de hipertensión [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +65,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la presión alta, el cansancio, la diarrea, el dolor abdominal, la proteína en la orina, el sangrado nasal y las alteraciones de la cicatrización. Las reacciones más graves, aunque menos frecuentes, son las perforaciones del intestino, las hemorragias y las trombosis [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor abdominal intenso y repentino, con fiebre o vómito
+- Sangrado que no para, vómito con sangre, heces negras o tos con sangre
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire
+- Dolor de cabeza intenso, confusión, convulsiones o pérdida de visión
+- Una herida que no cierra o se abre
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

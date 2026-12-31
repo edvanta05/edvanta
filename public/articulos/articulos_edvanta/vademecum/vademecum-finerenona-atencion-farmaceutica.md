@@ -40,6 +40,10 @@ Según la ficha técnica europea, la finerenona está indicada en adultos para [
 
 La finerenona tiene tres estudios pivotales que sostienen sus indicaciones:
 
+- FIDELIO-DKD: ERC en diabetes tipo 2.
+- FIGARO-DKD: prevención cardiovascular.
+- FINEARTS-HF: insuficiencia cardíaca con FEVI ≥40 %.
+
 En 5.674 adultos con diabetes tipo 2 y ERC, la finerenona redujo el objetivo compuesto de fallo renal, caída sostenida de la TFGe o muerte renal (HR 0,82; IC 95 % 0,73-0,93). También redujo un objetivo cardiovascular secundario (HR 0,86) [2].
 
 En 7.352 adultos con diabetes tipo 2 y ERC más leve, la finerenona redujo el objetivo cardiovascular compuesto de muerte cardiovascular, infarto, accidente cerebrovascular u hospitalización por insuficiencia cardíaca (HR 0,87; IC 95 % 0,76-0,98) [3].

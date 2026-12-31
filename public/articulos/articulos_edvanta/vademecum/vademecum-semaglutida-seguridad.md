@@ -36,7 +36,7 @@ La seguridad de Semaglutida se lee junto a su clase (Agonista del receptor de GL
 
 ## Advertencias y contraindicaciones
 
-La única contraindicación es la hipersensibilidad al principio activo o a los excipientes [1]. Las advertencias de la ficha técnica son [1]:
+La única contraindicación de la ficha europea es la hipersensibilidad al principio activo o a los excipientes [1]. La etiqueta de Estados Unidos la contraindica además en personas con antecedente personal o familiar de carcinoma medular de tiroides o con neoplasia endocrina múltiple tipo 2 [2]. Las advertencias de la ficha técnica son [1]:
 
 - Aspiración pulmonar con anestesia general o sedación profunda, por el vaciamiento gástrico retardado: el equipo de anestesia debe saber que el paciente la usa.
 - Efectos gastrointestinales y deshidratación, que en casos raros deterioran la función renal.
@@ -54,6 +54,7 @@ La única contraindicación es la hipersensibilidad al principio activo o a los 
 - Medicamentos orales: la semaglutida retrasa el vaciamiento gástrico y podría cambiar su absorción. Precaución con medicamentos orales que requieren absorción rápida [1].
 - Anticonceptivos orales: no se espera que la semaglutida reduzca su eficacia [1].
 - Sulfonilureas e insulina: más riesgo de hipoglucemia; reducir su dosis al iniciar [1].
+- Warfarina y otros cumarínicos: se han notificado casos de INR disminuido con acenocumarol; controlar el INR con frecuencia al iniciar [1].
 - Otros agonistas del receptor de GLP-1: no deben combinarse [1].
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -111,3 +112,4 @@ Lee [la monografía de Semaglutida](/vademecum/semaglutida), revisa el curso o l
 ## Referencias
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Wegovy 0,25 mg FlexTouch solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1211608006/FT_1211608006.html](https://cima.aemps.es/cima/dochtml/ft/1211608006/FT_1211608006.html)
+2. National Library of Medicine (US). DailyMed: Wegovy (semaglutide) injection, solution; Wegovy (semaglutide) tablet [Internet]. Bethesda (MD): NLM; [actualizado 30 jun 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b)

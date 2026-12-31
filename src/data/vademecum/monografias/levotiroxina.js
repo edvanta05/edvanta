@@ -63,7 +63,7 @@ export default crearMonografia({
     } },
   ],
   contraindicaciones: [
-    'Contraindicada en hipersensibilidad, insuficiencia suprarrenal, hipofisaria o tirotoxicosis no tratadas, y no se inicia en el infarto agudo, la miocarditis o la pancarditis agudas [FT].',
+    'Contraindicada en hipersensibilidad, insuficiencia suprarrenal, hipofisaria o tirotoxicosis no tratadas, y no se inicia en el infarto agudo, la miocarditis o la pancarditis agudas. Durante el embarazo no se combina con un antitiroideo para tratar el hipertiroidismo. No se usa para bajar de peso: en dosis altas puede poner en peligro la vida [FT].',
     { alerta: { tono: 'alto', titulo: 'Corazón', texto: 'Antes de iniciar se descartan o tratan la insuficiencia coronaria, la angina y la hipertensión; en mayores y cardiópatas se empieza con dosis muy bajas [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Exceso de dosis', texto: 'Si se supera la tolerancia aparecen síntomas de hipertiroidismo: arritmias, taquicardia, palpitaciones, cefalea, debilidad y temblor [FT].' } },
   ],
@@ -71,6 +71,10 @@ export default crearMonografia({
     T(['Medicamento', 'Efecto', 'Qué hacer'], [
       ['Calcio, hierro, antiácidos con aluminio, sucralfato', 'Menor absorción', 'Levotiroxina al menos 2 horas antes [FT]'],
       ['Colestiramina, colestipol', 'Inhiben la absorción', 'Levotiroxina 4 a 5 horas antes [FT]'],
+      ['Orlistat', 'Puede reducir la absorción y descontrolar el hipotiroidismo', 'Consultar antes de iniciarlo, cambiarlo o suspenderlo; controlar la TSH [FT]'],
+      ['Omeprazol y otros inhibidores de la bomba de protones, sevelámero', 'Pueden reducir la absorción', 'Controlar la función tiroidea al iniciar y al terminar [FT]'],
+      ['Carbamazepina, barbitúricos, hierba de San Juan', 'Aumentan su eliminación y bajan la hormona tiroidea', 'Controlar la TSH; puede requerir más dosis [FT]'],
+      ['Biotina', 'No cambia el efecto, pero puede alterar el resultado de los exámenes de tiroides', 'Avisar al laboratorio antes de la prueba [FT]'],
       ['Antidiabéticos', 'Menor efecto hipoglucemiante', 'Controlar la glucemia al iniciar [FT]'],
       ['Anticoagulantes cumarínicos', 'Más efecto y riesgo de sangrado', 'Vigilar el INR [FT]'],
     ]),

@@ -59,6 +59,13 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 Dependen de la dosis y la duración [1]:
 
+- **Eje suprarrenal:** Supresión suprarrenal y síndrome de Cushing [1].
+- **Agua y sal:** Retención de sodio, edema, pérdida de potasio e hipertensión [1].
+- **Glucosa:** Menor tolerancia a la glucosa y aumento de peso [1].
+- **Hueso y músculo:** Osteoporosis, atrofia y miopatía [1].
+- **Ánimo y sueño:** Insomnio, cambios de humor y, a veces, psicosis [1].
+- **Infecciones:** Más infecciones y úlcera péptica [1].
+
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad

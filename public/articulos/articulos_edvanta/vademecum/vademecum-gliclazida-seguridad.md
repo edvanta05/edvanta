@@ -46,6 +46,13 @@ La gliclazida está contraindicada en [1]:
 
 Las advertencias principales son:
 
+- Hipoglucemia: puede ser grave y prolongada, sobre todo en mayores, malnutrición, horarios irregulares, ayuno, alcohol, insuficiencia renal o hepática y con otros hipoglucemiantes [1].
+- Educación: la persona y su familia deben reconocer los síntomas y saber qué hacer. Llevar una fuente de azúcar es parte del plan [1].
+- En enfermedad renal o hepática, la hipoglucemia puede durar más; se necesita control estrecho [1].
+- Los betabloqueantes pueden enmascarar los síntomas de hipoglucemia [1].
+- La gliclazida puede causar reacciones cutáneas graves, aunque raras, y alteraciones hematológicas [1].
+- Déficit de G6PD: riesgo de anemia hemolítica; usar con precaución y valorar otra opción [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -57,6 +64,9 @@ Las advertencias principales son:
 | Fenilbutazona | Aumenta el efecto hipoglucemiante | No se recomienda; usar otro antiinflamatorio [1] |
 | Otros antidiabéticos, IECA, fluconazol, claritromicina, sulfamidas, AINE, betabloqueantes, IMAO | Pueden potenciar la hipoglucemia | Vigilar la glucemia y ajustar [1] |
 | Danazol, corticoides, tiazidas, clorpromazina, salbutamol | Pueden elevar la glucemia | Vigilar el control y ajustar [1] |
+| Hierba de San Juan | Disminuye la exposición a la gliclazida | Vigilar la glucemia [1] |
+| Fluoroquinolonas | Pueden causar hipoglucemia o hiperglucemia, sobre todo en personas mayores | Advertir a la persona y vigilar la glucemia [1] |
+| Warfarina y otros anticoagulantes | La gliclazida puede potenciar el efecto anticoagulante | Controlar el INR y ajustar el anticoagulante [1] |
 
 La lista completa está en la ficha técnica. En la entrevista conviene revisar también los productos de venta libre y las plantas medicinales [1].
 

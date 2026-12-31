@@ -57,7 +57,7 @@ Prolonga el tiempo de protrombina, el tiempo de tromboplastina parcial activada 
 | Metabolismo | CYP3A4, CYP2J2 y P-gp; sin metabolitos activos relevantes [1] |
 | Semivida | 5 a 9 horas en jóvenes y 11 a 13 horas en ancianos [1] |
 | Eliminación | 66 % renal, con 36 % como fármaco sin cambios, y 28 % fecal [1] |
-| Insuficiencia hepática | Evitar en enfermedad hepática con coagulopatía [1] |
+| Insuficiencia hepática | Contraindicado en hepatopatía con coagulopatía, incluida la cirrosis Child-Pugh B y C [1] |
 
 Estudia esta sección con una pregunta: ¿qué población necesita más vigilancia y por qué? La respuesta está en la monografía, no en un resumen.
 

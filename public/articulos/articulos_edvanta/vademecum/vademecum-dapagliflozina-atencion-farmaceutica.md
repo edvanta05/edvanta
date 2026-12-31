@@ -48,6 +48,11 @@ Según la ficha técnica europea, la dapagliflozina está indicada en [1]:
 
 La dapagliflozina tiene evidencia en diabetes tipo 2, insuficiencia cardíaca y enfermedad renal crónica:
 
+- DECLARE-TIMI 58: diabetes y riesgo cardiovascular.
+- DAPA-HF: insuficiencia cardíaca con fracción de eyección reducida.
+- DELIVER: fracción de eyección levemente reducida o preservada.
+- DAPA-CKD: enfermedad renal crónica.
+
 En 17.160 adultos con diabetes tipo 2 y enfermedad cardiovascular o múltiples factores de riesgo, la dapagliflozina no redujo de forma significativa el objetivo compuesto de muerte cardiovascular, infarto o accidente cerebrovascular (HR 0,93; IC 95 % 0,84-1,03), pero sí redujo el objetivo de muerte cardiovascular u hospitalización por insuficiencia cardíaca (HR 0,83; IC 95 % 0,73-0,95) y la hospitalización por insuficiencia cardíaca (HR 0,73) [2].
 
 En 4.744 pacientes con insuficiencia cardíaca y FEVI ≤40 %, con o sin diabetes, la dapagliflozina redujo el objetivo de muerte cardiovascular o empeoramiento de la insuficiencia cardíaca (HR 0,74; IC 95 % 0,65-0,85) [3].

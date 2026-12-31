@@ -53,10 +53,10 @@ Como también reduce la proteína C, al inicio puede existir un estado transitor
 | Parámetro | Valor |
 | --- | --- |
 | Absorción | Oral, rápida y casi completa; la biodisponibilidad es cercana al 100 % [1] |
-| Concentración máxima | Aproximadamente 3 a 9 horas [1] |
-| Unión a proteínas | Cerca del 99 %, principalmente albúmina [1] |
+| Concentración máxima | 1 a 9 horas [1] |
+| Unión a proteínas | Más del 97 %, principalmente albúmina [1] |
 | Metabolismo | Hepático; S-warfarina por CYP2C9 y R-warfarina por CYP1A2 y CYP3A4 [1] |
-| Semivida | 36 a 42 horas, con una media de 40 horas [1] |
+| Semivida | Unas 48 horas la R-warfarina y 31 horas la S-warfarina [1] |
 | Eliminación | Metabolitos inactivos en orina y bilis; existe recirculación enterohepática [1] |
 | Inicio del efecto | 24 a 72 horas; máximo a los 3 a 4 días [1] |
 | Insuficiencia renal | No requiere un ajuste inicial, pero el riesgo de sangrado aumenta [1] |

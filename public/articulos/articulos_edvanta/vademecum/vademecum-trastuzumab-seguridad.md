@@ -43,6 +43,13 @@ Contraindicaciones de la ficha técnica [1]:
 
 Advertencias principales [1]:
 
+- Cardiotoxicidad: riesgo de insuficiencia cardíaca y disfunción ventricular, mayor con antraciclinas. Evaluar la función cardíaca antes de iniciar y cada 3 meses durante el tratamiento; después, cada 6 meses hasta 24 meses desde la última dosis.
+- Reacciones relacionadas con la perfusión: fiebre, escalofríos, disnea, hipotensión, sibilancias, taquicardia, anafilaxia. La mayoría ocurre con las primeras perfusiones; suspender o bajar el ritmo y tratar.
+- Toxicidad pulmonar: neumonitis, infiltrados, derrame pleural, síndrome de dificultad respiratoria aguda; puede ser grave y ocurrir de forma tardía.
+- Embarazo: evitar; se han descrito oligohidramnios, hipoplasia renal y pulmonar fetal. Usar anticoncepción eficaz y evitar la lactancia hasta 7 meses después de la última dosis.
+- No se debe administrar simultáneamente con antraciclinas en el cáncer de mama metastásico ni en la adyuvancia [1].
+- Después de terminar el trastuzumab, evitar si es posible las antraciclinas durante 7 meses, porque el medicamento persiste en la sangre [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones

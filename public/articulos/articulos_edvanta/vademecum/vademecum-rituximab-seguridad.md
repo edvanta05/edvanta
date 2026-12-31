@@ -45,6 +45,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reactivación de la hepatitis B, incluso mortal: hacer las pruebas antes de iniciar [1].
+- Leucoencefalopatía multifocal progresiva: vigilar signos neurológicos nuevos; en enfermedades autoinmunes, entregar la tarjeta de información para el paciente [1].
+- Reacciones relacionadas con la perfusión, más frecuentes en la primera [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -61,6 +66,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las reacciones durante la infusión (fiebre, escalofríos, temblor, picor), las infecciones bacterianas y virales, la disminución de glóbulos blancos y el dolor de cabeza [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Durante o después de la infusión: dificultad para respirar, hinchazón de la cara, mareo o dolor en el pecho
+- Fiebre o signos de infección
+- Confusión, pérdida de memoria, problemas para caminar o cambios en la visión
+- Ampollas o descamación de la piel
+- Coloración amarilla de la piel o los ojos
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

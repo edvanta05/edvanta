@@ -43,6 +43,9 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Toxicidad hematológica: anemia, neutropenia y trombocitopenia; controles mensuales el primer año [1].
+- Síndrome mielodisplásico o leucemia mieloide aguda [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +62,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las náuseas, el cansancio, la anemia, el vómito, la diarrea, la disminución del apetito, el dolor de cabeza, las alteraciones del gusto y la tos. Suelen ser leves o moderados [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Cansancio extremo, palidez, fiebre o sangrados: pueden indicar problemas de la médula ósea
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina: pueden ser signos de trombosis
+- Tos o falta de aire nuevas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

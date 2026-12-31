@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Hepatotoxicidad, con casos de insuficiencia hepática mortal [1].
+- Hipertensión, incluida la grave: controlar y tratar [1].
+- Eventos cardiovasculares: insuficiencia cardíaca, miocardiopatía y descenso de la FEVI [1].
+- Disfunción tiroidea [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +63,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son el cansancio, la diarrea, las náuseas, las llagas en la boca, la presión alta, las alteraciones del gusto, el color amarillento de la piel, el cambio de color del pelo y el síndrome mano-pie [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Falta de aire, hinchazón o cansancio que empeora
+- Sangrado, heces negras o vómito con sangre
+- Dolor abdominal intenso
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina
+- Cansancio extremo, frío o aumento de peso: puede bajar la tiroides
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

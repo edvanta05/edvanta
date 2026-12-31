@@ -42,6 +42,12 @@ Contraindicaciones de la ficha técnica [1]:
 
 Advertencias principales [1]:
 
+- Miopatía y rabdomiólisis: la mayoría de los casos notificados ocurrieron en pacientes que también tomaban una estatina. Suspender si hay síntomas musculares con CK muy elevada.
+- Enzimas hepáticas: controlar según la estatina asociada; la elevación de transaminasas es poco frecuente.
+- Fibratos: la combinación con fenofibrato puede aumentar el riesgo de colelitiasis y de enfermedad de la vesícula biliar.
+- Ciclosporina: puede aumentar la exposición a ezetimiba; vigilar las concentraciones de ciclosporina.
+- Anticoagulantes cumarínicos: vigilar el INR al añadir ezetimiba.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones

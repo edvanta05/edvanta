@@ -42,6 +42,10 @@ La selectividad por la COX-2 se traduce en menos eventos digestivos altos que co
 
 En adultos y mayores de 16 años, la ficha técnica lo indica para [1]:
 
+- Alivio sintomático de la artrosis, la artritis reumatoide y la espondilitis anquilosante.
+- Dolor e inflamación de la artritis gotosa aguda.
+- Tratamiento a corto plazo del dolor moderado tras cirugía dental.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

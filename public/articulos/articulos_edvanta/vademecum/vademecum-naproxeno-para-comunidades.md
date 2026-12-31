@@ -42,6 +42,11 @@ Inhibe la prostaglandina sintetasa; tiene una actividad antiinflamatoria elevada
 
 Alivio de los síntomas y signos de [1]:
 
+- Artritis reumatoide, artrosis y espondilitis anquilosante.
+- Episodios agudos de gota.
+- Síndromes reumatoides y alteraciones musculoesqueléticas con dolor e inflamación.
+- Dismenorrea.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

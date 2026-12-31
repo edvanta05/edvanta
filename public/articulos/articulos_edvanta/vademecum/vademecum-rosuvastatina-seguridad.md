@@ -44,6 +44,13 @@ Contraindicaciones de la ficha técnica [1]:
 
 Advertencias principales [1]:
 
+- Miopatía y rabdomiólisis, con riesgo mayor a dosis altas y en pacientes predispuestos.
+- Hepatotoxicidad: controlar transaminasas antes de iniciar y a los 3 meses; suspender si superan 3 veces el límite superior normal.
+- Reacciones cutáneas graves, incluidos síndrome de Stevens-Johnson y DRESS: suspender de inmediato y no reintroducir.
+- Diabetes: puede elevar la glucemia; el beneficio cardiovascular supera el riesgo en la mayoría de los pacientes.
+- Enfermedad pulmonar intersticial y miastenia grave: raras; suspender si se sospechan.
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Rosuvastatina](/vademecum/rosuvastatina).
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones

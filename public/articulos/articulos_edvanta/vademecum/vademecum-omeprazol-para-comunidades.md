@@ -42,6 +42,12 @@ Reduce la secreción ácida al inhibir de forma específica y reversible la bomb
 
 La ficha técnica lo indica en adultos para [1]:
 
+- **Úlcera:** Duodenal; Gástrica; Prevención de recidivas.
+- **H. pylori:** Con dos antibióticos; Pauta de 7 días.
+- **AINE:** Úlcera por AINE; Prevención en pacientes de riesgo.
+- **Reflujo:** Esofagitis; Mantenimiento; ERGE sintomática.
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Omeprazol](/vademecum/omeprazol).
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

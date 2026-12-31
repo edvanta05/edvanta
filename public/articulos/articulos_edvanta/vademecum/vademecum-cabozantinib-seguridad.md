@@ -42,6 +42,10 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Perforaciones y fístulas gastrointestinales graves, en ocasiones mortales [1].
+- Hepatotoxicidad y encefalopatía hepática [1].
+- La mayoría de las reacciones adversas aparecen al inicio: evaluar al paciente de cerca en las primeras semanas [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +62,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, el cansancio, las náuseas, la disminución del apetito, el síndrome mano-pie, la presión alta, el vómito, la pérdida de peso y el estreñimiento [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Sangrado, heces negras o vómito con sangre
+- Dolor abdominal intenso
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina
+- Dolor de cabeza intenso o confusión
+- Dolor en la mandíbula o heridas en la boca que no cierran
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

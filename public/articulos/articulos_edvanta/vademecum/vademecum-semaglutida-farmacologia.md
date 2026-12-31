@@ -42,6 +42,10 @@ La semaglutida es un péptido derivado del GLP-1 humano cuyo esqueleto se produc
 
 Frente al GLP-1 humano tiene dos sustituciones de aminoácidos y una cadena lateral añadida [1,2]:
 
+- Ácido aminoisobutírico (Aib) en la posición 8: protege la molécula de la degradación por la dipeptidil peptidasa 4 (DPP-4), la enzima que inactiva al GLP-1 nativo [1].
+- Arginina en la posición 34: asegura que la cadena de ácido graso se una solo a la lisina de la posición 26 [1].
+- Lisina 26 unida a un espaciador hidrófilo y a un diácido graso de 18 carbonos (C18): favorece la unión a la albúmina, el principal mecanismo que prolonga su acción [1].
+
 La semaglutida se une de forma selectiva al receptor de GLP-1 y lo activa [3]. El GLP-1 regula de forma fisiológica el apetito y la ingesta, y su receptor está en el hipotálamo y el tronco encefálico, que controlan la ingesta homeostática [3,4].
 
 En los ensayos clínicos la semaglutida redujo la ingesta calórica, aumentó la saciedad, la plenitud y el control de la ingesta, y redujo el hambre y la frecuencia e intensidad del ansia de comer, además de la preferencia por alimentos ricos en grasa. También actúa sobre áreas del sistema de recompensa como el septo, el tálamo y la amígdala [3].

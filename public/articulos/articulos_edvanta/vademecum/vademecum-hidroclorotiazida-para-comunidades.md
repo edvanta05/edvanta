@@ -42,6 +42,13 @@ La hidroclorotiazida actúa en el túbulo contorneado distal del riñón, donde 
 
 Según la ficha técnica europea, la hidroclorotiazida está indicada en [1]:
 
+- Hipertensión arterial, sola o en combinación con otros antihipertensivos.
+- Edema por insuficiencia cardíaca crónica estable leve a moderada (clases II y III de la NYHA).
+- Edema por insuficiencia renal.
+- Ascitis por cirrosis hepática en pacientes estables y bajo control médico.
+- Prevención de cálculos recurrentes de oxalato cálcico en pacientes con hipercalciuria idiopática normocalcémica.
+- Diabetes insípida nefrogénica cuando no está indicada la hormona antidiurética.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

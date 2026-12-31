@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones adversas inmunomediadas: se evalúan para confirmar la causa; según la gravedad, se interrumpe el tratamiento y se administran corticoides [1].
+- Tras mejorar a grado 1 o menos, los corticoides se reducen de forma gradual durante al menos 1 mes [1].
+- Reacciones relacionadas con la perfusión [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +63,13 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 En monoterapia, los más frecuentes son el cansancio, la disminución del apetito, la erupción, las náuseas, la tos, la diarrea, la fiebre, la falta de aire, el dolor en las articulaciones y el picor [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos nueva, dolor en el pecho o falta de aire
+- Diarrea, sangre en las heces o dolor abdominal fuerte
+- Piel u ojos amarillos, orina oscura o sangrado fácil
+- Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
+- Erupción extensa, ampollas o llagas en la boca
+- Debilidad muscular, dolor en el pecho, palpitaciones o confusión
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

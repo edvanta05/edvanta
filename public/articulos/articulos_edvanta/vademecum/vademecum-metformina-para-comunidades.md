@@ -40,7 +40,15 @@ Para una comunidad, lo importante es explicar qué es Metformina, a qué clase p
 
 La metformina reduce la glucosa plasmática en ayunas y después de las comidas mediante tres mecanismos principales [1]:
 
+- Disminuye la producción hepática de glucosa al inhibir la gluconeogénesis y la glucogenólisis.
+- Aumenta la sensibilidad a la insulina en el músculo y mejora la captación y utilización periférica de glucosa.
+- Retrasa la absorción intestinal de glucosa.
+
 Según la ficha técnica europea, la metformina está indicada en [1]:
+
+- Diabetes mellitus tipo 2, especialmente en pacientes con sobrepeso, cuando la dieta y el ejercicio no son suficientes para un control glucémico adecuado.
+- Adultos: en monoterapia o en combinación con otros antidiabéticos orales o con insulina.
+- Niños y adolescentes desde los 10 años: en monoterapia o en combinación con insulina.
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

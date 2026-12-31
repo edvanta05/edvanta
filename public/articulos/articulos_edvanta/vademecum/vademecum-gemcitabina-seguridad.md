@@ -43,6 +43,10 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Mielosupresión: recuentos antes de cada dosis [1].
+- Síndrome de fuga capilar: suspender y dar soporte [1].
+- Toxicidad pulmonar, insuficiencia renal aguda y edema pulmonar [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +63,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las náuseas con o sin vómito, el aumento de las enzimas del hígado, la proteína y la sangre en la orina, la falta de aire, la erupción, los síntomas parecidos a la gripe, la hinchazón y la disminución de glóbulos y plaquetas [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Falta de aire que empeora o tos nueva
+- Hinchazón, orina escasa o con sangre
+- Erupción extensa con ampollas
+- Dolor de cabeza intenso, confusión o cambios de visión
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

@@ -103,7 +103,7 @@ export default {
       id: 'contraindicaciones-y-advertencias',
       titulo: 'Contraindicaciones y advertencias',
       bloques: [
-        'La única contraindicación es la hipersensibilidad a la liraglutida o a los excipientes [1]. Advertencias de la ficha técnica [1]:',
+        'La única contraindicación de la ficha europea es la hipersensibilidad a la liraglutida o a los excipientes [1]. La etiqueta de Estados Unidos la contraindica además en personas con antecedente personal o familiar de carcinoma medular de tiroides o con neoplasia endocrina múltiple tipo 2 [2]. Advertencias de la ficha técnica [1]:',
         { lista: [
           'Aspiración pulmonar con anestesia general o sedación profunda, por el vaciamiento gástrico retardado.',
           'Pancreatitis aguda: suspender ante la sospecha y no reanudar si se confirma.',

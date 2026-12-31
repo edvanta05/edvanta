@@ -112,7 +112,7 @@ export default {
       id: 'contraindicaciones-y-advertencias',
       titulo: 'Contraindicaciones y advertencias',
       bloques: [
-        'La única contraindicación es la hipersensibilidad al principio activo o a los excipientes [1]. Las advertencias de la ficha técnica son [1]:',
+        'La única contraindicación de la ficha europea es la hipersensibilidad al principio activo o a los excipientes [1]. La etiqueta de Estados Unidos la contraindica además en personas con antecedente personal o familiar de carcinoma medular de tiroides o con neoplasia endocrina múltiple tipo 2 [2]. Las advertencias de la ficha técnica son [1]:',
         { lista: [
           'Aspiración pulmonar con anestesia general o sedación profunda, por el vaciamiento gástrico retardado: el equipo de anestesia debe saber que el paciente la usa.',
           'Efectos gastrointestinales y deshidratación, que en casos raros deterioran la función renal.',
@@ -134,6 +134,7 @@ export default {
           'Paracetamol: con semaglutida 1 mg, su AUC de la primera hora y su Cmáx bajaron un 27 % y un 23 %, sin cambio en la exposición total ni necesidad de ajuste [1].',
           'Anticonceptivos orales: no se espera que la semaglutida reduzca su eficacia [1].',
           'Sulfonilureas e insulina: más riesgo de hipoglucemia; reducir su dosis al iniciar [1].',
+          'Warfarina y otros cumarínicos: se han notificado casos de INR disminuido con acenocumarol; controlar el INR con frecuencia al iniciar [1].',
           'Otros agonistas del receptor de GLP-1: no deben combinarse [1].',
         ] },
       ],

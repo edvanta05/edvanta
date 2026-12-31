@@ -46,6 +46,8 @@ Se puede usar en monoterapia o en combinación con otros antidiabéticos. No es 
 
 La evidencia cardiovascular de la gliclazida proviene sobre todo del estudio ADVANCE:
 
+- ADVANCE: control intensivo basado en gliclazida.
+
 En 11.140 adultos con diabetes tipo 2, un esquema de control intensivo que incluía gliclazida de liberación modificada redujo el objetivo compuesto de eventos macrovasculares y microvasculares (HR 0,90; IC 95 % 0,82-0,98), sobre todo por una reducción de la nefropatía (HR 0,79). No hubo una reducción significativa de los eventos macrovasculares por separado. La hipoglucemia grave fue más frecuente con el control intensivo (2,7 % frente a 1,5 %) [2].
 
 Estos resultados apoyan el uso de la gliclazida como opción eficaz y económica, pero no la convierten en la primera elección para todas las personas. El riesgo de hipoglucemia y las características del paciente mandan [1,2].

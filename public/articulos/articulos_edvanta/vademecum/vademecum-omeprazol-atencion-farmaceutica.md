@@ -38,6 +38,12 @@ La atención farmacéutica de Omeprazol se apoya en su clase (Inhibidor de la bo
 
 La ficha técnica lo indica en adultos para [1]:
 
+- **Úlcera:** Duodenal; Gástrica; Prevención de recidivas.
+- **H. pylori:** Con dos antibióticos; Pauta de 7 días.
+- **AINE:** Úlcera por AINE; Prevención en pacientes de riesgo.
+- **Reflujo:** Esofagitis; Mantenimiento; ERGE sintomática.
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Omeprazol](/vademecum/omeprazol).
+
 En pediatría se usa en esofagitis y síntomas de reflujo desde 1 año y 10 kg, y en úlcera duodenal por H. pylori desde los 4 años, en combinación con antibióticos [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.

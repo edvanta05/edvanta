@@ -90,6 +90,8 @@ export default {
           'Anticoagulantes orales: vigilar los parámetros de coagulación.',
           'Hiperoxaluria y nefropatía por oxalato, que pueden llevar a insuficiencia renal, sobre todo con enfermedad renal crónica o hipovolemia.',
           'Hipotiroidismo o pérdida de su control, de forma rara, posiblemente por menor absorción de yodo o levotiroxina.',
+          'Hepatitis, que puede ser grave: hay fallecimientos y trasplantes de hígado notificados. Suspender y consultar de urgencia si aparecen piel u ojos amarillos, orina oscura o dolor en el lado derecho del abdomen [1,2].',
+          'Cálculos en la vesícula y pancreatitis, notificados después de la comercialización.',
           'Antiepilépticos: menor absorción, con riesgo de convulsiones.',
           'Antirretrovirales para el VIH: posible menor absorción y eficacia.',
           'No se recomienda junto con ciclosporina.',

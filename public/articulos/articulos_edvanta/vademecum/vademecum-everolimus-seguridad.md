@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Neumonitis no infecciosa: sospecharla ante hipoxia, derrame pleural, tos o disnea, y descartar infecciones oportunistas como la neumonía por Pneumocystis jirovecii [1].
+- Estomatitis: manejo e interrupciones según el grado [1].
+- Eventos metabólicos: hiperglucemia y dislipidemia [1].
+- Infecciones [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +64,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las llagas en la boca, la erupción, el cansancio, la diarrea, las infecciones, las náuseas, la pérdida del apetito, la anemia, las alteraciones del gusto, la hinchazón y el aumento de la glucosa [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos, falta de aire o dolor en el pecho: puede haber inflamación del pulmón no infecciosa
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Llagas en la boca que no te dejan comer o beber
+- Sed y orina excesivas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

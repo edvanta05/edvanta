@@ -124,7 +124,7 @@ export default {
           filas: [
             ['Inhibidores del CYP3A4 (azoles, macrólidos, verapamilo, diltiazem, inhibidores de la proteasa)', 'Aumentan la exposición al amlodipino y el riesgo de hipotensión', 'Vigilar la presión y ajustar la dosis [1]'],
             ['Inductores del CYP3A4 (rifampicina, hierba de San Juan)', 'Reducen las concentraciones de amlodipino', 'Vigilar la presión durante y después del tratamiento [1]'],
-            ['Zumo de pomelo', 'Aumenta la biodisponibilidad y el efecto antihipertensivo', 'Evitar o vigilar [1]'],
+            ['Zumo de pomelo', 'Aumenta la biodisponibilidad y el efecto antihipertensivo', 'No se recomienda juntos [1]'],
             ['Simvastatina', 'Aumenta su exposición; el límite recomendado es 20 mg al día con amlodipino', 'Ajustar la dosis de simvastatina [1]'],
             ['Tacrolimus', 'Puede aumentar las concentraciones de tacrolimus', 'Monitorizar los niveles de tacrolimus [1]'],
             ['Ciclosporina', 'Puede aumentar sus concentraciones', 'Vigilar los niveles y ajustar [1]'],

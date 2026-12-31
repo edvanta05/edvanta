@@ -38,12 +38,21 @@ Contraindicaciones de la ficha técnica [1]:
 
 - Hipersensibilidad a la warfarina o a los excipientes.
 - Embarazo, salvo situaciones excepcionales de prótesis mecánicas manejadas por especialistas.
-- Diátesis hemorrágica, úlcera péptica activa, hemorragia intracraneal reciente o cirugía ocular o del sistema nervioso central reciente.
+- Diátesis hemorrágica, úlcera gastroduodenal, hemorragia digestiva, urogenital, respiratoria o cerebral, o cirugía ocular o del sistema nervioso central reciente o prevista.
 - Hipertensión arterial grave no controlada, endocarditis bacteriana y pericarditis activa.
 - Insuficiencia renal o hepática grave.
 - Pacientes que no pueden someterse a controles de INR o que no pueden cumplir el tratamiento.
+- Uso conjunto de miconazol, por vía general o en gel bucal, de fenilbutazona por vía general, o de AINE, ácido acetilsalicílico u otros salicilatos en dosis elevadas.
 
 Advertencias principales [1]:
+
+- Hemorragia: es la reacción adversa más importante; puede ser grave o fatal. Valorar el riesgo antes de iniciar y en cada control.
+- Necrosis cutánea: rara, aparece en los primeros días, especialmente en pacientes con deficiencia de proteína C o S; suspender y tratar.
+- Síndrome del dedo púrpura: coloración violácea dolorosa de los dedos por microémbolos de colesterol; puede requerir suspender.
+- Calcifilaxia: rara, sobre todo en diálisis, aunque también se ha descrito sin enfermedad renal; tratar y considerar suspender.
+- Nefropatía relacionada con anticoagulantes: lesión renal aguda con INR muy alto y hematuria, sobre todo con enfermedad renal previa; evaluar la función renal.
+- Hepatotoxicidad: elevación de transaminasas, hepatitis y colestasis; controlar si hay síntomas.
+- Interacciones múltiples: revisar cada nuevo medicamento, suplemento o cambio dietético [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,13 +61,15 @@ Advertencias principales [1]:
 | Medicamento o factor | Efecto | Qué hacer |
 | --- | --- | --- |
 | Amiodarona, fluconazol, metronidazol, trimetoprim-sulfametoxazol | Inhiben CYP2C9 y aumentan el INR | Controlar el INR y ajustar la dosis [1] |
-| Rifampicina, carbamazepina, fenitoína | Inducen el metabolismo y reducen el efecto | Controlar el INR y ajustar [1] |
-| AINE y ácido acetilsalicílico | Aumentan el riesgo de sangrado gastrointestinal | Evitar o usar con precaución [1] |
+| Miconazol, por vía general o en gel bucal | Potencia el efecto anticoagulante, con riesgo de hemorragia | Contraindicado: no usar juntos, tampoco el gel bucal [1] |
+| Rifampicina, carbamazepina, fenobarbital, hierba de San Juan | Inducen el metabolismo y reducen el efecto | Controlar el INR y ajustar [1] |
+| Fenitoína | Efecto variable: puede inducir el metabolismo o prolongar el tiempo de protrombina | Controlar el INR al iniciarla, cambiarla o suspenderla [1] |
+| AINE y ácido acetilsalicílico | Aumentan el riesgo de sangrado gastrointestinal | Solo si el médico lo indica; en dosis elevadas están contraindicados [1] |
 | ISRS e IRSN | Mayor riesgo de sangrado | Vigilar y considerar alternativas [1] |
 | Antibióticos de amplio espectro | Alteran la flora intestinal y la vitamina K | Controlar el INR durante el tratamiento [1] |
 | Alimentos ricos en vitamina K (verduras de hoja verde) | Reducen el efecto si se consumen en exceso o de forma variable | Mantener un consumo estable y controlar el INR [1] |
 | Alcohol | Puede aumentar o reducir el efecto según el patrón | Evitar el consumo excesivo y controlar [1] |
-| Hierbas como ginkgo, ajo o hierba de San Juan | Pueden alterar el INR | Revisar y controlar [1] |
+| Hierbas y suplementos (ginseng, vitamina E, ginkgo, ajo) | Pueden alterar el INR | Revisar y controlar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
@@ -66,10 +77,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 La hemorragia es la reacción más frecuente y la más importante. Puede manifestarse como equimosis, epistaxis, gingivorragia, hematuria, melena o hemorragia intracraneal [1].
 
-- Frecuentes: hemorragia, anemia, náuseas, vómitos, diarrea y elevación de transaminasas.
-- Poco frecuentes: alopecia, erupción cutánea, prurito, urticaria, fiebre, dolor abdominal y hepatitis.
-- Raras: necrosis cutánea, síndrome del dedo púrpura, calcifilaxia, pancreatitis, ictericia y reacciones de hipersensibilidad.
-- Muy raras: hemorragia fatal, especialmente intracraneal o digestiva.
+- Frecuentes: hemorragia de cualquier tejido u órgano, que puede ser fatal, incluso con el INR en rango.
+- Poco frecuentes: hipersensibilidad, vasculitis, síndrome del dedo púrpura, dolor abdominal, náuseas, vómitos, diarrea, hepatitis, ictericia, elevación de enzimas hepáticas y alopecia.
+- Muy raras: necrosis de la piel y otros tejidos, dermatitis y prurito.
+- Frecuencia no conocida: calcifilaxia y nefropatía relacionada con anticoagulantes.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
@@ -110,4 +121,4 @@ Lee [la monografía de Warfarina](/vademecum/warfarina), revisa el curso o la co
 ## Referencias
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Aldocumar 5 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html](https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html)
-2. Joglar JA, Chung MK, Armbruster AL, Benjamin EJ, Chyou JY, Cronin EM, et al. 2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation: a report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2024;149(1):e1-e156. doi: [10.1161/CIR.0000000000001193](https://doi.org/10.1161/CIR.0000000000001193). PMID: [38033089](https://pubmed.ncbi.nlm.nih.gov/38033089/).
+2. Joglar JA, Chung MK, Armbruster AL, Benjamin EJ, Chyou JY, Cronin EM, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2024;149(1):e1-e156. doi: [10.1161/CIR.0000000000001193](https://doi.org/10.1161/CIR.0000000000001193). PMID: [38033089](https://pubmed.ncbi.nlm.nih.gov/38033089/).

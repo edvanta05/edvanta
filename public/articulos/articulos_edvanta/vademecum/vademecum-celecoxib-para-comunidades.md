@@ -40,6 +40,10 @@ La selectividad reduce las complicaciones digestivas frente a los AINE clásicos
 
 Está indicado en adultos para el alivio sintomático de [1]:
 
+- Artrosis.
+- Artritis reumatoide.
+- Espondilitis anquilosante.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

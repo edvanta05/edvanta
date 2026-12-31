@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Disfunción del ventrículo izquierdo: no se ha estudiado con FEVI basal menor del 50 % ni con antecedentes de insuficiencia cardíaca [1].
+- Suspender pertuzumab y trastuzumab al menos 3 semanas si la FEVI cae por debajo del 40 %, o al 40-45 % con un descenso de más de 10 puntos [1].
+- Si la FEVI no mejora o empeora en la siguiente valoración, considerar seriamente la interrupción [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +63,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes, en combinación con trastuzumab y quimioterapia, son la diarrea, la caída del cabello, las náuseas, el cansancio, la neutropenia, el vómito, las alteraciones del gusto y las llagas en la boca [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Diarrea intensa o que no mejora con las medidas indicadas
+- Falta de aire, tos o hinchazón de tobillos
+- Reacción durante la infusión: escalofríos, fiebre, mareo o dificultad para respirar
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

@@ -42,6 +42,11 @@ Su mecanismo se basa en la inhibición de la síntesis de prostaglandinas, que t
 
 En adultos y adolescentes mayores de 12 años con más de 40 kg, la ficha técnica lo indica para [1]:
 
+- Fiebre.
+- Dolor leve a moderado, incluida la migraña.
+- Artritis (incluida la artritis reumatoide juvenil), artrosis, espondilitis anquilosante e inflamación no reumática.
+- Dismenorrea primaria.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

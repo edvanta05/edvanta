@@ -45,6 +45,9 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Deficiencia de DPD: riesgo de toxicidad grave [1].
+- Mielosupresión, mucositis y diarrea [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -61,6 +64,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la disminución de las defensas, las llagas en la boca, la diarrea, las náuseas, el síndrome mano-pie y la caída del cabello [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Diarrea intensa o llagas que no te dejan comer ni beber
+- Dolor en el pecho durante o después de la infusión
+- Palmas o plantas dolorosas, hinchadas o con ampollas
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

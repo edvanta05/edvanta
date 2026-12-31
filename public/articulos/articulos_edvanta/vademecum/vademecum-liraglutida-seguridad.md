@@ -36,7 +36,7 @@ La seguridad de Liraglutida se lee junto a su clase (Agonista del receptor de GL
 
 ## Advertencias y contraindicaciones
 
-La única contraindicación es la hipersensibilidad a la liraglutida o a los excipientes [1]. Advertencias de la ficha técnica [1]:
+La única contraindicación de la ficha europea es la hipersensibilidad a la liraglutida o a los excipientes [1]. La etiqueta de Estados Unidos la contraindica además en personas con antecedente personal o familiar de carcinoma medular de tiroides o con neoplasia endocrina múltiple tipo 2 [2]. Advertencias de la ficha técnica [1]:
 
 - Aspiración pulmonar con anestesia general o sedación profunda, por el vaciamiento gástrico retardado.
 - Pancreatitis aguda: suspender ante la sospecha y no reanudar si se confirma.
@@ -107,3 +107,4 @@ Lee [la monografía de Liraglutida](/vademecum/liraglutida), revisa el curso o l
 ## Referencias
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Saxenda 6 mg/ml solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/115992002/FT_115992002.html](https://cima.aemps.es/cima/dochtml/ft/115992002/FT_115992002.html)
+2. National Library of Medicine (US). DailyMed: Saxenda (liraglutide) injection, solution [Internet]. Bethesda (MD): NLM; [actualizado 15 jun 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3946d389-0926-4f77-a708-0acb8153b143](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3946d389-0926-4f77-a708-0acb8153b143)

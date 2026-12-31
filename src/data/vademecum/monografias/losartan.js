@@ -127,11 +127,13 @@ export default {
           columnas: ['Medicamento', 'Efecto', 'Qué hacer'],
           filas: [
             ['Suplementos de potasio, ahorradores de potasio, sustitutos de la sal con potasio', 'Aumentan el riesgo de hiperpotasemia', 'Evitar o monitorizar el potasio [1]'],
+            ['Trimetoprim (solo o con sulfametoxazol) y heparina', 'Aumentan el potasio', 'Evitar o monitorizar el potasio [1]'],
             ['Antiinflamatorios no esteroideos, incluidos los COX-2', 'Reducen el efecto antihipertensivo y aumentan el riesgo de daño renal e hiperpotasemia', 'Usar con precaución, hidratar y vigilar la función renal [1]'],
             ['Litio', 'Aumenta las concentraciones de litio y su toxicidad', 'Evitar si es posible; si se usa, monitorizar el litio [1]'],
             ['Fluconazol', 'Inhibe la CYP2C9 y reduce la exposición al metabolito activo', 'Considerar la relevancia clínica y vigilar la presión [1]'],
             ['Rifampicina', 'Induce enzimas y reduce la concentración del metabolito activo', 'Vigilar la respuesta antihipertensiva [1]'],
             ['Aliskirén', 'Bloqueo dual del SRAA con más hiperpotasemia y daño renal', 'Contraindicado en diabetes o insuficiencia renal; evitar en general [1]'],
+            ['IECA (enalapril y otros)', 'Bloqueo dual: más hipotensión, hiperpotasemia y daño renal', 'No se recomienda usarlos juntos [1]'],
             ['Otros antihipertensivos, antidepresivos tricíclicos, antipsicóticos, baclofeno', 'Pueden sumar hipotensión', 'Ajustar y advertir al paciente [1]'],
           ],
         } },

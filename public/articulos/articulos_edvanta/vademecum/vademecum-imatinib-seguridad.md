@@ -39,6 +39,7 @@ La seguridad de Imatinib se lee junto a su clase (Inhibidor de tirosina cinasa d
 La única contraindicación de la ficha técnica es la hipersensibilidad al imatinib o a los excipientes [1]. Las advertencias principales son:
 
 - Retención de líquidos: edema periorbitario, edemas, derrame pleural, ascitis o edema pulmonar. Pesar al paciente y evaluar un aumento rápido de peso [1].
+- Enfermedad cardíaca o antecedente de insuficiencia renal: control estrecho; evaluar todo signo de insuficiencia cardíaca. Medir la función renal antes de iniciar y durante el tratamiento [1].
 - Hepatotoxicidad: puede causar elevación de transaminasas, hepatitis y, rara vez, insuficiencia hepática. Vigilar la función hepática, sobre todo en GIST con metástasis hepáticas [1].
 - Citopenias: neutropenia, trombocitopenia y anemia, más frecuentes en fases avanzadas de LMC. Vigilar el hemograma [1].
 - Hemorragia gastrointestinal o intratumoral en GIST; puede ser grave [1].
@@ -58,7 +59,8 @@ La única contraindicación de la ficha técnica es la hipersensibilidad al imat
 | Inhibidores potentes de CYP3A4 (ketoconazol, itraconazol, ritonavir, claritromicina) | Aumentan la exposición al imatinib | Precaución y vigilancia de toxicidad [1] |
 | Inductores potentes de CYP3A4 (rifampicina, fenitoína, carbamazepina, hierba de San Juan) | Reducen la exposición y pueden causar fallo terapéutico | Evitar la combinación [1] |
 | Sustratos de CYP3A4 con margen estrecho (ciclosporina, tacrolimus, sirolimus, fentanilo, quinidina) | Pueden aumentar sus concentraciones | Precaución y monitorización [1] |
-| Warfarina y cumarínicos | Riesgo aumentado de hemorragia | Usar heparina de bajo peso molecular en su lugar [1] |
+| Simvastatina | Aumenta su exposición (AUC 3,5 veces) | Precaución y vigilar dolor o debilidad muscular [1] |
+| Warfarina y cumarínicos | Riesgo aumentado de hemorragia | Usar heparina de bajo peso molecular o estándar en su lugar [1] |
 | Metoprolol | Aumento modesto de la exposición | Vigilar la respuesta clínica [1] |
 | Paracetamol a dosis altas | Puede aumentar la exposición | Precaución [1] |
 | Levotiroxina | Puede reducir su exposición en pacientes tiroidectomizados | Vigilar la TSH [1] |
@@ -80,6 +82,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: no se debe usar salvo que sea claramente necesario. Se han notificado abortos espontáneos y anomalías congénitas en exposición poscomercialización; los estudios en animales muestran toxicidad reproductiva [1].
+- Anticoncepción: las mujeres en edad fértil deben usar un método eficaz durante el tratamiento y hasta 15 días después de suspenderlo [1].
 - Lactancia: el imatinib y su metabolito pasan a la leche humana; no se debe amamantar durante el tratamiento ni hasta 15 días después de suspenderlo [1].
 - Fertilidad: los estudios en animales no muestran un efecto directo sobre la fertilidad, pero los datos en humanos son insuficientes [1].
 

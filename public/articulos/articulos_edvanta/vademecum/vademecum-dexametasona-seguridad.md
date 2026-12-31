@@ -54,6 +54,13 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 Frecuentes [1]:
 
+- **Eje suprarrenal:** Supresión suprarrenal y síndrome de Cushing [1].
+- **Metabolismo:** Aumento de peso y alteración de la glucosa [1].
+- **Agua y sal:** Retención de sodio con edema [1].
+- **Hueso y músculo:** Osteoporosis y debilidad muscular [1].
+- **Ánimo y sueño:** Depresión y alteraciones del sueño [1].
+- **Tejidos:** Úlcera péptica y retraso de la cicatrización [1].
+
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad

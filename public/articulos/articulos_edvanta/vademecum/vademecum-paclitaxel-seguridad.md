@@ -44,6 +44,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones de hipersensibilidad significativas (disnea, hipotensión): tener disponible el equipo de soporte [1].
+- Neutropenia: reducir la dosis un 20 % en los ciclos siguientes si fue grave [1].
+- Neuropatía periférica grave: reducir la dosis un 20 % [1].
+- Administración bajo supervisión de un médico con experiencia en quimioterapia [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -60,6 +65,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la disminución de las defensas, la caída del cabello, el hormigueo o adormecimiento en manos y pies, el dolor muscular y articular, las náuseas, el vómito, la diarrea, las llagas en la boca y reacciones alérgicas leves [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Enrojecimiento, ronchas, dolor en el pecho o dificultad para respirar durante la infusión
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Hormigueo o dolor en manos o pies que te impide abotonarte o caminar
+- Dolor, ardor, enrojecimiento o hinchazón en el sitio de la vena durante o después de la infusión: avisa de inmediato al personal de enfermería
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

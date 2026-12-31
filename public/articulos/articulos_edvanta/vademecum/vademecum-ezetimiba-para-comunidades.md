@@ -40,6 +40,12 @@ El NPC1L1 es un transportador de la membrana de los enterocitos que capta colest
 
 Según la ficha técnica europea, la ezetimiba está indicada en [1]:
 
+- Hipercolesterolemia primaria, en combinación con una estatina, cuando la estatina sola no controla el LDL.
+- Hipercolesterolemia primaria en monoterapia, cuando una estatina se considera inadecuada o no se tolera.
+- Reducción del riesgo de eventos cardiovasculares en pacientes con cardiopatía coronaria y antecedentes de síndrome coronario agudo, añadida a una estatina.
+- Hipercolesterolemia familiar homocigótica, en combinación con una estatina, como complemento de la dieta y otros tratamientos.
+- Sitosterolemia familiar homocigótica, como complemento de la dieta.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

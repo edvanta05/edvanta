@@ -42,7 +42,7 @@ La única contraindicación de la ficha técnica es la hipersensibilidad al prin
 - Pueden aparecer durante el tratamiento o después de la última dosis; se manejan con suspensión temporal y corticosteroides, y en casos seleccionados con otros inmunosupresores [1].
 - Reacciones relacionadas con la perfusión, incluida anafilaxia; suspender de forma definitiva si son de grado 3 o 4 [1].
 - Rechazo de trasplantes de órganos sólidos y complicaciones del trasplante alogénico de progenitores hematopoyéticos, incluida enfermedad injerto contra huésped [1].
-- Embarazo y lactancia: evitar; se desconoce el efecto sobre el feto y el lactante [1].
+- Embarazo y lactancia: evitar; por su mecanismo puede causar daño al feto, y no se puede excluir el riesgo en el lactante [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -58,16 +58,16 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 El perfil de seguridad está dominado por las reacciones inmunomediadas. Las más frecuentes incluyen fatiga, rash, prurito, diarrea, náuseas, hipotiroidismo, artralgia y tos [1].
 
-- Muy frecuentes: fatiga, rash, prurito, diarrea, náuseas, hipotiroidismo, disminución del apetito, artralgia, tos y disnea.
-- Frecuentes: neumonitis, colitis, hepatitis, hipertiroidismo, tiroiditis, insuficiencia suprarrenal, hipofisitis, diabetes tipo 1, reacciones cutáneas, cefalea, mareo, anemia, neutropenia y trombocitopenia.
-- Poco frecuentes o raras: miocarditis, encefalitis, mielitis, síndrome de Guillain-Barré, miastenia gravis, pancreatitis, uveítis, nefritis, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y otras reacciones graves.
+- Muy frecuentes: fatiga, rash, prurito, diarrea, náuseas, hipotiroidismo, disminución del apetito, artralgia, tos, disnea, cefalea y anemia.
+- Frecuentes: neumonitis, colitis, hepatitis, hipertiroidismo, reacciones cutáneas graves, reacción a la perfusión, mareo, neutropenia y trombocitopenia.
+- Poco frecuentes o raras: insuficiencia suprarrenal, hipofisitis, tiroiditis, diabetes tipo 1, miocarditis, encefalitis, mielitis, síndrome de Guillain-Barré, miastenia gravis, pancreatitis, uveítis, nefritis, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y otras reacciones graves.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: no hay datos suficientes en humanos. Los estudios en animales no muestran toxicidad directa, pero el riesgo fetal no se puede excluir; se debe evitar durante el embarazo [1].
-- Lactancia: se desconoce si pasa a la leche humana; se debe evitar durante el tratamiento y durante un periodo después de la última dosis [1].
+- Embarazo: no hay datos suficientes en humanos. En modelos animales, bloquear esta vía aumentó la pérdida fetal, y el medicamento puede pasar la placenta: hay riesgo de aborto o muerte fetal. No se usa en el embarazo salvo que el estado de la mujer lo exija. Se requiere anticoncepción eficaz durante el tratamiento y al menos 4 meses después de la última dosis [1].
+- Lactancia: se desconoce si pasa a la leche humana; no se puede excluir el riesgo. Se decide entre interrumpir la lactancia o el tratamiento según el beneficio para el niño y para la madre [1].
 - Fertilidad: no hay datos en humanos; los estudios en animales no sugieren efectos sobre la fertilidad [1].
 
 ## Cómo documentar una señal de seguridad

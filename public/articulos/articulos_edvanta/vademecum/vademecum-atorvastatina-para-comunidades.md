@@ -40,6 +40,10 @@ La HMG-CoA reductasa es la enzima limitante de la síntesis de colesterol. La at
 
 Según la ficha técnica europea, la atorvastatina está indicada en [1]:
 
+- Hipercolesterolemia primaria, incluida la hipercolesterolemia familiar heterocigótica y la hiperlipidemia mixta, en adultos y niños desde los 10 años, como complemento de la dieta.
+- Hipercolesterolemia familiar homocigótica en adultos, en combinación con otros tratamientos hipolipemiantes o cuando estos no están disponibles.
+- Prevención de eventos cardiovasculares en adultos con alto riesgo de un primer evento, como complemento de la corrección de otros factores de riesgo.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

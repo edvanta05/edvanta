@@ -49,6 +49,9 @@ Según la ficha técnica europea, el losartán está indicado en [1]:
 
 El losartán tiene dos ensayos pivotales que marcaron su lugar en la práctica:
 
+- LIFE: hipertensión con hipertrofia ventricular izquierda.
+- RENAAL: nefropatía diabética.
+
 La presión arterial bajó de forma similar en los dos grupos. Después de 4,8 años, el losartán redujo el objetivo combinado de muerte cardiovascular, accidente cerebrovascular e infarto de miocardio en un 13 % frente a atenolol, y el accidente cerebrovascular en un 25 % [2].
 
 Un matiz importante: en el subgrupo de pacientes de raza negra, el losartán no mostró el mismo beneficio frente a atenolol y el riesgo de eventos fue mayor. Los resultados de LIFE no se pueden extrapolar sin más a todos los pacientes [1,2].

@@ -48,6 +48,10 @@ Según la ficha técnica europea, el trastuzumab está indicado en [1]:
 
 El trastuzumab tiene tres ensayos que definieron su lugar en la práctica:
 
+- Cáncer de mama metastásico: Slamon 2001.
+- Cáncer de mama precoz: HERA.
+- Cáncer gástrico: ToGA.
+
 En 469 pacientes con cáncer de mama metastásico HER2 positivo, añadir trastuzumab a la quimioterapia aumentó el tiempo medio hasta la progresión (7,4 frente a 4,6 meses) y la supervivencia global (25,1 frente a 20,3 meses) frente a la quimioterapia sola [2]. La cardiotoxicidad fue mayor en el brazo de trastuzumab, sobre todo con antraciclinas [2].
 
 El estudio HERA incluyó a 5.081 pacientes con cáncer de mama precoz HER2 positivo después de quimioterapia adyuvante. Un año de trastuzumab redujo el riesgo de recaída y mejoró la supervivencia libre de enfermedad frente a la observación [3].

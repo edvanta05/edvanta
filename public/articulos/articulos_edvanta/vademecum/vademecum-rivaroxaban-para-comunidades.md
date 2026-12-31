@@ -40,6 +40,11 @@ El rivaroxabán inhibe de forma directa, selectiva y reversible el factor Xa lib
 
 Según la ficha técnica europea, el rivaroxabán está indicado en [1]:
 
+- Prevención del ictus y de la embolia sistémica en adultos con fibrilación auricular no valvular y uno o más factores de riesgo.
+- Tratamiento de la trombosis venosa profunda y de la embolia pulmonar, y prevención de la recurrencia.
+- Profilaxis del tromboembolismo venoso en adultos sometidos a cirugía electiva de reemplazo de cadera o de rodilla.
+- Prevención de eventos aterotrombóticos en adultos con enfermedad coronaria o arterial periférica sintomática, en combinación con ácido acetilsalicílico [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

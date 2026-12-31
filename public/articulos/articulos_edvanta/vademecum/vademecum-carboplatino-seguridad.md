@@ -46,6 +46,10 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Mielosupresión: leucopenia, neutropenia y trombocitopenia, dependientes de la dosis y de la función renal [1].
+- Nefrotoxicidad y ototoxicidad acumulativas con aminoglucósidos [1].
+- Contar con instalaciones para tratar las complicaciones [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -62,6 +66,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Lo más frecuente es la disminución de plaquetas, defensas y glóbulos rojos. También son frecuentes las náuseas, el vómito, las alteraciones de electrolitos como el magnesio, los cambios en la función del riñón y el hormigueo en manos y pies [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Sangrados, moretones o puntos rojos en la piel
+- Ronchas, picor o dificultad para respirar durante la infusión, sobre todo después de varios ciclos
+- Zumbido en los oídos o pérdida de audición
+- Orina escasa u oscura
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

@@ -46,6 +46,12 @@ Contraindicaciones de la ficha técnica [1]:
 
 Advertencias principales [1]:
 
+- Insuficiencia cardíaca: usar con precaución; en la insuficiencia cardíaca grave se ha descrito más edema pulmonar con amlodipino que con placebo.
+- Insuficiencia hepática: la semivida se prolonga y el AUC aumenta; iniciar con la dosis más baja y subir despacio.
+- Edad avanzada: los aumentos de dosis deben ser cautelosos.
+- Edema periférico: es frecuente, depende de la dosis y no siempre refleja retención de líquidos; puede confundirse con insuficiencia cardíaca.
+- No se ha establecido la seguridad y eficacia en crisis hipertensivas [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -54,7 +60,7 @@ Advertencias principales [1]:
 | --- | --- | --- |
 | Inhibidores del CYP3A4 (azoles, macrólidos, verapamilo, diltiazem, inhibidores de la proteasa) | Aumentan la exposición al amlodipino y el riesgo de hipotensión | Vigilar la presión y ajustar la dosis [1] |
 | Inductores del CYP3A4 (rifampicina, hierba de San Juan) | Reducen las concentraciones de amlodipino | Vigilar la presión durante y después del tratamiento [1] |
-| Zumo de pomelo | Aumenta la biodisponibilidad y el efecto antihipertensivo | Evitar o vigilar [1] |
+| Zumo de pomelo | Aumenta la biodisponibilidad y el efecto antihipertensivo | No se recomienda juntos [1] |
 | Tacrolimus | Puede aumentar las concentraciones de tacrolimus | Monitorizar los niveles de tacrolimus [1] |
 | Ciclosporina | Puede aumentar sus concentraciones | Vigilar los niveles y ajustar [1] |
 | Inhibidores de mTOR (sirolimus, everolimus, temsirolimus) | Amlodipino inhibe débilmente el CYP3A y puede aumentar su exposición | Vigilar y ajustar [1] |

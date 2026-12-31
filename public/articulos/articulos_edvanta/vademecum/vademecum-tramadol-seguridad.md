@@ -42,6 +42,7 @@ Está contraindicado en [1]:
 - Tratamiento con inhibidores de la MAO o en los 14 días siguientes.
 - Epilepsia no controlada.
 - Tratamiento del síndrome de abstinencia a opiáceos.
+- Hipersensibilidad al tramadol o a los excipientes.
 
 Advertencias: tolerancia, dependencia física y psicológica y trastorno por consumo de opioides; depresión respiratoria con dosis altas o con depresores centrales; convulsiones con dosis altas o fármacos que bajan el umbral convulsivo; síndrome serotoninérgico, incluso en monoterapia; toxicidad en metabolizadores ultrarrápidos del CYP2D6; y sedación, coma o muerte con benzodiacepinas [1].
 

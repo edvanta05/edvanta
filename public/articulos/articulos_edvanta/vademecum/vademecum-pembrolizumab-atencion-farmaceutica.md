@@ -50,6 +50,10 @@ La ficha europea incluye un número amplio de indicaciones en adultos y, en algu
 
 El pembrolizumab tiene ensayos pivotales en varios tumores. Tres ejemplos muestran el tipo de beneficio que respalda su uso:
 
+- Melanoma avanzado: KEYNOTE-006.
+- Cáncer de pulmón con PD-L1 ≥50 %: KEYNOTE-024.
+- Cáncer de pulmón no escamoso: KEYNOTE-189.
+
 En pacientes con melanoma avanzado, el pembrolizumab mejoró la supervivencia global y la supervivencia libre de progresión frente a ipilimumab [2].
 
 En pacientes con cáncer de pulmón no microcítico metastásico y PD-L1 ≥50 %, el pembrolizumab en monoterapia mejoró la supervivencia libre de progresión y la supervivencia global frente a la quimioterapia basada en platino [3].

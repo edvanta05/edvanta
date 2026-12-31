@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones adversas inmunorrelacionadas gastrointestinales, hepáticas, cutáneas, endocrinas y neurológicas: sin otra causa identificada, la diarrea, las heces con sangre o la elevación de pruebas hepáticas se consideran inmunorrelacionadas [1].
+- Vigilancia continuada al menos hasta 5 meses después de la última dosis [1].
+- Con nivolumab: vigilar reacciones cardíacas y pulmonares, e interrumpir si son graves o recurrentes [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +64,13 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, la erupción, el picor, el cansancio, las náuseas, el vómito, la pérdida del apetito y el dolor abdominal [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos nueva, dolor en el pecho o falta de aire
+- Diarrea, sangre en las heces o dolor abdominal fuerte
+- Piel u ojos amarillos, orina oscura o sangrado fácil
+- Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
+- Erupción extensa, ampollas o llagas en la boca
+- Más deposiciones de lo habitual, aunque sean pocas: la colitis puede avanzar rápido
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

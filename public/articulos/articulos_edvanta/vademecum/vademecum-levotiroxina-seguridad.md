@@ -29,7 +29,7 @@ La seguridad de Levotiroxina se lee junto a su clase (Hormona tiroidea (T4 sint�
 
 ## Advertencias y contraindicaciones
 
-Contraindicada en hipersensibilidad, insuficiencia suprarrenal, hipofisaria o tirotoxicosis no tratadas, y no se inicia en el infarto agudo, la miocarditis o la pancarditis agudas [1].
+Contraindicada en hipersensibilidad, insuficiencia suprarrenal, hipofisaria o tirotoxicosis no tratadas, y no se inicia en el infarto agudo, la miocarditis o la pancarditis agudas. Durante el embarazo no se combina con un antitiroideo para tratar el hipertiroidismo. No se usa para bajar de peso: en dosis altas puede poner en peligro la vida [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -39,6 +39,10 @@ Contraindicada en hipersensibilidad, insuficiencia suprarrenal, hipofisaria o ti
 | --- | --- | --- |
 | Calcio, hierro, antiácidos con aluminio, sucralfato | Menor absorción | Levotiroxina al menos 2 horas antes [1] |
 | Colestiramina, colestipol | Inhiben la absorción | Levotiroxina 4 a 5 horas antes [1] |
+| Orlistat | Puede reducir la absorción y descontrolar el hipotiroidismo | Consultar antes de iniciarlo, cambiarlo o suspenderlo; controlar la TSH [1] |
+| Omeprazol y otros inhibidores de la bomba de protones, sevelámero | Pueden reducir la absorción | Controlar la función tiroidea al iniciar y al terminar [1] |
+| Carbamazepina, barbitúricos, hierba de San Juan | Aumentan su eliminación y bajan la hormona tiroidea | Controlar la TSH; puede requerir más dosis [1] |
+| Biotina | No cambia el efecto, pero puede alterar el resultado de los exámenes de tiroides | Avisar al laboratorio antes de la prueba [1] |
 | Antidiabéticos | Menor efecto hipoglucemiante | Controlar la glucemia al iniciar [1] |
 | Anticoagulantes cumarínicos | Más efecto y riesgo de sangrado | Vigilar el INR [1] |
 

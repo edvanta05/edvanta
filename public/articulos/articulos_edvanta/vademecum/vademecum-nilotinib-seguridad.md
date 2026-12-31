@@ -42,6 +42,10 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Prolongación del intervalo QT, que puede exponer a un riesgo mortal: precaución en pacientes con riesgo de QT largo, hipopotasemia o hipomagnesemia [1].
+- Mielosupresión: hemograma cada dos semanas durante los 2 primeros meses y luego cada mes [1].
+- La suspensión del tratamiento solo la inicia un médico con experiencia en LMC, con monitorización de los tránscritos de BCR-ABL [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +63,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la erupción, el picor, el dolor de cabeza, las náuseas, el cansancio, el dolor muscular y la caída del cabello, además de alteraciones en exámenes como la bilirrubina, la lipasa, la glucosa y el colesterol [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Palpitaciones, desmayo o mareo intenso: puede prolongar el intervalo QT del corazón
+- Dolor en el pecho, dolor en las piernas al caminar o síntomas de derrame cerebral
+- Dolor abdominal intenso, que puede ser pancreatitis
+- Aumento rápido de peso o hinchazón
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

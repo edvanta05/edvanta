@@ -128,10 +128,13 @@ export default {
           columnas: ['Medicamento', 'Efecto', 'Qué hacer'],
           filas: [
             ['Suplementos de potasio, ahorradores de potasio, sustitutos de la sal', 'Aumentan el riesgo de hiperpotasemia', 'Evitar o monitorizar el potasio [1]'],
+            ['Trimetoprim (solo o con sulfametoxazol)', 'Aumenta el potasio', 'Evitar o monitorizar el potasio [1]'],
             ['Diuréticos tiazídicos o del asa', 'Pueden sumar hipotensión al inicio', 'Reducir o suspender el diurético antes de iniciar [1]'],
             ['Antiinflamatorios no esteroideos', 'Reducen el efecto antihipertensivo y aumentan el riesgo renal y de hiperpotasemia', 'Usar con precaución y vigilar la función renal [1]'],
             ['Litio', 'Aumenta el litio y su toxicidad', 'Evitar si es posible; si se usa, monitorizar [1]'],
             ['Sacubitrilo/valsartán', 'Riesgo de angioedema por inhibición dual de neprilisina y ECA', 'Contraindicado; respetar 36 horas entre uno y otro [1]'],
+            ['Aliskirén', 'Bloqueo dual: más hipotensión, hiperpotasemia y daño renal', 'Contraindicado en diabetes o insuficiencia renal; evitar en general [1]'],
+            ['ARA-II (losartán y otros)', 'Bloqueo dual: más hipotensión, hiperpotasemia y daño renal', 'No se recomienda usarlos juntos [1]'],
             ['Inhibidores de mTOR (sirolimus, everolimus, temsirolimus)', 'Mayor riesgo de angioedema', 'Vigilar y advertir [1]'],
             ['Oro inyectable', 'Reacciones nitritoides', 'Evitar o vigilar [1]'],
             ['Insulina y antidiabéticos orales', 'Pueden aumentar el efecto hipoglucemiante', 'Vigilar la glucemia al inicio [1]'],

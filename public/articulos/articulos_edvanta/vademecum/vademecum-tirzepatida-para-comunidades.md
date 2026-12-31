@@ -42,6 +42,9 @@ La tirzepatida es un agonista de acción prolongada, muy selectivo por los recep
 
 Según la ficha técnica europea de Mounjaro [1]:
 
+- Diabetes tipo 2 no controlada en adultos, adolescentes y niños desde los 10 años, en monoterapia cuando la metformina no es apropiada o añadida a otros antidiabéticos.
+- Hay más, con cifras de dosis: léelas completas en la [monografía de Tirzepatida](/vademecum/tirzepatida).
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

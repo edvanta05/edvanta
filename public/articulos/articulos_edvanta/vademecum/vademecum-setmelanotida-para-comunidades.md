@@ -42,6 +42,10 @@ Los receptores MC4 del cerebro regulan el hambre, la saciedad y el gasto energé
 
 Según la ficha técnica europea, está indicada para la obesidad y el control del hambre en [1]:
 
+- Obesidad hipotalámica adquirida por una lesión o alteración del hipotálamo, en adultos y niños mayores de 4 años.
+- Síndrome de Bardet-Biedl confirmado genéticamente, en adultos y niños mayores de 2 años.
+- Déficit por mutaciones bialélicas de pérdida de función de la proopiomelanocortina (POMC), incluida la PCSK1, o del receptor de leptina (LEPR), en adultos y niños mayores de 2 años.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

@@ -54,6 +54,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 Muy frecuentes (10 % o más) [1]:
 
+- **Sistema nervioso:** Somnolencia, mareo, cefalea y síntomas extrapiramidales [1].
+- **Metabolismo:** Aumento de peso, triglicéridos y colesterol LDL; baja el HDL [1].
+- **Otros:** Boca seca, baja de hemoglobina y síntomas de retirada [1].
+
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad

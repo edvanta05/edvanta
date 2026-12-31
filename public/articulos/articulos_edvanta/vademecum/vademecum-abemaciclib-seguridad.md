@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Diarrea: antidiarreico como loperamida al primer signo y ajuste según el grado [1].
+- Neutropenia de grado 3 o 4: modificar la dosis; el paciente debe comunicar cualquier fiebre [1].
+- Eventos tromboembólicos venosos: interrumpir según la indicación y el grado [1].
+- Infecciones: vigilancia estrecha y tratamiento oportuno [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -57,6 +62,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la diarrea, las infecciones, la neutropenia, la disminución de glóbulos blancos, la anemia, el cansancio, las náuseas, el vómito, la caída del cabello y la falta de apetito [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Diarrea que no mejora en 24 horas con el antidiarreico indicado, o con mareo o sed intensa
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire
+- Tos o falta de aire nuevas
+- Piel u ojos amarillos
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

@@ -116,9 +116,10 @@ export default {
         'Advertencias principales [1]:',
         { lista: [
           'Acidosis láctica: muy rara pero grave; puede aparecer con empeoramiento agudo de la función renal, enfermedad cardiorrespiratoria o sepsis. Síntomas como disnea, dolor abdominal, calambres, astenia e hipotermia obligan a suspender y buscar atención inmediata.',
+          'Deshidratación (diarrea o vómitos intensos, fiebre, poca ingesta de líquidos): interrumpir la metformina de forma temporal y consultar.',
           'Función renal: evaluar la TFG antes de iniciar y al menos una vez al año; con mayor frecuencia en personas mayores o con riesgo de progresión renal.',
           'Insuficiencia cardíaca: se puede usar en la insuficiencia cardíaca crónica estable con monitorización; está contraindicada en la insuficiencia cardíaca aguda o inestable.',
-          'Déficit de vitamina B12: el uso prolongado reduce su absorción; considerar la causa en anemia megaloblástica.',
+          'Déficit de vitamina B12: el riesgo aumenta con la dosis y la duración; medir los niveles si hay anemia o neuropatía.',
           'Enfermedades mitocondriales: no se recomienda por el riesgo de acidosis láctica y complicaciones neurológicas.',
           'Población pediátrica: confirmar el diagnóstico de diabetes tipo 2 antes de iniciar y vigilar el crecimiento y la pubertad.',
         ] },
@@ -149,8 +150,8 @@ export default {
         'Las reacciones adversas más frecuentes son gastrointestinales y aparecen al inicio del tratamiento: náuseas, vómitos, diarrea, dolor abdominal y pérdida de apetito. Suelen mejorar con el tiempo, con tomas más frecuentes y con un aumento lento de la dosis [1].',
         { lista: [
           'Muy frecuentes: trastornos gastrointestinales como náuseas, vómitos, diarrea, dolor abdominal y pérdida de apetito.',
-          'Frecuentes: alteraciones del gusto.',
-          'Muy raras: acidosis láctica, reducción de la absorción de vitamina B12, alteración de las pruebas hepáticas o hepatitis, eritema, prurito y urticaria.',
+          'Frecuentes: alteraciones del gusto y, con el uso prolongado, disminución o déficit de vitamina B12.',
+          'Muy raras: acidosis láctica, alteración de las pruebas hepáticas o hepatitis, eritema, prurito y urticaria.',
         ] },
         'La acidosis láctica es una urgencia médica. Se sospecha con síntomas inespecíficos en un paciente de riesgo y se confirma con pH bajo, lactato elevado y alteración del equilibrio ácido-base [1].',
       ],

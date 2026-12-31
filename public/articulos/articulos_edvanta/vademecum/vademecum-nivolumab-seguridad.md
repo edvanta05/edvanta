@@ -42,6 +42,12 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones adversas inmunorrelacionadas (neumonitis, colitis, hepatitis, nefritis, endocrinopatías y reacciones cutáneas): se evalúan para confirmar la causa y se manejan según el grado [1].
+- Vigilancia continuada al menos hasta 5 meses después de la última dosis [1].
+- Reacciones adversas cardíacas y pulmonares, sobre todo en combinación con ipilimumab [1].
+- Reacciones a la perfusión, incluidas reacciones graves [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +64,13 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 En monoterapia, los más frecuentes son el cansancio (44 %), el dolor muscular y óseo, la diarrea, la erupción, la tos, las náuseas, el picor, la disminución del apetito y el dolor en las articulaciones [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos nueva, dolor en el pecho o falta de aire
+- Diarrea, sangre en las heces o dolor abdominal fuerte
+- Piel u ojos amarillos, orina oscura o sangrado fácil
+- Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
+- Erupción extensa, ampollas o llagas en la boca
+- Debilidad muscular, dolor en el pecho, palpitaciones o confusión
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

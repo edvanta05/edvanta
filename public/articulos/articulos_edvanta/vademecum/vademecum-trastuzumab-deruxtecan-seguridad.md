@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Enfermedad pulmonar intersticial o neumonitis: el paciente debe notificar de inmediato tos, disnea, fiebre o cualquier síntoma respiratorio nuevo [1].
+- Neumonitis asintomática (grado 1): interrumpir hasta que remita; sintomática (grado 2 o mayor): suspender de forma permanente [1].
+- Disfunción del ventrículo izquierdo: controlar la fracción de eyección y ajustar según la tabla de la ficha técnica [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -58,6 +63,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son las náuseas, el cansancio, la caída del cabello, el vómito, el estreñimiento, la disminución de neutrófilos y glóbulos rojos, la pérdida del apetito y la diarrea [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Tos, falta de aire, fiebre u otros síntomas respiratorios nuevos: puede haber enfermedad pulmonar intersticial, que requiere atención urgente
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Falta de aire, hinchazón de tobillos o palpitaciones
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

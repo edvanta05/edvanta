@@ -83,6 +83,7 @@ export default {
         } },
         { lista: [
           'No usar las cápsulas de referencia en menores de 12 años [1].',
+          'No se recomienda en metabolizadores ultrarrápidos ni en personas con problemas respiratorios, incluida la apnea del sueño, operadas de amígdalas o adenoides: riesgo de depresión respiratoria mortal [1].',
           'En tratamientos prolongados, planear la suspensión gradual para evitar la abstinencia [1].',
         ] },
       ],
@@ -97,6 +98,7 @@ export default {
           'Tratamiento con inhibidores de la MAO o en los 14 días siguientes.',
           'Epilepsia no controlada.',
           'Tratamiento del síndrome de abstinencia a opiáceos.',
+          'Hipersensibilidad al tramadol o a los excipientes.',
         ] },
         'Advertencias: tolerancia, dependencia física y psicológica y trastorno por consumo de opioides; depresión respiratoria con dosis altas o con depresores centrales; convulsiones con dosis altas o fármacos que bajan el umbral convulsivo; síndrome serotoninérgico, incluso en monoterapia; toxicidad en metabolizadores ultrarrápidos del CYP2D6; y sedación, coma o muerte con benzodiacepinas [1].',
       ],

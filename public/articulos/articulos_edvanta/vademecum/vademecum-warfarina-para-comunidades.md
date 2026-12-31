@@ -40,6 +40,11 @@ La vitamina K reducida es un cofactor de la γ-glutamil carboxilasa que activa l
 
 Según la ficha técnica europea, la warfarina está indicada en [1]:
 
+- Profilaxis y tratamiento del tromboembolismo venoso, incluida la trombosis venosa profunda y la embolia pulmonar.
+- Prevención del ictus y de la embolia sistémica en pacientes con fibrilación auricular y riesgo elevado.
+- Profilaxis y tratamiento de la trombosis en prótesis valvulares cardiacas mecánicas.
+- Prevención de eventos tromboembólicos después de un infarto de miocardio, como complemento de otros tratamientos.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

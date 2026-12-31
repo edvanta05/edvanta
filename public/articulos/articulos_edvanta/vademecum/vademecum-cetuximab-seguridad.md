@@ -43,6 +43,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Reacciones a la perfusión, incluidas reacciones graves y de aparición tardía [1].
+- Reacciones cutáneas: son sus principales reacciones adversas y pueden volverse graves, sobre todo con quimioterapia [1].
+- Descenso progresivo del magnesio sérico hasta hipomagnesemia grave, reversible al suspender; también hipopotasemia [1].
+- Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +64,12 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Lo más frecuente son las reacciones en la piel, en más del 80 % de los pacientes: erupción parecida al acné, piel seca, grietas y cambios en las uñas. También son frecuentes el magnesio bajo en sangre y las reacciones a la infusión [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dificultad para respirar, hinchazón de la cara, mareo o dolor en el pecho durante o después de la infusión
+- Erupción extensa con ampollas, infección de la piel o dolor intenso
+- Calambres, debilidad o palpitaciones, que pueden indicar magnesio bajo
+- Tos nueva o falta de aire
+- Ojo rojo, dolor o visión borrosa
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

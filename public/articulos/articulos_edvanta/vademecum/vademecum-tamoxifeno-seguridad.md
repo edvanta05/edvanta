@@ -43,6 +43,12 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Mayor incidencia de cáncer de endometrio y sarcoma uterino: toda paciente con síntomas ginecológicos anormales, en especial hemorragia vaginal, debe examinarse de inmediato [1].
+- Riesgo de efectos tromboembólicos [1].
+- Hipercalcemia al iniciar en algunas pacientes con metástasis óseas [1].
+- Evitar el embarazo durante el tratamiento con métodos anticonceptivos de barrera u otros no hormonales [1].
+- En mujeres premenopáusicas, medidas para mantener la salud ósea según las guías locales [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +65,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son los sofocos, la retención de líquidos, las náuseas, el cansancio, el flujo o sangrado vaginal y la erupción en la piel [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina: pueden ser signos de trombosis
+- Sangrado vaginal después de la menopausia, sangrado irregular o dolor pélvico: el tamoxifeno aumenta el riesgo de cambios en el endometrio
+- Debilidad de un lado del cuerpo, dificultad para hablar o cambios bruscos en la visión
+- Piel u ojos amarillos
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

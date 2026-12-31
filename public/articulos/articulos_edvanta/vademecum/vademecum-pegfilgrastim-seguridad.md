@@ -42,6 +42,11 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Esplenomegalia y ruptura esplénica, incluso mortal [1].
+- Síndrome de fuga capilar [1].
+- Dolor óseo muy frecuente y dolor musculoesquelético frecuente [1].
+- En la leucemia mieloide aguda, usar con precaución [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -57,6 +62,11 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 El más frecuente es el dolor en los huesos, por lo general leve a moderado y pasajero, que se controla con analgésicos comunes. También es frecuente el dolor muscular [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor en la parte alta izquierda del abdomen o en el hombro izquierdo: puede indicar problemas del bazo
+- Tos, fiebre y falta de aire
+- Hinchazón generalizada, orina escasa o mareo
+- Fiebre con dolor abdominal o de espalda
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

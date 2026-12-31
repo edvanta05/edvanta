@@ -43,6 +43,9 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Neutropenia: interrumpir, reducir la dosis o retrasar el ciclo según el grado, con monitorización del hemograma [1].
+- Enfermedad pulmonar intersticial o neumonitis: vigilar hipoxia, tos y disnea [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -59,6 +62,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son la disminución de los neutrófilos (un tipo de glóbulo blanco), las infecciones, la anemia, el cansancio, las náuseas, las llagas en la boca, la caída leve del cabello y la diarrea [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Tos, falta de aire o dolor en el pecho, que pueden indicar inflamación del pulmón
+- Sangrado o moretones sin causa
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

@@ -36,7 +36,7 @@ La seguridad de Tirzepatida se lee junto a su clase (Agonista de los receptores 
 
 ## Advertencias y contraindicaciones
 
-La única contraindicación es la hipersensibilidad al principio activo o a los excipientes [1]. Advertencias de la ficha técnica [1]:
+La única contraindicación de la ficha europea es la hipersensibilidad al principio activo o a los excipientes [1]. La etiqueta de Estados Unidos la contraindica además en personas con antecedente personal o familiar de carcinoma medular de tiroides o con neoplasia endocrina múltiple tipo 2 [2]. Advertencias de la ficha técnica [1]:
 
 - Pancreatitis aguda: no se ha estudiado en personas con antecedentes; suspender ante la sospecha y no reanudar si se confirma. Las enzimas pancreáticas elevadas, sin otros signos, no predicen pancreatitis.
 - Hipoglucemia con secretagogos de insulina o insulina.
@@ -103,3 +103,4 @@ Lee [la monografía de Tirzepatida](/vademecum/tirzepatida), revisa el curso o l
 ## Referencias
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Mounjaro 10 mg/dosis KwikPen solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/1221685055/FT_1221685055.html](https://cima.aemps.es/cima/dochtml/ft/1221685055/FT_1221685055.html)
+2. National Library of Medicine (US). DailyMed: Zepbound (tirzepatide) injection, solution [Internet]. Bethesda (MD): NLM; [actualizado 2 sep 2026; citado 12 nov 2026]. Disponible en: [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b)

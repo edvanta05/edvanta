@@ -42,6 +42,10 @@ Al inhibir la ECA, el enalapril reduce la angiotensina II y, con ella, la vasoco
 
 Según la ficha técnica europea, el enalapril está indicado en [1]:
 
+- Tratamiento de la hipertensión arterial.
+- Tratamiento de la insuficiencia cardíaca sintomática.
+- Prevención de la insuficiencia cardíaca sintomática en pacientes con disfunción ventricular izquierda asintomática y fracción de eyección de 35 % o menos.
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Qué no debes hacer

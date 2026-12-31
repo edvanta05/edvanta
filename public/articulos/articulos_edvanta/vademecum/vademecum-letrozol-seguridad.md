@@ -44,6 +44,10 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
+- Solo en mujeres en estado posmenopáusico; si no está claro, se evalúan las hormonas antes de iniciar [1].
+- Densidad mineral ósea: evaluación formal antes del tratamiento adyuvante y controles durante y después [1].
+- Insuficiencia hepática grave: valorar el beneficio y el riesgo y supervisar de cerca [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -60,6 +64,10 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 Los más frecuentes son los sofocos, el dolor en las articulaciones, el aumento del colesterol, el cansancio, la sudoración y la disminución de la densidad de los huesos [1].
 
 Señales que el paciente debe reportar de inmediato, según la ficha para pacientes de Edvanta [1]:
+
+- Dolor en un tendón o dolor súbito al moverte: puede haber tendinitis o ruptura [1]
+- Dolor en el pecho o síntomas de derrame cerebral
+- Fractura con un golpe leve
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
