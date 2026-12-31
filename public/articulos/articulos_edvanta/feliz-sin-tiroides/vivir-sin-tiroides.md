@@ -128,7 +128,7 @@ En diciembre se da cuenta de que lleva semanas sin pensar en eso al levantarse. 
 
 - dolor en el pecho, falta de aire, latido muy rápido o irregular, desmayo;
 - mucha somnolencia, confusión, cuerpo frío o respiración lenta, sobre todo si dejaste la levotiroxina. Es raro, pero grave [8];
-- en los primeros días de la cirugía: cuello que se hincha rápido y aprieta [4].
+- en los primeros días de la cirugía: cuello que se hincha rápido y aprieta [4], o convulsiones, que pueden ser por calcio muy bajo [9].
 
 **El mismo día:** hormigueo en la boca o en los dedos, o músculos que se contraen solos. Puede ser calcio bajo [4].
 
@@ -150,7 +150,7 @@ Evita el esfuerzo fuerte las primeras 2 semanas [4] y pide el permiso de tu ciru
 
 ### ¿Se me va a notar la cicatriz?
 
-Al principio sí. Cúbrela con ropa o con un protector solar fuerte durante el primer año: ayuda a que se note menos [9].
+Al principio sí. Cúbrela con ropa o con un protector solar fuerte durante el primer año: ayuda a que se note menos [10].
 
 ### ¿Puedo tomar algo natural en lugar de la levotiroxina?
 
@@ -173,4 +173,5 @@ No. Ningún alimento, planta o suplemento reemplaza la hormona que falta.
 6. National Institute of Mental Health. Depression [Internet]. Bethesda (MD): NIMH; revisado en diciembre de 2024 [citado 31 dic 2026]. Disponible en: [nimh.nih.gov](https://www.nimh.nih.gov/health/topics/depression)
 7. MedlinePlus Drug Information [Internet]. Bethesda (MD): National Library of Medicine (US). Levothyroxine; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/druginfo/meds/a682461.html)
 8. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Hypothyroidism; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/article/000353.htm)
-9. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Thyroid gland removal - discharge; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/patientinstructions/000293.htm)
+9. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Hypoparathyroidism; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/article/000385.htm)
+10. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Thyroid gland removal - discharge; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/patientinstructions/000293.htm)

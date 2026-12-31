@@ -126,6 +126,7 @@ Si el resultado te llega un viernes por la tarde al correo, no pases el fin de s
 
 - **Boca seca, ojos secos o cambios en el gusto:** pueden aparecer después del tratamiento [5]. Dilo; hay formas de aliviarlo.
 - **Embarazo:** la recomendación es esperar entre 6 y 12 meses después del yodo [5]. Pregunta tu fecha exacta.
+- **Lactancia:** se suspende al menos 6 semanas antes del yodo y no se retoma con ese bebé. En embarazos futuros sí se puede amamantar [5].
 - **Hombres:** la fertilidad puede bajar por un tiempo, de unos dos años [5].
 
 ## Tu ficha de una sola hoja

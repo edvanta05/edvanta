@@ -116,11 +116,11 @@ Copia siempre el rango del laboratorio, porque cambia de uno a otro. Y si puedes
 
 ## Cuándo consultar sin esperar el próximo control
 
-**Urgencias o línea 123:** hinchazón rápida del cuello con dificultad para respirar o tragar [1], convulsiones [9], dolor en el pecho o latido muy rápido o irregular [10].
+**Urgencias o línea 123:** hinchazón rápida del cuello con dificultad para respirar o tragar [1], falta de aire o convulsiones aunque el cuello no esté hinchado [9], dolor en el pecho o latido muy rápido o irregular [10].
 
-**Llama el mismo día** si tienes hormigueo alrededor de la boca o en los dedos, o calambres en manos, cara o piernas. Pueden ser señales de calcio bajo [1].
+**Llama el mismo día** si tienes hormigueo alrededor de la boca o en los dedos, o calambres en manos, cara o piernas. Pueden ser señales de calcio bajo [1]. También si te confirman un embarazo [2].
 
-**Adelanta la cita** si cambias de marca de levotiroxina, si perdiste varias dosis, si te confirman un embarazo o si la ronquera no mejora.
+**Adelanta la cita** si cambias de marca de levotiroxina, si perdiste varias dosis o si la ronquera no mejora.
 
 > **Guía relacionada — Guía digital de pago**  
 > **Maneja los síntomas de la tiroides de manera sencilla** incluye plantillas de registro y una guía para preparar la consulta.  

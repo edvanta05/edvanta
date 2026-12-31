@@ -84,7 +84,7 @@ Más abajo tienes las frases que deben hacerte soltar el frasco.
 | **Biotina** | Vitamina B7, vitamina H, D-biotina | Altera el resultado de los exámenes de tiroides [4] |
 | **Selenio** | Selenometionina, selenito de sodio | El exceso es tóxico; el límite de adultos en Estados Unidos es de 400 mcg al día en total [8] |
 | **Hierro, calcio** | Fumarato o sulfato ferroso, carbonato o citrato de calcio | Bloquean la levotiroxina si van juntos [5] |
-| **Ashwagandha** | *Withania somnifera* | No se recomienda en enfermedad autoinmune ni de tiroides; hay casos raros de daño del hígado [9] |
+| **Ashwagandha** | *Withania somnifera* | No se recomienda en enfermedad autoinmune ni de tiroides, y debe evitarse en el embarazo y la lactancia; hay casos raros de daño del hígado [9] |
 | **«Glandular», «extracto de tiroides»** | *Thyroid*, *bovine*, *porcine* | Puede traer hormona tiroidea de verdad |
 
 ### El caso de los «apoyos para la tiroides»

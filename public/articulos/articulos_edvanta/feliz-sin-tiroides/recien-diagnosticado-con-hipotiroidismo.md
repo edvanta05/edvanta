@@ -108,7 +108,9 @@ Cuando tengas el resultado en la mano, te servirá [esta lista más completa par
 
 **Urgencias o línea 123:** dolor en el pecho, corazón muy rápido o irregular, falta de aire o desmayo. También si alguien con hipotiroidismo está muy somnoliento, confundido, frío al tacto o respira muy despacio. Es raro, pero necesita hospital de inmediato [3].
 
-**Llama en estos días** si tienes temblor, insomnio o nervios desde que empezaste la tableta, si vomitas y no la retienes, o si quedaste en embarazo.
+**Llama el mismo día** si quedaste en embarazo: muchas mujeres necesitan más dosis [1].
+
+**Llama en estos días** si tienes temblor, insomnio o nervios desde que empezaste la tableta, o si vomitas y no la retienes.
 
 **Si el diagnóstico te tiene muy triste o con miedo,** también es motivo de consulta. La línea 106 escucha y orienta gratis, a cualquier hora [7].
 

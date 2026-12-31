@@ -113,7 +113,9 @@ Antes de salir, repite el plan con tus palabras: «Entonces sigo con la misma do
 
 **Urgencias o línea 123:** dolor en el pecho, latido muy rápido o irregular o falta de aire [8]. También si una persona con hipotiroidismo está confundida, no responde o tiene el cuerpo frío [9].
 
-**Llama en los días siguientes** si perdiste más de una o dos dosis [10], si te confirman un embarazo o si tienes temblor, palpitaciones leves o insomnio que no tenías.
+**Llama el mismo día** si te confirman un embarazo [2].
+
+**Llama en los días siguientes** si perdiste más de una o dos dosis [10] o si tienes temblor, palpitaciones leves o insomnio que no tenías.
 
 > **Guía relacionada — Guía digital de pago**  
 > **Guía completa para recién diagnosticados con hipotiroidismo** incluye un glosario y un plan para entender el diagnóstico y el seguimiento.  

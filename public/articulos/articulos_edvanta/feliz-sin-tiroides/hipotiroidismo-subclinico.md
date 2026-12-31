@@ -120,7 +120,7 @@ Tu médico puede acortar los plazos. Adelántalo tú si aparecen síntomas nuevo
 
 **Urgencias o línea 123:** dolor en el pecho, falta de aire, desmayo o mucha somnolencia con confusión.
 
-**Llama esta semana** si estás embarazada o buscándolo y tu TSH salió alta. No esperes al próximo control.
+**Llama hoy mismo** si estás embarazada y tu TSH salió alta, y esta semana si estás buscando un embarazo. No esperes al próximo control.
 
 **Pide cita** si aparecen o aumentan el cansancio, el frío, el estreñimiento o la tristeza, o si te crece un bulto en el cuello.
 

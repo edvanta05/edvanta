@@ -108,7 +108,7 @@ Sí, y pasa por tres caminos:
 ## Cómo se trata cada uno
 
 - **Hipotiroidismo:** se reemplaza la hormona que falta con levotiroxina. Con la dosis correcta, lo más probable es que quede controlado por completo [1].
-- **Hipertiroidismo:** no hay una sola opción para todos. Se usan medicamentos antitiroideos, yodo radiactivo o cirugía, y a veces betabloqueadores para calmar el temblor y las palpitaciones mientras el tratamiento hace efecto [2].
+- **Hipertiroidismo:** no hay una sola opción para todos. Se usan medicamentos antitiroideos, yodo radiactivo o cirugía, y a veces betabloqueadores para calmar el temblor y las palpitaciones mientras el tratamiento hace efecto [2]. El yodo radiactivo no se usa en el embarazo ni en la lactancia [2].
 
 Sin tratamiento, el hipertiroidismo puede causar un latido irregular, coágulos y falla del corazón [2]. El hipotiroidismo puede subir el colesterol y, rara vez, llegar a un estado que pone en riesgo la vida [1].
 
@@ -118,9 +118,9 @@ Sin tratamiento, el hipertiroidismo puede causar un latido irregular, coágulos 
 
 - fiebre con confusión, menos alerta o dolor de barriga, si tienes hipertiroidismo [5];
 - confusión, cuerpo frío o si cuesta despertar a la persona, si tiene hipotiroidismo [4];
-- dolor en el pecho, falta de aire o desmayo.
+- latido muy rápido o irregular [5], dolor en el pecho, falta de aire o desmayo.
 
-**Llama el mismo día** si tomas un antitiroideo y te da fiebre o dolor de garganta: el medicamento puede bajar las defensas [2].
+**Llama el mismo día** si tomas un antitiroideo y te da fiebre o dolor de garganta: el medicamento puede bajar las defensas. También si se te ponen amarillos la piel o los ojos: en casos raros afecta el hígado [2].
 
 **Pide cita** si tienes temblor, palpitaciones o pérdida de peso sin explicación; si llevas semanas con frío, estreñimiento y cansancio; o si notas un bulto en el cuello, los ojos más salidos o la voz ronca que no mejora.
 

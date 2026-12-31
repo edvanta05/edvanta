@@ -40,7 +40,7 @@ robots: "index, follow"
 - Se toma una sola vez en las 24 horas, con un vaso de agua y con el estómago vacío [2].
 - La hora puede adaptarse a tu vida. Lo que cuida la absorción es la distancia con la comida, el café y los suplementos [1].
 - Tomarla al acostarse funciona igual de bien que antes del desayuno, según un análisis de 10 estudios [3].
-- Calcio, hierro y antiácidos con aluminio van al menos 4 horas después [4].
+- Calcio, hierro y antiácidos con aluminio o magnesio van al menos 4 horas después [1,4].
 - Si el cambio de turno te hizo olvidar una dosis, nunca tomes doble por tu cuenta.
 
 ## Elige un momento que exista en todos tus turnos
@@ -86,7 +86,7 @@ Es el día más confuso, porque la dosis queda más cerca o más lejos de la ant
 
 - **Café:** 1 hora después de la tableta [1]. Si vives a punta de tinto en la noche, toma primero la levotiroxina y programa la alarma del café.
 - **Té:** también puede interferir. En un estudio con 37 pacientes, la TSH bajó a los 3 meses de cambiar su consumo de té y café [6].
-- **Calcio, hierro, multivitamínicos y antiácidos con aluminio:** espera al menos 4 horas después de la tableta [4].
+- **Calcio, hierro, multivitamínicos y antiácidos con aluminio o magnesio:** espera al menos 4 horas después de la tableta [1,4].
 - **Leche, soya y productos con mucha fibra:** pueden reducir la absorción [1,7]. No los juntes con la tableta. Revisa la etiqueta de los batidos de proteína: muchos llevan leche o soya.
 
 ## ¿Qué dicen los estudios sobre los turnos y la tiroides?
