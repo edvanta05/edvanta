@@ -64,6 +64,7 @@ Es un medicamento con fórmula para el acné grave. Antes de empezar, conviene s
 - **Causa malformaciones graves en el bebé.** Está prohibida en el embarazo. Quien pueda quedar embarazada debe usar anticoncepción eficaz desde un mes antes, durante el tratamiento y hasta un mes después, y hacerse pruebas de embarazo [7].
 - **Necesita exámenes de sangre,** entre ellos colesterol y triglicéridos, antes y durante el tratamiento [7].
 - **Se han reportado depresión, ansiedad y, muy rara vez, pensamientos de suicidio.** Tú y tu familia deben estar atentos a cualquier cambio de ánimo y avisar enseguida [7].
+- **No se toma junto con doxiciclina u otras tetraciclinas:** puede subir la presión dentro de la cabeza [7]. Consulta de inmediato si tienes dolor de cabeza fuerte con vómito o visión borrosa.
 - **No te hagas depilación con cera** durante el tratamiento ni en los seis meses siguientes [7].
 
 No la compres por internet ni la compartas.
@@ -85,7 +86,7 @@ Las cicatrices tienen opciones de tratamiento, como algunos procedimientos derma
 
 ## Acné en el embarazo y la lactancia
 
-Varios tratamientos comunes no se deben usar en el embarazo. La isotretinoína está prohibida [7], y la guía NICE tampoco recomienda los retinoides en crema [2]. Hay alternativas, como el peróxido de benzoilo o el ácido azelaico, que tu médico puede valorar [9]. Si quedas embarazada mientras usas alguno de estos medicamentos, llama a tu médico ese mismo día.
+Varios tratamientos comunes no se deben usar en el embarazo. La isotretinoína está prohibida [7]. Según la guía NICE, tampoco se usan los retinoides en crema ni la doxiciclina y otras tetraciclinas por boca [2]. Hay alternativas, como el peróxido de benzoilo o el ácido azelaico, que tu médico puede valorar [9]. Si quedas embarazada mientras usas alguno de estos medicamentos, llama a tu médico ese mismo día.
 
 ## Cuándo consultar y qué es una urgencia
 

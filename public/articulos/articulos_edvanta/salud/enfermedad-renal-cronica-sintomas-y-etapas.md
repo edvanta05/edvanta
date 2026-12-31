@@ -75,13 +75,15 @@ Después se busca la causa. Pueden pedir una ecografía y, en algunos casos, una
 
 Estas son las medidas que recomienda la guía internacional KDIGO de 2024 [1]:
 
-- **Presión arterial.** La meta sugerida es una presión sistólica (la de arriba) menor de 120, si la toleras. Es menos estricta si eres frágil, te caes con facilidad o te mareas al ponerte de pie.
+- **Presión arterial.** La meta sugerida es una presión sistólica (la de arriba) menor de 120, si la toleras y medida con técnica estandarizada en el consultorio. Es menos estricta si eres frágil, te caes con facilidad o te mareas al ponerte de pie.
 - **IECA o ARA-II,** como enalapril o losartán, cuando hay albúmina en la orina. No se combinan entre sí.
 - **Inhibidores de SGLT2,** como dapagliflozina o empagliflozina, para muchas personas con o sin diabetes. Se pausan si vas a ayunar por mucho tiempo, a operarte o estás muy enfermo.
 - **Estatina,** si tienes 50 años o más y una filtración menor de 60 sin diálisis. Protege el corazón.
 - **Finerenona,** para algunas personas con diabetes tipo 2 y albúmina persistente, con control del potasio.
 
 Todos necesitan fórmula y exámenes de control. No los dejes ni los cambies por tu cuenta.
+
+**Si planeas un embarazo o crees que estás embarazada,** llama a tu médico el mismo día. Algunos de estos medicamentos, como el enalapril y el losartán, pueden dañar al bebé y hay que cambiarlos [1].
 
 ### Lo que puedes hacer tú
 

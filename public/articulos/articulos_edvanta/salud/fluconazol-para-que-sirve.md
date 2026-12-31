@@ -110,9 +110,10 @@ Revisa la caja: las combinaciones traen menos fluconazol y no reemplazan a la c�
 
 **De inmediato, línea 123:** dificultad para respirar, hinchazón de la cara, desmayo, palpitaciones fuertes o ampollas en la piel.
 
+**Deja de tomarlo y consulta el mismo día** si tienes piel u ojos amarillos, orina oscura, mucho cansancio, vómito que no para o un brote en la piel [1].
+
 **Pronto:**
 
-- Piel u ojos amarillos, orina oscura, mucho cansancio o vómito que no para.
 - Fiebre, dolor en la pelvis, mal olor, sangrado o llagas genitales.
 - Primera vez con estos síntomas, embarazo, diabetes o defensas bajas.
 - Sin mejoría en pocos días.

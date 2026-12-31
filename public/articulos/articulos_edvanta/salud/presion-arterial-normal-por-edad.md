@@ -76,7 +76,7 @@ En los niños sí importan la edad, el sexo y la estatura. La guía de la Academ
 La misma guía recomienda medir la presión una vez al año desde los 3 años. Si el niño tiene obesidad, enfermedad renal o diabetes, se mide en cada consulta. Los tensiómetros de casa y los de muñeca no están bien validados en niños, así que no se recomiendan para ellos [4].
 
 ## Presión arterial en el embarazo
-En el embarazo, una presión de 140/90 mmHg o más se considera alta y necesita revisión, sobre todo después de la semana 20 [9]. Si además hay dolor de cabeza que no se quita, visión borrosa, dolor en la parte alta del abdomen o dificultad para respirar, vaya a urgencias [10]. Más información en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+En el embarazo, una presión de 140/90 mmHg o más se considera alta y necesita revisión, sobre todo después de la semana 20 [9]. Si además hay dolor de cabeza que no se quita, visión borrosa, dolor en la parte alta del abdomen o dificultad para respirar, vaya a urgencias [10]. Vaya también si la presión pasa de 160/110 en el embarazo o después del parto, aunque se sienta bien: es una emergencia [11]. Más información en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
 
 ## ¿Es distinta la presión normal en hombres y en mujeres?
 En los adultos, no: las tablas son las mismas. En los menores de 13 años, las tablas sí se separan por sexo [4].
@@ -137,3 +137,4 @@ Desde los 13 años, menos de 120/80 mmHg. En niños más pequeños depende de la
 8. Zeniodi ME, Tsaganos T, Menti A, Komnianou A, Kollias A, Stambolliu E. European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind. J Clin Med. 2026;15(2). doi: [10.3390/jcm15020859](https://doi.org/10.3390/jcm15020859). PMID: [41598796](https://pubmed.ncbi.nlm.nih.gov/41598796/).
 9. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Presión arterial alta en el embarazo; [actualizado el 9 jul 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/highbloodpressureinpregnancy.html)
 10. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Preeclampsia; [revisado el 29 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000898.htm)
+11. National Heart, Lung, and Blood Institute (NHLBI). Embarazo y presión arterial alta [Internet]. Bethesda (MD): NHLBI [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/embarazo)

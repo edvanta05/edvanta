@@ -114,8 +114,8 @@ No por tu cuenta. Muchas veces está normal gracias al tratamiento. Con tus exá
 El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía estos registros vigentes, solos o combinados [14]:
 
 - Metformina: 96
-- Sitagliptina: 41
-- Dapagliflozina: 17
+- Sitagliptina: 42
+- Dapagliflozina: 19
 - Empagliflozina: 11
 - Glimepirida: 9
 - Semaglutida: 8

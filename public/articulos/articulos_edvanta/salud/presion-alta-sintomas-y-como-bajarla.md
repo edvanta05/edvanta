@@ -121,7 +121,7 @@ En el embarazo, una presión de 140/90 mmHg o más necesita revisión médica pr
 
 El losartán y el enalapril no deben usarse en el embarazo. El losartán puede causar daños graves o la muerte del bebé [14,18]. Si planea un embarazo, hable antes con su médico. Si ya está embarazada y toma uno de ellos, llámelo el mismo día para que le cambie el tratamiento.
 
-Vaya a urgencias si tiene dolor de cabeza que no se quita, visión borrosa o lucecitas, dolor en la parte alta del abdomen, hinchazón de cara o manos, o dificultad para respirar [19]. Más información en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+Vaya a urgencias si tiene dolor de cabeza que no se quita, visión borrosa o lucecitas, dolor en la parte alta del abdomen, hinchazón de cara o manos, o dificultad para respirar [19]. Si la presión pasa de 160/110 en el embarazo o después del parto, es una emergencia aunque se sienta bien [20]. Más información en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
 
 ## Cuándo consultar y qué es una urgencia
 **Llame al 123 o vaya a urgencias** si la presión está en 180/120 mmHg o más y tiene alguno de estos síntomas [4]:
@@ -133,7 +133,7 @@ Vaya a urgencias si tiene dolor de cabeza que no se quita, visión borrosa o luc
 - Cambio repentino en la visión.
 - Dificultad para hablar.
 
-Si aparecen debilidad, problemas para hablar o dolor en el pecho, no espere a tener el tensiómetro. Las guías europeas hablan de emergencia desde 180/110 mmHg cuando ya hay daño en un órgano [20], así que pesan más los síntomas que el número exacto.
+Si aparecen debilidad, problemas para hablar o dolor en el pecho, no espere a tener el tensiómetro. Las guías europeas hablan de emergencia desde 180/110 mmHg cuando ya hay daño en un órgano [21], así que pesan más los síntomas que el número exacto.
 
 **Pida una cita** si:
 
@@ -169,7 +169,7 @@ La presión alta es un problema de todos los días que suele no sentirse. En la 
 
 ### ¿Puedo tomar ibuprofeno o naproxeno para el dolor?
 
-Pregunte antes. En personas con hipertensión, los antiinflamatorios, sobre todo el ibuprofeno, se han asociado con un pequeño aumento de la presión [21]. También pueden restarles efecto a medicamentos como el enalapril y el losartán, y afectar el riñón [14].
+Pregunte antes. En personas con hipertensión, los antiinflamatorios, sobre todo el ibuprofeno, se han asociado con un pequeño aumento de la presión [22]. También pueden restarles efecto a medicamentos como el enalapril y el losartán, y afectar el riñón [14].
 
 ### ¿La sal con potasio es una buena opción para mí?
 
@@ -177,7 +177,7 @@ Depende. Puede ser útil si sus riñones funcionan bien y no toma medicamentos q
 
 ### ¿«Presión alta en el ojo» es lo mismo?
 
-No. Esa es la presión dentro del ojo, que se relaciona con el glaucoma [22]. La mide el oftalmólogo. Son problemas distintos, aunque la presión arterial alta también puede dañar los ojos [4].
+No. Esa es la presión dentro del ojo, que se relaciona con el glaucoma [23]. La mide el oftalmólogo. Son problemas distintos, aunque la presión arterial alta también puede dañar los ojos [4].
 
 ## Referencias
 
@@ -200,6 +200,7 @@ No. Esa es la presión dentro del ojo, que se relaciona con el glaucoma [22]. La
 17. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Presión arterial alta en el embarazo; [actualizado el 9 jul 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/highbloodpressureinpregnancy.html)
 18. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Losartán; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a695008-es.html)
 19. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Preeclampsia; [revisado el 29 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000898.htm)
-20. Vempati R, Alla SSM, Agarwal P, Tarannum S, Ahmed SK, Alla D, et al. Current guidelines in hypertension management with special focus on management of extremely high blood pressure: a systematic review. BMC Cardiovasc Disord. 2025;26(1):49. doi: [10.1186/s12872-025-05437-6](https://doi.org/10.1186/s12872-025-05437-6). PMID: [41390616](https://pubmed.ncbi.nlm.nih.gov/41390616/).
-21. Aljadhey H, Tu W, Hansen RA, Blalock SJ, Brater DC, Murray MD. Comparative effects of non-steroidal anti-inflammatory drugs (NSAIDs) on blood pressure in patients with hypertension. BMC Cardiovasc Disord. 2012;12:93. doi: [10.1186/1471-2261-12-93](https://doi.org/10.1186/1471-2261-12-93). PMID: [23092442](https://pubmed.ncbi.nlm.nih.gov/23092442/).
-22. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Glaucoma; [revisado el 9 jul 2024; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/001620.htm)
+20. National Heart, Lung, and Blood Institute (NHLBI). Embarazo y presión arterial alta [Internet]. Bethesda (MD): NHLBI [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/embarazo)
+21. Vempati R, Alla SSM, Agarwal P, Tarannum S, Ahmed SK, Alla D, et al. Current guidelines in hypertension management with special focus on management of extremely high blood pressure: a systematic review. BMC Cardiovasc Disord. 2025;26(1):49. doi: [10.1186/s12872-025-05437-6](https://doi.org/10.1186/s12872-025-05437-6). PMID: [41390616](https://pubmed.ncbi.nlm.nih.gov/41390616/).
+22. Aljadhey H, Tu W, Hansen RA, Blalock SJ, Brater DC, Murray MD. Comparative effects of non-steroidal anti-inflammatory drugs (NSAIDs) on blood pressure in patients with hypertension. BMC Cardiovasc Disord. 2012;12:93. doi: [10.1186/1471-2261-12-93](https://doi.org/10.1186/1471-2261-12-93). PMID: [23092442](https://pubmed.ncbi.nlm.nih.gov/23092442/).
+23. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Glaucoma; [revisado el 9 jul 2024; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/001620.htm)

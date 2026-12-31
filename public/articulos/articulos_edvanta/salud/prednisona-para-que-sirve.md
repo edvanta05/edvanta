@@ -129,9 +129,9 @@ La **prednisolona** sí está en tabletas de 5 mg y en líquido [6]. Son medicam
 
 ## Cuándo consultar
 
-**De inmediato, línea 123:** dificultad para respirar, desmayo, confusión, vómito con sangre, heces negras, dolor muy fuerte de abdomen o ideas de hacerte daño.
+**De inmediato, línea 123:** dificultad para respirar, desmayo, confusión, vómito que no te deja tomarla si la usas hace semanas, vómito con sangre, heces negras, dolor muy fuerte de abdomen o ideas de hacerte daño.
 
-**El mismo día:** fiebre o signos de infección, contacto con varicela o sarampión, visión borrosa, mucha sed con orina abundante, hinchazón, aumento rápido de peso, cambios fuertes de ánimo o vómito que no te deja tomarla.
+**El mismo día:** fiebre o signos de infección, contacto con varicela o sarampión, visión borrosa, mucha sed con orina abundante, hinchazón, aumento rápido de peso o cambios fuertes de ánimo.
 
 ## Para profesionales
 

@@ -128,6 +128,7 @@ No compre estos medicamentos por redes sociales ni sin fórmula. Si cree que us�
 - Desmayo, confusión o convulsiones [2].
 - Dolor o presión en el pecho, o dificultad para respirar [2].
 - Mucha sed y orina con vómito, deshidratación o confusión. Puede ser una crisis por azúcar muy alta [3].
+- Vómito, dolor de abdomen, respiración difícil, confusión o mucho sueño si toma dapagliflozina o empagliflozina, **aunque el azúcar no esté muy alto**. Puede ser una cetoacidosis [16].
 - Enrojecimiento y dolor en la piel que se extienden rápido [2].
 
 Este contenido es educativo y no reemplaza la consulta médica.
@@ -175,3 +176,4 @@ Sí. Se recomienda la fruta entera, y se aconseja cambiar los jugos y las bebida
 13. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 090-2024: Semaglutida + B12, producto fraudulento [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/semaglutida-b12)
 14. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 95-2026: tirzepatida inyectable 20 mg/mL, producto fraudulento [Internet]. Bogotá: INVIMA; 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/tirzepatida-inyectable-20mgml)
 15. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria: Ozempic (1,34 mg/mL), semaglutida, lotes LP6F832, MP5E511, NAR0074 y NP5G443 [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/ozempic-134-mgml-semaglutida-lotes-lp6f832-mp5e511-nar0074-np5g443)
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Forxiga 10 mg comprimidos recubiertos con película (dapagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html)

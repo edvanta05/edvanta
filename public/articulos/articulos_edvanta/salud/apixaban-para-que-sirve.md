@@ -95,6 +95,8 @@ Tampoco se recomienda en [1]:
 
 ## Cirugías, endodoncias y otros procedimientos
 
+Avisa que lo tomas antes de una anestesia epidural o raquídea o de una punción lumbar: puede formarse un sangrado junto a la médula y causar parálisis [1]. Si después sientes adormecimiento o debilidad en las piernas, o no controlas la orina o la materia fecal, ve a urgencias.
+
 No lo suspendas por tu cuenta. Según el riesgo de sangrado, la ficha técnica indica parar al menos 24 o 48 horas antes, y reiniciar lo más pronto posible [1]. Algunos procedimientos se hacen sin suspenderlo. Pide el plan por escrito: qué día paras y qué día vuelves a empezar.
 
 ## Apixabán en Colombia

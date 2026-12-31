@@ -91,7 +91,7 @@ Está contraindicado si [1]:
 - Estás embarazada o en lactancia.
 - El paciente es un niño o adolescente en crecimiento.
 
-No se recomienda en personas con miastenia gravis, porque puede empeorar la debilidad y la respiración [1]. Avisa también si tienes un aneurisma o antecedentes en tu familia, una enfermedad de las válvulas del corazón, síndrome de QT largo, déficit de G6PD o una enfermedad psiquiátrica [1].
+Se debe evitar si ya tuviste una reacción grave con una quinolona, como la ciprofloxacina [1]. No se recomienda en personas con miastenia gravis, porque puede empeorar la debilidad y la respiración [1]. Avisa también si tienes un aneurisma o antecedentes en tu familia, una enfermedad de las válvulas del corazón, síndrome de QT largo, déficit de G6PD o una enfermedad psiquiátrica [1].
 
 ## Embarazo, lactancia y niños
 
@@ -99,7 +99,7 @@ La ficha técnica lo contraindica en los tres casos, por el riesgo de daño en l
 
 ## Levofloxacino en Colombia
 
-El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 11 registros vigentes: nueve de tabletas de 500 o 750 mg, uno inyectable y uno en gotas para los ojos [4]. No aparece solución oral. Requiere fórmula médica.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 29 registros vigentes con levofloxacino o levofloxacina: 25 de tabletas de 500 o 750 mg, tres inyectables y uno en gotas para los ojos [4]. No aparece solución oral. Requiere fórmula médica.
 
 ## Qué dice la evidencia
 
@@ -110,9 +110,9 @@ El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 
 
 ## Cuándo consultar
 
-**De inmediato, línea 123:** dolor repentino y fuerte en el pecho, la espalda o el abdomen, falta de aire, desmayo, convulsión, hinchazón de la cara o la garganta, o ideas de hacerte daño.
+**De inmediato, línea 123:** dolor repentino y fuerte en el pecho, la espalda o el abdomen, falta de aire, palpitaciones, desmayo, convulsión, confusión por azúcar muy baja, hinchazón de la cara o la garganta, ampollas en la piel o ideas de hacerte daño.
 
-**El mismo día:** dolor o hinchazón de un tendón, hormigueo, palpitaciones, visión borrosa, ampollas en la piel, piel amarilla, diarrea intensa o con sangre, o azúcar muy baja.
+**El mismo día:** dolor o hinchazón de un tendón, hormigueo, visión borrosa, piel amarilla, diarrea intensa o con sangre, hinchazón de las piernas o el abdomen, o azúcar baja.
 
 ## Para profesionales
 

@@ -104,14 +104,14 @@ El gel tampoco se usa si la aspirina u otro antiinflamatorio te dio asma o alerg
 
 ## Diclofenaco en Colombia
 
-El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 82 registros vigentes con diclofenaco [7]:
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 83 registros vigentes con diclofenaco [7]:
 
 - 31 para la piel: 28 geles, 2 soluciones y 1 aerosol. Ninguno figura como crema.
 - 20 inyectables.
-- 27 en tabletas o cápsulas, casi todas de 50 o 100 mg. Algunas traen también tramadol, un opioide.
+- 28 en tabletas o cápsulas, casi todas de 50 o 100 mg. Algunas traen también tramadol o codeína, que son opioides.
 - 2 en gotas orales y 2 en gotas para los ojos.
 
-Lee los componentes de la caja. Si dice tramadol, puede dar sueño y dependencia.
+Lee los componentes de la caja. Si dice tramadol o codeína, puede dar sueño y dependencia.
 
 ## Qué dice la evidencia
 
@@ -123,7 +123,9 @@ Lee los componentes de la caja. Si dice tramadol, puede dar sueño y dependencia
 
 **De inmediato, línea 123:** dolor en el pecho, falta de aire, debilidad de un lado, dificultad para hablar, vómito con sangre, heces negras, hinchazón de la cara o ampollas en la piel.
 
-**Pronto:** orinas menos, se te hinchan las piernas, la piel se pone amarilla, no puedes apoyar o mover la articulación, o el dolor no mejora en 7 días.
+**Deja de tomarlo y consulta el mismo día:** orinas menos, se te hinchan las piernas, la piel se pone amarilla o te sale un brote.
+
+**Pronto:** no puedes apoyar o mover la articulación, o el dolor no mejora en 7 días.
 
 ## Para profesionales
 

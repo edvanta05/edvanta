@@ -88,7 +88,7 @@ De estos productos no se conoce el contenido real ni cómo se guardaron [14]. Ap
 
 ## Cuándo consultar y qué es una urgencia
 
-**Llama a tu médico pronto si:**
+**Consulta el mismo día si:**
 
 - Las náuseas, el vómito o la diarrea no te dejan comer o beber, u orinas menos.
 - Tienes un bulto en el cuello, ronquera o dificultad para tragar [9].

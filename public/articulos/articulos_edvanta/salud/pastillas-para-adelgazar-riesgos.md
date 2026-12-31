@@ -80,7 +80,7 @@ Si se trata de un medicamento que te formularon, no lo dejes por tu cuenta. Habl
 
 ## Cuándo consultar y qué es una urgencia
 
-**Consulta pronto si, después de tomar el producto, tienes:**
+**Consulta el mismo día si, después de tomar el producto, tienes:**
 
 - Palpitaciones, temblor, ansiedad o insomnio intenso.
 - Presión más alta que de costumbre.

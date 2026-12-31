@@ -108,6 +108,7 @@ Cuando ya hay anemia por falta de hierro, la comida sola suele no alcanzar y el 
 - **Evita juntarlo con café u otras bebidas con cafeína** [9].
 - **Si te cae mal al estómago,** una pequeña cantidad de comida puede ayudar [9].
 - **Si tomas levotiroxina,** separa el hierro al menos 4 horas [10]. Más detalles en [alimentos y suplementos con levotiroxina](/articulos/alimentos-suplementos-levotiroxina).
+- **Si tomas antibióticos como la ciprofloxacina o las tetraciclinas,** separa el hierro al menos 2 horas, porque les quita efecto [9].
 - **La vitamina C no es obligatoria.** En un estudio con 440 personas, tomar el hierro con vitamina C dio casi el mismo resultado que tomarlo solo [11].
 - **Las heces oscuras son normales.** Pero consulta de inmediato si parecen alquitrán, si tienen vetas rojas o si hay dolor fuerte [9].
 - **Puede causar estreñimiento, náuseas o diarrea** [9]. Si pasa, habla con tu médico antes de dejarlo. A veces se indica un día sí y un día no: los estudios muestran resultados parecidos, aunque la evidencia todavía es débil [12].

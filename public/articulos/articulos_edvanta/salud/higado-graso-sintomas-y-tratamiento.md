@@ -96,7 +96,8 @@ Puede, aunque no le pasa a todos. La grasa sola, con poca inflamación, por lo g
 - vómito con sangre, o sangre en las heces [6];
 - confusión o somnolencia que antes no tenías [6];
 - dolor abdominal fuerte y repentino, o el vientre duro y sensible [15];
-- hinchazón del abdomen nueva o que empeora rápido, fiebre o dificultad para respirar, si ya tienes cirrosis [6].
+- piel u ojos amarillos o hinchazón del abdomen, si son nuevos o empeoran rápido [6];
+- fiebre o dificultad para respirar, si ya tienes cirrosis [6].
 
 Este contenido es educativo y no reemplaza la consulta con tu equipo de salud.
 

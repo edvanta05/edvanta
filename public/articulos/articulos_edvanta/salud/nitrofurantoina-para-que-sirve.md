@@ -46,7 +46,7 @@ Según la ficha técnica [1]:
 
 El daño del pulmón y del hígado se ha visto sobre todo en tratamientos de seis meses o más [1]. En los estudios de tratamientos cortos no se observaron fibrosis pulmonar ni daño del hígado [3].
 
-**Busca atención de inmediato** si aparece tos seca, falta de aire, fiebre o dolor en el pecho; si la piel o los ojos se ponen amarillos; o si sientes hormigueo nuevo. La reacción aguda del pulmón suele empezar en la primera semana y mejora al suspenderla [1].
+**Deja de tomarla y busca atención de inmediato** si aparece tos seca, falta de aire, fiebre o dolor en el pecho; si la piel o los ojos se ponen amarillos; o si sientes hormigueo nuevo. La reacción aguda del pulmón suele empezar en la primera semana y mejora al suspenderla [1].
 
 ## Interacciones
 
@@ -80,7 +80,7 @@ El límite del riñón no es igual en todas las fuentes: la guía europea lo pon
 
 ## Nitrofurantoína en Colombia
 
-El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 7 registros vigentes: seis de 100 mg y uno de 50 mg, en cápsulas o tabletas [7]. Las cápsulas pueden ser de macrocristales [7], una forma que se disuelve distinto. Compara la caja con tu fórmula.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 8 registros vigentes: siete de 100 mg y uno de 50 mg, en cápsulas o tabletas [7]. Las cápsulas pueden ser de macrocristales [7], una forma que se disuelve distinto. Compara la caja con tu fórmula.
 
 ## Qué dice la evidencia
 

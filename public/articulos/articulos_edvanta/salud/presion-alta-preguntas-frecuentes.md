@@ -78,7 +78,7 @@ Pregunte antes. Los antiinflamatorios pueden restarles efecto a varios medicamen
 ### ¿Qué pasa con la presión alta en el embarazo?
 Necesita control médico cercano, porque puede dañar los órganos de la madre y adelantar el parto [16]. Si toma losartán o enalapril y está embarazada, llame a su médico el mismo día para que le cambie el tratamiento.
 
-Vaya a urgencias si tiene dolor de cabeza que no se quita, visión borrosa, dolor en la parte alta del abdomen, hinchazón de cara o manos, o dificultad para respirar [17]. Lo explicamos en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+Vaya a urgencias si tiene dolor de cabeza que no se quita, visión borrosa, dolor en la parte alta del abdomen, hinchazón de cara o manos, o dificultad para respirar [17]. Si la presión pasa de 160/110 en el embarazo o después del parto, es una emergencia aunque se sienta bien [16]. Lo explicamos en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
 
 ## Cuándo consultar y qué es una urgencia
 
