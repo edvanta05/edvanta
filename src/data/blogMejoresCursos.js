@@ -45,7 +45,7 @@ const post = ({ slug, title, seoTitle, description, readingTime, image, imageAlt
 export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'mejores-cursos-de-coursera-para-quimicos-farmaceuticos',
-    title: 'Los mejores cursos de Coursera para químicos farmacéuticos (2026)',
+    title: 'Los mejores cursos de Coursera para químicos farmacéuticos',
     seoTitle: 'Mejores cursos de Coursera para químicos farmacéuticos',
     description: 'Farmacocinética, desarrollo de medicamentos, farmacovigilancia, ensayos clínicos y datos: los cursos de Coursera que más sirven a un químico farmacéutico.',
     readingTime: '7 min',
@@ -56,7 +56,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-edutin-academy-para-salud-y-farmacia',
     title: 'Cursos de Edutin Academy para salud y farmacia: cuáles valen la pena',
-    seoTitle: 'Cursos de Edutin Academy para salud y farmacia',
+    seoTitle: 'Cursos de Edutin para salud y farmacia: cuáles elegir',
     description: 'Qué cursos de Edutin Academy le sirven a quien trabaja en salud y farmacia: calidad, auditoría, SST, Power BI, inglés y farmacología, y cómo funciona.',
     readingTime: '6 min',
     image: '/img/publicos/profesionales.webp',
@@ -65,7 +65,7 @@ export const BLOG_MEJORES_CURSOS = [
   }),
   post({
     slug: 'cursos-gratis-con-certificado-para-quimicos-farmaceuticos',
-    title: 'Cursos gratis con certificado para químicos farmacéuticos en Colombia (2026)',
+    title: 'Cursos gratis con certificado para químicos farmacéuticos en Colombia',
     seoTitle: 'Cursos gratis con certificado para químicos farmacéuticos',
     description: 'Edvanta, Edutin y Coursera: qué es gratis, qué se paga y qué cursos elegir según tu meta en la industria, el hospital o asuntos regulatorios.',
     readingTime: '7 min',
@@ -116,7 +116,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-telemedicina-y-telesalud',
     title: 'Cursos de telemedicina y telesalud en Colombia: qué cambió en 2026 y dónde formarte',
-    seoTitle: 'Cursos de telemedicina y telesalud en Colombia (2026)',
+    seoTitle: 'Cursos de telemedicina y telesalud en Colombia',
     description: 'La Resolución 1644 de 2026, las cuatro categorías de telemedicina y los cursos para formarte en atención a distancia.',
     readingTime: '7 min',
     image: '/img/clinico-digital.jpg',
@@ -129,7 +129,7 @@ export const BLOG_MEJORES_CURSOS = [
   // rel="sponsored" (src/lib/articulos/markdown.js).
   post({
     slug: 'cursos-de-inteligencia-artificial-para-profesionales-de-la-salud',
-    title: 'Cursos de inteligencia artificial para profesionales de la salud y la farmacia (2026)',
+    title: 'Cursos de inteligencia artificial para profesionales de la salud y la farmacia',
     seoTitle: 'Cursos de IA para profesionales de la salud y farmacia',
     description: 'Cursos de IA para químicos farmacéuticos y profesionales de la salud: Claude y ChatGPT en español, IA para datos y documentos, y cómo usarla con seguridad.',
     readingTime: '7 min',
@@ -140,7 +140,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-para-regentes-y-auxiliares-de-farmacia',
     title: 'Cursos para regentes y auxiliares de farmacia: en vivo, online y con certificado',
-    seoTitle: 'Cursos para regentes y auxiliares de farmacia',
+    seoTitle: 'Cursos para regentes y auxiliares de farmacia (2026)',
     description: 'Para auxiliares y regentes de farmacia: el curso en vivo de operación segura y cursos de servicio farmacéutico y farmacología con la primera unidad gratis.',
     readingTime: '7 min',
     image: '/img/publicos/profesionales.webp',
@@ -150,7 +150,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-antibioticos-y-resistencia-antimicrobiana',
     title: 'Cursos de antibióticos y resistencia antimicrobiana para profesionales de la salud',
-    seoTitle: 'Cursos de antibióticos y resistencia antimicrobiana',
+    seoTitle: 'Cursos de antibióticos y resistencia antimicrobiana 2026',
     description: 'Cursos para usar bien los antibióticos y trabajar en programas de optimización (PROA): uso prudente en español, stewardship y resistencia antimicrobiana.',
     readingTime: '6 min',
     image: '/img/escuelas/salud.webp',
@@ -170,7 +170,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-ingles-para-profesionales-de-la-salud',
     title: 'Cursos de inglés para profesionales de la salud y químicos farmacéuticos',
-    seoTitle: 'Cursos de inglés para profesionales de la salud',
+    seoTitle: 'Cursos de inglés para profesionales de la salud (2026)',
     description: 'Qué nivel de inglés piden las vacantes, cursos de inglés A1 a B2 y cursos de farmacia en inglés para practicar el vocabulario técnico.',
     readingTime: '6 min',
     image: '/img/publicos/profesionales.webp',
@@ -179,8 +179,8 @@ export const BLOG_MEJORES_CURSOS = [
   }),
   post({
     slug: 'cursos-de-farmacologia-gratis',
-    title: 'Cursos de farmacología online para profesionales de la salud: opciones gratis y con certificado (2026)',
-    seoTitle: 'Cursos de farmacología online: gratis y con certificado',
+    title: 'Cursos de farmacología online para profesionales de la salud: opciones gratis y con certificado',
+    seoTitle: 'Cursos de farmacología gratis y con certificado (2026)',
     description: 'Doce cursos de farmacología por sistemas y cuatro de farmacoterapia con la primera unidad gratis, y cursos de farmacocinética en Coursera y Edutin.',
     readingTime: '7 min',
     image: '/img/escuelas/salud.webp',
@@ -194,8 +194,8 @@ export const BLOG_MEJORES_CURSOS = [
   // Resolución 1403 de 2007, Ley 1581 de 2012 y las GABA del ICBF.
   post({
     slug: 'cursos-de-nutricion-online-con-certificado',
-    title: 'Cursos de nutrición online con certificado: cuáles tomar según tu objetivo (2026)',
-    seoTitle: 'Cursos de nutrición online con certificado (2026)',
+    title: 'Cursos de nutrición online con certificado: cuáles tomar según tu objetivo',
+    seoTitle: 'Cursos de nutrición online con certificado',
     description: 'Cursos de nutrición online en español con certificado: Nutrición, Nutrición avanzada e infantil en Edutin, y la nutrición aplicada a los medicamentos.',
     readingTime: '7 min',
     image: '/img/nutricion.jpg',
@@ -224,7 +224,7 @@ export const BLOG_MEJORES_CURSOS = [
   }),
   post({
     slug: 'cursos-de-marketing-farmaceutico-y-digital',
-    title: 'Cursos de marketing farmacéutico y digital para el sector salud (2026)',
+    title: 'Cursos de marketing farmacéutico y digital para el sector salud',
     seoTitle: 'Cursos de marketing farmacéutico y digital en salud',
     description: 'Cursos de marketing digital de Google y Edutin, ventas B2B y comunicación, y lo que exige la Resolución 1896 de 2023 sobre publicidad de medicamentos.',
     readingTime: '8 min',
@@ -234,8 +234,8 @@ export const BLOG_MEJORES_CURSOS = [
   }),
   post({
     slug: 'cursos-de-gestion-de-proyectos-con-certificado',
-    title: 'Cursos de gestión de proyectos con certificado: Google, Microsoft y opciones gratis (2026)',
-    seoTitle: 'Cursos de gestión de proyectos con certificado (2026)',
+    title: 'Cursos de gestión de proyectos con certificado: Google, Microsoft y opciones gratis',
+    seoTitle: 'Cursos de gestión de proyectos con certificado',
     description: 'Los certificados de gestión de proyectos de Google y Microsoft, Clinical Project Management y un curso gratis en Edutin, aplicados al sector farmacéutico.',
     readingTime: '7 min',
     image: '/img/publicos/profesionales.webp',
@@ -290,7 +290,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-terapia-cognitivo-conductual-tcc',
     title: 'Cursos de terapia cognitivo-conductual (TCC) para la ansiedad y la depresión: qué aprendes y para quién son',
-    seoTitle: 'Cursos de terapia cognitivo-conductual (TCC) online',
+    seoTitle: 'Cursos de terapia cognitivo-conductual: ansiedad y depresión',
     description: 'Cursos de TCC para la ansiedad y la depresión en Edutin, qué enseña el enfoque, su relación con los psicofármacos y cuándo remitir.',
     readingTime: '8 min',
     image: '/img/publicos/pacientes.webp',
@@ -299,7 +299,7 @@ export const BLOG_MEJORES_CURSOS = [
   }),
   post({
     slug: 'cursos-de-claude-code',
-    title: 'Cursos de Claude Code: cuáles tomar para programar y automatizar con IA (2026)',
+    title: 'Cursos de Claude Code: cuáles tomar para programar y automatizar con IA',
     seoTitle: 'Cursos de Claude Code: cuáles tomar en 2026',
     description: 'Los cursos de Claude Code de Udemy por nivel, en español e inglés, qué deberías aprender y cómo usarlo con seguridad en el sector salud.',
     readingTime: '8 min',

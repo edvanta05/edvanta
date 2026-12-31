@@ -8,8 +8,8 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
-reading_time: "10 minutos"
+date_modified: "2026-12-31"
+reading_time: "7 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Cena ligera con vegetales al vapor y pescado blanco"
 og_title: "Cenas ligeras para hipotiroidismo: recetas compatibles con tu tratamiento"
@@ -24,278 +24,185 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 10 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 7 minutos
 
 ![Cena ligera con vegetales al vapor y pescado blanco](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # Cenas ligeras para hipotiroidismo: recetas que no interfieren con tu tratamiento
 
-La cena es una comida que merece especial atención cuando vives con hipotiroidismo. Una digestión pesada puede interferir con la calidad del sueño, y un sueño deficiente afecta negativamente la función tiroidea. Además, si tomas levotiroxina en la noche, la cena debe planificarse para no interferir con la absorción del medicamento. Aquí te presentamos recetas ligeras, nutritivas y compatibles con tu tratamiento.
+**Una cena ligera para hipotiroidismo es la que te deja satisfecha sin caerte pesada: verdura, una proteína y una porción pequeña de harina si tienes hambre.** Lo que cambia por la tiroides es la hora. Si tomas la levotiroxina al acostarte, deben pasar al menos 3 horas después de comer [1]. Abajo tienes cinco cenas y dos horarios de ejemplo.
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. Ninguna receta sustituye la levotiroxina ni ningún otro medicamento prescrito. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta médica ni de nutrición. Ninguna receta sustituye la levotiroxina. No cambies la hora de tu tableta sin hablarlo.
 
-## Tabla de contenido
+## En resumen
 
-1. [Principios de una cena compatible](#principios-de-una-cena-compatible)
-2. [Cena 1: Pescado blanco al vapor con vegetales](#cena-1-pescado-blanco-al-vapor-con-vegetales)
-3. [Cena 2: Crema de calabaza y zanahoria](#cena-2-crema-de-calabaza-y-zanahoria)
-4. [Cena 3: Tortilla de claras con espinaca y champiñones](#cena-3-tortilla-de-claras-con-espinaca-y-champiñones)
-5. [Cena 4: Bowl de garbanzos con vegetales asados](#cena-4-bowl-de-garbanzos-con-vegetales-asados)
-6. [Cena 5: Wrap de lechuga con pollo y aguacate](#cena-5-wrap-de-lechuga-con-pollo-y-aguacate)
-7. [Horarios según tu tipo de dosis](#horarios-según-tu-tipo-de-dosis)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+- Si tomas la levotiroxina en la **mañana**, la cena no interfiere: cena a la hora que te sirva.
+- Si la tomas en la **noche**, cena temprano y no piques nada en las 3 horas previas [1].
+- Si sufres de reflujo, evita acostarte en las 3 o 4 horas después de comer [2].
+- Guarda las sobras en la nevera antes de 2 horas [3] y cómelas en 3 o 4 días [4].
+- Ligera no significa cenar solo fruta o dejar de cenar.
 
-## Principios de una cena compatible
+## ¿Hace falta cenar ligero si tienes hipotiroidismo?
 
-| Principio | Por qué |
-|---|---|
-| Ligera pero nutritiva | Facilita la digestión y el sueño |
-| Baja en grasas saturadas | Evita digestiones pesadas |
-| Rica en magnesio | Favorece la relajación muscular y el sueño |
-| Sin cafeína ni estimulantes | No interfiere con el descanso |
-| Separada de la levotiroxina | Si tu dosis es nocturna, cena temprano |
-| Con proteína de fácil digestión | Pescado blanco, huevo, legumbres |
+No es obligatorio. Es una elección de comodidad, útil si te acuestas con el estómago pesado, si tienes reflujo o si tomas la tableta de noche.
 
-## Cena 1: Pescado blanco al vapor con vegetales
+Tampoco está claro que cenar tarde dañe el sueño. En un laboratorio compararon a 20 personas sanas que cenaron 5 horas o 1 hora antes de acostarse, y las etapas del sueño fueron parecidas [5]. Es un estudio pequeño, de una noche en cada horario y sin personas con problemas de tiroides. Así que guíate por cómo duermes tú.
 
-**Tiempo de preparación:** 20 minutos  
-**Rinde:** 2 porciones
+## Horarios: ¿a qué hora ceno según mi levotiroxina?
 
-### Ingredientes
+| | La tomo en la mañana | La tomo al acostarme |
+|---|---|---|
+| Levotiroxina | 6:00 a. m., con agua | 10:00 p. m., con agua |
+| Desayuno | 7:00 a. m. | A la hora que quieras |
+| Cena | 7:00 u 8:00 p. m. | Terminar antes de las 7:00 p. m. |
+| Después de cenar | Sin restricción por la tableta | Solo agua hasta la dosis |
 
-| Ingrediente | Cantidad |
-|---|---|
-| Filete de tilapia, merluza o lenguado | 2 porciones (150 g c/u) |
-| Brócoli en floretes | 1 taza (100 g) |
-| Calabacín en rodajas | 1 unidad |
-| Zanahoria en bastones | 1 unidad |
-| Jengibre fresco en láminas | 3-4 láminas |
-| Salsa de soya baja en sodio | 1 cucharadita |
-| Aceite de sésamo | 1 cucharadita |
-| Limón | 1/2 unidad |
-| Cilantro fresco | Para decorar |
+Las dos opciones sirven. El grupo europeo de expertos recomienda escoger una y mantenerla: 60 minutos antes del desayuno, o al acostarse, con 3 horas o más después de la cena [1]. Si cenas tarde por el trabajo, quizá te convenga la mañana. Háblalo antes de cambiar, y mira [cómo hacerlo con turnos](/articulos/levotiroxina-trabajo-por-turnos).
 
-### Preparación
+**Calcio, hierro y multivitamínicos:** muchas personas los toman con la cena. Si tu levotiroxina es nocturna, no quedan bien ahí, porque deben ir separados al menos 4 horas [6]. Pásalos al almuerzo.
 
-1. Coloca agua en una vaporera o en una olla con una rejilla para vapor.
-2. Dispón los vegetales en la base y el pescado encima con las láminas de jengibre.
-3. Cocina al vapor durante 10-12 minutos, hasta que el pescado esté opaco y se desmenuce fácilmente.
-4. Rocía con la salsa de soya, el aceite de sésamo y el jugo de limón.
-5. Decora con cilantro fresco.
+## Cinco cenas ligeras
 
-### Valor nutricional estimado (1 porción)
+Las cifras son **estimaciones por porción**, calculadas con la tabla de alimentos del Departamento de Agricultura de Estados Unidos [7], sin contar la sal que agregues.
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 250 kcal |
-| Proteína | 30 g |
-| Grasa | 6 g |
-| Fibra | 5 g |
-| Magnesio | 60 mg |
+| Cena | Calorías | Proteína | Fibra |
+|---|---|---|---|
+| Pescado al vapor con verduras | 220 | 35 g | 3 g |
+| Crema de ahuyama con huevo | 215 | 10 g | 4 g |
+| Tortilla de huevo y espinaca | 200 | 15 g | 1 g |
+| Garbanzos con verduras asadas | 280 | 11 g | 13 g |
+| Rollitos de lechuga con pollo | 265 | 33 g | 5 g |
 
-## Cena 2: Crema de calabaza y zanahoria
+Si quedas con hambre, agrega media arepa, una papa pequeña o una tajada de pan integral. Acostarte con hambre no es la meta.
 
-**Tiempo de preparación:** 30 minutos  
-**Rinde:** 3-4 porciones
+### 1. Pescado al vapor con verduras
 
-### Ingredientes
+**20 minutos · 2 porciones**
 
-| Ingrediente | Cantidad |
-|---|---|
-| Calabaza en cubos | 2 tazas (300 g) |
-| Zanahoria en rodajas | 2 unidades |
-| Cebolla picada | 1/2 unidad |
-| Ajo | 2 dientes |
-| Caldo de huesos o agua | 2 tazas (500 ml) |
-| Jengibre fresco rallado | 1 cucharadita |
-| Cúrcuma | 1/2 cucharadita |
-| Aceite de oliva | 1 cucharada |
-| Semillas de calabaza | 2 cucharadas (para decorar) |
-| Sal y pimienta | Al gusto |
+- 2 filetes de tilapia o trucha (150 g cada uno)
+- 1 taza de brócoli, 1 calabacín y 1 zanahoria, en trozos delgados
+- 3 láminas de jengibre
+- 1 cucharadita de salsa de soya baja en sodio y 1 de aceite
+- Limón y cilantro
 
-### Preparación
+1. Pon las verduras en la rejilla, sobre agua hirviendo, y tapa 5 minutos.
+2. Agrega el pescado con el jengibre. Tapa de 8 a 10 minutos más.
+3. Está listo cuando se ve opaco y se separa con el tenedor [3].
+4. Sirve con la salsa, el aceite, limón y cilantro.
 
-1. En una olla, calienta el aceite y sofríe la cebolla y el ajo por 3 minutos.
-2. Añade la calabaza, la zanahoria, el jengibre y la cúrcuma. Cocina 2 minutos más.
-3. Vierte el caldo, lleva a ebullición, reduce el fuego y cocina 20 minutos hasta que los vegetales estén tiernos.
-4. Licúa todo hasta obtener una crema homogénea.
-5. Ajusta la sal y pimienta. Sirve con semillas de calabaza.
+La tilapia y la trucha están entre las opciones con menos mercurio [8].
 
-### Valor nutricional estimado (1 porción)
+### 2. Crema de ahuyama con huevo
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 160 kcal |
-| Fibra | 6 g |
-| Betacarotenos | Alto |
-| Magnesio | 50 mg |
-| Vitamina A | >100% VD |
+**30 minutos · 3 porciones**
 
-## Cena 3: Tortilla de claras con espinaca y champiñones
+- 2 tazas de ahuyama en cubos (300 g) y 2 zanahorias
+- 1/2 cebolla y 2 dientes de ajo
+- 1 cucharada de aceite de oliva o de girasol
+- 2 tazas de agua o caldo casero bajo en sal
+- 3 huevos y 2 cucharadas de semillas de ahuyama
 
-**Tiempo de preparación:** 12 minutos  
-**Rinde:** 1 porción
+1. Sofríe la cebolla y el ajo 3 minutos.
+2. Agrega la ahuyama, la zanahoria y el agua. Cocina 20 minutos y licúa.
+3. Aparte, cocina los huevos hasta que la clara y la yema queden firmes [3].
+4. Sirve cada plato con un huevo en trozos y las semillas.
 
-### Ingredientes
+Sin el huevo, la crema aporta unos 3 gramos de proteína y es fácil quedar con hambre a las dos horas.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Claras de huevo | 3 unidades |
-| Espinaca fresca | 1 taza (30 g) |
-| Champiñones laminados | 1/2 taza (50 g) |
-| Cebolla picada | 1 cucharada |
-| Aceite de oliva | 1 cucharadita |
-| Orégano seco | 1/2 cucharadita |
-| Sal y pimienta | Al gusto |
+### 3. Tortilla de huevo, espinaca y champiñones
 
-### Preparación
+**12 minutos · 1 porción**
 
-1. Saltea los champiñones y la cebolla en aceite de oliva hasta que estén dorados.
-2. Añade la espinaca y cocina hasta que se marchite.
-3. Bate las claras con sal, pimienta y orégano.
-4. Vierte sobre los vegetales y cocina a fuego bajo hasta que cuaje.
-5. Dobla y sirve.
+- 2 huevos
+- 1 taza de espinaca y 1/2 taza de champiñones en láminas
+- 1 cucharadita de aceite, orégano y una pizca de sal
 
-### Valor nutricional estimado
+1. Dora los champiñones y agrega la espinaca hasta que baje de volumen.
+2. Vierte los huevos batidos y cocina a fuego bajo, tapado, hasta que cuajen.
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 150 kcal |
-| Proteína | 18 g |
-| Grasa | 5 g |
-| Magnesio | 40 mg |
-| Selenio | 20 mcg |
+### 4. Garbanzos con verduras asadas
 
-## Cena 4: Bowl de garbanzos con vegetales asados
+**35 minutos · 2 porciones**
 
-**Tiempo de preparación:** 35 minutos  
-**Rinde:** 2 porciones
+- 1 lata de garbanzos escurridos y enjuagados (240 g), o cocidos en casa
+- 1/2 pimentón, 1 calabacín y 1/2 berenjena, en cubos
+- 1 cucharada de aceite de oliva, comino, paprika
+- Jugo de limón y perejil
 
-### Ingredientes
+1. Calienta el horno a 200 °C.
+2. Mezcla todo menos el limón y hornea de 25 a 30 minutos, removiendo a la mitad.
+3. Termina con limón y perejil. Sin horno, saltea en sartén 12 minutos.
 
-| Ingrediente | Cantidad |
-|---|---|
-| Garbanzos cocidos (escurridos) | 1 lata (240 g) |
-| Pimiento rojo en tiras | 1/2 unidad |
-| Calabacín en cubos | 1 unidad |
-| Berenjena en cubos | 1/2 unidad |
-| Aceite de oliva | 1 cucharada |
-| Comino | 1 cucharadita |
-| Pimentón | 1/2 cucharadita |
-| Jugo de limón | 1 cucharada |
-| Perejil fresco | Para decorar |
-| Sal y pimienta | Al gusto |
+Es la cena con más fibra de la lista. Si no estás acostumbrada, empieza con media porción para evitar gases. Una dieta muy alta en fibra puede cambiar cómo se absorbe la levotiroxina: si la vas a aumentar mucho, avisa en tu control [6].
 
-### Preparación
+### 5. Rollitos de lechuga con pollo y aguacate
 
-1. Precalienta el horno a 200 °C.
-2. En una bandeja, mezcla los garbanzos y vegetales con aceite de oliva, comino, pimentón, sal y pimienta.
-3. Hornea 25-30 minutos, removiendo a la mitad del tiempo.
-4. Sirve en bowls, rocía con jugo de limón y decora con perejil.
+**10 minutos · 1 porción**
 
-### Valor nutricional estimado (1 porción)
+- 100 g de pollo cocido desmechado
+- 1/4 de aguacate y 1/2 tomate pequeño, en cubos
+- Cilantro y limón
+- 4 hojas grandes de lechuga lavadas
 
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 300 kcal |
-| Proteína | 12 g |
-| Fibra | 10 g |
-| Magnesio | 60 mg |
-| Hierro | 4 mg |
+1. Mezcla el pollo con el aguacate, el tomate, el cilantro y el limón.
+2. Reparte en las hojas y enrolla.
 
-## Cena 5: Wrap de lechuga con pollo y aguacate
+Es perfecta para las sobras del almuerzo. Si cocinas el pollo ese día, debe llegar a 74 °C (165 °F) en el centro [3].
 
-**Tiempo de preparación:** 10 minutos  
-**Rinde:** 1 porción
+## Para noches sin energía
 
-### Ingredientes
+- **Lo más rápido:** dos huevos revueltos con tomate y media arepa.
+- **De la despensa:** atún en agua, garbanzos de lata, tomate y limón.
+- **Del congelador:** una porción de lentejas o de crema que hayas guardado. Mira [cómo cocinar una vez para toda la semana](/articulos/batch-cooking-tiroides).
 
-| Ingrediente | Cantidad |
-|---|---|
-| Pollo cocido desmenuzado | 100 g |
-| Aguacate en cubos | 1/4 unidad |
-| Tomate en cubos | 1/4 taza |
-| Cilantro picado | 1 cucharada |
-| Jugo de limón | 1 cucharadita |
-| Hojas grandes de lechuga romana | 3-4 hojas |
-| Sal y pimienta | Al gusto |
+## Cuándo consultar
 
-### Preparación
+**Pide cita** si tienes acidez o dolor de estómago varias noches por semana, si te llenas con muy poca comida, si el estreñimiento no mejora o si no logras separar la cena de la levotiroxina.
 
-1. Mezcla el pollo, aguacate, tomate, cilantro, jugo de limón, sal y pimienta.
-2. Lava y seca las hojas de lechuga.
-3. Coloca la mezcla sobre cada hoja y enrolla como un taco.
-4. Sirve inmediatamente.
+**Urgencias o línea 123** si tienes dolor en el pecho, si te cuesta tragar o respirar, o si vomitas sangre.
 
-### Valor nutricional estimado
-
-| Nutriente | Cantidad |
-|---|---|
-| Calorías | 220 kcal |
-| Proteína | 25 g |
-| Grasas saludables | 10 g |
-| Fibra | 4 g |
-| Magnesio | 40 mg |
-
-## Horarios según tu tipo de dosis
-
-### Si tomas levotiroxina en la mañana
-
-| Hora | Actividad |
-|---|---|
-| 6:30 a. m. | Levotiroxina con agua |
-| 7:30 a. m. | Desayuno |
-| 1:00 p. m. | Almuerzo |
-| 7:00 p. m. | Cena ligera |
-| 10:00 p. m. | Dormir |
-
-La cena no interfiere con la dosis matutina. Puedes cenar con flexibilidad.
-
-### Si tomas levotiroxina en la noche
-
-| Hora | Actividad |
-|---|---|
-| 7:30 a. m. | Desayuno |
-| 1:00 p. m. | Almuerzo |
-| 6:00 p. m. | Cena ligera (temprano) |
-| 10:30 p. m. | Levotiroxina con agua |
-
-La cena debe terminar al menos 3-4 horas antes de la dosis nocturna. Esto permite que el estómago esté vacío al tomar la levotiroxina.
+> **Guía relacionada — Guía digital de pago**  
+> **Cómo Comer con Hipotiroidismo** reúne recetas y horarios para organizar tu semana.  
+> [Conocer la guía](/guia/aprende-a-comer-con-hipotiroidismo)
 
 ## Preguntas frecuentes
 
-### ¿Puedo cenar carbohidratos si tengo hipotiroidismo?
+### ¿Qué puedo cenar si tomo levotiroxina en la noche?
 
-Sí. Los carbohidratos complejos (batata, quinoa, arroz integral, legumbres) son parte de una alimentación equilibrada. En la cena, se recomiendan porciones moderadas para facilitar la digestión.
+Lo mismo que cualquier persona. Lo que importa es terminar al menos 3 horas antes de la tableta [1]. Si un día se te hizo tarde, no dobles la dosis después: pregunta a tu equipo qué hacer cuando eso te pase.
 
-### ¿Debo evitar cenar frutas?
+### ¿Puedo cenar arroz, papa o arepa?
 
-No necesariamente. Las frutas son saludables, pero algunas personas con digestión lenta pueden sentirse mejor si consumen frutas en el desayuno o merienda en lugar de la cena. Observa cómo te sientes.
+Sí. Tener hipotiroidismo no obliga a quitar las harinas en la noche. Sirve una porción pequeña y llena el resto del plato con verdura y proteína.
+
+### ¿Puedo cenar fruta?
+
+Sí, aunque sola suele quitar el hambre por poco tiempo. Combínala con yogur natural, avena o un puñado de maní.
 
 ### ¿Puedo tomar una infusión después de cenar?
 
-Sí. Las infusiones de manzanilla, melisa, rooibos o jengibre sin cafeína son excelentes para después de cenar. Evita el té verde o negro por la noche si eres sensible a la cafeína.
+Si tomas la levotiroxina en la mañana, sí. Si la tomas al acostarte, termínala con la cena y pasa la tableta solo con un vaso lleno de agua [9].
 
-### ¿Qué hago si me da hambre después de cenar?
+### ¿Qué hago si me da hambre antes de dormir?
 
-Si tu cena fue ligera y temprano, un snack pequeño antes de dormir puede ser aceptable: un puñado de almendras, una infusión con una galleta de avena o medio plátano. Evita comidas pesadas cerca de la hora de dormir.
-
-## Conclusión
-
-Una cena ligera, nutritiva y bien planificada puede mejorar tu digestión, tu sueño y la estabilidad de tu tratamiento tiroideo. La clave está en elegir proteínas de fácil digestión, vegetales cocidos, porciones moderadas y respetar el intervalo con tu dosis de levotiroxina si es nocturna.
-
-Para más ideas de comidas, te invitamos a explorar nuestro [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo) y la guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo).
+Con la tableta en la mañana, come algo pequeño: una fruta, yogur o maní. Con la tableta en la noche, eso rompe las 3 horas de espera. Si te pasa seguido, aumenta la proteína de la cena o habla de pasar la dosis a la mañana.
 
 ## Artículos relacionados
 
-- [5 almuerzos antiinflamatorios para hipotiroidismo](/articulos/almuerzos-antiinflamatorios-hipotiroidismo)
-- [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
-- [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
 - [Sopas y cremas para la tiroides](/articulos/sopas-y-cremas-tiroides)
+- [Almuerzos para personas con hipotiroidismo](/articulos/almuerzos-antiinflamatorios-hipotiroidismo)
+- [Menú semanal para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
+- [Cómo tomar la levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 
 ## Referencias
 
-1. Ebert EC. The thyroid and the gut. J Clin Gastroenterol. 2010;44(6):402-6. doi: [10.1097/MCG.0b013e3181d6bc3e](https://doi.org/10.1097/MCG.0b013e3181d6bc3e). PMID: [20351569](https://pubmed.ncbi.nlm.nih.gov/20351569/).
-2. American Thyroid Association. Thyroid Hormone Treatment. <a href="https://www.thyroid.org/thyroid-hormone-treatment/" target="_blank" rel="noopener noreferrer">https://www.thyroid.org/thyroid-hormone-treatment/</a>
+1. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+2. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Gastroesophageal reflux - discharge; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/patientinstructions/000197.htm)
+3. U.S. Food and Drug Administration. Safe food handling [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling)
+4. U.S. Food and Drug Administration. Refrigerator & freezer storage chart [Internet]. Silver Spring (MD): FDA; marzo de 2018 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/media/74435/download)
+5. Duan D, Gu C, Polotsky VY, Jun JC, Pham LV. Effects of Dinner Timing on Sleep Stage Distribution and EEG Power Spectrum in Healthy Volunteers. Nat Sci Sleep. 2021;13:601-612. doi: [10.2147/NSS.S301113](https://doi.org/10.2147/NSS.S301113). PMID: [34017207](https://pubmed.ncbi.nlm.nih.gov/34017207/).
+6. MedlinePlus Medical Encyclopedia [Internet]. Bethesda (MD): National Library of Medicine (US). Hypothyroidism; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/ency/article/000353.htm)
+7. U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy [base de datos en Internet]. Washington (DC): USDA; abril de 2018 [citado 31 dic 2026]. Disponible en: [fdc.nal.usda.gov](https://fdc.nal.usda.gov/download-datasets/)
+8. U.S. Food and Drug Administration. Advice about eating fish [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/food/consumers/advice-about-eating-fish)
+9. MedlinePlus Drug Information [Internet]. Bethesda (MD): National Library of Medicine (US). Levothyroxine; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/druginfo/meds/a682461.html)

@@ -53,7 +53,7 @@ export const BLOG_EDVANTA = [
     title: '¿Qué es Edvanta? La plataforma de educación farmacéutica nacida en Medellín',
     description: 'Edvanta es una empresa colombiana de educación farmacéutica con sede en Medellín: cinco escuelas para profesionales, Edvanta Contigo para pacientes y programas para instituciones.',
     readingTime: '5 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Foto real del equipo de Edvanta en Medellín (no de banco de imágenes), con luz natural y algún elemento reconocible de la ciudad al fondo.', 'Equipo de químicos farmacéuticos de Edvanta en Medellín'],
       ['1', 'Lo que hace Edvanta, en tres frentes', 'Ilustración simple con las tres puertas del sitio: Profesionales, Pacientes e Instituciones, con los colores de la marca.', 'Las tres puertas de Edvanta: profesionales, pacientes e instituciones'],
@@ -65,7 +65,7 @@ export const BLOG_EDVANTA = [
     title: 'La historia de Edvanta: químicos farmacéuticos de Medellín que decidieron enseñar distinto',
     description: 'Cómo un grupo de químicos farmacéuticos de Medellín, apasionados por la inteligencia artificial y el marketing, creó Edvanta para enseñar a decidir y no a repetir.',
     readingTime: '6 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Foto real de los fundadores conversando alrededor de una mesa con café (un tinto), en un espacio de Medellín.', 'Fundadores de Edvanta conversando en Medellín'],
       ['1', 'El problema que no nos dejaba dormir', 'Composición que muestre el caos: un PDF largo de norma, un chat lleno de reenvíos y una persona confundida (ilustración, no foto de pacientes).', 'Ilustración de la sobrecarga de información normativa'],
@@ -147,7 +147,7 @@ export const BLOG_EDVANTA = [
     title: 'Tres puertas, una misión: Edvanta para profesionales, pacientes e instituciones',
     description: 'Cinco escuelas para profesionales, Edvanta Contigo para pacientes y programas con evidencia para instituciones, bajo un mismo criterio farmacéutico.',
     readingTime: '5 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Collage de tres fotos reales: un profesional estudiando, una paciente leyendo una guía y un equipo en capacitación.', 'Profesionales, pacientes e instituciones en Edvanta'],
       ['1', 'Profesionales: cinco escuelas para decidir mejor', 'Gráfico con las cinco escuelas y un ícono para cada una.', 'Las cinco escuelas de Edvanta'],
@@ -168,7 +168,7 @@ export const BLOG_EDVANTA = [
     title: 'Edvanta para instituciones: capacitar equipos de salud con evidencia y trazabilidad',
     description: 'Programas de capacitación para hospitales, IPS, EPS y empresas, con casos, rúbricas, seguimiento por persona y certificados verificables incluidos.',
     readingTime: '5 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Foto de una sesión de capacitación con un equipo de salud (con autorización de las personas), proyector con una clase del aula.', 'Capacitación institucional con Edvanta'],
       ['1', 'Cómo trabajamos con una institución', 'Diagrama de los seis pasos del programa institucional.', 'Pasos de un programa de capacitación institucional de Edvanta'],
@@ -198,7 +198,7 @@ export const BLOG_EDVANTA = [
     title: 'Preguntas frecuentes sobre Edvanta: todo lo que la gente nos pregunta',
     description: 'Qué es Edvanta, quién la fundó, cuánto cuesta y cuánto dura un certificado, cómo se verifica, qué acredita y cómo se enseña, en un solo lugar.',
     readingTime: '5 min',
-    actualizado: '2026-11-10',
+    actualizado: '2026-12-31',
     imagenes: [
       ['portada', null, 'Imagen de marca de Edvanta con el texto «Preguntas frecuentes» y el logo oficial (sin modificarlo).', 'Preguntas frecuentes sobre Edvanta'],
     ],
