@@ -343,7 +343,7 @@ const legacyArticulos = [
     slug: 'clasificacion-prm-rnm-ejemplos-clinicos',
     marca: 'atenfarma',
     category: 'Atención Farmacéutica',
-    title: 'Clasificación de PRM y RNM con ejemplos clínicos reales',
+    title: 'Clasificación de PRM y RNM con ejemplos resueltos',
     description: 'Clasificación completa de Problemas Relacionados con Medicamentos y Resultados Negativos de la Medicación con casos clínicos comentados.',
     readingTime: '11 min',
     date: '2026-07-17',

@@ -1,15 +1,15 @@
 ---
 title: "Qué es la atención farmacéutica y cómo se aplica en la práctica"
-meta_title: "Atención farmacéutica: definición, proceso y ejemplos"
-meta_description: "Conoce qué es la atención farmacéutica, cómo se diferencia de dispensación y farmacia clínica, y cómo aplicarla paso a paso."
+meta_title: "Atención farmacéutica: qué es, norma y ejemplos"
+meta_description: "Qué es la atención farmacéutica, qué exige la norma en Colombia, cómo se diferencia de dispensar y qué beneficios están demostrados, con un caso resuelto."
 slug: "/articulos/que-es-atencion-farmaceutica"
 canonical: "https://edvanta.co/articulos/que-es-atencion-farmaceutica"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-07"
-date_modified: "2026-10-28"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Profesional farmacéutico revisando el tratamiento de una persona durante una consulta"
 og_title: "Qué es la atención farmacéutica y cómo se aplica"
@@ -19,366 +19,215 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/categoria/atencion-farmaceutica) > Qué es la atención farmacéutica
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 7 de julio de 2026  
-**Última actualización:** 7 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Profesional farmacéutico revisando el tratamiento de una persona durante una consulta](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Qué es la atención farmacéutica y cómo se aplica en la práctica
 
-La atención farmacéutica es una práctica asistencial centrada en la persona que busca que cada medicamento sea necesario, efectivo, seguro y utilizado de manera adecuada. No consiste únicamente en entregar productos o explicar una posología: exige evaluar la farmacoterapia, identificar problemas, acordar objetivos, intervenir, documentar y comprobar resultados.
+La atención farmacéutica es la asistencia que un químico farmacéutico presta a un paciente para seguir su tratamiento con medicamentos y lograr, junto con el médico, los resultados previstos y una mejor calidad de vida [1]. Se diferencia de entregar un medicamento en que tiene metas, registro y seguimiento.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Definir la atención farmacéutica con la norma colombiana y con las definiciones internacionales.
+- Separarla de la dispensación, la farmacia clínica y el seguimiento farmacoterapéutico.
+- Reconocer qué exige la norma para ofrecerla y quién puede hacerlo.
+- Elegir por cuáles pacientes empezar.
+- Explicar qué beneficios están demostrados y cuáles no.
 
-1. [Definición](#que-es-la-atencion-farmaceutica)
-2. [Qué no es](#que-no-es-atencion-farmaceutica)
-3. [Principios](#principios-de-la-practica)
-4. [Proceso asistencial](#proceso-de-atencion-farmaceutica)
-5. [Aplicación por escenarios](#como-se-aplica-en-distintos-escenarios)
-6. [Documentación](#que-debe-documentarse)
-7. [Indicadores](#como-evaluar-la-calidad-del-servicio)
-8. [Caso clínico](#ejemplo-clinico-aplicado)
-9. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - En Colombia la presta el químico farmacéutico, con contacto directo con el paciente. El regente puede apoyarla [2].
+> - Exige cinco cosas: entrevista, perfil farmacoterapéutico, detección y solución de problemas, intervenciones y seguimiento permanente [1].
+> - Los servicios del farmacéutico pueden ayudar a controlar la presión arterial. En hospitalizaciones es probable que cambien poco o nada [3].
+> - Aconsejar bien en el mostrador es valioso, pero sin registro ni control posterior no es atención farmacéutica.
 
-## Qué es la atención farmacéutica
+## ¿De dónde viene el concepto?
 
-La formulación clásica define la atención farmacéutica como la provisión responsable de la farmacoterapia con el propósito de alcanzar resultados concretos que mejoren la calidad de vida del paciente. La Organización Mundial de la Salud retomó este enfoque al describir una práctica en la que el farmacéutico asume responsabilidad sobre las necesidades relacionadas con medicamentos y trabaja junto con el paciente y otros profesionales [1].
+La expresión se popularizó en 1990, con un artículo de Hepler y Strand. Los autores propusieron que la farmacia asumiera una responsabilidad social: reducir la enfermedad y las muertes prevenibles que causan los medicamentos. Entregar el producto correcto ya no bastaba [4].
 
-El concepto ha evolucionado desde una actividad orientada al producto hacia una práctica clínica. La OMS y la Federación Internacional Farmacéutica plantean que la misión del farmacéutico incluye ayudar a las personas a obtener el mejor resultado de sus medicamentos, asegurar efectividad, prevenir daño y promover el uso responsable de los recursos sanitarios [2].
+Su definición habla de una provisión *responsable* del tratamiento, con el fin de lograr resultados *concretos* que mejoren la calidad de vida. En 1998 la Federación Internacional Farmacéutica le agregó dos palabras: que la mejoren «o mantengan». El cambio es realista. En una enfermedad crónica que avanza, mantener la calidad de vida ya es un logro [5].
 
-En términos operativos, la atención farmacéutica responde cuatro preguntas:
+En 2013, la red europea PCNE revisó 19 definiciones y acordó una más corta: la contribución del farmacéutico al cuidado de las personas para optimizar el uso de los medicamentos y mejorar los resultados en salud [6].
 
-1. ¿El paciente necesita cada medicamento que utiliza?
-2. ¿El tratamiento está logrando el objetivo previsto?
-3. ¿Es suficientemente seguro para esa persona?
-4. ¿Puede y sabe utilizarlo como fue acordado?
+Las tres coinciden en lo esencial. Hay un responsable, una persona concreta y un resultado que se puede comprobar.
 
-Estas preguntas parecen simples, pero requieren integrar diagnóstico, indicación, dosis, duración, función renal y hepática, interacciones, preferencias, acceso, adherencia, síntomas, resultados de laboratorio y metas clínicas.
+## ¿Qué dice la norma colombiana?
 
-## Qué no es atención farmacéutica
+El Decreto 780 de 2016 la define y exige *contacto directo* con el paciente [1]. La Resolución 1403 de 2007 desarrolla los detalles [2].
 
-### No es solo dispensación
+**Tabla 1.** Lo que pide la norma para prestar atención farmacéutica
 
-La dispensación es una actividad sanitaria esencial: valida la prescripción, verifica el medicamento, entrega información y reduce errores. Puede incluir intervenciones clínicas, pero no siempre constituye un seguimiento longitudinal de toda la farmacoterapia.
+| Tema | Qué exige |
+|---|---|
+| Quién | Químico farmacéutico. El tecnólogo en regencia puede dar apoyo |
+| Dónde | Servicios farmacéuticos de IPS. También farmacias-droguerías y droguerías, si las dirige un químico farmacéutico |
+| Procedimiento | Escrito. En una IPS lo elabora el Comité de Farmacia y Terapéutica |
+| Herramientas | Entrevista, perfil farmacoterapéutico, detección y solución de problemas, intervenciones |
+| Vigilancia | Interacciones, incluidas las de productos que el paciente toma por su cuenta, y eventos adversos |
+| Registro | Claro y fidedigno, sobre todo de los consejos y de las intervenciones |
+| Lugar | Comodidad para el paciente y privacidad de su información |
 
-### No es únicamente dar consejos
+*Elaborada con la Resolución 1403 de 2007 [2].*
 
-Repetir “tómelo después de comer” o “no suspenda el antibiótico” puede ser educación sanitaria, pero la atención farmacéutica exige valorar si la recomendación se ajusta al paciente y comprobar su efecto.
+Dos siglas aparecen siempre en estos textos. El PRM es el suceso indeseable del paciente asociado al tratamiento. El PRUM es su causa prevenible, como un error o una falla del suministro [1]. Otras escuelas usan las siglas de otro modo; lo explicamos en [diferencia entre PRM y RNM](/articulos/diferencia-prm-rnm).
 
-### No es sustituir al médico
+## ¿En qué se diferencia de otros servicios?
 
-El farmacéutico no reemplaza el diagnóstico ni invade competencias. Aporta conocimiento especializado en medicamentos, identifica riesgos, propone intervenciones dentro de su alcance y coordina con el equipo.
+Los nombres se cruzan porque los servicios también. La diferencia práctica está en cuánto dura la responsabilidad.
 
-### No es revisar interacciones en un software
+**Tabla 2.** Cuatro términos que se confunden
 
-Las alertas electrónicas son apoyo, no juicio clínico. Muchas interacciones son teóricas o manejables; otras no aparecen si la lista está incompleta. El profesional debe relacionar la alerta con dosis, exposición, vulnerabilidad y alternativas.
-
-### No es exigir “adherencia” sin comprender barreras
-
-Un paciente puede no usar un medicamento por costo, efectos adversos, temor, dificultad para tragar, horarios laborales, creencias, deterioro cognitivo o falta de comprensión. Etiquetarlo como “incumplidor” no resuelve la causa.
-
-## Atención farmacéutica, farmacia clínica y seguimiento farmacoterapéutico
-
-Los términos se superponen, pero no son idénticos.
-
-| Concepto | Enfoque principal | Ejemplo |
+| Servicio | Pregunta que responde | ¿Termina al entregar? |
 |---|---|---|
-| Atención farmacéutica | Filosofía y práctica centrada en necesidades del paciente y resultados | Evaluar integralmente una farmacoterapia y asumir seguimiento |
-| Farmacia clínica | Disciplina que optimiza el uso de medicamentos mediante conocimiento clínico | Ajuste renal, revisión de antibióticos, monitorización terapéutica |
-| Seguimiento farmacoterapéutico | Servicio continuado, sistemático y documentado para detectar PRM y prevenir o resolver RNM | Método Dáder con entrevistas, estado de situación, plan y evaluación |
-| Dispensación | Entrega responsable con validación e información | Verificar dosis, duplicidades y comprensión al entregar |
-| Conciliación medicamentosa | Comparación estructurada en transiciones de cuidado | Contrastar medicación domiciliaria con órdenes de ingreso y egreso |
+| Dispensación | ¿Este medicamento, para esta persona, se puede entregar y usar bien? | Casi siempre sí |
+| Atención farmacéutica | ¿Este paciente está logrando lo que se espera de su tratamiento? | No |
+| Seguimiento farmacoterapéutico | ¿Qué problemas y resultados negativos hay, y cómo cambian en el tiempo? | No. Es continuo, sistemático y documentado [7] |
+| Farmacia clínica | ¿Cómo se optimiza el uso de medicamentos en una persona o en una población? | Depende de la actividad |
 
-El Método Dáder caracteriza el seguimiento farmacoterapéutico como una práctica continuada, sistematizada y documentada, con un plan de actuación y evaluación de resultados [3]. Una institución puede integrar este servicio dentro de un modelo más amplio de atención farmacéutica.
+Para la Sociedad Europea de Farmacia Clínica, la farmacia clínica es una práctica y también un campo de investigación. *Incluye* la atención farmacéutica, pero no se limita a ella [8]. Por ejemplo, evaluar el consumo de antibióticos de un hospital es farmacia clínica. No es atención a un paciente concreto.
 
-## Principios de la práctica
+El seguimiento es la forma más estructurada de hacer atención farmacéutica. Tiene métodos propios, como el [Método Dáder](/articulos/metodo-dader-seguimiento-farmacoterapeutico) o el [modelo de Minnesota](/articulos/atencion-farmaceutica-modelo-minnesota).
 
-### 1. Centralidad de la persona
+## ¿Cómo se hace, paso a paso?
 
-La enfermedad no es el único objeto de análisis. Importan los objetivos, preferencias, capacidad económica, alfabetización en salud y contexto familiar. Dos pacientes con la misma prescripción pueden requerir intervenciones distintas.
+El manual de la OMS y la FIP la resume en cuatro pasos: evaluar las necesidades, diseñar un plan, ponerlo en marcha y revisarlo [5]. Así se ven en una consulta.
 
-### 2. Responsabilidad profesional
+### 1. Evaluar
 
-Identificar un riesgo sin gestionarlo no completa el proceso. La responsabilidad implica documentar, intervenir dentro del alcance, comunicar y verificar.
+Se conversa con el paciente y se reúne todo lo que usa de verdad. Luego se hacen cuatro preguntas sobre cada medicamento, en este orden: ¿lo necesita?, ¿le funciona?, ¿le hace daño?, ¿lo puede usar como se acordó? La técnica está en [entrevista farmacéutica](/articulos/entrevista-farmaceutica-claves-comunicacion-clinica).
 
-### 3. Colaboración
+### 2. Planear
 
-La OMS reconoce al farmacéutico como integrante del equipo de salud, no solo como proveedor de medicamentos [4]. La colaboración efectiva requiere mensajes claros, evidencia pertinente y respeto por los roles.
+Se escoge qué problema va primero. Cada uno lleva una meta medible, una acción, un responsable y una fecha. Hay un formato listo en [plan de cuidados farmacoterapéutico](/articulos/plan-cuidados-farmacoterapeutico-diseno-seguimiento).
 
-### 4. Continuidad
+### 3. Actuar
 
-Una intervención puntual puede corregir un error, pero muchos problemas necesitan seguimiento. Por ejemplo, cambiar el horario de levotiroxina solo es útil si posteriormente se comprueba la TSH y la adherencia.
+Educar, corregir una técnica o resolver un pendiente está en manos de la farmacia. Iniciar, cambiar o suspender un medicamento con fórmula le corresponde al médico, con una propuesta sustentada del farmacéutico.
 
-### 5. Decisiones basadas en evidencia
+### 4. Revisar
 
-La recomendación debe considerar guías, fichas técnicas, literatura primaria, protocolos y características del paciente. “Siempre se ha hecho así” no es suficiente.
+Se vuelve a medir. Si la meta no se cumplió, se busca la causa y se ajusta el plan. Este paso es el que más se omite, y sin él nadie sabe si el servicio sirvió.
 
-### 6. Seguridad y proporcionalidad
+## ¿Por cuáles pacientes conviene empezar?
 
-No toda alerta merece suspender un tratamiento. La intervención debe ser proporcional al riesgo y evitar daño por decisiones precipitadas.
+Lo ideal sería ofrecerla a todos, pero los recursos no alcanzan y hay que priorizar [5]. La norma colombiana da una lista de grupos [2]. Entre ellos están:
 
-## Proceso de atención farmacéutica
+- quienes toman medicamentos de margen terapéutico estrecho o que piden control frecuente;
+- pacientes crónicos con varios medicamentos;
+- personas con pautas complejas o que deben aprender una técnica, como un inhalador;
+- quienes no cumplen el tratamiento;
+- casos en los que se sospecha que el tratamiento está fallando.
 
-Aunque existen distintos modelos, el proceso suele incluir las siguientes etapas.
+Los datos locales apuntan en la misma dirección. En 18.563 pacientes de un programa colombiano de seguimiento, el 60,8 % tenía al menos un problema relacionado con medicamentos. La educación fue la intervención más común [9].
 
-### Etapa 1. Establecer la relación asistencial
+## ¿Qué beneficios están demostrados?
 
-Se explica el propósito del servicio, se obtiene consentimiento según la normativa y se acuerda cómo se compartirán los datos. La confianza es necesaria para conocer el uso real de medicamentos.
+Conviene decirlo con precisión, porque una promesa exagerada le quita credibilidad al servicio.
 
-### Etapa 2. Recopilar información
+Una revisión Cochrane reunió 116 ensayos con pacientes no hospitalizados [3]. Estos fueron sus hallazgos frente a la atención habitual:
 
-La entrevista debe incluir:
+**Tabla 3.** Efecto de los servicios del farmacéutico según la revisión Cochrane de 2018 [3]
 
-- problemas de salud y objetivos;
-- medicamentos prescritos;
-- productos de venta libre;
-- plantas, suplementos y remedios tradicionales;
-- alergias y reacciones previas;
-- dosis, vía, frecuencia y duración;
-- forma real de uso;
-- resultados clínicos y de laboratorio;
-- consumo de alcohol, tabaco u otras sustancias cuando sea relevante;
-- embarazo, lactancia y función renal o hepática;
-- barreras de acceso y preferencias.
+| Resultado | Hallazgo | Certeza |
+|---|---|---|
+| Presión arterial fuera de meta | Puede disminuir | Baja |
+| Función física | Puede mejorar un poco | Baja |
+| Hospitalizaciones | Probablemente cambian poco o nada | Moderada |
+| Mortalidad | Puede cambiar poco o nada | Baja |
+| Hemoglobina glicosilada fuera de meta | No se sabe | Muy baja |
 
-La “mejor historia posible de medicación” no se construye copiando una lista. Debe contrastarse con envases, fórmulas, registros, cuidadores y otras fuentes cuando estén disponibles.
+Los estudios eran muy distintos entre sí, así que los resultados se leen con cautela. Para un servicio nuevo la lección es simple: mide un resultado de tus propios pacientes desde el primer día. Hay ideas en [indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico).
 
-### Etapa 3. Evaluar cada medicamento
+## Caso docente: la misma fórmula, dos servicios
 
-Una secuencia útil es necesidad, efectividad, seguridad y uso.
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
 
-#### Necesidad
+**Situación.** Amparo, 68 años, reclama losartán e hidroclorotiazida para la presión. De paso pide ibuprofeno, porque le duele la rodilla. Lo compra cada semana desde hace dos meses.
 
-- ¿Existe indicación vigente?
-- ¿Hay un problema sin tratamiento?
-- ¿Existe duplicidad?
-- ¿La duración sigue justificada?
+**Si solo hay dispensación.** Se verifica la fórmula, se entrega y se explica cómo tomarla. Todo está correcto, y la visita termina ahí.
 
-#### Efectividad
+**Si hay atención farmacéutica.** El químico farmacéutico la invita al área privada y pregunta. Encuentra tres datos: tomas casi diarias de ibuprofeno, presión de 156/92 en la libreta y ningún control de creatinina en el último año.
 
-- ¿El medicamento es apropiado para el objetivo?
-- ¿La dosis y la pauta pueden alcanzar la meta?
-- ¿Hay respuesta clínica o analítica?
-- ¿Una interacción reduce la exposición?
+**El razonamiento.** Los antiinflamatorios pueden subir la presión y restarle efecto al tratamiento. Con un antagonista de la angiotensina y un diurético, además, aumenta el riesgo de daño renal agudo [10].
 
-#### Seguridad
+**Tabla 4.** Plan acordado con Amparo
 
-- ¿Existen reacciones adversas?
-- ¿La dosis es excesiva para función renal, edad o peso?
-- ¿Hay interacción clínicamente relevante?
-- ¿Se requiere monitorización?
+| Problema | Meta | Acción | Responsable | Control |
+|---|---|---|---|---|
+| Ibuprofeno frecuente con su tratamiento de la presión | Aclarar el riesgo hoy | Llamar al médico tratante con los datos y pedir una alternativa para el dolor | Farmacéutico | Mismo día |
+| Presión fuera de meta | Dos semanas de registros en casa | Enseñar a medirla y anotar | Amparo | 2 semanas |
+| Función renal sin control reciente | Tener un resultado | Sugerir creatinina y potasio al médico | Médico | Según su orden |
 
-#### Uso y adherencia
+**Qué enseña el caso.** El hallazgo no estaba en la fórmula. Apareció al preguntar, y solo cuenta como atención farmacéutica porque alguien quedó a cargo de revisar qué pasó después.
 
-- ¿El paciente comprende la pauta?
-- ¿Puede administrarla técnicamente?
-- ¿Tiene acceso?
-- ¿Acepta el tratamiento?
-- ¿Qué sucede en la vida cotidiana?
+## Errores frecuentes al empezar
 
-### Etapa 4. Priorizar problemas
+- **Llamar así a cualquier consejo.** Si no hay registro ni control, es información al paciente. También hace falta, pero es otra cosa.
+- **Confiar solo en el programa de interacciones.** Muestra alertas de la fórmula. No sabe qué compra el paciente ni qué dejó de tomar.
+- **Regañar por la falta de cumplimiento.** Primero se busca la barrera: costo, miedo, olvido o una pauta imposible.
+- **Registrar hallazgos y no desenlaces.** Una lista larga de problemas sin fecha de cierre no ayuda a nadie.
 
-La prioridad no se define solo por el número de hallazgos. Se consideran gravedad, probabilidad, reversibilidad, urgencia, preferencias y capacidad de intervención.
+## Autoevaluación
 
-Una hipoglucemia recurrente tiene mayor prioridad que una duplicidad potencial sin exposición. Un medicamento esencial que el paciente no puede comprar puede ser más urgente que una interacción menor.
+**1.** Una auxiliar explica muy bien cómo usar un inhalador. ¿Es atención farmacéutica?
 
-### Etapa 5. Acordar objetivos
+**2.** ¿Una droguería dirigida por un regente puede ofrecerla?
 
-Los objetivos deben ser clínicos y comprensibles. Ejemplos:
+**3.** Evaluar el gasto de antibióticos de un hospital, ¿es farmacia clínica o atención farmacéutica?
 
-- mantener presión arterial dentro de la meta individual;
-- evitar nuevas hipoglucemias durante cuatro semanas;
-- reducir dolor a un nivel que permita dormir;
-- lograr administración correcta de inhalador;
-- normalizar TSH según objetivo indicado.
-
-### Etapa 6. Diseñar e implementar el plan
-
-Las intervenciones pueden dirigirse a:
-
-- paciente o cuidador;
-- prescriptor;
-- medicamento;
-- sistema de dispensación;
-- acceso y logística;
-- monitorización;
-- otros profesionales.
-
-Una recomendación de cambio de dosis debe incluir problema, evidencia, propuesta, urgencia y plan de seguimiento. La comunicación vaga —“revisar tratamiento”— suele ser poco útil.
-
-### Etapa 7. Evaluar resultados
-
-Se revisa si la intervención fue aceptada, aplicada y efectiva. La clasificación PCNE distingue el problema, sus causas, la intervención, la aceptación y el estado final; esta separación evita asumir que una recomendación aceptada equivale a un problema resuelto [5].
-
-## Cómo se aplica en distintos escenarios
-
-### Farmacia comunitaria
-
-Puede incluir detección de duplicidades, revisión de automedicación, técnica de inhaladores, adherencia, cesación tabáquica, seguimiento de hipertensión o diabetes y derivación de señales de alarma.
-
-Ejemplo: una persona solicita ibuprofeno con antecedente de enfermedad renal y uso de anticoagulante. El farmacéutico identifica el riesgo, evita la dispensación inapropiada y deriva para alternativa segura.
-
-### Hospital
-
-Incluye conciliación, revisión de prescripciones, ajuste renal, monitorización de antimicrobianos, nutrición parenteral, medicamentos de alto riesgo y educación al egreso.
-
-Ejemplo: durante ingreso se detecta que metformina y un inhibidor SGLT2 permanecen activos en una persona con deterioro renal agudo. Se comunica al equipo y se gestiona de acuerdo con el estado clínico.
-
-### Consulta ambulatoria
-
-Permite revisar enfermedades crónicas, simplificar regímenes, identificar cascadas de prescripción, controlar resultados y apoyar decisiones compartidas.
-
-### Telefarmacia
-
-La atención remota puede mejorar acceso, pero requiere verificación de identidad, privacidad, criterios de derivación, documentación y límites claros. Una videollamada no elimina la necesidad de datos confiables.
-
-### Programas de salud pública
-
-Los farmacéuticos pueden participar en vacunación, farmacovigilancia, educación, prevención y optimización de antimicrobianos según la regulación local.
-
-## Qué debe documentarse
-
-Un registro clínico útil incluye:
-
-- fecha y modalidad de atención;
-- fuente de la información;
-- lista completa de medicamentos;
-- problemas de salud y metas;
-- hallazgo o problema relacionado con medicamentos;
-- evidencia que lo sustenta;
-- prioridad y riesgo;
-- intervención y destinatario;
-- aceptación;
-- plan de seguimiento;
-- resultado clínico y estado del problema.
-
-La documentación debe ser suficiente para que otro profesional comprenda qué ocurrió. Debe evitar juicios no sustentados y respetar confidencialidad.
-
-## Cómo evaluar la calidad del servicio
-
-### Indicadores de proceso
-
-- porcentaje de pacientes con lista completa;
-- tiempo hasta conciliación;
-- proporción de intervenciones comunicadas;
-- seguimiento realizado en fecha;
-- documentación completa.
-
-### Indicadores de resultado
-
-- PRM resueltos;
-- RNM prevenidos o controlados;
-- mejoría en metas clínicas;
-- reducción de errores;
-- adherencia cuando sea apropiado medirla;
-- experiencia del paciente;
-- hospitalizaciones o consultas evitables, con cautela metodológica.
-
-### Indicadores de balance
-
-Una intervención puede producir efectos no deseados. Por ejemplo, intensificar antihipertensivos reduce presión, pero puede aumentar caídas. Los indicadores de balance ayudan a vigilar consecuencias.
-
-## Ejemplo clínico aplicado
-
-Mujer de 68 años con diabetes tipo 2, hipertensión y dolor crónico. Utiliza metformina, glibenclamida, losartán, hidroclorotiazida, diclofenaco diario y un suplemento “natural”. Refiere mareos, dos episodios de sudoración y dificultad para comprar todos los medicamentos.
-
-### Evaluación
-
-- **Necesidad:** diclofenaco diario sin revisión reciente; suplemento sin indicación clara.
-- **Efectividad:** no presenta registros de glucosa ni presión.
-- **Seguridad:** glibenclamida puede favorecer hipoglucemia; diclofenaco aumenta riesgo renal y cardiovascular, especialmente con losartán y diurético.
-- **Uso:** omite medicamentos por costo y no reconoce síntomas de hipoglucemia.
-
-### Prioridad
-
-Los episodios compatibles con hipoglucemia y el riesgo renal son prioritarios.
-
-### Intervención
-
-1. Educación para reconocer y tratar hipoglucemia según protocolo.
-2. Comunicación al prescriptor para revisar sulfonilurea y función renal.
-3. Revisión del analgésico y alternativas.
-4. Conciliación del suplemento.
-5. Simplificación y apoyo de acceso.
-6. Seguimiento en una semana y revisión de resultados.
-
-### Resultado esperado
-
-No basta con registrar “se educa”. Deben verificarse nuevos episodios, comprensión, cambios aceptados, glucosa, creatinina y capacidad de cumplir el plan.
-
-## Errores frecuentes al implementar el servicio
-
-1. Atender solo pacientes que preguntan, sin criterios de priorización.
-2. Registrar intervenciones pero no resultados.
-3. Confundir cantidad de recomendaciones con calidad.
-4. Utilizar clasificaciones sin razonamiento clínico.
-5. Crear formularios extensos que nadie completa.
-6. No definir responsabilidades con médicos y enfermería.
-7. Ignorar acceso, creencias y alfabetización.
-8. Medir satisfacción sin medir seguridad o efectividad.
+**Respuestas.** 1: No. Es educación en la dispensación: falta el químico farmacéutico, el registro y el seguimiento. 2: No. La norma pide que la dirija un químico farmacéutico [2]. 3: Farmacia clínica, porque no se centra en un paciente.
 
 ## Preguntas frecuentes
 
-### ¿La atención farmacéutica solo se realiza en hospitales?
+### ¿La atención farmacéutica solo se hace en hospitales?
 
-No. Puede desarrollarse en farmacia comunitaria, atención primaria, consulta, domicilio, programas de salud y medios digitales, siempre dentro de la regulación y con procesos seguros.
-
-### ¿Se necesita una consulta formal?
-
-La profundidad depende del servicio. Una intervención breve puede ocurrir durante la dispensación, pero el seguimiento integral requiere tiempo, privacidad, documentación y continuidad.
-
-### ¿Qué pacientes deben priorizarse?
-
-Personas con polifarmacia, transiciones de cuidado, medicamentos de alto riesgo, función renal alterada, múltiples prescriptores, baja alfabetización, problemas de acceso, eventos adversos o control clínico insuficiente.
+No. También puede ofrecerse en farmacias-droguerías y droguerías dirigidas por un químico farmacéutico [2]. Lo que cambia es la información disponible y el tipo de paciente.
 
 ### ¿El farmacéutico puede cambiar la dosis?
 
-Depende de la regulación, acuerdos colaborativos y protocolos. Cuando no tiene autoridad para modificarla, evalúa y comunica una recomendación al prescriptor.
+En Colombia, no por su cuenta. La norma habla de *contribuir con* el médico tratante [1]. Puede proponer un ajuste, explicar por qué y vigilar el resultado.
 
-### ¿Qué clasificación debe utilizarse?
+### ¿Es lo mismo que el seguimiento farmacoterapéutico?
 
-Puede utilizarse PCNE, Granada u otro sistema validado y adoptado institucionalmente. Lo esencial es definir términos, capacitar al equipo y mantener consistencia.
+No del todo. El seguimiento es el servicio que busca problemas relacionados con medicamentos para prevenir y resolver resultados negativos, de forma continua y documentada [7]. La atención farmacéutica es el concepto más amplio que lo contiene.
 
-## Conclusión
+### ¿Hace falta un consultorio?
 
-La atención farmacéutica convierte el conocimiento sobre medicamentos en resultados observables para la persona. Su valor no está en detectar el mayor número de interacciones, sino en reconocer necesidades reales, priorizar riesgos, acordar objetivos y verificar si la intervención mejoró la farmacoterapia.
+La norma pide comodidad y privacidad de la información [2]. Un espacio separado del mostrador, donde nadie más oiga, es el punto de partida.
 
-Un servicio sólido necesita método, documentación, colaboración y medición. Sin seguimiento, la recomendación queda incompleta; sin enfoque humano, el proceso se reduce a una revisión técnica desconectada de la vida del paciente.
+### ¿Qué curso o capacitación sirve para empezar?
 
-## Herramienta de aplicación
+Busca formación que combine dos cosas: farmacoterapia de las enfermedades que atiendes y práctica con casos. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) refuerza la primera, y el de [comunicación asertiva](/curso-de-comunicacion-asertiva) ayuda con la entrevista. El certificado es de educación informal y no reemplaza el título profesional.
 
-Utiliza esta secuencia en cada revisión:
+## Lista de verificación para abrir el servicio
 
-1. Lista completa y verificada.
-2. Necesidad de cada medicamento.
-3. Efectividad respecto a objetivos.
-4. Seguridad individual.
-5. Uso real y barreras.
-6. Priorización.
-7. Intervención acordada.
-8. Fecha y criterio de seguimiento.
-9. Resultado documentado.
+- [ ] El establecimiento o servicio está dirigido por un químico farmacéutico.
+- [ ] Hay un procedimiento escrito y aprobado.
+- [ ] Está definido qué pacientes entran primero.
+- [ ] Hay un espacio con privacidad.
+- [ ] El formato obliga a llenar meta, responsable y fecha.
+- [ ] Se sabe a qué médico llamar y cómo dejar constancia.
+- [ ] Cada paciente tiene cita de control antes de irse.
 
-**CTA:** [Descarga y utiliza la lista de evaluación incluida en este artículo](#herramienta-de-aplicacion) como punto de partida para diseñar un formato institucional de revisión farmacoterapéutica.
+## Límites de esta guía
 
-## Artículos relacionados
+Las definiciones se resumieron de sus documentos. Si vas a redactar un procedimiento, abre el texto completo de las normas y confirma que siguen vigentes. La evidencia citada viene sobre todo de países de ingresos altos y no predice el resultado de un servicio local.
 
-- [PRM y RNM: diferencias, clasificación y ejemplos clínicos](/articulos/diferencia-prm-rnm)
-- [Conciliación medicamentosa paso a paso](/articulos/conciliacion-medicamentosa)
-- [Todos los artículos](/articulos)
+## Para seguir aprendiendo
+
+- Revisa los [cursos y capacitaciones para químicos farmacéuticos y regentes](/cursos) de Edvanta.
+- Lecturas que siguen: [gestión integral de la farmacoterapia](/articulos/gestion-integral-farmacoterapia-fundamentos), [conciliación medicamentosa](/articulos/conciliacion-medicamentosa) y [servicios profesionales en farmacia comunitaria](/articulos/farmacia-comunitaria-servicios-profesionales).
+
+## Aviso médico
+
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
 
 ## Referencias
 
-1. World Health Organization. *Developing Pharmacy Practice: A Focus on Patient Care*. 2006. <a href="https://iris.who.int/bitstreams/358d4a66-3f8d-4a49-aaca-1d52b2691cd2/download" target="_blank" rel="noopener noreferrer">Documento OMS</a>
-2. World Health Organization and International Pharmaceutical Federation. Joint FIP/WHO Guidelines on Good Pharmacy Practice. 2011. <a href="https://www.who.int/docs/default-source/medicines/norms-and-standards/guidelines/distribution/trs961-annex8-fipwhoguidelinesgoodpharmacypractice.pdf" target="_blank" rel="noopener noreferrer">Documento OMS/FIP</a>
-3. Grupo de Investigación en Atención Farmacéutica, Universidad de Granada. *Método Dáder. Guía de Seguimiento Farmacoterapéutico*. 3.ª ed. 2007. <a href="https://www.ugr.es/~cts131/esp/guias/GUIA%20FINAL%20DADER.pdf" target="_blank" rel="noopener noreferrer">Guía Dáder</a>
-4. World Health Organization. The Role of the Pharmacist in the Health Care System. 1994/1998. <a href="https://iris.who.int/bitstreams/b5e735c5-7218-4230-bb04-aa37ab08c444/download" target="_blank" rel="noopener noreferrer">Documento OMS</a>
-5. Pharmaceutical Care Network Europe. PCNE Classification for Drug-Related Problems V9.1. <a href="https://pcne.org/wp-content/uploads/2026/02/PCNE_Working-Groups-Classification_V9-1_final.pdf" target="_blank" rel="noopener noreferrer">Clasificación PCNE</a>
-6. World Health Organization Regional Office for Europe. Advancing the role of pharmacists to meet changing patient and health system needs. 2024. <a href="https://www.who.int/europe/news-room/feature-stories/item/advancing-the-role-of-pharmacists-to-meet-changing-patient-and-health-system-needs" target="_blank" rel="noopener noreferrer">Artículo OMS Europa</a>
+1. Colombia. Presidencia de la República. Decreto 780 de 2016, por medio del cual se expide el Decreto Único Reglamentario del Sector Salud y Protección Social [Internet]. Bogotá: Presidencia de la República; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0780_2016.htm)
+2. Colombia. Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico y se adopta el Manual de Condiciones Esenciales y Procedimientos [Internet]. Diario Oficial 46.639; 25 may 2007 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minproteccion_1403_2007.htm)
+3. de Barra M, Scott CL, Scott NW, Johnston M, de Bruin M, Nkansah N, et al. Pharmacist services for non-hospitalised patients. Cochrane Database Syst Rev. 2018;9(9):CD013102. doi: [10.1002/14651858.CD013102](https://doi.org/10.1002/14651858.CD013102). PMID: [30178872](https://pubmed.ncbi.nlm.nih.gov/30178872/).
+4. Hepler CD, Strand LM. Opportunities and responsibilities in pharmaceutical care. Am J Hosp Pharm. 1990;47(3):533-43. PMID: [2316538](https://pubmed.ncbi.nlm.nih.gov/2316538/).
+5. Wiedenmayer K, Summers RS, Mackie CA, Gous AGS, Everard M. Developing pharmacy practice: a focus on patient care. Handbook 2006 edition [Internet]. Ginebra: World Health Organization, International Pharmaceutical Federation; 2006 [citado 31 dic 2026]. Disponible en: [iris.who.int](https://iris.who.int/bitstreams/358d4a66-3f8d-4a49-aaca-1d52b2691cd2/download)
+6. Allemann SS, van Mil JW, Botermann L, Berger K, Griese N, Hersberger KE. Pharmaceutical care: the PCNE definition 2013. Int J Clin Pharm. 2014;36(3):544-55. doi: [10.1007/s11096-014-9933-x](https://doi.org/10.1007/s11096-014-9933-x). PMID: [24748506](https://pubmed.ncbi.nlm.nih.gov/24748506/).
+7. Sabater Hernández D, Silva Castro MM, Faus Dáder MJ. Método Dáder: guía de seguimiento farmacoterapéutico [Internet]. 3.ª ed. Granada: Grupo de Investigación en Atención Farmacéutica, Universidad de Granada; 2007 [citado 31 dic 2026]. Disponible en: [ugr.es](https://www.ugr.es/~cts131/esp/guias/GUIA%20FINAL%20DADER.pdf)
+8. Dreischulte T, van den Bemt B, Steurbaut S. European Society of Clinical Pharmacy definition of the term clinical pharmacy and its relationship to pharmaceutical care: a position paper. Int J Clin Pharm. 2022;44(4):837-842. doi: [10.1007/s11096-022-01422-7](https://doi.org/10.1007/s11096-022-01422-7). PMID: [35668277](https://pubmed.ncbi.nlm.nih.gov/35668277/).
+9. Valladales-Restrepo LF, Delgado-Araujo AC, Oyuela-Gutiérrez MC, López-Rincón JA, Gaviria-Mendoza A, Machado-Duque ME, et al. Pharmacotherapeutic Monitoring and Drug-Related Problems in a Group of Patients From Colombia: Cross-Sectional Study, 2023-2024. Pharmacoepidemiol Drug Saf. 2026;35(4):e70366. doi: [10.1002/pds.70366](https://doi.org/10.1002/pds.70366). PMID: [41944459](https://pubmed.ncbi.nlm.nih.gov/41944459/).
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
