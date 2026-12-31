@@ -1,165 +1,201 @@
-La amoxicilina es un antibiótico de la familia de las penicilinas que sirve para tratar infecciones causadas por bacterias, como la amigdalitis por estreptococo, la otitis, la sinusitis bacteriana, algunas neumonías, la cistitis y los abscesos dentales. No sirve para la gripa, el resfriado ni el COVID-19, que son causados por virus, y en Colombia se vende con fórmula médica.
+La amoxicilina es un antibiótico de la familia de las penicilinas. Sirve para infecciones causadas por bacterias, como la amigdalitis por estreptococo, la otitis, la sinusitis, algunas neumonías, la cistitis y los abscesos de los dientes [1]. No sirve para la gripa, el resfriado ni otros virus [2]. Necesita fórmula médica.
 
 > **En resumen**
-> - Solo actúa contra bacterias. La mayoría de los dolores de garganta son virales y no mejoran con ella.
-> - En la amigdalitis por estreptococo, las guías indican tratamiento completo, que suele ser de 10 días.
-> - No la tomes si eres alérgico a cualquier penicilina.
-> - Diarrea, náuseas y erupción leve son lo más frecuente. Hinchazón de la cara, ronchas extensas o falta de aire son una urgencia.
+> - Solo actúa contra bacterias. La mayoría de los dolores de garganta son por virus [3].
+> - No la tomes si eres alérgico a cualquier penicilina [1].
+> - Completa los días que te formularon, aunque te sientas mejor [2].
+> - Lo más común es diarrea, náuseas y brote en la piel [1].
+> - **Urgencia:** hinchazón de la cara o la garganta, falta de aire o ronchas en todo el cuerpo.
 
 ## ¿Para qué sirve la amoxicilina?
 
-La ficha técnica autorizada por la AEMPS (Agencia Española de Medicamentos y Productos Sanitarios), revisada en diciembre de 2024, la indica en adultos y niños para estas infecciones:
+La ficha técnica la indica en adultos y niños para [1]:
 
-| Zona | Infecciones en las que está indicada |
+| Zona | Infecciones |
 | --- | --- |
-| Garganta, oído y senos paranasales | Amigdalitis y faringitis estreptocócica aguda, otitis media aguda, sinusitis bacteriana aguda |
-| Pulmones | Neumonía adquirida en la comunidad y exacerbaciones agudas de bronquitis crónica |
-| Vías urinarias | Cistitis aguda, pielonefritis aguda y bacteriuria asintomática en el embarazo |
-| Boca | Abscesos dentales con celulitis diseminada |
-| Estómago | Erradicación de *Helicobacter pylori*, siempre combinada con otros medicamentos |
+| Garganta, oído y senos paranasales | Amigdalitis y faringitis por estreptococo, otitis media aguda y sinusitis bacteriana |
+| Pulmones | Neumonía adquirida fuera del hospital y bronquitis crónica que empeora |
+| Vías urinarias | Cistitis, infección del riñón y bacterias en la orina durante el embarazo |
+| Boca | Abscesos de los dientes con infección extendida |
+| Estómago | *Helicobacter pylori*, siempre con otros medicamentos |
 | Otras | Fiebre tifoidea, enfermedad de Lyme, infección de prótesis articular y prevención de la endocarditis |
 
-Que una infección esté en la lista no quiere decir que siempre se trate con amoxicilina. En las [infecciones urinarias](/articulos/infeccion-urinaria-sintomas-tratamiento), por ejemplo, la elección depende de la resistencia de las bacterias en cada región, y muchas veces del cultivo.
-
-Pertenece al grupo de las penicilinas de amplio espectro. Mata la bacteria porque le impide construir su pared: sin pared, la bacteria se rompe.
+Que una infección esté en la lista no quiere decir que siempre se trate con amoxicilina. En la [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento), por ejemplo, hay que contar con que la bacteria sea sensible [1], y a veces se necesita un cultivo.
 
 ## ¿La amoxicilina sirve para la amigdalitis?
 
-Sí, cuando la causa es el estreptococo del grupo A. Es la pregunta más frecuente en la farmacia, y la respuesta corta tiene un matiz importante: no toda amigdalitis es bacteriana.
+Sí, cuando la causa es el estreptococo del grupo A. No todas las amigdalitis lo son: la mayoría de los dolores de garganta son por virus [3].
 
-Según los CDC (Centros para el Control y la Prevención de Enfermedades de Estados Unidos), en su guía clínica actualizada en noviembre de 2025, los virus son la causa más común del dolor de garganta en todas las edades. El estreptococo causa entre el 20 % y el 30 % de los casos en niños y entre el 5 % y el 15 % en adultos.
+El dolor de garganta solo debe tratarse con antibiótico si la prueba de estreptococo sale positiva [3]. Mirar las amígdalas, aunque tengan placas, no basta para saberlo. Tos, mocos y ronquera orientan más hacia un virus.
 
-Por eso la misma guía advierte que el examen físico solo no permite distinguir una amigdalitis viral de una estreptocócica. El diagnóstico se confirma con una prueba rápida de antígeno o con un frotis y cultivo de garganta. Tos, mocos, ronquera, aftas o conjuntivitis orientan hacia un virus.
+### ¿Cuántos días se toma para la amigdalitis?
 
-### ¿Cuántos días se toma la amoxicilina para la amigdalitis?
+En la amigdalitis por estreptococo se prueba primero con penicilina o amoxicilina, durante 10 días [3]. La dosis la calcula el médico.
 
-En la amigdalitis por estreptococo, la guía de los CDC recomienda penicilina o amoxicilina como primera elección, durante 10 días. La dosis la calcula el médico según la edad y el peso. Las guías sostienen esa duración completa porque erradica mejor la bacteria y previene recaídas y complicaciones como la fiebre reumática.
+El alivio llega en pocos días, pero eso no significa que la bacteria se haya ido. El tratamiento también busca prevenir la fiebre reumática, una complicación poco frecuente y seria [3].
 
-Lo habitual es sentir mejoría en dos o tres días. Ese alivio no significa que la bacteria haya desaparecido: si se suspende antes, puede volver.
+## Cómo se toma: 500 mg, 875 mg y suspensión
 
-Según los mismos CDC, 12 horas o más de un antibiótico adecuado limitan el contagio. Recomiendan quedarse en casa hasta no tener fiebre y llevar al menos 12 a 24 horas de tratamiento; para un niño, eso marca cuándo puede volver al colegio.
+Estas son las dosis de referencia de la ficha técnica en adultos [1]. La tuya está en la fórmula.
 
-## Amoxicilina en tabletas, cápsulas o suspensión
+| Para qué | Dosis de referencia |
+| --- | --- |
+| Sinusitis o cistitis | 250 a 500 mg cada 8 horas, o 750 mg a 1 g cada 12 horas |
+| Otitis, amigdalitis por estreptococo o bronquitis crónica que empeora | 500 mg cada 8 horas, o 750 mg a 1 g cada 12 horas |
+| Neumonía | 500 mg a 1 g cada 8 horas |
+| *Helicobacter pylori* | 750 mg a 1 g cada 12 horas, con otros medicamentos |
 
-En el CUM (Código Único de Medicamentos) del INVIMA (Instituto Nacional de Vigilancia de Medicamentos y Alimentos) figuran 72 registros sanitarios vigentes de amoxicilina sola, consultados el 6 de diciembre de 2026. Las presentaciones son estas:
+- Se toma con o sin comida. Si te cae mal, tómala con comida [2].
+- Las cápsulas se tragan enteras, con agua [1].
+- En la suspensión, agita el frasco y mide con la jeringa o la cuchara dosificadora, no con una de cocina [2].
+- Una tableta de 875 mg o de 1 g no cura más rápido: suele ser para dos tomas al día, en vez de tres.
+- Con una enfermedad grave del riñón, la dosis se reduce [1].
 
-| Presentación | Concentraciones en el CUM | Para quién se usa más |
-| --- | --- | --- |
-| Cápsulas duras | 500 mg (la más común: más de 30 registros) | Adultos y adolescentes |
-| Tabletas o tabletas recubiertas | 500 mg, 875 mg y 1 g | Adultos, con pautas de dos tomas al día |
-| Polvo para suspensión oral | Varias concentraciones por cada 5 mL | Niños y personas que no tragan cápsulas |
-
-Las cápsulas se tragan enteras con agua. Una tableta de 875 mg o de 1 g no es «más fuerte» en el sentido de curar más rápido: suele corresponder a pautas de dos tomas al día, mientras la cápsula de 500 mg se reparte más veces. Si te cambian una presentación por otra en la droguería, revisa con el farmacéutico que la cantidad diaria sea la misma de tu fórmula.
-
-La suspensión se prepara con agua hasta la marca del frasco y se mide con la jeringa o el vaso dosificador que trae el empaque, nunca con cucharas de cocina.
+**Si olvidas una dosis**, tómala cuando te acuerdes. Si ya casi es hora de la siguiente, sáltala. No tomes doble [2].
 
 ### ¿Amoxicilina sola o con ácido clavulánico?
 
-No son lo mismo. La [amoxicilina con ácido clavulánico](/articulos/amoxicilina-con-acido-clavulanico-para-que-sirve) protege al antibiótico frente a bacterias que producen betalactamasas, pero no es la recomendada para la amigdalitis por estreptococo, donde la guía de los CDC elige penicilina o amoxicilina. Una no reemplaza a la otra sin indicación médica.
+No son lo mismo. La [amoxicilina con ácido clavulánico](/articulos/amoxicilina-con-acido-clavulanico-para-que-sirve) cubre bacterias que destruyen la amoxicilina sola. No reemplaces una por otra sin que el médico lo indique.
 
-## Contraindicaciones de la amoxicilina
+## Cuánto tarda en hacer efecto
 
-La ficha técnica la contraindica en dos situaciones:
-
-1. Alergia a la amoxicilina, a cualquier otra penicilina o a alguno de los excipientes.
-2. Antecedente de reacción alérgica inmediata grave, como anafilaxia, a otro betalactámico: cefalosporinas, carbapenémicos o monobactámicos.
-
-Además, pide precaución en estos casos:
-
-- **Sospecha de mononucleosis infecciosa.** La amoxicilina se debe evitar porque produce con frecuencia una erupción en la piel en estas personas. Es un punto práctico: la mononucleosis también da amígdalas inflamadas con placas, y por eso no conviene tomar amoxicilina «por si acaso» ante un dolor de garganta.
-- **Enfermedad renal.** La dosis se ajusta según la función del riñón.
-- **Convulsiones previas o epilepsia,** sobre todo con dosis altas o función renal alterada.
-- **Anticoagulantes como warfarina o acenocumarol,** porque puede subir el INR.
+Llega a su nivel más alto en la sangre en cerca de 1 hora [1]. La mejoría se nota en los primeros días [2]. Si a los tres días sigues igual o peor, vuelve a consultar.
 
 ## Efectos secundarios
 
-La ficha técnica los clasifica según su frecuencia, con datos de ensayos clínicos en unas 6.000 personas:
+La frecuencia viene de ensayos con unas 6.000 personas [1]:
 
-- **Frecuentes (hasta 1 de cada 10 personas):** diarrea, náuseas y erupción en la piel.
-- **Poco frecuentes (hasta 1 de cada 100):** vómito, ronchas (urticaria) y picazón.
-- **Muy raros pero graves:** reacciones alérgicas graves (hinchazón de cara y garganta, anafilaxia), colitis asociada a antibióticos, reacciones graves de la piel con ampollas, hepatitis, alteraciones de las células de la sangre y convulsiones.
-- **Candidiasis** en la boca o vaginal, cuando el antibiótico altera la flora normal.
+- **Frecuentes (hasta 1 de cada 10):** diarrea, náuseas y brote en la piel.
+- **Poco frecuentes (hasta 1 de cada 100):** vómito, ronchas y picazón.
+- **Muy raros:** hongos en la boca o la vagina, alergia grave, colitis, hepatitis, convulsiones y ampollas en la piel.
 
-Suspende el medicamento y consulta de urgencia si aparece hinchazón de labios, lengua o garganta, dificultad para respirar, ronchas en todo el cuerpo o ampollas. Si la diarrea es intensa, con sangre o con fiebre, también consulta: no tomes antidiarreicos por tu cuenta, porque la ficha los desaconseja en la colitis por antibióticos.
+**Deja de tomarla y ve a urgencias** si tienes [2]:
 
-## Interacciones con otros medicamentos
+- Hinchazón de la cara, los labios o la garganta, o dificultad para respirar.
+- Ronchas extensas, ampollas o piel que se pela.
+- Diarrea muy líquida o con sangre, incluso dos meses después de terminar.
+- Vómito repetido entre 1 y 4 horas después de la dosis, con palidez y mucho decaimiento. Se ha visto sobre todo en niños [1].
 
-| Medicamento | Qué pasa | Qué hacer |
+No tomes antidiarreicos por tu cuenta: están contraindicados en la colitis por antibióticos [1].
+
+## Interacciones
+
+| Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Warfarina o acenocumarol | Puede aumentar el INR y el riesgo de sangrado | Avisar al médico; puede requerir control del INR |
-| Metotrexato | Las penicilinas reducen su eliminación y aumentan su toxicidad | Avisar siempre antes de empezar |
-| Alopurinol | Más probabilidad de erupción en la piel | Vigilar la piel |
-| Probenecid | Aumenta y prolonga los niveles de amoxicilina | No se recomienda combinarlos |
-| Tetraciclinas y otros bacteriostáticos | Pueden interferir con el efecto de la amoxicilina | Evitar la combinación |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) o acenocumarol | Puede subir el INR [1] | Avisar y controlar el INR al empezar y al terminar |
+| Metotrexato | Se acumula y es más tóxico [1] | Avisar antes de empezar |
+| Alopurinol | Más riesgo de brote en la piel [1] | Vigilar la piel |
+| Probenecid | Sube el nivel de amoxicilina [1] | No se recomienda combinarlos |
+| Doxiciclina y otras tetraciclinas | Pueden quitarle efecto [1] | Preguntar antes |
 
-Sobre los anticonceptivos: la evidencia indica que la amoxicilina no reduce su eficacia. Si hay vómito o diarrea intensa, la pastilla puede absorberse menos; en ese caso, sigue las instrucciones de su prospecto para olvidos.
+**Anticonceptivos:** las fuentes no coinciden. MedlinePlus aconseja usar otro método mientras tomas amoxicilina [2]. Una revisión de 29 estudios no encontró que estos antibióticos les quiten efecto a los anticonceptivos [4]. Si tienes vómito o diarrea fuerte, usa además condón, porque la pastilla puede no absorberse bien.
+
+## Quién no debe tomarla
+
+Está contraindicada si [1]:
+
+- Eres alérgico a la amoxicilina o a cualquier penicilina.
+- Has tenido una reacción inmediata grave, como anafilaxia, con una cefalosporina u otro antibiótico parecido.
+
+Avisa también si tienes:
+
+- **Sospecha de mononucleosis.** Se debe evitar, porque suele causar un brote en la piel [1]. Esta infección también inflama las amígdalas. Es otra razón para no tomarla «por si acaso».
+- Enfermedad del riñón o del hígado, o convulsiones [1].
+
+### ¿Seguro que eres alérgico?
+
+Mucha gente cree serlo y no lo es. En un análisis de 56 estudios con personas que decían ser alérgicas a la penicilina, solo 3,5 % reaccionó en una prueba controlada [5]. Esa prueba la hace un especialista. No la intentes en casa.
 
 ## Embarazo, lactancia y niños
 
-- **Embarazo:** los datos disponibles no muestran más malformaciones. Según la ficha técnica, se usa cuando el beneficio supera el riesgo, con indicación médica.
-- **Lactancia:** pasa a la leche en pequeñas cantidades y puede causar diarrea o candidiasis en el bebé. El médico evalúa si conviene; si el bebé presenta diarrea o salpullido, consulta.
-- **Niños:** es uno de los antibióticos más usados en pediatría, en suspensión. La dosis se calcula por kilo de peso, así que no se reparte la de un hermano ni se usa un sobrante.
+- **Embarazo:** los datos, que son limitados, no muestran más malformaciones. Se usa cuando el beneficio supera el riesgo [1].
+- **Lactancia:** pasa a la leche en poca cantidad y puede causar diarrea u hongos en el bebé. El médico decide [1].
+- **Niños:** la dosis se calcula por el peso [1]. No le des la de un hermano ni la que sobró.
+
+## Amoxicilina en Colombia
+
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 71 registros sanitarios vigentes y activos de amoxicilina sola [6]:
+
+- **Cápsulas** de 500 mg, la presentación más común.
+- **Tabletas** de 500 mg, 875 mg y 1 g.
+- **Polvo para suspensión** de 125, 250, 500 y 750 mg por 5 ml.
+
+Fíjate en la concentración del frasco: 5 ml de una suspensión pueden traer hasta seis veces más antibiótico que 5 ml de otra. Si te cambian la presentación, pide que te confirmen cuántos ml debes dar.
 
 ## Lo que pregunto antes de entregar amoxicilina en la droguería
 
 Como química farmacéutica, antes de dispensarla repaso cuatro preguntas. Te sirven para revisar tu propio tratamiento:
 
-1. **¿Alguna vez tuvo alergia a una penicilina?** Una reacción previa, aunque haya sido «solo ronchas», se le cuenta al médico.
-2. **¿Quién le diagnosticó la infección?** Muchas personas llegan pidiendo amoxicilina para una gripa o un dolor de garganta que no ha visto nadie.
-3. **¿Toma anticoagulantes o metotrexato?** Son las dos interacciones que más cambian la conducta.
-4. **¿Entiende el horario y la duración?** Repartir las tomas en el día y completar los días indicados importa tanto como el medicamento.
+1. **¿Alguna vez tuviste alergia a una penicilina?** Cuéntale al médico aunque haya sido «solo ronchas».
+2. **¿Quién diagnosticó la infección?** Un dolor de garganta sin revisar puede ser un virus.
+3. **¿Tomas anticoagulantes o metotrexato?**
+4. **¿Tienes claros el horario y los días?**
 
-Si sobra amoxicilina al final, no se guarda para la próxima vez: la siguiente infección puede ser viral o necesitar otro antibiótico. Llévala a un punto de recolección de medicamentos.
+Si sobra, no la guardes para la próxima vez. Llévala a un punto de recolección de medicamentos.
 
-## Por qué no sirve para la gripa
+## Qué dice la evidencia
 
-La gripa, el resfriado, la mayoría de los dolores de garganta y la bronquitis aguda son causados por virus. Un antibiótico no acelera la recuperación en esos casos, sí produce efectos secundarios y favorece la resistencia bacteriana. La Organización Mundial de la Salud cuenta la resistencia a los antimicrobianos entre las principales amenazas para la salud pública del mundo. Lee [cómo diferenciar gripa, resfriado y COVID-19](/articulos/gripa-resfriado-o-covid-diferencias) y por qué importa el [uso racional de antibióticos](/articulos/antibioticos-uso-racional-resistencia).
+- **Dolor de garganta:** los antibióticos acortan un poco los síntomas. Aun sin ellos, 82 de cada 100 personas estaban sin síntomas en una semana [7].
+- **Amigdalitis por estreptococo:** ningún otro antibiótico demostró ser mejor que la penicilina [8].
+- **Otitis en niños:** la mayoría mejora sola. Por cada 14 niños tratados con antibiótico, uno tuvo vómito, diarrea o brote por esa causa [9]. En casos leves, el pediatra puede proponer esperar y vigilar.
+- **Bronquitis aguda:** hay poca evidencia de que los antibióticos ayuden [10].
+- **Resistencia:** usarlos mal es una de las causas principales de que dejen de funcionar [11]. Lee [antibióticos: para qué sirven y cuándo no usarlos](/articulos/antibioticos-para-que-sirven-tipos).
 
 ## Cuándo consultar
 
-- Si a los tres días de tratamiento no mejoras o empeoras.
-- Si el dolor de garganta impide tragar la saliva, abrir la boca o se acompaña de babeo: puede ser un absceso.
-- Si aparece cualquier signo de alergia grave (hinchazón de cara, falta de aire, ronchas extensas).
-- Si la diarrea es intensa, con sangre o con fiebre.
-- Si estás embarazada, en lactancia o tienes enfermedad renal, antes de empezar.
+**Pide una cita** si no mejoras en tres días, si la fiebre sigue o si estás embarazada o tienes enfermedad del riñón y aún no la has empezado.
+
+**Ve a urgencias o llama al 123** si hay señales de alergia grave, si no puedes tragar la saliva o abrir la boca, o si la diarrea es intensa o con sangre.
 
 ## Para profesionales
 
-La amoxicilina está en el grupo [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio) del vademécum, con su [monografía](/vademecum/amoxicilina) y la de [amoxicilina con ácido clavulánico](/vademecum/amoxicilina-acido-clavulanico). Para trabajar la prescripción prudente en servicios farmacéuticos, Edvanta recomienda el [curso de antibióticos: uso prudente](/curso-de-antibioticos-uso-prudente), que se toma en Coursera.
+El vademécum tiene la [monografía de amoxicilina](/vademecum/amoxicilina), la de [amoxicilina con ácido clavulánico](/vademecum/amoxicilina-acido-clavulanico) y el grupo de [antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio).
 
 ## Preguntas frecuentes
 
-### ¿La amoxicilina sirve para la amigdalitis?
+### ¿Para qué sirve la amoxicilina de 500 mg?
 
-Sí, si la amigdalitis es por estreptococo del grupo A. Los CDC la recomiendan, junto con la penicilina, como primera elección, durante 10 días. Pero la mayoría de las amigdalitis son virales, sobre todo en adultos, y no mejoran con antibióticos. El diagnóstico se confirma con una prueba rápida o un cultivo de garganta, no solo con ver las amígdalas.
+Para tratar infecciones por bacterias en adultos y en niños que pesan 40 kg o más [1]. Es la cápsula más común en Colombia. No es para la gripa ni para bajar la fiebre.
+
+### ¿La amoxicilina sirve para la muela?
+
+Sirve si hay un absceso con infección extendida [1]. No quita el dolor de muela por sí sola ni reemplaza al odontólogo, que debe tratar la causa.
 
 ### ¿Puedo tomar alcohol con amoxicilina?
 
-No hay una interacción grave entre el alcohol y la amoxicilina. Aun así, el alcohol empeora las náuseas y la diarrea que puede dar el antibiótico, deshidrata y no ayuda a recuperarse de la infección. Lo prudente es evitarlo mientras dura el tratamiento, sobre todo si tienes fiebre o malestar estomacal.
-
-### ¿En cuánto tiempo hace efecto la amoxicilina?
-
-Alcanza su concentración máxima en la sangre en cerca de una hora, pero la mejoría de los síntomas suele notarse entre las 48 y 72 horas. Si a los tres días no hay ningún cambio, o empeoras, consulta: puede que la infección no sea bacteriana o que la bacteria no responda a la amoxicilina.
-
-### ¿Qué pasa si olvido una dosis?
-
-Tómala en cuanto lo recuerdes, salvo que ya esté cerca la siguiente toma; en ese caso, sigue con el horario normal. No dupliques la dosis para compensar. Si olvidas varias, consulta al farmacéutico o al médico, porque saltarse dosis seguidas puede hacer que la infección no se cure bien.
+La ficha técnica no describe una interacción [1]. Aun así, el alcohol puede empeorar las náuseas y la diarrea. Lo prudente es evitarlo mientras estás enfermo.
 
 ### ¿Se puede tomar amoxicilina en el embarazo?
 
-Sí, con indicación médica. La ficha técnica explica que los datos en embarazadas no muestran más malformaciones y que se usa cuando el beneficio supera el riesgo. Entre sus indicaciones está la bacteriuria asintomática del embarazo, pero no se toma por cuenta propia.
+Sí, con indicación médica [1]. No la tomes por tu cuenta.
+
+### ¿La amoxicilina sirve para la gripa?
+
+No. La gripa es un virus. Lee [cómo diferenciar la gripa, el resfriado y el COVID-19](/articulos/gripa-resfriado-o-covid-diferencias).
 
 ### ¿Cuáles son las contraindicaciones de la amoxicilina?
 
-No debe tomarla quien es alérgico a cualquier penicilina o tuvo una reacción grave, como anafilaxia, con una cefalosporina u otro betalactámico. Se evita si se sospecha mononucleosis, por la erupción que produce, y requiere ajuste en enfermedad renal y control con anticoagulantes como la warfarina.
+Alergia a cualquier penicilina y una reacción inmediata grave previa con otro antibiótico de la misma familia, como una cefalosporina [1].
 
-## Fuentes
+## Artículos relacionados
 
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Clamoxyl 500 mg cápsulas duras (revisión del texto: diciembre de 2024) [Internet]. Madrid: AEMPS; [citado 6 dic 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/50239/FT_50239.html
-- Centers for Disease Control and Prevention (CDC). Clinical Guidance for Group A Streptococcal Pharyngitis [Internet]. Atlanta: CDC; 18 nov 2025 [citado 6 dic 2026]. Disponible en: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes, ATC J01CA04 [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 6 dic 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- MedlinePlus en español. [Amoxicilina](https://medlineplus.gov/spanish/druginfo/meds/a685001-es.html). Biblioteca Nacional de Medicina de EE. UU.
-- Organización Mundial de la Salud. [Resistencia a los antimicrobianos](https://www.who.int/es/news-room/fact-sheets/detail/antimicrobial-resistance).
+- [Amoxicilina con ácido clavulánico: para qué sirve](/articulos/amoxicilina-con-acido-clavulanico-para-que-sirve)
+- [Azitromicina: para qué sirve](/articulos/azitromicina-para-que-sirve)
+- [Infección urinaria: síntomas y tratamiento](/articulos/infeccion-urinaria-sintomas-tratamiento)
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Amoxicilina Normon 1000 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en mayo de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64390/FT_64390.html)
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Amoxicilina; actualizado el 15 de junio de 2026 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a685001-es.html)
+3. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Amigdalitis estreptocócica; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000639.htm)
+4. Simmons KB, Haddad LB, Nanda K, Curtis KM. Drug interactions between non-rifamycin antibiotics and hormonal contraception: a systematic review. Am J Obstet Gynecol. 2018;218(1):88-97.e14. doi: [10.1016/j.ajog.2017.07.003](https://doi.org/10.1016/j.ajog.2017.07.003). PMID: [28694152](https://pubmed.ncbi.nlm.nih.gov/28694152/).
+5. Blumenthal KG, Smith LR, Mann JTS, Salciccioli I, Accarino JJO, Shah RJ, et al. Reaction Risk to Direct Penicillin Challenges: A Systematic Review and Meta-Analysis. JAMA Intern Med. 2024;184(11):1374-1383. doi: [10.1001/jamainternmed.2024.4606](https://doi.org/10.1001/jamainternmed.2024.4606). PMID: [39283610](https://pubmed.ncbi.nlm.nih.gov/39283610/).
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+7. Spinks A, Glasziou PP, Del Mar CB. Antibiotics for treatment of sore throat in children and adults. Cochrane Database Syst Rev. 2021;12(12):CD000023. doi: [10.1002/14651858.CD000023.pub5](https://doi.org/10.1002/14651858.CD000023.pub5). PMID: [34881426](https://pubmed.ncbi.nlm.nih.gov/34881426/).
+8. Hedin K, Thorning S, van Driel ML. Different antibiotic treatments for group A streptococcal pharyngitis. Cochrane Database Syst Rev. 2023;11(11):CD004406. doi: [10.1002/14651858.CD004406.pub6](https://doi.org/10.1002/14651858.CD004406.pub6). PMID: [37965935](https://pubmed.ncbi.nlm.nih.gov/37965935/).
+9. Venekamp RP, Sanders SL, Glasziou PP, Rovers MM. Antibiotics for acute otitis media in children. Cochrane Database Syst Rev. 2023;11(11):CD000219. doi: [10.1002/14651858.CD000219.pub5](https://doi.org/10.1002/14651858.CD000219.pub5). PMID: [37965923](https://pubmed.ncbi.nlm.nih.gov/37965923/).
+10. Smith SM, Fahey T, Smucny J, Becker LA. Antibiotics for acute bronchitis. Cochrane Database Syst Rev. 2017;6(6):CD000245. doi: [10.1002/14651858.CD000245.pub4](https://doi.org/10.1002/14651858.CD000245.pub4). PMID: [28626858](https://pubmed.ncbi.nlm.nih.gov/28626858/).
+11. Organización Mundial de la Salud. Resistencia a los antimicrobianos [Internet]. Ginebra: OMS; 16 de julio de 2026 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/antimicrobial-resistance)
 
 ## Sobre este artículo
 

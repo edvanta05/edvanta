@@ -1,206 +1,173 @@
+El losartán es un medicamento que sirve para bajar la presión alta y para proteger el riñón en personas con diabetes tipo 2 [1]. Relaja los vasos sanguíneos y la sangre pasa con menos esfuerzo. Se toma todos los días, aunque la presión ya esté normal, y no puede usarse durante el embarazo.
+
+> **En resumen**
+> - La dosis habitual en adultos con presión alta es de 50 mg una vez al día, y la define el médico [1].
+> - Su efecto completo tarda de 3 a 6 semanas [1].
+> - Puede subir el potasio: no uses sal «dietética» con potasio sin consultar [1,2].
+> - Causa mucha menos tos que el enalapril [3].
+> - Si quedas embarazada, llama al médico ese mismo día [2].
+
 ## ¿Qué es el losartán?
 
-El losartán (losartán potásico) es un medicamento para la presión alta que pertenece al grupo de los antagonistas del receptor de angiotensina II, también llamados ARA-II o «sartanes». La angiotensina II es una sustancia del cuerpo que estrecha los vasos sanguíneos y hace que el cuerpo retenga sal y agua. El losartán bloquea su efecto, los vasos se relajan y la presión baja. Es un medicamento de venta solo con fórmula médica.
+Es un medicamento del grupo de los ARA-II, también llamados «sartanes». Losartán y losartán potásico son lo mismo: el potásico es la sal que trae la tableta.
 
-## ¿Para qué sirve el losartán?
-
-Según su ficha técnica, el losartán está indicado para:
-- Tratar la hipertensión arterial en adultos y en niños y adolescentes de 6 a 18 años.
-- Proteger el riñón en adultos con presión alta y diabetes tipo 2 que tienen proteína en la orina.
-- Tratar la insuficiencia cardiaca crónica en adultos cuando no se pueden usar los medicamentos del grupo del enalapril, por ejemplo, por tos.
-- Reducir el riesgo de accidente cerebrovascular en personas hipertensas con engrosamiento del corazón (hipertrofia ventricular izquierda).
-
-No sirve para «bajar la presión rápido» en una crisis ni para tomarlo solo cuando la presión está alta: es un tratamiento de todos los días.
-
-## Cómo funciona
-
-La angiotensina II es un vasoconstrictor potente y un estimulante de la secreción de aldosterona. El losartán bloquea el receptor AT1 y reduce sus efectos: baja la resistencia vascular periférica, disminuye la aldosterona y, con ello, la retención de sodio y agua.
+El cuerpo produce una sustancia, la angiotensina II, que aprieta los vasos sanguíneos y le pide al riñón que guarde sal. El losartán le cierra la puerta a esa sustancia: los vasos se relajan y la presión baja [1].
 
 ![Corte de riñón humano al microscopio: un anillo café oscuro rodea una arteria diminuta, pegada al filtro del riñón.](/img/clases/renina-en-la-arteriola-del-rinon.webp)
 
 *Riñón humano al microscopio. Lo café es la renina, guardada en la pared de una arteria muy fina. Con ella empieza la cadena que sube la presión; el losartán actúa al final de esa cadena. Imagen: [Stefanska A, Kenyon C, Christian HC, et al. Kidney Int. 2016;90(6):1251–61, figura 5](https://doi.org/10.1016/j.kint.2016.07.035). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles e y e′.*
 
-A diferencia de los IECA, el losartán no inhibe la ECA, la enzima que degrada la bradicinina. Por eso no produce el aumento de bradicinina que se asocia con la tos seca de los IECA y tiene una incidencia mucho menor de tos.
+## ¿Para qué sirve el losartán?
 
-El bloqueo del receptor produce un aumento compensador de la renina y de la angiotensina II, pero la presión arterial se mantiene baja porque el receptor sigue bloqueado. La supresión del losartán no provoca un rebote de la presión.
+Su ficha técnica lo indica para [1]:
+
+- Tratar la [presión alta](/articulos/presion-alta-sintomas-y-como-bajarla) en adultos y en niños desde los 6 años.
+- Tratar la enfermedad del riñón en adultos con presión alta, diabetes tipo 2 y proteína en la orina.
+- Tratar la [insuficiencia cardiaca](/articulos/insuficiencia-cardiaca-sintomas-y-tratamiento) cuando no se toleran los medicamentos del grupo del enalapril.
+- Reducir el riesgo de derrame cerebral en personas con presión alta y el corazón engrosado.
+
+No sirve para bajar la presión de urgencia ni para tomarlo solo los días en que la sientes alta. Si tienes una lectura muy alta, lee [qué hacer en una crisis hipertensiva](/articulos/crisis-hipertensiva-que-hacer).
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Oral, con una biodisponibilidad de aproximadamente 33 %; los alimentos no afectan de forma clínicamente relevante la absorción  |
-| Metabolismo | Primer paso hepático; CYP2C9 y CYP3A4 producen el metabolito activo E-3174  |
-| Concentración máxima | Alrededor de 1 hora para el losartán y 3 a 4 horas para el metabolito  |
-| Semivida | Unas 2 horas el losartán y 6 a 9 horas el metabolito activo  |
-| Eliminación | Renal y biliar; cerca del 35 % se elimina por la orina y el resto por las heces  |
-| Insuficiencia renal | No requiere ajuste de la dosis inicial; en diálisis no se elimina de forma significativa  |
+La presión puede empezar a bajar en la primera semana [2]. El efecto máximo llega entre las 3 y las 6 semanas [1]. Como la presión alta no suele sentirse, la forma de saber si funciona es [medirla en casa](/articulos/como-tomar-la-presion-arterial-en-casa) y llevar el registro a la cita.
 
 ## Cómo se toma
 
-La dosis la define su médico. Como referencia, la ficha técnica indica que en la presión alta la mayoría de los adultos recibe 50 mg una vez al día, y que algunas personas necesitan 100 mg una vez al día. En personas con poco líquido en el cuerpo (por ejemplo, por dosis altas de diuréticos) o mayores de 75 años, el médico puede empezar con 25 mg. En niños, la dosis depende del peso.
+La dosis la define tu médico. Como referencia, la ficha técnica describe para adultos [1]:
 
-Consejos prácticos:
-- Tómelo todos los días a la misma hora, con o sin comida, con un vaso de agua.
-- El efecto completo sobre la presión se alcanza entre 3 y 6 semanas: no se desanime si al principio no ve cambios grandes.
-- Si olvida una dosis, no tome doble. Pregunte a su médico o químico farmacéutico qué hacer en su caso.
-- No lo suspenda aunque su presión ya esté normal: está normal precisamente porque lo toma.
+| Situación | Inicio | Después |
+| --- | --- | --- |
+| Presión alta | 50 mg una vez al día | Algunas personas necesitan 100 mg al día |
+| Mayores de 75 años o personas deshidratadas por diuréticos | Se considera empezar con 25 mg | Según la respuesta |
+| Insuficiencia cardiaca | 12,5 mg una vez al día | Sube cada semana, según cómo la toleres; máximo 150 mg al día |
+
+- Traga la tableta entera con un vaso de agua, con o sin comida [1].
+- Tómala a la misma hora todos los días. El losartán controla la presión, pero no la cura [2].
+- Evita el jugo de toronja (pomelo): puede reducir su efecto [1].
+- Al empezar puede dar mareo. Levántate despacio de la cama [2] y no conduzcas si te pasa [1].
 
 ## Efectos secundarios
 
-La mayoría de las personas lo tolera bien. Según la ficha técnica, en personas con presión alta los efectos frecuentes son:
-- Mareo y sensación de vértigo, sobre todo al comienzo o al subir la dosis.
-- Aumento del potasio en la sangre, que se detecta en los exámenes.
+Según la ficha técnica [1]:
 
-En otras situaciones (insuficiencia cardiaca o enfermedad renal con diabetes) pueden aparecer presión baja al ponerse de pie, cansancio o cambios en los exámenes del riñón. A diferencia del enalapril y medicamentos similares, la tos es mucho menos frecuente.
+- **Frecuentes:** mareo, vértigo y potasio alto en los exámenes. En personas con insuficiencia cardiaca o enfermedad del riñón también son frecuentes la presión baja, el cansancio, la anemia y los cambios en la función del riñón.
+- **Poco frecuentes:** dolor de cabeza, sueño, palpitaciones, náuseas, diarrea, estreñimiento, brote en la piel, tos e hinchazón.
+- **Raros, pero graves:** hinchazón de la cara, los labios, la lengua o la garganta (angioedema), y hepatitis.
 
-Busque atención de urgencias si presenta hinchazón de la cara, los labios, la lengua o la garganta, o dificultad para respirar o tragar: es una reacción poco frecuente pero grave llamada angioedema.
-
-En los ensayos clínicos, la reacción adversa más frecuente fue el mareo. Las frecuencias varían según la indicación y la población:
-
-- Frecuentes: mareo, hipotensión (especialmente en insuficiencia cardíaca o depleción de volumen), hiperpotasemia, alteración de la función renal, anemia, astenia y fatiga.
-- Poco frecuentes: somnolencia, cefalea, insomnio, palpitaciones, angina, disnea, dolor abdominal, estreñimiento, diarrea, náuseas, vómitos, urticaria, prurito, erupción, edema y malestar general.
-- Raras: angioedema, vasculitis, hepatitis, pancreatitis, trombocitopenia, síncope, fibrilación auricular y accidente cerebrovascular.
-- Frecuencia no conocida: depresión, parestesia, migraña, disgeusia, acúfenos, fotosensibilidad, mialgia, artralgia, rabdomiólisis, disfunción eréctil, hiponatremia y angioedema intestinal.
-
-La hiperpotasemia es más frecuente en pacientes con diabetes y nefropatía: en el estudio RENAAL, el 9,9 % de los tratados con losartán y el 3,4 % de los que recibieron placebo presentaron potasio superior a 5,5 mmol/l.
+Un aviso reciente de la ficha es el angioedema del intestino: dolor de barriga, náuseas, vómito y diarrea [1]. Si te pasa y no encuentras otra causa, cuéntale al médico que tomas losartán.
 
 ## Interacciones
 
-Antes de tomar otro medicamento, consulte. Las interacciones más relevantes descritas en la ficha técnica son:
-- Suplementos de potasio, «sal dietética» o sustitutos de sal con potasio y diuréticos ahorradores de potasio: pueden subir demasiado el potasio.
-- Antiinflamatorios como ibuprofeno, naproxeno o diclofenaco: pueden disminuir el efecto del losartán y afectar los riñones.
-- Litio: el losartán puede aumentar sus niveles.
-- Otros medicamentos con trimetoprim o heparina pueden aumentar el potasio.
-
-Su médico le pedirá exámenes de potasio y de función renal, sobre todo al inicio y si tiene diabetes o enfermedad renal.
-
-| Medicamento | Efecto | Qué hacer |
+| Medicamento o sustancia | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Suplementos de potasio, ahorradores de potasio, sustitutos de la sal con potasio | Aumentan el riesgo de hiperpotasemia | Evitar o monitorizar el potasio  |
-| Antiinflamatorios no esteroideos, incluidos los COX-2 | Reducen el efecto antihipertensivo y aumentan el riesgo de daño renal e hiperpotasemia | Usar con precaución, hidratar y vigilar la función renal  |
-| Litio | Aumenta las concentraciones de litio y su toxicidad | Evitar si es posible; si se usa, monitorizar el litio  |
-| Fluconazol | Inhibe la CYP2C9 y reduce la exposición al metabolito activo | Considerar la relevancia clínica y vigilar la presión  |
-| Rifampicina | Induce enzimas y reduce la concentración del metabolito activo | Vigilar la respuesta antihipertensiva  |
-| Aliskirén | Bloqueo dual del SRAA con más hiperpotasemia y daño renal | Contraindicado en diabetes o insuficiencia renal; evitar en general  |
-| Otros antihipertensivos, antidepresivos tricíclicos, antipsicóticos, baclofeno | Pueden sumar hipotensión | Ajustar y advertir al paciente  |
+| Suplementos de potasio, sal con potasio, espironolactona o amilorida | Potasio alto en la sangre [1] | No se aconseja combinarlos, salvo que el médico lo indique y lo controle |
+| Trimetoprim (viene en el [trimetoprim sulfametoxazol](/articulos/trimetoprim-sulfametoxazol-para-que-sirve)) y heparina | Potasio alto [1] | Avisar que tomas losartán |
+| Antiinflamatorios como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve), el [naproxeno](/articulos/naproxeno-para-que-sirve) o el diclofenaco | Menos efecto sobre la presión y riesgo de daño del riñón [1] | Consultar antes de tomarlos |
+| Enalapril y otros de su grupo, o aliskirén | Presión baja, potasio alto y daño del riñón [1] | No se recomienda juntarlos |
+| Litio | Puede subir a niveles tóxicos [1] | Controlar el nivel de litio |
+| Fluconazol y rifampicina | Bajan la forma activa del losartán [1] | Medir la presión mientras se usan juntos |
+| Otros medicamentos para la presión, amitriptilina, antipsicóticos o baclofeno | La presión puede bajar demasiado [1] | Vigilar el mareo |
 
 ## Quién no debe tomarlo
 
-Contraindicaciones de la ficha técnica:
+Está contraindicado si [1]:
 
-- Hipersensibilidad al losartán o a los excipientes.
-- Segundo y tercer trimestre del embarazo.
-- Insuficiencia hepática grave.
-- Uso concomitante con aliskirén en pacientes con diabetes o insuficiencia renal (filtrado glomerular menor de 60 ml/min/1,73 m²).
+- Eres alérgico al losartán o a otro componente de la tableta.
+- Estás en el segundo o el tercer trimestre del embarazo.
+- Tienes una enfermedad grave del hígado.
+- Tomas aliskirén y tienes diabetes o la función del riñón disminuida.
 
-Advertencias principales:
-
-- Angioedema: se ha descrito en cara, labios, garganta, lengua y, rara vez, en el intestino. Suspender y no reintroducir si ocurre.
-- Hipotensión y alteraciones hidroelectrolíticas en pacientes con depleción de volumen o sodio; corregir antes de iniciar o usar una dosis menor.
-- Hiperpotasemia, sobre todo en insuficiencia renal, diabetes o insuficiencia cardíaca, y con ahorradores de potasio, suplementos o sustitutos de la sal.
-- Deterioro de la función renal en estenosis bilateral de la arteria renal o estenosis de un riñón único, insuficiencia cardíaca grave o deshidratación.
-- No se recomienda el bloqueo dual del SRAA con un IECA o aliskirén; aumenta el riesgo de hipotensión, hiperpotasemia y daño renal.
-- En pacientes con cardiopatía isquémica o enfermedad cerebrovascular, una caída excesiva de la presión puede precipitar un infarto o un accidente cerebrovascular.
+Avísale al médico si has tenido angioedema, si tienes estrechez de las arterias del riñón o de una válvula del corazón, o si estás deshidratado por vómito, diarrea o diuréticos [1].
 
 ## Embarazo, lactancia y niños
 
-El losartán no debe iniciarse durante el embarazo y está contraindicado en el segundo y tercer trimestre. Si usted lo toma y planea un embarazo, hable con su médico antes de buscarlo para cambiarlo por otro medicamento. Si queda embarazada, consulte de inmediato sin suspender por su cuenta. Durante la lactancia no se recomienda; el médico escogerá una alternativa.
+- **Embarazo:** no se recomienda en el primer trimestre y está contraindicado en el segundo y el tercero. Puede dañar el riñón y el cráneo del bebé [1], e incluso causar su muerte [2].
+- **Si planeas un embarazo,** pide una cita antes de buscarlo: hay otros medicamentos con seguridad conocida para esa etapa [1].
+- **Si ya estás embarazada,** llama a tu médico de inmediato. El losartán se interrumpe en cuanto se sabe del embarazo y se define otro tratamiento [1]. Lee también sobre la [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+- **Lactancia:** no se recomienda, sobre todo con un bebé recién nacido o prematuro [1].
+- **Niños:** solo desde los 6 años, y la dosis depende del peso [1].
 
-- Embarazo: no se recomienda en el primer trimestre y está contraindicado en el segundo y tercero. La exposición fetal a los ARA-II en el segundo y tercer trimestre puede causar disminución de la función renal, oligohidramnios, retraso de la osificación del cráneo e hipotensión, insuficiencia renal e hiperpotasemia en el recién nacido.
-- Lactancia: no hay información suficiente; no se recomienda y se prefieren alternativas con mejor perfil de seguridad, sobre todo en recién nacidos o prematuros.
+## Exámenes de control
 
-Las pacientes que planean un embarazo deben cambiar a un antihipertensivo con perfil de seguridad establecido para el embarazo antes de la concepción, no cuando el embarazo ya está confirmado.
+El losartán puede cambiar el potasio y la función del riñón. Por eso se controlan con exámenes de sangre, con más cuidado si tienes insuficiencia cardiaca, diabetes o el riñón enfermo [1]. Si el resultado te preocupa, lee [qué significa la creatinina alta](/articulos/creatinina-alta-que-significa).
 
-## Losartán con hidroclorotiazida: ¿por qué juntos?
+Si tienes vómito o diarrea fuertes, consulta el mismo día: con deshidratación, la presión puede caer y el riñón puede resentirse [1].
 
-Muchas personas necesitan dos medicamentos para controlar la presión. El losartán se combina con frecuencia con la [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve), un diurético, porque actúan de forma diferente y se complementan. Existen tabletas que traen los dos medicamentos juntos, lo que facilita el tratamiento. Solo su médico puede indicar si usted necesita la combinación y en qué dosis. Si recibe la combinación, no tome además losartán solo, salvo que su médico lo haya indicado así expresamente: sería una duplicación.
+## Losartán con hidroclorotiazida
 
-## ¿Quiénes no deben tomar losartán?
+Muchas personas necesitan dos medicamentos para controlar la presión. La [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve) es un diurético y suele acompañar al losartán [1]. Hay tabletas que traen los dos, y otras que combinan losartán con [amlodipino](/articulos/amlodipino-para-que-sirve) [4].
 
-Según su ficha técnica, no debe usarse en personas alérgicas al losartán o a sus componentes, durante el segundo y el tercer trimestre del embarazo, en insuficiencia hepática grave, ni junto con aliskirén en personas con diabetes o enfermedad renal moderada o grave. Su médico también tendrá precaución si usted tiene estrechez de las arterias de los riñones, poco líquido en el cuerpo o antecedentes de angioedema.
+Si te formularon una tableta combinada, no tomes además losartán solo, a menos que el médico lo haya escrito así: estarías duplicando la dosis.
 
-## ¿Hay alertas sanitarias sobre el losartán?
+## Presentaciones de losartán en Colombia
 
-En 2021 el INVIMA publicó la alerta sanitaria 243-2021 sobre el retiro voluntario de lotes de dos productos de losartán potásico (50 mg y 100 mg) por una impureza en el principio activo. La recomendación para los pacientes fue no suspender el tratamiento sin consultar al médico y reportar cualquier evento adverso. Si tiene dudas sobre su medicamento, pregunte al químico farmacéutico.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 56 registros sanitarios vigentes y activos con losartán: 36 solo, en 50 y 100 mg; 13 con hidroclorotiazida, y 7 con amlodipino [4]. Cozaar es una marca de losartán solo; Hyzaar trae también hidroclorotiazida [4].
 
-## Lo que no debe hacer
+En 2021, el INVIMA informó el retiro voluntario de lotes de losartán de 50 y 100 mg por una impureza. Pidió a los pacientes no suspender el tratamiento sin consultar al médico [5].
 
-- No suspenda el losartán ni cambie la dosis sin hablar con su médico.
-- No lo comparta con otras personas aunque tengan presión alta.
-- No se automedique con antiinflamatorios ni use sal con potasio sin consultar.
+## Qué dice la evidencia
 
-## Preguntas para su próxima cita
-
-¿Cuál es mi meta de presión? ¿Cada cuánto debo medirme en casa? ¿Cuándo debo hacerme exámenes de potasio y riñón? ¿Qué hago si me mareo al levantarme?
-
-Este contenido es educativo y no reemplaza la consulta con su médico o químico farmacéutico.
-
-## Evidencia y situación en Colombia
-
-El losartán tiene dos ensayos pivotales que marcaron su lugar en la práctica:
-
-### LIFE: hipertensión con hipertrofia ventricular izquierda
-
-El estudio LIFE aleatorizó a 9.193 pacientes hipertensos de 55 a 80 años con hipertrofia ventricular izquierda confirmada por electrocardiograma a losartán 50 mg o atenolol 50 mg, con hidroclorotiazida y otros antihipertensivos si hacían falta. La presión arterial bajó de forma similar en los dos grupos. Después de 4,8 años, el losartán redujo el objetivo combinado de muerte cardiovascular, accidente cerebrovascular e infarto de miocardio en un 13 % frente a atenolol, y el accidente cerebrovascular en un 25 %.
-
-Un matiz importante: en el subgrupo de pacientes de raza negra, el losartán no mostró el mismo beneficio frente a atenolol y el riesgo de eventos fue mayor. Los resultados de LIFE no se pueden extrapolar sin más a todos los pacientes.
-
-### RENAAL: nefropatía diabética
-
-El estudio RENAAL incluyó a 1.513 adultos con diabetes tipo 2 y proteinuria, con o sin hipertensión, y los aleatorizó a losartán 50 a 100 mg o placebo, además del tratamiento antihipertensivo convencional. Durante un seguimiento medio de 3,4 años, el losartán redujo el objetivo combinado de duplicación de la creatinina, insuficiencia renal terminal o muerte en un 16,1 %. La progresión a insuficiencia renal terminal bajó un 28,6 % y la duplicación de la creatinina, un 25,3 %. La mortalidad total no cambió.
-
-Estos resultados no significan que el losartán sea superior a otros ARA-II o a los IECA en todas las personas. Significan que, en las poblaciones estudiadas, el bloqueo del receptor AT1 produjo beneficios cardiovasculares y renales que hoy sostienen las recomendaciones de las guías.
-
-- Colombia: el CUM registra múltiples presentaciones de losartán, solo y en combinación con hidroclorotiazida, de distintos titulares.
-- Unión Europea: el losartán está autorizado para las indicaciones descritas en la ficha técnica.
-- Estados Unidos: la FDA tiene etiquetas vigentes de losartán y de sus combinaciones; las indicaciones pueden variar respecto a Europa.
-
-La disponibilidad de genéricos hace que el precio varíe; la equivalencia terapéutica entre presentaciones autorizadas es responsabilidad del regulador, no del mostrador.
+- **Corazón engrosado y presión alta (estudio LIFE):** el losartán se comparó con atenolol. Los dos bajaron la presión casi igual, pero hubo menos derrames cerebrales con losartán: 232 frente a 309. Los infartos y las muertes de causa cardiovascular no mostraron una diferencia clara [6]. En las personas negras del estudio el losartán no fue mejor que el atenolol, y el riesgo de derrame cerebral fue mayor [1].
+- **Diabetes tipo 2 y riñón enfermo (estudio RENAAL):** frente a un placebo, el losartán redujo un 28 % el riesgo de llegar a insuficiencia renal terminal. No cambió el número de muertes [7].
+- **Frente a otros medicamentos para la presión:** una revisión de 45 ensayos encontró una mortalidad similar entre los del grupo del losartán y el enalapril y los demás grupos de primera línea. Cada grupo tiene ventajas distintas [8]. Por eso la elección depende de tus otras enfermedades.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si te mareas con frecuencia, si la presión sigue alta después de varias semanas o si te formularon un medicamento nuevo.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Llama a la línea 123 si hay hinchazón de la cara, los labios o la lengua, dificultad para respirar, desmayo, dolor en el pecho o debilidad de un lado del cuerpo.
 
 ## Para profesionales
 
-La monografía de [losartán](/vademecum/losartan) en el vademécum de Edvanta desarrolla la farmacoquímica, la farmacocinética, las indicaciones, las interacciones, los ensayos LIFE y RENAAL y la atención farmacéutica con el modelo de Minnesota. El grupo de [medicamentos para la hipertensión](/vademecum/medicamentos-para-la-hipertension-arterial) permite compararlo con los otros grupos de primera línea.
+La [monografía de losartán](/vademecum/losartan) del vademécum desarrolla la farmacocinética, las interacciones y los ensayos LIFE y RENAAL. El grupo de [medicamentos para la hipertensión](/vademecum/medicamentos-para-la-hipertension-arterial) permite compararlo con otros.
 
 ## Preguntas frecuentes
 
 ### ¿Losartán y losartán potásico son lo mismo?
 
-Sí. El losartán potásico es la forma de sal que suele usarse en las tabletas; el principio activo es el losartán. Revisa el nombre y la concentración de tu fórmula y no dupliques el medicamento si también tomas una combinación que ya lo contiene.
+Sí. El losartán potásico es la forma en que viene el losartán en la tableta. Lo que importa es la cantidad (50 o 100 mg) y si la tableta trae otro medicamento.
 
-### ¿Puedo suspenderlo si me siento bien?
+### ¿Para qué sirve el losartán de 50 mg y el de 100 mg?
 
-No sin hablar con tu médico. La presión normal suele ser consecuencia del tratamiento. Suspenderlo por tu cuenta puede hacer que vuelva a subir y aumentar el riesgo cardiovascular.
+Para lo mismo: cambia la cantidad, no el medicamento. En la presión alta se suele empezar con 50 mg al día, y algunas personas necesitan 100 mg [1]. No pases de una a otra sin que el médico lo indique.
 
-### ¿Produce tos como el enalapril?
+### ¿Puedo dejar el losartán si mi presión ya está normal?
 
-La tos es mucho menos frecuente con losartán que con enalapril y otros medicamentos del grupo de los IECA. Si aparece tos, no asumas que es por el losartán: coméntalo para revisar otras causas y alternativas.
+No lo dejes por tu cuenta. El losartán controla la presión, pero no cura la hipertensión [2]. Lo más probable es que esté normal porque lo tomas.
 
-### ¿Qué hago si olvido una dosis?
+### ¿El losartán produce tos?
 
-No tomes una dosis doble. Consulta a tu médico o químico farmacéutico para saber cómo actuar según tu horario y tu tratamiento; ellos pueden indicarte si debes tomarla ese mismo día o esperar a la siguiente.
+Es poco frecuente [1]. En un análisis de 16 ensayos la tuvo el 3,1 % de quienes tomaron losartán, casi igual que con placebo (2,6 %). Con los del grupo del [enalapril](/articulos/enalapril-para-que-sirve) la tuvo el 8,8 % [1]. Si tienes una tos que no pasa, consulta para buscar otras causas.
+
+### ¿Qué hago si se me olvida una toma?
+
+Tómala cuando te acuerdes. Si ya casi es la hora de la siguiente, sáltate la olvidada y sigue con tu horario. No tomes dosis doble [2].
+
+### ¿Se toma en la mañana o en la noche?
+
+A la hora que te indicó el médico, siempre la misma. Se puede tomar con comida o sin ella [1].
+
+### ¿El losartán daña los riñones?
+
+En la diabetes tipo 2 con proteína en la orina los protege [7]. Pero en algunas personas puede empeorar la función del riñón, sobre todo con insuficiencia cardiaca grave, estrechez de las arterias del riñón, deshidratación o antiinflamatorios [1]. Por eso se hacen exámenes de control.
 
 ## Artículos relacionados
 
-- [Monografía de Losartán en el vademécum](/vademecum/losartan)
 - [Medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta)
-- [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia)
+- [Enalapril: para qué sirve](/articulos/enalapril-para-que-sirve)
+- [Alimentos para bajar la presión alta](/articulos/alimentos-para-bajar-la-presion-alta)
 
-## Fuentes
+## Referencias
 
-- AEMPS-CIMA. Ficha técnica Losartán Cinfa 50 mg comprimidos recubiertos con película EFG (revisión feb. 2025). [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html)
-- INVIMA. Alerta Sanitaria No. 243-2021: Retiro voluntario de Losartán potásico 50 mg y 100 mg por impureza de tipo Azido. [Ver fuente](https://www.invima.gov.co/biblioteca/alerta-sanitaria-losartan-retiro-impureza-azido-243-2021)
-- ESC. 2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Losartán Cinfa 50 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html
-- Dahlöf B, Devereux RB, Kjeldsen SE, Julius S, Beevers G, de Faire U, et al. Cardiovascular morbidity and mortality in the Losartan Intervention For Endpoint reduction in hypertension study (LIFE): a randomised trial against atenolol. Lancet. 2002;359(9311):995-1003. doi: [10.1016/S0140-6736(02)08089-3](https://doi.org/10.1016/S0140-6736%2802%2908089-3). PMID: [11937178](https://pubmed.ncbi.nlm.nih.gov/11937178/).
-- Brenner BM, Cooper ME, de Zeeuw D, Keane WF, Mitch WE, Parving HH, et al. Effects of losartan on renal and cardiovascular outcomes in patients with type 2 diabetes and nephropathy. N Engl J Med. 2001;345(12):861-9. doi: [10.1056/NEJMoa011161](https://doi.org/10.1056/NEJMoa011161). PMID: [11565518](https://pubmed.ncbi.nlm.nih.gov/11565518/).
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Losartán; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a695008-es.html)
+3. Hu Y, Liang L, Liu S, Kung JY, Banh HL. Angiotensin-converting enzyme inhibitor induced cough compared with placebo, and other antihypertensives: A systematic review, and network meta-analysis. J Clin Hypertens (Greenwich). 2023;25(8):661-688. doi: [10.1111/jch.14695](https://doi.org/10.1111/jch.14695). PMID: [37417783](https://pubmed.ncbi.nlm.nih.gov/37417783/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+5. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 243-2021: retiro voluntario de losartán potásico 50 mg y 100 mg por impureza de tipo azido [Internet]. Bogotá: INVIMA; 2021 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/biblioteca/alerta-sanitaria-losartan-retiro-impureza-azido-243-2021)
+6. Dahlöf B, Devereux RB, Kjeldsen SE, Julius S, Beevers G, de Faire U, et al. Cardiovascular morbidity and mortality in the Losartan Intervention For Endpoint reduction in hypertension study (LIFE): a randomised trial against atenolol. Lancet. 2002;359(9311):995-1003. doi: [10.1016/S0140-6736(02)08089-3](https://doi.org/10.1016/S0140-6736%2802%2908089-3). PMID: [11937178](https://pubmed.ncbi.nlm.nih.gov/11937178/).
+7. Brenner BM, Cooper ME, de Zeeuw D, Keane WF, Mitch WE, Parving HH, et al. Effects of losartan on renal and cardiovascular outcomes in patients with type 2 diabetes and nephropathy. N Engl J Med. 2001;345(12):861-9. doi: [10.1056/NEJMoa011161](https://doi.org/10.1056/NEJMoa011161). PMID: [11565518](https://pubmed.ncbi.nlm.nih.gov/11565518/).
+8. Chen YJ, Li LJ, Tang WL, Song JY, Qiu R, Li Q, et al. First-line drugs inhibiting the renin angiotensin system versus other first-line antihypertensive drug classes for hypertension. Cochrane Database Syst Rev. 2018;11(11):CD008170. doi: [10.1002/14651858.CD008170.pub3](https://doi.org/10.1002/14651858.CD008170.pub3). PMID: [30480768](https://pubmed.ncbi.nlm.nih.gov/30480768/).
 
 ## Sobre este artículo
 

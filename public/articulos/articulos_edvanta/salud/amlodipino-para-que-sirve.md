@@ -1,225 +1,177 @@
+El amlodipino sirve para bajar la presión alta y para prevenir la angina, un dolor en el pecho que aparece cuando al corazón le llega poca sangre [1]. Se toma una vez al día, todos los días. Su efecto más conocido es la hinchazón de los tobillos. No lo suspendas por tu cuenta: habla antes con tu médico.
+
+> **En resumen**
+> - No es para una subida de presión del momento. Es un tratamiento diario [1].
+> - La dosis habitual es de 5 mg una vez al día, y la máxima es de 10 mg [1].
+> - Puede hinchar los tobillos, más con 10 mg [2].
+> - Evita la toronja y su jugo [1].
+> - Con simvastatina hay un límite de dosis. Revísalo con tu médico [1].
+
 ## ¿Qué es el amlodipino?
 
-El amlodipino es un medicamento para la presión alta y para la angina de pecho que pertenece al grupo de los calcioantagonistas, también llamados bloqueadores de los canales de calcio. Impide que el calcio entre en las células del músculo de las arterias; así las arterias se relajan, se abren y la presión baja. También disminuye el trabajo del corazón. Es un medicamento de venta solo con fórmula médica y se presenta en tabletas de 5 y 10 mg.
+Es un calcioantagonista, o bloqueador de los canales de calcio. Relaja el músculo de las arterias. Así se abren, la presión baja y el corazón trabaja con menos esfuerzo [1]. Necesita fórmula médica.
 
 ## ¿Para qué sirve el amlodipino?
 
-Según su ficha técnica, el amlodipino está indicado para:
-- Tratar la hipertensión arterial.
-- Tratar la angina de pecho crónica estable, el dolor en el pecho que aparece con el esfuerzo.
-- Tratar la angina vasoespástica o de Prinzmetal, causada por espasmos de las arterias del corazón.
+La ficha técnica lo indica para [1]:
 
-Se usa solo o combinado con otros medicamentos para la presión, como el [losartán](/articulos/losartan-para-que-sirve), el [enalapril](/articulos/enalapril-para-que-sirve) o la [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve). Existen tabletas que traen el amlodipino junto con uno de ellos, lo que facilita el tratamiento.
+- **Presión alta** (hipertensión).
+- **Angina estable:** dolor en el pecho que sale con el esfuerzo.
+- **Angina de Prinzmetal:** dolor por espasmos de las arterias del corazón.
 
-No sirve para «bajar la presión rápido»: la ficha técnica aclara que no se ha establecido su seguridad ni su eficacia en las crisis hipertensivas. Es un tratamiento de todos los días.
+Previene el dolor de pecho, pero no lo quita cuando ya empezó [3]. Tampoco se ha demostrado que sea seguro en una crisis hipertensiva [1]. Si la presión se dispara, mira [qué hacer en una crisis hipertensiva](/articulos/crisis-hipertensiva-que-hacer).
 
-## Cómo funciona
+## Cómo se toma: 5 mg y 10 mg
 
-El amlodipino bloquea la entrada de calcio a través de los canales tipo L del músculo liso vascular. Al reducir el calcio intracelular, el músculo se relaja y las arteriolas periféricas se dilatan; baja la resistencia periférica y, con ella, la presión arterial.
+Estas son dosis de referencia de la ficha técnica [1]. La tuya la define tu médico.
 
-En la angina, la vasodilatación reduce la poscarga y el consumo de oxígeno del miocardio, y dilata las arterias coronarias, lo que mejora el aporte en la angina vasoespástica. No deprime la función cardíaca de forma significativa a las dosis terapéuticas.
+| Quién | Dosis de referencia |
+| --- | --- |
+| Adultos | 5 mg una vez al día; máximo 10 mg una vez al día |
+| Niños de 6 a 17 años con presión alta | 2,5 mg una vez al día; máximo 5 mg |
+| Personas mayores | La misma dosis, con aumentos cuidadosos |
+| Enfermedad del hígado | Se empieza con la dosis más baja y se sube despacio |
+| Enfermedad de los riñones | La dosis normal |
 
-El amlodipino no tiene un efecto metabólico adverso relevante sobre los lípidos o la glucemia y puede usarse en personas con asma, diabetes o gota.
+- Tómalo a la misma hora todos los días, con o sin comida [3].
+- Sirve en la mañana o en la noche. En un estudio con 21.104 personas, tomar los medicamentos de la presión de noche o de día dio el mismo resultado en infartos, derrames y muertes por el corazón [4].
+- **Si olvidas una dosis**, tómala cuando te acuerdes. Si faltan menos de 12 horas para la siguiente, sáltala. No tomes doble [3].
+- No lo dejes porque la presión ya esté normal. Está normal porque lo tomas.
 
 ## Cuánto tarda en hacer efecto
 
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Oral, biodisponibilidad del 64 al 80 %; los alimentos no la afectan de forma clínica  |
-| Concentración máxima | De 6 a 12 horas después de la dosis  |
-| Semivida de eliminación | De 35 a 50 horas  |
-| Distribución | Volumen de distribución de unos 21 l/kg; unión a proteínas del 97,5 %  |
-| Metabolismo | Hepático, con metabolitos inactivos  |
-| Eliminación | Renal: 10 % sin cambios y 60 % como metabolitos  |
-
-## Cómo se toma
-
-La dosis la define su médico. Como referencia, la ficha técnica indica:
-- **Adultos:** la dosis inicial habitual es de 5 mg una vez al día, y puede aumentarse hasta un máximo de 10 mg una vez al día.
-- **Niños y adolescentes de 6 a 17 años con hipertensión:** se empieza con 2,5 mg una vez al día y puede subirse a 5 mg después de 4 semanas. No se han estudiado dosis mayores de 5 mg en esta edad.
-- **Personas mayores:** se usa la dosis habitual, pero los aumentos se hacen con precaución.
-- **Enfermedad del hígado:** se empieza con la dosis más baja y se sube despacio.
-- **Enfermedad de los riñones:** se usan las dosis normales.
-
-Consejos prácticos:
-- Tómelo a la misma hora todos los días, con o sin comida.
-- No tome toronja (pomelo) ni su jugo mientras use amlodipino: la ficha técnica no lo recomienda, porque puede aumentar su efecto.
-- Si olvida una dosis, no tome doble. Pregunte a su médico o químico farmacéutico qué hacer en su caso.
-- No lo suspenda aunque su presión ya esté normal: está normal precisamente porque lo toma.
+Actúa despacio y dura todo el día [1]. No esperes un cambio en minutos. Los controles sirven para decidir si la dosis es la correcta. Aprende [cómo tomar la presión en casa](/articulos/como-tomar-la-presion-arterial-en-casa) y lleva tus registros a la cita.
 
 ## Efectos secundarios
 
-La mayoría de las personas lo tolera bien. Según la ficha técnica:
-
-**Muy frecuente (más de 1 de cada 10 personas):** hinchazón (edema), sobre todo en los tobillos y los pies.
+| Frecuencia [1] | Qué puedes sentir |
+| --- | --- |
+| Muy frecuente (1 de cada 10 o más) | Hinchazón |
+| Frecuentes (hasta 1 de cada 10) | Dolor de cabeza, mareo, sueño, cansancio, palpitaciones, calor en la cara, dolor de barriga, náuseas, diarrea o estreñimiento, visión alterada, calambres y falta de aire |
+| Poco frecuentes (hasta 1 de cada 100) | Desmayo, insomnio, cambios de ánimo, presión muy baja, caída del pelo, brote e impotencia |
+| Muy raros | Encía crecida, daño del hígado, pancreatitis, alergia grave e infarto |
 
 ![Encía abultada que crece entre los dientes de adelante y tapa parte de ellos.](/img/clases/encia-crecida-por-amlodipino.webp)
 
-*Encía crecida en una mujer de 50 años que tomaba amlodipino. Es un efecto raro y la mala higiene lo empeora. Cedió bastante tres meses después de que su médico cambió el medicamento y de una limpieza dental. Imagen: [Triveni MG, Rudrakshi C, Mehta DS. J Indian Soc Periodontol. 2009;13(3):160–3, figura 1](https://doi.org/10.4103/0972-124X.60231). Licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+*Encía crecida en una mujer de 50 años que tomaba amlodipino. Es un efecto muy raro y la mala higiene lo empeora. Cedió bastante tres meses después de que su médico cambió el medicamento y de una limpieza dental. Imagen: [Triveni MG, Rudrakshi C, Mehta DS. J Indian Soc Periodontol. 2009;13(3):160–3, figura 1](https://doi.org/10.4103/0972-124X.60231). Licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
-**Frecuentes (entre 1 de cada 10 y 1 de cada 100 personas):**
-- Dolor de cabeza, sobre todo al comienzo del tratamiento.
-- Mareo, somnolencia y cansancio.
-- Palpitaciones y enrojecimiento o calor en la cara.
-- Dolor abdominal, náuseas, digestión pesada y cambios en el ritmo intestinal (diarrea o estreñimiento).
-- Alteraciones de la visión, incluida la visión doble.
-- Calambres musculares y sensación de falta de aire.
+Al comienzo puede darte mareo o cansancio. Ten cuidado al manejar hasta saber cómo te cae [1].
 
-### La hinchazón de los tobillos
-Es el efecto más conocido del amlodipino y depende de la dosis. No se debe a que el corazón falle ni a retención de líquido por los riñones, sino a que las arterias pequeñas se dilatan. Por eso no mejora con tomar menos agua. Si le molesta, no suspenda el medicamento por su cuenta: coméntelo con su médico, que puede ajustar la dosis o combinarlo con otro medicamento.
+## ¿Por qué se hinchan los pies con el amlodipino?
 
-Busque atención de inmediato si tiene dolor en el pecho que no cede, hinchazón de la cara, los labios o la garganta, dificultad para respirar, o si se desmaya.
+El amlodipino abre las arterias pequeñas y parte del líquido pasa a los tejidos de los tobillos. Los datos ayudan a ponerlo en su lugar:
 
-Las reacciones más frecuentes son edema, cefalea, rubefacción, palpitaciones, mareo, náuseas, dolor abdominal y fatiga.
+- En los estudios se hincharon 17 de cada 100 personas con amlodipino y 6 de cada 100 con placebo [2].
+- Con 10 mg pasa más que con 2,5 a 5 mg [2].
+- Cerca de un tercio de los casos no se debe al medicamento [2]. Por eso vale la pena revisar la causa.
 
-- Muy frecuentes: edema.
-- Frecuentes: somnolencia, mareo, cefalea (sobre todo al inicio), palpitaciones, rubefacción, disnea, dolor abdominal, náuseas, dispepsia, alteración del tránsito intestinal, hinchazón de tobillos, calambres musculares, fatiga y astenia.
-- Poco frecuentes: depresión, ansiedad, insomnio, temblor, disgeusia, síncope, parestesia, acúfenos, arritmias, hipotensión, tos, rinitis, vómitos, sequedad de boca, alopecia, púrpura, prurito, erupción, urticaria, artralgia, mialgia, dolor de espalda, trastornos urinarios, impotencia, ginecomastia, dolor torácico y cambios de peso.
-- Muy raras: leucopenia, trombocitopenia, hiperglucemia, hipertonía, neuropatía periférica, infarto de miocardio, vasculitis, pancreatitis, gastritis, hiperplasia gingival, hepatitis, ictericia, angioedema, eritema multiforme, dermatitis exfoliativa, síndrome de Stevens-Johnson, fotosensibilidad y necrólisis epidérmica tóxica.
+Cuéntale a tu médico. Puede bajar la dosis, cambiarlo o combinarlo con un medicamento como [enalapril](/articulos/enalapril-para-que-sirve) o [losartán](/articulos/losartan-para-que-sirve). Al sumar uno de esos grupos, la hinchazón fue 38 % menos frecuente [5].
 
-El edema suele ser bilateral, dependiente de la gravedad y más frecuente en mujeres y en dosis de 10 mg. Si es intenso o asimétrico, hay que descartar otras causas.
+**Consulta el mismo día** si se hincha una sola pierna o te duele. **Ve a urgencias** si además te falta el aire.
 
 ## Interacciones
 
-Antes de tomar otro medicamento, consulte. Según la ficha técnica, las interacciones más relevantes son:
-- **Medicamentos que aumentan los niveles de amlodipino:** algunos antifúngicos (como itraconazol o ketoconazol), algunos antibióticos (como claritromicina), algunos antirretrovirales, el diltiazem y el verapamilo. Pueden bajar demasiado la presión.
-- **Medicamentos que los disminuyen:** la rifampicina y el hipérico o hierba de San Juan.
-- **Simvastatina:** con amlodipino, la dosis de simvastatina no debe superar los 20 mg al día.
-- **Tacrolimus y ciclosporina:** el médico debe vigilar sus niveles en sangre.
-- **Toronja o su jugo:** no se recomienda.
-
-Si toma estatinas para el colesterol, como la [atorvastatina](/articulos/atorvastatina-para-que-sirve) o la simvastatina, verifique con su médico o químico farmacéutico que la combinación y la dosis sean adecuadas.
-
-| Medicamento | Efecto | Qué hacer |
+| Medicamento o alimento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Inhibidores del CYP3A4 (azoles, macrólidos, verapamilo, diltiazem, inhibidores de la proteasa) | Aumentan la exposición al amlodipino y el riesgo de hipotensión | Vigilar la presión y ajustar la dosis  |
-| Inductores del CYP3A4 (rifampicina, hierba de San Juan) | Reducen las concentraciones de amlodipino | Vigilar la presión durante y después del tratamiento  |
-| Zumo de pomelo | Aumenta la biodisponibilidad y el efecto antihipertensivo | Evitar o vigilar  |
-| Simvastatina | Aumenta su exposición; el límite recomendado es 20 mg al día con amlodipino | Ajustar la dosis de simvastatina  |
-| Tacrolimus | Puede aumentar las concentraciones de tacrolimus | Monitorizar los niveles de tacrolimus  |
-| Ciclosporina | Puede aumentar sus concentraciones | Vigilar los niveles y ajustar  |
-| Inhibidores de mTOR (sirolimus, everolimus, temsirolimus) | Amlodipino inhibe débilmente el CYP3A y puede aumentar su exposición | Vigilar y ajustar  |
-| Dantroleno intravenoso | Riesgo de hiperpotasemia y colapso cardiovascular | Evitar la combinación  |
-| Otros antihipertensivos | Suma hipotensión | Ajustar y advertir al paciente  |
+| Claritromicina, eritromicina, itraconazol, ketoconazol, verapamilo, diltiazem o ritonavir | Suben el amlodipino y la presión puede bajar mucho [1] | Avisar antes de empezar |
+| Rifampicina o hierba de San Juan | Pueden quitarle efecto [1] | Vigilar la presión |
+| Simvastatina | Sube la simvastatina [1] | No pasar de 20 mg al día de simvastatina |
+| Tacrolimus, ciclosporina, sirolimus o everolimus | Pueden subir a niveles tóxicos [1] | Medir sus niveles |
+| Toronja o su jugo | Puede aumentar el efecto [1] | Evitarla |
+| Otros medicamentos para la presión | Se suma el efecto [1] | Cuidarse del mareo al pararse |
+
+La [atorvastatina](/articulos/atorvastatina-para-que-sirve) no cambió al combinarla con amlodipino en los estudios [1].
 
 ## Quién no debe tomarlo
 
-Contraindicaciones de la ficha técnica:
+Está contraindicado si tienes [1]:
 
-- Hipersensibilidad al amlodipino, a otras dihidropiridinas o a los excipientes.
-- Hipotensión grave.
-- Shock, incluido el shock cardiogénico.
-- Obstrucción del tracto de salida del ventrículo izquierdo, como estenosis aórtica grave.
-- Insuficiencia cardíaca hemodinámicamente inestable después de un infarto agudo de miocardio.
+- Alergia al amlodipino o a medicamentos parecidos, como el nifedipino.
+- Presión muy baja o choque (shock).
+- Estrechez grave de la válvula aórtica u otro bloqueo a la salida del corazón.
+- Falla cardiaca inestable después de un infarto.
 
-Advertencias principales:
-
-- Insuficiencia cardíaca: usar con precaución; en la insuficiencia cardíaca grave se ha descrito más edema pulmonar con amlodipino que con placebo.
-- Insuficiencia hepática: la semivida se prolonga y el AUC aumenta; iniciar con la dosis más baja y subir despacio.
-- Edad avanzada: los aumentos de dosis deben ser cautelosos.
-- Edema periférico: es frecuente, depende de la dosis y no siempre refleja retención de líquidos; puede confundirse con insuficiencia cardíaca.
-- No se ha establecido la seguridad y eficacia en crisis hipertensivas.
+Avísale también al médico si tienes [falla cardiaca](/articulos/insuficiencia-cardiaca-sintomas-y-tratamiento) o enfermedad del hígado [1].
 
 ## Embarazo, lactancia y niños
 
-Según la ficha técnica, no se ha establecido su seguridad en el embarazo, y solo se usa cuando no hay una alternativa más segura y la enfermedad representa un riesgo mayor. El amlodipino pasa a la leche materna; si está lactando, el médico decide si continuar el medicamento o la lactancia. Si planea un embarazo o queda en embarazo, consulte pronto, sin suspender por su cuenta. Más información en [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+- **Embarazo:** su seguridad no está establecida. Se usa solo si no hay otra opción más segura y la enfermedad es un riesgo mayor [1]. Si quedas en embarazo, consulta pronto y no lo suspendas por tu cuenta. Lee sobre la [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+- **Lactancia:** pasa a la leche. El bebé recibe entre el 3 y el 7 % de la dosis de la mamá, y no se conoce el efecto [1]. Decídelo con el médico.
+- **Niños:** no hay datos en menores de 6 años [1].
 
-- Embarazo: no se ha establecido la seguridad en humanos. Se usa solo si no hay una alternativa más segura y si la enfermedad materna justifica el riesgo.
-- Lactancia: el amlodipino pasa a la leche materna en una proporción estimada del 3 al 7 % de la dosis materna, con un máximo del 15 %. Se desconoce el efecto en el lactante; decidir caso por caso.
-- Fertilidad: se han descrito cambios bioquímicos reversibles en la cabeza del espermatozoide con algunos calcioantagonistas; los datos clínicos con amlodipino son insuficientes.
+## Amlodipino en Colombia
 
-## ¿Quiénes no deben tomar amlodipino?
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 123 registros sanitarios vigentes y activos con amlodipino o una de sus formas [6]. Hay de dos tipos:
 
-Según su ficha técnica, no debe usarse en personas con:
-- Alergia al amlodipino, a otros medicamentos del mismo grupo (dihidropiridinas) o a los componentes de la tableta.
-- Presión muy baja (hipotensión grave) o shock, incluido el de origen cardiaco.
-- Obstrucción a la salida de la sangre del corazón, como una estenosis aórtica grave.
-- Insuficiencia cardiaca inestable después de un infarto.
+- **Solo:** tabletas de 5 y 10 mg.
+- **Combinado en una sola tableta:** con valsartán, olmesartán, telmisartán, irbesartán, losartán, candesartán, perindopril, bisoprolol o hidroclorotiazida, entre otros.
 
-El médico tendrá precaución si usted tiene insuficiencia cardiaca o enfermedad del hígado.
+Las combinadas ayudan a tomar menos pastillas. Pero ojo: si ya tomas uno de esos medicamentos por aparte, puedes repetir la dosis sin darte cuenta. Lee los componentes en la caja.
 
-## ¿Puedo manejar si tomo amlodipino?
+También hay S-amlodipino o levoamlodipino, de 2,5 y 5 mg. No tiene las mismas dosis que el amlodipino común. No los cambies entre sí sin preguntar.
 
-La ficha técnica indica que puede producir mareo, dolor de cabeza, cansancio o náuseas que disminuyen la capacidad de reacción, sobre todo al comienzo del tratamiento. Tenga precaución hasta saber cómo le afecta.
+## Qué dice la evidencia
 
-## Lo que no debe hacer
+- **Comparado con otros:** en una revisión de 23 ensayos con 153.849 personas, los calcioantagonistas y los demás grupos tuvieron una mortalidad parecida [7].
+- **Derrames:** frente a los betabloqueadores, hubo menos [7].
+- **Falla cardiaca:** frente a los diuréticos, hubo más casos [7]. En el ensayo ALLHAT fueron 10,2 % con amlodipino y 7,7 % con clortalidona, en seis años [8].
+- **Infartos:** en ese mismo ensayo no hubo diferencia [8].
 
-- No suspenda el amlodipino ni cambie la dosis sin hablar con su médico.
-- No lo tome solo «cuando la presión está alta»: es un tratamiento continuo.
-- No lo comparta con otras personas aunque tengan presión alta.
-- No combine por su cuenta antiinflamatorios, antifúngicos o antibióticos sin consultar.
-
-## Preguntas para su próxima cita
-
-¿Cuál es mi meta de presión? ¿Qué hago si se me hinchan los tobillos? ¿Mis otros medicamentos tienen interacción con el amlodipino? ¿Cada cuánto debo medirme la presión en casa? Le puede servir la guía [cómo tomar la presión arterial en casa](/articulos/como-tomar-la-presion-arterial-en-casa) y el panorama general de los [medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta).
-
-Este contenido es educativo y no reemplaza la consulta con su médico o químico farmacéutico.
-
-## Evidencia y situación en Colombia
-
-El ensayo ALLHAT comparó amlodipino, lisinopril y clortalidona en 33.357 pacientes hipertensos de 55 años o más con al menos otro factor de riesgo cardiovascular, durante una media de 4,9 años.
-
-| Resultado | Amlodipino frente a clortalidona |
-| --- | --- |
-| Enfermedad coronaria mortal o infarto de miocardio no mortal | Sin diferencia significativa (RR 0,98; IC 95 % 0,90-1,07)  |
-| Insuficiencia cardíaca | Mayor con amlodipino (10,2 % frente a 7,7 %; RR 1,38)  |
-| Mortalidad por todas las causas | Sin diferencia significativa (RR 0,96; IC 95 % 0,89-1,02)  |
-
-ALLHAT no comparó amlodipino con placebo y estudió una población de alto riesgo; sus resultados no significan que el amlodipino no sirva, sino que la clortalidona fue superior para prevenir insuficiencia cardíaca en esa población. La elección depende del perfil del paciente y de las comorbilidades.
-
-La ficha técnica también resume el estudio CAMELOT, en el que el amlodipino redujo el objetivo compuesto de eventos cardiovasculares, las hospitalizaciones por angina y las revascularizaciones frente a placebo en pacientes con enfermedad coronaria.
-
-- Colombia: el CUM registra múltiples presentaciones de amlodipino, solo y en combinaciones con otros antihipertensivos.
-- Unión Europea: el amlodipino está autorizado para hipertensión y angina.
-- Estados Unidos: la FDA tiene etiquetas vigentes de amlodipino y de sus combinaciones; las indicaciones pueden variar.
+Eso no quiere decir que el amlodipino no sirva. Quiere decir que el médico elige según tu corazón, tus riñones y tus otras enfermedades. Mira el panorama de los [medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta).
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+**Pide una cita** si la hinchazón te molesta, si te mareas al pararte, si la presión sigue alta o si notas la encía crecida.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+**Ve a urgencias o llama al 123** si tienes dolor en el pecho, desmayo, dificultad para respirar, hinchazón de la cara o la garganta, o debilidad repentina de un lado del cuerpo.
 
 ## Para profesionales
 
-La monografía de [amlodipino](/vademecum/amlodipino) en el vademécum de Edvanta explica la farmacología, el edema, las interacciones, el ensayo ALLHAT y la atención farmacéutica con el modelo de Minnesota. El grupo de [medicamentos para la hipertensión](/vademecum/medicamentos-para-la-hipertension-arterial) permite compararlo con los otros grupos de primera línea.
+La [monografía de amlodipino](/vademecum/amlodipino) explica la farmacología, el edema, las interacciones y el ensayo ALLHAT. El grupo de [medicamentos para la hipertensión](/vademecum/medicamentos-para-la-hipertension-arterial) permite compararlo.
 
 ## Preguntas frecuentes
 
 ### ¿Para qué sirve el amlodipino de 5 mg?
 
-Para tratar la presión alta y la angina de pecho. La dosis de 5 mg una vez al día es la inicial habitual en adultos, según la ficha técnica; el médico puede subirla a 10 mg si hace falta.
+Para la presión alta y la angina. Es la dosis con la que suele empezar un adulto [1]. Si no alcanza, el médico puede subirla.
 
-### ¿El amlodipino se toma en la mañana o en la noche?
+### ¿Para qué sirve el amlodipino de 10 mg?
 
-Se toma una vez al día, a la hora que te indique el médico. Lo importante es tomarlo siempre a la misma hora para no olvidarlo.
-
-### ¿Por qué el amlodipino hincha los pies?
-
-Porque dilata las arterias pequeñas y eso favorece que salga líquido a los tejidos de los tobillos. Es el efecto adverso más frecuente. No suspendas el medicamento por tu cuenta: coméntalo con tu médico.
+Para lo mismo. Es la dosis máxima al día [1]. Baja más la presión, pero hincha más los tobillos [2].
 
 ### ¿Se puede tomar amlodipino con losartán?
 
-Sí, es una combinación frecuente y hay tabletas que traen los dos juntos. Solo tu médico puede indicarte si la necesitas y en qué dosis. No combines medicamentos para la presión por tu cuenta.
+Sí, si te lo formulan. Es una combinación común y hay tabletas que traen los dos. No los sumes por tu cuenta.
 
 ### ¿El amlodipino daña los riñones?
 
-Según su ficha técnica, en las personas con enfermedad renal se usan las dosis normales. Si tienes una enfermedad de los riñones, tu médico decidirá el tratamiento más adecuado y los controles que necesitas.
+La ficha técnica no lo describe como un efecto. En personas con enfermedad de los riñones se usa la dosis normal [1]. Lo que sí los daña es la presión alta sin controlar [3].
+
+### ¿El amlodipino afecta la erección?
+
+La ficha la incluye entre los efectos poco frecuentes [1]. En un seguimiento de 18 años, el riesgo fue parecido al de otros dos medicamentos para la presión [9]. Si te pasa, cuéntaselo al médico. No lo suspendas.
+
+### ¿Puedo tomar alcohol con amlodipino?
+
+El alcohol también puede bajar la presión y dar mareo. Pregunta a tu médico qué cantidad es segura para ti.
 
 ## Artículos relacionados
 
-- [Monografía de Amlodipino en el vademécum](/vademecum/amlodipino)
 - [Medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta)
-- [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia)
+- [Losartán: para qué sirve](/articulos/losartan-para-que-sirve)
+- [Enalapril: para qué sirve](/articulos/enalapril-para-que-sirve)
 
-## Fuentes
+## Referencias
 
-- AEMPS-CIMA. Ficha técnica de Amlodipino Alter 5 mg y 10 mg comprimidos EFG. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/65082/FT_65082.html)
-- ESC. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. European Heart Journal 2024;45:3912-4018. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Amlodipino Cinfa 5 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html
-- ALLHAT Officers and Coordinators for the ALLHAT Collaborative Research Group. The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial. Major outcomes in high-risk hypertensive patients randomized to angiotensin-converting enzyme inhibitor or calcium channel blocker vs diuretic: The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT). JAMA. 2002;288(23):2981-97. doi: [10.1001/jama.288.23.2981](https://doi.org/10.1001/jama.288.23.2981). PMID: [12479763](https://pubmed.ncbi.nlm.nih.gov/12479763/).
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: amlodipino cinfa 5 mg comprimidos [Internet]. Madrid: AEMPS; jul 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)
+2. Vukadinović D, Scholz SS, Messerli FH, Weber MA, Williams B, Böhm M, et al. Peripheral edema and headache associated with amlodipine treatment: a meta-analysis of randomized, placebo-controlled trials. J Hypertens. 2019;37(10):2093-2103. doi: [10.1097/HJH.0000000000002145](https://doi.org/10.1097/HJH.0000000000002145). PMID: [31107359](https://pubmed.ncbi.nlm.nih.gov/31107359/).
+3. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Amlodipina; actualizado el 15 de octubre de 2025 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a692044-es.html)
+4. Mackenzie IS, Rogers A, Poulter NR, Williams B, Brown MJ, Webb DJ, et al. Cardiovascular outcomes in adults with hypertension with evening versus morning dosing of usual antihypertensives in the UK (TIME study): a prospective, randomised, open-label, blinded-endpoint clinical trial. Lancet. 2022;400(10361):1417-1425. doi: [10.1016/S0140-6736(22)01786-X](https://doi.org/10.1016/S0140-6736%2822%2901786-X). PMID: [36240838](https://pubmed.ncbi.nlm.nih.gov/36240838/).
+5. Makani H, Bangalore S, Romero J, Wever-Pinzon O, Messerli FH. Effect of renin-angiotensin system blockade on calcium channel blocker-associated peripheral edema. Am J Med. 2011;124(2):128-35. doi: [10.1016/j.amjmed.2010.08.007](https://doi.org/10.1016/j.amjmed.2010.08.007). PMID: [21295192](https://pubmed.ncbi.nlm.nih.gov/21295192/).
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+7. Zhu J, Chen N, Zhou M, Guo J, Zhu C, Zhou J, et al. Calcium channel blockers versus other classes of drugs for hypertension. Cochrane Database Syst Rev. 2022;1(1):CD003654. doi: [10.1002/14651858.CD003654.pub6](https://doi.org/10.1002/14651858.CD003654.pub6). PMID: [35000192](https://pubmed.ncbi.nlm.nih.gov/35000192/).
+8. ALLHAT Officers and Coordinators for the ALLHAT Collaborative Research Group. The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial. Major outcomes in high-risk hypertensive patients randomized to angiotensin-converting enzyme inhibitor or calcium channel blocker vs diuretic: The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT). JAMA. 2002;288(23):2981-97. doi: [10.1001/jama.288.23.2981](https://doi.org/10.1001/jama.288.23.2981). PMID: [12479763](https://pubmed.ncbi.nlm.nih.gov/12479763/).
+9. Du XL, Martinez J, Yamal JM, Simpson LM, Davis BR. The 18-year risk of cancer, angioedema, insomnia, depression, and erectile dysfunction in association with antihypertensive drugs: post-trial analyses from ALLHAT-Medicare linked data. Front Cardiovasc Med. 2023;10:1272385. doi: [10.3389/fcvm.2023.1272385](https://doi.org/10.3389/fcvm.2023.1272385). PMID: [38045916](https://pubmed.ncbi.nlm.nih.gov/38045916/).
 
 ## Sobre este artículo
 

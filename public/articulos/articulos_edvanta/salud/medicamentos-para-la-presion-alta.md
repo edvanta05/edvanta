@@ -1,105 +1,155 @@
-## ¿Qué medicamentos se usan para la presión alta?
-Para la presión alta hay cinco grandes grupos de medicamentos. Las guías europeas de cardiología de 2024 recomiendan cuatro de ellos como primera opción para empezar el tratamiento en la mayoría de las personas:
-1. **Inhibidores de la enzima convertidora de angiotensina (IECA)**, como el enalapril.
-2. **Antagonistas del receptor de angiotensina II (ARA-II o «sartanes»)**, como el losartán.
-3. **Calcioantagonistas**, como el amlodipino.
-4. **Diuréticos tiazídicos y similares**, como la hidroclorotiazida.
+Las pastillas para la presión alta de primera opción son de cuatro grupos: los IECA (como el enalapril), los ARA-II (como el losartán), los calcioantagonistas (como el amlodipino) y los diuréticos tiazídicos (como la hidroclorotiazida) [1]. El médico elige según tus otras enfermedades, y es común necesitar dos.
 
-El quinto grupo, los **betabloqueadores**, se prefiere cuando además hay otras enfermedades, como angina de pecho o insuficiencia cardiaca.
+> **En resumen**
+> - No hay un medicamento «mejor» para todo el mundo.
+> - Sumar dos grupos baja más la presión que doblar la dosis de uno [2].
+> - Los IECA y los ARA-II no se combinan entre sí [3,4], ni se usan en el embarazo.
+> - Se toman todos los días, aunque te sientas bien y la presión esté normal.
+> - **Urgencia:** hinchazón de la cara o la garganta, dolor en el pecho, falta de aire, debilidad de un lado o dificultad para hablar. Llama al 123.
 
-Todos se usan solo con fórmula médica. No hay un medicamento «mejor» para todo el mundo: el médico escoge según la edad, las otras enfermedades, los demás medicamentos, la tolerancia y la meta de presión de cada persona.
+## Pastillas para la presión alta: nombres y grupos
 
-## Tabla de los grupos de medicamentos para la presión
-| Grupo | Ejemplos | Cómo actúan | Efectos secundarios que conviene conocer |
-|---|---|---|---|
-| IECA | Enalapril, captopril, lisinopril, ramipril | Bloquean la formación de una sustancia que estrecha las arterias | Tos seca; potasio alto; rara vez, hinchazón de la cara y la garganta (angioedema) |
-| ARA-II (sartanes) | Losartán, valsartán, irbesartán, telmisartán, candesartán | Bloquean el efecto de esa misma sustancia | Mareo; potasio alto; la tos es mucho menos frecuente que con los IECA |
-| Calcioantagonistas | Amlodipino, nifedipino de liberación prolongada | Relajan el músculo de las arterias | Hinchazón de los tobillos, dolor de cabeza, enrojecimiento de la cara |
-| Diuréticos tiazídicos y similares | Hidroclorotiazida, clortalidona, indapamida | Hacen eliminar sal y agua por la orina y relajan las arterias | Orinar más; potasio y sodio bajos; ácido úrico y azúcar altos |
-| Betabloqueadores | Metoprolol, bisoprolol, carvedilol, nebivolol | Hacen que el corazón lata más despacio y con menos fuerza | Cansancio, pulso lento, manos frías |
+| Grupo | Ejemplos | Cómo actúan | Efectos que conviene conocer |
+| --- | --- | --- | --- |
+| IECA | [Enalapril](/articulos/enalapril-para-que-sirve), captopril, ramipril | Bloquean la formación de una sustancia que estrecha las arterias | Tos seca, potasio alto y, rara vez, hinchazón de la cara y la garganta [3,5] |
+| ARA-II o «sartanes» | [Losartán](/articulos/losartan-para-que-sirve), valsartán, telmisartán | Bloquean el efecto de esa misma sustancia | Mareo y potasio alto [4]. Dan menos tos que los IECA [5] |
+| Calcioantagonistas | [Amlodipino](/articulos/amlodipino-para-que-sirve), nifedipino de acción prolongada | Relajan las arterias | Hinchazón de los tobillos, dolor de cabeza, calor en la cara y palpitaciones [6] |
+| Diuréticos tiazídicos y similares | [Hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve), clortalidona, indapamida | Eliminan sal y agua por la orina | Potasio y sodio bajos; suben el ácido úrico y el azúcar [7] |
+| Betabloqueadores | Metoprolol, bisoprolol, carvedilol, atenolol | El corazón late más despacio y con menos fuerza | Cansancio, pulso lento y manos frías [8] |
 
-Los IECA y los ARA-II no se combinan entre sí, y ninguno de los dos debe usarse en el embarazo.
+Los **betabloqueadores** no son la primera opción si solo tienes presión alta. En una revisión de ensayos fueron inferiores a los diuréticos tiazídicos en dosis bajas [9]. Se prefieren cuando hay otra razón, como angina, un infarto previo o insuficiencia cardiaca.
 
-## Fichas de los medicamentos más usados
-- [Losartán: para qué sirve, cómo se toma y efectos secundarios](/articulos/losartan-para-que-sirve)
-- [Enalapril: para qué sirve y por qué produce tos](/articulos/enalapril-para-que-sirve)
-- [Amlodipino: para qué sirve, cómo se toma y efectos secundarios](/articulos/amlodipino-para-que-sirve)
-- [Hidroclorotiazida: para qué sirve y efectos secundarios](/articulos/hidroclorotiazida-para-que-sirve)
-- [Furosemida y espironolactona](/articulos/furosemida-para-que-sirve), diuréticos que se usan sobre todo en la insuficiencia cardiaca y en la retención de líquidos.
+La [furosemida y la espironolactona](/articulos/furosemida-para-que-sirve) son otros diuréticos. Se usan sobre todo en la insuficiencia cardiaca y la retención de líquidos.
+
+## ¿Cómo elige el médico?
+
+Mira tu edad, tus otras enfermedades, tus exámenes, lo que ya tomas y cómo te cae cada medicamento. Algunos ejemplos:
+
+- **Diabetes o enfermedad renal con proteína en la orina:** suele pesar a favor de un IECA o un ARA-II.
+- **Gota:** los tiazídicos pueden empeorarla [7].
+- **Asma:** los betabloqueadores se usan con mucha precaución [8].
+- **Embarazo o deseo de embarazo:** se cambian los IECA y los ARA-II. Lee [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
 
 ## ¿Por qué me formularon dos medicamentos?
-Es cada vez más común. La guía europea de 2024 recomienda empezar el tratamiento, en muchas personas, con una combinación de dos medicamentos en dosis bajas, en lugar de uno solo en dosis alta. Dos medicamentos que actúan de forma diferente bajan más la presión y suelen dar menos efectos secundarios que uno solo en dosis máxima.
 
-Por eso existen tabletas que traen dos medicamentos juntos, como losartán con hidroclorotiazida, losartán con amlodipino o enalapril con hidroclorotiazida. Una sola tableta al día facilita no olvidar el tratamiento.
+Porque funcionan mejor juntos. En un análisis de 42 ensayos, sumar un segundo medicamento de otro grupo bajó la presión cerca de cinco veces más que doblar la dosis del primero [2].
 
-**Cuidado con las duplicaciones:** si toma una combinación, no tome además uno de sus componentes por separado, salvo que el médico lo haya indicado expresamente. Revise el nombre completo de cada medicamento en su fórmula y pregunte al químico farmacéutico si tiene dudas.
+La guía de Estados Unidos de 2025 prefiere una sola toma al día y las tabletas que traen dos medicamentos, porque ayudan a no olvidarlos [1]. En Colombia hay, por ejemplo, losartán con hidroclorotiazida y losartán con amlodipino.
+
+**Cuidado con repetir:** si tomas una combinación, no tomes además uno de sus componentes por separado, salvo que el médico lo haya indicado. Revisa los nombres con tu químico farmacéutico.
 
 ## ¿Y si la presión no baja con tres medicamentos?
-Cuando la presión sigue alta a pesar de tres medicamentos en dosis adecuadas, incluido un diurético, se habla de hipertensión resistente. Antes de agregar más, el médico revisa:
-- Si la persona toma los medicamentos todos los días.
-- Si la medición es correcta y si la presión también está alta en casa.
-- Si hay sustancias o medicamentos que la suben, como antiinflamatorios, descongestionantes o exceso de sal y alcohol.
-- Si hay otra enfermedad que la cause, como apnea del sueño o problemas de las glándulas suprarrenales.
 
-Si todo eso está en orden, puede agregar un cuarto medicamento, como la espironolactona, u otros.
+Se llama hipertensión resistente cuando sigue alta con tres medicamentos bien tomados, uno de ellos un diurético. Antes de agregar otro, el médico revisa:
 
-## Cómo tomar bien los medicamentos para la presión
-- **Tómelos todos los días, a la misma hora,** aunque se sienta bien. La presión alta casi nunca da síntomas.
-- **No los suspenda cuando la presión esté normal:** está normal porque los toma.
-- **Dé tiempo al tratamiento.** Muchos tardan de 2 a 6 semanas en lograr su efecto completo.
-- **No los use «solo cuando la presión está alta».** No sirven para bajar la presión en el momento, y tomar dosis extra puede ser peligroso. Si su presión está muy alta, lea [crisis hipertensiva: qué hacer](/articulos/crisis-hipertensiva-que-hacer).
-- **No suspenda de golpe un betabloqueador:** puede producir un rebote de la presión o del pulso. Cualquier cambio, con el médico.
-- **Pregunte antes de tomar otros medicamentos,** sobre todo antiinflamatorios como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) o el [naproxeno](/articulos/naproxeno-para-que-sirve), antigripales con descongestionantes o productos naturales.
-- **No use sal con potasio sin consultar** si toma IECA, ARA-II o espironolactona.
-- **Lleve un registro de la presión en casa.** Le explicamos cómo en [cómo tomar la presión arterial en casa](/articulos/como-tomar-la-presion-arterial-en-casa).
+- Si los tomas todos los días.
+- Si la medición es correcta y si también está alta en casa.
+- Si algo la sube: antiinflamatorios, descongestionantes, mucha sal o alcohol.
+- Si hay otra causa, como apnea del sueño o un problema de las glándulas suprarrenales.
+
+Si todo está en orden, puede agregar un cuarto medicamento. En un ensayo, la espironolactona fue la que más bajó la presión en estos casos [10]. Exige controlar el potasio [11].
+
+## Cómo tomarlos bien
+
+- **Todos los días, a una hora fija.** De día o de noche da igual: un estudio con 21.104 personas no encontró diferencia en infartos ni derrames cerebrales [12]. Elige la hora que mejor recuerdes.
+- **No los dejes cuando la presión esté normal.** Está normal porque los tomas.
+- **Dales tiempo.** El efecto completo se ve en semanas, no en un día.
+- **No tomes una tableta extra** por un número alto. Si pasa de 180/120, lee [crisis hipertensiva: qué hacer](/articulos/crisis-hipertensiva-que-hacer).
+- **No suspendas de golpe un betabloqueador**, sobre todo si tienes angina o has tenido un infarto [8].
+- **Lleva un registro en casa.** Te explicamos [cómo tomar la presión](/articulos/como-tomar-la-presion-arterial-en-casa).
+
+## Qué no mezclar sin preguntar
+
+| Qué | Por qué |
+| --- | --- |
+| Un IECA con un ARA-II | Presión muy baja, potasio alto y daño del riñón [4] |
+| Antiinflamatorios, como [ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve) o diclofenaco | Le quitan efecto al tratamiento y pueden dañar el riñón [3] |
+| Sal con potasio o suplementos de potasio, si tomas un IECA, un ARA-II o espironolactona | El potasio puede subir a un nivel peligroso [3,11] |
+| Antigripales con descongestionante | Pueden subir la presión |
+| [Claritromicina](/articulos/claritromicina-para-que-sirve), si tomas amlodipino | La presión puede bajar demasiado [6] |
 
 ## ¿Qué hago si tengo un efecto secundario?
-No suspenda el medicamento por su cuenta. Anote qué siente, desde cuándo y a qué hora, y coméntelo con su médico o químico farmacéutico. Casi siempre hay alternativas: si el enalapril produce tos, por ejemplo, se puede cambiar por un ARA-II; si el amlodipino hincha los tobillos, se puede ajustar la dosis o combinarlo.
 
-Busque atención de urgencias si tiene hinchazón de la cara, los labios o la garganta, dificultad para respirar, desmayo o dolor en el pecho.
+No lo suspendas por tu cuenta. Anota qué sientes, desde cuándo y a qué hora, y habla con tu médico o químico farmacéutico. Casi siempre hay salida:
 
-## ¿Los medicamentos para la presión son para toda la vida?
-En la mayoría de las personas, sí: la hipertensión es una condición crónica que se controla, pero rara vez se cura. Algunas personas logran bajar la dosis o el número de medicamentos si cambian mucho sus hábitos, por ejemplo al bajar de peso, reducir la sal o hacer ejercicio con regularidad. Esa decisión la toma el médico, con mediciones que la respalden. Para empezar con los hábitos, lea [alimentos para bajar la presión alta](/articulos/alimentos-para-bajar-la-presion-alta).
+- **Tos con enalapril:** puede cambiarse por un ARA-II.
+- **Tobillos hinchados con amlodipino:** se puede ajustar la dosis o combinarlo.
+- **Mareo al levantarte:** ponte de pie despacio, mide la presión y avisa.
+
+
+## ¿Son para toda la vida?
+
+En la mayoría de las personas, sí. La presión alta se controla, pero rara vez se cura. Algunas logran bajar la dosis al reducir la sal, bajar de peso o moverse más. Esa decisión la toma el médico con mediciones en la mano. Para empezar, lee [alimentos para bajar la presión alta](/articulos/alimentos-para-bajar-la-presion-alta).
 
 ![Dos cortes de arterias muy pequeñas vistos al microscopio. La de la izquierda tiene la pared delgada y la de la derecha, muy gruesa y pálida.](/img/clases/arteria-pequena-sana-y-engrosada.webp)
 
 *Dos arterias pequeñas de cerebros humanos. La primera es sana, con pared delgada. En la segunda, la pared se volvió gruesa y rígida, un daño relacionado con la edad y la presión alta que ocurre en silencio. Imagen: [Hainsworth AH, Markus HS, Schneider JA. Hypertension. 2023;81(1):75–86, figura 2](https://doi.org/10.1161/HYPERTENSIONAHA.123.19943). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles A y B. Se convirtió a formato web.*
 
-## ¿Los genéricos funcionan igual?
-Los medicamentos genéricos aprobados contienen el mismo principio activo que el de marca. Lo importante es no mezclar presentaciones por error: si cambia de marca o de laboratorio, revise que el principio activo y la concentración sean los mismos y que no esté tomando dos veces el mismo medicamento.
+## Qué dice la evidencia
 
-Para entender la enfermedad de fondo, lea [presión alta: valores, síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla), y para resolver dudas rápidas, [presión alta: preguntas frecuentes sobre valores y medicamentos](/articulos/presion-alta-preguntas-frecuentes).
+- **Tratarla protege.** En 48 ensayos con 344.716 personas, bajar 5 mmHg la presión de arriba redujo cerca de 10 % los infartos, derrames cerebrales y otros eventos graves [13].
+- **Los tiazídicos en dosis bajas** redujeron las muertes: 9,8 % frente a 11,0 % sin ellos [9].
+- **Los demás grupos** salvan vidas de forma parecida, con diferencias pequeñas: frente a los IECA y ARA-II, los calcioantagonistas previenen un poco más el derrame cerebral y un poco menos la insuficiencia cardiaca [14].
+- **Muchas personas siguen sin control.** En el mundo, solo el 23 % de los adultos con hipertensión la tiene controlada [15].
 
-Este contenido es educativo y no reemplaza la consulta con su médico o químico farmacéutico.
+## Cuándo consultar
 
-## Para profesionales de la salud
+**Pide una cita** si tu presión sigue alta después de unas semanas, si te mareas, si aparece tos o hinchazón, o si quieres quedar en embarazo.
 
-El [vademécum de hipertensión](/vademecum/medicamentos-para-la-hipertension-arterial) compara los cuatro grupos de primera línea y resume los ensayos que los respaldan. Cada monografía —[losartán](/vademecum/losartan), [enalapril](/vademecum/enalapril), [amlodipino](/vademecum/amlodipino) e [hidroclorotiazida](/vademecum/hidroclorotiazida)— trae farmacocinética, interacciones, reacciones adversas y atención farmacéutica.
+**Ve a urgencias o llama al 123** si se te hinchan la cara, los labios o la garganta, si te cuesta respirar, si te desmayas, si te duele el pecho o si pierdes fuerza en un lado del cuerpo.
+
+Esta información es educativa y no reemplaza la consulta con tu médico o químico farmacéutico.
+
+## Para profesionales
+
+El [vademécum de hipertensión](/vademecum/medicamentos-para-la-hipertension-arterial) compara los grupos de primera línea y resume sus ensayos, con las monografías de [losartán](/vademecum/losartan), [enalapril](/vademecum/enalapril), [amlodipino](/vademecum/amlodipino) e [hidroclorotiazida](/vademecum/hidroclorotiazida).
 
 ## Preguntas frecuentes
 
-### ¿Cuál es el mejor medicamento para la presión alta?
+### ¿Cuál es el mejor medicamento para la hipertensión arterial?
 
-No hay uno mejor para todas las personas. Los IECA, los ARA-II, los calcioantagonistas y los diuréticos tiazídicos son las opciones de primera línea, y el médico escoge según tu edad, tus otras enfermedades y cómo los toleras. Muchas personas necesitan dos.
+No hay uno mejor para todos. Los cuatro grupos de primera opción sirven [1]. El mejor es el que controla tu presión, toleras bien y tomas todos los días.
 
 ### ¿Qué medicamento para la presión no da tos?
 
-La tos seca es típica de los IECA, como el enalapril. Los ARA-II, como el losartán, rara vez la producen. Si tienes tos con tu medicamento, coméntalo: el médico puede cambiarlo.
+La tos es típica de los IECA. En un estudio grande hubo tos en 4,2 % de quienes tomaban ramipril, un IECA, y en 1,1 % de quienes tomaban telmisartán, un ARA-II [5]. Si tienes tos, coméntalo: el médico puede cambiarlo.
 
 ### ¿Puedo tomar losartán y enalapril juntos?
 
-No, salvo indicación muy específica de un especialista. Actúan sobre el mismo sistema y juntos aumentan el riesgo de potasio alto, presión baja y daño renal.
+No, salvo indicación y vigilancia de un especialista [4]. En ese mismo estudio, juntar los dos grupos no protegió más y dio más desmayos y problemas del riñón [5].
 
-### ¿Los medicamentos para la presión dañan los riñones?
+### ¿Los medicamentos para la presión dañan el riñón?
 
-En general protegen los riñones, porque la presión alta es una de las principales causas de enfermedad renal. Algunos requieren exámenes de función renal y potasio, sobre todo al inicio; tu médico te dirá cuándo hacerlos.
+En general lo protegen, porque la presión alta sin tratar puede llevar a insuficiencia renal [15]. Algunos exigen exámenes de creatinina y potasio, sobre todo al empezar.
 
-### ¿Puedo dejar el medicamento si mi presión ya está bien?
+### ¿Puedo dejarlos si mi presión ya está bien?
 
-No por tu cuenta. La presión puede estar bien precisamente gracias al medicamento. Habla con tu médico antes de cualquier cambio.
+No por tu cuenta. Habla primero con tu médico.
 
-## Fuentes
+### ¿Los genéricos funcionan igual?
 
-- ESC. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. European Heart Journal 2024;45:3912-4018. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension)
-- AEMPS-CIMA. Fichas técnicas de [losartán](https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html), [enalapril](https://cima.aemps.es/cima/dochtml/ft/63355/FT_63355.html), [amlodipino](https://cima.aemps.es/cima/dochtml/ft/65082/FT_65082.html) e [hidroclorotiazida](https://cima.aemps.es/cima/dochtml/ft/82966/FT_82966.html)
-- OMS. Uncontrolled high blood pressure puts over a billion people at risk (23-09-2025). [Ver fuente](https://www.who.int/news/item/23-09-2025-uncontrolled-high-blood-pressure-puts-over-a-billion-people-at-risk)
+Sí. Traen el mismo principio activo. Si te cambian de laboratorio, revisa que el nombre del principio activo y los miligramos sean los mismos, y que no estés tomando dos veces lo mismo.
+
+## Artículos relacionados
+
+- [Presión alta: valores, síntomas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla)
+- [Presión alta: preguntas frecuentes](/articulos/presion-alta-preguntas-frecuentes)
+- [Presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad)
+
+## Referencias
+
+1. American College of Cardiology. New in clinical guidance: high blood pressure focus of new ACC/AHA guideline [Internet]. Washington (DC): ACC; 1 oct 2025 [citado 31 dic 2026]. Disponible en: [acc.org](https://www.acc.org/latest-in-cardiology/articles/2025/10/01/01/new-in-clinical-guidance-hbp)
+2. Wald DS, Law M, Morris JK, Bestwick JP, Wald NJ. Combination therapy versus monotherapy in reducing blood pressure: meta-analysis on 11,000 participants from 42 trials. Am J Med. 2009;122(3):290-300. doi: [10.1016/j.amjmed.2008.09.038](https://doi.org/10.1016/j.amjmed.2008.09.038). PMID: [19272490](https://pubmed.ncbi.nlm.nih.gov/19272490/).
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
+5. Yusuf S, Teo KK, Pogue J, Dyal L, Copland I, Schumacher H, et al. Telmisartan, ramipril, or both in patients at high risk for vascular events. N Engl J Med. 2008;358(15):1547-59. doi: [10.1056/NEJMoa0801317](https://doi.org/10.1056/NEJMoa0801317). PMID: [18378520](https://pubmed.ncbi.nlm.nih.gov/18378520/).
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: amlodipino cinfa 5 mg comprimidos [Internet]. Madrid: AEMPS; jul 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65460/FT_65460.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: hidroclorotiazida Normon comprimidos [Internet]. Madrid: AEMPS; dic 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/90833/FT_90833.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Atenolol Cinfa 100 mg (atenolol) [Internet]. Madrid: AEMPS; actualizada en enero de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63146/FT_63146.html)
+9. Wright JM, Musini VM, Gill R. First-line drugs for hypertension. Cochrane Database Syst Rev. 2018;4(4):CD001841. doi: [10.1002/14651858.CD001841.pub3](https://doi.org/10.1002/14651858.CD001841.pub3). PMID: [29667175](https://pubmed.ncbi.nlm.nih.gov/29667175/).
+10. Williams B, MacDonald TM, Morant S, Webb DJ, Sever P, McInnes G, et al. Spironolactone versus placebo, bisoprolol, and doxazosin to determine the optimal treatment for drug-resistant hypertension (PATHWAY-2): a randomised, double-blind, crossover trial. Lancet. 2015;386(10008):2059-2068. doi: [10.1016/S0140-6736(15)00257-3](https://doi.org/10.1016/S0140-6736%2815%2900257-3). PMID: [26414968](https://pubmed.ncbi.nlm.nih.gov/26414968/).
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aldactone 25 mg (espironolactona) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/39059/FT_39059.html)
+12. Mackenzie IS, Rogers A, Poulter NR, Williams B, Brown MJ, Webb DJ, et al. Cardiovascular outcomes in adults with hypertension with evening versus morning dosing of usual antihypertensives in the UK (TIME study): a prospective, randomised, open-label, blinded-endpoint clinical trial. Lancet. 2022;400(10361):1417-1425. doi: [10.1016/S0140-6736(22)01786-X](https://doi.org/10.1016/S0140-6736%2822%2901786-X). PMID: [36240838](https://pubmed.ncbi.nlm.nih.gov/36240838/).
+13. Blood Pressure Lowering Treatment Trialists' Collaboration. Pharmacological blood pressure lowering for primary and secondary prevention of cardiovascular disease across different levels of blood pressure: an individual participant-level data meta-analysis. Lancet. 2021;397(10285):1625-1636. doi: [10.1016/S0140-6736(21)00590-0](https://doi.org/10.1016/S0140-6736%2821%2900590-0). PMID: [33933205](https://pubmed.ncbi.nlm.nih.gov/33933205/).
+14. Chen YJ, Li LJ, Tang WL, Song JY, Qiu R, Li Q, et al. First-line drugs inhibiting the renin angiotensin system versus other first-line antihypertensive drug classes for hypertension. Cochrane Database Syst Rev. 2018;11(11):CD008170. doi: [10.1002/14651858.CD008170.pub3](https://doi.org/10.1002/14651858.CD008170.pub3). PMID: [30480768](https://pubmed.ncbi.nlm.nih.gov/30480768/).
+15. Organización Mundial de la Salud. Hipertensión [Internet]. Ginebra: OMS; 25 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/hypertension)

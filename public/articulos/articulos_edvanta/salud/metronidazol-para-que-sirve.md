@@ -1,178 +1,162 @@
-El metronidazol es un antibiótico y antiparasitario que actúa contra bacterias que viven sin oxígeno (anaerobias) y contra parásitos como la tricomona, la ameba y la giardia. Se usa solo con fórmula médica. La regla más importante: **nada de alcohol durante el tratamiento ni en las 48 horas siguientes**.
+El metronidazol es un antibiótico y antiparasitario que sirve para la vaginosis bacteriana, la tricomoniasis, la amebiasis, la giardiasis y las infecciones por bacterias que viven sin oxígeno [1]. Requiere fórmula médica. No tomes alcohol durante el tratamiento ni en los 2 o 3 días siguientes: puede darte vómito, mareo y enrojecimiento de la cara [1,2].
 
 > **En resumen**
-> - Sirve para vaginosis bacteriana, tricomoniasis, amebiasis, giardiasis, infecciones por bacterias anaerobias y, combinado con otros medicamentos, para el *Helicobacter pylori*.
-> - No sirve para la gripa ni para infecciones causadas por virus.
-> - Con alcohol produce mareo y vómito (efecto disulfiram): evítalo hasta 48 horas después de la última dosis.
-> - Está contraindicado en el primer trimestre del embarazo.
-> - Puede oscurecer la orina; es inofensivo.
+> - No sirve para la gripa ni para otras infecciones por virus [2].
+> - Se evita el alcohol mientras lo tomas y al menos 48 horas después [1]; otras fuentes piden 3 días [2].
+> - Está contraindicado en el primer trimestre del embarazo [1].
+> - Puede dar sabor metálico [2] y oscurecer la orina: eso no es peligroso.
+> - Hormigueo en manos o pies, convulsiones o ampollas en la piel: consulta de inmediato [2].
 
 ## ¿Qué es el metronidazol?
 
-El metronidazol es un nitroimidazol activo contra bacterias anaerobias y protozoos (tricomonas, amebas, giardias). Se absorbe por completo por vía oral, se distribuye ampliamente y su principal metabolito conserva parte de la actividad. Sus problemas de práctica más frecuentes son la interacción con el alcohol, la warfarina y el litio.
+Es un medicamento del grupo de los nitroimidazoles, como el [secnidazol](/articulos/secnidazol-para-que-sirve) y el tinidazol. Entra en el microbio y, donde no hay oxígeno, se vuelve activo y le daña el ADN.
+
+Por eso funciona contra bacterias anaerobias y contra parásitos como la tricomona, la ameba y la giardia. No mata las bacterias que necesitan oxígeno [1], así que en algunas infecciones se combina con otro antibiótico.
 
 ## ¿Para qué sirve el metronidazol?
 
-Según su ficha técnica, el metronidazol se usa en adultos y niños para:
+Su ficha técnica lo indica en adultos y niños para [1]:
 
-- Infecciones por bacterias anaerobias sensibles: peritonitis, abscesos, osteomielitis, fiebre puerperal e infecciones de heridas después de una cirugía.
-- Prevención de infecciones por anaerobias después de cirugías ginecológicas y colorrectales.
-- Tricomoniasis urogenital.
-- Vaginosis bacteriana.
-- Amebiasis y giardiasis.
-- Infecciones agudas de las encías, como la gingivitis ulcerosa aguda.
-- Infección por *Helicobacter pylori* asociada a úlcera péptica, siempre junto con otros medicamentos.
-
-## Cómo funciona
-
-El metronidazol entra al microorganismo y, en ausencia de oxígeno, se transforma en radicales que dañan su ADN y lo destruyen. Por eso funciona contra bacterias anaerobias y protozoos, pero no contra bacterias que necesitan oxígeno.
-
-El metronidazol no es activo en sí mismo. En condiciones anaerobias, la piruvato-ferredoxina oxidorreductasa lo reduce a radicales nitrosos que forman aductos con las bases del ADN, rompen la cadena y causan la muerte celular.
-
-Su acción depende de la concentración: la eficacia se relaciona sobre todo con el cociente entre la concentración máxima y la concentración mínima inhibitoria. No tiene actividad bactericida directa contra bacterias aerobias ni anaerobias facultativas.
-
-## Cuánto tarda en hacer efecto
-
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Rápida, al menos el 80 % en menos de 1 hora; biodisponibilidad del 100 %  |
-| Concentración máxima | Unos 10 µg/ml una hora después de 500 mg  |
-| Unión a proteínas | Menos del 20 %  |
-| Volumen de distribución | Unos 40 l (0,65 l/kg); difunde a pulmón, riñón, hígado, piel, bilis, saliva, secreciones vaginales y líquido seminal  |
-| Metabolismo | Hepático; el metabolito «alcohol» conserva cerca del 30 % de la actividad y tiene una semivida de unas 11 horas  |
-| Semivida | 8 a 10 horas  |
-
-En la encefalopatía hepática puede acumularse; el fenobarbital acelera su metabolismo y acorta su semivida a unas 3 horas.
+- Vaginosis bacteriana, una causa común de flujo vaginal con mal olor.
+- Tricomoniasis, una infección de transmisión sexual.
+- Amebiasis y giardiasis, que afectan el intestino.
+- Infecciones por anaerobios: abscesos, peritonitis, infección del hueso o de una herida después de cirugía.
+- Prevención de infecciones en cirugías ginecológicas o del colon.
+- Infecciones agudas de las encías.
+- *Helicobacter pylori* con úlcera, siempre junto con otros medicamentos.
 
 ## Cómo se toma
 
-La dosis y la duración dependen de la infección, y las define tu médico. Como referencia, la ficha técnica describe para adultos:
+La dosis y los días dependen de la infección, y los define el médico. Como referencia, la ficha técnica describe para adultos [1]:
 
-| Infección | Esquema habitual en adultos |
-|---|---|
-| Tricomoniasis | 2 g en una sola dosis, o 500 mg dos veces al día durante 5 a 7 días. La pareja sexual se trata al mismo tiempo |
-| Vaginosis bacteriana | 500 mg dos veces al día durante 7 días, o 2 g en una sola dosis |
-| Amebiasis | 750 mg tres veces al día durante 5 a 10 días |
-| Giardiasis | 250 mg tres veces al día durante 5 a 7 días, o 2 g una vez al día durante 3 días |
-| *Helicobacter pylori* | 500 mg dos o tres veces al día durante 7 a 14 días, con otros medicamentos |
+| Infección | Esquema de referencia en adultos |
+| --- | --- |
+| Vaginosis bacteriana | 500 mg dos veces al día por 7 días, o 2 g una sola vez |
+| Tricomoniasis | 500 mg dos veces al día por 5 a 7 días, o 2 g una sola vez |
+| Amebiasis | 750 mg tres veces al día por 5 a 10 días |
+| Giardiasis | 250 mg tres veces al día por 5 a 7 días, o 2 g al día por 3 días |
+| *Helicobacter pylori* | 500 mg dos o tres veces al día por 7 a 14 días, con otros medicamentos |
 
-- Su absorción es casi completa y la comida no la altera de forma importante.
-- El tratamiento no debe pasar de 10 días, salvo casos justificados y con controles.
-- Termina el tratamiento aunque te sientas mejor antes, y no lo repitas por tu cuenta.
+- En la vaginosis, y en la mujer con tricomoniasis, la guía de los CDC de Estados Unidos prefiere el esquema de 7 días [3].
+- Termina los días formulados aunque te sientas mejor. Si lo dejas antes, la infección puede volver [2].
+- Lo habitual es no pasar de 10 días ni repetir el tratamiento sin una razón clara [1].
+- Agita la suspensión y mídela con la jeringa o el vaso dosificador, no con una cuchara de cocina [2].
+
+## Metronidazol y alcohol
+
+La ficha técnica europea pide evitar el alcohol durante el tratamiento y al menos 48 horas después [1]. La etiqueta de Estados Unidos pide 3 días, e incluye los productos con propilenglicol [4]. Pueden aparecer cólicos, náuseas, vómito, dolor de cabeza y enrojecimiento de la cara.
+
+La ciencia no es unánime. Una revisión encontró que las pruebas de esa reacción son débiles [5], y la guía de los CDC de 2021 considera innecesaria la prohibición [3]. Como las etiquetas la mantienen y nadie puede predecir tu caso, lo prudente es esperar los 3 días.
 
 ## Efectos secundarios
 
-- Sabor alterado (disgeusia), inflamación de la lengua y de la boca, lengua vellosa, náuseas, vómito, dolor abdominal y diarrea.
-- Candidiasis, por ejemplo genital, como sobreinfección.
-- Orina más oscura, que se debe a los metabolitos y no es peligrosa.
-- Raros pero importantes: hormigueo o adormecimiento de manos y pies (neuropatía), convulsiones, confusión, reacciones graves de la piel, alteraciones del hígado y diarrea intensa y persistente por colitis.
+- **Molestias más conocidas:** náuseas, dolor de barriga, diarrea, sabor metálico, lengua vellosa, dolor de cabeza [2] y falta de apetito.
+- **Candidiasis:** es frecuente que aparezca una infección por hongos, por ejemplo en los genitales [1].
+- **Orina oscura:** la causan los residuos del medicamento [1]. No significa daño del riñón.
+- **Raros y graves:** daño de los nervios, convulsiones, confusión, daño del hígado, baja de las defensas, reacciones graves de la piel y una colitis con diarrea intensa [1].
 
-Suspende y consulta de inmediato si aparecen ampollas o descamación de la piel, dificultad para respirar, hormigueo persistente, confusión o diarrea grave.
+La colitis puede empezar incluso semanas después de terminar. Si tienes una diarrea fuerte y persistente, consulta y no tomes medicamentos para cortarla [1].
 
-- Frecuentes: sobreinfección por cándida; ardor uretral, disuria.
-- De frecuencia no conocida: disgeusia, glositis, estomatitis, náuseas, vómito, dolor abdominal y diarrea.
-- Raras o muy raras: colitis seudomembranosa, anafilaxia, agranulocitosis, encefalopatía, hepatitis y pancreatitis.
+No conduzcas si sientes sueño, mareo o visión borrosa [1].
 
 ## Interacciones
 
-| Medicamento o sustancia | Qué pasa |
-|---|---|
-| Alcohol | Reacción tipo disulfiram (mareo, vómito)  |
-| Disulfiram | Confusión o reacciones psicóticas  |
-| Warfarina y otros anticoagulantes orales | Más efecto anticoagulante y riesgo de sangrado; puede requerir ajuste  |
-| Litio | Sube su concentración; requiere controles  |
-| Amiodarona | Riesgo de alteraciones del ritmo cardiaco (QT prolongado)  |
-| Carbamazepina y busulfán | Suben sus concentraciones  |
-
-| Fármaco | Efecto | Manejo |
+| Medicamento o sustancia | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Alcohol | Reacción tipo disulfiram | Evitar durante el tratamiento y 48 h después  |
-| Disulfiram | Confusión y reacciones psicóticas | No combinar  |
-| Warfarina y anticoagulantes orales | Potencia el efecto y el riesgo de hemorragia | Vigilar y ajustar  |
-| Litio | Sube su concentración | Reducir o suspender el litio antes; vigilar litio, creatinina y electrolitos  |
-| Amiodarona | QT prolongado y torsade de pointes | Considerar ECG  |
-| Busulfán | Toxicidad grave por niveles altos | Evitar  |
-| Carbamazepina | Sube su concentración | Vigilar  |
+| Alcohol | Vómito, mareo y enrojecimiento [1,2] | Evitarlo hasta 2 o 3 días después |
+| Disulfiram | Confusión o alucinaciones [1] | No combinar; esperar 2 semanas después del disulfiram [4] |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) | Más efecto anticoagulante y riesgo de sangrado [1] | Controlar el INR |
+| Litio | Sube su nivel en la sangre [1] | El médico ajusta el litio y pide controles |
+| Amiodarona | Alteraciones del ritmo del corazón [1] | Puede necesitar un electrocardiograma |
+| Carbamazepina, fenitoína, ciclosporina, tacrolimus y fluorouracilo | Suben sus niveles [1] | Avisar al médico que los formula |
+| Busulfán | Toxicidad grave [1] | Evitar la combinación |
+| Fenobarbital y fenitoína | El metronidazol pierde efecto [1] | Avisar al médico |
 
 ## Quién no debe tomarlo
 
-- Alergia al metronidazol u otros nitroimidazoles (como el secnidazol o el tinidazol).
-- Primer trimestre del embarazo.
-- Enfermedad grave del hígado, encefalopatía hepática o alteraciones de la sangre: solo si el beneficio supera claramente el riesgo.
-- Síndrome de Cockayne: se han descrito casos graves de daño hepático.
+Está contraindicado si eres alérgico al metronidazol, al secnidazol, al tinidazol o a los componentes del producto, y en el primer trimestre del embarazo [1].
 
-Contraindicado con hipersensibilidad a nitroimidazoles y en el primer trimestre del embarazo.
+Avísale al médico si tienes [1]:
 
-- Duración no mayor de 10 días, salvo casos justificados con seguimiento: no puede excluirse actividad mutagénica.
-- Neurotoxicidad: neuropatía periférica, convulsiones, encefalopatía y síndrome cerebeloso.
-- Reacciones cutáneas graves: Stevens-Johnson, necrólisis epidérmica tóxica y pustulosis exantemática generalizada aguda.
-- Hepatotoxicidad grave, a veces mortal, en el síndrome de Cockayne.
-- Hemograma en dosis altas, tratamientos prolongados o antecedentes de discrasias.
-- Orina oscura por metabolitos.
+- Síndrome de Cockayne, una enfermedad genética rara: se han descrito daños mortales del hígado.
+- Una enfermedad grave del hígado. La dosis se reduce.
+- Defensas bajas u otro problema de la sangre.
+- Epilepsia, neuropatía u otra enfermedad de los nervios o del cerebro.
 
 ## Embarazo, lactancia y niños
 
-Está contraindicado en el primer trimestre. En el segundo y el tercero solo se usa si el beneficio supera el riesgo. Pasa a la leche materna en concentraciones parecidas a las de la sangre, por lo que no debe usarse durante la lactancia; si es necesario, la lactancia se interrumpe.
+- **Embarazo:** contraindicado en el primer trimestre. Después, solo si el beneficio supera el riesgo [1]. No dejes una infección sin consultar: el médico elige el tratamiento.
+- **Lactancia:** pasa a la leche en cantidades parecidas a las de la sangre. La ficha indica no amamantar durante el tratamiento [1]. El médico puede pedirte que te extraigas la leche y la deseches hasta 48 horas después de la última dosis [2].
+- **Niños:** sí se usa, con dosis según la edad y el peso [1].
 
-Contraindicado en el primer trimestre; en el segundo y el tercero, solo si el beneficio supera el riesgo. Pasa a la leche en concentraciones similares a las plasmáticas: no se usa durante la lactancia o se interrumpe la lactancia.
+## Óvulos, crema y combinaciones en Colombia
 
-## El alcohol: la advertencia que más importa
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 72 registros sanitarios vigentes y activos con metronidazol [6]:
 
-La ficha técnica pide no tomar alcohol durante el tratamiento y **durante al menos 48 horas después de terminarlo**, por el riesgo de una reacción tipo disulfiram: mareo, vómito y malestar. Revisa también los jarabes, enjuagues y otros productos que contengan alcohol.
+- **37 con metronidazol solo:** tabletas, cápsulas, suspensión, óvulos, gel e inyección. Flagyl en tabletas es una de las marcas.
+- **15 con un antimicótico,** como clotrimazol o nistatina, para uso vaginal.
+- **20 con nifuroxazida,** en cápsulas o suspensión, para infecciones del intestino.
 
-## Metronidazol en Colombia
-
-El Código Único de Medicamentos del INVIMA registra 71 registros sanitarios vigentes con metronidazol, en suspensión oral, óvulos, cápsulas, tabletas, crema vaginal y solución inyectable. Compra solo productos con registro sanitario y con fórmula médica.
+Revisa los componentes de la caja antes de sumar otro producto: podrías repetir el metronidazol sin saberlo.
 
 ## Qué dice la evidencia
 
-El efecto del metronidazol depende de la concentración (Cmáx/CMI), y la ficha técnica incluye pautas de dosis única de 2 g en la tricomoniasis y la vaginosis bacteriana. Su espectro se limita a anaerobios y protozoos; en una infección mixta debe combinarse con un antibiótico activo contra aerobios.
-
-La gonorrea puede persistir aunque se haya eliminado la tricomona, por lo que no sustituye el estudio de otras infecciones de transmisión sexual.
-
-En Estados Unidos se comercializa como Flagyl.
+- **Tricomoniasis:** en un ensayo con 623 mujeres, la infección seguía presente en el 11 % de las que tomaron 7 días y en el 19 % de las que tomaron una sola dosis [7].
+- **Vaginosis y pareja:** en un ensayo con 164 parejas, tratar también al hombre bajó las recaídas a 12 semanas: 35 % frente a 63 % [8]. Un análisis posterior de 8 ensayos no encontró un efecto claro en conjunto [9]. Si la vaginosis te vuelve una y otra vez, háblalo con el médico.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si no mejoras al terminar el tratamiento, si el flujo vuelve o si estás embarazada y tienes síntomas. Hay varias causas de flujo, y no todas se tratan con metronidazol.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Busca urgencias si tienes dificultad para respirar, hinchazón de la cara, ampollas o descamación de la piel, convulsiones, confusión, piel amarilla o diarrea con sangre.
 
 ## Para profesionales
 
-La monografía de metronidazol en el [vademécum de Edvanta](/vademecum) y el curso *Stewardship Farmacéutico: PROA* te ayudan a intervenir en la prescripción de antimicrobianos. [Conoce el curso PROA](/guia/stewardship-farmaceutico-proa) y el artículo sobre [uso racional de antibióticos](/articulos/antibioticos-uso-racional-resistencia).
+La [monografía de metronidazol](/vademecum/metronidazol) trata el mecanismo, la farmacocinética y las interacciones. Lee también sobre el [uso racional de antibióticos](/articulos/antibioticos-uso-racional-resistencia).
 
 ## Preguntas frecuentes
 
-### ¿Puedo tomar alcohol con metronidazol?
+### ¿Para qué sirve el metronidazol de 500 mg?
 
-No. Evita el alcohol durante todo el tratamiento y al menos 48 horas después de la última dosis, porque puede producir mareo, vómito y malestar.
+Es la tableta más usada en adultos. Se formula para vaginosis, tricomoniasis, parásitos intestinales y otras infecciones por anaerobios [1]. Cambian los días y el número de tomas según la infección.
 
-### ¿Por qué el metronidazol me oscurece la orina?
+### ¿Cuántos días después puedo tomar alcohol?
 
-Por sus metabolitos. Es un efecto esperado y no significa daño en los riñones.
-
-### ¿El metronidazol sirve para la infección urinaria?
-
-No es el antibiótico habitual para la cistitis. Lee sobre la [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento) y consulta para que te formulen el tratamiento adecuado.
+Al menos 2 días después de la última toma según la ficha técnica europea [1], y 3 según la de Estados Unidos [4]. Espera los 3 para estar más tranquilo.
 
 ### ¿Mi pareja también debe tomarlo?
 
-En la tricomoniasis sí: la ficha técnica indica tratar a las parejas sexuales al mismo tiempo. En la vaginosis bacteriana, sigue la indicación de tu médico.
+En la tricomoniasis sí: las parejas se tratan al mismo tiempo [1]. En la vaginosis no es rutina, pero el médico puede considerarlo si te repite. Nadie debe tomar tus pastillas sin fórmula.
+
+### ¿El metronidazol sirve para la infección urinaria?
+
+No es el tratamiento habitual de la cistitis. Lee sobre la [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento) y pide que te revisen.
+
+### ¿Qué hago si se me olvida una toma?
+
+Tómala cuando te acuerdes. Si ya casi es la hora de la siguiente, sáltate la olvidada. No tomes dosis doble [2].
+
+### ¿El metronidazol corta el efecto de las pastillas anticonceptivas?
+
+La ficha técnica describe casos excepcionales de falla con varios antibióticos, incluido este [1]. Si te da vómito o diarrea, usa condón y pregunta en tu servicio de salud.
 
 ## Artículos relacionados
 
-- [Monografía de Metronidazol en el vademécum](/vademecum/metronidazol)
+- [Secnidazol: para qué sirve](/articulos/secnidazol-para-que-sirve)
+- [Clindamicina: para qué sirve](/articulos/clindamicina-para-que-sirve)
+- [Fluconazol: para qué sirve](/articulos/fluconazol-para-que-sirve)
 
-## Fuentes
+## Referencias
 
-1. AEMPS-CIMA. Ficha técnica de Metronidazol Normon 250 mg comprimidos. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 13-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metronidazol Normon 250 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html
-- National Library of Medicine (US). DailyMed: Flagyl (metronidazole) capsule [Internet]. Bethesda (MD): NLM; [actualizado 25 may 2026; citado 12 nov 2026]. Disponible en: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384
-- National Center for Biotechnology Information. PubChem Compound Summary for CID 4173, Metronidazole [Internet]. Bethesda (MD): National Library of Medicine (US); [citado 12 nov 2026]. Disponible en: https://pubchem.ncbi.nlm.nih.gov/compound/4173
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metronidazol Normon 250 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en enero de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html)
+2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Metronidazol; actualizado el 15 de septiembre de 2026 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a689011-es.html)
+3. Workowski KA, Bachmann LH, Chan PA, Johnston CM, Muzny CA, Park I, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187. doi: [10.15585/mmwr.rr7004a1](https://doi.org/10.15585/mmwr.rr7004a1). PMID: [34292926](https://pubmed.ncbi.nlm.nih.gov/34292926/).
+4. Metronidazole tablets [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; marzo de 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02046a22-a5eb-4bb7-bec7-e5a2aa55e142)
+5. Mergenhagen KA, Wattengel BA, Skelly MK, Clark CM, Russo TA. Fact versus Fiction: a Review of the Evidence behind Alcohol and Antibiotic Interactions. Antimicrob Agents Chemother. 2020;64(3). doi: [10.1128/AAC.02167-19](https://doi.org/10.1128/AAC.02167-19). PMID: [31871085](https://pubmed.ncbi.nlm.nih.gov/31871085/).
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+7. Kissinger P, Muzny CA, Mena LA, Lillis RA, Schwebke JR, Beauchamps L, et al. Single-dose versus 7-day-dose metronidazole for the treatment of trichomoniasis in women: an open-label, randomised controlled trial. Lancet Infect Dis. 2018;18(11):1251-1259. doi: [10.1016/S1473-3099(18)30423-7](https://doi.org/10.1016/S1473-3099%2818%2930423-7). PMID: [30297322](https://pubmed.ncbi.nlm.nih.gov/30297322/).
+8. Vodstrcil LA, Plummer EL, Fairley CK, Hocking JS, Law MG, Petoumenos K, et al. Male-Partner Treatment to Prevent Recurrence of Bacterial Vaginosis. N Engl J Med. 2025;392(10):947-957. doi: [10.1056/NEJMoa2405404](https://doi.org/10.1056/NEJMoa2405404). PMID: [40043236](https://pubmed.ncbi.nlm.nih.gov/40043236/).
+9. Aliyu Attahir Z, Chaithongwongwatthana S, Ibrahim A, Lawal B. Male Partner Treatment for Bacterial Vaginosis: A Systematic Review and Meta-Analysis of Randomized Trials. Sex Transm Dis. 2026;53(11):846-852. doi: [10.1097/OLQ.0000000000002368](https://doi.org/10.1097/OLQ.0000000000002368). PMID: [42861563](https://pubmed.ncbi.nlm.nih.gov/42861563/).
 
 ## Sobre este artículo
 
