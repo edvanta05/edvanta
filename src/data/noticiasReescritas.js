@@ -648,7 +648,7 @@ export const NOTICIAS_REESCRITAS = {
     readingTime: '4 min',
     seoTitle: 'Pirtobrutinib en primera línea de LLC sin deleción 17p',
     seoDescription: 'La FDA aprobó pirtobrutinib en primera línea de LLC o LLP sin deleción 17p. Datos de BRUIN CLL-313, interacciones y situación en Colombia.',
-    description: 'La FDA aprobó pirtobrutinib (Jaypirca) como primer tratamiento de la leucemia linfocítica crónica sin deleción 17p. Resultados y precauciones.',
+    description: 'La FDA aprobó pirtobrutinib en primera línea de LLC o LLP sin deleción 17p. Datos de BRUIN CLL-313, interacciones y situación en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-retira-liquidos-orales-de-clopidogrel-por-contenido-inferior-al-rotulado': {
@@ -792,7 +792,7 @@ export const NOTICIAS_REESCRITAS = {
     readingTime: '4 min',
     seoTitle: 'Pedmarqsi: retiro de lotes y filtro obligatorio',
     seoDescription: 'Pedmarqsi solo puede usarse con filtro en el Reino Unido desde noviembre de 2026. Lotes retirados, inspección de los viales y qué aplica en Colombia.',
-    description: 'La MHRA retiró dos lotes de Pedmarqsi (tiosulfato de sodio) por riesgo de partículas y ahora exige usar un filtro. Qué deben hacer los hospitales.',
+    description: 'Pedmarqsi solo puede usarse con filtro en el Reino Unido desde noviembre de 2026. Lotes retirados, inspección de los viales y qué aplica en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-alerta-por-fallas-de-control-en-tiras-statstrip-para-cetonas': {
@@ -802,7 +802,7 @@ export const NOTICIAS_REESCRITAS = {
     readingTime: '4 min',
     seoTitle: 'Tiras StatStrip para cetonas: 12 lotes con fallas',
     seoDescription: 'La MHRA alertó por fallas de control en 12 lotes de tiras StatStrip para cetonas. Lotes, señales de cetoacidosis y qué revisar en un servicio farmacéutico.',
-    description: 'La MHRA alertó sobre fallas de control de calidad en tiras StatStrip para cetonas en sangre y su desabastecimiento. Qué hacer ante la cetoacidosis.',
+    description: 'La MHRA alertó por fallas de control en 12 lotes de tiras StatStrip para cetonas. Lotes, señales de cetoacidosis y qué revisar en un servicio farmacéutico.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-finaliza-guia-sobre-aplicaciones-y-software-para-medicamentos-de-prescripcion': {
@@ -852,7 +852,7 @@ export const NOTICIAS_REESCRITAS = {
     readingTime: '3 min',
     seoTitle: 'Inmunoglobulina y alergias: qué lotes revisa el PRAC',
     seoDescription: 'El PRAC revisa reacciones alérgicas con lotes de inmunoglobulina humana. Productos señalados, plazo de enero de 2027 y qué debe registrar la farmacia.',
-    description: 'El PRAC revisa reacciones alérgicas con lotes de Flebogamma DIF, Yimmugo y Gamunex y abarca todas las inmunoglobulinas humanas normales.',
+    description: 'El PRAC revisa reacciones alérgicas con lotes de inmunoglobulina humana. Productos señalados, plazo de enero de 2027 y qué debe registrar la farmacia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-participa-en-operacion-contra-desvio-de-medicamentos-en-el-distrito-federal': {
@@ -952,7 +952,7 @@ export const NOTICIAS_REESCRITAS = {
     readingTime: '4 min',
     seoTitle: 'Plumas, inhaladores e inyectores: borrador de la FDA',
     seoDescription: 'Borrador de la FDA sobre jeringas, autoinyectores e inhaladores: qué son las características EDDC, qué debe probar el fabricante y qué aplica en Colombia.',
-    description: 'La FDA publicó un borrador sobre el desempeño de los dispositivos que administran medicamentos y los productos combinados. Comentarios hasta 2027.',
+    description: 'Borrador de la FDA sobre jeringas, autoinyectores e inhaladores: qué son las características EDDC, qué debe probar el fabricante y qué aplica en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-finaliza-guia-para-estudiar-el-efecto-de-medicamentos-sobre-la-conduccion': {
