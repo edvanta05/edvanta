@@ -1,0 +1,158 @@
+{
+  "/img/clases/barrera-abierta-con-ultrasonido-resonancia.webp": {
+    "alto": 956,
+    "ancho": 652,
+    "archivo": "41467_2021_21022_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Gasca-Salas C, Fernández-Rodríguez B, Pineda-Pardo JA, et al. Nat Commun. 2021;12:779, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41467-021-21022-9"
+    },
+    "pmcid": "PMC7859400",
+    "recorte": null
+  },
+  "/img/clases/capilar-cerebral-uniones-estrechas.webp": {
+    "alto": 200,
+    "ancho": 745,
+    "archivo": "jciinsight-10-187328-g269.jpg",
+    "credito": {
+      "fuente": "Gould A, Luan Y, Hou Y, et al. JCI Insight. 2024;10(4):e187328, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1172/jci.insight.187328"
+    },
+    "pmcid": "PMC11949064",
+    "recorte": "0,416,745,616"
+  },
+  "/img/clases/ecografia-bloqueo-anestesico-local.webp": {
+    "alto": 276,
+    "ancho": 676,
+    "archivo": "BMRI2017-2752876.004.jpg",
+    "credito": {
+      "fuente": "Ueshima H, Otake H, Lin JA. Biomed Res Int. 2017;2017:2752876, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2017/2752876"
+    },
+    "pmcid": "PMC5244003",
+    "recorte": null
+  },
+  "/img/clases/electrocardiograma-toxicidad-anestesico-local.webp": {
+    "alto": 488,
+    "ancho": 564,
+    "archivo": "CRIA-2026-2604746-g004.webp",
+    "credito": {
+      "fuente": "Cao TAT, Nguyen TT. Case Rep Anesthesiol. 2026;2026:2604746, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/cria/2604746"
+    },
+    "pmcid": "PMC13528441",
+    "recorte": "20,224,584,712"
+  },
+  "/img/clases/electroencefalograma-despierto-y-anestesiado.webp": {
+    "alto": 272,
+    "ancho": 590,
+    "archivo": "fpsyg-12-673529-g001.jpg",
+    "credito": {
+      "fuente": "Shanker A, Abel JH, Schamberg G, et al. Front Psychol. 2021;12:673529, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fpsyg.2021.673529"
+    },
+    "pmcid": "PMC8222661",
+    "recorte": "80,682,670,954"
+  },
+  "/img/clases/encia-agrandada-por-fenitoina.webp": {
+    "alto": 430,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000101660-i01.jpg",
+    "credito": {
+      "fuente": "Gupta D, Chowdhary Z, Mehrotra S, et al. Cureus. 2026;18(1):e101660, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.101660"
+    },
+    "pmcid": "PMC12908508",
+    "recorte": "0,0,750,430"
+  },
+  "/img/clases/espinas-dendriticas-neurona-humana.webp": {
+    "alto": 1084,
+    "ancho": 1136,
+    "archivo": "ENEURO.0039-22.2022_f001.jpg",
+    "credito": {
+      "fuente": "Ofer N, Benavides-Piccione R, DeFelipe J, et al. eNeuro. 2022;9(3):ENEURO.0039-22.2022, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1523/ENEURO.0039-22.2022"
+    },
+    "pmcid": "PMC9186112",
+    "recorte": "2988,8,4124,1092"
+  },
+  "/img/clases/gammagrafia-transportador-de-dopamina.webp": {
+    "alto": 794,
+    "ancho": 760,
+    "archivo": "jnumed.121.263197f2.jpg",
+    "credito": {
+      "fuente": "Wallert ED, van de Giessen E, Knol RJJ, et al. J Nucl Med. 2022;63(Suppl 1):27S–32S, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2967/jnumed.121.263197"
+    },
+    "pmcid": "PMC9165729",
+    "recorte": null
+  },
+  "/img/clases/musculo-hipertermia-maligna-ryr1.webp": {
+    "alto": 563,
+    "ancho": 750,
+    "archivo": "415_2019_9209_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Knuiman GJ, Küsters B, Eshuis L, et al. J Neurol. 2019;266(4):876–87, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00415-019-09209-z"
+    },
+    "pmcid": "PMC6420893",
+    "recorte": null
+  },
+  "/img/clases/orina-verde-por-propofol.webp": {
+    "alto": 512,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000056588-i03.jpg",
+    "credito": {
+      "fuente": "El Farh R, Moueqqit O, Bouayed Z, et al. Cureus. 2024;16(3):e56588, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.56588"
+    },
+    "pmcid": "PMC11031367",
+    "recorte": null
+  },
+  "/img/clases/sangre-color-chocolate-metahemoglobinemia.webp": {
+    "alto": 826,
+    "ancho": 407,
+    "archivo": "CRIEM2015-670979.002.jpg",
+    "credito": {
+      "fuente": "Nappe TM, Pacelli AM, Katz K. Case Rep Emerg Med. 2015;2015:670979, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1155/2015/670979"
+    },
+    "pmcid": "PMC4383305",
+    "recorte": "21,22,428,848"
+  },
+  "/img/clases/sinapsis-humana-microscopia-electronica.webp": {
+    "alto": 470,
+    "ancho": 769,
+    "archivo": "elife-57013-fig4.jpg",
+    "credito": {
+      "fuente": "Montero-Crespo M, Dominguez-Alvaro M, Rondon-Carrillo P, et al. eLife. 2020;9:e57013, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7554/eLife.57013"
+    },
+    "pmcid": "PMC7375818",
+    "recorte": "0,0,769,470"
+  },
+  "/img/clases/tomografia-normal-con-toxicidad-por-carbamazepina.webp": {
+    "alto": 1520,
+    "ancho": 1300,
+    "archivo": "cureus-0018-00000118547-i01.webp",
+    "credito": {
+      "fuente": "Khan AA, Ghani A, Khan M, et al. Cureus. 2026;18(10):e118547, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.118547"
+    },
+    "pmcid": "PMC13795416",
+    "recorte": "150,40,1450,1560"
+  }
+}
