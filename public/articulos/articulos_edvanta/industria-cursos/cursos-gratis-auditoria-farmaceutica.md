@@ -1,114 +1,126 @@
 # Cursos de auditoría farmacéutica: cómo formarte como auditor
 
-Auditar no es buscar culpables. Es reunir evidencia objetiva para saber si un sistema funciona como se dice que funciona. En la industria farmacéutica se audita todo: la planta propia, los proveedores de materias primas, los laboratorios contratados y los distribuidores. Por eso la auditoría es una de las competencias más transversales del área de calidad y una de las que más rápido te hace visible dentro de una empresa.
+Para auditar en una empresa farmacéutica necesitas dos aprendizajes: la técnica de auditoría y las buenas prácticas que vas a revisar. El curso de Auditoría de Calidad Farmacéutica de Edvanta une los dos en español; la primera unidad es gratis. Abajo lo comparas con otros cursos y practicas corrigiendo hallazgos mal escritos.
 
 > **En resumen**
 >
-> - Existen auditorías de primera parte (internas), de segunda parte (a proveedores) y de tercera parte (certificación o autoridad sanitaria).
-> - La norma de referencia para auditar sistemas de gestión es ISO 19011.
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Auditoría de Calidad Farmacéutica, con casos para practicar hallazgos y redacción de informes.
+> - En Colombia, los fabricantes de medicamentos deben hacer una autoinspección por lo menos una vez al año.
+> - La guía de inspección de la Resolución 1160 de 2016 trae su propia escala: crítico, mayor, menor e informativo.
+> - La norma ISO 19011 se actualizó en 2026; muchos cursos todavía enseñan la edición de 2018.
+> - Un buen hallazgo dice qué se exige, qué se encontró y dónde está la diferencia. Nada más.
 
-## Tipos de auditoría en el sector farmacéutico
+## Compara los cursos de auditoría
 
-- **Autoinspección o auditoría interna:** la empresa se revisa a sí misma. Las BPM la exigen para detectar fallas antes que el inspector.
-- **Auditoría a proveedores:** se verifica que quien suministra materias primas, material de envase o servicios cumpla lo acordado.
-- **Auditoría de cliente:** otra empresa te audita porque fabricas o analizas para ella.
-- **Inspección de la autoridad sanitaria:** en Colombia, el INVIMA verifica el cumplimiento de las BPM y otras buenas prácticas.
-- **Auditoría de certificación:** un organismo certificador revisa, por ejemplo, el cumplimiento de ISO 9001.
+| Curso | Enfoque | Idioma | Precio |
+|---|---|---|---|
+| [Auditoría de Calidad Farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) | Industria y servicios farmacéuticos, hallazgos, informe y visitas del INVIMA | Español | COP 120.000 los primeros 7 días, luego 171.000 |
+| [Aseguramiento de la Calidad Farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica) | El sistema que vas a auditar | Español | COP 120.000 los primeros 7 días, luego 171.000 |
+| [Auditoría](/curso-de-auditoria) ([Edutin](https://edutin.com/sh-9215)) | Auditoría interna con ISO 19011:2018; el caso es de una empresa agroindustrial | Español, 4 semanas | Contenido gratis, certificado pago |
+| [ISO 9001:2015: interpretación, implementación y auditoría](/curso-de-iso-9001-2015-interpretacion-implementacion-y-auditoria) | Sistema de gestión de calidad | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/9VQa3Y) |
+| ISO 9001 QMS Audit | Auditoría de sistemas de gestión, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/7XQ6M3) |
+| Quality in Pharmaceutical Industry: GMP, GLP, GHP | Buenas prácticas, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/YVK45B) |
 
-## El ciclo de una auditoría
+Los dos primeros son de Edvanta e incluyen el certificado. Udemy no permitió revisar sus páginas el 31 de diciembre de 2026.
 
-1. **Programa:** qué se audita durante el año, con qué frecuencia y por qué, según el riesgo.
-2. **Planificación:** alcance, criterios, equipo auditor, agenda y listas de verificación.
-3. **Reunión de apertura:** se presentan el objetivo, la agenda y las reglas.
-4. **Recolección de evidencia:** entrevistas, observación y revisión de registros.
-5. **Hallazgos:** cada uno con criterio incumplido, evidencia y clasificación.
-6. **Reunión de cierre:** se presentan los hallazgos sin sorpresas.
-7. **Informe y seguimiento:** el auditado propone acciones y el auditor verifica su cierre.
+**Ojo con la edición de la norma.** La cuarta edición de ISO 19011, de 2026, reemplazó la de 2018 y amplió la orientación sobre auditoría remota [1]. Un curso basado en 2018 todavía te enseña el método, pero complétalo con los cambios. Los explicamos en [cómo ser auditor interno ISO 9001](/articulos/como-ser-auditor-interno-iso-9001).
 
-## Cómo se redacta un buen hallazgo
+## ¿Autoinspección, auditoría o inspección?
 
-Un hallazgo sólido tiene tres partes que no se mezclan:
+La norma colombiana usa los tres términos y conviene no mezclarlos.
 
-- **Requisito:** qué dice la norma, el procedimiento o el contrato.
-- **Evidencia:** lo que se vio, con datos verificables (registro, fecha, lote, persona entrevistada).
-- **Incumplimiento:** la brecha entre ambos, sin opiniones ni adjetivos.
-
-Por ejemplo: «El procedimiento de limpieza exige registrar la verificación visual. En el registro del equipo de mezcla del 3 de marzo no consta la verificación». Es preciso, comprobable y no acusa a nadie.
-
-## Cursos de auditoría en Edvanta
-
-| Curso | Dónde | Costo |
+| | Quién la hace | Para qué |
 |---|---|---|
-| [Auditoría de Calidad Farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Aseguramiento de la Calidad Farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Auditoría](/curso-de-auditoria) | Curso curado | Lo define la plataforma |
-| [ISO 9001:2015 — Interpretación, Implementación y Auditoría](/curso-de-iso-9001-2015-interpretacion-implementacion-y-auditoria) | Curso curado | Lo define la plataforma |
+| **Autoinspección** | Un equipo escogido por la empresa, interno o externo | Detectar fallas en las BPM y corregirlas |
+| **Auditoría de calidad** | Especialistas independientes o un equipo designado | Examinar todo o parte del sistema para mejorarlo; se extiende a proveedores y contratistas |
+| **Inspección** | La autoridad sanitaria | Verificar el cumplimiento legal |
 
-## Cursos de auditoría en otras plataformas
+Las dos primeras definiciones vienen del manual de BPM de la Resolución 1160 de 2016. Allí también se exige que la autoinspección tenga instrucciones escritas, se haga al menos una vez al año, termine en un reporte y tenga seguimiento [2].
 
-| Curso | Plataforma | Enlace |
-|---|---|---|
-| ISO 9001 QMS Audit | Udemy | [Ver curso](https://trk.udemy.com/7XQ6M3) |
-| Quality in Pharmaceutical Industry: GMP, GLP, GHP | Udemy | [Ver curso](https://trk.udemy.com/YVK45B) |
+ISO usa otra clasificación, que oirás en los cursos: primera parte (interna), segunda parte (a proveedores) y tercera parte (certificación) [1].
 
-> **Contenido editorial:** algunos enlaces pueden ser de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
+## La escala que usa la guía de inspección
 
-## Qué revisar en una auditoría a proveedores
+Muchas personas creen que «crítico» y «mayor» dependen del gusto del auditor. La guía de inspección colombiana los define [2]:
 
-Cuando auditas a quien te vende un principio activo, un excipiente o un servicio de análisis, conviene enfocarte en lo que puede afectar tu producto:
+- **Crítico (C):** alto impacto en la calidad del producto; puede poner en peligro a quien lo usa.
+- **Mayor (M):** impacto medio en la calidad y la seguridad.
+- **Menor (m):** impacto bajo en la calidad, sin afectar la seguridad.
+- **Informativo (I):** sin impacto.
 
-- **Estado regulatorio:** certificaciones vigentes y resultados de inspecciones recientes.
-- **Control de cambios:** si te avisan antes de cambiar proceso, sitio o proveedor de sus propias materias primas.
-- **Manejo de desviaciones y quejas** relacionadas con el material que te suministran.
-- **Integridad de los certificados de análisis:** que los resultados correspondan a análisis reales y trazables.
-- **Almacenamiento y transporte:** condiciones de temperatura y protección del material hasta tu bodega.
+Usa esta escala en tus autoinspecciones. Así el equipo habla el mismo idioma que el inspector.
 
-El resultado alimenta la calificación del proveedor y define cada cuánto volverás a auditarlo.
+## Taller: corrige estos tres hallazgos
 
-## Habilidades que distinguen a un buen auditor
+Los casos son ficticios.
 
-La técnica se aprende rápido; lo difícil es lo humano. Un buen auditor:
+**Hallazgo 1. «El área de pesaje está desordenada y el personal no tiene cultura de calidad».**
+Es una opinión. ¿Qué se vio? ¿Qué se incumplió? Mejor: «El PNO-012 exige una sola materia prima por cabina. El 3 de marzo, a las 10:20, había lactosa lote A21 y almidón lote B07 en la cabina 2».
 
-- **Pregunta abierto:** «¿cómo hace esta tarea?» en lugar de «¿usted sigue el procedimiento?».
-- **Pide la evidencia:** «muéstreme el registro» vale más que cualquier explicación.
-- **Escucha más de lo que habla** y toma notas exactas.
-- **Mantiene la calma** cuando el auditado se pone a la defensiva.
-- **Separa hechos de interpretaciones** al escribir el informe.
+**Hallazgo 2. «Falta la firma en el registro de limpieza. Se recomienda capacitar a todos».**
+Mezcla el hallazgo con la solución. Además, capacitar a todos casi nunca es la causa. Mejor: «El registro de limpieza del mezclador del 3 de marzo no tiene la firma de verificación que exige el numeral 5.4 del PNO-020». La causa la investiga el área auditada.
 
-Las habilidades de comunicación cuentan tanto como la norma. Los cursos de [comunicación asertiva](/curso-de-comunicacion-asertiva) y de [negociación y persuasión](/curso-de-negociacion-y-persuasion) de Edvanta, con la primera unidad gratis, te ayudan con entrevistas difíciles y reuniones de cierre.
+**Hallazgo 3. «Juan no sabía contestar».**
+Se audita el proceso, no a la persona. Mejor: «El registro de entrenamiento del operario de la tableteadora no incluye la versión 4 del procedimiento, vigente desde enero».
 
-## Cómo prepararte para la primera auditoría como auditor
+Una prueba rápida: si otra persona lee tu hallazgo sin haber estado allí, ¿puede ir a buscar la evidencia? Si no puede, reescríbelo.
 
-- Lee el procedimiento del proceso que vas a auditar dos veces: una para entenderlo y otra para hacer tus preguntas.
-- Revisa las auditorías anteriores y sus acciones pendientes.
-- Prepara una lista de verificación, pero no la sigas como un guion.
-- Acompaña a un auditor con experiencia antes de liderar.
+## Auditar a un proveedor: qué mirar en cuatro horas
+
+La norma pide evaluar a los proveedores antes de aprobarlos, según su historial y el tipo de material [2]. Si vas a visitarlo, reparte el tiempo:
+
+1. **Primera hora.** Recorre el camino del material, desde la recepción hasta el despacho.
+2. **Segunda hora.** Escoge un lote que te hayan vendido y pide todo su historial. Un lote real muestra más que diez procedimientos.
+3. **Tercera hora.** Revisa desviaciones, quejas y cambios del último año. Pregunta si te avisaron de los que te afectaban.
+4. **Cuarta hora.** Compara un certificado de análisis con los datos originales y cierra con los hallazgos.
+
+## ¿Cómo preguntar sin que el otro se cierre?
+
+| En lugar de… | Prueba con… |
+|---|---|
+| «¿Usted sigue el procedimiento?» | «Muéstreme cómo lo hace» |
+| «¿Por qué hicieron esto mal?» | «¿Qué pasó ese día?» |
+| «¿Todo está bien?» | «¿Qué hace cuando el equipo falla?» |
+
+Escuchar es una técnica y se entrena. Si las entrevistas te cuestan, Edvanta tiene un curso de [Comunicación Asertiva](/curso-de-comunicacion-asertiva) (COP 60.000 los primeros siete días, luego 86.000) y otro de [Negociación y Persuasión](/curso-de-negociacion-y-persuasion) (COP 80.000, luego 114.000). En ambos la primera unidad es gratis.
+
+## Ruta para llegar a tu primera auditoría
+
+1. **Mes 1.** Estudia las BPM y haz el curso de auditoría. Lee la sección 8 del manual de la Resolución 1160.
+2. **Mes 2.** Acompaña una autoinspección como observador. Escribe tus propios hallazgos y compáralos con los del auditor.
+3. **Mes 3.** Audita un proceso pequeño que no sea el tuyo, con apoyo de alguien con experiencia.
+4. **Después.** Haz seguimiento: vuelve a mirar si la acción funcionó. Ahí se aprende a escribir mejor.
+
+Para profundizar tienes [qué es una auditoría y cómo se realiza](/articulos/que-es-una-auditoria-y-como-se-realiza) y [cursos de desviaciones y CAPA](/articulos/cursos-gratis-capa-desviaciones).
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Edutin ni de Udemy. Confirma precio y certificado en cada plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Hay cursos de auditoría farmacéutica gratis?
 
-Sí. En Edvanta, Auditoría de Calidad Farmacéutica se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+El curso general de auditoría de Edutin tiene contenido gratis y certificado pago. En Edvanta es gratis la primera unidad del curso especializado en farmacia.
 
-### ¿Qué norma se usa para auditar sistemas de gestión?
+### ¿Cada cuánto se hace la autoinspección?
 
-ISO 19011 da las directrices para auditar sistemas de gestión: principios, gestión del programa, realización de la auditoría y competencia de los auditores.
+Por lo menos una vez al año. También puede hacerse en casos especiales, como un retiro de producto o rechazos repetidos [2].
 
-### ¿Qué diferencia hay entre auditoría e inspección?
+### ¿El certificado me convierte en auditor?
 
-La auditoría la puede hacer la propia empresa, un cliente o un certificador. La inspección la hace la autoridad sanitaria con facultades legales, como el INVIMA en Colombia.
+No por sí solo. Demuestra que te formaste. La empresa define la competencia y te designa, normalmente después de practicar con un auditor experimentado.
 
-### ¿Cómo se clasifican los hallazgos?
+### ¿Puedo auditar mi propia área?
 
-Muchas organizaciones los clasifican como críticos, mayores o menores, según el riesgo para el paciente y para el producto. El criterio exacto debe estar definido en el procedimiento de auditoría de cada empresa.
+Evítalo. La independencia es uno de los principios de ISO 19011, porque sostiene la imparcialidad de las conclusiones [1].
 
-### ¿Un químico farmacéutico recién graduado puede ser auditor interno?
+### ¿Un regente de farmacia puede formarse como auditor?
 
-Sí, con formación en la norma, en técnicas de auditoría y acompañamiento de auditores con experiencia. La independencia es clave: no se audita el propio trabajo.
+Sí. Los servicios farmacéuticos también se auditan, y el curso de Edvanta tiene una unidad sobre ellos. Lo que cambia es la norma que se revisa.
 
-## Fuentes
+## Siguiente paso
 
-- [ISO — ISO 19011, directrices para auditar sistemas de gestión](https://www.iso.org/standard/70017.html)
-- [Normograma del INVIMA — Resolución 1160 de 2016](https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_1160_2016.htm)
-- [OMS — Buenas prácticas de manufactura](https://www.who.int/teams/health-product-and-policy-standards/standards-and-specifications/norms-and-standards/gmp)
+Escoge un registro de tu área y escribe un hallazgo con la fórmula «se exige, se encontró, falta». Luego quítale todos los adjetivos. Lo que quede es lo que escribiría un buen auditor.
+
+## Referencias
+
+1. International Organization for Standardization. ISO 19011:2026: guidelines for auditing management systems. 4.ª ed. [Internet]. Ginebra: ISO; 2026 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/iso/iso-19011-2026/1b0e8e8d678341e0b4a83d8a0e833ad9/redline-iso-19011-2026.pdf)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)

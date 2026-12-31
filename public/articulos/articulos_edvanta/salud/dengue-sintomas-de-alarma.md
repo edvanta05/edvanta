@@ -24,7 +24,7 @@ En un niño pequeño, el llanto que no se calma, que no quiera comer ni beber o 
 
 La etapa crítica suele empezar entre el día 3 y el día 7, cuando la temperatura baja a 37,5 °C o menos, y no pasa de 48 a 72 horas [1]. **Que se quite la fiebre no significa que ya pasó el peligro.**
 
-Mientras llegas a urgencias, no tomes más medicamentos y lleva anotado cuándo empezó la fiebre.
+Mientras llegas a urgencias, no tomes más calmantes ni antiinflamatorios por tu cuenta y lleva anotado cuándo empezó la fiebre.
 
 ## Síntomas del dengue
 

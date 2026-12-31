@@ -1,122 +1,157 @@
 # Cursos de control de calidad farmacéutico: online y con certificado
 
-En control de calidad nadie te pregunta si conoces la teoría del HPLC; te entregan un cromatograma y te preguntan **si el lote cumple**. Por eso los mejores cursos de control de calidad farmacéutico no se quedan en conceptos: te ponen a calcular, a interpretar resultados y a decidir qué hacer cuando un dato no cuadra.
-
-Aquí encontrarás qué aprender para trabajar en un laboratorio de análisis, qué cursos existen (en Edvanta, con la primera unidad gratis, y complementarios en otras plataformas) y una ruta práctica para llegar a tu primera entrevista con algo concreto que mostrar.
+Para conseguir tu primer trabajo en control de calidad farmacéutico, busca un curso que te haga calcular, interpretar resultados y documentar bien. Eso es lo que hace un analista todos los días. En esta guía comparas cursos en español y en inglés, ves qué exige la norma colombiana al personal del laboratorio y resuelves tres cálculos típicos de una prueba técnica.
 
 > **En resumen**
 >
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Control de Calidad de Medicamentos, Validación de Métodos Analíticos, Buenas Prácticas de Laboratorio y Estudios de Estabilidad. El certificado verificable es opcional: de COP 60.000 a COP 120.000 según el curso.
-> - Lo que más se evalúa en entrevistas: cálculos farmacopeicos, cromatografía, validación de métodos, estabilidad e investigaciones fuera de especificación.
-> - La integridad de datos ya no es un tema de sistemas: es responsabilidad de cada analista.
+> - En Colombia, el laboratorio de control de calidad se rige por la Resolución 3619 de 2013.
+> - Un analista nuevo trabaja bajo supervisión hasta demostrar que es competente. Ningún curso en línea reemplaza ese paso.
+> - Practica al menos tres cálculos: disolución con reposición, base anhidra e impurezas con factor de respuesta.
+> - Los cursos de Edvanta son pagos, con primera unidad gratis y certificado incluido.
 
-## Qué hace un analista de control de calidad
+## Cursos de control de calidad en español
 
-El laboratorio de control de calidad decide, con datos, si un material o un producto puede seguir. Un día normal incluye:
+Son de Edvanta. El primer precio aplica durante los primeros 7 días y el segundo, después. El certificado es de educación informal.
 
-- **Análisis de materias primas** antes de que entren a producción: identificación, pureza y ensayos de la monografía o de la especificación aprobada.
-- **Análisis de producto en proceso y terminado:** valoración, uniformidad de contenido, disolución, impurezas, humedad y límites microbianos.
-- **Estudios de estabilidad:** muestras que se analizan en tiempos definidos para sustentar la vida útil y las condiciones de almacenamiento.
-- **Calificación y verificación de equipos:** balanzas, cromatógrafos y disolutores que deben demostrar que funcionan antes de usarse.
-- **Investigaciones fuera de especificación (OOS):** cuando un resultado no cumple, el laboratorio debe demostrar si fue un error analítico o un problema real del producto, con un procedimiento definido.
-
-Un buen analista no solo ejecuta: **revisa sus propios datos con escepticismo**. ¿La aptitud del sistema se cumplió? ¿La pesada está dentro del rango? ¿El integrador procesó todos los picos con el mismo criterio?
-
-## Técnicas y normas que debes conocer
-
-- **Cromatografía líquida (HPLC):** la técnica más usada para valoración e impurezas. Debes entender la aptitud del sistema, el factor de respuesta y la integración de picos.
-- **Disolución:** ensayo clave para formas sólidas orales; incluye el cálculo con reposición de medio y la comparación de perfiles con el factor f2.
-- **Validación de métodos analíticos:** demuestra que un método es exacto, preciso, específico y lineal. La referencia internacional es la guía ICH Q2, complementada por ICH Q14 sobre el desarrollo de procedimientos analíticos.
-- **Estabilidad:** las guías ICH Q1 definen las condiciones y la frecuencia de los estudios.
-- **Farmacopeas:** las monografías y capítulos generales (por ejemplo, de la Farmacopea de los Estados Unidos) son la referencia de ensayos y límites.
-- **Integridad de datos (ALCOA+):** los resultados deben ser atribuibles, legibles, contemporáneos, originales y exactos, con trazabilidad completa en los sistemas cromatográficos.
-
-## Cursos de control de calidad farmacéutico en Edvanta: primera unidad gratis
-
-Estos cursos se empiezan **gratis** (la primera unidad de cada curso) en el aula de Edvanta, en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, si lo quieres.
-
-| Curso gratis | Para qué te sirve |
-|---|---|
-| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | El trabajo completo del laboratorio, de la muestra al certificado de análisis |
-| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Parámetros de validación y cómo documentarlos |
-| [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Organización, registros y confiabilidad de los resultados |
-| [Estudios de Estabilidad](/curso-de-estudios-de-estabilidad-de-medicamentos) | Diseño de estudios y su uso en el registro sanitario |
-
-## Cursos de control de calidad online en otras plataformas
-
-Para profundizar en una técnica o practicar en inglés, esta selección cubre los temas más pedidos. Edvanta no dicta estos cursos.
-
-| Curso | Plataforma | Enlace |
+| Curso | Para qué te sirve | Precio |
 |---|---|---|
-| Pharmaceutical Quality Control | Udemy | [Ver curso](https://trk.udemy.com/Gbq356) |
-| Learn HPLC Sample Preparations and Calculations | Udemy | [Ver curso](https://trk.udemy.com/L0EAvo) |
-| Detailed Introduction to Pharmaceutical Analysis | Udemy | [Ver curso](https://trk.udemy.com/m4196a) |
-| Statistical Evaluation of Stability Studies in Pharmaceuticals | Udemy | [Ver curso](https://trk.udemy.com/7XKRAd) |
-| How to Perform Investigations in Pharmaceuticals | Udemy | [Ver curso](https://trk.udemy.com/KBEaRy) |
-| Certificate Course in Pharmaceutical Microbiology | Udemy | [Ver curso](https://trk.udemy.com/yZoJDb) |
-| Quality Control Microbiology in Pharmaceuticals | Udemy | [Ver curso](https://trk.udemy.com/NGE1db) |
-| A Complete Guide to Analytical Method Validation | Udemy | [Ver curso](https://trk.udemy.com/OYEVNr) |
+| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | El recorrido completo: de la muestra a la liberación | COP 120.000 / 171.000 |
+| [Buenas Prácticas de Laboratorio (BPL)](/curso-de-buenas-practicas-de-laboratorio-bpl) | Orden, registros y resultados confiables | COP 120.000 / 171.000 |
+| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Demostrar que un método sirve | COP 120.000 / 171.000 |
+| [Estudios de Estabilidad](/curso-de-estudios-de-estabilidad-de-medicamentos) | Sustentar la vida útil | COP 100.000 / 143.000 |
 
-> **Contenido editorial:** algunos enlaces pueden ser de afiliado. El acceso, el precio y el certificado los define cada plataforma; verifícalos antes de inscribirte.
+Si vas a tomar solo uno, empieza por el primero. Validación se entiende mejor cuando ya conoces los ensayos.
 
-## Los cálculos que más se preguntan en una entrevista
+## Cursos en Udemy, según la tarea
 
-Si te preparas para una prueba técnica de analista, practica estos cinco hasta hacerlos sin dudar:
+| Si quieres practicar… | Curso | Enlace |
+|---|---|---|
+| Panorama general | Pharmaceutical Quality Control | [Ver en Udemy](https://trk.udemy.com/Gbq356) |
+| Preparar muestras y calcular en HPLC | Learn HPLC Sample Preparations and Calculations | [Ver en Udemy](https://trk.udemy.com/L0EAvo) |
+| Técnicas de análisis | Detailed Introduction to Pharmaceutical Analysis | [Ver en Udemy](https://trk.udemy.com/m4196a) |
+| Datos de estabilidad | Statistical Evaluation of Stability Studies in Pharmaceuticals | [Ver en Udemy](https://trk.udemy.com/7XKRAd) |
+| Investigar resultados | How to Perform Investigations in Pharmaceuticals | [Ver en Udemy](https://trk.udemy.com/KBEaRy) |
+| Microbiología | Certificate Course in Pharmaceutical Microbiology | [Ver en Udemy](https://trk.udemy.com/yZoJDb) |
+| Microbiología del laboratorio | Quality Control Microbiology in Pharmaceuticals | [Ver en Udemy](https://trk.udemy.com/NGE1db) |
+| Validación | A Complete Guide to Analytical Method Validation | [Ver en Udemy](https://trk.udemy.com/OYEVNr) |
 
-1. **Valoración por HPLC con estándar externo:** relación de áreas, pesos, diluciones y potencia del estándar.
-2. **Uniformidad de contenido:** cálculo del valor de aceptación a partir de las unidades individuales.
-3. **Disolución con reposición de medio:** corrección por el volumen retirado en cada tiempo.
-4. **Humedad por Karl Fischer y conversión a base anhidra.**
-5. **Impurezas con factor de respuesta relativo.**
+La clasificación se basa en el título de cada curso. Udemy no permitió consultar sus páginas el 31 de diciembre de 2026, así que confirma idioma, temario, fecha de actualización y certificado.
 
-Hazlos primero a mano o en una hoja de cálculo. Si después usas inteligencia artificial para revisarlos, compara siempre con tu resultado: la guía [Claude para control de calidad farmacéutica](/guia/claude-control-de-calidad-farmaceutica) trae 20 ejercicios con datos ficticios y una clave de respuestas calculada con código para practicar exactamente eso.
+## Qué exige Colombia a quien trabaja en el laboratorio
 
-## Cómo elegir un curso de control de calidad
+La Resolución 3619 de 2013 contiene el manual de buenas prácticas de estos laboratorios. Aplica tanto al laboratorio de la planta como al externo que presta el servicio [1]. Para quien busca empleo, tres puntos importan:
 
-- **Busca ejercicios con números.** Un curso de control de calidad sin cálculos es un curso de definiciones.
-- **Revisa que hable de investigaciones.** Saber qué hacer ante un resultado fuera de especificación es lo que más diferencia a un analista junior de uno confiable.
-- **Confirma el enfoque de integridad de datos.** Las inspecciones actuales revisan los registros electrónicos, no solo el informe final.
-- **Prefiere cursos con evaluación.** Los quices te muestran qué no dominas antes de que lo descubra un supervisor.
-- **Si necesitas certificado, que sea verificable.** Un reclutador debe poder comprobarlo en línea.
+- **Dirección técnica.** Un químico farmacéutico responde por los análisis fisicoquímicos y los supervisa. En microbiología puede hacerlo un microbiólogo, un bacteriólogo u otro profesional con formación y experiencia para esa función.
+- **Personal en capacitación.** Debe estar supervisado, y la norma recomienda evaluarlo formalmente al terminar.
+- **Cargos escritos.** El laboratorio debe tener descripciones de cargo y registros de la formación y experiencia de su personal técnico.
 
-## Ruta de 90 días para tu primer cargo en control de calidad
+Además, el jefe de control de calidad y el de producción deben ser independientes entre sí [2]. La razón es simple: quien fabrica no debe decidir solo si su lote está bien.
 
-1. **Mes 1: las bases.** Estudia Control de Calidad de Medicamentos y Buenas Prácticas de Laboratorio. Meta: entender el recorrido de una muestra y cómo se documenta.
-2. **Mes 2: la técnica.** Practica los cinco cálculos de la sección anterior y estudia Validación de Métodos Analíticos. Meta: poder explicar qué es la aptitud del sistema y por qué importa.
-3. **Mes 3: la evidencia.** Completa Estudios de Estabilidad, saca tus certificados y prepara una historia breve de una investigación fuera de especificación (aunque sea con un caso de práctica) para contarla en la entrevista.
+Guarda tus certificados y anota qué ensayos has hecho, con qué equipo y bajo qué supervisión. Ese historial es lo que el laboratorio necesita para asignarte tareas.
 
-## Salidas laborales
+## Tres cálculos de prueba técnica, resueltos
 
-- **Analista de control de calidad fisicoquímico:** ensayos en materias primas, producto en proceso y terminado.
-- **Analista de HPLC:** especialista en cromatografía, con frecuencia el puesto más demandado del laboratorio.
-- **Analista de estabilidad:** planificación y seguimiento de los estudios que sustentan la vida útil.
-- **Analista de microbiología:** límites microbianos, monitoreo ambiental y esterilidad.
-- **Coordinador de laboratorio:** revisión de datos, liberación de resultados e investigaciones.
+Todos los datos son ficticios. Intenta resolver cada uno antes de leer la respuesta.
+
+### 1. Disolución con reposición de medio
+
+Tableta de 250 mg en 900 mL. En cada tiempo sacas 10 mL y repones medio limpio.
+
+| Tiempo | Concentración medida |
+|---|---|
+| 15 min | 0,1950 mg/mL |
+| 30 min | 0,2480 mg/mL |
+
+A los 30 minutos, el vaso ya no contiene lo que retiraste a los 15. Hay que sumarlo:
+
+- En el vaso: 0,2480 × 900 = 223,20 mg.
+- Retirado antes: 0,1950 × 10 = 1,95 mg.
+- Total disuelto: 225,15 mg ÷ 250 mg = **90,1 %**.
+
+Sin la corrección habrías informado 89,3 %. La diferencia es pequeña aquí, pero crece con cada muestra que tomas.
+
+### 2. De «tal cual» a base anhidra
+
+Una materia prima da una valoración de 98,2 % tal cual y contiene 3,5 % de agua. Su especificación es de 98,0 % a 102,0 % **en base anhidra**.
+
+98,2 ÷ (1 − 0,035) = **101,8 %**. Cumple.
+
+El error típico es comparar 98,2 % contra la especificación y firmar. El resultado también habría «cumplido», pero por una razón equivocada, y el informe quedaría mal.
+
+### 3. Impureza con factor de respuesta relativo
+
+| Dato | Valor |
+|---|---|
+| Área de la impureza en la muestra | 9.000 |
+| Área del estándar del principio activo | 25.000 |
+| Concentración del estándar | 0,005 mg/mL |
+| Concentración de la muestra | 1,0 mg/mL |
+| Factor de respuesta relativo | 0,8 |
+| Límite | 0,20 % |
+
+- Sin el factor: (9.000 ÷ 25.000) × (0,005 ÷ 1,0) × 100 = 0,18 %. Parece que cumple.
+- Con el factor: 0,18 ÷ 0,8 = **0,225 %**. Redondeado a 0,23 %, **no cumple**.
+
+El detector «ve» menos la impureza que el principio activo. Si olvidas el factor, apruebas un lote que debía investigarse. Revisa siempre cómo define el factor tu método, porque algunos lo expresan al revés y entonces se multiplica.
+
+Para más práctica, la guía [Claude para control de calidad farmacéutica](/guia/claude-control-de-calidad-farmaceutica) trae ejercicios con datos ficticios. En [análisis farmacéutico](/articulos/cursos-gratis-analisis-farmaceutico) resolvemos una valoración y el factor f2.
+
+## Lo que diferencia a un buen analista
+
+El cálculo correcto es la mitad del trabajo. La otra mitad es que se pueda comprobar. En un análisis de cartas de advertencia de la FDA entre 2010 y 2020, las fallas de documentación e integridad de datos aparecieron en el 21 % de las que trataban de buenas prácticas de manufactura. Las de control de calidad, en el 15 % [3].
+
+Antes de entregar un resultado, hazte estas preguntas:
+
+1. ¿El equipo estaba calibrado y la prueba de aptitud del sistema pasó?
+2. ¿Anoté el peso en el momento, con la impresión de la balanza?
+3. ¿Integré todos los picos con el mismo criterio?
+4. ¿Otra persona podría repetir mi cálculo solo con lo que escribí?
+5. ¿Algo me sorprendió? Si es así, ¿lo informé?
+
+¿Te equivocaste al escribir? La norma colombiana dice cómo corregir: una línea simple sobre el dato, sin borrarlo ni taparlo; el dato nuevo al lado, con firma, fecha y motivo del cambio [1]. Hazlo así también cuando practiques: el hábito se nota.
+
+Si el resultado no cumple, no repitas la prueba hasta que dé bien. Se avisa y se investiga. El paso a paso está en [investigaciones de laboratorio](/articulos/cursos-gratis-investigaciones-de-laboratorio).
+
+## Plan de 90 días hacia el primer cargo
+
+| Mes | Estudio | Lo que puedes llevar a una entrevista |
+|---|---|---|
+| 1 | Control de calidad y BPL | El recorrido de una muestra en una hoja |
+| 2 | Cálculos e HPLC | Una hoja de cálculo propia con los tres ejercicios, comprobada a mano |
+| 3 | Validación o estabilidad | El relato de una investigación ficticia: qué pasó, qué revisaste, qué decidiste |
+
+Si te gusta más el trabajo con cultivos y áreas limpias, mira [microbiología farmacéutica](/articulos/cursos-gratis-microbiologia-farmaceutica). Si prefieres los equipos, sigue con [HPLC](/articulos/cursos-gratis-hplc).
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Udemy. Confirma precio y certificado en la plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Hay cursos de control de calidad farmacéutico gratis con certificado?
 
-Sí. En Edvanta la primera unidad de los cursos de control de calidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). En otras plataformas, el acceso gratuito y el certificado dependen de cada una.
+En Edvanta solo la primera unidad es gratis; el certificado viene con el curso completo, que es pago. Para opciones sin costo mira [formación gratuita en calidad farmacéutica](/articulos/formacion-gratuita-calidad-farmaceutica-fda-oms-ich-ema).
 
-### ¿Qué debo aprender primero: HPLC o validación de métodos?
+### ¿Qué aprendo primero: HPLC o validación?
 
-Primero las bases del laboratorio y el HPLC, porque la validación de métodos supone que ya entiendes cómo funciona el ensayo que vas a validar.
+HPLC. Validar un método supone que ya entiendes cómo funciona el ensayo.
 
-### ¿Un curso de control de calidad online reemplaza la práctica en laboratorio?
+### ¿Un curso en línea reemplaza la práctica?
 
-No. Te da el criterio y los cálculos, pero la destreza con los equipos se gana en el laboratorio. Usa el curso para llegar preparado a tus prácticas o a tu primer empleo.
+No. Enseña el criterio y los cálculos. El manejo de equipos se aprende en el laboratorio, con supervisión.
 
-### ¿Qué es un resultado fuera de especificación (OOS)?
+### ¿Control de calidad y aseguramiento de calidad son lo mismo?
 
-Es un resultado analítico que no cumple la especificación aprobada. El laboratorio debe investigarlo con un procedimiento definido para determinar si hubo un error analítico o si el producto realmente no cumple.
+No. Control de calidad analiza y entrega datos. Aseguramiento cuida el sistema completo para que el producto salga bien. La comparación está en la guía de [aseguramiento de calidad](/articulos/cursos-de-aseguramiento-de-calidad).
 
-### ¿Control de calidad es lo mismo que aseguramiento de calidad?
+### ¿Tengo que ser químico farmacéutico?
 
-No. Control de calidad analiza y genera los datos; aseguramiento de calidad diseña y vigila el sistema que garantiza que todo el proceso, incluido el laboratorio, esté bajo control.
+Para ser el responsable técnico de los análisis fisicoquímicos, sí [1]. Para otros cargos, el laboratorio define la formación en la descripción de cada puesto.
 
-## Fuentes
+## Siguiente paso
 
-- [ICH — Guías de calidad (Q1, Q2 y Q14)](https://www.ich.org/page/quality-guidelines)
-- [FDA — Investigating Out-of-Specification Test Results for Pharmaceutical Production](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/investigating-out-specification-oos-test-results-pharmaceutical-production-level-2-revision)
-- [Normograma del INVIMA](https://normograma.invima.gov.co)
+Cambia los datos de los tres ejercicios y resuélvelos otra vez a mano. Cuando el resultado coincida con tu hoja de cálculo, tienes algo concreto que mostrar.
+
+## Referencias
+
+1. Colombia. Ministerio de Salud y Protección Social. Resolución 3619 de 2013, por la cual se expide el Manual de Buenas Prácticas de Laboratorio de Control de Calidad de Productos Farmacéuticos y su guía de evaluación [Internet]. Bogotá: Minsalud; 2013 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_3619_2013.htm)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)
+3. Rathore AS, Li Y, Chhabra H, Lohiya A. FDA Warning Letters: A Retrospective Analysis of Letters Issued to Pharmaceutical Companies from 2010-2020. J Pharm Innov. 2022. doi: [10.1007/s12247-022-09678-2](https://doi.org/10.1007/s12247-022-09678-2). PMID: [35992018](https://pubmed.ncbi.nlm.nih.gov/35992018/).

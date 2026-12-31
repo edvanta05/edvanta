@@ -1,107 +1,139 @@
 # Cursos de validación de métodos analíticos: ICH Q2(R2) y Q14 explicadas
 
-Validar un método analítico es demostrar, con datos, que sirve para lo que se va a usar. Si un método de valoración no es exacto, el laboratorio puede liberar un lote subpotente sin saberlo. Por eso la validación es un requisito de las buenas prácticas de laboratorio y del registro sanitario, y es una de las competencias que más diferencian a un analista con experiencia de uno que apenas empieza.
+Validar un método es probar, con datos y criterios fijados antes, que mide lo que debe medir. Para aprenderlo en español, Edvanta tiene un curso de cinco unidades y 33 clases con estadística y casos; la primera unidad es gratis. La ICH ofrece además siete módulos gratuitos en inglés sobre las guías Q2(R2) y Q14.
 
 > **En resumen**
 >
-> - Desde 2023, la referencia internacional son ICH Q2(R2), sobre la validación, e ICH Q14, sobre el desarrollo de procedimientos analíticos, con un enfoque de ciclo de vida.
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Validación de Métodos Analíticos: 33 clases en cinco unidades, con diseño experimental, estadística y casos.
-> - No todo método se valida completo: los métodos farmacopeicos se verifican y los transferidos se comparan.
+> - En la Q2(R2) vigente, la linealidad es una de las formas de demostrar la respuesta dentro del rango. No es obligatorio que todo sea una línea recta.
+> - La robustez se estudia durante el desarrollo, antes de validar.
+> - Un coeficiente de 0,999 no prueba que un método sea lineal. Hay que mirar los residuos.
+> - Los métodos de farmacopea no se validan desde cero, pero sí se comprueban con tu producto.
 
-## Validar, verificar o transferir
+## Cursos comparados
 
-- **Validación completa:** para métodos desarrollados por el laboratorio o modificados de forma importante.
-- **Verificación:** para métodos farmacopeicos, como los de la USP o la Farmacopea Europea. Se demuestra que el método funciona en tu laboratorio, con tus equipos y tu producto. La USP lo describe en el capítulo <1226>.
-- **Transferencia:** cuando un método validado pasa de un laboratorio a otro, por ejemplo, del desarrollo a la planta o a un laboratorio contratado. La USP lo trata en el capítulo <1224>.
+| Curso | Cuándo te conviene | Idioma | Precio |
+|---|---|---|---|
+| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Quieres el tema completo, con diseño experimental y métodos microbiológicos | Español | COP 120.000 los primeros 7 días, luego 171.000 |
+| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Todavía no conoces las técnicas ni las especificaciones | Español | COP 120.000 los primeros 7 días, luego 171.000 |
+| [Estudios de Estabilidad](/curso-de-estudios-de-estabilidad-de-medicamentos) | Trabajas con métodos indicadores de estabilidad | Español | COP 100.000 los primeros 7 días, luego 143.000 |
+| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Necesitas la visión de toda la planta | Español | COP 120.000 los primeros 7 días, luego 171.000 |
+| [Módulos de la ICH](https://ich.org/training-materials/q2-r2-q14-training/) | Lees inglés y ya manejas lo básico | Inglés | Gratis |
+| A Complete Guide to Analytical Method Validation | Tema específico, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/OYEVNr) |
+| Detailed Introduction to Pharmaceutical Analysis | Introducción, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/m4196a) |
 
-Elegir bien el camino ahorra semanas de trabajo y evita observaciones en una inspección.
+Los cuatro primeros son de Edvanta e incluyen el certificado. Los siete módulos de la ICH están fechados en julio de 2025 [1]. Udemy no permitió consultar sus páginas el 31 de diciembre de 2026: antes de pagar, revisa que el curso explique la versión R2 y no la anterior.
 
-## Los parámetros de desempeño
+## ¿Validar, verificar o comparar?
 
-| Parámetro | La pregunta que responde |
+| Situación | Qué se hace |
 |---|---|
-| Especificidad o selectividad | ¿Mide el analito sin interferencia de excipientes, impurezas o productos de degradación? |
-| Linealidad y rango | ¿La respuesta es proporcional a la concentración en el intervalo de trabajo? |
-| Exactitud | ¿El resultado se acerca al valor verdadero? |
-| Precisión | ¿Los resultados se repiten entre réplicas, días, analistas y equipos? |
-| Límite de detección | ¿Cuál es la menor cantidad que se distingue del ruido? |
-| Límite de cuantificación | ¿Cuál es la menor cantidad que se mide con exactitud y precisión aceptables? |
-| Robustez | ¿El método tolera pequeños cambios en sus condiciones? |
+| Creaste un método o cambiaste uno a fondo | Validación completa |
+| Vas a usar un método de farmacopea por primera vez con tu producto | Verificación: confirmar, por ejemplo, que los excipientes no interfieren |
+| Usas pH, pérdida por secado o química húmeda de farmacopea | No requiere verificación |
+| Cambió de forma importante el método, la fórmula del producto o la síntesis del activo | Revalidación |
 
-Qué parámetros se evalúan depende del tipo de método. Una prueba de identificación necesita especificidad; una valoración necesita además exactitud, precisión y linealidad; una cuantificación de impurezas necesita, adicionalmente, el límite de cuantificación.
+Las tres últimas filas vienen del numeral 16 de la Resolución 3619 de 2013 [2]. Conocerlo te ahorra trabajo y discusiones. Si el método pasa a otro laboratorio, el camino es la [transferencia](/articulos/cursos-gratis-transferencia-de-tecnologia).
 
-## Qué cambió con ICH Q2(R2) e ICH Q14
+## Qué se demuestra, según el tipo de prueba
 
-La revisión publicada en 2023 amplió el alcance a técnicas que la versión anterior no cubría bien, como los métodos multivariados y espectroscópicos, y conectó la validación con el desarrollo del método. ICH Q14 introduce ideas que vienen de la calidad por diseño: definir desde el principio el perfil objetivo del procedimiento analítico, conocer qué variables lo afectan y gestionar los cambios durante todo su ciclo de vida. En la práctica, la robustez se estudia durante el desarrollo, no al final.
+| Característica | Identidad | Impurezas (cuantitativa) | Prueba límite | Valoración |
+|---|---|---|---|---|
+| Especificidad | Sí | Sí | Sí | Sí |
+| Respuesta en el rango | No | Sí | No | Sí |
+| Límite inferior | No | Cuantificación | Detección | No |
+| Exactitud | No | Sí | No | Sí |
+| Precisión | No | Sí | No | Sí |
 
-## Estadística que necesitas dominar
+Es un resumen de la tabla 1 de la ICH Q2(R2) [3]. Fíjate en la valoración: **no** pide límite de detección. Ponerlo en tu protocolo «por si acaso» solo te da más trabajo.
 
-No hace falta ser estadístico, pero sí entender:
+### Los mínimos que recomienda la guía
 
-- **Regresión lineal** y qué dicen la pendiente, el intercepto y el coeficiente de determinación.
-- **Desviación estándar relativa** para expresar la precisión.
-- **Porcentaje de recuperación** y su intervalo de confianza para la exactitud.
-- **Pruebas de comparación**, como la prueba t y la prueba F, en transferencias y comparaciones de métodos.
+- **Linealidad:** cinco concentraciones distribuidas en el rango.
+- **Exactitud:** por ejemplo, tres concentraciones con tres réplicas cada una.
+- **Repetibilidad:** nueve determinaciones en el rango, o seis al 100 %.
+- **Rango de una valoración:** por lo general, de 80 a 120 % del contenido declarado.
 
-El curso de Edvanta dedica una unidad completa al diseño experimental y la estadística aplicada. Si quieres automatizar cálculos, el curso curado de [Python](/curso-de-python) es un buen complemento.
+Todos salen de la Q2(R2) [3].
 
-## Cursos de validación de métodos en Edvanta
+## La trampa del 0,999
 
-| Curso | Dónde | Costo |
+Datos ficticios. Este es un HPLC con cinco niveles:
+
+| Concentración (%) | 50 | 75 | 100 | 125 | 150 |
+|---|---|---|---|---|---|
+| Área medida | 497 | 749 | 990 | 1.219 | 1.436 |
+| Diferencia con la recta | −11,6 | +5,6 | +11,8 | +6,0 | −11,8 |
+
+El coeficiente de determinación es 0,9991. Parece perfecto. Pero mira la última fila: negativo, positivo, positivo, positivo, negativo. Eso no es azar, es una **curva**. El detector empieza a saturarse.
+
+La ICH pide justamente revisar si los residuos siguen un patrón [3]. ¿La solución? Diluir más, estrechar el rango o usar un modelo no lineal bien justificado. Lo que no sirve es escribir «R² mayor que 0,999, cumple» y seguir.
+
+## Exactitud: no te quedes en el promedio
+
+Otro ejemplo ficticio, con recuperaciones en tres niveles:
+
+| Nivel | Recuperaciones (%) | Promedio |
 |---|---|---|
-| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Estudios de Estabilidad de Medicamentos](/curso-de-estudios-de-estabilidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
-| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| 80 % | 98,9 · 99,4 · 99,1 | 99,1 |
+| 100 % | 100,2 · 99,6 · 100,1 | 100,0 |
+| 120 % | 100,6 · 100,9 · 100,3 | 100,6 |
 
-## Cursos complementarios en otras plataformas
+El promedio general es 99,9 % y el intervalo de confianza del 95 % va de 99,4 a 100,4 %. Con un criterio de 98 a 102 %, cumple.
 
-| Curso | Plataforma | Enlace |
-|---|---|---|
-| A Complete Guide to Analytical Method Validation | Udemy | [Ver curso](https://trk.udemy.com/OYEVNr) |
-| Detailed Introduction to Pharmaceutical Analysis | Udemy | [Ver curso](https://trk.udemy.com/m4196a) |
+Ahora lee la tercera columna de arriba abajo. La recuperación sube con la concentración. Cumple, sí, pero un buen analista lo anota y busca la causa antes de que se vuelva un problema.
 
-> **Contenido editorial:** algunos enlaces pueden ser de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
+La Q2(R2) pide informar la exactitud con su intervalo de confianza, no solo el promedio [3]. Hay enfoques que van más lejos y juntan exactitud y precisión en un solo perfil. Un estudio con azitromicina lo hizo con límites de ±5 % [4].
 
-## Cómo se arma un protocolo de validación
+## Q14: lo que pasa antes de validar
 
-1. **Objetivo y alcance:** qué método, para qué producto y para qué uso.
-2. **Responsables** y equipos que se usarán, con su calificación vigente.
-3. **Parámetros, diseño experimental y criterios de aceptación** definidos antes de empezar.
-4. **Materiales:** estándares de referencia, placebo y muestras.
-5. **Manejo de desviaciones** durante la ejecución.
-6. **Informe:** resultados, cumplimiento de cada criterio y conclusión sobre la aptitud del método.
+La guía ICH Q14 trata del desarrollo del método. Acepta un enfoque mínimo, el tradicional, y uno mejorado, más sistemático [5]. Su idea más útil es escribir primero qué necesitas del método y después escoger la técnica. Si ese es tu trabajo, lee la guía de [cursos de desarrollo analítico](/articulos/cursos-gratis-desarrollo-analitico).
 
-Un error común es fijar los criterios de aceptación después de ver los datos. Eso invalida el ejercicio.
+## Protocolo en una página
 
-## Métodos indicadores de estabilidad
+1. Método, producto y uso previsto.
+2. Características que se evalúan y por qué.
+3. Diseño: niveles, réplicas, días y analistas.
+4. Criterios de aceptación, con fecha **anterior** al primer análisis.
+5. Equipos, estándares y placebo.
+6. Qué se hará si algo no cumple.
+7. Cálculos y programa usado.
 
-Un método indicador de estabilidad separa el principio activo de sus productos de degradación. Para demostrarlo se hacen estudios de degradación forzada: se somete la muestra a ácido, base, oxidación, calor y luz, y se comprueba que los picos de degradación no interfieren con el del analito. Es un requisito para los métodos que se usan en los [estudios de estabilidad](/articulos/cursos-gratis-estudios-de-estabilidad).
+El punto 4 es el que más se incumple. Un criterio escogido después de ver los datos no prueba nada.
+
+Para el punto 7, una hoja de cálculo verificada es suficiente al comienzo. Si quieres automatizar, el curso de [Python](/curso-de-python) de Edutin es en español y tiene contenido gratis.
+
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Udemy, Edutin ni de la ICH. Confirma precio y certificado en cada plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Hay cursos de validación de métodos analíticos gratis?
 
-Sí. En Edvanta, Validación de Métodos Analíticos se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+Los módulos de la ICH son gratuitos y están en inglés. En Edvanta es gratis la primera unidad; el curso completo, con certificado, es pago.
 
-### ¿Qué guía rige la validación de métodos analíticos?
+### ¿Qué guía rige la validación de métodos?
 
-La referencia internacional es ICH Q2(R2), complementada por ICH Q14 para el desarrollo. En Colombia, las BPL de la Resolución 3619 de 2013 exigen que los procedimientos analíticos estén validados o verificados.
+La referencia internacional es la ICH Q2(R2), de 2023. En Colombia, la Resolución 3619 de 2013 exige que los procedimientos analíticos sean adecuados para su uso y que eso se demuestre con validación [2].
 
-### ¿Cuál es la diferencia entre validación y verificación?
+### ¿Qué diferencia hay entre validar y verificar?
 
-La validación demuestra que un método nuevo o modificado sirve para su uso. La verificación demuestra que un método ya validado, como uno farmacopeico, funciona en tu laboratorio.
+Validar demuestra que un método nuevo funciona. Verificar confirma que un método ya validado funciona en tu laboratorio y con tu muestra.
 
 ### ¿Qué es un método indicador de estabilidad?
 
-Es un método capaz de medir el principio activo sin interferencia de sus productos de degradación. Se demuestra con estudios de degradación forzada.
+El que mide el principio activo sin que lo confundan sus productos de degradación. Lo explicamos en [cursos de estudios de estabilidad](/articulos/cursos-gratis-estudios-de-estabilidad).
 
-### ¿Qué parámetros se validan en una valoración?
+### ¿Cuánta estadística necesito?
 
-Por lo general, especificidad, linealidad y rango, exactitud y precisión. La robustez se estudia preferiblemente durante el desarrollo del método.
+Promedio, desviación estándar, regresión lineal, residuos e intervalos de confianza. Con eso entiendes la mayoría de los informes.
 
-## Fuentes
+## Siguiente paso
 
-- [ICH — Guías de calidad (Q2(R2) y Q14)](https://www.ich.org/page/quality-guidelines)
-- [EMA — ICH Q2(R2) Validation of analytical procedures](https://www.ema.europa.eu/en/ich-q2r2-validation-analytical-procedures-scientific-guideline)
-- [Normograma del INVIMA — Resolución 3619 de 2013 (BPL)](https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_3619_2013.htm)
+Busca un informe de validación de tu laboratorio y grafica los residuos de la linealidad. Es un ejercicio de diez minutos y te dirá más que el coeficiente de correlación.
+
+## Referencias
+
+1. International Council for Harmonisation. Q2(R2)/Q14: validation of analytical procedures and analytical procedure development: training material [Internet]. Ginebra: ICH; 2025 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/training-materials/q2-r2-q14-training/)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 3619 de 2013, por la cual se expide el Manual de Buenas Prácticas de Laboratorio de Control de Calidad de Productos Farmacéuticos y su guía de evaluación [Internet]. Bogotá: Minsalud; 2013 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_3619_2013.htm)
+3. International Council for Harmonisation. ICH harmonised guideline: validation of analytical procedures Q2(R2) [Internet]. Ginebra: ICH; 2023 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf)
+4. El-Ghaly W, Elouari A, Zaari Lambarki L, Ahid S, El Kamli T, Benmoussa A, et al. Full Validation of an HPLC-UV Analytical Method for Azithromycin Quantification Using Comparative Approaches: Total Error and ISO-GUM for Assessment of Uncertainty. J AOAC Int. 2025;108(4):506-518. doi: [10.1093/jaoacint/qsaf044](https://doi.org/10.1093/jaoacint/qsaf044). PMID: [40280891](https://pubmed.ncbi.nlm.nih.gov/40280891/).
+5. International Council for Harmonisation. ICH harmonised guideline: analytical procedure development Q14 [Internet]. Ginebra: ICH; 2023 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/ICH_Q14_Guideline_2023_1116.pdf)

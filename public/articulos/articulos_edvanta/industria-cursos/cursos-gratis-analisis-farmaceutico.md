@@ -1,108 +1,131 @@
 # Cursos de análisis farmacéutico: técnicas, farmacopeas y carrera
 
-El análisis farmacéutico es la disciplina que responde una pregunta sencilla: ¿este medicamento es lo que dice ser, en la cantidad que dice tener y con la calidad que debe tener? Para responderla se combinan técnicas clásicas, como la volumetría, con técnicas instrumentales, como la espectroscopía y la cromatografía. Es la base del trabajo en control de calidad, en desarrollo analítico y en laboratorios externos de análisis.
+El análisis farmacéutico comprueba si un medicamento es lo que dice su etiqueta, tiene la cantidad correcta, está limpio de impurezas y se libera como debe. Para aprenderlo en español, el curso de Control de Calidad de Medicamentos de Edvanta es una buena entrada; la primera unidad es gratis. Lo completan la validación de métodos y las buenas prácticas de laboratorio.
 
 > **En resumen**
 >
-> - Un análisis farmacéutico completo verifica identidad, contenido, pureza y desempeño de la forma farmacéutica.
-> - Las monografías de las farmacopeas, como la USP y la Farmacopea Europea, dicen qué pruebas hacer y con qué criterios.
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Control de Calidad de Medicamentos, con unidades de especificaciones, farmacopeas y técnicas instrumentales.
+> - Todo análisis responde cuatro preguntas: identidad, contenido, pureza y desempeño.
+> - El Decreto 677 de 1995 dice qué farmacopeas se aceptan oficialmente en Colombia. Son seis, no dos.
+> - Un curso virtual te enseña a entender e interpretar; la destreza de las manos se gana en el laboratorio.
+> - Aprende primero a calcular y a leer una monografía. Después, los equipos.
 
-## Las cuatro preguntas de todo análisis
+## Cursos de análisis farmacéutico comparados
 
-| Pregunta | Pruebas típicas |
+| Curso | Qué cubre | Idioma | Precio |
+|---|---|---|---|
+| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Especificaciones, farmacopeas, técnicas instrumentales y liberación | Español | COP 120.000 los primeros 7 días, luego 171.000 |
+| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Demostrar que un método sirve | Español | COP 120.000 los primeros 7 días, luego 171.000 |
+| [Buenas Prácticas de Laboratorio (BPL)](/curso-de-buenas-practicas-de-laboratorio-bpl) | Equipos, reactivos, estándares, muestras y registros | Español | COP 120.000 los primeros 7 días, luego 171.000 |
+| [Bioequivalencia y Requisitos Regulatorios](/curso-de-bioequivalencia-y-requisitos-regulatorios-en-colombia) | Comparar medicamentos, incluida la disolución | Español | COP 100.000 los primeros 7 días, luego 143.000 |
+| Detailed Introduction to Pharmaceutical Analysis | Introducción, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/m4196a) |
+| Pharmaceutical Quality Control | Control de calidad, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/Gbq356) |
+| Certificate Course in Pharmaceutical Quality Control (QC) | Control de calidad, según su título | Confírmalo en la página | [Ver en Udemy](https://trk.udemy.com/0GzELE) |
+
+Los cuatro primeros son de Edvanta e incluyen certificado. Udemy no permitió consultar sus páginas el 31 de diciembre de 2026. Los dos últimos tienen títulos casi iguales: compara los temarios antes de comprar ambos.
+
+## Las cuatro preguntas, con una tableta en la mano
+
+| Pregunta | Prueba habitual | Si falla, significa que… |
+|---|---|---|
+| ¿Es lo que dice ser? | Espectro infrarrojo o tiempo de retención | Puede haber una confusión de materias primas |
+| ¿Cuánto tiene? | Valoración por HPLC, titulación o ultravioleta | El paciente recibe más o menos dosis |
+| ¿Qué más tiene? | Impurezas, solventes residuales, agua | El producto se degradó o se contaminó |
+| ¿Se libera? | Disolución | La dosis está, pero podría no absorberse bien |
+
+La tercera pregunta pesa mucho en la práctica. En los retiros de medicamentos registrados por la FDA entre 2012 y 2023, las impurezas y los contaminantes fueron la causa más frecuente, con 37 % [1].
+
+## ¿Qué farmacopeas se aceptan en Colombia?
+
+Esta pregunta sale en entrevistas y muchos responden solo «la USP». El artículo 22 del Decreto 677 de 1995 acepta oficialmente estas: la de Estados Unidos (USP), la británica (BP), el Codex francés, la alemana (DAB), la europea y la internacional de la OMS. Además, ordena usar la edición vigente [2].
+
+El mismo artículo dice algo muy práctico. Si el método del producto terminado no está en una farmacopea oficial, el fabricante debe presentar la validación completa [2].
+
+De ahí salen dos trabajos distintos:
+
+- **Validar** es demostrar que un método nuevo funciona.
+- **Verificar** es demostrar que un método ya validado, o de farmacopea, funciona en tu laboratorio para esa muestra. La Resolución 3619 de 2013 lo define así [3].
+
+### Cómo leer una monografía en cinco minutos
+
+1. Busca la definición: ahí está el rango de contenido permitido.
+2. Pasa a identidad y cuenta cuántas pruebas son obligatorias.
+3. Lee la valoración completa antes de sacar el primer reactivo.
+4. Subraya los capítulos generales que menciona; también hay que cumplirlos.
+5. Anota la edición y la fecha en tu hoja de trabajo.
+
+## Un cálculo de valoración, paso a paso
+
+Datos ficticios. Una tableta declara 500 mg. Pesas 20 tabletas y el promedio es 620 mg. Tomas 155 mg de polvo y, después de las diluciones, encuentras 123,5 mg de principio activo.
+
+1. Los 155 mg de polvo equivalen a 155 ÷ 620 = 0,25 tabletas.
+2. Una tableta completa tiene 123,5 ÷ 0,25 = 494 mg.
+3. Contra lo declarado: 494 ÷ 500 × 100 = **98,8 %**.
+
+El error más común es olvidar el peso promedio y dividir directo entre 500. Daría 24,7 %, un número que debería encender tus alarmas antes de escribirlo.
+
+## Un cálculo de disolución: el factor f2
+
+Sirve para comparar dos perfiles de disolución, por ejemplo antes y después de un cambio. Caso ficticio:
+
+| Minutos | 10 | 15 | 20 | 30 |
+|---|---|---|---|---|
+| Referencia (%) | 32 | 56 | 74 | 88 |
+| Prueba (%) | 24 | 47 | 67 | 83 |
+
+Se restan los valores de cada tiempo, se elevan al cuadrado y se promedian: (64 + 81 + 49 + 25) ÷ 4 = 54,75. Con la fórmula de la ICH M9 el resultado es **f2 = 56**. Los perfiles se consideran similares cuando f2 es 50 o más [4].
+
+La misma guía pide por lo menos tres tiempos y no más de un promedio que llegue a 85 % en cada producto. Si agregas más puntos al final, cuando todo ya se disolvió, el resultado mejora de forma artificial. Por eso existe esa regla.
+
+## ¿Qué técnica conviene aprender primero?
+
+| Si tu meta es… | Empieza por |
 |---|---|
-| ¿Es lo que dice ser? (identidad) | Espectroscopía infrarroja, tiempo de retención en cromatografía, reacciones químicas |
-| ¿Cuánto tiene? (contenido) | Valoración por HPLC, volumetría o espectrofotometría ultravioleta |
-| ¿Qué más tiene? (pureza) | Sustancias relacionadas, solventes residuales, agua, metales |
-| ¿Funciona como forma farmacéutica? (desempeño) | Disolución, uniformidad de unidades de dosificación, dureza, friabilidad |
+| Entrar como analista | Preparar soluciones, titulación y cálculos |
+| Trabajar con valoración e impurezas | [HPLC](/articulos/cursos-gratis-hplc) |
+| Recibir materias primas | Infrarrojo, Karl Fischer y pérdida por secado |
+| Producto sólido | Disolución y uniformidad |
+| Crear métodos | [Desarrollo analítico](/articulos/cursos-gratis-desarrollo-analitico) |
 
-## Técnicas que conviene dominar
+## Un plan de cuatro semanas
 
-- **Volumetría:** titulaciones ácido base, redox y complejométricas. Siguen vigentes en muchas monografías de materias primas.
-- **Espectrofotometría ultravioleta-visible:** rápida y económica para valoraciones y disolución.
-- **Espectroscopía infrarroja:** la prueba de identidad más usada para materias primas.
-- **Cromatografía líquida (HPLC):** valoraciones e impurezas. La guía de [cursos de HPLC](/articulos/cursos-gratis-hplc) la explica en detalle.
-- **Cromatografía de gases:** solventes residuales.
-- **Titulación Karl Fischer:** determinación de agua.
-- **Disolución:** mide cuánto principio activo se libera en un tiempo dado; es clave para los productos sólidos orales.
+- **Semana 1.** Repasa concentración, dilución y factor de corrección. Haz diez ejercicios.
+- **Semana 2.** Estudia una técnica clásica y una instrumental. Dibuja el equipo y explica para qué sirve cada parte.
+- **Semana 3.** Lee una monografía completa y conviértela en una lista de materiales y pasos.
+- **Semana 4.** Resuelve un caso con un resultado que no cumple. La guía de [investigaciones de laboratorio](/articulos/cursos-gratis-investigaciones-de-laboratorio) trae tres.
 
-## Farmacopeas y especificaciones
+En tu hoja de vida escribe la técnica y lo que sabes hacer con ella. «Cálculo de valoración y f2, lectura de monografías USP» dice más que «conocimientos en análisis».
 
-Una farmacopea es un compendio oficial de monografías y métodos generales. Las más usadas en los laboratorios colombianos son la USP-NF y la Farmacopea Europea. Cada monografía describe las pruebas, los métodos y los criterios de aceptación para un principio activo o un producto. Los capítulos generales describen métodos comunes, como la disolución o la uniformidad de contenido.
-
-La especificación del producto puede ser más exigente que la farmacopea, nunca menos, y se aprueba en el registro sanitario. Un analista debe saber leer ambas y entender qué pasa cuando la farmacopea se actualiza.
-
-## Del análisis a la liberación del lote
-
-El resultado de un análisis no termina en el cuaderno del analista. Pasa por una revisión de datos, se consolida en un certificado de análisis y sirve para que la persona autorizada libere o rechace el lote. En cada paso cuentan:
-
-1. **Muestreo representativo**, según un plan definido.
-2. **Estándares de referencia** trazables y vigentes.
-3. **Equipos calificados y calibrados.**
-4. **Métodos validados o verificados.**
-5. **Registros completos y revisados por una segunda persona.**
-
-## Cursos de análisis farmacéutico en Edvanta
-
-| Curso | Dónde | Costo |
-|---|---|---|
-| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
-| [Bioequivalencia y Requisitos Regulatorios en Colombia](/curso-de-bioequivalencia-y-requisitos-regulatorios-en-colombia) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
-
-El curso de BPL dedica una unidad a instalaciones, equipos y metrología, y otra a reactivos, estándares, muestras e integridad de datos.
-
-## Cursos de análisis en otras plataformas
-
-| Curso | Plataforma | Enlace |
-|---|---|---|
-| Detailed Introduction to Pharmaceutical Analysis | Udemy | [Ver curso](https://trk.udemy.com/m4196a) |
-| Pharmaceutical Quality Control | Udemy | [Ver curso](https://trk.udemy.com/Gbq356) |
-| Certificate Course in Pharmaceutical Quality Control (QC) | Udemy | [Ver curso](https://trk.udemy.com/0GzELE) |
-
-> **Contenido editorial:** algunos enlaces pueden ser de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
-
-## La disolución, una prueba que merece capítulo aparte
-
-La disolución conecta el laboratorio con la eficacia del medicamento: si una tableta no libera el principio activo, no funciona aunque tenga la cantidad correcta. Además de su uso rutinario en la liberación de lotes, los perfiles de disolución comparativos se usan para sustentar cambios posteriores al registro y, en algunos casos, como parte de los requisitos de bioequivalencia. Entender los aparatos, los medios y el cálculo del factor de similitud f2 es una ventaja en entrevistas para control de calidad y desarrollo.
-
-## Salidas laborales del análisis farmacéutico
-
-- **Analista de control de calidad** en laboratorios fabricantes.
-- **Analista de desarrollo analítico**, creando y validando métodos para productos nuevos.
-- **Analista de estabilidad.**
-- **Laboratorios externos de análisis**, que prestan servicios a varias empresas.
-- **Revisión de datos y documentación analítica**, un rol que crece con las exigencias de integridad de datos.
-- **Asuntos regulatorios**, donde se revisan las especificaciones y los métodos analíticos que se presentan en los expedientes de registro sanitario.
-
-En todos estos cargos se valora lo mismo: rigor con los datos, buena redacción técnica y criterio para saber cuándo un resultado merece una segunda mirada.
+> **Aviso de afiliados:** algunos enlaces de esta página son de afiliado; si te inscribes a través de ellos, Edvanta puede recibir una comisión sin costo adicional para ti. Edvanta no administra los cursos de Udemy. Confirma precio y certificado en cada plataforma.
 
 ## Preguntas frecuentes
 
 ### ¿Qué es el análisis farmacéutico?
 
-Es el conjunto de métodos para comprobar la identidad, el contenido, la pureza y el desempeño de materias primas y medicamentos, de acuerdo con especificaciones aprobadas.
+Es el conjunto de métodos que comprueban identidad, contenido, pureza y desempeño de materias primas y medicamentos, contra una especificación aprobada.
 
 ### ¿Hay cursos de análisis farmacéutico gratis?
 
-Sí. En Edvanta, Control de Calidad de Medicamentos y Validación de Métodos Analíticos se estudian en línea: la primera unidad de cada uno es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
+En Edvanta es gratis la primera unidad de cada curso. El curso completo es pago e incluye el certificado.
 
 ### ¿Qué farmacopea se usa en Colombia?
 
-En la práctica, las más usadas por los laboratorios son la USP-NF y la Farmacopea Europea. La especificación aprobada en el registro sanitario define cuál aplica a cada producto.
+El Decreto 677 de 1995 acepta la USP, la británica, el Codex francés, la alemana, la europea y la internacional de la OMS, siempre en su edición vigente [2].
+
+### ¿Puedo aprender análisis farmacéutico sin laboratorio?
+
+Puedes aprender la teoría, los cálculos y la interpretación. Pesar, pipetear y operar un equipo requiere práctica presencial.
 
 ### ¿Qué es una prueba de disolución?
 
-Es una prueba que mide cuánto principio activo se libera de una forma farmacéutica sólida en un medio y un tiempo definidos. Es esencial para tabletas y cápsulas.
+Mide qué porcentaje del principio activo pasa a un líquido en un tiempo definido. Es una prueba clave de tabletas y cápsulas.
 
-### ¿Qué técnica analítica debo aprender primero?
+## Siguiente paso
 
-La cromatografía líquida, porque se usa en valoraciones, impurezas y estabilidad. Después, la disolución y la espectroscopía infrarroja.
+Repite los dos cálculos de esta página con tus propios números y pídele a alguien que los revise. Si el resultado cuadra, estás listo para empezar por la primera unidad gratis de Control de Calidad.
 
-## Fuentes
+## Referencias
 
-- [Normograma del INVIMA — Resolución 3619 de 2013 (BPL)](https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_3619_2013.htm)
-- [USP — Estándares farmacopeicos](https://www.usp.org)
-- [EDQM — Farmacopea Europea](https://www.edqm.eu/en/european-pharmacopoeia)
+1. Ghijs S, Wynendaele E, De Spiegeleer B. The continuing challenge of drug recalls: Insights from a ten-year FDA data analysis. J Pharm Biomed Anal. 2024;249:116349. doi: [10.1016/j.jpba.2024.116349](https://doi.org/10.1016/j.jpba.2024.116349). PMID: [39029352](https://pubmed.ncbi.nlm.nih.gov/39029352/).
+2. Colombia. Ministerio de Salud. Decreto 677 de 1995, por el cual se reglamenta parcialmente el Régimen de Registros y Licencias, el Control de Calidad y el Régimen de Vigilancia Sanitaria de medicamentos y otros productos [Internet]. Bogotá: Ministerio de Salud; 1995 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0677_1995.htm)
+3. Colombia. Ministerio de Salud y Protección Social. Resolución 3619 de 2013, por la cual se expide el Manual de Buenas Prácticas de Laboratorio de Control de Calidad de Productos Farmacéuticos y su guía de evaluación [Internet]. Bogotá: Minsalud; 2013 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_3619_2013.htm)
+4. International Council for Harmonisation. ICH harmonised guideline: biopharmaceutics classification system-based biowaivers M9 [Internet]. Ginebra: ICH; 2019 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/M9_Guideline_Step4_2019_1116.pdf)
