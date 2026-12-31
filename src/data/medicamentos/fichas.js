@@ -17,7 +17,7 @@ indometacina|Indometacina|Antiinflamatorio no esteroideo (AINE)|Gota, artritis y
 aspirina|Aspirina (ácido acetilsalicílico)|Antiagregante y AINE|Prevención cardiovascular y alivio de dolor o fiebre.|Sangrado digestivo; alergia a salicilatos; menores con virus.|Dispepsia; sangrado; tinnitus.
 clonixinato-lisina|Clonixinato de lisina|Analgésico y antiinflamatorio|Dolor leve a moderado.|Úlcera o sangrado digestivo; enfermedad renal; embarazo.|Náuseas; somnolencia; mareo.
 lornoxicam|Lornoxicam|Antiinflamatorio no esteroideo (AINE)|Dolor e inflamación.|Úlcera o sangrado digestivo; enfermedad renal; embarazo.|Dispepsia; cefalea; mareo.
-etofenamato|Etofenamato|Antiinflamatorio no esteroideo (AINE)|Dolor musculoesquelético y inflamación local.|Úlcera o sangrado digestivo; enfermedad renal; embarazo.|Irritación local; dispepsia; mareo.
+etofenamato|Etofenamato|Antiinflamatorio no esteroideo (AINE)|Dolor musculoesquelético y inflamación local.|Úlcera o sangrado digestivo; enfermedad renal; embarazo.|Enrojecimiento de la piel; picazón; brote; reacción al sol.
 cefuroxima|Cefuroxima|Cefalosporina de segunda generación|Infecciones respiratorias, urinarias y de piel por bacterias sensibles.|Alergia a betalactámicos; ajuste renal; colitis por antibióticos.|Diarrea; náuseas; erupción.
 cefadroxilo|Cefadroxilo|Cefalosporina de primera generación|Infecciones de piel, garganta y vías urinarias.|Alergia a betalactámicos; ajuste renal; colitis por antibióticos.|Diarrea; náuseas; erupción.
 cefixima|Cefixima|Cefalosporina de tercera generación|Infecciones respiratorias y urinarias.|Alergia a betalactámicos; ajuste renal; colitis por antibióticos.|Diarrea; dolor abdominal; náuseas.
@@ -30,7 +30,7 @@ vancomicina|Vancomicina|Glucopéptido|Infecciones graves por grampositivos, incl
 linezolid|Linezolid|Oxazolidinona|Infecciones graves por grampositivos resistentes.|Riesgo de trombocitopenia y neuropatía; interacciones serotoninérgicas.|Trombocitopenia; náuseas; neuropatía.
 cloranfenicol|Cloranfenicol|Antibiótico de amplio espectro|Infecciones graves cuando no hay alternativa.|Riesgo de aplasia medular; evitar en embarazo; monitorizar sangre.|Anemia; leucopenia; reacciones alérgicas.
 eritromicina|Eritromicina|Macrólido|Infecciones respiratorias, de piel y algunas de transmisión sexual.|QT prolongado; interacciones CYP3A4; evitar en embarazo si hay alternativa.|Náuseas; diarrea; arritmias.
-minociclina|Minociclina|Tetraciclina|Acné, infecciones por bacterias sensibles y algunas artritis.|Fotosensibilidad; esofagitis; evitar en embarazo y niños pequeños.|Náuseas; mareo; pigmentación.
+minociclina|Minociclina|Tetraciclina|Infecciones por bacterias sensibles, como algunas uretritis e infecciones respiratorias o de los ojos.|Fotosensibilidad; esofagitis; evitar en embarazo y niños pequeños.|Náuseas; mareo; pigmentación.
 tigeciclina|Tigeciclina|Tetraciclina de amplio espectro|Infecciones complicadas de piel y abdomen.|Uso hospitalario; náuseas intensas; evitar en embarazo.|Náuseas; vómito; pancreatitis.
 colistina|Colistina|Polimixina|Infecciones graves por bacterias multirresistentes.|Riesgo renal y neurológico; uso hospitalario; monitorizar función renal.|Nefrotoxicidad; parestesias; bloqueo neuromuscular.
 terbinafina|Terbinafina|Antifúngico|Tiña de piel, uñas y cuero cabelludo.|Revisar función hepática; interacciones; evitar en embarazo si no es necesario.|Náuseas; cefalea; erupción.
@@ -53,19 +53,19 @@ digoxina|Digoxina|Glucósido cardíaco|Insuficiencia cardíaca y control de frec
 amiodarona|Amiodarona|Antiarrítmico de clase III|Arritmias ventriculares y auriculares seleccionadas.|Tiroides, hígado, pulmón y ojos; múltiples interacciones.|Bradicardia; fotosensibilidad; disfunción tiroidea.
 nitroglicerina|Nitroglicerina|Nitrato|Angina y crisis de dolor torácico.|No combinar con inhibidores de PDE5; hipotensión.|Cefalea; rubor; mareo.
 isosorbide|Isosorbide|Nitrato|Prevención de angina.|Tolerancia; no combinar con PDE5; hipotensión.|Cefalea; rubor; mareo.
-hidralazina|Hidralazina|Vasodilatador arterial|Hipertensión, incluida la del embarazo.|Taquicardia; lupus farmacológico; hipotensión.|Cefalea; rubor; palpitaciones.
-minoxidil|Minoxidil|Vasodilatador arterial|Hipertensión grave resistente y alopecia tópica.|Hirsutismo; retención de líquidos; taquicardia.|Hirsutismo; edema; taquicardia.
+hidralazina|Hidralazina|Vasodilatador arterial|Hipertensión moderada o grave e insuficiencia cardíaca, junto con otros medicamentos.|Taquicardia; lupus farmacológico; no se aconseja en los primeros seis meses del embarazo.|Cefalea; rubor; palpitaciones.
+minoxidil|Minoxidil|Vasodilatador arterial|Hipertensión grave, en tabletas. La loción para la caída del pelo es otro producto.|Retención de líquidos; taquicardia; evitar en embarazo y lactancia.|Hirsutismo; edema; taquicardia.
 doxazosina|Doxazosina|Alfabloqueador|Hipertensión y síntomas prostáticos.|Hipotensión ortostática; primera dosis nocturna.|Mareo; hipotensión; somnolencia.
 clonidina|Clonidina|Agonista alfa-2 central|Hipertensión y algunos trastornos del sueño o atención.|No suspender de golpe; sedación; rebote hipertensivo.|Somnolencia; sequedad de boca; bradicardia.
 torasemida|Torasemida|Diurético de asa|Edema e hipertensión.|Electrolitos y función renal; deshidratación.|Hipopotasemia; mareo; aumento de la micción.
-bumetanida|Bumetanida|Diurético de asa|Edema e insuficiencia cardíaca.|Electrolitos y función renal; deshidratación.|Hipopotasemia; mareo; aumento de la micción.
+bumetanida|Bumetanida|Diurético de asa|Retención de líquido (edema) e hipertensión.|Electrolitos y función renal; deshidratación.|Hipopotasemia; mareo; aumento de la micción.
 indapamida|Indapamida|Diurético tipo tiazida|Hipertensión arterial.|Electrolitos; gota; función renal.|Hipopotasemia; mareo; hiperuricemia.
 clortalidona|Clortalidona|Diurético tipo tiazida|Hipertensión arterial.|Electrolitos; gota; función renal.|Hipopotasemia; mareo; hiperglucemia.
 sacubitrilo-valsartan|Sacubitrilo/valsartán|Inhibidor de neprilisina y ARA-II|Insuficiencia cardíaca con FEVI reducida.|No con IECA; hipotensión; potasio y función renal.|Hipotensión; hiperpotasemia; mareo.
 ranolazina|Ranolazina|Antiangular|Angina crónica en pacientes seleccionados.|QT; interacciones; evitar en insuficiencia hepática grave.|Estreñimiento; mareo; prolongación del QT.
 fenofibrato|Fenofibrato|Fibrato|Triglicéridos altos y dislipidemia mixta.|Miopatía con estatinas; función renal y hepática.|Dispepsia; mialgia; elevación de enzimas.
 gemfibrozilo|Gemfibrozilo|Fibrato|Triglicéridos altos.|Miopatía con estatinas; evitar en enfermedad hepática.|Dispepsia; mialgia; cálculos biliares.
-acido-bempedoico|Ácido bempedoico|Inhibidor de la síntesis de colesterol|Colesterol LDL alto.|Miopatía; hiperuricemia; evitar en embarazo.|Mialgia; hiperuricemia; elevación de enzimas.
+acido-bempedoico|Ácido bempedoico|Inhibidor de la síntesis de colesterol|Colesterol LDL alto.|Problemas musculares si se combina con estatinas; ácido úrico alto; evitar en embarazo.|Mialgia; hiperuricemia; elevación de enzimas.
 glimepirida|Glimepirida|Sulfonilurea|Diabetes tipo 2.|Hipoglucemia; ajuste renal; comidas regulares.|Hipoglucemia; aumento de peso; náuseas.
 glipizida|Glipizida|Sulfonilurea|Diabetes tipo 2.|Hipoglucemia; ajuste renal; comidas regulares.|Hipoglucemia; aumento de peso; erupción.
 pioglitazona|Pioglitazona|Tiazolidinediona|Diabetes tipo 2 con resistencia a la insulina.|Retención de líquidos; insuficiencia cardíaca; fracturas.|Edema; aumento de peso; insuficiencia cardíaca.
