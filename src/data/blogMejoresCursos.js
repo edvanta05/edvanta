@@ -96,7 +96,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'power-bi-para-que-sirve-en-salud-y-farmacia',
     title: '¿Para qué sirve Power BI? Usos en salud y farmacia, y cursos para aprender desde cero',
-    seoTitle: '¿Para qué sirve Power BI? Usos en salud y farmacia',
+    seoTitle: 'Para qué sirve Power BI en salud y farmacia, y qué curso ver',
     description: 'Para qué sirve Power BI, ejemplos de tableros en calidad, servicio farmacéutico y logística, y cursos para aprenderlo desde cero.',
     readingTime: '7 min',
     image: '/img/clinico-digital.jpg',
@@ -116,7 +116,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-telemedicina-y-telesalud',
     title: 'Cursos de telemedicina y telesalud en Colombia: qué cambió en 2026 y dónde formarte',
-    seoTitle: 'Cursos de telemedicina y telesalud en Colombia',
+    seoTitle: 'Cursos de telemedicina y telesalud en Colombia: qué elegir',
     description: 'La Resolución 1644 de 2026, las cuatro categorías de telemedicina y los cursos para formarte en atención a distancia.',
     readingTime: '7 min',
     image: '/img/clinico-digital.jpg',
@@ -130,7 +130,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-inteligencia-artificial-para-profesionales-de-la-salud',
     title: 'Cursos de inteligencia artificial para profesionales de la salud y la farmacia',
-    seoTitle: 'Cursos de IA para profesionales de la salud y farmacia',
+    seoTitle: 'Cursos de inteligencia artificial para la salud y farmacia',
     description: 'Cursos de IA para químicos farmacéuticos y profesionales de la salud: Claude y ChatGPT en español, IA para datos y documentos, y cómo usarla con seguridad.',
     readingTime: '7 min',
     image: '/img/clinico-digital.jpg',
@@ -160,7 +160,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-ensayos-clinicos-y-buenas-practicas-clinicas',
     title: 'Cursos de ensayos clínicos y buenas prácticas clínicas (BPC): guía 2026',
-    seoTitle: 'Cursos de ensayos clínicos y buenas prácticas clínicas',
+    seoTitle: 'Cursos de ensayos clínicos y buenas prácticas clínicas (BPC)',
     description: 'Qué cambió con la ICH E6(R3), qué exige la Resolución 2378 de 2008 en Colombia y los cursos de GCP y operaciones de ensayos clínicos para formarte.',
     readingTime: '7 min',
     image: '/img/escuelas/regulatorios.webp',
