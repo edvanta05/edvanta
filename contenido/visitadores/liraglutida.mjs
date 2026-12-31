@@ -51,7 +51,7 @@ export const UNIDADES = [
           ['3,0 mg', 'Dosis al día en manejo del peso [2].'],
           ['0,6 mg', 'Dosis de inicio en los dos usos. Se sube poco a poco para que el estómago la tolere [2,6,8].'],
           ['3 lotes', 'De semaglutida falsificada en la alerta de la OMS de 2024. Una pluma falsa puede traer insulina [3].'],
-          ['93', 'Estudios en una revisión Cochrane: la información de la industria probablemente aumenta las prescripciones [10].'],
+          ['93', 'Estudios en una revisión Cochrane: la información de la industria se asocia, probablemente, con más prescripciones [10].'],
         ],
         mira: { tipo: 'tabla', titulo: 'Dos usos, dos esquemas', columnas: ['', 'Diabetes tipo 2', 'Manejo del peso'], filas: [['Empieza en', '0,6 mg al día [6]', '0,6 mg al día [8]'], ['Sube', 'A 1,2 mg tras una semana [6]', '0,6 mg más cada semana [8]'], ['Llega hasta', '1,8 mg al día [2]', '3,0 mg al día [2]'], ['Para quién', 'Diabetes tipo 2, con dieta y ejercicio. Desde los 10 años, con metformina [i26]', 'Mayores de 18 años con índice de masa corporal de 30 o más, o desde 27 con una enfermedad ligada al peso [i25]']], nota: 'Cada vez que digas una dosis, di para qué uso es. Confundirlas es un error de medicación.' },
         pares: [

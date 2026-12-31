@@ -425,7 +425,7 @@ export const UNIDADES = [
         preguntas: [['¿Qué hace Daniela primero?', 'Pregunta qué pacientes ve.'], ['¿Dice los riesgos?', 'Sí.'], ['¿Qué le pide el médico?', 'El estudio.']],
         datos: [
           ['118 estudios', 'De visita académica, no de la industria. En los 36 mejores, mejora mediana de 4 puntos porcentuales [r6].'],
-          ['93 estudios', 'La información de la industria probablemente aumenta las fórmulas, y quizá las vuelve menos adecuadas [r7].'],
+          ['93 estudios', 'En una revisión: la información de la industria se asocia probablemente con más fórmulas, y quizá menos adecuadas [r7].'],
           ['Equilibrio', 'La norma pide indicaciones, contraindicaciones, efectos adversos y advertencias [r2].'],
           ['15 días', 'Tiene la empresa para reportar un evento serio al INVIMA. Por eso tú lo entregas el mismo día [r1].'],
           ['Redes no', 'Un medicamento con fórmula no se anuncia por redes ni mensajería [r3].'],
