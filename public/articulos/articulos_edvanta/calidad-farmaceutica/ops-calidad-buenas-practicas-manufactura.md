@@ -1,5 +1,5 @@
 ---
-title: "OPS Calidad y Buenas Prácticas de Manufactura: el curso ideal para empezar en industria"
+title: "OPS Calidad y Buenas Prácticas de Manufactura: un curso para bancos de sangre"
 meta_title: "Curso de BPM de la OPS: qué enseña y si sirve en industria"
 meta_description: "El curso de calidad y BPM de la OPS dura 23 horas, es sin costo y está hecho para bancos de sangre. Qué te sirve para la industria y qué debes completar."
 slug: "/articulos/ops-calidad-buenas-practicas-manufactura"
@@ -16,7 +16,7 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-# OPS Calidad y Buenas Prácticas de Manufactura: el curso ideal para empezar en industria
+# OPS Calidad y Buenas Prácticas de Manufactura: un curso para bancos de sangre
 
 El curso de calidad y buenas prácticas de manufactura (BPM) de la OPS dura 23 horas, no tiene costo y sirve para aprender el lenguaje de la calidad. Pero fue hecho para bancos de sangre [1]. Si tu meta es una planta farmacéutica, es un buen comienzo, no la preparación completa.
 

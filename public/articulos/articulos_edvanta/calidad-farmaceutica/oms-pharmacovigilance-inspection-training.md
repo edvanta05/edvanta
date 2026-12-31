@@ -1,5 +1,5 @@
 ---
-title: "OMS Pharmacovigilance Inspection Training: 21 módulos gratuitos sobre inspecciones de PV"
+title: "OMS Pharmacovigilance Inspection Training: 21 módulos sobre inspecciones de farmacovigilancia"
 meta_title: "Curso de farmacovigilancia de la OMS: inspecciones"
 meta_description: "El curso de la OMS sobre inspecciones de farmacovigilancia tiene 21 módulos y unas 22 horas. Qué enseña, para quién es y cómo prepararte en Colombia."
 slug: "/articulos/oms-pharmacovigilance-inspection-training"
@@ -16,7 +16,7 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-# OMS Pharmacovigilance Inspection Training: 21 módulos gratuitos sobre inspecciones de PV
+# OMS Pharmacovigilance Inspection Training: 21 módulos sobre inspecciones de farmacovigilancia
 
 El curso de farmacovigilancia de la OMS sobre inspecciones tiene 21 módulos y toma unas 22 horas, en inglés y a tu ritmo [1]. Fue hecho para inspectores de autoridades sanitarias. Si trabajas en un laboratorio, te sirve para ver tu programa con los ojos de quien lo revisa.
 

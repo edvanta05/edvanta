@@ -1,5 +1,5 @@
 ---
-title: "Cómo estudiar 100 fármacos en 7 días: método acelerado para farmacología"
+title: "Cómo estudiar 100 fármacos en 7 días: un plan realista para farmacología"
 meta_title: "Cómo estudiar 100 fármacos en 7 días: plan realista"
 meta_description: "Plan de 7 días para estudiar 100 fármacos por familias, con terminaciones, tarjetas, simulacro y repasos. Para estudiantes y químicos farmacéuticos."
 slug: "/articulos/como-estudiar-100-farmacos-en-7-dias"
@@ -19,7 +19,7 @@ robots: "index, follow"
 **Autor:** Edvanta · Equipo editorial
 **Publicación:** 17 de julio de 2026
 
-# Cómo estudiar 100 fármacos en 7 días: método acelerado para farmacología
+# Cómo estudiar 100 fármacos en 7 días: un plan realista para farmacología
 
 **Sí puedes estudiar 100 fármacos en 7 días si los agrupas por familias, te preguntas en vez de releer y repartes el repaso. Lo que no puedes es darlos por aprendidos: una semana alcanza para una buena primera vuelta. Para recordarlos el día del examen, y después con un paciente, necesitas volver a ellos.**
 
