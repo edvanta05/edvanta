@@ -32,6 +32,9 @@ export const REGLAS = [
   [/≥\s?/g, 'mayor o igual que '], [/≤\s?/g, 'menor o igual que '],
   [/\s>\s?(?=\d)/g, ' mayor que '], [/\s<\s?(?=\d)/g, ' menor que '],
   // Siglas.
+  [/\bIA\b/g, 'inteligencia artificial'],
+  [/\bPDF\b/g, 'pe de efe'],
+  [/\bDOI\b/g, 'de o i'],
   [/\bADA[/-]EASD\b/g, 'ADA y EASD'],
   [/\bADA[/-]KDIGO\b/g, 'ADA y KDIGO'],
   [/\bKDOQI\b/g, 'kadoki'],
