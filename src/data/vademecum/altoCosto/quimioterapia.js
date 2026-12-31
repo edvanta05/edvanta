@@ -204,8 +204,9 @@ export const QUIMIOTERAPIA = [
     pos: [
       ['Fórmula de Calvert', 'Dosis total (mg) = AUC diana × (filtración glomerular + 25) [FT]'],
       ['Adultos con función renal normal', '360 a 400 mg/m² en dosis única, en 15 a 60 minutos [FT]'],
-      ['Intervalo', 'No repetir antes de 4 semanas [FT]'],
-      ['Insuficiencia renal', 'Dosis inicial reducida según el aclaramiento de creatinina [FT]'],
+      ['Factores de riesgo (mielosupresión previa, mal estado general)', 'Reducir la dosis inicial un 20 a 25 % [FT]'],
+      ['Intervalo', 'No repetir antes de 4 semanas ni con neutrófilos por debajo de 2.000/mm³ o plaquetas por debajo de 100.000/mm³ [FT]'],
+      ['Insuficiencia renal', 'Aclaramiento de 41 a 59 ml/min: 250 mg/m²; de 16 a 40 ml/min: 200 mg/m²; 15 ml/min o menos: sin datos suficientes. Con menos de 30 ml/min está contraindicado, salvo que el beneficio supere el riesgo [FT]'],
     ],
     adm: [
       'No usar agujas ni equipos con partes de aluminio: forma un precipitado y pierde potencia [FT].',
@@ -213,11 +214,22 @@ export const QUIMIOTERAPIA = [
     ],
     adv: [
       'Mielosupresión: leucopenia, neutropenia y trombocitopenia, dependientes de la dosis y de la función renal [FT].',
+      'Las vacunas de virus vivos no se administran durante el tratamiento: infecciones graves o mortales. La de la fiebre amarilla está contraindicada [FT].',
       'Nefrotoxicidad y ototoxicidad acumulativas con aminoglucósidos [FT].',
+      'Audiometría antes de iniciar y durante el tratamiento; la pérdida auditiva puede ser más marcada en niños [FT].',
+      'Reacciones alérgicas, incluida la anafilaxia: tener a mano el equipo para tratarlas [FT].',
+      'Síndrome hemolítico urémico (suspender al primer signo), enfermedad venooclusiva hepática, lisis tumoral y leucemia o mielodisplasia años después [FT].',
+      'Embarazo: puede causar daño fetal. Anticoncepción eficaz durante el tratamiento y al menos 7 meses después en mujeres y 4 meses en hombres. No amamantar hasta 1 mes después de la última dosis [FT].',
       'Contar con instalaciones para tratar las complicaciones [FT].',
     ],
     int: [
       ['Aminoglucósidos', 'Nefrotoxicidad y ototoxicidad acumulativas', 'Precaución, sobre todo en insuficiencia renal [FT]'],
+      ['Diuréticos del asa (furosemida)', 'Nefrotoxicidad y ototoxicidad acumulativas', 'Valorar la combinación y vigilar [FT]'],
+      ['Vacuna de la fiebre amarilla', 'Enfermedad vacunal generalizada, que puede ser mortal', 'Contraindicada [FT]'],
+      ['Otras vacunas de virus vivos', 'Enfermedad sistémica, que puede ser mortal', 'No administrar [FT]'],
+      ['Fenitoína, fosfenitoína', 'Bajan los niveles de fenitoína: riesgo de convulsiones', 'No se recomienda la combinación [FT]'],
+      ['Anticoagulantes orales', 'Efecto variable', 'Controlar el INR con más frecuencia [FT]'],
+      ['Ciclosporina, tacrolimus, sirolimus', 'Inmunosupresión excesiva', 'Valorar la combinación [FT]'],
       ['Material con aluminio', 'Precipitado y pérdida de potencia', 'No usarlo en la preparación ni la administración [FT]'],
     ],
     evidencia: evidenciaDeFicha(
@@ -438,6 +450,9 @@ export const QUIMIOTERAPIA = [
     pos: [
       ['Colon, adyuvante', '85 mg/m² intravenosa cada 2 semanas durante 12 ciclos (6 meses) [FT]'],
       ['Colorrectal metastásico', '85 mg/m² cada 2 semanas hasta progresión o toxicidad [FT]'],
+      ['Reducción por toxicidad', 'A 65 mg/m² en enfermedad metastásica o 75 mg/m² en adyuvancia; si las parestesias con alteración funcional persisten hasta el ciclo siguiente, interrumpir [FT]'],
+      ['Orden y tiempo', 'Infusión de 2 a 6 horas, siempre antes de la fluoropirimidina [FT]'],
+      ['Insuficiencia renal', 'Leve o moderada: 85 mg/m² con vigilancia; grave (menos de 30 ml/min): contraindicado [FT]'],
     ],
     adm: [
       'Diluir solo en glucosa al 5 %: nunca con soluciones que contengan cloruro sódico o cloro [FT].',
@@ -447,13 +462,20 @@ export const QUIMIOTERAPIA = [
     adv: [
       'Neuropatía periférica: ajustar según la duración y la intensidad de las parestesias y disestesias [FT].',
       'Contraindicado con neuropatía sensorial con deterioro funcional antes del primer ciclo, o con insuficiencia renal grave [FT].',
-      'Reacciones alérgicas y anafilácticas: interrumpir la infusión de inmediato [FT].',
+      'Reacciones alérgicas y anafilácticas: interrumpir la infusión de inmediato y no volver a administrarlo. Hay reacciones cruzadas con otros platinos, a veces mortales [FT].',
+      'Mielosupresión: hemograma antes de iniciar y de cada ciclo; no administrar hasta que los recuentos se recuperen [FT].',
+      'Prolongación del QT, con riesgo de arritmia mortal: controlar el electrocardiograma y corregir potasio, calcio y magnesio [FT].',
+      'Suspender ante síntomas respiratorios sin explicación (hasta descartar enfermedad pulmonar intersticial), dolor muscular con debilidad u orina oscura (rabdomiólisis), anemia hemolítica, isquemia intestinal o úlcera digestiva [FT].',
+      'Embarazo: no se recomienda. Anticoncepción durante el tratamiento y hasta 15 meses después en mujeres y 12 meses en hombres. Lactancia contraindicada [FT].',
       'Usar solo en departamentos especializados de oncología [FT].',
     ],
     alerta: { tono: 'alto', titulo: 'Dilución', texto: 'El oxaliplatino se diluye únicamente en glucosa al 5 %: el cloruro sódico lo degrada [FT].' },
     int: [
       ['Soluciones con cloruro sódico o cloro', 'Incompatibles', 'Usar glucosa al 5 % [FT]'],
       ['Soluciones o fármacos alcalinos', 'Incompatibles', 'No mezclar [FT]'],
+      ['Medicamentos que prolongan el QT', 'Suman riesgo de arritmia grave', 'Precaución y control estrecho del electrocardiograma [FT]'],
+      ['Medicamentos asociados a rabdomiólisis', 'Suman riesgo de daño muscular', 'Precaución [FT]'],
+      ['Vacunas de virus vivos', 'Infecciones graves o mortales', 'Evitar [FT]'],
     ],
     est: [
       ['EFC2962', '420 pacientes con cáncer colorrectal metastásico', 'Fase III: 5-FU/FA solo (LV5FU2) frente a oxaliplatino con 5-FU/FA [FT]'],
@@ -647,8 +669,11 @@ export const QUIMIOTERAPIA = [
     ],
     pos: [
       ['Bolo en esquemas de mama', '500 a 600 mg/m² cada 3 a 4 semanas [FT]'],
-      ['Perfusión continua', '200 mg/m² al día según el esquema [FT]'],
-      ['Esquemas gástricos combinados', '200 a 1.000 mg/m² según la combinación [FT]'],
+      ['Perfusión continua (esquema ECF gástrico y de esófago)', '200 mg/m² al día durante 3 semanas por ciclo [FT]'],
+      ['Esófago, en combinación', '200 a 1.000 mg/m² al día en perfusión continua varios días, según el esquema [FT]'],
+      ['Cabeza y cuello, en combinación con un platino', '600 a 1.200 mg/m² al día en perfusión continua varios días [FT]'],
+      ['Colorrectal', '200 a 600 mg/m², según el esquema y la vía [FT]'],
+      ['Reducir la dosis', 'En caquexia, cirugía mayor en los 30 días previos, médula ósea reducida, insuficiencia hepática o renal, o deficiencia parcial de DPD [FT]'],
     ],
     adm: [
       'Solo bajo la supervisión estrecha de un médico con experiencia en antimetabolitos [FT].',
@@ -656,13 +681,22 @@ export const QUIMIOTERAPIA = [
       'No usar en las 4 semanas siguientes a brivudina o sorivudina [FT].',
     ],
     adv: [
-      'Deficiencia de DPD: riesgo de toxicidad grave [FT].',
-      'Mielosupresión, mucositis y diarrea [FT].',
+      'Deficiencia de DPD: riesgo de toxicidad mortal. Se recomienda la prueba antes de iniciar. Completa: contraindicado; parcial: empezar con dosis reducida [FT].',
+      'También contraindicado en insuficiencia hepática grave, debilidad grave, lactancia y tumores no malignos [FT].',
+      'Mielosupresión, mucositis y diarrea: detener el tratamiento al primer signo de úlcera en la boca, diarrea o sangrado [FT].',
+      'Cardiotoxicidad (angina, infarto, arritmia), más frecuente con la perfusión continua: precaución si hubo dolor en el pecho o hay cardiopatía, vigilar la función cardíaca y detener si es grave [FT].',
+      'Encefalopatía, incluida la hiperamonémica: ante confusión o ataxia, detener y medir amonio y vitamina B1 [FT].',
+      'Embarazo: puede causar daño fetal. Anticoncepción muy eficaz durante el tratamiento y hasta 6 meses después, en mujeres y en hombres [FT].',
     ],
     alerta: { tono: 'alto', titulo: 'Brivudina', texto: 'No se administra en las 4 semanas siguientes a brivudina o sorivudina: inhiben la DPD y la toxicidad puede ser grave [FT].' },
     int: [
       ['Brivudina, sorivudina y análogos', 'Inhiben de forma marcada la DPD', 'No usar fluorouracilo en las 4 semanas siguientes [FT]'],
+      ['Clozapina', 'Mayor riesgo de agranulocitosis', 'No administrar juntos [FT]'],
+      ['Vacunas de virus vivos', 'Infecciones graves o mortales', 'Evitar [FT]'],
       ['Warfarina', 'Elevaciones notables del tiempo de protrombina y el INR', 'Controlar el INR [FT]'],
+      ['Fenitoína', 'Aumento de sus niveles y toxicidad', 'Medir niveles; puede requerir menos dosis [FT]'],
+      ['Ácido folínico', 'Aumenta la eficacia y la toxicidad; diarrea grave', 'Vigilar y reducir la dosis si hay toxicidad [FT]'],
+      ['Metronidazol, cimetidina, interferón', 'Aumentan los niveles de fluorouracilo', 'Vigilar la toxicidad [FT]'],
     ],
     evidencia: evidenciaDeFicha(
       'Lo que la ficha técnica establece sobre su uso [FT]:',

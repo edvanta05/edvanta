@@ -88,6 +88,8 @@ export const HORMONOTERAPIA = [
     pos: [
       ['Adultas, incluidas mayores', '2,5 mg una vez al día [FT]'],
       ['Ajuste en edad avanzada', 'No se precisa [FT]'],
+      ['Duración', '5 años en adyuvancia o hasta recaída; en enfermedad avanzada, hasta que la progresión sea evidente [FT]'],
+      ['Aclaramiento de creatinina menor de 10 ml/min', 'Datos insuficientes: valorar beneficio y riesgo [FT]'],
     ],
     adm: [
       'Vía oral, una vez al día [FT].',
@@ -97,9 +99,12 @@ export const HORMONOTERAPIA = [
       'Solo en mujeres en estado posmenopáusico; si no está claro, se evalúan las hormonas antes de iniciar [FT].',
       'Densidad mineral ósea: evaluación formal antes del tratamiento adyuvante y controles durante y después [FT].',
       'Insuficiencia hepática grave: valorar el beneficio y el riesgo y supervisar de cerca [FT].',
+      'Tendinitis y rotura de tendón: vigilar e inmovilizar si hay síntomas [FT].',
+      'Embarazo: contraindicado; puede causar malformaciones. Algunas mujeres recuperan la función ovárica durante el tratamiento: hablar de anticoncepción cuando sea necesario [FT].',
     ],
     int: [
       ['Tamoxifeno, otros antiestrógenos o tratamientos con estrógenos', 'Pueden disminuir su acción farmacológica', 'Evitar la combinación [FT]'],
+      ['Fenitoína, clopidogrel y otros sustratos del CYP2A6 o del CYP2C19', 'El letrozol inhibe estas enzimas; relevancia clínica desconocida', 'Precaución [FT]'],
       ['Inhibidores e inductores del CYP3A4 y del CYP2A6', 'Su metabolismo está mediado en parte por estas enzimas', 'Precaución [FT]'],
     ],
     est: [
@@ -131,6 +136,7 @@ export const HORMONOTERAPIA = [
     ],
     pos: [
       ['Adultas, incluidas mayores', '1 mg una vez al día [FT]'],
+      ['Cáncer de mama precoz', 'Duración recomendada del tratamiento adyuvante: 5 años [FT]'],
     ],
     adm: [
       'Vía oral, un comprimido al día [FT].',
@@ -140,6 +146,7 @@ export const HORMONOTERAPIA = [
       'No debe emplearse en mujeres premenopáusicas [FT].',
       'Puede reducir la densidad mineral ósea y aumentar el riesgo de fractura: evaluar la densidad ósea al inicio y después de forma protocolizada en mujeres con osteoporosis o riesgo de padecerla [FT].',
       'Evitar la administración junto con tamoxifeno o con terapias que incluyan estrógenos [FT].',
+      'Precaución en insuficiencia hepática moderada o grave y en insuficiencia renal grave [FT].',
     ],
     int: [
       ['Tamoxifeno o terapias con estrógenos', 'Pueden disminuir su acción farmacológica', 'Evitar la combinación [FT]'],

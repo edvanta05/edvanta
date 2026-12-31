@@ -82,7 +82,7 @@ export const INMUNOTERAPIA = [
     ],
     pos: [
       ['Pauta habitual', '840 mg cada 2 semanas, 1.200 mg cada 3 semanas o 1.680 mg cada 4 semanas, según la indicación [FT]'],
-      ['Duración', 'Hasta progresión o toxicidad inmanejable; en el tratamiento adyuvante, un tiempo definido por la indicación [FT]'],
+      ['Duración', 'Hasta progresión o toxicidad inmanejable; en el tratamiento adyuvante del pulmón, 1 año, salvo recidiva o toxicidad [FT]'],
     ],
     adm: [
       'Lo inicia y supervisa un médico con experiencia en el tratamiento del cáncer [FT].',
@@ -91,6 +91,10 @@ export const INMUNOTERAPIA = [
     ],
     adv: [
       'Reacciones adversas inmunomediadas: se evalúan para confirmar la causa; según la gravedad, se interrumpe el tratamiento y se administran corticoides [FT].',
+      'Suspender de forma permanente ante cualquier reacción inmunomediada de grado 4 o de grado 3 que recurre (salvo endocrinopatías controladas con hormonas), miocarditis de grado 2 o más, y miastenia, síndrome de Guillain-Barré o meningoencefalitis de cualquier grado [FT].',
+      'Sospecha de síndrome de Stevens-Johnson o necrólisis epidérmica tóxica: interrumpir y remitir a un especialista; si se confirma, no reiniciar [FT].',
+      'Una enfermedad autoinmune previa puede aumentar el riesgo de reacciones inmunomediadas [FT].',
+      'La presentación intravenosa y la subcutánea no son intercambiables: verificar la etiqueta [FT].',
       'Tras mejorar a grado 1 o menos, los corticoides se reducen de forma gradual durante al menos 1 mes [FT].',
       'Reacciones relacionadas con la perfusión [FT].',
       'Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [FT].',
@@ -141,12 +145,14 @@ export const INMUNOTERAPIA = [
     adv: [
       'Reacciones adversas inmunomediadas: evaluar para confirmar la causa; según la gravedad, suspender e iniciar corticoides o terapia endocrina [FT].',
       'Tras mejorar a grado 1 o menos, reducir los corticoides de forma progresiva [FT].',
+      'Vigilar pulmón, hígado, intestino, riñón, piel, corazón, tiroides, suprarrenales, hipófisis y glucosa: puede debutar una diabetes tipo 1 con cetoacidosis y la miocarditis puede ser mortal [FT].',
       'Reacciones relacionadas con la perfusión [FT].',
+      'Anticoncepción eficaz durante el tratamiento y al menos 3 meses después de la última dosis; no se recomienda en el embarazo [FT].',
       'Trazabilidad: registrar la marca y el número de lote del producto administrado [FT].',
     ],
     int: [
       ANTICUERPO,
-      ['Corticoides sistémicos e inmunosupresores', 'Posible interferencia con su actividad si se usan antes de iniciar', 'No se recomiendan antes de comenzar, salvo dosis fisiológicas (hasta 10 mg/día de prednisona o equivalente) [FT]'],
+      ['Corticoides sistémicos e inmunosupresores', 'Posible interferencia con su actividad si se usan antes de iniciar', 'No se recomiendan antes de comenzar, salvo dosis fisiológicas (hasta 10 mg/día de prednisona o equivalente). Sí se usan después de iniciar para tratar las reacciones inmunomediadas [FT]'],
     ],
     est: [
       ['PACIFIC', '713 pacientes con CPNM localmente avanzado no resecable tras quimiorradioterapia con platino', 'Aleatorizado, doble ciego, controlado con placebo [FT]'],

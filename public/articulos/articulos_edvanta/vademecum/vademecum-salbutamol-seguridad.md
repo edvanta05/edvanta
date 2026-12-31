@@ -36,7 +36,11 @@ La seguridad de Salbutamol se lee junto a su clase (Agonista beta-2 de acción c
 
 ## Advertencias y contraindicaciones
 
-La monografía desarrolla las advertencias en la sección de contraindicaciones y advertencias.
+Contraindicado en hipersensibilidad y para detener un parto prematuro no complicado o una amenaza de aborto [1].
+
+El uso creciente indica empeoramiento: quien lo usa a demanda más de dos veces por semana debe ser reevaluado. Si la dosis que antes servía ya no alivia al menos 3 horas, hay que buscar atención médica de inmediato [1].
+
+Puede producir hipopotasemia grave y broncoespasmo paradójico. Precaución en tirotoxicosis, diabetes, isquemia, arritmias o insuficiencia cardiaca grave [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -47,6 +51,7 @@ La monografía desarrolla las advertencias en la sección de contraindicaciones 
 | Betabloqueadores no selectivos (propranolol) | Antagonizan su efecto | No suelen prescribirse juntos [1] |
 | Diuréticos | Más hipopotasemia | Vigilar potasio [1] |
 | Corticoides | Más hipopotasemia | Vigilar potasio [1] |
+| Teofilina y otras xantinas | Más hipopotasemia | Vigilar potasio [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

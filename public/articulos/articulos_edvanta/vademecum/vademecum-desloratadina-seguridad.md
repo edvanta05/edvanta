@@ -38,14 +38,16 @@ La seguridad de Desloratadina se lee junto a su clase (Antihistamínico H1 de se
 
 Contraindicada en hipersensibilidad a la desloratadina, a los excipientes o a la loratadina [1].
 
+Precaución en insuficiencia renal grave y en personas con antecedentes personales o familiares de crisis convulsivas; si aparece una crisis, valorar suspenderla [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Eritromicina, ketoconazol | Estudiados en ensayos de interacción | Vigilar [1] |
-| Alcohol | Estudiado en ensayos de interacción | Prudencia hasta conocer la respuesta [1] |
+| Eritromicina, ketoconazol | Sin interacción clínicamente relevante en los ensayos | No requiere ajuste [1] |
+| Alcohol | No aumentó su efecto en un ensayo, pero hay casos de intolerancia e intoxicación | Precaución [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

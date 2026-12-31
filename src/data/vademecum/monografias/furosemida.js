@@ -49,12 +49,21 @@ export default crearMonografia({
     'Se toma con el estómago vacío, sin masticar y con suficiente líquido [FT].',
   ],
   contraindicaciones: [
-    'Contraindicada en hipersensibilidad (posible sensibilidad cruzada con sulfonamidas), hipovolemia o deshidratación, insuficiencia renal anúrica sin respuesta, hipopotasemia grave e hiponatremia grave, entre otras [FT].',
-    { alerta: { tono: 'alto', titulo: 'Electrolitos y volumen', texto: 'Muy frecuentes: alteraciones electrolíticas, deshidratación e hipovolemia, en especial en mayores, y elevación de la creatinina [FT].' } },
+    'Contraindicada en hipersensibilidad (posible sensibilidad cruzada con sulfonamidas), hipovolemia o deshidratación, insuficiencia renal anúrica sin respuesta, hipopotasemia grave, hiponatremia grave, precoma o coma por encefalopatía hepática y lactancia [FT].',
+    { alerta: { tono: 'alto', titulo: 'Electrolitos y volumen', texto: 'Muy frecuentes: alteraciones electrolíticas, deshidratación e hipovolemia, en especial en mayores, y elevación de la creatinina. Se controlan sodio, potasio y creatinina. Más vigilancia en hipotensión, diabetes, gota, lupus y síndrome hepatorrenal [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Próstata', texto: 'En la obstrucción parcial de la micción, el aumento de orina puede provocar retención: seguimiento al inicio [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Aminoglucósidos y otros ototóxicos', 'Más ototoxicidad, a veces irreversible', 'Combinación no recomendada [FT]'],
+    ['Litio', 'Más concentración y toxicidad del litio', 'Controlar los niveles de litio [FT]'],
+    ['IECA, ARA II y otros antihipertensivos', 'Hipotensión grave y deterioro renal, sobre todo con la primera dosis', 'Valorar reducir o interrumpir la furosemida antes de iniciar [FT]'],
+    ['Digoxina y fármacos que prolongan el QT', 'Más toxicidad si bajan el potasio o el magnesio', 'Controlar electrolitos [FT]'],
+    ['Antiinflamatorios (AINE)', 'Menos efecto diurético y riesgo de daño renal agudo', 'Evitar si hay deshidratación [FT]'],
+    ['Risperidona en mayores con demencia', 'Mayor mortalidad en los ensayos', 'Valorar el riesgo antes de combinar [FT]'],
+    ['Cisplatino', 'Más daño del oído y del riñón', 'Precaución [FT]'],
+    ['Sucralfato', 'Menos absorción de la furosemida', 'Separar al menos 2 horas [FT]'],
+    ['Corticoides, laxantes de uso prolongado, regaliz', 'Más hipopotasemia', 'Vigilar potasio [FT]'],
+    ['Metotrexato, probenecid', 'Menos efecto diurético y más niveles de ambos', 'Vigilar con dosis altas [FT]'],
     ['Alimentos', 'Afectan la absorción según la forma', 'Tomar en ayunas [FT]'],
   ])],
   adversas: [

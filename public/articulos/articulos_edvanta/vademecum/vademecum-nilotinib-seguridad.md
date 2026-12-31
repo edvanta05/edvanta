@@ -44,6 +44,10 @@ Advertencias principales:
 
 - Prolongación del intervalo QT, que puede exponer a un riesgo mortal: precaución en pacientes con riesgo de QT largo, hipopotasemia o hipomagnesemia [1].
 - Mielosupresión: hemograma cada dos semanas durante los 2 primeros meses y luego cada mes [1].
+- Reactivación de la hepatitis B, con casos mortales: hacer la prueba antes de iniciar y consultar al especialista si es positiva [1].
+- Eventos cardiovasculares graves (infarto, arteriopatía periférica, ictus) y muerte súbita: valorar y controlar los factores de riesgo; lípidos y glucosa antes y durante el tratamiento [1].
+- Electrocardiograma antes de iniciar; corregir antes el potasio y el magnesio bajos [1].
+- Precaución en insuficiencia hepática y con antecedente de pancreatitis; un aumento rápido de peso puede ser retención de líquidos [1].
 - La suspensión del tratamiento solo la inicia un médico con experiencia en LMC, con monitorización de los tránscritos de BCR-ABL [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -52,8 +56,14 @@ Advertencias principales:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir), voriconazol, telitromicina | Aumentan la exposición y el riesgo de prolongación del QT | Si se requieren, interrumpir el nilotinib si es posible [1] |
+| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir), voriconazol, telitromicina | Aumentan la exposición y el riesgo de prolongación del QT | Evitar; si son imprescindibles, interrumpir el nilotinib o, si no se puede, vigilar el QT de cerca [1] |
 | Alimentos | Aumentan la exposición | Respetar el ayuno de 2 horas antes y 1 hora después [1] |
+| Rifampicina, fenitoína, carbamazepina, fenobarbital, hierba de San Juan | Reducen la exposición | La rifampicina no se administra junto; en los demás casos, buscar alternativas [1] |
+| Antiarrítmicos y otros medicamentos que prolongan el QT (cloroquina, haloperidol, metadona, moxifloxacino) | Suman riesgo de arritmia grave | Precaución y control del electrocardiograma [1] |
+| Pomelo | Inhibe el CYP3A4 | Evitarlo [1] |
+| Antiácidos y bloqueadores H2 | Pueden cambiar la absorción | Antiácidos: 2 horas antes o después; bloqueadores H2: 10 horas antes y 2 horas después [1] |
+| Warfarina | Sin datos en uso prolongado | Controlar el INR [1] |
+| Estatinas que elimina el CYP3A4 | Más riesgo de miopatía y rabdomiólisis | Vigilar dolor muscular [1] |
 | Factores de crecimiento hematopoyético (eritropoyetina, G-CSF) | Pueden usarse en combinación | Sin restricción [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

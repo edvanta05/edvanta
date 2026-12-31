@@ -38,13 +38,16 @@ La seguridad de Pregabalina se lee junto a su clase (Gabapentinoide (ligando α2
 
 Contraindicada solo en hipersensibilidad [1].
 
+Advertencias: abuso y dependencia, incluso con dosis terapéuticas; depresión respiratoria grave, sobre todo en mayores, con enfermedad respiratoria o neurológica, insuficiencia renal u opioides; pensamientos suicidas; insuficiencia cardiaca en mayores; mareo y caídas. Suspender de inmediato ante angioedema o reacciones graves de la piel. En los demás casos se retira poco a poco, porque la suspensión brusca puede causar convulsiones [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Opioides y otros depresores del sistema nervioso | Sedación, depresión respiratoria grave y menos tránsito intestinal | Vigilar de cerca [1] |
+| Opioides y otros depresores del sistema nervioso | Sedación, depresión respiratoria grave, coma y muerte; menos tránsito intestinal | Precaución: vigilar de cerca y prevenir el estreñimiento [1] |
+| Alcohol, lorazepam | Pregabalina aumenta sus efectos | Evitar el alcohol [1] |
 | Fármacos con interacciones metabólicas | No es probable: no se metaboliza ni se une a proteínas | Sin ajuste farmacocinético [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -58,7 +61,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Mujeres en edad fértil: usar anticoncepción eficaz [1].
-- Embarazo: toxicidad reproductiva en animales; atraviesa la placenta en ratas [1].
+- Embarazo: usarla en el primer trimestre puede causar malformaciones graves en el bebé. No se usa, salvo que el beneficio para la madre supere claramente el riesgo [1].
+- Lactancia: pasa a la leche; decidir entre suspender la lactancia o el tratamiento [1].
 
 ## Cómo documentar una señal de seguridad
 

@@ -60,13 +60,15 @@ export default crearMonografia({
     } },
   ],
   contraindicaciones: [
-    { alerta: { tono: 'alto', titulo: 'Asma mal controlada', texto: 'El uso creciente indica empeoramiento: quien lo usa a demanda más de dos veces por semana debe ser reevaluado [FT].' } },
-    { alerta: { tono: 'medio', titulo: 'Potasio y corazón', texto: 'Puede producir hipopotasemia grave. Precaución en isquemia, arritmias o insuficiencia cardiaca grave. Puede aparecer broncoespasmo paradójico [FT].' } },
+    'Contraindicado en hipersensibilidad y para detener un parto prematuro no complicado o una amenaza de aborto [FT].',
+    { alerta: { tono: 'alto', titulo: 'Asma mal controlada', texto: 'El uso creciente indica empeoramiento: quien lo usa a demanda más de dos veces por semana debe ser reevaluado. Si la dosis que antes servía ya no alivia al menos 3 horas, hay que buscar atención médica de inmediato [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Potasio y corazón', texto: 'Puede producir hipopotasemia grave. Precaución en tirotoxicosis, diabetes, isquemia, arritmias o insuficiencia cardiaca grave: consultar si hay dolor en el pecho. Puede aparecer broncoespasmo paradójico [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Betabloqueadores no selectivos (propranolol)', 'Antagonizan su efecto', 'No suelen prescribirse juntos [FT]'],
     ['Diuréticos', 'Más hipopotasemia', 'Vigilar potasio [FT]'],
     ['Corticoides', 'Más hipopotasemia', 'Vigilar potasio [FT]'],
+    ['Teofilina y otras xantinas', 'Más hipopotasemia', 'Vigilar potasio [FT]'],
   ])],
   adversas: [{ claves: [
     { icono: 'Hand', titulo: 'Temblor', texto: 'Frecuente [FT].' },

@@ -51,7 +51,7 @@ export default {
           columnas: ['Parámetro', 'Valor'],
           filas: [
             ['Absorción', 'Oral; se reduce con alimentos [1,2]'],
-            ['Concentración máxima', 'Aproximadamente 0,5 a 1 hora [1]'],
+            ['Concentración máxima', 'Aproximadamente 1 a 1,5 horas [1]'],
             ['Unión a proteínas', 'Alta, principalmente albúmina [1]'],
             ['Metabolismo', 'Hepático parcial [1]'],
             ['Semivida', 'Aproximadamente 0,7 horas [1]'],
@@ -84,11 +84,13 @@ export default {
           filas: [
             ['Adultos', '250 a 500 mg cada 6 horas [1,2]'],
             ['Niños', '12,5 a 25 mg/kg/día repartidos cada 6 horas, según gravedad [1,2]'],
-            ['Infecciones graves', 'Dosis alta del intervalo, según criterio médico [1]'],
+            ['Infecciones graves', 'La vía oral no se usa para iniciar en infecciones graves que amenazan la vida; sirve para continuar después del tratamiento inyectable [1]'],
           ],
         } },
         { lista: [
           'Tomar con el estómago vacío, al menos 1 hora antes o 2 horas después de comer [1].',
+          'Tomar con al menos 120 ml de agua y nunca acostado ni justo antes de dormir: puede quemar o ulcerar el esófago [1].',
+          'Recién nacidos: la ficha técnica no recomienda una dosis [1].',
           'No suspender antes de completar el esquema indicado.',
           'En insuficiencia renal grave, ajustar según la ficha técnica [1].',
         ] },
@@ -103,7 +105,7 @@ export default {
           'Hipersensibilidad a dicloxacilina, penicilinas u otros betalactámicos.',
           'Antecedente de anafilaxia con penicilinas.',
         ] },
-        'Advertencias: mayor riesgo de erupción en mononucleosis infecciosa; vigilar colitis por C. difficile, nefritis intersticial y alteraciones hematológicas; la absorción incompleta con alimentos puede causar fallo terapéutico [1,2].',
+        'Advertencias: mayor riesgo de erupción en mononucleosis infecciosa; vigilar colitis por C. difficile, nefritis intersticial y alteraciones hematológicas; la absorción incompleta con alimentos puede causar fallo terapéutico [1,2]. Puede quemar o ulcerar el esófago si se toma con poca agua o antes de acostarse. En insuficiencia renal puede acumularse y causar neurotoxicidad: considerar una dosis menor. En tratamientos largos, controlar hemograma, función renal y transaminasas [1].',
       ],
     },
     {
@@ -116,8 +118,8 @@ export default {
             ['Warfarina', 'Reduce el INR: la dicloxacilina induce enzimas que la metabolizan. Tras un uso largo, más del 90 % quedó con INR menor de 2', 'Riesgo de coágulos: avisar a quien formula y controlar el INR durante el tratamiento y al terminarlo [6]'],
             ['Metotrexato', 'Aumenta su toxicidad', 'Vigilar y ajustar [1]'],
             ['Probenecid', 'Aumenta la concentración de dicloxacilina', 'Considerar la interacción [1]'],
-            ['Tetraciclinas y cloranfenicol', 'Posible antagonismo', 'Evitar combinaciones innecesarias [2]'],
-            ['Antiácidos y alimentos', 'Reducen la absorción', 'Separar la toma [1]'],
+            ['Tetraciclinas', 'Pueden antagonizar el efecto bactericida', 'Evitar el uso conjunto [1]'],
+            ['Alimentos', 'Retrasan la absorción', 'Tomar 1 hora antes o 2 horas después de comer [1]'],
           ],
         } },
       ],
@@ -139,8 +141,8 @@ export default {
       titulo: 'Embarazo y lactancia',
       bloques: [
         { lista: [
-          'Embarazo: se considera compatible cuando está indicada; consultar siempre [1,2].',
-          'Lactancia: pasa a la leche en pequeñas cantidades; vigilar diarrea o candidiasis en el bebé [1].',
+          'Embarazo: no hay evidencia de daño, pero faltan estudios adecuados; usar solo si es claramente necesaria [1].',
+          'Lactancia: pasa a la leche; usar con precaución y vigilar diarrea o candidiasis en el bebé [1].',
           'Fertilidad: no se han descrito efectos adversos [2].',
         ] },
       ],

@@ -43,6 +43,10 @@ Contraindicaciones según la ficha técnica [1]:
 Advertencias principales:
 
 - Reacciones adversas inmunomediadas: se evalúan para confirmar la causa; según la gravedad, se interrumpe el tratamiento y se administran corticoides [1].
+- Suspender de forma permanente ante cualquier reacción inmunomediada de grado 4 o de grado 3 que recurre (salvo endocrinopatías controladas con hormonas), miocarditis de grado 2 o más, y miastenia, síndrome de Guillain-Barré o meningoencefalitis de cualquier grado [1].
+- Sospecha de síndrome de Stevens-Johnson o necrólisis epidérmica tóxica: interrumpir y remitir a un especialista; si se confirma, no reiniciar [1].
+- Una enfermedad autoinmune previa puede aumentar el riesgo de reacciones inmunomediadas [1].
+- La presentación intravenosa y la subcutánea no son intercambiables: verificar la etiqueta [1].
 - Tras mejorar a grado 1 o menos, los corticoides se reducen de forma gradual durante al menos 1 mes [1].
 - Reacciones relacionadas con la perfusión [1].
 - Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [1].

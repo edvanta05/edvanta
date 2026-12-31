@@ -83,7 +83,7 @@ export default {
             ['Artrosis', '30 mg una vez al día; 60 mg si no hay alivio suficiente', '60 mg al día [1]'],
             ['Artritis reumatoide', '60 mg una vez al día; 90 mg si no hay alivio suficiente', '90 mg al día [1]'],
             ['Espondilitis anquilosante', '60 mg una vez al día; 90 mg si no hay alivio suficiente', '90 mg al día [1]'],
-            ['Gota aguda', '120 mg una vez al día', 'Máximo 8 días [1]'],
+            ['Gota aguda', '120 mg una vez al día, solo en la fase aguda', 'Máximo 8 días [1]'],
             ['Dolor tras cirugía dental', '90 mg una vez al día', 'Máximo 3 días [1]'],
           ],
         } },
@@ -107,7 +107,7 @@ export default {
           'Insuficiencia cardiaca NYHA II-IV, cardiopatía isquémica, enfermedad arterial periférica o cerebrovascular establecidas.',
           'Hipertensión con cifras mantenidas por encima de 140/90 mm Hg no controlada.',
         ] },
-        'Advertencias: complicaciones digestivas altas, algunas mortales; riesgo trombótico de clase (infarto y accidente cerebrovascular); retención de líquidos, edema e hipertensión; deterioro renal; elevación de transaminasas en cerca del 1 % de los pacientes; y reacciones cutáneas graves muy raras [1].',
+        'Advertencias: complicaciones digestivas altas, algunas mortales; riesgo trombótico de clase (infarto y accidente cerebrovascular); retención de líquidos, edema e hipertensión; deterioro renal; elevación de transaminasas en cerca del 1 % de los pacientes; y reacciones cutáneas graves muy raras, sobre todo en el primer mes: suspender ante la primera erupción o lesión en las mucosas. Se usa la dosis más baja durante el menor tiempo posible, no reemplaza al ácido acetilsalicílico cardioprotector y puede ocultar la fiebre. Corregir la deshidratación antes de empezar [1].',
       ],
     },
     {
@@ -117,10 +117,11 @@ export default {
         { tabla: {
           columnas: ['Medicamento', 'Efecto', 'Qué hacer'],
           filas: [
-            ['Warfarina', 'INR cerca de 13 % más alto', 'Controlar el INR al iniciar o cambiar la dosis [1]'],
+            ['Warfarina y otros anticoagulantes orales', 'INR cerca de 13 % más alto con warfarina', 'Controlar el INR al iniciar o cambiar la dosis [1]'],
             ['IECA, ARA-II, diuréticos', 'Menos efecto antihipertensivo y riesgo renal', 'Vigilar presión y función renal [1]'],
-            ['Ácido acetilsalicílico a dosis bajas', 'Más úlceras y complicaciones digestivas', 'Valorar protección gástrica [1]'],
+            ['Ácido acetilsalicílico', 'Más úlceras y complicaciones digestivas', 'Se puede con la dosis baja cardioprotectora, vigilando; no se recomienda con dosis mayores ni con otros AINE [1]'],
             ['Litio, metotrexato, digoxina', 'Aumentan sus concentraciones', 'Vigilar niveles y toxicidad [1]'],
+            ['Ciclosporina, tacrolimus', 'Más daño renal', 'Controlar la función renal [1]'],
             ['Anticonceptivos orales', 'Etinilestradiol 37 % a 60 % más alto', 'Considerar en la elección del anticonceptivo [1]'],
             ['Rifampicina', 'Etoricoxib 65 % más bajo', 'Puede perder eficacia [1]'],
           ],
@@ -145,7 +146,8 @@ export default {
       bloques: [
         { lista: [
           'Embarazo: contraindicado; si ocurre un embarazo durante el tratamiento, se suspende [1].',
-          'Lactancia: no se recomienda; se desconoce si pasa a la leche humana [1].',
+          'Mujeres que intentan concebir: no se recomienda [1].',
+          'Lactancia: contraindicado; se desconoce si pasa a la leche humana [1].',
         ] },
       ],
     },

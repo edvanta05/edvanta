@@ -44,6 +44,9 @@ Contraindicada en [1]:
 - Epilepsia y enfermedad de Parkinson; uso con levodopa o agonistas dopaminérgicos.
 - Metahemoglobinemia previa o déficit de NADH citocromo b5 reductasa.
 - Menores de 1 año.
+- Hipersensibilidad al principio activo o a algún excipiente.
+
+El uso prolongado puede causar discinesia tardía, a veces irreversible. Los trastornos extrapiramidales son más frecuentes en niños y adultos jóvenes y obligan a suspender. También se han notificado síndrome neuroléptico maligno, metahemoglobinemia y efectos cardiovasculares graves, sobre todo por vía intravenosa. Precaución en mayores, bradicardia, prolongación del QT o alteraciones de electrolitos [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -54,9 +57,13 @@ Contraindicada en [1]:
 | Levodopa, agonistas dopaminérgicos | Antagonismo mutuo | Contraindicado [1] |
 | Alcohol | Más sedación | Evitar [1] |
 | ISRS y otros serotoninérgicos | Riesgo de síndrome serotoninérgico | Vigilar [1] |
+| Neurolépticos | Más trastornos extrapiramidales | Vigilar [1] |
+| Opioides, ansiolíticos, antihistamínicos sedantes y otros depresores | Más sedación; los opioides y los anticolinérgicos anulan su efecto digestivo | Vigilar [1] |
 | Fluoxetina, paroxetina (inhibidores del CYP2D6) | Más exposición a metoclopramida | Vigilar efectos [1] |
 | Digoxina | Menos biodisponibilidad | Vigilar eficacia [1] |
+| Rifampicina y otros inductores potentes | Menos exposición a metoclopramida | Vigilar eficacia [1] |
 | Ciclosporina | Más exposición a ciclosporina | Vigilar niveles [1] |
+| Suxametonio, mivacurio | Bloqueo neuromuscular más largo | Avisar en anestesia [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

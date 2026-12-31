@@ -39,10 +39,10 @@ export default crearMonografia({
       ['Lactantes de hasta un año', '250.000 UI (2,5 ml) cada 6 horas [FT]', '100.000 a 300.000 UI cada 6 horas [FT]'],
       ['Recién nacidos y bajo peso', '100.000 UI (1 ml) cada 6 horas [FT]', '—'],
     ]),
-    { alerta: { tono: 'medio', titulo: 'Hasta cuándo', texto: 'Continuar al menos 48 horas después de que desaparezcan los síntomas para evitar recaídas; si empeora o persiste a los 14 días, reevaluar [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Hasta cuándo', texto: 'Continuar al menos 48 horas después de que desaparezcan los síntomas para evitar recaídas; si empeora o persiste a los 14 días, reevaluar. En la boca se mantiene varios minutos antes de tragarla; en lactantes, media dosis a cada lado [FT].' } },
   ],
   contraindicaciones: [
-    'Contraindicada solo en hipersensibilidad [FT].',
+    'Contraindicada solo en hipersensibilidad. No sirve para infecciones por hongos sistémicas; si irrita, se suspende [FT].',
     { alerta: { tono: 'medio', titulo: 'Excipientes', texto: 'Contiene 500 mg de sacarosa por ml (atención en diabetes) y no debe usarse en intolerancia hereditaria a la fructosa, malabsorción de glucosa o galactosa o déficit de sacarasa-isomaltasa. También contiene etanol [FT].' } },
   ],
   interacciones: ['No se deben usar después modificadores del tránsito intestinal ni medicamentos que aíslen la mucosa, porque reducen su contacto y su efecto [FT].'],

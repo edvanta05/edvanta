@@ -296,7 +296,7 @@ export const F = {
   dmCleocin: dailymed('Cleocin Phosphate (clindamycin phosphate) injection, solution', '184acaee-6129-479e-850f-d89575b8b391', '29 oct 2026'),
   // ── Antimicrobianos, lote 2 (13-nov-2026) ──
   dmSecnidazol: dailymed('Solosec (secnidazole) granule, for oral solution', '056485b6-8bba-4a21-ae00-cdb4e7ae4bfa', '19 sep 2025'),
-  dicloxacilinaWarfarina: pubmed('Järvinen E, Dalgård Dunvald AC, Ernst MT, Hammer HS, Pötz O, Pottegård A, et al. Dicloxacillin-warfarin drug-drug interaction-A register-based study and in vitro investigations in 3D spheroid primary human hepatocytes. Br J Clin Pharmacol. 2023;89(8):2614-24. doi:10.1111/bcp.15738', 37021780),
+  dicloxacilinaWarfarina: pubmed('Järvinen E, Dalgård Dunvald AC, Ernst MT, Hammer HS, Pötz O, Pottegård A, et al. Dicloxacillin-warfarin drug-drug interaction-A register-based study and in vitro investigations in 3D spheroid primary human hepatocytes. Br J Clin Pharmacol. 2023;89(8):2614-2624. doi:10.1111/bcp.15738', 37021780),
   dmDicloxacilina: dailymed('Dicloxacillin sodium capsule', '24e821aa-85b8-4f5a-aa13-83ff132952ca', '3 mar 2025'),
   ftClaritromicina: ft('Claritromicina Cinfa 500 mg comprimidos recubiertos con película EFG', '67639'),
   ftCeftriaxona: ft('Ceftriaxona Normon 1000 mg polvo y disolvente para solución inyectable y para perfusión EFG', '62635'),
@@ -305,8 +305,8 @@ export const F = {
   ftDoxiciclina: ft('Doxiciclina Normon 100 mg comprimidos recubiertos', '47077'),
   ftFosfomicina: ft('Fosfomicina Abamed 3 g granulado para solución oral en sobres EFG', '80903'),
   whoAware2023: {
-    texto: 'Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: https://www.who.int/publications/i/item/9789240080379',
-    url: 'https://www.who.int/publications/i/item/9789240080379',
+    texto: 'Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04',
+    url: 'https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.04',
   },
   // 17-nov-2026: el comunicado de la FDA de 2016 ya no existe (404 en todas sus
   // direcciones); se reemplazó por la etiqueta vigente de levofloxacino, que trae

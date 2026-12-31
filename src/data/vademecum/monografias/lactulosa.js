@@ -44,7 +44,9 @@ export default crearMonografia({
     T(['Indicación', 'Dosis en adultos'], [
       ['Estreñimiento, inicio', '10 a 30 g al día (15 a 45 ml o 1 a 3 sobres) [FT]'],
       ['Estreñimiento, mantenimiento', '10 a 20 g al día (15 a 30 ml o 1 a 2 sobres) [FT]'],
+      ['Estreñimiento en niños (solo con supervisión médica)', '7 a 14 años: 10 g al inicio; 1 a 6 años: 3 a 7 g; menores de 1 año: hasta 3 g al día [FT]'],
       ['Encefalopatía portosistémica, inicio', '20 a 30 g, 3 a 4 veces al día [FT]'],
+      ['Encefalopatía, mantenimiento', 'Ajustar hasta lograr 2 o 3 deposiciones blandas al día [FT]'],
     ]),
     { barras: {
       titulo: 'Gramos de lactulosa al día según el uso (valor máximo del rango inicial)',

@@ -38,7 +38,7 @@ La seguridad de Acetaminofén (paracetamol) se lee junto a su clase (Analgésico
 
 Contraindicado en hipersensibilidad y en enfermedad hepática, con o sin insuficiencia, o hepatitis viral [1].
 
-Advertencias: precaución en anemia, enfermedad cardiaca o pulmonar y disfunción renal grave; daño hepático con consumo habitual de alcohol; broncoespasmo leve en asmáticos sensibles a la aspirina; y acidosis metabólica con anión gap alto (acidosis piroglutámica) en pacientes graves, desnutridos o con déficit de glutatión, o con flucloxacilina [1].
+Advertencias: precaución en anemia, enfermedad cardiaca o pulmonar y disfunción renal grave; daño hepático con consumo habitual de alcohol; broncoespasmo leve en asmáticos sensibles a la aspirina; y acidosis metabólica con anión gap alto (acidosis piroglutámica) en pacientes graves, desnutridos o con déficit de glutatión, o con flucloxacilina. Si se sospecha esta acidosis, se suspende de inmediato [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,6 +52,9 @@ Advertencias: precaución en anemia, enfermedad cardiaca o pulmonar y disfunció
 | Isoniazida | Más acción o toxicidad del paracetamol | Vigilar [1] |
 | Flucloxacilina | Acidosis metabólica con anión gap alto | Vigilar en pacientes de riesgo [1] |
 | Lamotrigina | Baja su exposición | Vigilar eficacia [1] |
+| Zidovudina | Puede bajar su efecto | Vigilar [1] |
+| Colestiramina, anticolinérgicos | Menos absorción del acetaminofén | Vigilar eficacia [1] |
+| Cloranfenicol | Más toxicidad del cloranfenicol | Vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

@@ -45,8 +45,12 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
-- Deficiencia de DPD: riesgo de toxicidad grave [1].
-- Mielosupresión, mucositis y diarrea [1].
+- Deficiencia de DPD: riesgo de toxicidad mortal. Se recomienda la prueba antes de iniciar. Completa: contraindicado; parcial: empezar con dosis reducida [1].
+- También contraindicado en insuficiencia hepática grave, debilidad grave, lactancia y tumores no malignos [1].
+- Mielosupresión, mucositis y diarrea: detener el tratamiento al primer signo de úlcera en la boca, diarrea o sangrado [1].
+- Cardiotoxicidad (angina, infarto, arritmia), más frecuente con la perfusión continua: precaución si hubo dolor en el pecho o hay cardiopatía, vigilar la función cardíaca y detener si es grave [1].
+- Encefalopatía, incluida la hiperamonémica: ante confusión o ataxia, detener y medir amonio y vitamina B1 [1].
+- Embarazo: puede causar daño fetal. Anticoncepción muy eficaz durante el tratamiento y hasta 6 meses después, en mujeres y en hombres [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -55,7 +59,12 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Brivudina, sorivudina y análogos | Inhiben de forma marcada la DPD | No usar fluorouracilo en las 4 semanas siguientes [1] |
+| Clozapina | Mayor riesgo de agranulocitosis | No administrar juntos [1] |
+| Vacunas de virus vivos | Infecciones graves o mortales | Evitar [1] |
 | Warfarina | Elevaciones notables del tiempo de protrombina y el INR | Controlar el INR [1] |
+| Fenitoína | Aumento de sus niveles y toxicidad | Medir niveles; puede requerir menos dosis [1] |
+| Ácido folínico | Aumenta la eficacia y la toxicidad; diarrea grave | Vigilar y reducir la dosis si hay toxicidad [1] |
+| Metronidazol, cimetidina, interferón | Aumentan los niveles de fluorouracilo | Vigilar la toxicidad [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

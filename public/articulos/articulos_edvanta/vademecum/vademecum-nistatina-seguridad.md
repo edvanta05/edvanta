@@ -36,7 +36,9 @@ La seguridad de Nistatina se lee junto a su clase (Antifúngico poliénico de ac
 
 ## Advertencias y contraindicaciones
 
-Contraindicada solo en hipersensibilidad [1].
+Contraindicada solo en hipersensibilidad. No sirve para infecciones por hongos sistémicas; si irrita, se suspende [1].
+
+La suspensión contiene sacarosa: atención en diabetes, y no se usa en intolerancia hereditaria a la fructosa, malabsorción de glucosa o galactosa o déficit de sacarasa-isomaltasa [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

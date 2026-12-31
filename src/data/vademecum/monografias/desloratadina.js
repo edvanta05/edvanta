@@ -56,11 +56,11 @@ export default crearMonografia({
   ])],
   contraindicaciones: [
     'Contraindicada en hipersensibilidad a la desloratadina, a los excipientes o a la loratadina [FT].',
-    { alerta: { tono: 'medio', titulo: 'Convulsiones', texto: 'Usar con precaución en personas con antecedentes personales o familiares de crisis convulsivas [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Convulsiones', texto: 'Usar con precaución en personas con antecedentes personales o familiares de crisis convulsivas, y también en insuficiencia renal grave [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['Eritromicina, ketoconazol', 'Estudiados en ensayos de interacción', 'Vigilar [FT]'],
-    ['Alcohol', 'Estudiado en ensayos de interacción', 'Prudencia hasta conocer la respuesta [FT]'],
+    ['Eritromicina, ketoconazol', 'Sin interacción clínicamente relevante en los ensayos', 'No requiere ajuste [FT]'],
+    ['Alcohol', 'No aumentó su efecto en un ensayo, pero hay casos de intolerancia e intoxicación', 'Precaución [FT]'],
   ])],
   adversas: [{ barras: {
     titulo: 'Reacciones adversas más notificadas',

@@ -45,6 +45,9 @@ Advertencias principales:
 - Enfermedad pulmonar intersticial o neumonitis: el paciente debe notificar de inmediato tos, disnea, fiebre o cualquier síntoma respiratorio nuevo [1].
 - Neumonitis asintomática (grado 1): interrumpir hasta que remita; sintomática (grado 2 o mayor): suspender de forma permanente [1].
 - Disfunción del ventrículo izquierdo: controlar la fracción de eyección y ajustar según la tabla de la ficha técnica [1].
+- Neutropenia, con casos mortales de neutropenia febril: hemograma antes de iniciar y antes de cada dosis; la fiebre es una urgencia [1].
+- Insuficiencia hepática moderada o grave: datos limitados o ausentes; usar con precaución [1].
+- Embarazo: puede causar daño fetal, con oligohidramnios. Descartar embarazo antes de iniciar; anticoncepción eficaz durante el tratamiento y hasta 7 meses después en mujeres y 4 meses en hombres. No amamantar hasta 7 meses después [1].
 - Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.

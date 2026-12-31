@@ -44,7 +44,7 @@ Está contraindicado en [1]:
 - Antecedente de convulsiones o epilepsia.
 - Miastenia gravis.
 
-Advertencias: precaución en insuficiencia hepática o renal; puede interferir en el color de algunas pruebas de laboratorio (ácido 5-hidroxiindolacético y ácido vanililmandélico) y la orina almacenada puede volverse marrón, negra, azul o verde [1].
+Advertencias: precaución en insuficiencia hepática o renal, sin tratamientos largos; puede causar somnolencia, así que no se conduce ni se manejan máquinas hasta saber cómo afecta; puede interferir en el color de algunas pruebas de laboratorio (ácido 5-hidroxiindolacético y ácido vanililmandélico) y la orina almacenada puede volverse marrón, negra, azul o verde [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -54,21 +54,21 @@ Advertencias: precaución en insuficiencia hepática o renal; puede interferir e
 | --- | --- | --- |
 | Alcohol, barbitúricos, anestésicos, otros depresores del SNC | Más sedación | Evitar el alcohol y advertir sobre la conducción [1] |
 | Anticolinérgicos (atropina) y algunos psicótropos | Potencia sus efectos | Vigilar [1] |
-| Piridostigmina | Inhibe su efecto | Precaución en miastenia gravis [1] |
+| Piridostigmina | Inhibe su efecto | El metocarbamol está contraindicado en miastenia gravis [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-Frecuentes: cefalea, mareo y sabor metálico [1].
+Las más descritas, aunque la ficha las clasifica como raras: cefalea, mareo, sabor metálico, hipotensión, erupción y angioedema [1].
 
-- Raras o de frecuencia no conocida: reacción anafiláctica, angioedema, convulsiones e ictericia colestásica [1].
+- Muy raras o de frecuencia no conocida: reacción anafiláctica, convulsiones, síncope, bradicardia, somnolencia, confusión e ictericia colestásica [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: no se recomienda, sobre todo al inicio, salvo que el médico considere que el beneficio supera el riesgo [1].
+- Embarazo: no se recomienda, sobre todo al inicio, salvo que el médico considere que el beneficio supera el riesgo; hay informes aislados de anomalías fetales [1].
 - Lactancia: usar con precaución [1].
 
 ## Cómo documentar una señal de seguridad

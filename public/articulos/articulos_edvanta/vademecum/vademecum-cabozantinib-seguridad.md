@@ -43,7 +43,13 @@ Contraindicaciones según la ficha técnica [1]:
 Advertencias principales:
 
 - Perforaciones y fístulas gastrointestinales graves, en ocasiones mortales [1].
+- Hemorragia grave, incluso mortal: no administrar si hay sangrado considerable o riesgo de tenerlo [1].
+- Tromboembolia venosa y arterial, aneurisma o disección arterial e hipertensión: controlar la presión antes de iniciar y durante el tratamiento [1].
+- Osteonecrosis de la mandíbula y mala cicatrización: examen oral antes de iniciar; suspender, si se puede, al menos 28 días antes de una cirugía o un procedimiento dental invasivo [1].
+- Prolongación del QT, hipocalcemia, proteinuria, encefalopatía posterior reversible y alteraciones de la tiroides: vigilar [1].
+- Embarazo: evitarlo. Los pacientes de ambos sexos y sus parejas usan anticoncepción eficaz durante el tratamiento y hasta 4 meses después; a los anticonceptivos orales se les suma un método de barrera. No amamantar hasta 4 meses después [1].
 - Hepatotoxicidad y encefalopatía hepática [1].
+- No se recomienda en insuficiencia renal grave ni hepática grave [1].
 - La mayoría de las reacciones adversas aparecen al inicio: evaluar al paciente de cerca en las primeras semanas [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -54,6 +60,10 @@ Advertencias principales:
 | --- | --- | --- |
 | Inhibidores potentes del CYP3A4 (ritonavir, itraconazol, claritromicina, zumo de pomelo) | Aumentan la exposición (ketoconazol, +38 %) | Usar con precaución [1] |
 | Inductores potentes del CYP3A4 (fenitoína, carbamazepina, rifampicina, hierba de San Juan) | Aumentan su aclaramiento | Evitar su administración crónica conjunta [1] |
+| Warfarina | Posible interacción | Controlar el INR [1] |
+| Sustratos de la gp-P (digoxina, dabigatrán, colchicina) | Puede aumentar sus concentraciones | Advertir y vigilar [1] |
+| Inhibidores de MRP2 (ciclosporina, efavirenz, emtricitabina) | Pueden aumentar el cabozantinib | Precaución [1] |
+| Colestiramina, colesevelam | Pueden reducir su absorción | Relevancia clínica desconocida: vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

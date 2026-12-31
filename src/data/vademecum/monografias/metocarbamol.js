@@ -100,7 +100,7 @@ export default {
           'Antecedente de convulsiones o epilepsia.',
           'Miastenia gravis.',
         ] },
-        'Advertencias: precaución en insuficiencia hepática o renal; puede interferir en el color de algunas pruebas de laboratorio (ácido 5-hidroxiindolacético y ácido vanililmandélico) y la orina almacenada puede volverse marrón, negra, azul o verde [1].',
+        'Advertencias: precaución en insuficiencia hepática o renal, sin tratamientos largos; puede causar somnolencia, así que no se conduce ni se manejan máquinas hasta saber cómo afecta; puede interferir en el color de algunas pruebas de laboratorio (ácido 5-hidroxiindolacético y ácido vanililmandélico) y la orina almacenada puede volverse marrón, negra, azul o verde [1].',
       ],
     },
     {
@@ -112,7 +112,7 @@ export default {
           filas: [
             ['Alcohol, barbitúricos, anestésicos, otros depresores del SNC', 'Más sedación', 'Evitar el alcohol y advertir sobre la conducción [1]'],
             ['Anticolinérgicos (atropina) y algunos psicótropos', 'Potencia sus efectos', 'Vigilar [1]'],
-            ['Piridostigmina', 'Inhibe su efecto', 'Precaución en miastenia gravis [1]'],
+            ['Piridostigmina', 'Inhibe su efecto', 'El metocarbamol está contraindicado en miastenia gravis [1]'],
           ],
         } },
       ],
@@ -121,9 +121,9 @@ export default {
       id: 'reacciones-adversas',
       titulo: 'Reacciones adversas',
       bloques: [
-        'Frecuentes: cefalea, mareo y sabor metálico [1].',
+        'Las más descritas, aunque la ficha las clasifica como raras: cefalea, mareo, sabor metálico, hipotensión, erupción y angioedema [1].',
         { lista: [
-          'Raras o de frecuencia no conocida: reacción anafiláctica, angioedema, convulsiones e ictericia colestásica [1].',
+          'Muy raras o de frecuencia no conocida: reacción anafiláctica, convulsiones, síncope, bradicardia, somnolencia, confusión e ictericia colestásica [1].',
         ] },
       ],
     },
@@ -132,7 +132,7 @@ export default {
       titulo: 'Embarazo y lactancia',
       bloques: [
         { lista: [
-          'Embarazo: no se recomienda, sobre todo al inicio, salvo que el médico considere que el beneficio supera el riesgo [1].',
+          'Embarazo: no se recomienda, sobre todo al inicio, salvo que el médico considere que el beneficio supera el riesgo; hay informes aislados de anomalías fetales [1].',
           'Lactancia: usar con precaución [1].',
         ] },
       ],

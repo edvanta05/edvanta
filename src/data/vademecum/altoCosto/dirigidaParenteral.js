@@ -26,8 +26,9 @@ export const DIRIGIDA_PARENTERAL = [
     ],
     pos: [
       ['Cáncer de mama y otros tumores sólidos', '5,4 mg/kg cada 3 semanas (ciclo de 21 días) hasta progresión o toxicidad inaceptable [FT]'],
-      ['Cáncer de mama HER2 positivo, con pertuzumab', '5,4 mg/kg con 420 mg de pertuzumab en perfusión aparte, cada 3 semanas [FT]'],
+      ['Cáncer de mama HER2 positivo, con pertuzumab', '5,4 mg/kg; pertuzumab en perfusión aparte: 840 mg en el primer ciclo y 420 mg cada 3 semanas en los siguientes [FT]'],
       ['Cáncer gástrico', '6,4 mg/kg cada 3 semanas [FT]'],
+      ['Reducción por toxicidad', 'De 5,4 a 4,4 y luego a 3,2 mg/kg; en cáncer gástrico, de 6,4 a 5,4 y luego a 4,4 mg/kg. No se vuelve a aumentar [FT]'],
     ],
     adm: [
       'Perfusión intravenosa; verificar en la orden y en la etiqueta que se trata de trastuzumab deruxtecán y no de trastuzumab ni de trastuzumab emtansina [FT].',
@@ -37,6 +38,9 @@ export const DIRIGIDA_PARENTERAL = [
       'Enfermedad pulmonar intersticial o neumonitis: el paciente debe notificar de inmediato tos, disnea, fiebre o cualquier síntoma respiratorio nuevo [FT].',
       'Neumonitis asintomática (grado 1): interrumpir hasta que remita; sintomática (grado 2 o mayor): suspender de forma permanente [FT].',
       'Disfunción del ventrículo izquierdo: controlar la fracción de eyección y ajustar según la tabla de la ficha técnica [FT].',
+      'Neutropenia, con casos mortales de neutropenia febril: hemograma antes de iniciar y antes de cada dosis; la fiebre es una urgencia [FT].',
+      'Insuficiencia hepática moderada o grave: datos limitados o ausentes; usar con precaución [FT].',
+      'Embarazo: puede causar daño fetal, con oligohidramnios. Descartar embarazo antes de iniciar; anticoncepción eficaz durante el tratamiento y hasta 7 meses después en mujeres y 4 meses en hombres. No amamantar hasta 7 meses después [FT].',
       TRAZABILIDAD,
     ],
     alerta: { tono: 'alto', titulo: 'Pulmón', texto: 'Toda tos, disnea o fiebre nueva se evalúa como posible enfermedad pulmonar intersticial; desde el grado 2, se suspende de forma permanente [FT].' },
@@ -74,6 +78,7 @@ export const DIRIGIDA_PARENTERAL = [
     ],
     pos: [
       ['Pertuzumab', 'Dosis de carga de 840 mg en 60 minutos; después, 420 mg cada 3 semanas en 30 a 60 minutos [FT]'],
+      ['Retraso de 6 semanas o más entre dos dosis', 'Repetir la carga de 840 mg y seguir con 420 mg cada 3 semanas [FT]'],
       ['Trastuzumab acompañante, intravenoso', 'Carga de 8 mg/kg y luego 6 mg/kg cada 3 semanas [FT]'],
       ['Trastuzumab acompañante, subcutáneo', '600 mg cada 3 semanas, independientemente del peso [FT]'],
     ],
@@ -83,12 +88,16 @@ export const DIRIGIDA_PARENTERAL = [
     ],
     adv: [
       'Disfunción del ventrículo izquierdo: no se ha estudiado con FEVI basal menor del 50 % ni con antecedentes de insuficiencia cardíaca [FT].',
-      'Suspender pertuzumab y trastuzumab al menos 3 semanas si la FEVI cae por debajo del 40 %, o al 40-45 % con un descenso de más de 10 puntos [FT].',
+      'En cáncer metastásico, suspender pertuzumab y trastuzumab al menos 3 semanas si la FEVI cae por debajo del 40 %, o al 40-45 % con un descenso de más de 10 puntos; en cáncer precoz, si cae por debajo del 50 % con un descenso de 10 puntos o más [FT].',
       'Si la FEVI no mejora o empeora en la siguiente valoración, considerar seriamente la interrupción [FT].',
+      'Interrumpir de forma definitiva si se confirma insuficiencia cardíaca sintomática [FT].',
+      'Reacciones a la perfusión y anafilaxia, algunas mortales: observar durante la perfusión y después, con equipo de emergencia disponible; no volver a administrar tras una anafilaxia grave [FT].',
+      'Neutropenia febril con docetaxel, sobre todo en los tres primeros ciclos, y diarrea que puede ser grave, más en mayores de 65 años [FT].',
       TRAZABILIDAD,
     ],
     int: [
       ['Trastuzumab y docetaxel', 'Sin interacciones farmacocinéticas en un subestudio del ensayo CLEOPATRA', 'Sin ajuste [FT]'],
+      ['Antraciclinas', 'Más riesgo de daño del corazón', 'Administrar pertuzumab y trastuzumab después de completar la antraciclina [FT]'],
       ANTICUERPO,
     ],
     est: [
@@ -234,8 +243,11 @@ export const DIRIGIDA_PARENTERAL = [
     ],
     pos: [
       ['Linfoma no Hodgkin, con quimioterapia', '375 mg/m² por ciclo, el día 1, hasta 8 ciclos [FT]'],
-      ['Linfoma folicular, mantenimiento', '375 mg/m² una vez cada 2 meses hasta progresión, por el tiempo que indica la ficha técnica [FT]'],
+      ['Linfoma folicular, mantenimiento', '375 mg/m² cada 2 meses si no había tratamiento previo, o cada 3 meses en recaída o refractario; hasta progresión o un máximo de 2 años [FT]'],
+      ['Leucemia linfocítica crónica, con quimioterapia', '375 mg/m² en el primer ciclo y 500 mg/m² en los siguientes; 6 ciclos en total [FT]'],
       ['Artritis reumatoide', 'Dos perfusiones de 1.000 mg separadas por dos semanas por ciclo [FT]'],
+      ['Granulomatosis con poliangitis o poliangitis microscópica, inducción en adultos', '375 mg/m² una vez por semana, 4 semanas [FT]'],
+      ['Pénfigo vulgar, inicio', 'Dos perfusiones de 1.000 mg separadas por dos semanas [FT]'],
     ],
     adm: [
       'Premedicación antes de cada administración: un antipirético y un antihistamínico, por ejemplo paracetamol y difenhidramina [FT].',
@@ -243,13 +255,20 @@ export const DIRIGIDA_PARENTERAL = [
       'En granulomatosis con poliangitis o poliangitis microscópica, metilprednisolona intravenosa 1.000 mg al día durante 1 a 3 días antes de la primera perfusión [FT].',
     ],
     adv: [
-      'Reactivación de la hepatitis B, incluso mortal: hacer las pruebas antes de iniciar [FT].',
+      'Reactivación de la hepatitis B, incluso mortal: hacer HBsAg y anti-HBc a todos los pacientes antes de iniciar. Con hepatitis B activa no se debe usar; con serología positiva, consultar antes con un especialista en hígado [FT].',
+      'Las vacunas de virus vivos no se recomiendan durante el tratamiento ni mientras haya depleción de linfocitos B; en artritis reumatoide, completar las vacunas al menos 4 semanas antes [FT].',
+      'Contraindicado en insuficiencia cardíaca grave o cardiopatía grave no controlada en artritis reumatoide, granulomatosis con poliangitis, poliangitis microscópica y pénfigo vulgar [FT].',
+      'Profilaxis de la neumonía por Pneumocystis jirovecii en granulomatosis con poliangitis, poliangitis microscópica y pénfigo vulgar [FT].',
       'Leucoencefalopatía multifocal progresiva: vigilar signos neurológicos nuevos; en enfermedades autoinmunes, entregar la tarjeta de información para el paciente [FT].',
       'Reacciones relacionadas con la perfusión, más frecuentes en la primera [FT].',
+      'Síndrome de liberación de citocinas y lisis tumoral, sobre todo con mucha carga tumoral: extremar la precaución y vigilar la primera perfusión [FT].',
+      'Lactancia: no se recomienda durante el tratamiento ni, idealmente, en los 6 meses siguientes [FT].',
       TRAZABILIDAD,
     ],
     int: [
       ['Fludarabina o ciclofosfamida', 'En LLC no se observaron efectos sobre la farmacocinética de ninguno de ellos', 'Sin ajuste conocido [FT]'],
+      ['Vacunas de virus vivos', 'Seguridad no estudiada; riesgo de infección', 'No se recomiendan [FT]'],
+      ['Antihipertensivos', 'Hipotensión durante la perfusión', 'Considerar suspenderlos 12 horas antes [FT]'],
       ANTICUERPO,
     ],
     est: [
@@ -292,8 +311,10 @@ export const DIRIGIDA_PARENTERAL = [
     ],
     adv: [
       'Reacciones relacionadas con la perfusión: control durante toda la perfusión y después, hasta que remitan los síntomas [FT].',
-      'Interferencia con la prueba de Coombs indirecta, que puede persistir tras la última dosis: tipificar y cribar al paciente antes de iniciar [FT].',
-      'Reactivación del virus de la hepatitis B, algunos casos mortales [FT].',
+      'Interferencia con la prueba de Coombs indirecta, que puede persistir hasta 6 meses tras la última dosis: tipificar y cribar al paciente antes de iniciar [FT].',
+      'Reactivación del virus de la hepatitis B, algunos casos mortales: hacer la prueba a todos los pacientes antes de iniciar y vigilar durante el tratamiento y al menos 6 meses después si es positiva; suspender si se reactiva [FT].',
+      'Neutropenia y trombocitopenia: hemogramas periódicos; considerar profilaxis contra el herpes zóster [FT].',
+      'Anticoncepción eficaz durante el tratamiento y 3 meses después [FT].',
       TRAZABILIDAD,
     ],
     alerta: { tono: 'medio', titulo: 'Banco de sangre', texto: 'Antes de la primera dosis, informar al banco de sangre: el daratumumab vuelve positiva la prueba de Coombs indirecta y complica las pruebas cruzadas [FT].' },

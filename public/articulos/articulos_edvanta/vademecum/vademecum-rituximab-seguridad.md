@@ -45,9 +45,14 @@ Contraindicaciones según la ficha técnica [1]:
 
 Advertencias principales:
 
-- Reactivación de la hepatitis B, incluso mortal: hacer las pruebas antes de iniciar [1].
+- Reactivación de la hepatitis B, incluso mortal: hacer HBsAg y anti-HBc a todos los pacientes antes de iniciar. Con hepatitis B activa no se debe usar; con serología positiva, consultar antes con un especialista en hígado [1].
+- Las vacunas de virus vivos no se recomiendan durante el tratamiento ni mientras haya depleción de linfocitos B; en artritis reumatoide, completar las vacunas al menos 4 semanas antes [1].
+- Contraindicado en insuficiencia cardíaca grave o cardiopatía grave no controlada en artritis reumatoide, granulomatosis con poliangitis, poliangitis microscópica y pénfigo vulgar [1].
+- Profilaxis de la neumonía por Pneumocystis jirovecii en granulomatosis con poliangitis, poliangitis microscópica y pénfigo vulgar [1].
 - Leucoencefalopatía multifocal progresiva: vigilar signos neurológicos nuevos; en enfermedades autoinmunes, entregar la tarjeta de información para el paciente [1].
 - Reacciones relacionadas con la perfusión, más frecuentes en la primera [1].
+- Síndrome de liberación de citocinas y lisis tumoral, sobre todo con mucha carga tumoral: extremar la precaución y vigilar la primera perfusión [1].
+- Lactancia: no se recomienda durante el tratamiento ni, idealmente, en los 6 meses siguientes [1].
 - Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -57,6 +62,8 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Fludarabina o ciclofosfamida | En LLC no se observaron efectos sobre la farmacocinética de ninguno de ellos | Sin ajuste conocido [1] |
+| Vacunas de virus vivos | Seguridad no estudiada; riesgo de infección | No se recomiendan [1] |
+| Antihipertensivos | Hipotensión durante la perfusión | Considerar suspenderlos 12 horas antes [1] |
 | Interacciones farmacocinéticas | No se esperan: es un anticuerpo monoclonal y se elimina por catabolismo | Sin ajuste por esta vía [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
@@ -77,7 +84,7 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 
 ## Embarazo, lactancia y fertilidad
 
-Atraviesa la placenta y puede bajar los linfocitos B del bebé. Las mujeres en edad fértil deben usar anticonceptivos eficaces durante el tratamiento y hasta 12 meses después. En la lactancia pasa en cantidades muy bajas; la decisión se toma con el médico [1].
+Atraviesa la placenta y puede bajar los linfocitos B del bebé. Las mujeres en edad fértil deben usar anticonceptivos eficaces durante el tratamiento y hasta 12 meses después. Pasa a la leche en cantidades muy bajas, pero no se recomienda amamantar durante el tratamiento ni, idealmente, en los 6 meses siguientes [1].
 
 ## Cómo documentar una señal de seguridad
 

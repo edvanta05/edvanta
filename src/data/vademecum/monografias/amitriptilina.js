@@ -44,8 +44,10 @@ export default crearMonografia({
   posologia: [
     T(['Indicación', 'Inicio', 'Habitual y máximo'], [
       ['Depresión, adultos', '25 mg dos veces al día [FT]', 'Subir 25 mg en días alternos hasta 150 mg al día [FT]'],
-      ['Depresión, mayores de 65 o con cardiopatía', '10 a 25 mg al día [FT]', 'Hasta 100 a 150 mg según respuesta [FT]'],
-      ['Dolor neuropático, migraña, cefalea tensional', '10 a 25 mg por la noche [FT]', '25 a 75 mg; más de 100 mg con precaución [FT]'],
+      ['Depresión, mayores de 65 o con cardiopatía', '10 a 25 mg al día [FT]', 'Hasta 100 a 150 mg según respuesta; más de 100 mg con precaución [FT]'],
+      ['Dolor neuropático, migraña, cefalea tensional', '10 a 25 mg por la noche [FT]', '25 a 75 mg; más de 100 mg con precaución, o más de 75 mg en mayores de 65 o con cardiopatía [FT]'],
+      ['Enuresis, 6 a 10 años', '10 a 20 mg al día, 1 hora a 1 hora y media antes de acostarse [FT]', 'Máximo 3 meses por ciclo [FT]'],
+      ['Enuresis, desde 11 años', '25 a 50 mg al día, a la misma hora [FT]', 'Máximo 3 meses por ciclo [FT]'],
     ]),
     { barras: {
       titulo: 'Dosis diaria habitual según el uso (valor máximo)',
@@ -59,18 +61,26 @@ export default crearMonografia({
     } },
   ],
   contraindicaciones: [
-    'Contraindicada en hipersensibilidad, infarto de miocardio reciente, cualquier bloqueo cardiaco o trastorno del ritmo, insuficiencia coronaria y uso de IMAO [FT].',
+    'Contraindicada en hipersensibilidad, infarto de miocardio reciente, cualquier bloqueo cardiaco o trastorno del ritmo, insuficiencia coronaria, uso de IMAO, enfermedad hepática grave y menores de 6 años. No se usa para depresión ni dolor en menores de 18 años [FT].',
     { alerta: { tono: 'alto', titulo: 'Corazón', texto: 'Prolonga el QT; con dosis altas puede causar arritmias e hipotensión grave. En la enuresis se hace un ECG antes de iniciar [FT].' } },
     { alerta: { tono: 'alto', titulo: 'Sobredosis', texto: 'Causa taquiarritmias ventriculares, torsade de pointes y ensanchamiento del QRS: es una intoxicación grave [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Ideas de suicidio y retiro', texto: 'Vigilar pensamientos o conductas suicidas, sobre todo al inicio y al cambiar la dosis, también en la enuresis. No se suspende de golpe: se retira en varias semanas. Precaución en glaucoma de ángulo estrecho, próstata, retención urinaria, convulsiones e hipertiroidismo [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['IMAO (selegilina, moclobemida)', 'Síndrome serotoninérgico', 'Contraindicado [FT]'],
+    ['IMAO (selegilina, moclobemida)', 'Síndrome serotoninérgico', 'Contraindicado; esperar 14 días entre uno y otro, o 1 día después de la moclobemida [FT]'],
+    ['Tramadol', 'Convulsiones, síndrome serotoninérgico y toxicidad por opioides', 'No recomendado [FT]'],
+    ['Anticolinérgicos', 'Íleo paralítico y fiebre alta', 'Evitar [FT]'],
+    ['Fluconazol, terbinafina, tioridazina', 'Más toxicidad: síncope y torsades de pointes', 'No recomendado [FT]'],
+    ['Fluvoxamina', 'Más concentraciones de amitriptilina', 'Evitar [FT]'],
+    ['Fluoxetina, paroxetina, bupropión, quinidina', 'Mucha más concentración de amitriptilina', 'Valorar una dosis menor [FT]'],
+    ['Clonidina, metildopa', 'Menos efecto antihipertensivo', 'Revisar el tratamiento de la presión [FT]'],
+    ['Alcohol y otros depresores', 'Más sedación', 'Evitar o vigilar [FT]'],
     ['Adrenalina, efedrina, fenilefrina (descongestionantes, anestésicos)', 'Más efecto cardiovascular', 'No recomendado [FT]'],
     ['Fármacos que prolongan el QT', 'Arritmias', 'Precaución [FT]'],
     ['Buprenorfina y otros serotoninérgicos', 'Síndrome serotoninérgico', 'Vigilar [FT]'],
   ])],
   adversas: ['Es sedante. Algunos efectos como cefalea, temblor, alteraciones de la atención, estreñimiento y disminución de la libido pueden ser también síntomas de la depresión y suelen ceder al mejorar [FT].'],
-  embarazo: [L(['Embarazo: no se recomienda salvo que sea claramente necesario [FT].'])],
+  embarazo: [L(['Embarazo: no se recomienda salvo que sea claramente necesario [FT].', 'Final del embarazo: posible síndrome de abstinencia y síntomas anticolinérgicos en el recién nacido [FT].', 'Lactancia: pasa a la leche y no se excluye el riesgo; decidir entre suspender la lactancia o el tratamiento [FT].'])],
   evidencia: [
     'Su ficha técnica respalda el uso analgésico a dosis más bajas que las antidepresivas, con el principio de la dosis eficaz más baja por el menor tiempo [FT].',
     { triangulo: {

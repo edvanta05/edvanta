@@ -77,6 +77,9 @@ export default {
           filas: [
             ['Adultos', '250 a 650 mg cada 4 a 6 horas; no más de 3 g en 24 horas [1]'],
             ['Adolescentes desde 12 años', '500 o 650 mg cada 4 a 6 horas; máximo 2.600 mg en 24 horas [1]'],
+            ['Niños de 11 años', '250 a 325 mg cada 4 a 6 horas; máximo 2.000 mg en 24 horas [1]'],
+            ['Niños de 6 a 10 años', '250 a 325 mg cada 4 a 6 horas; máximo 1.250 a 1.950 mg en 24 horas según el peso [1]'],
+            ['Niños, cálculo por peso', '10 mg/kg por toma cada 4 horas como mínimo, sin pasar de 5 tomas al día, o 15 mg/kg cada 6 horas [1]'],
             ['Intervalo mínimo', '4 horas [1]'],
             ['Insuficiencia renal grave (aclaramiento <10 ml/min)', 'Al menos 8 horas entre tomas [1]'],
             ['Consumo habitual de alcohol', 'No más de 2 g al día [1]'],
@@ -84,7 +87,7 @@ export default {
         } },
         { lista: [
           'Reevaluar si el dolor dura más de 5 días o la fiebre más de 3 días [1].',
-          'Evitar el uso simultáneo con otros productos que contengan paracetamol, como los antigripales [1].',
+          'Evitar el uso simultáneo con otros productos que contengan paracetamol, como los antigripales: el tope diario los suma todos. No usar dosis altas durante mucho tiempo, por el daño hepático [1].',
         ] },
       ],
     },
@@ -93,7 +96,7 @@ export default {
       titulo: 'Contraindicaciones y advertencias',
       bloques: [
         'Contraindicado en hipersensibilidad y en enfermedad hepática, con o sin insuficiencia, o hepatitis viral [1].',
-        'Advertencias: precaución en anemia, enfermedad cardiaca o pulmonar y disfunción renal grave; daño hepático con consumo habitual de alcohol; broncoespasmo leve en asmáticos sensibles a la aspirina; y acidosis metabólica con anión gap alto (acidosis piroglutámica) en pacientes graves, desnutridos o con déficit de glutatión, o con flucloxacilina [1].',
+        'Advertencias: precaución en anemia, enfermedad cardiaca o pulmonar y disfunción renal grave; daño hepático con consumo habitual de alcohol; broncoespasmo leve en asmáticos sensibles a la aspirina; y acidosis metabólica con anión gap alto (acidosis piroglutámica) en pacientes graves, desnutridos o con déficit de glutatión, o con flucloxacilina. Si se sospecha esta acidosis, se suspende de inmediato [1].',
       ],
     },
     {
@@ -109,6 +112,9 @@ export default {
             ['Isoniazida', 'Más acción o toxicidad del paracetamol', 'Vigilar [1]'],
             ['Flucloxacilina', 'Acidosis metabólica con anión gap alto', 'Vigilar en pacientes de riesgo [1]'],
             ['Lamotrigina', 'Baja su exposición', 'Vigilar eficacia [1]'],
+            ['Zidovudina', 'Puede bajar su efecto', 'Vigilar [1]'],
+            ['Colestiramina, anticolinérgicos', 'Menos absorción del acetaminofén', 'Vigilar eficacia [1]'],
+            ['Cloranfenicol', 'Más toxicidad del cloranfenicol', 'Vigilar [1]'],
           ],
         } },
       ],
