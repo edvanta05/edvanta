@@ -46,7 +46,7 @@ Contraindicada en hipersensibilidad, embarazo, insuficiencia renal grave o hemod
 | --- | --- | --- |
 | Claritromicina, eritromicina, telitromicina | Mayor toxicidad de la colchicina | Contraindicado durante y 14 días después [1] |
 | Itraconazol, ketoconazol, ritonavir y otros inhibidores del CYP3A4 | Mayor toxicidad | Contraindicado durante y 14 días después [1] |
-| Inhibidores de la glicoproteína P (azitromicina, verapamilo, diltiazem, ciclosporina) | Mayor exposición y riesgo de toxicidad | Contraindicado durante y 14 días después de los inhibidores de la glicoproteína P; consultar antes de combinar [1] |
+| Inhibidores de la glicoproteína P (azitromicina, verapamilo, diltiazem, ciclosporina) | Mayor exposición y riesgo de toxicidad | No usar en los 14 días posteriores a uno de ellos. Con azitromicina y ciclosporina, la ficha técnica pide además precaución si coinciden: consultar siempre antes de combinar [1] |
 | Estatinas, fibratos y digoxina | Pueden potenciar la miopatía | Vigilar dolor o debilidad muscular; suspender y consultar si aparecen [1] |
 | Jugo de toronja (pomelo) | Inhibe el CYP3A4 y puede aumentar la toxicidad | No tomarlo durante el tratamiento [1] |
 
