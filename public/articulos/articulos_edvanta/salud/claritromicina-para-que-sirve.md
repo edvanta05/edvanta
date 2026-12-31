@@ -34,7 +34,7 @@ Estas son las dosis de referencia de la ficha técnica en adultos [1]. La tuya e
 | Infección respiratoria o de la piel | 250 mg dos veces al día; 500 mg dos veces al día si es más grave | 5 a 14 días |
 | Neumonía o sinusitis | 250 o 500 mg dos veces al día | 6 a 14 días |
 | *Helicobacter pylori* | 500 mg dos veces al día, con otros medicamentos | 7 a 14 días, según el esquema |
-| Enfermedad grave del riñón | La mitad de la dosis | Máximo 14 días |
+| Enfermedad grave del riñón | La mitad de la dosis. La tableta de liberación modificada está contraindicada | Máximo 14 días |
 
 - La tableta normal y la suspensión se toman con o sin comida [2].
 - La tableta de acción prolongada se toma una vez al día, con comida y entera: no la partas ni la mastiques [2].
@@ -74,11 +74,13 @@ La claritromicina frena una enzima del hígado que elimina muchos medicamentos. 
 | Colchicina, para la gota | Intoxicación que puede ser mortal [1] | No combinar |
 | Domperidona, cisaprida y pimozida | Arritmias graves [1] | No combinar |
 | Ergotamina, para la migraña | Las arterias se cierran [1] | No combinar |
-| Ticagrelor, ivabradina, ranolazina y midazolam oral | Se acumulan [1] | No combinar |
+| Ticagrelor, ivabradina, ranolazina, lomitapida y midazolam oral | Se acumulan [1] | No combinar |
 | [Warfarina](/articulos/warfarina-dieta-e-inr) y otros anticoagulantes | Sangrado [1] | Con warfarina, medir el INR con más frecuencia |
 | [Amlodipino](/articulos/amlodipino-para-que-sirve), verapamilo y diltiazem | La presión baja demasiado [1] | Avisar al médico |
 | Insulina, glibenclamida y repaglinida | Baja de azúcar [1] | Medir la glucosa más seguido |
 | Digoxina | Intoxicación [1] | Controlar su nivel |
+| Hidroxicloroquina y cloroquina | Más riesgo de arritmia [1] | Avisar antes de empezar |
+| Quetiapina, alprazolam y triazolam | Se acumulan [1] | Avisar antes de empezar |
 | Carbamazepina y fenitoína | Sube su nivel, y la claritromicina pierde efecto [1] | Controlar niveles |
 
 En un estudio con adultos mayores que tomaban amlodipino u otro medicamento parecido, la claritromicina se asoció con más hospitalizaciones por daño del riñón que la azitromicina: 44 frente a 22 por cada 10.000 personas [4].

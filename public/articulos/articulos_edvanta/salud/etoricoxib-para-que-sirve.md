@@ -115,7 +115,7 @@ Todas necesitan fórmula médica. Si en casa hay tabletas de 120 mg que sobraron
 
 Pide una cita si sigues con dolor después de unos días, si la presión sube o si necesitas tomarlo con frecuencia.
 
-Llama a la línea 123 si hay dolor en el pecho, dificultad para respirar, debilidad de un lado del cuerpo, dificultad para hablar, vómito con sangre o heces negras.
+Llama a la línea 123 si hay dolor en el pecho, dificultad para respirar, hinchazón de la cara o la garganta, debilidad de un lado del cuerpo, dificultad para hablar, vómito con sangre o heces negras.
 
 ## Para profesionales
 

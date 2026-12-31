@@ -30,7 +30,7 @@ Son menos de 2 gramos de sodio [2]. El exceso de sodio retiene líquido, sube la
 - Busca el sello «Exceso en sodio» y elige otro producto.
 - Lava y escurre los enlatados.
 
-**Cuidado con la «sal baja en sodio».** Muchas tienen potasio, que puede subir a niveles peligrosos [4].
+**Cuidado con la «sal baja en sodio».** Muchas tienen potasio, que puede subir a niveles peligrosos. El losartán, el enalapril y la espironolactona también lo suben: si los tomas, el riesgo es mayor [4].
 
 ## 2. Proteína: ni mucha ni muy poca
 

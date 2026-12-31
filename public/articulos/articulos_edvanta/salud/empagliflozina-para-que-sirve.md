@@ -3,7 +3,7 @@ La empagliflozina es una tableta con fórmula para la diabetes tipo 2, la insufi
 > **En resumen**
 > - En el corazón y el riñón también se usa en personas sin diabetes [2,3].
 > - No se usa en la diabetes tipo 1 [1].
-> - Si tienes vómito o diarrea, o te van a operar, pregunta el mismo día si debes suspenderla por un tiempo.
+> - Si tienes diarrea, comes poco o te van a operar, pregunta el mismo día si debes suspenderla por un tiempo.
 > - Tu examen de orina saldrá positivo para azúcar. Es lo esperado [1].
 > - **Urgencia:** náuseas, vómito, dolor de abdomen o dificultad para respirar, aunque el azúcar no esté muy alta.
 

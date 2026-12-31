@@ -48,7 +48,7 @@ En niños de 2 a 12 años fueron dolor de cabeza, nerviosismo y cansancio [1].
 
 Muy rara vez hay palpitaciones, mareo, náuseas, boca seca o una reacción alérgica grave al medicamento [1].
 
-**Deja de tomarla y busca atención** si tienes brote, dificultad para respirar o tragar, o hinchazón de la cara, los labios o la garganta [2].
+**Deja de tomarla y ve a urgencias** si tienes dificultad para respirar o tragar, o hinchazón de la cara, los labios o la garganta [2,3]. Si solo tienes brote o ronchas, no la tomes más y llama a tu médico ese mismo día [2].
 
 ## ¿La loratadina da sueño?
 
@@ -62,7 +62,7 @@ La clorfeniramina y la difenhidramina, que vienen en muchos antigripales, dan mu
 | --- | --- | --- |
 | Ketoconazol, eritromicina y cimetidina | Sube el nivel de loratadina, sin cambios importantes en los estudios [1] | Consultar si notas más efectos |
 | Desloratadina, cetirizina u otro antialérgico | Se repite el mismo efecto | No sumar dos sin indicación |
-| Antigripales | Varios ya traen loratadina [3] | Leer la etiqueta para no tomar doble |
+| Antigripales | Varios ya traen loratadina [4] | Leer la etiqueta para no tomar doble |
 | Alcohol | No aumentó su efecto en los estudios [1] | Prudencia si te da sueño |
 
 **Pruebas de alergia en la piel:** la loratadina puede ocultar el resultado. Se suspende al menos 48 horas antes [1]. Pregunta el plazo exacto donde te harán la prueba.
@@ -82,7 +82,7 @@ Pregunta antes si tienes una enfermedad del hígado o del riñón [2].
 
 ## Loratadina en Colombia
 
-El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 42 registros sanitarios vigentes y activos con loratadina: 33 con ella sola y 9 combinada [3].
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 42 registros sanitarios vigentes y activos con loratadina: 33 con ella sola y 9 combinada [4].
 
 - **Sola:** tabletas de 10 mg, cápsulas de 10 mg, y jarabe o solución de 1 mg por ml.
 - **Combinada:** antigripales con acetaminofén y fenilefrina, y jarabes con un broncodilatador.
@@ -93,8 +93,8 @@ La desloratadina es otro medicamento: es la sustancia activa en que el cuerpo co
 
 ## Qué dice la evidencia
 
-- **Rinitis:** los aerosoles nasales con corticoide alivian más que los antialérgicos en tableta [4]. La guía internacional más reciente los recomienda por delante de los antialérgicos orales [5]. Si la loratadina no te basta, pregunta por ellos.
-- **Urticaria:** la guía internacional pone a los antihistamínicos de segunda generación como primer tratamiento [6]. Un análisis de 54 estudios encontró que varios alivian; para reducir las ronchas, la ebastina superó a la loratadina [7].
+- **Rinitis:** los aerosoles nasales con corticoide alivian más que los antialérgicos en tableta [5]. La guía internacional más reciente los recomienda por delante de los antialérgicos orales [6]. Si la loratadina no te basta, pregunta por ellos.
+- **Urticaria:** la guía internacional pone a los antihistamínicos de segunda generación como primer tratamiento [7]. Un análisis de 54 estudios encontró que varios alivian; para reducir las ronchas, la ebastina superó a la loratadina [8].
 
 No subas la dosis por tu cuenta si las ronchas siguen. Ese paso lo decide el médico.
 
@@ -102,7 +102,7 @@ No subas la dosis por tu cuenta si las ronchas siguen. Ese paso lo decide el mé
 
 Pide una cita si las ronchas duran más de seis semanas, si la alergia te quita el sueño o si tienes silbidos en el pecho.
 
-**Llama a la línea 123** si después de una picadura, un alimento o un medicamento se hinchan los labios, la lengua o la garganta, cuesta respirar, cambia la voz o hay desmayo. Es una anafilaxia, una emergencia [8]. No esperes a que actúe la loratadina.
+**Llama a la línea 123** si después de una picadura, un alimento o un medicamento se hinchan los labios, la lengua o la garganta, cuesta respirar, cambia la voz o hay desmayo. Es una anafilaxia, una emergencia [3]. No esperes a que actúe la loratadina.
 
 ## Para profesionales
 
@@ -143,12 +143,12 @@ El aumento de peso se ha reportado, pero no se sabe con qué frecuencia ocurre [
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Loratadina Normon 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63784/FT_63784.html)
 2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Loratadina; actualizado el 15 de abril de 2026 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a697038-es.html)
-3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
-4. Torres MI, Gil-Mata S, Bognanni A, Ferreira-da-Silva R, Yepes-Nuñez JJ, Lourenço-Silva N, et al. Intranasal Versus Oral Treatments for Allergic Rhinitis: A Systematic Review With Meta-Analysis. J Allergy Clin Immunol Pract. 2024;12(12):3404-3418. doi: [10.1016/j.jaip.2024.09.001](https://doi.org/10.1016/j.jaip.2024.09.001). PMID: [39251016](https://pubmed.ncbi.nlm.nih.gov/39251016/).
-5. Vieira RJ, Sousa-Pinto B, Bousquet J, Schünemann HJ, Zuberbier T, Bognanni A, et al. Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments. Allergy. 2026;81(6):1947-1970. doi: [10.1111/all.70305](https://doi.org/10.1111/all.70305). PMID: [41877472](https://pubmed.ncbi.nlm.nih.gov/41877472/).
-6. Zuberbier T, Abdul Latiff AH, Abuzakouk M, Aquilina S, Asero R, Baker D, et al. The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria. Allergy. 2022;77(3):734-766. doi: [10.1111/all.15090](https://doi.org/10.1111/all.15090). PMID: [34536239](https://pubmed.ncbi.nlm.nih.gov/34536239/).
-7. Li Z, Zhang J, Zheng Y, Zhang M, Du W, Zhang Y, et al. Second-generation H1 antihistamines for the treatment of chronic urticaria: a network meta-analysis. Front Med (Lausanne). 2026;13:1880701. doi: [10.3389/fmed.2026.1880701](https://doi.org/10.3389/fmed.2026.1880701). PMID: [42662818](https://pubmed.ncbi.nlm.nih.gov/42662818/).
-8. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Anafilaxia; [revisado el 20 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000844.htm)
+3. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Anafilaxia; [revisado el 20 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000844.htm)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+5. Torres MI, Gil-Mata S, Bognanni A, Ferreira-da-Silva R, Yepes-Nuñez JJ, Lourenço-Silva N, et al. Intranasal Versus Oral Treatments for Allergic Rhinitis: A Systematic Review With Meta-Analysis. J Allergy Clin Immunol Pract. 2024;12(12):3404-3418. doi: [10.1016/j.jaip.2024.09.001](https://doi.org/10.1016/j.jaip.2024.09.001). PMID: [39251016](https://pubmed.ncbi.nlm.nih.gov/39251016/).
+6. Vieira RJ, Sousa-Pinto B, Bousquet J, Schünemann HJ, Zuberbier T, Bognanni A, et al. Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments. Allergy. 2026;81(6):1947-1970. doi: [10.1111/all.70305](https://doi.org/10.1111/all.70305). PMID: [41877472](https://pubmed.ncbi.nlm.nih.gov/41877472/).
+7. Zuberbier T, Abdul Latiff AH, Abuzakouk M, Aquilina S, Asero R, Baker D, et al. The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria. Allergy. 2022;77(3):734-766. doi: [10.1111/all.15090](https://doi.org/10.1111/all.15090). PMID: [34536239](https://pubmed.ncbi.nlm.nih.gov/34536239/).
+8. Li Z, Zhang J, Zheng Y, Zhang M, Du W, Zhang Y, et al. Second-generation H1 antihistamines for the treatment of chronic urticaria: a network meta-analysis. Front Med (Lausanne). 2026;13:1880701. doi: [10.3389/fmed.2026.1880701](https://doi.org/10.3389/fmed.2026.1880701). PMID: [42662818](https://pubmed.ncbi.nlm.nih.gov/42662818/).
 
 ## Sobre este artículo
 

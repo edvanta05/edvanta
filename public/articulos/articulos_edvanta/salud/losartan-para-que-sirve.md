@@ -65,6 +65,7 @@ Un aviso reciente de la ficha es el angioedema del intestino: dolor de barriga, 
 | Trimetoprim (viene en el [trimetoprim sulfametoxazol](/articulos/trimetoprim-sulfametoxazol-para-que-sirve)) y heparina | Potasio alto [1] | Avisar que tomas losartán |
 | Antiinflamatorios como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve), el [naproxeno](/articulos/naproxeno-para-que-sirve) o el diclofenaco | Menos efecto sobre la presión y riesgo de daño del riñón [1] | Consultar antes de tomarlos |
 | Enalapril y otros de su grupo, o aliskirén | Presión baja, potasio alto y daño del riñón [1] | No se recomienda juntarlos |
+| Sacubitrilo/valsartán, para la insuficiencia cardiaca | Ya trae un medicamento del grupo del losartán [4] | No deben tomarse juntos |
 | Litio | Puede subir a niveles tóxicos [1] | Controlar el nivel de litio |
 | Fluconazol y rifampicina | Bajan la forma activa del losartán [1] | Medir la presión mientras se usan juntos |
 | Otros medicamentos para la presión, amitriptilina, antipsicóticos o baclofeno | La presión puede bajar demasiado [1] | Vigilar el mareo |
@@ -96,21 +97,21 @@ Si tienes vómito o diarrea fuertes, consulta el mismo día: con deshidratación
 
 ## Losartán con hidroclorotiazida
 
-Muchas personas necesitan dos medicamentos para controlar la presión. La [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve) es un diurético y suele acompañar al losartán [1]. Hay tabletas que traen los dos, y otras que combinan losartán con [amlodipino](/articulos/amlodipino-para-que-sirve) [4].
+Muchas personas necesitan dos medicamentos para controlar la presión. La [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve) es un diurético y suele acompañar al losartán [1]. Hay tabletas que traen los dos, y otras que combinan losartán con [amlodipino](/articulos/amlodipino-para-que-sirve) [5].
 
 Si te formularon una tableta combinada, no tomes además losartán solo, a menos que el médico lo haya escrito así: estarías duplicando la dosis.
 
 ## Presentaciones de losartán en Colombia
 
-El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 56 registros sanitarios vigentes y activos con losartán: 36 solo, en 50 y 100 mg; 13 con hidroclorotiazida, y 7 con amlodipino [4]. Cozaar es una marca de losartán solo; Hyzaar trae también hidroclorotiazida [4].
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 56 registros sanitarios vigentes y activos con losartán: 36 solo, en 50 y 100 mg; 13 con hidroclorotiazida, y 7 con amlodipino [5]. Cozaar es una marca de losartán solo; Hyzaar trae también hidroclorotiazida [5].
 
-En 2021, el INVIMA informó el retiro voluntario de lotes de losartán de 50 y 100 mg por una impureza. Pidió a los pacientes no suspender el tratamiento sin consultar al médico [5].
+En 2021, el INVIMA informó el retiro voluntario de lotes de losartán de 50 y 100 mg por una impureza. Pidió a los pacientes no suspender el tratamiento sin consultar al médico [6].
 
 ## Qué dice la evidencia
 
-- **Corazón engrosado y presión alta (estudio LIFE):** el losartán se comparó con atenolol. Los dos bajaron la presión casi igual, pero hubo menos derrames cerebrales con losartán: 232 frente a 309. Los infartos y las muertes de causa cardiovascular no mostraron una diferencia clara [6]. En las personas negras del estudio el losartán no fue mejor que el atenolol, y el riesgo de derrame cerebral fue mayor [1].
-- **Diabetes tipo 2 y riñón enfermo (estudio RENAAL):** frente a un placebo, el losartán redujo un 28 % el riesgo de llegar a insuficiencia renal terminal. No cambió el número de muertes [7].
-- **Frente a otros medicamentos para la presión:** una revisión de 45 ensayos encontró una mortalidad similar entre los del grupo del losartán y el enalapril y los demás grupos de primera línea. Cada grupo tiene ventajas distintas [8]. Por eso la elección depende de tus otras enfermedades.
+- **Corazón engrosado y presión alta (estudio LIFE):** el losartán se comparó con atenolol. Los dos bajaron la presión casi igual, pero hubo menos derrames cerebrales con losartán: 232 frente a 309. Los infartos y las muertes de causa cardiovascular no mostraron una diferencia clara [7]. En las personas negras del estudio el losartán no fue mejor que el atenolol, y el riesgo de derrame cerebral fue mayor [1].
+- **Diabetes tipo 2 y riñón enfermo (estudio RENAAL):** frente a un placebo, el losartán redujo un 28 % el riesgo de llegar a insuficiencia renal terminal. No cambió el número de muertes [8].
+- **Frente a otros medicamentos para la presión:** una revisión de 45 ensayos encontró una mortalidad similar entre los del grupo del losartán y el enalapril y los demás grupos de primera línea. Cada grupo tiene ventajas distintas [9]. Por eso la elección depende de tus otras enfermedades.
 
 ## Cuándo consultar
 
@@ -150,7 +151,7 @@ A la hora que te indicó el médico, siempre la misma. Se puede tomar con comida
 
 ### ¿El losartán daña los riñones?
 
-En la diabetes tipo 2 con proteína en la orina los protege [7]. Pero en algunas personas puede empeorar la función del riñón, sobre todo con insuficiencia cardiaca grave, estrechez de las arterias del riñón, deshidratación o antiinflamatorios [1]. Por eso se hacen exámenes de control.
+En la diabetes tipo 2 con proteína en la orina los protege [8]. Pero en algunas personas puede empeorar la función del riñón, sobre todo con insuficiencia cardiaca grave, estrechez de las arterias del riñón, deshidratación o antiinflamatorios [1]. Por eso se hacen exámenes de control.
 
 ## Artículos relacionados
 
@@ -163,11 +164,12 @@ En la diabetes tipo 2 con proteína en la orina los protege [7]. Pero en algunas
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
 2. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Losartán; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a695008-es.html)
 3. Hu Y, Liang L, Liu S, Kung JY, Banh HL. Angiotensin-converting enzyme inhibitor induced cough compared with placebo, and other antihypertensives: A systematic review, and network meta-analysis. J Clin Hypertens (Greenwich). 2023;25(8):661-688. doi: [10.1111/jch.14695](https://doi.org/10.1111/jch.14695). PMID: [37417783](https://pubmed.ncbi.nlm.nih.gov/37417783/).
-4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
-5. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 243-2021: retiro voluntario de losartán potásico 50 mg y 100 mg por impureza de tipo azido [Internet]. Bogotá: INVIMA; 2021 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/biblioteca/alerta-sanitaria-losartan-retiro-impureza-azido-243-2021)
-6. Dahlöf B, Devereux RB, Kjeldsen SE, Julius S, Beevers G, de Faire U, et al. Cardiovascular morbidity and mortality in the Losartan Intervention For Endpoint reduction in hypertension study (LIFE): a randomised trial against atenolol. Lancet. 2002;359(9311):995-1003. doi: [10.1016/S0140-6736(02)08089-3](https://doi.org/10.1016/S0140-6736%2802%2908089-3). PMID: [11937178](https://pubmed.ncbi.nlm.nih.gov/11937178/).
-7. Brenner BM, Cooper ME, de Zeeuw D, Keane WF, Mitch WE, Parving HH, et al. Effects of losartan on renal and cardiovascular outcomes in patients with type 2 diabetes and nephropathy. N Engl J Med. 2001;345(12):861-9. doi: [10.1056/NEJMoa011161](https://doi.org/10.1056/NEJMoa011161). PMID: [11565518](https://pubmed.ncbi.nlm.nih.gov/11565518/).
-8. Chen YJ, Li LJ, Tang WL, Song JY, Qiu R, Li Q, et al. First-line drugs inhibiting the renin angiotensin system versus other first-line antihypertensive drug classes for hypertension. Cochrane Database Syst Rev. 2018;11(11):CD008170. doi: [10.1002/14651858.CD008170.pub3](https://doi.org/10.1002/14651858.CD008170.pub3). PMID: [30480768](https://pubmed.ncbi.nlm.nih.gov/30480768/).
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Entresto comprimidos recubiertos con película (sacubitrilo/valsartán) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1151058001/FT_1151058001.html)
+5. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 243-2021: retiro voluntario de losartán potásico 50 mg y 100 mg por impureza de tipo azido [Internet]. Bogotá: INVIMA; 2021 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/biblioteca/alerta-sanitaria-losartan-retiro-impureza-azido-243-2021)
+7. Dahlöf B, Devereux RB, Kjeldsen SE, Julius S, Beevers G, de Faire U, et al. Cardiovascular morbidity and mortality in the Losartan Intervention For Endpoint reduction in hypertension study (LIFE): a randomised trial against atenolol. Lancet. 2002;359(9311):995-1003. doi: [10.1016/S0140-6736(02)08089-3](https://doi.org/10.1016/S0140-6736%2802%2908089-3). PMID: [11937178](https://pubmed.ncbi.nlm.nih.gov/11937178/).
+8. Brenner BM, Cooper ME, de Zeeuw D, Keane WF, Mitch WE, Parving HH, et al. Effects of losartan on renal and cardiovascular outcomes in patients with type 2 diabetes and nephropathy. N Engl J Med. 2001;345(12):861-9. doi: [10.1056/NEJMoa011161](https://doi.org/10.1056/NEJMoa011161). PMID: [11565518](https://pubmed.ncbi.nlm.nih.gov/11565518/).
+9. Chen YJ, Li LJ, Tang WL, Song JY, Qiu R, Li Q, et al. First-line drugs inhibiting the renin angiotensin system versus other first-line antihypertensive drug classes for hypertension. Cochrane Database Syst Rev. 2018;11(11):CD008170. doi: [10.1002/14651858.CD008170.pub3](https://doi.org/10.1002/14651858.CD008170.pub3). PMID: [30480768](https://pubmed.ncbi.nlm.nih.gov/30480768/).
 
 ## Sobre este artículo
 

@@ -91,7 +91,9 @@ Puede dar mareo o hacer más lentos tus reflejos [1]. No manejes hasta saber có
 | Corticoides, como la prednisona | Más riesgo de rotura de tendones [1] | Evitar combinarlos |
 | Glibenclamida e insulina | El azúcar puede bajar mucho [1] | Medir más la glucosa |
 | Algunos antiarrítmicos, antidepresivos, antipsicóticos y macrólidos | Arritmia [1] | Avisar antes de empezar |
-| Clozapina, duloxetina, ropinirol, sildenafilo | Suben en la sangre [1] | Avisar antes de empezar |
+| Duloxetina | Sube en la sangre [1] | No combinar: la ficha de la duloxetina lo contraindica [4] |
+| Clozapina, ropinirol, sildenafilo | Suben en la sangre [1] | Avisar antes de empezar |
+| Fenitoína | Su nivel puede subir o bajar [1] | Controlar el nivel |
 | Café y bebidas energéticas | Más nervios, insomnio y palpitaciones [3] | Tomar menos |
 
 ## Quién no debe tomarlo
@@ -113,7 +115,7 @@ En general se evita si ya tuviste una reacción grave o un problema de tendones 
 
 ## Ciprofloxacino en Colombia
 
-El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 51 registros sanitarios vigentes y activos con ciprofloxacino [4]:
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 51 registros sanitarios vigentes y activos con ciprofloxacino [5]:
 
 - **Tabletas**, casi todas de 500 mg. También hay de 750 mg y una de liberación prolongada de 1.000 mg.
 - **Gotas y ungüento para los ojos.**
@@ -124,10 +126,10 @@ Las tabletas de liberación prolongada no se parten ni se cambian por las comune
 
 ## Qué dice la evidencia
 
-- **Resistencia en Colombia:** en un hospital del Caribe se analizaron 6.848 muestras con *E. coli*, la bacteria que más causa infección urinaria. Casi la mitad (49 %) resistía al ciprofloxacino [5]. Por eso importa el [urocultivo](/articulos/infeccion-urinaria-sintomas-tratamiento) y no repetir una fórmula vieja.
-- **Tendones:** en 12 estudios, cerca de 2 de cada 1.000 personas que tomaron ciprofloxacino tuvieron un problema del tendón de Aquiles [6].
-- **Aorta:** en cuatro estudios con millones de personas, el riesgo de aneurisma fue mayor que con otros antibióticos [7].
-- **Nervios:** los reguladores advierten sobre el daño de los nervios [2]. Un estudio de 2026 no encontró más riesgo que con las cefalosporinas [8]. Aun así, consulta si sientes hormigueo.
+- **Resistencia en Colombia:** en un hospital del Caribe se analizaron 6.848 muestras con *E. coli*, la bacteria que más causa infección urinaria. Casi la mitad (49 %) resistía al ciprofloxacino [6]. Por eso importa el [urocultivo](/articulos/infeccion-urinaria-sintomas-tratamiento) y no repetir una fórmula vieja.
+- **Tendones:** en 12 estudios, cerca de 2 de cada 1.000 personas que tomaron ciprofloxacino tuvieron un problema del tendón de Aquiles [7].
+- **Aorta:** en cuatro estudios con millones de personas, el riesgo de aneurisma fue mayor que con otros antibióticos [8].
+- **Nervios:** los reguladores advierten sobre el daño de los nervios [2]. Un estudio de 2026 no encontró más riesgo que con las cefalosporinas [9]. Aun así, consulta si sientes hormigueo.
 
 ## Cuándo consultar
 
@@ -147,7 +149,7 @@ Para infecciones por bacterias, como la del riñón, la prostatitis o la fiebre 
 
 ### ¿El ciprofloxacino sirve para la infección urinaria?
 
-Puede servir, pero en la cistitis simple se deja para cuando otros antibióticos no se pueden usar [1]. Además, hay mucha resistencia [5]. Lee sobre la [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento).
+Puede servir, pero en la cistitis simple se deja para cuando otros antibióticos no se pueden usar [1]. Además, hay mucha resistencia [6]. Lee sobre la [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento).
 
 ### ¿El ciprofloxacino sirve para la garganta?
 
@@ -176,11 +178,12 @@ La ficha técnica no describe una interacción [1]. Pero los dos pueden dar mare
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ciprofloxacino Cinfa 500 mg (ciprofloxacino) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62765/FT_62765.html)
 2. Agencia Europea de Medicamentos (EMA). Quinolone- and fluoroquinolone-containing medicinal products: disabling and potentially permanent side effects lead to suspension or restrictions [Internet]. Ámsterdam: EMA; 2018 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/referrals/quinolone-fluoroquinolone-containing-medicinal-products)
 3. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Ciprofloxacino; actualizado el 15 de septiembre de 2026 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a688016-es.html)
-4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
-5. Villalobos EST, Ossa JAM, Meza YP, Gulloso ACR. \[Nine-year trend in Escherichia coli resistance to ciprofloxacin: cross-sectional study in a hospital in Colombia\]. Cad Saude Publica. 2024;40(7):e00031723. doi: [10.1590/0102-311XES031723](https://doi.org/10.1590/0102-311XES031723). PMID: [39194094](https://pubmed.ncbi.nlm.nih.gov/39194094/).
-6. Sangiorgio A, Sirone M, Adravanti FM, Testa EA, Riegger M, Filardo G. Achilles tendon complications of fluoroquinolone treatment: a molecule-stratified systematic review and meta-analysis. EFORT Open Rev. 2024;9(7):581-588. doi: [10.1530/EOR-23-0181](https://doi.org/10.1530/EOR-23-0181). PMID: [38949172](https://pubmed.ncbi.nlm.nih.gov/38949172/).
-7. Fatima K, Uzair SU, Salman A, Jawed A, Husain MA, Shah MG, et al. Fluoroquinolones and the risk of aortic aneurysm or aortic dissection: an updated systematic review and meta-analysis including 53,651,283 patients. Minerva Cardiol Angiol. 2023;71(5):485-493. doi: [10.23736/S2724-5683.22.06124-5](https://doi.org/10.23736/S2724-5683.22.06124-5). PMID: [36468763](https://pubmed.ncbi.nlm.nih.gov/36468763/).
-8. Brown JP, Wing K, Mansfield KE, Evans SJW, Leyrat C, Smeeth L, et al. Association Between Systemic Fluoroquinolones and Risk of Peripheral Neuropathy. Neurology. 2026;107(10):e218699. doi: [10.1212/WNL.0000000000218699](https://doi.org/10.1212/WNL.0000000000218699). PMID: [42900857](https://pubmed.ncbi.nlm.nih.gov/42900857/).
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Duloxetina Cinfamed 60 mg cápsulas duras gastrorresistentes [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/86282/FT_86282.html)
+5. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+6. Villalobos EST, Ossa JAM, Meza YP, Gulloso ACR. \[Nine-year trend in Escherichia coli resistance to ciprofloxacin: cross-sectional study in a hospital in Colombia\]. Cad Saude Publica. 2024;40(7):e00031723. doi: [10.1590/0102-311XES031723](https://doi.org/10.1590/0102-311XES031723). PMID: [39194094](https://pubmed.ncbi.nlm.nih.gov/39194094/).
+7. Sangiorgio A, Sirone M, Adravanti FM, Testa EA, Riegger M, Filardo G. Achilles tendon complications of fluoroquinolone treatment: a molecule-stratified systematic review and meta-analysis. EFORT Open Rev. 2024;9(7):581-588. doi: [10.1530/EOR-23-0181](https://doi.org/10.1530/EOR-23-0181). PMID: [38949172](https://pubmed.ncbi.nlm.nih.gov/38949172/).
+8. Fatima K, Uzair SU, Salman A, Jawed A, Husain MA, Shah MG, et al. Fluoroquinolones and the risk of aortic aneurysm or aortic dissection: an updated systematic review and meta-analysis including 53,651,283 patients. Minerva Cardiol Angiol. 2023;71(5):485-493. doi: [10.23736/S2724-5683.22.06124-5](https://doi.org/10.23736/S2724-5683.22.06124-5). PMID: [36468763](https://pubmed.ncbi.nlm.nih.gov/36468763/).
+9. Brown JP, Wing K, Mansfield KE, Evans SJW, Leyrat C, Smeeth L, et al. Association Between Systemic Fluoroquinolones and Risk of Peripheral Neuropathy. Neurology. 2026;107(10):e218699. doi: [10.1212/WNL.0000000000218699](https://doi.org/10.1212/WNL.0000000000218699). PMID: [42900857](https://pubmed.ncbi.nlm.nih.gov/42900857/).
 
 ## Sobre este artículo
 

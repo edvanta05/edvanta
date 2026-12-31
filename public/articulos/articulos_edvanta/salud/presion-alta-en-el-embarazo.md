@@ -77,7 +77,7 @@ No hay una forma segura de evitarla [2], pero esto baja el riesgo en algunas muj
 
 1. Hágase la prueba ya.
 2. Llame a su médico o a su EPS **el mismo día**, o vaya a atención prioritaria. Diga qué toma y cuántas semanas cree que tiene.
-3. El cambio se hace rápido: la guía británica pide retirar estos medicamentos en máximo 2 días hábiles y ofrecer otro [8]. Así ni el bebé sigue expuesto ni usted queda sin tratamiento.
+3. El cambio se hace rápido: la guía británica pide retirar estos medicamentos, de preferencia en los 2 días hábiles siguientes al aviso, y ofrecer otro [8]. Así ni el bebé sigue expuesto ni usted queda sin tratamiento.
 
 Si está planeando un embarazo, hable de esto antes de buscarlo.
 

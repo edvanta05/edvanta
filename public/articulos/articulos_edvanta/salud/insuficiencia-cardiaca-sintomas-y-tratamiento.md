@@ -63,18 +63,20 @@ Se empieza con dosis bajas y se aumentan poco a poco [4]. Al comienzo es normal 
 
 **No suspenda los medicamentos sin hablar con su médico, aunque se sienta bien.** Evitan que el corazón se deteriore [4]. Si está en embarazo o cree estarlo, avise el mismo día: varios de ellos pueden hacerle daño al bebé y hay que cambiarlos pronto.
 
+**No junte sacubitrilo/valsartán con enalapril ni con otro medicamento terminado en «pril».** Está contraindicado: puede causar una hinchazón grave de la garganta. Entre uno y otro deben pasar al menos 36 horas [9].
+
 Algunas personas necesitan además un marcapasos, un desfibrilador o una cirugía.
 
 ## Cuidados en casa
 
-- **Pésese cada mañana,** después de orinar, antes de desayunar y con ropa parecida. Anote el resultado [9].
+- **Pésese cada mañana,** después de orinar, antes de desayunar y con ropa parecida. Anote el resultado [10].
 - **Coma con poca sal.** La guía colombiana aconseja unos 3 gramos al día, y máximo 5 [4]. Cuente también la de sopas, embutidos y paquetes.
-- **No use «sal baja en sodio» sin preguntar.** Muchas tienen potasio. Con espironolactona, enalapril o losartán, el potasio puede subir a niveles peligrosos [10].
+- **No use «sal baja en sodio» sin preguntar.** Muchas tienen potasio. Con espironolactona, enalapril o losartán, el potasio puede subir a niveles peligrosos [11].
 - **No tome ibuprofeno, naproxeno ni productos naturales por su cuenta.** Pueden empeorar la enfermedad [1]. Pregunte antes en la farmacia o a su médico.
 - **Pregunte cuánto líquido puede tomar.** No todos necesitan la misma cantidad.
 - **Muévase según lo acordado con su equipo.** La rehabilitación cardíaca enseña a hacerlo con seguridad.
 - **No fume.** Pregunte si puede tomar alcohol.
-- **Póngase las vacunas** contra la influenza, el COVID-19 y el neumococo que le indiquen [11].
+- **Póngase las vacunas** contra la influenza, el COVID-19 y el neumococo que le indiquen [12].
 - **Si tiene vómito, diarrea o no puede comer, llame a su equipo ese mismo día.** Quizá haya que ajustar los diuréticos u otros medicamentos.
 
 ## Señales de alarma: cuándo consultar
@@ -86,13 +88,15 @@ Algunas personas necesitan además un marcapasos, un desfibrilador o una cirugí
 - desmayo;
 - latidos muy rápidos o irregulares, sobre todo con mareo o ahogo;
 - labios o dedos azulados, o confusión nueva;
-- tos con espuma rosada.
+- tos con espuma rosada;
+- hinchazón de la cara, los labios, la lengua o la garganta: puede ser una reacción a enalapril, losartán o sacubitrilo/valsartán [9];
+- si toma dapagliflozina o empagliflozina: náuseas, vómito, dolor de abdomen, respiración difícil, confusión o mucho sueño, aunque el azúcar no esté muy alto. Puede ser cetoacidosis [8].
 
 Siéntese, no se acueste y no maneje usted mismo.
 
 **Llame a su médico o a su programa ese mismo día** si:
 
-- sube 1 a 1,5 kilos en un día o 2 kilos en una semana [9];
+- sube 1 a 1,5 kilos en un día o 2 kilos en una semana [10];
 - tiene más hinchazón en piernas o abdomen;
 - necesita más almohadas o se despierta con ahogo;
 - se cansa con menos esfuerzo que antes;
@@ -141,6 +145,7 @@ Casi siempre sí, con un plan acordado con su equipo de salud. Pare si siente do
 6. European Society of Cardiology. Major changes made to the ESC Guidelines on heart failure [Internet]. Sophia Antipolis: ESC; 28 ago 2026 [citado 31 dic 2026]. Disponible en: [escardio.org](https://www.escardio.org/news/press/press-releases/major-changes-made-to-the-esc-guidelines-on-heart-failure/)
 7. Instituto Nacional del Corazón, los Pulmones y la Sangre (NHLBI). Insuficiencia cardíaca: diagnóstico [Internet]. Bethesda (MD): NHLBI; [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/insuficiencia-cardiaca/diagnostico)
 8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Forxiga 10 mg comprimidos recubiertos con película (dapagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html)
-9. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Monitoreo de la insuficiencia cardíaca en el hogar; actualizado el 14 de julio de 2024 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000113.htm)
-10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aldactone 25 mg (espironolactona) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/39059/FT_39059.html)
-11. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Alta tras insuficiencia cardíaca; [revisado el 14 jul 2024; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000114.htm)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Entresto comprimidos recubiertos con película (sacubitrilo/valsartán) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1151058001/FT_1151058001.html)
+10. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Monitoreo de la insuficiencia cardíaca en el hogar; actualizado el 14 de julio de 2024 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000113.htm)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aldactone 25 mg (espironolactona) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/39059/FT_39059.html)
+12. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Alta tras insuficiencia cardíaca; [revisado el 14 jul 2024; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000114.htm)

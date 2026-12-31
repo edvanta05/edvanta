@@ -89,7 +89,7 @@ No se asuste con la primera cifra. Descanse 5 minutos y repita con buena técnic
 
 - **180/120 mmHg o más, con dolor en el pecho, falta de aire, debilidad de un lado, dificultad para hablar, confusión o cambios en la visión: llame al 123 o vaya a urgencias** [10]. No conduzca. Si tiene esos síntomas, vaya aunque la cifra sea menor.
 - **180/120 mmHg o más, sin síntomas:** hable con su médico ese mismo día [10]. No tome dosis extra por su cuenta.
-- **En el embarazo o las semanas después del parto, 140/90 o más:** consulte el mismo día. Con dolor de cabeza fuerte, visión borrosa o dolor en la parte alta del abdomen, vaya a urgencias [11]. Lea [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
+- **En el embarazo o las semanas después del parto, 140/90 o más:** consulte el mismo día. **Con 160/110 o más, aunque no tenga síntomas,** o con dolor de cabeza fuerte, visión borrosa o dolor en la parte alta del abdomen, vaya a urgencias [11,12]. Lea [presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo).
 
 Le explicamos los pasos en [crisis hipertensiva: qué hacer](/articulos/crisis-hipertensiva-que-hacer).
 
@@ -136,3 +136,4 @@ Antes, en la mañana [1]. Así se ve si el efecto le dura hasta la dosis siguien
 9. Liu H, Zhao D, Sabit A, Pathiravasan CH, Ishigami J, Charleston J, et al. Arm Position and Blood Pressure Readings: The ARMS Crossover Randomized Clinical Trial. JAMA Intern Med. 2024;184(12):1436-1442. doi: [10.1001/jamainternmed.2024.5213](https://doi.org/10.1001/jamainternmed.2024.5213). PMID: [39373998](https://pubmed.ncbi.nlm.nih.gov/39373998/).
 10. National Heart, Lung, and Blood Institute (NHLBI). Presión arterial alta: síntomas [Internet]. Bethesda (MD): NHLBI; actualizado el 22 may 2024 [citado 31 dic 2026]. Disponible en: [nhlbi.nih.gov](https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/sintomas)
 11. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Preeclampsia; [revisado el 29 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000898.htm)
+12. National Institute for Health and Care Excellence (NICE). Hypertension in pregnancy: diagnosis and management. NICE guideline NG133 [Internet]. Londres: NICE; 2019, actualizada en 2023 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng133/chapter/Recommendations)

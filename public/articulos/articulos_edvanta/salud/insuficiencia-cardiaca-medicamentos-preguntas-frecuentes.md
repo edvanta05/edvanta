@@ -65,6 +65,8 @@ Pregunta también por la vacuna de la influenza. En un estudio con 7.771 persona
 
 **Ve a urgencias o llama al 123** si te desmayas, si tienes dolor fuerte en el pecho o si el corazón late rápido e irregular [3]. También si te ahogas estando quieto, si toses espuma rosada o si se te hinchan la cara, los labios o la lengua.
 
+**Si tomas dapagliflozina o empagliflozina**, ve también a urgencias si tienes náuseas, vómito, dolor de barriga, respiración difícil, confusión o mucho sueño, aunque el azúcar no esté muy alto. Puede ser cetoacidosis [9].
+
 Esta información es educativa y no reemplaza la consulta con tu médico o químico farmacéutico.
 
 ## Para profesionales
@@ -101,7 +103,7 @@ Tres cuidados importantes [5]:
 
 - Si tomabas enalapril u otro del mismo grupo, deben pasar al menos 36 horas entre uno y otro.
 - No se usa si has tenido angioedema, que es la hinchazón de cara, labios, lengua o garganta, con medicamentos parecidos.
-- No se recomienda al comienzo del embarazo y está contraindicado en el segundo y el tercer trimestre. Si quedas embarazada, llama ese mismo día a tu médico.
+- No se recomienda al comienzo del embarazo y está contraindicado en el segundo y el tercer trimestre. Si quedas embarazada, llama ese mismo día a tu médico. Lo mismo vale si tomas enalapril [17] o losartán [18].
 
 Lo que más se ve es presión baja, potasio alto y cambios en el riñón [5].
 
@@ -109,7 +111,7 @@ Lo que más se ve es presión baja, potasio alto y cambios en el riñón [5].
 
 También está aprobada para la insuficiencia cardíaca crónica con síntomas y para la enfermedad renal crónica [9]. En cinco estudios con 21.947 personas, este grupo de medicamentos bajó el riesgo de morir por causa cardiovascular o de hospitalizarse por falla cardíaca, con cualquier fuerza de bombeo [8].
 
-No se usa en la diabetes tipo 1 [9]. Se suspende por un tiempo si te hospitalizan por una cirugía mayor o una enfermedad grave [9]. Si te programan una cirugía, tienes vómito o no puedes comer, pregunta ese mismo día qué hacer.
+No se usa en la diabetes tipo 1 [9]. Se suspende por un tiempo si te hospitalizan por una cirugía mayor o una enfermedad grave [9]. Si te programan una cirugía o no puedes comer, pregunta ese mismo día qué hacer. Si tienes vómito con dolor de barriga o mucho sueño, ve a urgencias.
 
 ### ¿Para qué sirve el carvedilol?
 
@@ -151,3 +153,5 @@ Por eso hay examen de potasio y creatinina en la primera semana, luego cada mes 
 14. Anderson CS, Hua C, Wang Z, Wang C, Jiang C, Liu R, et al. Influenza vaccination to improve outcomes for patients with acute heart failure (PANDA II): a multiregional, seasonal, hospital-based, cluster-randomised, controlled trial in China. Lancet. 2025;406(10507):1020-1031. doi: [10.1016/S0140-6736(25)01485-0](https://doi.org/10.1016/S0140-6736%2825%2901485-0). PMID: [40897187](https://pubmed.ncbi.nlm.nih.gov/40897187/).
 15. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Cor pulmonale; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000129.htm)
 16. McMurray JJ, Packer M, Desai AS, Gong J, Lefkowitz MP, Rizkala AR, et al. Angiotensin-neprilysin inhibition versus enalapril in heart failure. N Engl J Med. 2014;371(11):993-1004. doi: [10.1056/NEJMoa1409077](https://doi.org/10.1056/NEJMoa1409077). PMID: [25176015](https://pubmed.ncbi.nlm.nih.gov/25176015/).
+17. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html)
+18. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)

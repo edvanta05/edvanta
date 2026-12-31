@@ -39,24 +39,24 @@ Si un adulto o un niño mayor tiene candidiasis en la piel, se recomienda ademá
 
 **Tiña de la cabeza.** Necesita medicamento por la boca, entre 4 y 8 semanas. El champú medicado ayuda a no contagiar, pero no la cura solo [3]. Un niño con parches sin pelo debe ir al médico.
 
-**Uñas.** Es la más lenta. En adultos, los antimicóticos en tableta funcionan mucho mejor que un placebo, y la terbinafina probablemente es más eficaz que los del grupo del itraconazol [12]. Aun así, funcionan en cerca de la mitad de las personas, y la uña nueva puede tardar hasta un año en crecer [2]. Se piden exámenes del hígado antes y durante el tratamiento, y no sirven para todos: por ejemplo, si hay enfermedad del hígado o del riñón [13]. Los esmaltes medicados son una opción cuando el daño es leve o moderado [14].
+**Uñas.** Es la más lenta. En adultos, los antimicóticos en tableta funcionan mucho mejor que un placebo, y la terbinafina probablemente es más eficaz que los del grupo del itraconazol [12]. Aun así, funcionan en cerca de la mitad de las personas, y la uña nueva puede tardar hasta un año en crecer [2]. Se piden exámenes del hígado antes y durante el tratamiento, y no sirven para todos: por ejemplo, si hay enfermedad del hígado o del riñón, embarazo o lactancia [13]. El itraconazol, además, no debe usarse en el embarazo ni si has tenido insuficiencia cardiaca, y está contraindicado con varios medicamentos, como la simvastatina [14]. Dile al médico todo lo que tomas. Los esmaltes medicados son una opción cuando el daño es leve o moderado [15].
 
 **Candidiasis de los pliegues.** Antimicótico en crema, y sobre todo mantener la zona seca y al aire. Si hay diabetes, controlar el azúcar también trata el problema [8].
 
 ### Cuidado con las cremas «triples»
 
-En Colombia hay cremas con registro vigente que juntan clotrimazol, un corticoide potente (betametasona) y un antibiótico [15]. Alivian la picazón, y por eso parecen funcionar. Pero usarlas mal en una tiña cambia su aspecto, puede dejar manchas, estrías o piel más delgada, y favorece hongos resistentes [5]. No las uses por recomendación de un vecino ni las guardes para la próxima vez. Si ya usas una, cuéntaselo al médico.
+En Colombia hay cremas con registro vigente que juntan clotrimazol, un corticoide potente (betametasona) y un antibiótico [16]. Alivian la picazón, y por eso parecen funcionar. Pero usarlas mal en una tiña cambia su aspecto, puede dejar manchas, estrías o piel más delgada, y favorece hongos resistentes [5]. No las uses por recomendación de un vecino ni las guardes para la próxima vez. Si ya usas una, cuéntaselo al médico.
 
 La Organización Mundial de la Salud advierte que se está extendiendo una tiña que cubre zonas amplias y no responde a las cremas habituales, y que ya se registra en las Américas [1]. Si una tiña no cede con el tratamiento bien hecho, no lo repitas por tu cuenta: hay que estudiarla.
 
 ## Cómo evitar que vuelvan
 
 - Sécate bien después del baño, sobre todo entre los dedos y en los pliegues.
-- Cámbiate las medias todos los días y no uses los mismos zapatos más de dos o tres días seguidos [16].
+- Cámbiate las medias todos los días y no uses los mismos zapatos más de dos o tres días seguidos [17].
 - Usa chanclas en duchas, vestuarios y piscinas.
 - No compartas toallas, peines, zapatos ni cortaúñas.
 - Lávate las manos después de aplicar la crema.
-- Trata el pie de atleta pronto: puede pasar a las uñas [16] y a la ingle [7].
+- Trata el pie de atleta pronto: puede pasar a las uñas [17] y a la ingle [7].
 - Si tu mascota tiene zonas sin pelo, llévala al veterinario [4].
 
 ## Cuándo consultar
@@ -68,7 +68,7 @@ La Organización Mundial de la Salud advierte que se está extendiendo una tiña
 - tienes diabetes, defensas bajas o mala circulación;
 - estás en embarazo o lactando y necesitas tratamiento.
 
-**Ve a urgencias o llama al 123 el mismo día** si la piel está roja, caliente y dolorosa y el enrojecimiento crece rápido, o si hay fiebre con escalofríos. Son señales de celulitis, una infección por bacterias que puede entrar por las grietas del pie de atleta y pasar a la sangre [17]. Con diabetes, no esperes ni un día.
+**Ve a urgencias o llama al 123 el mismo día** si la piel está roja, caliente y dolorosa y el enrojecimiento crece rápido, o si hay fiebre con escalofríos. Son señales de celulitis, una infección por bacterias que puede entrar por las grietas del pie de atleta y pasar a la sangre [18]. Con diabetes, no esperes ni un día.
 
 Este contenido es educativo y no reemplaza la consulta médica.
 
@@ -105,7 +105,8 @@ Mejor no. Puede ser un corticoide solo, que no trata el hongo, o una mezcla que 
 11. El-Gohary M, van Zuuren EJ, Fedorowicz Z, Burgess H, Doney L, Stuart B, et al. Topical antifungal treatments for tinea cruris and tinea corporis. Cochrane Database Syst Rev. 2014;2014(8):CD009992. doi: [10.1002/14651858.CD009992.pub2](https://doi.org/10.1002/14651858.CD009992.pub2). PMID: [25090020](https://pubmed.ncbi.nlm.nih.gov/25090020/).
 12. Kreijkamp-Kaspers S, Hawke K, Guo L, Kerin G, Bell-Syer SE, Magin P, et al. Oral antifungal medication for toenail onychomycosis. Cochrane Database Syst Rev. 2017;7(7):CD010031. doi: [10.1002/14651858.CD010031.pub2](https://doi.org/10.1002/14651858.CD010031.pub2). PMID: [28707751](https://pubmed.ncbi.nlm.nih.gov/28707751/).
 13. National Health Service (NHS). Fungal nail infection [Internet]. Londres: NHS; revisado el 27 mar 2024 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/fungal-nail-infection/)
-14. Foley K, Gupta AK, Versteeg S, Mays R, Villanueva E, John D. Topical and device-based treatments for fungal infections of the toenails. Cochrane Database Syst Rev. 2020;1(1):CD012093. doi: [10.1002/14651858.CD012093.pub2](https://doi.org/10.1002/14651858.CD012093.pub2). PMID: [31978269](https://pubmed.ncbi.nlm.nih.gov/31978269/).
-15. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
-16. National Health Service (NHS). Athlete's foot [Internet]. Londres: NHS; revisado el 29 abr 2024 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/athletes-foot/)
-17. MedlinePlus en español. Celulitis [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); revisado en abril de 2025 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000855.htm)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Itraconazol Cinfa 100 mg cápsulas [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/65773/FT_65773.html)
+15. Foley K, Gupta AK, Versteeg S, Mays R, Villanueva E, John D. Topical and device-based treatments for fungal infections of the toenails. Cochrane Database Syst Rev. 2020;1(1):CD012093. doi: [10.1002/14651858.CD012093.pub2](https://doi.org/10.1002/14651858.CD012093.pub2). PMID: [31978269](https://pubmed.ncbi.nlm.nih.gov/31978269/).
+16. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+17. National Health Service (NHS). Athlete's foot [Internet]. Londres: NHS; revisado el 29 abr 2024 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/athletes-foot/)
+18. MedlinePlus en español. Celulitis [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.); revisado en abril de 2025 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000855.htm)

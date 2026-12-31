@@ -71,6 +71,8 @@ Se consideran cuando el dolor es fuerte o el sueño está muy alterado [2]. Siem
 
 Las autoridades no están de acuerdo entre sí: la agencia europea no ha aprobado ningún medicamento para la fibromialgia por falta de pruebas suficientes [5]. Otro medicamento que verás en internet, el milnacipran, no aparece en la lista vigente del INVIMA que consultamos [10].
 
+**Antes de empezar, cuéntale al médico qué más tomas y si puedes quedar en embarazo.** La pregabalina con opioides u otros sedantes puede frenar la respiración, y en el embarazo puede causar malformaciones [11]. La duloxetina está contraindicada con insuficiencia del hígado, enfermedad grave del riñón o presión alta sin controlar, y con los antidepresivos IMAO, la fluvoxamina o el [ciprofloxacino](/articulos/ciprofloxacino-para-que-sirve) [12].
+
 Si ya tomas uno de estos medicamentos, no lo dejes de golpe. Pregunta a los dos o tres meses si de verdad te está sirviendo.
 
 ## Lo que suele hacer daño
@@ -86,12 +88,12 @@ Si ya tomas uno de estos medicamentos, no lo dejes de golpe. Pregunta a los dos 
 
 **Llama al 123 o ve a urgencias** si tienes:
 
-- dolor o presión en el pecho, sobre todo con falta de aire, sudor o náuseas [11];
-- debilidad repentina en un lado del cuerpo o dificultad para hablar [12];
-- dolor de espalda con pérdida de fuerza u hormigueo en las dos piernas, adormecimiento en la entrepierna o cambios para orinar [13];
+- dolor o presión en el pecho, sobre todo con falta de aire, sudor o náuseas [13];
+- debilidad repentina en un lado del cuerpo o dificultad para hablar [14];
+- dolor de espalda con pérdida de fuerza u hormigueo en las dos piernas, adormecimiento en la entrepierna o cambios para orinar [15];
 - ganas de hacerte daño y sientes que puedes hacerlo ya.
 
-Vivir con dolor agota. Si necesitas hablar con alguien, la **línea 106** es gratuita, confidencial y atiende a toda hora [14].
+Vivir con dolor agota. Si necesitas hablar con alguien, la **línea 106** es gratuita, confidencial y atiende a toda hora [16].
 
 Este contenido es educativo y no reemplaza la consulta médica.
 
@@ -125,7 +127,9 @@ Puedes empezar por medicina general, que puede hacer el diagnóstico y el plan i
 8. Casanova-Rodríguez D, Ranchal-Sánchez A, Rodríguez RB, Jurado-Castro JM. Aerobic Exercise Prescription for Pain Reduction in Fibromyalgia: A Systematic Review and Meta-Analysis. Eur J Pain. 2025;29(2):e4783. doi: [10.1002/ejp.4783](https://doi.org/10.1002/ejp.4783). PMID: [39805734](https://pubmed.ncbi.nlm.nih.gov/39805734/).
 9. National Institute for Health and Care Excellence (NICE). Chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management of chronic primary pain. NICE guideline NG193 [Internet]. Londres: NICE; 7 abr 2021 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng193/chapter/Recommendations)
 10. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
-11. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Dolor torácico; [revisado el 28 abr 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003079.htm)
-12. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Accidente cerebrovascular; [revisado el 16 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000726.htm)
-13. National Health Service (NHS). Back pain [Internet]. Londres: NHS; revisado el 5 mar 2026 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/back-pain/)
-14. Ministerio de Salud y Protección Social (Colombia). Línea 106 [Internet]. Bogotá: Minsalud; [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Lyrica 100 mg (pregabalina) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/104279015/FT_104279015.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Duloxetina Cinfamed 60 mg cápsulas duras gastrorresistentes [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/86282/FT_86282.html)
+13. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Dolor torácico; [revisado el 28 abr 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003079.htm)
+14. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Accidente cerebrovascular; [revisado el 16 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000726.htm)
+15. National Health Service (NHS). Back pain [Internet]. Londres: NHS; revisado el 5 mar 2026 [citado 31 dic 2026]. Disponible en: [nhs.uk](https://www.nhs.uk/conditions/back-pain/)
+16. Ministerio de Salud y Protección Social (Colombia). Línea 106 [Internet]. Bogotá: Minsalud; [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx)

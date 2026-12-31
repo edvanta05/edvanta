@@ -88,7 +88,7 @@ Lo transmite la picadura del mosquito *Aedes aegypti*, que pica sobre todo de d�
 
 El Ministerio de Salud empezó a incluirla por etapas en el esquema nacional. Es para niños y niñas que cursan cuarto de primaria o tienen nueve años cumplidos, en 18 municipios priorizados, entre ellos Cartagena, Santa Marta, Montería, Neiva, Villavicencio, Cúcuta e Ibagué. Son dos dosis con tres meses de diferencia. Si el niño tuvo dengue, debe esperar tres meses para vacunarse [9].
 
-La OMS la recomienda entre los 6 y los 16 años donde hay mucha transmisión [10]. No se aplica en el embarazo [10]. Pregunta en tu punto de vacunación si tu municipio ya está incluido.
+La OMS la recomienda entre los 6 y los 16 años donde hay mucha transmisión [10]. No se aplica en el embarazo, durante la lactancia ni a personas con las defensas bajas [10]. Pregunta en tu punto de vacunación si tu municipio ya está incluido.
 
 ## Para estudiantes y profesionales de la salud
 

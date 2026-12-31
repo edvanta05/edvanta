@@ -5,7 +5,7 @@ El metronidazol es un antibiótico y antiparasitario que sirve para la vaginosis
 > - Se evita el alcohol mientras lo tomas y al menos 48 horas después [1]; otras fuentes piden 3 días [2].
 > - Está contraindicado en el primer trimestre del embarazo [1].
 > - Puede dar sabor metálico [2] y oscurecer la orina: eso no es peligroso.
-> - Hormigueo en manos o pies, convulsiones o ampollas en la piel: consulta de inmediato [2].
+> - Convulsiones, confusión o ampollas en la piel: ve a urgencias. Hormigueo en manos o pies: llama a tu médico de inmediato [2].
 
 ## ¿Qué es el metronidazol?
 
@@ -67,7 +67,7 @@ No conduzcas si sientes sueño, mareo o visión borrosa [1].
 | Disulfiram | Confusión o alucinaciones [1] | No combinar; esperar 2 semanas después del disulfiram [4] |
 | [Warfarina](/articulos/warfarina-dieta-e-inr) | Más efecto anticoagulante y riesgo de sangrado [1] | Controlar el INR |
 | Litio | Sube su nivel en la sangre [1] | El médico ajusta el litio y pide controles |
-| Amiodarona | Alteraciones del ritmo del corazón [1] | Puede necesitar un electrocardiograma |
+| Amiodarona | Alteraciones del ritmo del corazón [1] | Puede necesitar un electrocardiograma. Si hay mareo, palpitaciones o desmayo, busca atención ya |
 | Carbamazepina, fenitoína, ciclosporina, tacrolimus y fluorouracilo | Suben sus niveles [1] | Avisar al médico que los formula |
 | Busulfán | Toxicidad grave [1] | Evitar la combinación |
 | Fenobarbital y fenitoína | El metronidazol pierde efecto [1] | Avisar al médico |
@@ -78,7 +78,7 @@ Está contraindicado si eres alérgico al metronidazol, al secnidazol, al tinida
 
 Avísale al médico si tienes [1]:
 
-- Síndrome de Cockayne, una enfermedad genética rara: se han descrito daños mortales del hígado.
+- Síndrome de Cockayne, una enfermedad genética rara: no debe usarse, salvo que no haya otra opción, porque se han descrito daños mortales del hígado. La etiqueta de Estados Unidos lo contraindica [4].
 - Una enfermedad grave del hígado. La dosis se reduce.
 - Defensas bajas u otro problema de la sangre.
 - Epilepsia, neuropatía u otra enfermedad de los nervios o del cerebro.
