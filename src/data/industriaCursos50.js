@@ -250,7 +250,7 @@ const REESCRITOS = {
   'cursos-de-asuntos-regulatorios': {
     title: 'Cursos de asuntos regulatorios farmacéuticos: online y con certificado',
     seoTitle: 'Cursos de asuntos regulatorios farmacéuticos',
-    description: 'Registro sanitario, dossiers, requerimientos del INVIMA y etiquetado: más de diez cursos de asuntos regulatorios y una ruta de 90 días.',
+    description: 'Cursos de asuntos regulatorios farmacéuticos en Colombia: precios, horas y certificado, más un caso resuelto con los plazos del INVIMA.',
   },
   'cursos-de-farmacovigilancia': {
     title: 'Cursos de farmacovigilancia: online y con certificado',
@@ -270,7 +270,7 @@ const REESCRITOS = {
   'cursos-de-datos-e-inteligencia-artificial': {
     title: 'Cursos de datos e inteligencia artificial para químicos farmacéuticos',
     seoTitle: 'Cursos de datos e IA para químicos farmacéuticos',
-    description: 'Excel, Power BI, SQL, Python e IA con control humano: qué aprender, guías de Claude y certificados de datos para químicos farmacéuticos.',
+    description: 'Cursos de análisis de datos e inteligencia artificial para químicos farmacéuticos: ocho certificados comparados y un ejercicio con lotes que cumplen.',
   },
   // Lote 2 (11-nov-2026): los ocho temas de calidad.
   'cursos-gratis-iso-9001': {
@@ -337,7 +337,7 @@ const REESCRITOS = {
   'cursos-gratis-estudios-de-estabilidad': {
     title: 'Cursos de estudios de estabilidad de medicamentos: guía para Colombia',
     seoTitle: 'Curso de estudios de estabilidad de medicamentos',
-    description: 'Zona IVb, Resolución 3157 de 2018, tipos de estudio, protocolo y vida útil: cursos de estudios de estabilidad de medicamentos.',
+    description: 'Cursos de estabilidad de medicamentos para químicos farmacéuticos: precios, la Resolución 3157 con su cambio de 2025 y una vida útil calculada.',
     readingTime: '6 min',
   },
   'cursos-gratis-microbiologia-farmaceutica': {
@@ -379,7 +379,7 @@ const REESCRITOS = {
   'cursos-gratis-calificacion-hvac': {
     title: 'Cursos de calificación de HVAC y áreas limpias',
     seoTitle: 'Cursos de calificación de HVAC y áreas limpias',
-    description: 'Cómo funciona el HVAC farmacéutico, ISO 14644-1, grados A a D, pruebas de calificación y monitoreo: cursos de HVAC y áreas limpias.',
+    description: 'Cursos de calificación HVAC para químicos farmacéuticos: precios, presiones y cambios de aire que pide Colombia y un informe de sala revisado paso a paso.',
     readingTime: '6 min',
   },
   'cursos-gratis-validacion-de-equipos': {
@@ -393,7 +393,7 @@ const REESCRITOS = {
   'cursos-gratis-seguridad-de-medicamentos': {
     title: 'Cursos de seguridad de medicamentos: errores de medicación, medicamentos de alto riesgo y uso seguro',
     seoTitle: 'Seguridad de medicamentos: cursos y errores',
-    description: 'Errores de medicación, medicamentos de alto riesgo y de nombre parecido, cómo analizar un error y cursos de seguridad de medicamentos.',
+    description: 'Cursos de seguridad de medicamentos para químicos farmacéuticos: precios, evidencia de Colombia y un caso para decidir qué error atender primero.',
     readingTime: '7 min',
   },
   'cursos-gratis-reporte-de-eventos-adversos': {

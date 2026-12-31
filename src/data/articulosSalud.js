@@ -323,7 +323,7 @@ export const articulosSalud = [
     '4 min', { date: '2026-10-27', updated: '2026-10-27' }),
   a('budesonida-formoterol-mart-air-gina-2026', 'edvanta', 'Farmacoterapia',
     'Budesonida formoterol en MART y AIR: claves GINA 2026 para el QF',
-    'Diferencia entre AIR y MART, por qué 160/4,5 y 200/6 son la misma dosis, cuántas inhalaciones obligan a consultar y qué revisar al dispensar.',
+    'AIR y MART para químicos farmacéuticos: por qué 160/4,5 y 200/6 son la misma dosis, cuántas inhalaciones obligan a consultar y qué revisar al dispensar.',
     '6 min', { date: '2026-10-27', updated: '2026-10-27' }),
   a('inhaladores-para-el-asma-preguntas-frecuentes', 'contigo', 'Medicamentos',
     'Inhaladores para el asma: preguntas frecuentes',
@@ -480,7 +480,7 @@ export const articulosSalud = [
     '8 min', { date: '2026-11-13', updated: '2026-11-13' }),
   a('farmacocinetica-pkpd-antibioticos', 'edvanta', 'Atención Farmacéutica',
     'Farmacocinética y farmacodinamia de los antibióticos',
-    'Farmacocinética y farmacodinamia de antibióticos para farmacéuticos: metas PK/PD, infusión prolongada, vancomicina por AUC, función renal y caso docente.',
+    'PK/PD de antibióticos para químicos farmacéuticos: metas por grupo, infusión prolongada, vancomicina por AUC, función renal y un caso docente resuelto.',
     '9 min', {
       date: '2026-11-13',
       updated: '2026-11-13',
@@ -488,7 +488,7 @@ export const articulosSalud = [
     }),
   a('dispensacion-de-antibioticos-en-drogueria', 'edvanta', 'Atención Farmacéutica',
     'Dispensación de antibióticos en la droguería',
-    'Cómo dispensar antibióticos en droguería en Colombia: qué debe tener la fórmula, qué preguntar, interacciones que exigen llamar y qué explicar al paciente.',
+    'Dispensación de antibióticos en droguería para químicos farmacéuticos y regentes: qué debe tener la fórmula, qué preguntar, interacciones y qué explicar.',
     '8 min', {
       date: '2026-11-13',
       updated: '2026-11-13',
