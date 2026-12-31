@@ -85,7 +85,7 @@ En [Edvanta Contigo](/contigo) encuentras rutas educativas para pacientes y cuid
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Atención farmacéutica en fibrosis quística](/guia/atencion-farmaceutica-fibrosis-quistica).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Atención farmacéutica en fibrosis quística](/guia/atencion-farmaceutica-fibrosis-quistica) de Edvanta.
 
 ## Preguntas frecuentes
 

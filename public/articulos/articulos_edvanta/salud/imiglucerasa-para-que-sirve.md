@@ -80,7 +80,7 @@ En [Edvanta Contigo](/contigo) encuentras rutas educativas para pacientes y cuid
 
 ## Para profesionales
 
-Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, Edvanta ofrece el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) y la guía [Terapia de reemplazo enzimático](/guia/terapia-de-reemplazo-enzimatico).
+Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica), que se estudia en Edutin, y la guía [Terapia de reemplazo enzimático](/guia/terapia-de-reemplazo-enzimatico) de Edvanta.
 
 ## Preguntas frecuentes
 
