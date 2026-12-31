@@ -1,5 +1,5 @@
 -- ============================================================
---  302 · Edvanta en territorio: iniciativas de la comunidad y correos
+--  345 · Edvanta en territorio: iniciativas de la comunidad y correos
 --  de las salas y los grupos
 --
 --  aula_iniciativas            las salidas de campo de atención
@@ -74,7 +74,4 @@ CREATE TABLE IF NOT EXISTS aula_iniciativas_interes (
 );
 CREATE INDEX IF NOT EXISTS aula_iniciativas_interes_linea_idx ON aula_iniciativas_interes (linea) WHERE retirado_at IS NULL;
 
--- Los dos envíos nuevos tienen su interruptor en el panel (nacen apagados).
-ALTER TABLE correos_automaticos DROP CONSTRAINT IF EXISTS correos_automaticos_clave_check;
-ALTER TABLE correos_automaticos ADD CONSTRAINT correos_automaticos_clave_check
-  CHECK (clave IN ('opinion-curso', 'clase-semana', 'campana-instituciones', 'ciclo-salas', 'convocatorias-iniciativas'));
+-- Los dos envíos nuevos nacen apagados: sin fila en correos_automaticos (sin lista de claves desde la 313).

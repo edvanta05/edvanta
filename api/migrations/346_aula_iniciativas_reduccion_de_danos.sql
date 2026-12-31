@@ -1,5 +1,5 @@
 -- ============================================================
---  303 · Edvanta en territorio: línea «Reducción de riesgos y daños»
+--  346 · Edvanta en territorio: línea «Reducción de riesgos y daños»
 --
 --  El proyecto EET-06 (api/lib/aula/territorio/proyectos.js) es una
 --  línea más: sus jornadas y su lista de interés viven en las mismas

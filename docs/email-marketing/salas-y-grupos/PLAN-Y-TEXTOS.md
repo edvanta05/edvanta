@@ -3,7 +3,7 @@
 Plan, reglas y textos del sistema de correos para quienes se unen a una sala de estudio o al equipo de un proyecto, y de **Edvanta en territorio**: las iniciativas sociales y de campo de la comunidad.
 
 - Código: `api/lib/aula/correos-salas.js` (correos y envío), `api/lib/aula/iniciativas.js` (líneas, interés, iniciativas).
-- Migración: `api/migrations/302_aula_iniciativas.sql`.
+- Migración: `api/migrations/345_aula_iniciativas.sql`.
 - Página «Quiero participar»: `api/routes/correos-iniciativas.js` (`/api/correos/iniciativas`).
 - Administración: `/aula/admin/comunidad` › **En territorio** (`src/aula/pages/admin/Iniciativas.jsx`).
 - Pruebas: `api/tests/correos-salas.test.js`.
