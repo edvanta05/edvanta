@@ -3,7 +3,7 @@
  *
  *   node scripts/video-de-ingles.mjs <unidad> --estimar             caracteres por grabar, sin gastar
  *   node scripts/video-de-ingles.mjs <unidad> --grabar              graba lo que falte
- *   node scripts/video-de-ingles.mjs <unidad> --revisar             transcribe cada línea y avisa si no coincide
+ *   node scripts/video-de-ingles.mjs <unidad> --revisar [--nuevas]  transcribe cada línea (o solo las que no están en git) y avisa si no coincide
  *   node scripts/video-de-ingles.mjs <unidad> [--clase <n>]         arma los MP4 con lo ya grabado
  *
  * Cada línea se graba una vez en contenido/voz/ingles/ y se reutiliza: la
@@ -23,6 +23,7 @@ import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 import sharp from 'sharp';
 import { UNIDADES } from './lib/ingles.mjs';
+import { aperturaDe } from '../contenido/idiomas/ingles-a1-farmaceuticos/aperturas.mjs';
 import { PERSONAJES, SUELTAS, VOCES } from '../contenido/voz/ingles/voces.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -35,6 +36,8 @@ const HZ = 44100;
 const FPS = 25;
 const voz = path.join(raiz, 'contenido', 'voz', 'ingles');
 const PAQUETE = 'ingles-a1';
+/** Las láminas de una unidad; la pantalla final de cada clase se agrega después. */
+const HOJAS = 34;
 
 // ── El guion ─────────────────────────────────────────────────
 /** Lo que se dice no siempre se escribe igual: letras sueltas y siglas. */
@@ -52,11 +55,27 @@ const narra = (texto) => ({ quien: 'Narradora', texto });
 const habla = (quien, texto, extra = {}) => ({ quien, texto, ...extra });
 
 /** Pasos: hoja que se ve, qué se resalta, qué sigue oculto, qué suena y cuánto silencio queda. */
-function guion(c, base) {
+function guion(c, base, n) {
   const P = [];
   const paso = (hoja, linea, { foco = null, oculto = [], calla = 0.6 } = {}) => P.push({ hoja: base + hoja, linea, foco, oculto, calla });
   const resp = ['.resp'];
   const conversacion = (d, hoja, sel, oculto) => d.forEach(([q, en], i) => paso(hoja, habla(q, en), { foco: sel && [sel, i], oculto, calla: 0.45 }));
+  // Cómo abre y cierra cada clase: contenido/idiomas/ingles-a1-farmaceuticos/aperturas.mjs.
+  const a = aperturaDe(Number(u), n);
+  paso(0, narra(a.saludo), { calla: 0.25 });
+  paso(0, habla('Megan', c.titulo), { calla: 0.6 });
+  paso(0, narra(a.aprende), { foco: ['.caja', 0], calla: 0.4 });
+  paso(0, narra(a.empecemos), { calla: 0.9 });
+  const cerrar = () => {
+    const fin = HOJAS + n - 1 - base;
+    paso(fin, narra(a.teToca), { oculto: ['.ch', '.nota'], calla: 0.3 });
+    paso(fin, narra(a.actividad), { oculto: ['.ch', '.nota'], calla: 0.7 });
+    paso(fin, narra('Por ejemplo:'), { oculto: ['.nota'], calla: 0.2 });
+    paso(fin, habla('Megan', a.ejemplo), { foco: ['.ch', 0], oculto: ['.nota'], calla: 1 });
+    paso(fin, narra(a.conversa), { calla: 0.5 });
+    paso(fin, habla('Megan', a.despedida), { calla: 3 });
+    return P;
+  };
   if (c.escucha) {
     paso(0, narra('Repaso de la unidad. Primero, escucha la conversación sin leer.'), { calla: 1 });
     conversacion(c.escucha.dialogo, 0, null, []);
@@ -65,7 +84,7 @@ function guion(c, base) {
     paso(1, narra('¿Qué entendiste? Pausa el video y responde.'), { foco: ['.preg', 0], oculto: resp, calla: 9 });
     paso(1, narra('Estas son las respuestas.'), { foco: ['.resp', 0], calla: 7 });
     paso(2, narra('Ahora haz la misión con la tutora y revisa estos cuatro puntos.'), { calla: 9 });
-    return P;
+    return cerrar();
   }
   paso(0, narra('Primero, escucha la conversación sin leer.'), { calla: 1 });
   conversacion(c.dialogo, 0, null, []);
@@ -84,10 +103,10 @@ function guion(c, base) {
   paso(5, narra('Otra escena. Escucha y responde la pregunta.'), { foco: ['.dos.r>.col', 0], oculto: ['.qa'] });
   conversacion(c.otra.dialogo, 5, '.mini>div', ['.qa']);
   paso(5, narra('Estas son las respuestas.'), { foco: ['.qa', 0], calla: 3 });
-  paso(5, narra('Repasa estas frases mañana, en tres días y en una semana.'), { foco: ['.dos.r>.col', 1], calla: 4 });
-  return P;
+  paso(5, narra('Repasa estas frases mañana, en tres días y en una semana.'), { foco: ['.dos.r>.col', 1], calla: 2.5 });
+  return cerrar();
 }
-const clases = [...U.CLASES.map((c, i) => ({ n: i + 1, titulo: c.titulo, pasos: guion(c, 1 + i * 6) })), { n: 6, titulo: U.CIERRE.titulo, pasos: guion(U.CIERRE, 31) }]
+const clases = [...U.CLASES.map((c, i) => ({ n: i + 1, titulo: c.titulo, pasos: guion(c, 1 + i * 6, i + 1) })), { n: 6, titulo: U.CIERRE.titulo, pasos: guion(U.CIERRE, 31, 6) }]
   .filter((c) => !solo || c.n === solo);
 
 const vozDe = (l, dialogo) => {
@@ -124,7 +143,9 @@ if (op.includes('--grabar')) {
 if (faltan.length) throw new Error(`Faltan ${faltan.length} líneas: corre --grabar.`);
 if (op.includes('--revisar')) {
   const plano = (t) => t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
-  await enTandas(unicas, 4, async ([f, l]) => {
+  // --nuevas: solo las que todavía no están en git, para no pagar dos veces la misma transcripción.
+  const enGit = new Set(op.includes('--nuevas') ? execFileSync('git', ['ls-files', voz], { cwd: raiz, encoding: 'utf8' }).split('\n').map((x) => path.basename(x)) : []);
+  await enTandas(unicas.filter(([f]) => !enGit.has(path.basename(f))), 4, async ([f, l]) => {
     const { stdout } = await ejecutar('curl', ['-sS', '-m', '60', '-H', `xi-api-key: ${clave['xi-api-key']}`, '-F', 'model_id=scribe_v1', '-F', `language_code=${l.quien === 'Narradora' ? 'es' : 'en'}`, '-F', `file=@${f}`, 'https://api.elevenlabs.io/v1/speech-to-text']);
     const oye = JSON.parse(stdout).text;
     if (plano(oye || '') !== plano(l.dice || decir(l.texto))) console.log(`${path.basename(f)} ${l.quien}: «${l.dice || decir(l.texto)}» → «${oye ?? stdout.slice(0, 200)}»`);
@@ -160,7 +181,25 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const nav = await chromium.launch();
 const pag = await nav.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1.5 });
 await pag.goto(`file://${paginaHtml}`);
-await pag.addStyleTag({ content: 'body{overflow:hidden}.h{position:absolute!important;inset:0;visibility:hidden}.h.ya{visibility:visible}.h.ya .fuera{visibility:hidden}.h.ya .tenue{opacity:.3}' });
+await pag.addStyleTag({ content: 'body{overflow:hidden}.h{position:absolute!important;inset:0;visibility:hidden}.h.ya{visibility:visible}.h.ya .fuera{visibility:hidden}.h.ya .tenue{opacity:.3}'
+  + '.fin .cu{gap:26px}.fin .caja{padding:26px 32px}.fin .caja>p{font:700 29px/1.38 Manrope}.fin .ch>div{max-width:92%}.fin .cara{width:74px;height:74px}.fin .ch p{padding:13px 24px 15px}.fin .ch small{font-size:17px}.fin .ch strong{font-size:27px}.fin .nota{font-size:22px;padding:16px 22px}' });
+const sobra = await pag.evaluate(([finales, hojas]) => {
+  const todas = [...document.querySelectorAll('.h')];
+  if (todas.length !== hojas) return `hay ${todas.length} láminas y se esperaban ${hojas}`;
+  for (const [n, a] of finales) {
+    const h = todas[1 + (n - 1) * 6].cloneNode(true);
+    h.classList.remove('porta', 'tapa'); h.classList.add('fin');
+    h.querySelector('.min')?.remove();
+    h.querySelector('h2').innerHTML = '<mark>¡Ahora te toca a ti!</mark>';
+    h.querySelector('.cu').innerHTML = '<div class="caja"><h3>Responde en los comentarios de la clase</h3><p></p></div><div class="ch"><div class="iz"><i class="cara meg"></i><p><small>Ejemplo</small><strong></strong></p></div></div><p class="nota"></p>';
+    h.querySelector('.caja p').textContent = a.actividad; h.querySelector('.ch strong').textContent = a.ejemplo; h.querySelector('.nota').textContent = a.conversa;
+    document.body.append(h);
+    const cu = h.querySelector('.cu');
+    if (cu.scrollHeight > cu.clientHeight + 1) return `no cabe la actividad de la clase ${n}`;
+  }
+  return null;
+}, [clases.map((c) => [c.n, aperturaDe(Number(u), c.n)]), HOJAS]);
+if (sobra) throw new Error(sobra);
 await pag.evaluate(() => document.fonts.ready);
 
 const publico = path.join(raiz, 'public', 'videos', 'clases', PAQUETE);
