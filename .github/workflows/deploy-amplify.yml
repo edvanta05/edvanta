@@ -46,4 +46,5 @@ jobs:
           aws-region: us-east-1
 
       - name: Desplegar producción
-        run: aws amplifygen3 deploy --env production --app edvanta
+        # La subida pasa de 1 GB: con la espera por defecto (60 s) se corta a la mitad.
+        run: aws amplifygen3 deploy --env production --app edvanta --cli-read-timeout 900 --cli-connect-timeout 120

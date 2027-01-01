@@ -2,3 +2,5 @@
 backups/
 capturas-curso/
 .mcp.json
+# Voces sueltas de los videos: ya van mezcladas en cada MP4.
+contenido/voz/
