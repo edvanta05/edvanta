@@ -21,7 +21,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { leerCierres, revisarCurso } from './lib/cierres.mjs';
-import { M, MOMENTOS, UNIDADES, revisar } from './lib/ingles.mjs';
+import { M, MOMENTOS, UNIDADES, conTraduccion, revisar } from './lib/ingles.mjs';
 
 const fallas = revisar();
 if (fallas.length) { console.error(fallas.join('\n')); process.exit(1); }
@@ -88,8 +88,6 @@ const curso = {
   audience: 'Químicos farmacéuticos, regentes, auxiliares y estudiantes de farmacia que empiezan desde cero o quieren retomar el inglés con temas de su trabajo.',
   tags: ['Inglés', 'Inglés A1', 'Inglés para farmacéuticos', 'Comunicación', 'Industria farmacéutica', 'Farmacia'],
 };
-/** «My team: cuenta qué hace tu equipo», o «How often? Di con qué frecuencia…» si ya cierra con signo. */
-const conTraduccion = (en, es) => (/[?!.]$/.test(en) ? `${en} ${es}` : `${en}: ${es.charAt(0).toLowerCase()}${es.slice(1)}`);
 const unidades = UNIDADES.map(({ UNIDAD: u, CLASES, CIERRE }) => ({
   titulo: `Unidad ${u.numero}. ${u.titulo}`, meta: u.meta, que: M.MAPA[u.numero - 1][1],
   clases: [...CLASES.map((c) => ({ titulo: conTraduccion(c.titulo, c.es), bloques: bloquesDeClase(c) })),

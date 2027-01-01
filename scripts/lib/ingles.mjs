@@ -52,3 +52,11 @@ export function revisar() {
   });
   return fallas;
 }
+
+/** «My team: cuenta qué hace tu equipo», o «How often? Di con qué frecuencia…» si ya cierra con signo. */
+export const conTraduccion = (en, es) => (/[?!.]$/.test(en) ? `${en} ${es}` : `${en}: ${es.charAt(0).toLowerCase()}${es.slice(1)}`);
+/** Los títulos de las clases en el aula, con la llave de videos.json («unidad.clase»). */
+export const CLASES_DEL_AULA = UNIDADES.flatMap(({ UNIDAD: u, CLASES, CIERRE }) => [
+  ...CLASES.map((c, i) => ({ llave: `${u.numero}.${i + 1}`, titulo: conTraduccion(c.titulo, c.es) })),
+  { llave: `${u.numero}.6`, titulo: conTraduccion(CIERRE.titulo, `Repaso y prueba de la unidad ${u.numero}`) },
+]);

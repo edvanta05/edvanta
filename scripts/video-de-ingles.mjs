@@ -37,7 +37,15 @@ const PAQUETE = 'ingles-a1';
 
 // ── El guion ─────────────────────────────────────────────────
 /** Lo que se dice no siempre se escribe igual: letras sueltas y siglas. */
-const decir = (t) => t.replace(/\b[A-Z](?:-[A-Z])+\b/g, (x) => x.split('-').join('... ')).replace(/ …|…/g, '');
+const CIFRAS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+const cifras = (n) => [...n].map((d) => CIFRAS[d]).join(', ');
+const decir = (t) => t
+  .replace(/\b[A-Z](?:-[A-Z])+\b/g, (x) => x.split('-').join('... '))
+  .replace(/\b([A-Z])(\d{3})\b/g, (_, l, n) => `${l}, ${cifras(n)}`)
+  .replace(/\b0(\d)\/0(\d)\/20(\d\d)\b/g, (_, x, y, z) => `oh ${CIFRAS[x]}, oh ${CIFRAS[y]}, twenty ${z}`)
+  .replace(/\([^)]*\) ?/g, '').replace(/[«»]/g, '').replace(/ …|…/g, '').replace(/ — | \/ /g, ' ').replace(/ · /g, '. ');
+/** La forma correcta a veces trae una glosa: «May cause…» = puede causar. */
+const soloIngles = (t) => (t === '05/06 = May 6' ? 'May sixth.' : decir(t.split(' = ')[0]));
 const suelta = (t) => { const x = t.replace(/ «.*»/, ''); return SUELTAS[x] || x; };
 const narra = (texto) => ({ quien: 'Narradora', texto });
 const habla = (quien, texto, extra = {}) => ({ quien, texto, ...extra });
@@ -67,9 +75,9 @@ function guion(c, base) {
   paso(2, narra('Cinco frases para usar hoy. Escucha y repite en voz alta.'));
   c.frases.forEach(([en], i) => { for (let v = 0; v < 2; v += 1) paso(2, habla('Laura', en), { foco: ['.fr>li', i], calla: 2.2 + en.length * 0.035 }); });
   paso(3, narra('Fíjate en esta diferencia.'), { foco: ['.xy', 0], oculto: ['.son'], calla: 1.5 });
-  paso(3, habla('Laura', c.fijate.bien), { foco: ['.xy .si', 0], oculto: ['.son'], calla: 3 });
+  paso(3, habla('Laura', c.fijate.bien, { dice: soloIngles(c.fijate.bien) }), { foco: ['.xy .si', 0], oculto: ['.son'], calla: 3 });
   paso(3, narra('Ahora afina el oído. Escucha cada par y repite.'), { foco: ['.son', 0] });
-  c.sonido.pares.forEach((par, i) => { for (let v = 0; v < 2; v += 1) par.slice(0, 2).forEach((x, k) => paso(3, habla('Laura', x, { dice: suelta(x) }), { foco: ['.par>div', i], calla: k ? 1.8 : 0.7 })); });
+  c.sonido.pares.forEach((par, i) => { for (let v = 0; v < 2; v += 1) par.slice(0, 2).forEach((x, k) => paso(3, habla('Laura', x, { dice: decir(suelta(x)) }), { foco: ['.par>div', i], calla: k ? 1.8 : 0.7 })); });
   paso(4, narra('Conversa con Megan, tu tutora virtual. Ella pregunta y tú respondes con tus datos.'), { foco: ['.tut', 0], oculto: resp });
   c.conversa.forEach(([en], i) => paso(4, habla('Megan', en.replace(/ \/ What does she do\?| \/ Where does she work\?/g, '')), { foco: ['.tut>div', i * 2, i * 2 + 1], oculto: resp, calla: 4.5 }));
   paso(5, narra('Otra escena. Escucha y responde la pregunta.'), { foco: ['.dos.r>.col', 0], oculto: ['.qa'] });
@@ -82,7 +90,7 @@ const clases = [...U.CLASES.map((c, i) => ({ n: i + 1, titulo: c.titulo, pasos: 
   .filter((c) => !solo || c.n === solo);
 
 const vozDe = (l, dialogo) => {
-  const v = PERSONAJES[l.quien] || PERSONAJES[`${dialogo}:${l.quien}`];
+  const v = PERSONAJES[`${dialogo}:${l.quien}`] || PERSONAJES[l.quien];
   if (!VOCES[v]) throw new Error(`Falta la voz de «${l.quien}» (unidad ${u}) en contenido/voz/ingles/voces.mjs.`);
   return VOCES[v];
 };
@@ -157,7 +165,9 @@ await pag.evaluate(() => document.fonts.ready);
 const publico = path.join(raiz, 'public', 'videos', 'clases', PAQUETE);
 mkdirSync(publico, { recursive: true });
 const manifiestoRuta = path.join(raiz, 'contenido', 'idiomas', 'ingles-a1-farmaceuticos', 'videos.json');
-const manifiesto = existsSync(manifiestoRuta) ? JSON.parse(readFileSync(manifiestoRuta, 'utf8')) : {};
+const leerManifiesto = () => (existsSync(manifiestoRuta) ? JSON.parse(readFileSync(manifiestoRuta, 'utf8')) : {});
+const manifiesto = leerManifiesto();
+const nuevos = {};
 const reloj = (t) => new Date(t * 1000).toISOString().slice(11, 23);
 
 for (const c of clases) {
@@ -205,7 +215,7 @@ for (const c of clases) {
   execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', guionFf, '-f', 's16le', '-ar', String(HZ), '-ac', '1', '-i', pcm,
     '-vf', `fps=${FPS},scale=out_color_matrix=bt709:out_range=tv,format=yuv420p`, '-t', String(cuadros / FPS),
     '-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'animation', '-crf', '21', '-g', String(FPS * 20), '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
-    '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', '-metadata', `title=${c.titulo}`, '-metadata', 'artist=Edvanta', mp4]);
+    '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', '-metadata', `title=${c.titulo}`, '-metadata', 'artist=Edvanta', mp4]);
   const slug = c.titulo.toLowerCase().replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const nombre = `u${String(u).padStart(2, '0')}-${c.n}-${slug}-${createHash('sha256').update(readFileSync(mp4)).digest('hex').slice(0, 8)}`;
   const id = `${u}.${c.n}`; const viejo = manifiesto[id]?.url;
@@ -213,9 +223,9 @@ for (const c of clases) {
   writeFileSync(path.join(publico, `${nombre}.mp4`), readFileSync(mp4));
   writeFileSync(path.join(publico, `${nombre}.vtt`), `WEBVTT\n\n${subtitulos.join('\n\n')}\n`);
   await sharp(lista[0][0]).resize(1280).webp({ quality: 80 }).toFile(path.join(publico, `${nombre}.webp`));
-  manifiesto[id] = { url: `/videos/clases/${PAQUETE}/${nombre}.mp4`, segundos: Math.round((muestras / HZ) * 10) / 10, transcripcion };
+  nuevos[id] = { url: `/videos/clases/${PAQUETE}/${nombre}.mp4`, segundos: Math.round((muestras / HZ) * 10) / 10, transcripcion };
   console.log(`${id} ${c.titulo}: ${Math.floor(muestras / HZ / 60)}:${String(Math.round((muestras / HZ) % 60)).padStart(2, '0')} · ${(statSync(mp4).size / 1048576).toFixed(1)} MB`);
 }
 await nav.close();
-writeFileSync(manifiestoRuta, `${JSON.stringify(Object.fromEntries(Object.entries(manifiesto).sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true }))), null, 1)}\n`);
+writeFileSync(manifiestoRuta, `${JSON.stringify(Object.fromEntries(Object.entries({ ...leerManifiesto(), ...nuevos }).sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true }))), null, 1)}\n`);
 rmSync(temporal, { recursive: true, force: true });
