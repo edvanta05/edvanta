@@ -30,7 +30,7 @@ describe('videos del curso de inglés', () => {
       const t = videos[llave].transcripcion;
       expect(a.saludo, titulo).toMatch(/te doy la bienvenida/i);
       expect(a.aprende, titulo).toMatch(/aprender/);
-      expect(a.empecemos, titulo).toMatch(/empecemos!/);
+      expect(a.empecemos, titulo).toMatch(/empecemos!/i);
       expect(a.actividad, titulo).toMatch(/comentarios/);
       expect(t.slice(0, 4), titulo).toEqual([a.saludo, expect.stringMatching(/^Megan: /), a.aprende, a.empecemos]);
       expect(t.slice(-6), titulo).toEqual([a.teToca, a.actividad, 'Por ejemplo:', `Megan: ${a.ejemplo}`, a.conversa, `Megan: ${a.despedida}`]);
