@@ -28,3 +28,12 @@ describe('corrección del curso de inglés', () => {
     expect(apoyoDeClase([{ type: 'imagen', data: { url: 'https://otra.co/a.webp', alt: 'x' } }])).toEqual([]);
   });
 });
+
+describe('la práctica con Megan (353)', () => {
+  const sql = readFileSync('api/migrations/353_practica_con_megan.sql', 'utf8');
+  it('dice cómo se practica hoy, no promete calificar la pronunciación y no publica el curso', () => {
+    expect(sql).toContain('Toca «Practicar la conversación»');
+    expect(sql).toContain('No califica tu pronunciación');
+    expect(sql).not.toMatch(/status\s*=\s*'publicado'/);
+  });
+});

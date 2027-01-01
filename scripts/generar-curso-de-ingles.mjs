@@ -46,7 +46,7 @@ const dialogo = (d) => d.map(([quien, en]) => `<p><strong>${esc(quien)}:</strong
 const traduccion = (d) => d.map(([quien, , es]) => `<p><strong>${esc(quien)}:</strong> ${esc(es)}</p>`).join('');
 const preguntas = (ps) => lista(ps.map(([q, r]) => `${esc(q)}${ver('Ver la respuesta', p(r))}`), 'ol');
 const nombre = Object.fromEntries(MOMENTOS.map((m, i) => [m.id, `${i + 1}. ${m.nombre} (${m.min} min)`]));
-const TUTORA = 'Abre a Megan, tu tutora virtual, y escríbele: «Practiquemos esta conversación». Ella te pregunta en inglés, tú respondes con tus datos y corrige un error a la vez.';
+const TUTORA = 'Toca «Practicar la conversación», al comienzo de la clase, y conversa con Megan, tu tutora virtual. Ella te pregunta en inglés con su voz y tú respondes hablando o por escrito, con tus datos o inventados. Repite la conversación hasta que te salga sin leer.';
 
 function bloquesDeClase(c) {
   const t = (titulo, html) => ['texto', { html: `<h2>${esc(titulo)}</h2>${html}` }];
@@ -105,7 +105,7 @@ if (malas.length || cierres.clases.length !== total) { console.error(malas.join(
 
 const descripcion = `${p(curso.short)}<h2>Objetivo</h2>${p(curso.objective)}<h2>Para quién es</h2>${p(curso.audience)}`
   + `<h2>Cómo está organizado</h2><p>Son ${unidades.length} unidades de seis clases, de ${MINUTOS} minutos cada una. En cada clase entiendes una conversación, aprendes cinco frases, las practicas y las usas con tus datos. La sexta clase de cada unidad es de repaso y prueba.</p>`
-  + `<h2>Tu tutora virtual</h2><p>Megan es una tutora hecha con inteligencia artificial. Te pregunta por escrito, corrige un error a la vez y explica por qué.</p>`
+  + `<h2>Tu tutora virtual</h2><p>Megan es una tutora hecha con inteligencia artificial. Te pregunta en inglés con su voz y tú respondes hablando o por escrito. Te recuerda la forma que enseña la clase. No califica tu pronunciación.</p>`
   + `<h2>Qué puedes esperar</h2>${p(M.PROMESA.no)}`
   + `<h2>Temario</h2>${lista(unidades.map((u) => `<strong>${esc(u.titulo)}</strong>: ${esc(u.que)}`))}`;
 

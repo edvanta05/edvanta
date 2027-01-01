@@ -23,6 +23,7 @@ import { fileUrl } from '../api';
 import { horasDelCurso } from '../labels';
 import PanelDelCurso from './PanelDelCurso';
 import ParticipacionDeClase from './ParticipacionDeClase';
+import { InvitacionAPracticar } from '../avatar/PracticaConMegan';
 import '../aula-player.css';
 
 export function flattenLessons(snapshot) {
@@ -144,6 +145,7 @@ export function CoursePlayer({
             avisoMal={avisoMal}
             siguiente={cerrada ? null : siguiente}
           />
+          <InvitacionAPracticar key={`practica-${lesson.id}`} curso={course.title} clase={lesson} courseId={mode === 'preview' ? null : courseId} />
         </div>
         {experiencia && (
           <ModosDeClase
