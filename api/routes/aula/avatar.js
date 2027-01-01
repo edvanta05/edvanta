@@ -19,6 +19,7 @@ import { revisarLimite } from '../cv-ia.js';
 
 const PREGUNTAS_POR_HORA = 90;
 const IA_POR_HORA = 40;
+const SUGERENCIAS_DE_INGLES = ['Explícame la regla de esta clase', 'Dame otros dos ejemplos con las frases de esta clase'];
 
 let dia = { fecha: '', total: 0 };
 function quedaCupo() {
@@ -48,12 +49,15 @@ export function avatarRouter({ clienteDeIa = clienteIa } = {}) {
   router.get('/:courseId', route(async (req, res) => {
     const c = await abrir(req);
     const claseId = Number(req.query.clase) || Number(c.data.resumeLessonId) || null;
+    const modo = c.conIa && clienteDeIa() ? 'ia' : 'busqueda';
+    const ideas = sugerencias(c.material, claseId);
     res.json({
       avatar: avatarPublico(c.avatar, c.curso),
-      modo: c.conIa && clienteDeIa() ? 'ia' : 'busqueda',
+      modo,
       paraPacientes: c.paraPacientes,
       deIngles: c.deIngles,
-      sugerencias: sugerencias(c.material, claseId),
+      // Las clases de inglés no traen conceptos ni repaso de donde sacarlas; estas las responde la IA.
+      sugerencias: !ideas.length && c.deIngles && modo === 'ia' ? SUGERENCIAS_DE_INGLES : ideas,
     });
   }));
 

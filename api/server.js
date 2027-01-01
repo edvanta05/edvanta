@@ -221,6 +221,8 @@ app.get('/api/health', (_req, res) => {
     correo: proveedorDeCorreo() || 'missing',
     brevo_webhook: process.env.BREVO_WEBHOOK_TOKEN ? 'configured' : 'missing',
     resend: process.env.RESEND_API_KEY ? 'configured' : 'missing',
+    // Sin esta clave, la tutora virtual solo busca en las clases y no corrige.
+    tutora_ia: process.env.ANTHROPIC_API_KEY ? 'configured' : 'missing',
     // Ventas de guías: sin el hottok, Hotmart no puede avisar las compras.
     hotmart_webhook: process.env.HOTMART_HOTTOK ? 'configured' : 'missing',
     // Solo dice si está puesta, nunca su valor. Sin esto, cuando el token

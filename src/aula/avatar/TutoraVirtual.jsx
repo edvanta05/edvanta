@@ -14,10 +14,14 @@ import { get, post } from '../api';
 import { Link } from '../navegacion';
 import { buscarClase } from '../rutas';
 import { trackEvent } from '../../utils/analytics';
+import { usePractica } from './practica';
+import PracticaConMegan from './PracticaConMegan';
 import { useDictado, useVoz } from './voz';
 import './tutora-virtual.css';
 
 const EN_QUIZ = /\/evaluacion\/quiz\//;
+/** «Practiquemos esta conversación», como lo invita la clase. */
+const PIDE_PRACTICAR = /^\W*(?:quiero |podemos |vamos a )?practi(?:quemos|car|ca)\b.*\bconversaci/i;
 const YA_SALUDO = 'edvanta:tutora-saludo';
 
 /** El texto de una respuesta: párrafos y listas con guion. */
@@ -41,7 +45,7 @@ function Cara({ avatar, tam, hablando }) {
   );
 }
 
-function Conversacion({ avatar, info, courseId, clase, rutas, turnos, setTurnos, alCerrar }) {
+function Conversacion({ avatar, info, courseId, clase, rutas, turnos, setTurnos, alCerrar, alPracticar }) {
   const titulo = useId();
   const [borrador, setBorrador] = useState('');
   const [pensando, setPensando] = useState(false);
@@ -49,7 +53,7 @@ function Conversacion({ avatar, info, courseId, clase, rutas, turnos, setTurnos,
   const fondo = useRef(null);
   const ultima = useRef(null);
   const viva = useRef(true);
-  const { hayVoz, hablando, decir, callar } = useVoz(avatar.voz);
+  const { hayVoz, hablando, decir, callar } = useVoz(avatar.voz, { ingles: info.deIngles });
   const dictado = useDictado((t) => { setBorrador((b) => `${b} ${t}`.trim()); caja.current?.focus(); });
 
   useEffect(() => { viva.current = true; caja.current?.focus({ preventScroll: true }); return () => { viva.current = false; }; }, []);
@@ -63,6 +67,7 @@ function Conversacion({ avatar, info, courseId, clase, rutas, turnos, setTurnos,
     const pregunta = texto.trim();
     if (pregunta.length < 2 || pensando) return;
     callar();
+    if (alPracticar && PIDE_PRACTICAR.test(pregunta)) { alPracticar(); return; }
     const historial = turnos.filter((t) => !t.falla).map((t) => ({ de: t.de, texto: [t.texto, ...(t.puntos || [])].join('\n') })).slice(-8);
     setTurnos((ts) => [...ts, { de: 'persona', texto: pregunta }]);
     setBorrador('');
@@ -110,6 +115,7 @@ function Conversacion({ avatar, info, courseId, clase, rutas, turnos, setTurnos,
             </div>
           )))}
         {pensando && <div className="tv-ella tv-espera"><p>{info.modo === 'ia' ? 'Pensando' : 'Buscando en las clases'}<i /><i /><i /></p></div>}
+        {alPracticar && !turnos.length && <button type="button" className="tv-practicar" onClick={alPracticar}>Practicar la conversación en inglés</button>}
         {!turnos.length && info.sugerencias.length > 0 && (
           <div className="tv-ideas">{info.sugerencias.map((s) => <button type="button" key={s} onClick={() => preguntar(s)}>{s}</button>)}</div>
         )}
@@ -144,6 +150,8 @@ export default function TutoraVirtual({ courseId, snapshot, rutas }) {
   const clase = useMemo(() => (ref ? buscarClase((snapshot.modules || []).flatMap((m) => m.lessons || []), decodeURIComponent(ref)) : null), [ref, snapshot]);
   const claseId = clase?.id || null;
   const enQuiz = EN_QUIZ.test(pathname);
+  const conversaciones = usePractica(snapshot.course?.title, clase);
+  const [practica, setPractica] = useState(false);
 
   // Otra aula, otra tutora: la conversación no se mezcla entre cursos.
   useEffect(() => { setTurnos([]); setInfo(null); }, [courseId]);
@@ -170,8 +178,14 @@ export default function TutoraVirtual({ courseId, snapshot, rutas }) {
 
   if (!info || enQuiz) return null;
   const { avatar } = info;
+  if (practica && conversaciones) {
+    return <PracticaConMegan key={claseId} {...{ conversaciones, courseId, claseId }} alCerrar={() => { setPractica(false); cerrar(); }} />;
+  }
   if (abierta) {
-    return <Conversacion {...{ avatar, info, courseId, clase, rutas, turnos, setTurnos }} alCerrar={cerrar} />;
+    return (
+      <Conversacion {...{ avatar, info, courseId, clase, rutas, turnos, setTurnos }} alCerrar={cerrar}
+        alPracticar={conversaciones ? () => { setPractica(true); trackEvent('practica_ingles_abrir', { desde: 'tutora' }); } : null} />
+    );
   }
   return (
     <button ref={boton} type="button" className={`tv-boton${saluda ? ' saluda' : ''}`} style={{ '--tv': avatar.color }}

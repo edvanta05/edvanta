@@ -23,6 +23,7 @@ import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 import sharp from 'sharp';
 import { UNIDADES } from './lib/ingles.mjs';
+import { decir, MODELO, UNA_PREGUNTA } from './lib/voz-de-ingles.mjs';
 import { aperturaDe } from '../contenido/idiomas/ingles-a1-farmaceuticos/aperturas.mjs';
 import { PERSONAJES, SUELTAS, VOCES } from '../contenido/voz/ingles/voces.mjs';
 
@@ -31,7 +32,6 @@ const [u, ...op] = process.argv.slice(2);
 const U = UNIDADES[Number(u) - 1];
 if (!U) { console.error('Uso: node scripts/video-de-ingles.mjs <1-12> [--estimar | --grabar | --revisar] [--clase <n>]'); process.exit(2); }
 const solo = op.includes('--clase') ? Number(op[op.indexOf('--clase') + 1]) : null;
-const MODELO = 'eleven_v4';
 const HZ = 44100;
 const FPS = 25;
 const voz = path.join(raiz, 'contenido', 'voz', 'ingles');
@@ -40,14 +40,6 @@ const PAQUETE = 'ingles-a1';
 const HOJAS = 34;
 
 // ── El guion ─────────────────────────────────────────────────
-/** Lo que se dice no siempre se escribe igual: letras sueltas y siglas. */
-const CIFRAS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
-const cifras = (n) => [...n].map((d) => CIFRAS[d]).join(', ');
-const decir = (t) => t
-  .replace(/\b[A-Z](?:-[A-Z])+\b/g, (x) => x.split('-').join('... '))
-  .replace(/\b([A-Z])(\d{3})\b/g, (_, l, n) => `${l}, ${cifras(n)}`)
-  .replace(/\b0(\d)\/0(\d)\/20(\d\d)\b/g, (_, x, y, z) => `oh ${CIFRAS[x]}, oh ${CIFRAS[y]}, twenty ${z}`)
-  .replace(/\([^)]*\) ?/g, '').replace(/[«»]/g, '').replace(/ …|…/g, '').replace(/ — | \/ /g, ' ').replace(/ · /g, '. ');
 /** La forma correcta a veces trae una glosa: «May cause…» = puede causar. */
 const soloIngles = (t) => (t === '05/06 = May 6' ? 'May sixth.' : decir(t.split(' = ')[0]));
 const suelta = (t) => { const x = t.replace(/ «.*»/, ''); return SUELTAS[x] || x; };
@@ -99,7 +91,7 @@ function guion(c, base, n) {
   paso(3, narra('Ahora afina el oído. Escucha cada par y repite.'), { foco: ['.son', 0] });
   c.sonido.pares.forEach((par, i) => { for (let v = 0; v < 2; v += 1) par.slice(0, 2).forEach((x, k) => paso(3, habla('Laura', x, { dice: decir(suelta(x)) }), { foco: ['.par>div', i], calla: k ? 1.8 : 0.7 })); });
   paso(4, narra('Conversa con Megan, tu tutora virtual. Ella pregunta y tú respondes con tus datos.'), { foco: ['.tut', 0], oculto: resp });
-  c.conversa.forEach(([en], i) => paso(4, habla('Megan', en.replace(/ \/ What does she do\?| \/ Where does she work\?/g, '')), { foco: ['.tut>div', i * 2, i * 2 + 1], oculto: resp, calla: 4.5 }));
+  c.conversa.forEach(([en], i) => paso(4, habla('Megan', UNA_PREGUNTA(en)), { foco: ['.tut>div', i * 2, i * 2 + 1], oculto: resp, calla: 4.5 }));
   paso(5, narra('Otra escena. Escucha y responde la pregunta.'), { foco: ['.dos.r>.col', 0], oculto: ['.qa'] });
   conversacion(c.otra.dialogo, 5, '.mini>div', ['.qa']);
   paso(5, narra('Estas son las respuestas.'), { foco: ['.qa', 0], calla: 3 });
