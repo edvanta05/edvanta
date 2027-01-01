@@ -45,7 +45,7 @@ export const CLASES = [
       ['(Megan enters the pharmacy.) Hello!', 'Good … How can I …?'], ["I'm looking for vitamins.", "Of course. They're …"], ['Thank you. And I need soap.', 'Here …'],
       ['Great.', 'Do you need …?'], ["No, that's all. Thank you!", 'Have a good day.'],
     ],
-    vueltas: ['Atiendes al señor Brooks, con las frases a la vista.', 'Atiendes a otra persona, solo con los dibujos de los productos.', 'Atiendes a dos personas seguidas, sin ayuda y con tu saludo propio.'],
+    vueltas: ['Atiendes al señor Brooks, con las frases a la vista.', 'Atiendes a otra persona, solo con los nombres de los productos.', 'Atiendes a dos personas seguidas, sin ayuda y con tu saludo propio.'],
     otra: {
       escena: 'Otra farmacia, por la mañana.',
       dialogo: [['Clerk', 'Hi there. Can I help you?'], ['Woman', "Yes, please. I'm looking for a thermometer."], ['Clerk', "They're next to the bandages."], ['Woman', 'Oh, I see them. Thanks!']],
@@ -234,7 +234,7 @@ export const CLASES = [
       ["Hello. I don't feel well.", "I'm sorry. What's …?"], ['I have a cough and a fever.', 'Since when?'], ['Since Monday. And my chest hurts.', 'You need …'],
       ['OK. Where can I find a doctor?', 'The hospital is …'], ['Thank you. And do you have tissues?', "Yes, here … / I'm sorry, …"],
     ],
-    vueltas: ['Escuchas a la mujer, con las frases a la vista.', 'Escuchas otro caso, solo con los dibujos de los síntomas, y envías al médico.', 'Decides entre dos casos: uno busca un producto que no hay y otro necesita un médico.'],
+    vueltas: ['Escuchas a la mujer, con las frases a la vista.', 'Escuchas otro caso, solo con los nombres de los síntomas, y envías al médico.', 'Decides entre dos casos: uno busca un producto que no hay y otro necesita un médico.'],
     otra: {
       escena: 'Una madre pregunta por un producto.',
       dialogo: [['Mother', 'Do you have this syrup?'], ['Clerk', "I'm sorry, we don't have it today."], ['Mother', 'When can I come back?'], ['Clerk', 'Tomorrow morning. I can order it now.']],

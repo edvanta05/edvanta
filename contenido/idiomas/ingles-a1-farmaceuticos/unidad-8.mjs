@@ -44,7 +44,7 @@ export const CLASES = [
       ['Hi! Are you busy?', 'Yes, a little. / No, …'], ['What are you doing?', "I'm …"], ['And your colleague? What is he or she doing?', "He's … / She's …"],
       ['What can you see from your window right now?', 'A person is …'], ['Nice talking to you!', 'Talk to you later.'],
     ],
-    vueltas: ['Describes a cuatro personas del dibujo, con los verbos a la vista.', 'Describes otro dibujo, sin los verbos.', 'Haces un gesto y la otra persona adivina: Are you writing? Cambian los papeles.'],
+    vueltas: ['Describes qué están haciendo cuatro personas, con los verbos a la vista.', 'Describes a cuatro personas de tu trabajo, sin los verbos.', 'Haces un gesto y la otra persona adivina: Are you writing? Cambian los papeles.'],
     otra: {
       escena: 'Una llamada a la oficina.',
       dialogo: [['Caller', 'Can I speak to Rosa?'], ['Desk', "She's having lunch right now."], ['Caller', 'And Ben?'], ['Desk', "He's talking to a client. Can you call later?"]],
@@ -91,7 +91,7 @@ export const CLASES = [
       ['Good morning! What is happening in your area?', 'The line is … / We are …'], ['How many boxes are ready?', '… boxes are ready.'], ['Who is checking the labels?', '… is checking …'],
       ['And the other line?', 'They are …'], ['Excellent. Thank you for the update!', 'You are welcome.'],
     ],
-    vueltas: ['Le cuentas a Grace el tablero de la línea, con las palabras a la vista.', 'Le cuentas otro tablero, solo con los números y dibujos.', 'Das un reporte de 30 segundos sobre tu área real o una inventada.'],
+    vueltas: ['Le cuentas a Grace el tablero de la línea, con las palabras a la vista.', 'Le cuentas otro tablero, solo con los números.', 'Das un reporte de 30 segundos sobre tu área real o una inventada.'],
     otra: {
       escena: 'Cambio de turno.',
       dialogo: [['Al', 'What are they doing on line three?'], ['Bea', "They're filling bottles. Five hundred are ready."], ['Al', 'Is it running well?'], ['Bea', 'Yes. Kim is weighing the next batch.']],
@@ -137,7 +137,7 @@ export const CLASES = [
       ['Hello, technical support. What is the problem?', "The … isn't …"], ['Is it on?', "Yes, it is. / No, it isn't."], ['Is there a red light?', 'Yes, … is flashing. / No, …'],
       ['Please turn it off and on again. Is it working now?', '…'], ['Great! Have a good day.', 'Thank you for your help.'],
     ],
-    vueltas: ['Avisas de la impresora, con las frases a la vista.', 'Avisas de otro equipo, solo con el dibujo.', 'Llamas a soporte: explicas, respondes tres preguntas y confirmas la solución.'],
+    vueltas: ['Avisas de la impresora, con las frases a la vista.', 'Avisas de otro equipo, sin leer.', 'Llamas a soporte: explicas, respondes tres preguntas y confirmas la solución.'],
     otra: {
       escena: 'En la reunión falla el sonido.',
       dialogo: [['Ann', "I can't hear you well. Is your microphone on?"], ['Rob', 'Yes, it is. Is the light green?'], ['Ann', "No, it isn't."], ['Rob', "OK, I'm turning it off and on. Is it working now?"]],

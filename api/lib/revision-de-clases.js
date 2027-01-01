@@ -62,6 +62,55 @@ export const REESCRITOS_SIN_REVISAR = new Map([
 /** Revisiones de Karla posteriores: slug del curso → fecha (AAAA-MM-DD). */
 export const REVISION_POR_CURSO = {};
 
+/**
+ * Clases reescritas y leídas una por una, cuando el resto del curso conserva
+ * su revisión anterior: slug del curso → { títulos, revisión }.
+ * 31-dic-2026: la dirección confirmó por escrito que Karla Hernández y Juan
+ * Guillermo Jaramillo leyeron estas 19 clases («Sí, publicar ambas»).
+ */
+const REVISION_POR_CLASE = {
+  'curso-de-farmacologia-del-sistema-nervioso-central': {
+    revision: {
+      ...REVISION_DE_CLASES,
+      fecha: '2026-12-31',
+      segundo: { nombre: 'Juan Guillermo Jaramillo', profesion: 'Químico farmacéutico con maestría en Mercadeo' },
+    },
+    titulos: new Set([
+      'Introducción al curso: el químico farmacéutico frente a la farmacología del SNC',
+      'Neurotransmisores y receptores: dianas de los fármacos del SNC',
+      'Barrera hematoencefálica y farmacocinética en el SNC',
+      'Anestésicos generales inhalados e intravenosos',
+      'Anestésicos locales: mecanismo, tipos y toxicidad',
+      'Caso clínico: toxicidad sistémica por anestésicos locales e hipertermia maligna',
+      'Introducción a la unidad: fisiopatología del dolor y analgesia',
+      'Receptores opioides, agonistas y agonistas parciales',
+      'Farmacocinética de los opioides y particularidades por molécula',
+      'Antagonistas opioides: naloxona, naltrexona y antagonistas periféricos',
+      'Tolerancia, dependencia, hiperalgesia y rotación de opioides',
+      'Fondo Nacional de Estupefacientes y medicamentos de control especial en Colombia',
+      'AINE y paracetamol en el manejo del dolor: visión desde el SNC',
+      'Caso clínico: dolor oncológico, rotación de opioides y dispensación de control especial',
+      'Introducción a la unidad: epilepsia y principios del tratamiento antiepiléptico',
+      'Mecanismos de acción y clasificación de los antiepilépticos',
+      'Antiepilépticos clásicos y monitorización de niveles plasmáticos',
+      'Nuevos antiepilépticos: levetiracetam, lamotrigina y otros',
+      'Inducción e inhibición enzimática con antiepilépticos',
+    ]),
+  },
+};
+
+/** La revisión de una clase: la suya si la tiene; si no, la de su curso. */
+export function revisionDeClase(slugCurso, titulo) {
+  const propia = REVISION_POR_CLASE[slugCurso];
+  return propia?.titulos.has(titulo) ? propia.revision : revisionDeCurso(slugCurso);
+}
+
+/** Cuándo cambió el texto de una clase (dateModified). */
+export function fechaDeLaClase(slugCurso, titulo) {
+  const propia = REVISION_POR_CLASE[slugCurso];
+  return propia?.titulos.has(titulo) ? propia.revision.fecha : fechaDelTexto(slugCurso);
+}
+
 /** Quién y cuándo revisó este curso, o null si su texto todavía no se revisó. */
 export function revisionDeCurso(slug) {
   if (REVISION_POR_CURSO[slug]) return { ...REVISION_DE_CLASES, fecha: REVISION_POR_CURSO[slug] };

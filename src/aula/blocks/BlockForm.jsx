@@ -82,7 +82,7 @@ export function validateBlock(type, d) {
       if (isBlank(d.html)) e.html = 'Escribe el texto del bloque.';
       break;
     case 'imagen':
-      if (!d.fileId) e.fileId = 'Sube la imagen.';
+      if (!d.fileId && !d.url) e.fileId = 'Sube la imagen.';
       if (!d.decorative && isBlank(d.alt)) e.alt = 'Describe la imagen o márcala como decorativa.';
       break;
     case 'galeria':

@@ -383,7 +383,7 @@ function Clase({ d, ruta }) {
             titulo={clase.titulo}
             datos={[
               minutos ? `${minutos} minutos de estudio` : null,
-              revision && <>Verificada por <Link to={revision.perfil}>{revision.nombre}</Link>, {revision.profesion.toLowerCase()}</>,
+              revision && <>Verificada por <Link to={revision.perfil}>{revision.nombre}</Link>, {revision.profesion.toLowerCase()}{revision.segundo ? `, y ${revision.segundo.nombre}, ${revision.segundo.profesion.replace(/^Q/, 'q')}` : ''}</>,
               revision && <>Revisada el <time dateTime={revision.fecha}>{fechaLarga(revision.fecha)}</time></>,
               !revision && d.modificada && <>Actualizada el <time dateTime={d.modificada}>{fechaLarga(d.modificada)}</time></>,
             ]}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { datosDeClase, htmlDeRevision } from '../lib/clase-publica.js';
-import { REESCRITOS_SIN_REVISAR, REVISION_DE_CLASES, fechaDelTexto, revisionDeCurso } from '../lib/revision-de-clases.js';
+import { REESCRITOS_SIN_REVISAR, REVISION_DE_CLASES, fechaDeLaClase, fechaDelTexto, revisionDeClase, revisionDeCurso } from '../lib/revision-de-clases.js';
 
 // Una clase no puede decir «Verificada por Karla» si su texto se escribió
 // después de que Karla la revisó.
@@ -19,6 +19,23 @@ describe('quién verificó cada curso', () => {
       expect(htmlDeRevision(revisionDeCurso(slug)), slug).toBe('');
       expect(fechaDelTexto(slug), slug).toBe(fecha);
     }
+  });
+
+  it('las 19 clases de SNC leídas aparte llevan los dos nombres; las demás del curso no cambian', async () => {
+    const curso = 'curso-de-farmacologia-del-sistema-nervioso-central';
+    let total = 0;
+    for (const n of [1, 2, 3]) {
+      const { CLASES } = await import(`../../contenido/experiencias/sistema-nervioso-central-texto-${n}/index.mjs`);
+      for (const { titulo } of CLASES) {
+        total += 1;
+        expect(revisionDeClase(curso, titulo).fecha, titulo).toBe('2026-12-31');
+        expect(htmlDeRevision(revisionDeClase(curso, titulo))).toContain('Juan Guillermo Jaramillo');
+        expect(fechaDeLaClase(curso, titulo)).toBe('2026-12-31');
+      }
+    }
+    expect(total).toBe(19);
+    expect(revisionDeClase(curso, 'Otra clase')).toEqual(revisionDeCurso(curso));
+    expect(htmlDeRevision(revisionDeClase(curso, 'Otra clase'))).not.toContain('Jaramillo');
   });
 
   it('los datos estructurados tampoco lo dicen y llevan la fecha del texto', () => {

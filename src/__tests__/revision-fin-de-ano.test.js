@@ -13,8 +13,9 @@ describe('revisión del 31 de diciembre de 2026', () => {
     expect(REVISION_FIN_DE_ANO).not.toHaveProperty('autor');
   });
 
-  it('cubre las 99 monografías corregidas', () => {
-    expect(MONOGRAFIAS_FIN_DE_ANO).toHaveLength(99);
+  it('cubre las 150 monografías corregidas', () => {
+    expect(MONOGRAFIAS_FIN_DE_ANO).toHaveLength(150)
+    expect(new Set(MONOGRAFIAS_FIN_DE_ANO).size).toBe(150);
     for (const slug of MONOGRAFIAS_FIN_DE_ANO) expect(REVISION_VADEMECUM[slug], slug).toBe(REVISION_FIN_DE_ANO);
   });
 });

@@ -53,7 +53,7 @@ export const CLASES = [
       ["Hi! I'm Megan. What's your name?", "I'm …"], ['Nice to meet you! What do you do?', "I'm a …"], ['Great! Where do you work?', 'I work in …'],
       ['And where are you from?', "I'm from …"], ['Thank you! Nice to meet you.', 'Nice to meet you too.'],
     ],
-    vueltas: ['Te presentas a Daniel, con las frases a la vista.', 'Te presentas a una auditora, solo con cuatro dibujos: nombre, profesión, área y país.', 'Te presentas en una reunión en línea, sin ayuda y en menos de 20 segundos.'],
+    vueltas: ['Te presentas a Daniel, con las frases a la vista.', 'Te presentas a una auditora, solo con cuatro palabras clave: nombre, profesión, área y país.', 'Te presentas en una reunión en línea, sin ayuda y en menos de 20 segundos.'],
     otra: {
       escena: 'Dos personas se conocen en un congreso.',
       dialogo: [['Tom', "Hi! I'm Tom. I'm from Canada."], ['Ana', "Hi, Tom. I'm Ana. I'm from Peru."], ['Tom', 'What do you do, Ana?'], ['Ana', "I'm a pharmacist. I work in a hospital."]],
@@ -94,7 +94,7 @@ export const CLASES = [
       voz: 'Deletrea despacio, con una pausa entre letras. Si dudan, da un ejemplo: G, as in glucose.',
     },
     guiada: [
-      ['Deletrea en voz alta: QUALITY', 'Q-U-A-L-I-T-Y'], ['Escribe el correo que oyes: ana at example dot com', 'ana@example.com'],
+      ['Deletrea en voz alta: QUALITY', 'Q-U-A-L-I-T-Y'], ['Escribe con símbolos este correo: ana at example dot com', 'ana@example.com'],
       ['Completa: How do you ___ your last name?', 'spell'], ['No entendiste. ¿Qué dices?', 'Can you repeat that, please?'], ['Corrige: What’s you email?', "What's your email?"],
     ],
     conversa: [
@@ -188,7 +188,7 @@ export const CLASES = [
       voz: 'En los que terminan en -teen la fuerza va al final: fif-TEEN. En los que terminan en -ty va al principio: FIF-ty. Ante la duda, di las cifras.',
     },
     guiada: [
-      ['Di en voz alta: 13, 30, 16, 60', 'thirteen, thirty, sixteen, sixty'], ['Escribe el lote que oyes: C, nine, zero, two', 'C902'], ['Completa: How ___ boxes?', 'many'],
+      ['Di en voz alta: 13, 30, 16, 60', 'thirteen, thirty, sixteen, sixty'], ['Escribe con letra y números este lote: C, nine, zero, two', 'C902'], ['Completa: How ___ boxes?', 'many'],
       ['Corrige: Twenty tablet.', 'Twenty tablets.'], ['Oyen «ninety», pero son diecinueve. ¿Qué dices?', 'No, nineteen. One, nine.'],
     ],
     conversa: [
@@ -242,7 +242,7 @@ export const CLASES = [
       ["Good morning! I'm Megan Collins. I'm a visitor.", 'Good morning! Welcome to …'], ['Thank you. And who are you?', "I'm … I'm a …"], ['Nice to meet you. Where do I sign?', 'Please sign here.'],
       ['OK. And now?', "Here's your badge. This way, please."], ['Thank you! Goodbye.', 'Goodbye. Have a good day.'],
     ],
-    vueltas: ['Recibes a la señora Carter, con las frases a la vista.', 'Recibes al señor Brooks, solo con cuatro dibujos: saludo, firma, escarapela y camino.', 'Recibes a una visita que habla rápido: le pides que repita y la guías, sin ayuda.'],
+    vueltas: ['Recibes a la señora Carter, con las frases a la vista.', 'Recibes al señor Brooks, solo con cuatro palabras clave: saludo, firma, escarapela y camino.', 'Recibes a una visita que habla rápido: le pides que repita y la guías, sin ayuda.'],
     otra: {
       escena: 'La entrada de otra empresa.',
       dialogo: [['Host', 'Good afternoon. Welcome!'], ['Visitor', "Hello. I'm an analyst. I'm from Mexico."], ['Host', 'Please wait here.'], ['Visitor', 'Thank you.']],
@@ -277,5 +277,5 @@ export const CIERRE = {
     ['Usa las formas', "I'm a…, he's o she's, works, a o an, y el plural."],
     ['Conversa', 'Respondes sin leer y pides que repitan cuando no entiendes.'],
   ],
-  pasa: 'Pasas a la Unidad 2 con 8 de 10 frases, 4 de 5 respuestas de escucha y los cuatro criterios logrados en la misión.',
+  pasa: 'Pasas a la Unidad 2 con 8 de 10 frases, 4 de 5 respuestas de la conversación nueva y los cuatro criterios logrados en la misión.',
 };

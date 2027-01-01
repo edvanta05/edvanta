@@ -19,7 +19,7 @@ export const MOMENTOS = [
 export const cierre = ({ titulo, es = 'Repaso y prueba de la unidad', mision, completa, formas, escucha, compara, pasa }) => ({
   n: 6, titulo, es,
   partes: [
-    { nombre: 'Calienta', min: 5, que: 'Diez frases de la unidad y dos de las anteriores, de español a inglés y sin mirar.' },
+    { nombre: 'Calienta', min: 5, que: 'Diez frases de la unidad, de español a inglés y sin mirar.' },
     { nombre: 'Escucha', min: 8, que: 'Una conversación nueva con las frases de la unidad: cinco preguntas, dos escuchas.' },
     { nombre: 'La misión', min: 15, que: mision },
     { nombre: 'Compara', min: 5, que: compara || 'Grabas otra vez la tarea de la clase 1 y oyes las dos grabaciones.' },
@@ -32,5 +32,5 @@ export const cierre = ({ titulo, es = 'Repaso y prueba de la unidad', mision, co
     ['Usa las formas', formas],
     ['Conversa', 'Respondes sin leer y pides que repitan cuando no entiendes.'],
   ],
-  pasa: pasa || 'Pasas a la unidad siguiente con 8 de 10 frases, 4 de 5 respuestas de escucha y los cuatro criterios logrados en la misión.',
+  pasa: pasa || 'Pasas a la unidad siguiente con 8 de 10 frases, 4 de 5 respuestas de la conversación nueva y los cuatro criterios logrados en la misión.',
 });

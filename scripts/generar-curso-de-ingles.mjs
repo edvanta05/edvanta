@@ -1,4 +1,8 @@
 /**
+ * Con --correccion <migración> no toca la siembra: compara el contenido de hoy
+ * con el de la 344 y escribe una migración que corrige solo los bloques que
+ * cambiaron, si nadie los ha editado en el panel y el curso sigue en borrador.
+ *
  * Siembra el Curso de Inglés A1 para Químicos Farmacéuticos con el contenido
  * de contenido/idiomas/ (12 unidades, 72 clases):
  *
@@ -8,11 +12,12 @@
  *   node scripts/generar-curso-de-ingles.mjs
  *
  * El curso se crea en BORRADOR: le faltan las grabaciones, así que la parte
- * de escuchar se hace leyendo en voz alta. Su tutora virtual es Olivia Reed
+ * de escuchar se hace leyendo en voz alta. Su tutora virtual es Megan Collins,
+ * la misma de las láminas y de los diálogos
  * (api/lib/aula/avatares.js), que también conversa en inglés por escrito.
  * No editar la migración a mano ni regenerarla cuando ya esté aplicada.
  */
-import { writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { leerCierres, revisarCurso } from './lib/cierres.mjs';
@@ -26,6 +31,7 @@ const MIGRACION = '344_curso_de_ingles_a1.sql';
 const TEMARIO = 'ingles-a1-para-quimicos-farmaceuticos.md';
 const PRECIO = 60000; // Nivel Esencial (docs/PRECIOS.md): curso básico de habilidades.
 const MINUTOS = 45;
+const PORTADA = '/img/temas/ingles-e-idiomas.webp';
 const T = 'ing';
 const txt = (s) => { if (String(s).includes(`$${T}`)) throw new Error('El texto contiene la etiqueta de cadena'); return `$${T}t$${s}$${T}t$`; };
 const json = (o) => `${txt(JSON.stringify(o))}::jsonb`;
@@ -40,7 +46,7 @@ const dialogo = (d) => d.map(([quien, en]) => `<p><strong>${esc(quien)}:</strong
 const traduccion = (d) => d.map(([quien, , es]) => `<p><strong>${esc(quien)}:</strong> ${esc(es)}</p>`).join('');
 const preguntas = (ps) => lista(ps.map(([q, r]) => `${esc(q)}${ver('Ver la respuesta', p(r))}`), 'ol');
 const nombre = Object.fromEntries(MOMENTOS.map((m, i) => [m.id, `${i + 1}. ${m.nombre} (${m.min} min)`]));
-const TUTORA = 'Abre a Olivia, tu tutora virtual, y escríbele: «Practiquemos esta conversación». Ella te pregunta en inglés, tú respondes con tus datos y corrige un error a la vez.';
+const TUTORA = 'Abre a Megan, tu tutora virtual, y escríbele: «Practiquemos esta conversación». Ella te pregunta en inglés, tú respondes con tus datos y corrige un error a la vez.';
 
 function bloquesDeClase(c) {
   const t = (titulo, html) => ['texto', { html: `<h2>${esc(titulo)}</h2>${html}` }];
@@ -58,12 +64,17 @@ function bloquesDeClase(c) {
   ];
 }
 
-function bloquesDeCierre(c) {
+/** Diez frases de la unidad: dos de cada clase, la primera y la tercera. */
+const calienta = (clases) => `<p>Dilas en inglés, sin mirar. Después abre la respuesta.</p>${preguntas(clases.flatMap((c) => [c.frases[0], c.frases[2]]).map(([en, es]) => [es, en]))}`;
+const TITULO_DE_PARTE = { Escucha: 'Una conversación nueva' };
+
+function bloquesDeCierre(c, clases) {
   return [
     ['destacado', { tone: 'info', title: 'Repaso y prueba de la unidad', html: p(c.pasa) }],
     ...c.partes.map((x, i) => ['texto', {
-      html: `<h2>${i + 1}. ${esc(x.nombre)} (${x.min} min)</h2>${p(x.nombre === 'Escucha' ? 'Una conversación nueva con las frases de la unidad. Léela dos veces y responde sin volver a mirar.' : x.que)}`
+      html: `<h2>${i + 1}. ${esc(TITULO_DE_PARTE[x.nombre] || x.nombre)} (${x.min} min)</h2>${p(x.nombre === 'Escucha' ? 'Una conversación nueva con las frases de la unidad. Léela dos veces y responde sin volver a mirar.' : x.que)}`
         + (x.nombre === 'Escucha' ? `${dialogo(c.escucha.dialogo)}${preguntas(c.escucha.preguntas)}` : '')
+        + (x.nombre === 'Calienta' ? calienta(clases) : '')
         + (x.nombre === 'La misión' ? `<h3>Cómo saber si la lograste</h3>${lista(c.criterios.map(([a, b]) => `<strong>${esc(a)}.</strong> ${esc(b)}`))}` : ''),
     }]),
   ];
@@ -82,7 +93,7 @@ const conTraduccion = (en, es) => (/[?!.]$/.test(en) ? `${en} ${es}` : `${en}: $
 const unidades = UNIDADES.map(({ UNIDAD: u, CLASES, CIERRE }) => ({
   titulo: `Unidad ${u.numero}. ${u.titulo}`, meta: u.meta, que: M.MAPA[u.numero - 1][1],
   clases: [...CLASES.map((c) => ({ titulo: conTraduccion(c.titulo, c.es), bloques: bloquesDeClase(c) })),
-    { titulo: conTraduccion(CIERRE.titulo, `Repaso y prueba de la unidad ${u.numero}`), bloques: bloquesDeCierre(CIERRE) }],
+    { titulo: conTraduccion(CIERRE.titulo, `Repaso y prueba de la unidad ${u.numero}`), bloques: bloquesDeCierre(CIERRE, CLASES) }],
 }));
 const total = unidades.reduce((n, u) => n + u.clases.length, 0);
 const titulos = unidades.flatMap((u) => u.clases.map((c) => c.titulo));
@@ -96,9 +107,100 @@ if (malas.length || cierres.clases.length !== total) { console.error(malas.join(
 
 const descripcion = `${p(curso.short)}<h2>Objetivo</h2>${p(curso.objective)}<h2>Para quién es</h2>${p(curso.audience)}`
   + `<h2>Cómo está organizado</h2><p>Son ${unidades.length} unidades de seis clases, de ${MINUTOS} minutos cada una. En cada clase entiendes una conversación, aprendes cinco frases, las practicas y las usas con tus datos. La sexta clase de cada unidad es de repaso y prueba.</p>`
-  + `<h2>Tu tutora virtual</h2><p>Olivia es una tutora hecha con inteligencia artificial. Te pregunta por escrito, corrige un error a la vez y explica por qué.</p>`
+  + `<h2>Tu tutora virtual</h2><p>Megan es una tutora hecha con inteligencia artificial. Te pregunta por escrito, corrige un error a la vez y explica por qué.</p>`
   + `<h2>Qué puedes esperar</h2>${p(M.PROMESA.no)}`
   + `<h2>Temario</h2>${lista(unidades.map((u) => `<strong>${esc(u.titulo)}</strong>: ${esc(u.que)}`))}`;
+
+const DIBUJOS = [
+  'Laura saluda de mano a Daniel, un gerente de calidad.', 'Laura recibe su escarapela en la recepción.', 'Laura presenta a su colega Andrés a una visitante.',
+  'Laura y Daniel hablan por teléfono junto a unas cajas.', 'Laura le da la bienvenida a una auditora.', 'Laura recibe a tres visitantes con escarapela.',
+];
+const DIBUJO_DE_UNIDAD = [null, null, 'Laura mira la hora en su escritorio.', 'Laura y Andrés trabajan con los equipos del laboratorio.', 'Laura le entrega guantes y gafas a Daniel antes de entrar.',
+  'Laura revisa con una lupa la etiqueta de un medicamento.', 'Laura atiende a una persona en la farmacia.', 'Laura explica la etiqueta de un medicamento.', 'Laura y Andrés revisan una línea de producción.',
+  'Laura avisa por teléfono que una caja llegó dañada.', 'Laura escribe correos en su computador.', 'Laura acuerda por teléfono la fecha de una reunión.', 'Laura muestra documentos a una auditora junto a Andrés.'];
+const dibujoDe = (u, c) => (u === 1 ? DIBUJOS[c - 1] : DIBUJO_DE_UNIDAD[u]);
+/**
+ * Las 34 láminas de cada unidad (scripts/laminas-de-ingles.mjs --png, pasadas a webp) y
+ * el bloque de la clase después del que va cada una: -1 es el inicio. Las que traen
+ * respuestas van después de su ejercicio.
+ */
+const TRAS_CLASE = [[-1, 'portada'], [2, 'la conversación'], [3, 'cinco frases'], [4, 'gramática y sonidos'], [6, 'práctica con Megan'], [9, 'tres vueltas, otra escena y repaso']];
+const TRAS_CIERRE = [[-1, 'portada del repaso'], [2, 'la conversación nueva'], [3, 'cómo saber si lo lograste']];
+const laminas = (u, c) => {
+  const de = (n, [tras, que]) => ({ tras, data: {
+    url: `/img/clases/laminas/ingles/u${String(u).padStart(2, '0')}-${String(n).padStart(2, '0')}.webp`,
+    alt: tras < 0 ? `Lámina, ${que}. ${dibujoDe(u, c)}` : `Lámina de la unidad ${u}, clase ${c}: ${que}. Su contenido está escrito en esta clase.`,
+    decorative: false, caption: '', size: 'normal' } });
+  const base = 2 + (c - 1) * 6;
+  return [...(c === 1 ? [de(1, [-2, `portada de la unidad ${u}`])] : []), ...(c === 6 ? TRAS_CIERRE : TRAS_CLASE).map((x, i) => de(base + i, x))];
+};
+
+const iCorreccion = process.argv.indexOf('--correccion');
+if (iCorreccion > 0) {
+  const salida = process.argv[iCorreccion + 1];
+  if (!/^\d{3}_[a-z0-9_]+\.sql$/.test(salida || '')) throw new Error('Falta el nombre de la migración.');
+  const siembra = readFileSync(path.join(raiz, 'api', 'migrations', MIGRACION), 'utf8');
+  const antes = siembra.split('INSERT INTO aula_lessons ').slice(1)
+    .map((t) => [...t.matchAll(/\(v_clase, '(?:texto|destacado)', \d+, \$ingt\$(.*?)\$ingt\$::jsonb\)/gs)].map((m) => m[1]));
+  if (antes.length !== total) throw new Error('La siembra no tiene las clases esperadas.');
+  const filas = [];
+  const imagenes = [];
+  unidades.forEach((u, ui) => u.clases.forEach((c, ci) => {
+    const viejos = antes[ui * 6 + ci];
+    if (viejos.length !== c.bloques.length) throw new Error(`Cambió el número de bloques: ${c.titulo}`);
+    c.bloques.forEach(([, data], bi) => { if (JSON.stringify(data) !== viejos[bi]) filas.push(`(${txt(c.titulo)}, ${txt(viejos[bi])}, ${txt(JSON.stringify(data))})`); });
+    for (const { tras, data } of laminas(ui + 1, ci + 1)) {
+      if (!existsSync(path.join(raiz, 'public', data.url))) throw new Error(`Falta ${data.url}`);
+      imagenes.push(`(${txt(c.titulo)}, ${tras}, ${txt(JSON.stringify(data))})`);
+    }
+  }));
+  writeFileSync(path.join(raiz, 'api', 'migrations', salida), `-- ============================================================
+--  ${salida} — Corrige el ${curso.title}
+--
+--  Generado por scripts/generar-curso-de-ingles.mjs --correccion. No editar a mano.
+--
+--  · La tutora es Megan Collins, la de las láminas y los diálogos.
+--  · Cada clase lleva sus láminas, y el curso la imagen de su tema.
+--  · El repaso trae escritas las diez frases que pide.
+--  · Se quitan las referencias a dibujos, audios y docentes que no existen.
+--
+--  Solo si el curso sigue en borrador. Un bloque editado en el panel no se toca.
+-- ============================================================
+
+DO $${T}$
+DECLARE
+  v_curso BIGINT;
+BEGIN
+  SELECT id INTO v_curso FROM aula_courses
+   WHERE title = ${txt(curso.title)} AND kind = 'edvanta' AND status = 'borrador' AND deleted_at IS NULL;
+  IF v_curso IS NULL THEN RETURN; END IF;
+
+  UPDATE aula_courses SET description_html = ${txt(descripcion)},
+         cover_url = CASE WHEN cover_file_id IS NULL AND COALESCE(cover_url, '') = '' THEN '${PORTADA}' ELSE cover_url END,
+         updated_at = now()
+   WHERE id = v_curso;
+
+  UPDATE aula_lesson_blocks b SET data = v.ahora::jsonb
+    FROM aula_lessons l, (VALUES
+      ${filas.join(',\n      ')}
+    ) AS v(clase, antes, ahora)
+   WHERE l.course_id = v_curso AND l.title = v.clase AND b.lesson_id = l.id AND b.data = v.antes::jsonb;
+
+  CREATE TEMP TABLE laminas_ingles ON COMMIT DROP AS
+    SELECT l.id AS lesson_id, v.tras, v.lamina::jsonb AS data
+      FROM aula_lessons l JOIN (VALUES
+      ${imagenes.join(',\n      ')}
+      ) AS v(clase, tras, lamina) ON v.clase = l.title
+     WHERE l.course_id = v_curso AND l.deleted_at IS NULL
+       AND NOT EXISTS (SELECT 1 FROM aula_lesson_blocks b WHERE b.lesson_id = l.id AND b.type = 'imagen' AND b.deleted_at IS NULL);
+  UPDATE aula_lesson_blocks SET sort_order = (sort_order + 2) * 10 WHERE lesson_id IN (SELECT lesson_id FROM laminas_ingles);
+  INSERT INTO aula_lesson_blocks (lesson_id, type, sort_order, data) SELECT lesson_id, 'imagen', (tras + 2) * 10 + 5, data FROM laminas_ingles;
+  DROP TABLE laminas_ingles;
+END $${T}$;
+`, 'utf8');
+  console.log(`Escrita api/migrations/${salida}: ${filas.length} bloques corregidos y ${imagenes.length} láminas.`);
+  process.exit(0);
+}
 
 const sql = [`-- ============================================================
 --  ${MIGRACION} — ${curso.title}

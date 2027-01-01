@@ -45,7 +45,7 @@ export const CLASES = [
       ['I have a label here, but I cannot see it well. Can you help me?', 'Sure.'], ['What does it say at the top?', 'It says …'], ["Where's the lot number?", "It's …"],
       ['And where are the warnings?', "They're …"], ['Is it easy to read?', "Yes, it is. / No, it isn't."],
     ],
-    vueltas: ['Describes la etiqueta de la clase, con las palabras a la vista.', 'Describes otra etiqueta, solo con la imagen.', 'Describes una etiqueta que tengas cerca para que otra persona la dibuje.'],
+    vueltas: ['Describes la etiqueta de la clase, con las palabras a la vista.', 'Describes una etiqueta que tengas a la mano, sin leer las frases.', 'Describes una etiqueta que tengas cerca para que otra persona la dibuje.'],
     otra: {
       escena: 'En la bodega revisan una caja.',
       dialogo: [['Meg', 'What does the box say?'], ['Tim', 'It says «This side up».'], ['Meg', 'And at the bottom?'], ['Tim', '«Do not freeze».']],
@@ -185,7 +185,7 @@ export const CLASES = [
       ['Hi! I have a new box. Where do I put it?', 'What does the label say?'], ['It says: «Keep between two and eight degrees Celsius».', 'Keep it …'], ['In the freezer?', 'No, …'],
       ['And this one says: «Store in a dry place».', 'Put it …'], ['Thank you! What temperature is it there today?', "It's … degrees."],
     ],
-    vueltas: ['Le dices a Nina dónde van cuatro productos, con las etiquetas a la vista.', 'Oyes la etiqueta y dices dónde va, sin leerla.', 'Explicas a un compañero cómo se guarda un producto que conoces, leyendo su etiqueta.'],
+    vueltas: ['Le dices a Nina dónde van cuatro productos, con las etiquetas a la vista.', 'Piensas en otros cuatro productos y dices dónde van, sin leer.', 'Explicas a un compañero cómo se guarda un producto que conoces, leyendo su etiqueta.'],
     otra: {
       escena: 'Un transportador llama.',
       dialogo: [['Driver', 'I have ten boxes. The label says «Keep refrigerated».'], ['Desk', 'What temperature is it in the truck?'], ['Driver', "It's five degrees Celsius."], ['Desk', 'Good. Bring them in, please.']],

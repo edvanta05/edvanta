@@ -143,7 +143,7 @@ export const CLASES = [
       ['When do I take this one?', 'The label says … Take it …'], ['Before or after breakfast?', '…'], ['How long before?', '… minutes before.'],
       ['Can I take it with coffee?', 'Take it with a glass of water. …'], ['And if I forget one?', "Don't … Read … and call us."],
     ],
-    vueltas: ['Explicas los dos medicamentos del señor Brooks, con las etiquetas a la vista.', 'Explicas otros dos, solo con dibujos de comidas y relojes.', 'Haces el horario completo de un día para una persona con dos medicamentos, según su fórmula.'],
+    vueltas: ['Explicas los dos medicamentos del señor Brooks, con las etiquetas a la vista.', 'Explicas otros dos, solo con las comidas y las horas.', 'Haces el horario completo de un día para una persona con dos medicamentos, según su fórmula.'],
     otra: {
       escena: 'Una hija llama por su papá.',
       dialogo: [['Daughter', 'Does my father take it before dinner?'], ['Clerk', 'No, after dinner, with food.'], ['Daughter', 'He forgot the one this morning.'], ['Clerk', "Please don't give him two. Let me check the leaflet."]],

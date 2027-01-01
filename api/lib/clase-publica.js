@@ -29,7 +29,7 @@ import { bloquesVisibles } from './plantilla-clase.js';
 import { cierreDeClase } from './aula/cierres.js';
 import { caracteresDeExperiencia, faqDeExperiencia, htmlDeExperiencia, textoDeExperiencia } from './experiencia.js';
 import { videosDeClase } from './videos-youtube.js';
-import { REVISION_DE_CLASES, fechaDelTexto, fechaLarga, personaRevisora, revisionDeCurso } from './revision-de-clases.js';
+import { REVISION_DE_CLASES, fechaDeLaClase, fechaLarga, personaRevisora, revisionDeClase } from './revision-de-clases.js';
 import { htmlDeLecturasDeClase, lecturasDeClase, urlsAbsolutas } from './enlaces-de-salud.js';
 import { busquedasDeClase } from './keywords-clases.js';
 import { sanitizeRichText } from './aula/richtext.js';
@@ -72,6 +72,8 @@ export function apoyoDeClase(blocks = []) {
       partes.push({ tipo: 'encabezado', titulo: d.text });
     } else if (b.type === 'texto' && d.html) {
       partes.push({ tipo: 'texto', html: sanitizeRichText(d.html) });
+    } else if (b.type === 'imagen' && /^\/img\/[a-z0-9/_-]+\.webp$/.test(d.url || '')) {
+      partes.push({ tipo: 'texto', html: `<figure><img src="${d.url}" alt="${esc(d.alt)}" loading="lazy"></figure>` });
     } else if (b.type === 'documento' && d.bloques?.length) {
       // Bloques del editor universal (Studio): diagramas, matrices, ecuaciones…
       partes.push({ tipo: 'documento', html: htmlDeBloquesDeStudio(d) });
@@ -187,8 +189,8 @@ export async function clasePublica(db, slugCurso, slugClase) {
     cierre: await cierreDeClase(db, curso.id, clases[i].id),
     numero: i + 1,
     total: clases.length,
-    revision: revisionDeCurso(vigente),
-    modificada: fechaDelTexto(vigente),
+    revision: revisionDeClase(vigente, clases[i].titulo),
+    modificada: fechaDeLaClase(vigente, clases[i].titulo),
     anterior: clases[i - 1] ? { titulo: clases[i - 1].titulo, ruta: rutaDeClase(vigente, clases[i - 1].slug) } : null,
     siguiente: clases[i + 1] ? { titulo: clases[i + 1].titulo, ruta: rutaDeClase(vigente, clases[i + 1].slug) } : null,
     indice: clases.map((c) => ({
@@ -336,7 +338,7 @@ export function datosDeClase(datos, { canonical, cursoUrl, inicio }) {
     inLanguage: 'es-CO',
     mainEntity: { '@id': `${canonical}#clase` },
     breadcrumb: { '@id': `${canonical}#migas` },
-    ...(revision ? { reviewedBy: personaRevisora(sitio), lastReviewed: revision.fecha } : {}),
+    ...(revision ? { reviewedBy: revision.segundo ? [personaRevisora(sitio), { '@type': 'Person', name: revision.segundo.nombre, jobTitle: revision.segundo.profesion }] : personaRevisora(sitio), lastReviewed: revision.fecha } : {}),
     // E-E-A-T (chequeo GEO/SEO, 2-dic-2026): quién publica y cuándo cambió.
     author: { '@type': 'Organization', name: 'Edvanta', url: inicio },
     dateModified: datos.modificada || REVISION_DE_CLASES.fecha,
@@ -456,7 +458,7 @@ export function htmlDeRevision(revision = REVISION_DE_CLASES, modificada = null)
     if (!fecha) return '';
     return `<p class="revision">Publicada por Edvanta · Actualizada el <time datetime="${esc(fecha)}">${esc(fechaLarga(fecha))}</time></p>`;
   }
-  return `<p class="revision">Verificada por <a href="${esc(revision.perfil)}">${esc(revision.nombre)}</a>, ${esc(revision.profesion.toLowerCase())} · Revisada el <time datetime="${esc(revision.fecha)}">${esc(fechaLarga(revision.fecha))}</time></p>`;
+  return `<p class="revision">Verificada por <a href="${esc(revision.perfil)}">${esc(revision.nombre)}</a>, ${esc(revision.profesion.toLowerCase())}${revision.segundo ? `, y ${esc(revision.segundo.nombre)}, ${esc(revision.segundo.profesion.replace(/^Q/, 'q'))}` : ''} · Revisada el <time datetime="${esc(revision.fecha)}">${esc(fechaLarga(revision.fecha))}</time></p>`;
 }
 
 /** El video de la clase. El propio, con su portada y subtítulos; el de YouTube, con su crédito: canal, YouTube y la licencia estándar de YouTube. */

@@ -12,7 +12,7 @@ import { requireOpenEnrollment } from './access.js';
 import { recomputeEnrollment } from './progress.js';
 import { pedagogyProgress } from './pedagogia-core.js';
 import { conCreditoDeVideo } from '../videos-youtube.js';
-import { revisionDeCurso } from '../revision-de-clases.js';
+import { revisionDeClase, revisionDeCurso } from '../revision-de-clases.js';
 import { accesoAlCurso, exigirCursoCompleto, snapshotSegunAcceso, unidadGratis } from './acceso-pago.js';
 
 const MAX_TIME_REPORT_S = 60;
@@ -192,6 +192,16 @@ export async function courseForParticipant(db, user, courseId, { now = new Date(
   );
   // Solo los cursos de Edvanta, y solo si su texto se revisó (revision-de-clases.js).
   snapshot.course.revision = live.kind === 'edvanta' ? revisionDeCurso(curso?.slug) : null;
+  // Las clases reescritas y leídas aparte llevan su propia revisión.
+  if (live.kind === 'edvanta') {
+    snapshot.modules = (snapshot.modules || []).map((m) => ({
+      ...m,
+      lessons: (m.lessons || []).map((l) => {
+        const propia = revisionDeClase(curso?.slug, l.title);
+        return propia && propia !== snapshot.course.revision && propia.segundo ? { ...l, revision: propia } : l;
+      }),
+    }));
+  }
   // Un curso de empresa no tiene página pública (ni valoraciones, ni venta):
   // el aula lo usa para no enlazar a ella.
   snapshot.course.kind = live.kind;
