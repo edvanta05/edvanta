@@ -19,6 +19,7 @@
  * ============================================================
  */
 import { REVISION_VADEMECUM } from '../revisionClinica.js';
+import { MONOGRAFIAS_FIN_DE_ANO, REVISION_FIN_DE_ANO } from '../revisionFinDeAno2026.js';
 import { conComunidad } from './lib/comunidades.js';
 import { conCitasEnOrden } from '../../lib/vademecum/citasEnOrden.js';
 import { MONOGRAFIAS_ALTO_COSTO } from './altoCosto/index.js';
@@ -139,7 +140,13 @@ import alopurinol from './monografias/alopurinol.js';
 import colchicina from './monografias/colchicina.js';
 import levotiroxina from './monografias/levotiroxina.js';
 
-const conRevision = (p) => ({ ...p, ...(REVISION_VADEMECUM[p.slug] || {}) });
+// Las monografías de fin de año cambiaron de texto ese día: su «Actualizado el» es ese.
+const FIN_DE_ANO = new Set(MONOGRAFIAS_FIN_DE_ANO);
+const conRevision = (p) => ({
+  ...p,
+  ...(FIN_DE_ANO.has(p.slug) ? { actualizado: REVISION_FIN_DE_ANO.reviewedAt } : {}),
+  ...(REVISION_VADEMECUM[p.slug] || {}),
+});
 
 export const GRUPOS_VADEMECUM = [obesidad, hipertension, diabetes, oncologiaAltoCosto, dislipidemia, anticoagulacion, antibioticos, dolorEInflamacion, aparatoDigestivo, corticoidesSistemicos, alergiaYViasRespiratorias, saludMentalYSistemaNervioso, antimicoticosAntiviralesYAntiparasitarios, tiroides, enfermedadRenalCronica].map(conRevision).map(conCitasEnOrden);
 
