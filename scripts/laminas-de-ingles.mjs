@@ -2,13 +2,14 @@
  * El curso de inglés en láminas studygram, PDF carta horizontal.
  *
  *   node scripts/laminas-de-ingles.mjs <1-12 | metodologia> <salida.pdf> [--png <carpeta>] [--dibujos <carpeta>]
+ *   Con --html <archivo> deja las hojas en pantalla ancha para el video (scripts/video-de-ingles.mjs).
  *
  * El contenido sale de contenido/idiomas/. Mismos colores de las láminas de
  * clase (src/components/experiencia/lamina.css): fondo blanco, texto oscuro,
  * nada por debajo de 14 px. Avisa si a una hoja no le cabe algo.
  * El PDF no se guarda en el repositorio, que es público.
  */
-import { existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
@@ -146,15 +147,19 @@ svg:not(.logo){flex:none;width:26px;height:26px;padding:4px;border-radius:50%;ba
 .bar{display:flex;gap:4px}.bar span{height:44px;border-radius:10px;background:var(--c);color:#fff;font:800 19px/44px Manrope;text-align:center}.ley{display:flex;gap:26px;font-weight:600;font-size:16px}.ley span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:8px;border-radius:4px;background:var(--c);vertical-align:-1px}
 .ocho,.doce{display:grid;grid-template-columns:1fr 1fr;gap:11px 16px}.ocho li,.doce li{display:flex;gap:12px;padding:10px 14px;border-radius:15px;border:2.5px solid var(--c);font-size:15.5px;line-height:1.35}.ocho b,.doce b{color:var(--c);font:800 18.5px/1.2 Manrope}.doce{grid-template-columns:repeat(3,1fr)}
 .fu{list-style:decimal;padding-left:28px;display:grid;gap:9px;font-size:14.5px;line-height:1.38;overflow-wrap:anywhere}.fu a{color:#1138a8}`;
-const html = `<!doctype html><html lang="es"><meta charset="utf-8"><title>${que === 'metodologia' ? 'Cómo enseñamos inglés' : `Inglés A1 · Unidad ${que}`}</title><style>${css}</style><body>${cuerpo}</body></html>`;
+/** Para el video: 1280 × 720, sin pie. */
+const PANTALLA = valor('--html') ? `
+.h{width:1280px;height:720px;padding:24px 46px 20px;gap:10px}.h footer{display:none}.h h2{margin-top:6px}.porta h2,.tapa h2{font-size:46px}
+.dib{height:470px}.s .dib{height:250px}.preg p{padding:7px 13px}.fr li{padding:7px 16px}.xy p{padding:16px 21px}.ej{gap:10px}.crit li{padding:18px 22px}` : '';
+const html = `<!doctype html><html lang="es"><meta charset="utf-8"><title>${que === 'metodologia' ? 'Cómo enseñamos inglés' : `Inglés A1 · Unidad ${que}`}</title><style>${css}${PANTALLA}</style><body>${cuerpo}</body></html>`;
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const nav = await chromium.launch();
-const pag = await nav.newPage({ viewport: { width: 1056, height: 816 } });
+const pag = await nav.newPage({ viewport: PANTALLA ? { width: 1280, height: 720 } : { width: 1056, height: 816 } });
 await pag.setContent(html, { waitUntil: 'load' });
 await pag.evaluate(() => document.fonts.ready);
 // Agranda cada hoja hasta llenar el espacio libre: letra más grande, menos vacío.
-await pag.evaluate(() => {
+await pag.evaluate((pantalla) => {
   for (const h of document.querySelectorAll('.h')) {
     const cu = h.querySelector('.cu'); const borde = h.getBoundingClientRect().right - 40;
     const cabe = () => {
@@ -162,9 +167,11 @@ await pag.evaluate(() => {
       return Math.max(...b.map((x) => x.bottom)) - Math.min(...b.map((x) => x.top)) <= c.height - 6
         && [...cu.querySelectorAll('*')].every((n) => n.getBoundingClientRect().right <= borde && n.scrollWidth <= n.clientWidth + 2 || n.closest('svg') || getComputedStyle(n).display === 'inline');
     };
-    for (let z = 1.02; z <= 1.3; z += 0.02) { const antes = cu.style.zoom; cu.style.zoom = z; if (!cabe()) { cu.style.zoom = antes; break; } }
+    // En pantalla ancha una hoja muy llena puede encogerse un poco.
+    if (pantalla && !cabe()) for (let z = 0.98; z >= 0.92; z -= 0.02) { cu.style.zoom = z; if (cabe()) break; }
+    else for (let z = 1.02; z <= 1.3; z += 0.02) { const antes = cu.style.zoom; cu.style.zoom = z; if (!cabe()) { cu.style.zoom = antes; break; } }
   }
-});
+}, Boolean(PANTALLA));
 const problemas = await pag.evaluate(() => [...document.querySelectorAll('.h')].flatMap((h, i) => {
   const cu = h.querySelector('.cu'); const c = cu.getBoundingClientRect(); const o = h.getBoundingClientRect(); const x = [];
   const hijos = [...cu.children].map((n) => n.getBoundingClientRect());
@@ -178,7 +185,8 @@ if (valor('--png')) {
   mkdirSync(valor('--png'), { recursive: true });
   for (const [i, h] of (await pag.locator('.h').all()).entries()) await h.screenshot({ path: path.join(valor('--png'), `${String(i + 1).padStart(2, '0')}.png`) });
 }
-await pag.pdf({ path: salida, width: '11in', height: '8.5in', printBackground: true });
+if (PANTALLA) writeFileSync(valor('--html'), await pag.content());
+else await pag.pdf({ path: salida, width: '11in', height: '8.5in', printBackground: true });
 await nav.close();
 console.log(`${salida}: ${hojaN} hojas.`);
 if (problemas.length) { console.error(problemas.join('\n')); process.exitCode = 1; }

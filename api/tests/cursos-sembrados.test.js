@@ -555,7 +555,7 @@ describe('curso de inglés A1 para químicos farmacéuticos', () => {
   });
 
   it('el editor del aula no le quita nada al texto y no promete resultados', async () => {
-    const { rows } = await pglite.query("SELECT b.data->>'html' AS html FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id WHERE b.type <> 'imagen' AND l.course_id = $1", [curso.id]);
+    const { rows } = await pglite.query("SELECT b.data->>'html' AS html FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id WHERE b.type NOT IN ('imagen', 'video') AND l.course_id = $1", [curso.id]);
     const etiquetas = (h) => (h.match(/<[a-z0-9]+/g) || []).length;
     for (const { html } of rows) {
       expect(etiquetas(sanitizeRichText(html))).toBe(etiquetas(html));

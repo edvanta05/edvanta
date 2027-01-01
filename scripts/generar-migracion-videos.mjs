@@ -20,9 +20,14 @@ if (!/^[a-z0-9-]+$/.test(paquete || '') || !/^\d{3}_[a-z0-9_]+\.sql$/.test(archi
   console.error('Uso: node scripts/generar-migracion-videos.mjs <paquete> <NNN_nombre.sql>');
   process.exit(2);
 }
-const carpeta = path.join(raiz, 'contenido', 'experiencias', paquete);
-const { CURSO, CLASES } = await import(pathToFileURL(path.join(carpeta, 'index.mjs')).href);
-const videos = JSON.parse(readFileSync(path.join(carpeta, 'videos.json'), 'utf8'));
+// El curso de inglés vive en contenido/idiomas y sus videos van por «unidad.clase».
+const ingles = paquete === 'ingles-a1';
+const carpeta = ingles ? path.join(raiz, 'contenido', 'idiomas', 'ingles-a1-farmaceuticos') : path.join(raiz, 'contenido', 'experiencias', paquete);
+const { CURSO, CLASES } = ingles
+  ? { CURSO: 'Curso de Inglés A1 para Químicos Farmacéuticos', CLASES: (await import('./lib/ingles.mjs')).CLASES_DEL_AULA }
+  : await import(pathToFileURL(path.join(carpeta, 'index.mjs')).href);
+const leidos = JSON.parse(readFileSync(path.join(carpeta, 'videos.json'), 'utf8'));
+const videos = ingles ? Object.fromEntries(CLASES.filter((c) => leidos[c.llave]).map((c) => [c.titulo, leidos[c.llave]])) : leidos;
 const migraciones = path.join(raiz, 'api', 'migrations');
 const choque = readdirSync(migraciones).find((f) => f.startsWith(archivo.slice(0, 3)) && f !== archivo);
 if (choque) {
