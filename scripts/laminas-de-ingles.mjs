@@ -159,7 +159,7 @@ const pag = await nav.newPage({ viewport: PANTALLA ? { width: 1280, height: 720 
 await pag.setContent(html, { waitUntil: 'load' });
 await pag.evaluate(() => document.fonts.ready);
 // Agranda cada hoja hasta llenar el espacio libre: letra más grande, menos vacío.
-await pag.evaluate(() => {
+await pag.evaluate((pantalla) => {
   for (const h of document.querySelectorAll('.h')) {
     const cu = h.querySelector('.cu'); const borde = h.getBoundingClientRect().right - 40;
     const cabe = () => {
@@ -167,9 +167,11 @@ await pag.evaluate(() => {
       return Math.max(...b.map((x) => x.bottom)) - Math.min(...b.map((x) => x.top)) <= c.height - 6
         && [...cu.querySelectorAll('*')].every((n) => n.getBoundingClientRect().right <= borde && n.scrollWidth <= n.clientWidth + 2 || n.closest('svg') || getComputedStyle(n).display === 'inline');
     };
-    for (let z = 1.02; z <= 1.3; z += 0.02) { const antes = cu.style.zoom; cu.style.zoom = z; if (!cabe()) { cu.style.zoom = antes; break; } }
+    // En pantalla ancha una hoja muy llena puede encogerse un poco.
+    if (pantalla && !cabe()) for (let z = 0.98; z >= 0.92; z -= 0.02) { cu.style.zoom = z; if (cabe()) break; }
+    else for (let z = 1.02; z <= 1.3; z += 0.02) { const antes = cu.style.zoom; cu.style.zoom = z; if (!cabe()) { cu.style.zoom = antes; break; } }
   }
-});
+}, Boolean(PANTALLA));
 const problemas = await pag.evaluate(() => [...document.querySelectorAll('.h')].flatMap((h, i) => {
   const cu = h.querySelector('.cu'); const c = cu.getBoundingClientRect(); const o = h.getBoundingClientRect(); const x = [];
   const hijos = [...cu.children].map((n) => n.getBoundingClientRect());
