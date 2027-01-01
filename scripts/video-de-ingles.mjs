@@ -10,6 +10,7 @@
  * conversación suena dos veces y cada frase se repite sin volver a pagar.
  * Deja el MP4, la portada y los subtítulos en public/videos/clases/ingles-a1/
  * y lo anota en contenido/idiomas/ingles-a1-farmaceuticos/videos.json.
+ * Si una toma sale mal, se borra y se graba otra con SEMILLA=<n>.
  * La clave de ElevenLabs la pone el proxy de la sesión (o ELEVENLABS_API_KEY).
  */
 import { execFile, execFileSync } from 'node:child_process';
@@ -111,7 +112,7 @@ if (op.includes('--grabar')) {
   let gasto = 0;
   await enTandas(faltan, 3, async ([f, l]) => {
     const texto = l.dice || decir(l.texto);
-    const cuerpo = { text: texto, model_id: MODELO, language_code: l.quien === 'Narradora' ? 'es' : 'en', seed: 7, voice_settings: { stability: 0.6, similarity_boost: 0.8, speed: l.quien === 'Narradora' ? 1 : 0.92 } };
+    const cuerpo = { text: texto, model_id: MODELO, language_code: l.quien === 'Narradora' ? 'es' : 'en', seed: Number(process.env.SEMILLA) || 7, voice_settings: { stability: 0.6, similarity_boost: 0.8, speed: l.quien === 'Narradora' ? 1 : 0.92 } };
     await ejecutar('curl', ['-sS', '--fail-with-body', '-m', '60', '-o', f, '-H', 'content-type: application/json', '-H', `xi-api-key: ${clave['xi-api-key']}`, '-d', JSON.stringify(cuerpo),
       `https://api.elevenlabs.io/v1/text-to-speech/${vozDe(l, u)}?output_format=mp3_44100_128`])
       .catch((e) => { const m = existsSync(f) ? readFileSync(f, 'utf8').slice(0, 300) : e.message; rmSync(f, { force: true }); throw new Error(`«${texto}»: ${m}`); });

@@ -36,4 +36,4 @@ export const PERSONAJES = {
 };
 
 /** Una palabra o letra sola puede salir mal: así se le pide a la voz. */
-export const SUELTAS = { a: 'a pharmacist', an: 'an auditor', "What's": "What's this?", "Where's": "Where's this?", G: 'Gee.', J: 'Jay.', "he's": "he's a chemist", "she's": "she's a chemist" };
+export const SUELTAS = { a: 'a pharmacist', an: 'an auditor', "What's": "What's this?", "Where's": "Where's this?", thinks: 'He thinks so.', things: 'Three things.', G: 'Gee.', J: 'Jay.', "he's": "he's a chemist", "she's": "she's a chemist" };
